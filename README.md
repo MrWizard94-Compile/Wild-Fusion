@@ -3,7 +3,7 @@
 **Project:** Wild Fusion  
 **Repository:** `MrWizard94-Compile/Wild-Fusion`  
 **Repository purpose:** Canonical product, game-design, technical, and production-planning documentation.  
-**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.7 and supporting specifications.  
+**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.8 and supporting specifications.  
 **Status:** Preproduction planning; no engine, networking stack, content scale, or production milestone is approved solely by these documents.
 
 ## Vision
@@ -88,3 +88,14 @@ The director has specified AI-only production labor and autonomous execution aft
 - [Machine-readable decision registry](planning/decisions.v0.1.json)
 
 These are proposed successors/extensions, not a planning freeze or proof of execution.
+
+## Planning increment v0.8
+
+- [Autonomy addendum v0.8](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.8.md)
+- [28 Source inventory and requirements](docs/28_SOURCE_INVENTORY_AND_REQUIREMENT_NORMALIZATION_v0.1.md)
+- [29 Full-release feature scope](docs/29_FULL_RELEASE_FEATURE_SCOPE_AND_PLAYER_JOURNEY_v0.1.md)
+- [30 First-playable bootstrap and balance](docs/30_FIRST_PLAYABLE_BOOTSTRAP_AND_BALANCE_FIXTURE_v0.1.md)
+- [31 Content inventory and world identity](docs/31_CONTENT_INVENTORY_AND_WORLD_IDENTITY_v0.1.md)
+- [Source-index manifest](planning/source-index/manifest.v0.1.json), [requirement candidates](planning/requirements.v0.1.json), [feature candidates](planning/features.v0.1.json), [first-playable balance fixture](planning/first-playable-balance.v0.1.json).
+
+All are planning drafts, not approved mechanics or implementation evidence.

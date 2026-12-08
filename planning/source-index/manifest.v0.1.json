@@ -1,0 +1,44 @@
+{
+  "baseline": "edb8dbfddb5008350d772189453fec7c761d4f95",
+  "status": "mechanical_inventory",
+  "markdown_documents": 36,
+  "nonblank_lines": 7765,
+  "shards": [
+    {
+      "path": "planning/source-index/01-foundation.json",
+      "blob": "031671a5abc5b3319dc1d866e946ce64b89ce32c",
+      "documents": 6,
+      "nonblank_lines": 2820
+    },
+    {
+      "path": "planning/source-index/02-economy-world-ux.json",
+      "blob": "6285acc94fdacdfecb372b91508c094dd228aaa4",
+      "documents": 6,
+      "nonblank_lines": 1067
+    },
+    {
+      "path": "planning/source-index/03-content-construction-conflict.json",
+      "blob": "97b9d41f2b33ba390301f49a912eb8625a8db15a",
+      "documents": 6,
+      "nonblank_lines": 986
+    },
+    {
+      "path": "planning/source-index/04-operations-integration.json",
+      "blob": "786be8edba82886695466d0cc7f5d40c1a14b08f",
+      "documents": 6,
+      "nonblank_lines": 587
+    },
+    {
+      "path": "planning/source-index/05-autonomy-decisions.json",
+      "blob": "2433484777f066cc3d4b3bf6c5768bf8219bb50e",
+      "documents": 6,
+      "nonblank_lines": 495
+    },
+    {
+      "path": "planning/source-index/06-navigation-history.json",
+      "blob": "adc314279fcd44113be61010c28365f52ea425bf",
+      "documents": 6,
+      "nonblank_lines": 1810
+    }
+  ]
+}

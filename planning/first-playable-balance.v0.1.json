@@ -1,0 +1,232 @@
+{
+  "schema": "0.1",
+  "status": "proposed_balance_fixture_not_approved",
+  "source": [
+    "02 §6–8",
+    "08 §3–5",
+    "D-04",
+    "D-06",
+    "D-11"
+  ],
+  "raw": [
+    "resource.wood",
+    "resource.stone",
+    "resource.iron_ore",
+    "resource.copper_ore",
+    "resource.coal",
+    "resource.scrap"
+  ],
+  "recipes": [
+    {
+      "id": "recipe.iron_ingot",
+      "station": "smelter",
+      "inputs": {
+        "resource.iron_ore": 4,
+        "resource.coal": 1
+      },
+      "outputs": {
+        "material.iron_ingot": 4
+      },
+      "seconds": 20,
+      "kw": 0,
+      "status": "proposed_balance_fixture"
+    },
+    {
+      "id": "recipe.copper_ingot",
+      "station": "smelter",
+      "inputs": {
+        "resource.copper_ore": 4,
+        "resource.coal": 1
+      },
+      "outputs": {
+        "material.copper_ingot": 4
+      },
+      "seconds": 20,
+      "kw": 0,
+      "status": "proposed_balance_fixture"
+    },
+    {
+      "id": "recipe.wire",
+      "station": "workbench",
+      "inputs": {
+        "material.copper_ingot": 1
+      },
+      "outputs": {
+        "component.wire": 2
+      },
+      "seconds": 3,
+      "kw": 0,
+      "status": "proposed_balance_fixture"
+    },
+    {
+      "id": "recipe.mechanical_parts_manual",
+      "station": "workbench",
+      "inputs": {
+        "material.iron_ingot": 2,
+        "resource.scrap": 1
+      },
+      "outputs": {
+        "component.mechanical_parts": 1
+      },
+      "seconds": 12,
+      "kw": 0,
+      "status": "proposed_balance_fixture"
+    },
+    {
+      "id": "recipe.mechanical_parts",
+      "station": "assembler",
+      "inputs": {
+        "material.iron_ingot": 2
+      },
+      "outputs": {
+        "component.mechanical_parts": 1
+      },
+      "seconds": 6,
+      "kw": 4,
+      "status": "proposed_balance_fixture"
+    },
+    {
+      "id": "recipe.basic_circuit",
+      "station": "assembler",
+      "inputs": {
+        "material.iron_ingot": 1,
+        "component.wire": 2
+      },
+      "outputs": {
+        "component.basic_circuit": 1
+      },
+      "seconds": 8,
+      "kw": 4,
+      "status": "proposed_balance_fixture"
+    },
+    {
+      "id": "recipe.conveyor_segment",
+      "station": "workbench",
+      "inputs": {
+        "material.iron_ingot": 1,
+        "component.mechanical_parts": 1
+      },
+      "outputs": {
+        "component.conveyor_segment": 2
+      },
+      "seconds": 5,
+      "kw": 0,
+      "status": "proposed_balance_fixture"
+    }
+  ],
+  "builds": [
+    {
+      "id": "build.foundation",
+      "cost": {
+        "resource.wood": 4,
+        "resource.stone": 2
+      },
+      "status": "proposed_balance_fixture"
+    },
+    {
+      "id": "build.wall",
+      "cost": {
+        "resource.wood": 3
+      },
+      "status": "proposed_balance_fixture"
+    },
+    {
+      "id": "build.opening",
+      "cost": {
+        "resource.wood": 4
+      },
+      "status": "proposed_balance_fixture"
+    },
+    {
+      "id": "build.storage",
+      "cost": {
+        "resource.wood": 6,
+        "resource.scrap": 2
+      },
+      "status": "proposed_balance_fixture"
+    },
+    {
+      "id": "build.workbench",
+      "cost": {
+        "resource.wood": 6,
+        "resource.stone": 4,
+        "resource.scrap": 2
+      },
+      "status": "proposed_balance_fixture"
+    },
+    {
+      "id": "build.smelter",
+      "cost": {
+        "resource.stone": 12,
+        "resource.scrap": 4,
+        "resource.wood": 2
+      },
+      "status": "proposed_balance_fixture"
+    },
+    {
+      "id": "build.generator",
+      "cost": {
+        "material.iron_ingot": 8,
+        "component.wire": 4,
+        "resource.scrap": 4
+      },
+      "status": "proposed_balance_fixture"
+    },
+    {
+      "id": "build.extractor",
+      "cost": {
+        "material.iron_ingot": 6,
+        "component.wire": 2,
+        "resource.scrap": 3
+      },
+      "status": "proposed_balance_fixture"
+    },
+    {
+      "id": "build.assembler",
+      "cost": {
+        "material.iron_ingot": 8,
+        "component.wire": 4,
+        "resource.scrap": 4
+      },
+      "status": "proposed_balance_fixture"
+    },
+    {
+      "id": "build.power_node",
+      "cost": {
+        "resource.wood": 2,
+        "component.wire": 1
+      },
+      "status": "proposed_balance_fixture"
+    },
+    {
+      "id": "build.conveyor",
+      "cost": {
+        "component.conveyor_segment": 1
+      },
+      "status": "proposed_balance_fixture"
+    },
+    {
+      "id": "build.obstacle",
+      "cost": {
+        "resource.wood": 4,
+        "resource.stone": 2
+      },
+      "status": "proposed_balance_fixture"
+    }
+  ],
+  "power": {
+    "generator_kw": 10,
+    "coal_seconds": 60,
+    "extractor_kw": 2,
+    "assembler_kw": 4,
+    "belt_kw": 0,
+    "extractor_seconds_per_unit": 3,
+    "belt_items_per_second": 2
+  },
+  "notes": [
+    "No industrial fluid or extra machine family in M6.",
+    "Manual mechanical parts recipe avoids initial conveyor bootstrap cycle; variant needs D-04/economy evidence.",
+    "Units are abstract game units, not physical mass. No salvage/refund loop tested.",
+    "Build costs and recipes are planning fixtures, not measured or approved."
+  ]
+}

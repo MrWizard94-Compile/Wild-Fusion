@@ -1,0 +1,27 @@
+# Wild Fusion — Candidate content inventory and world identity
+**Status:** Proposed content families, not asset counts or approved launch scope. Source: 08, 09, 14–19, 22, 29.
+
+## Industrial material and machine inventory
+Retain M6 IDs in 30. Candidate M7–M9 additions: resource.water (industrial), silica, limestone, sulfur, crude_oil, biomass, bauxite, rare_earth_ore; material.iron_plate, iron_rod, plank, steel_ingot, glass, concrete, rubber, plastic, aluminum_ingot; component.gear, cable, motor, machine_frame, pipe, advanced_circuit, servo. Uranium/advanced nuclear energy deferred unless separately justified. Midgame recipe dependencies: steel from iron/carbon; glass from silica/heat; concrete from stone/limestone/water; rubber/polymer from refinery feedstock; aluminum from bauxite; motor from wire/steel/parts; advanced circuit from basic circuit/glass/refined materials; servo from motor/precision parts. Quantities, station costs and exact IDs for all new families require ledger and validation.
+
+Machine families: quarry/deep drill/pumpjack; sawmill/press/lathe; alloy furnace/electric furnace/kiln; refinery/chemical plant; battery/substation; pump/tank/valve; precision assembler; research lab/survey station; filter/split/merge/lift/loaders; freight depot and rail loading station; bounded sensor/control block. Each must have a unique capability, not a cosmetic stat-tier duplicate. Scope and recipe proof required before asset production.
+
+## World: five candidate launch biomes
+| Biome | Landmark language | Industry benefit | Hazard and mitigation | Alternate access |
+|---|---|---|---|---|
+| Temperate forest | Tall conifers, river terraces, old pump towers | Timber, water, biomass, starter deposits | Wet ground, poor visibility; elevated foundations, survey markers | Timber via salvage; starter ore seams in uplands/coal basin |
+| Rocky uplands | Broken ridges, exposed seams, abandoned hoist frames | Iron, copper, stone | Grade, exposure; ramps, marked routes, shelter | Distributed surface deposits in starter region |
+| Coal basin | Layered escarpments, broad flats, rusted loading structures | Coal, flat factory sites | Dust, unstable marked pockets; masks, route survey | Coal seams outside basin; alternate fuel only after D-07 |
+| Wetlands | Reed channels, silt banks, old waterworks | Water, biomass, route choices | Flooding/soft soil; elevated supports and protected routes | Lakes/rivers in forest and uplands |
+| Geothermal basin | Mineral terraces, steam vents, abandoned process plant | Sulfur, specialized heat opportunities | Heat and toxic pockets; alarms/protective equipment/bypass | Specialized mineral via distributed deposits/salvage, not core gate |
+
+Coastal shelf deferred with maritime systems. Every seed must support reachable starter resources, alternate critical paths, buildable locations and route recovery. POI templates: salvage wreck, abandoned mine, power substation, relay, research lab, survey landmark, marked hazard site. Each defines functional reward, encounter and environmental story; no required rare loot. Candidate fauna: small passive grazer, scavenger drawn to waste, territorial burrower, cautious predator. These are role briefs not final species names; bounded habitat and perception models, cues, disengagement and nonmandatory rewards. No complex factions or persistent global pollution.
+
+## Player-facing catalog families
+Starter tools: gathering implement, repair tool, survey tool; protection: work clothing, weather/heat protection, light armor; combat: emergency melee, short-range defense, precision tool, structure contest equipment (abstract game definitions only); medical: simple recovery and injury treatment; construction: timber/stone/metal foundations, walls, floor, doors, gates, stairs, ramps, roofs, supports, catwalks, windows; utility: lights, alarms, sockets, switches; logistics: crates, bulk storage, belt supports, loaders, road surfaces, depot, truck, utility cart, rail and freight wagon. Each requires recipes, effects, models/materials/rigs as applicable, icon, localization, audio/animation/VFX hooks, accessibility states, tests and provenance. Do not equate a family with a count of accepted assets.
+
+## Candidate UI catalog
+Launch flows: title/server browser, local server setup, join/reconnect, character/spawn, pause/settings/accessibility/keybinds, HUD, interaction prompt, inventory/crafting, construction preview/blueprints, machine inspector, power and logistics overlays, map/survey, research, group/claims/permissions, trade/contracts, vehicle/cargo/route editor, rail schedule, conflict warnings and recovery, moderation/report, re-entry summary, help/credits. Each screen must define navigation, empty/loading/error/permission/pending/confirmed states, keyboard/controller support only where declared, scaling/localization, authoritative rejection, accessibility and actual runtime captures.
+
+## Required next deliverables
+Convert these candidate families into exact individual definitions and asset manifests (including mesh variants, LODs, collision, textures, animation clips, UI/icon families, audio loops/transients, music, VFX, localization and source files). Produce numerical progression budgets, POI spawn tables, environment palettes, biome generation constraints, actor state machines and full UX interaction specifications. D-35 visual samples and D-36 cost/capability evidence are still needed. This document advances scope planning, not final content freeze.

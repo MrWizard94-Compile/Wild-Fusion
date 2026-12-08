@@ -1,0 +1,630 @@
+{
+  "baseline": "edb8dbfddb5008350d772189453fec7c761d4f95",
+  "status": "draft_D-36_input",
+  "features": [
+    {
+      "id": "F-001",
+      "name": "Character movement and interaction",
+      "milestone": "M6",
+      "scope_class": "first_playable_existing_boundary",
+      "source": "02 §5; 04 §5",
+      "dependencies": [],
+      "scope": "Walk/sprint/jump, interact; server range/permission validation; configurable input",
+      "acceptance": "Reach and interact with legal targets; reject distant or unauthorized action",
+      "status": "draft",
+      "decision": "02_FIRST_PLAYABLE_SPEC"
+    },
+    {
+      "id": "F-002",
+      "name": "Health, stamina and recovery",
+      "milestone": "M6",
+      "scope_class": "first_playable_existing_boundary",
+      "source": "02 §5; 15 §7",
+      "dependencies": [
+        "F-001"
+      ],
+      "scope": "Health/stamina, designated spawn and profile-aware recovery; no permanent character wipe",
+      "acceptance": "Death/reconnect yields exactly one recovery outcome",
+      "status": "draft",
+      "decision": "02_FIRST_PLAYABLE_SPEC"
+    },
+    {
+      "id": "F-003",
+      "name": "Gathering and deposits",
+      "milestone": "M6",
+      "scope_class": "first_playable_existing_boundary",
+      "source": "02 §6; 08 §3; 09 §5",
+      "dependencies": [
+        "F-001"
+      ],
+      "scope": "Trees, rock and ore nodes, salvage, persistent source capacity; visible depletion",
+      "acceptance": "Gathering yields valid resources; replay and region reload cannot duplicate",
+      "status": "draft",
+      "decision": "02_FIRST_PLAYABLE_SPEC"
+    },
+    {
+      "id": "F-004",
+      "name": "Inventory, crafting and storage",
+      "milestone": "M6",
+      "scope_class": "first_playable_existing_boundary",
+      "source": "02 §6–8; 05 §5",
+      "dependencies": [
+        "F-003"
+      ],
+      "scope": "Stack, split, transfer, reserve, craft, deposit/withdraw; server authority",
+      "acceptance": "Concurrent transfer/craft preserves inventory invariants",
+      "status": "draft",
+      "decision": "02_FIRST_PLAYABLE_SPEC"
+    },
+    {
+      "id": "F-005",
+      "name": "Starter construction",
+      "milestone": "M6",
+      "scope_class": "first_playable_existing_boundary",
+      "source": "02 §9; 14 §4",
+      "dependencies": [
+        "F-004"
+      ],
+      "scope": "Foundation, wall, opening, workbench, storage, machine anchors",
+      "acceptance": "Place/rotate/reject/repair without double charge or overlapping geometry",
+      "status": "draft",
+      "decision": "02_FIRST_PLAYABLE_SPEC"
+    },
+    {
+      "id": "F-006",
+      "name": "Extraction and thermal processing",
+      "milestone": "M6",
+      "scope_class": "first_playable_existing_boundary",
+      "source": "02 §6–8; 08 §6",
+      "dependencies": [
+        "F-004",
+        "F-005"
+      ],
+      "scope": "Extractor and fuel-fired smelter, buffered input/output, fuel/blocked states",
+      "acceptance": "Produce ingots from ore and fuel; interrupt and restart without loss",
+      "status": "draft",
+      "decision": "02_FIRST_PLAYABLE_SPEC"
+    },
+    {
+      "id": "F-007",
+      "name": "Assembly and starter automation",
+      "milestone": "M6",
+      "scope_class": "first_playable_existing_boundary",
+      "source": "02 §7; 08 §5",
+      "dependencies": [
+        "F-006",
+        "F-008"
+      ],
+      "scope": "Assembler produces parts/circuits; belt moves items to machine/storage",
+      "acceptance": "Automate useful output and use it to expand workshop",
+      "status": "draft",
+      "decision": "02_FIRST_PLAYABLE_SPEC"
+    },
+    {
+      "id": "F-008",
+      "name": "Starter electrical network",
+      "milestone": "M6",
+      "scope_class": "first_playable_existing_boundary",
+      "source": "02 §8; 05 §6",
+      "dependencies": [
+        "F-005"
+      ],
+      "scope": "Fuel generator, cable/node, deterministic supply and consumers",
+      "acceptance": "Power loss suspends work, restoration resumes; no free energy",
+      "status": "draft",
+      "decision": "02_FIRST_PLAYABLE_SPEC"
+    },
+    {
+      "id": "F-009",
+      "name": "Machine and logistics diagnostics",
+      "milestone": "M6",
+      "scope_class": "first_playable_existing_boundary",
+      "source": "11 §7–8; 19 §4–5",
+      "dependencies": [
+        "F-006",
+        "F-008"
+      ],
+      "scope": "Machine status, starvation, blocked output, shortage, actionable explanation",
+      "acceptance": "Find and fix seeded fault without external instructions",
+      "status": "draft",
+      "decision": "02_FIRST_PLAYABLE_SPEC"
+    },
+    {
+      "id": "F-010",
+      "name": "Starter world and exploration",
+      "milestone": "M6",
+      "scope_class": "first_playable_existing_boundary",
+      "source": "02 §4; 09 §3–5",
+      "dependencies": [
+        "F-003"
+      ],
+      "scope": "One compact region and biome with alternate essential sources",
+      "acceptance": "Fresh player reaches all starter inputs and navigates back",
+      "status": "draft",
+      "decision": "02_FIRST_PLAYABLE_SPEC"
+    },
+    {
+      "id": "F-011",
+      "name": "Authoritative multiplayer and persistence",
+      "milestone": "M6",
+      "scope_class": "first_playable_existing_boundary",
+      "source": "02 §10,13; 05 §8–9",
+      "dependencies": [
+        "F-004",
+        "F-005"
+      ],
+      "scope": "Dedicated server; 2–4 real clients; transaction identity; save/restart/rejoin",
+      "acceptance": "Crash/reconnect and concurrent requests preserve committed state",
+      "status": "draft",
+      "decision": "02_FIRST_PLAYABLE_SPEC"
+    },
+    {
+      "id": "F-012",
+      "name": "Starter ownership and controlled conflict",
+      "milestone": "M6",
+      "scope_class": "first_playable_existing_boundary",
+      "source": "02 §9–11; 10 §4",
+      "dependencies": [
+        "F-011"
+      ],
+      "scope": "Basic ownership, shared access, one controlled damage/repair test",
+      "acceptance": "Reject unauthorized access; damage and repair authoritative",
+      "status": "draft",
+      "decision": "02_FIRST_PLAYABLE_SPEC"
+    },
+    {
+      "id": "F-013",
+      "name": "Onboarding and accessibility baseline",
+      "milestone": "M6",
+      "scope_class": "first_playable_existing_boundary",
+      "source": "11 §3,13; 19 §9",
+      "dependencies": [
+        "F-001",
+        "F-009"
+      ],
+      "scope": "Context guidance, remap, scaling, reduced motion, accessible feedback",
+      "acceptance": "Complete new-player loop with baseline settings and no developer instruction",
+      "status": "draft",
+      "decision": "02_FIRST_PLAYABLE_SPEC"
+    },
+    {
+      "id": "F-014",
+      "name": "Advanced construction kit",
+      "milestone": "M7",
+      "scope_class": "proposed_1.0",
+      "source": "14 §3–8",
+      "dependencies": [
+        "F-005",
+        "F-011"
+      ],
+      "scope": "Supports, stairs, ramps, roofs, gates, foundations, repair, blueprint planning",
+      "acceptance": "Build and extend representative factory; deterministic support after save/load",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-015",
+      "name": "Industrial research and specialization",
+      "milestone": "M7",
+      "scope_class": "proposed_1.0",
+      "source": "04 §13; 08 §8",
+      "dependencies": [
+        "F-007",
+        "F-010"
+      ],
+      "scope": "Manufactured samples, survey data, lab unlocks; personal baseline plus shared facilities candidate",
+      "acceptance": "Unlock graph reachable solo and group; member exit preserves essential knowledge",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-016",
+      "name": "Materials and specialized manufacturing",
+      "milestone": "M7",
+      "scope_class": "proposed_1.0",
+      "source": "08 §3,5–6",
+      "dependencies": [
+        "F-007",
+        "F-015"
+      ],
+      "scope": "Steel, glass, concrete, polymers, motors, frames, advanced circuits",
+      "acceptance": "No inaccessible or free-output loops; new recipes solve meaningful problems",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-017",
+      "name": "Advanced item logistics",
+      "milestone": "M7",
+      "scope_class": "proposed_1.0",
+      "source": "04 §10; 16 §9",
+      "dependencies": [
+        "F-007",
+        "F-009"
+      ],
+      "scope": "Splitters, mergers, filters, vertical lifts, loaders, priority and storage",
+      "acceptance": "Reconfigure topology under load; backpressure and removal preserve contents",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-018",
+      "name": "Advanced power",
+      "milestone": "M7",
+      "scope_class": "proposed_1.0",
+      "source": "04 §11; 16 §9",
+      "dependencies": [
+        "F-008",
+        "F-016"
+      ],
+      "scope": "Substations, battery storage, switches, priority, alternative generation",
+      "acceptance": "Isolate fault, recover grid and conserve energy after restart",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-019",
+      "name": "Fluid and chemical processing",
+      "milestone": "M7",
+      "scope_class": "proposed_1.0",
+      "source": "08 §7; 16 §9",
+      "dependencies": [
+        "F-016",
+        "F-018"
+      ],
+      "scope": "Pipes, pumps, tanks, valves, refinery, bounded waste handling",
+      "acceptance": "Flow/transfer conservation; incompatible fluids rejected; waste backpressure visible",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-020",
+      "name": "Multi-biome world",
+      "milestone": "M7",
+      "scope_class": "proposed_1.0",
+      "source": "09 §4–10",
+      "dependencies": [
+        "F-010",
+        "F-011"
+      ],
+      "scope": "Forest, uplands, coal basin, wetlands, geothermal basin; alternate essential paths",
+      "acceptance": "Distinct benefits/constraints; streaming and generation stable",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-021",
+      "name": "Surveying and ruins",
+      "milestone": "M7",
+      "scope_class": "proposed_1.0",
+      "source": "09 §5,8–9; 04 §7",
+      "dependencies": [
+        "F-015",
+        "F-020"
+      ],
+      "scope": "Survey equipment, extraction ruins, relays, salvage, research sites and landmarks",
+      "acceptance": "Discovery provides usable data/route/technology without obligatory rare drop",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-022",
+      "name": "Fauna and local ecology",
+      "milestone": "M7",
+      "scope_class": "proposed_1.0",
+      "source": "17 §3–6",
+      "dependencies": [
+        "F-020",
+        "F-011"
+      ],
+      "scope": "Passive, scavenger, territorial and predator roles; bounded habitat state",
+      "acceptance": "Threat cues, disengagement, capped populations, no reload harvest exploit",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-023",
+      "name": "Weather and industrial hazards",
+      "milestone": "M7",
+      "scope_class": "proposed_1.0",
+      "source": "17 §7–8; 09 §7",
+      "dependencies": [
+        "F-019",
+        "F-020",
+        "F-022"
+      ],
+      "scope": "Weather, exposure, heat, toxic pockets, bounded local incidents",
+      "acceptance": "Warning, mitigation, recovery; no runaway destructive propagation",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-024",
+      "name": "Road freight and cargo",
+      "milestone": "M7",
+      "scope_class": "proposed_1.0",
+      "source": "16 §4–8",
+      "dependencies": [
+        "F-014",
+        "F-016",
+        "F-020"
+      ],
+      "scope": "Utility transport, freight truck, cargo loading, roads and depots",
+      "acceptance": "Cargo ownership remains unique through transfer/restart/boundary",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-025",
+      "name": "Group organization and claims",
+      "milestone": "M8",
+      "scope_class": "proposed_1.0",
+      "source": "10 §2–5; 14 §9",
+      "dependencies": [
+        "F-011",
+        "F-014"
+      ],
+      "scope": "Roles, settlement core, outposts, group exit, claim rules",
+      "acceptance": "Permission matrix rejects privilege escalation and unauthorized mutation",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-026",
+      "name": "Trade and bilateral contracts",
+      "milestone": "M8",
+      "scope_class": "proposed_1.0",
+      "source": "10 §10; 04 §14",
+      "dependencies": [
+        "F-025",
+        "F-024"
+      ],
+      "scope": "Atomic direct trade and simple delivery contracts; no global auction",
+      "acceptance": "Disconnect/concurrent acceptance/retry cannot double-spend",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-027",
+      "name": "Combat and equipment",
+      "milestone": "M8",
+      "scope_class": "proposed_1.0",
+      "source": "15 §3–7",
+      "dependencies": [
+        "F-012",
+        "F-016",
+        "F-022"
+      ],
+      "scope": "Abstract melee, ranged, armor, medical and utility equipment, server damage",
+      "acceptance": "Authoritative validated outcomes, latency fairness, readable injury/counterplay",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-028",
+      "name": "Server profiles and raids",
+      "milestone": "M8",
+      "scope_class": "proposed_1.0",
+      "source": "10 §6–9,12; 15 §8–11",
+      "dependencies": [
+        "F-025",
+        "F-027"
+      ],
+      "scope": "Peaceful and mixed-frontier candidate; protected cores and bounded contest",
+      "acceptance": "Offline, solo and defender recovery; no endless contest or core-protection bypass",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-029",
+      "name": "Social recovery and moderation",
+      "milestone": "M8",
+      "scope_class": "proposed_1.0",
+      "source": "10 §13; 18 §6,10",
+      "dependencies": [
+        "F-025",
+        "F-028"
+      ],
+      "scope": "Reports, evidence review, role-scoped admin, group exit and recovery",
+      "acceptance": "Moderator reconstructs incident; all privileged writes audited",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-030",
+      "name": "Rail freight",
+      "milestone": "M9",
+      "scope_class": "proposed_1.0",
+      "source": "16 §6,9; 20 layer F",
+      "dependencies": [
+        "F-024",
+        "F-017",
+        "F-025"
+      ],
+      "scope": "Locomotive, freight wagon, rail, station, loading, block signals",
+      "acceptance": "No conflicting reservations; safe deadlock resolution; cross-region cargo intact",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-031",
+      "name": "Scheduled transport routes",
+      "milestone": "M9",
+      "scope_class": "proposed_1.0",
+      "source": "16 §10",
+      "dependencies": [
+        "F-024",
+        "F-017"
+      ],
+      "scope": "Saved stops, load policy, schedule, fuel estimate, blocked route recovery",
+      "acceptance": "Unattended delivery completes and resumes safely after restart",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-032",
+      "name": "Advanced industrial controls",
+      "milestone": "M9",
+      "scope_class": "proposed_1.0",
+      "source": "04 §10,13; 08 §8",
+      "dependencies": [
+        "F-017",
+        "F-018",
+        "F-019"
+      ],
+      "scope": "Sensors, filters, bounded declarative logic, precision assembly; no arbitrary scripting",
+      "acceptance": "A conditional production line responds correctly and exposes diagnostics",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-033",
+      "name": "Civilization projects and endgame",
+      "milestone": "M9",
+      "scope_class": "proposed_1.0",
+      "source": "04 §20; 00 §9",
+      "dependencies": [
+        "F-015",
+        "F-018",
+        "F-026",
+        "F-030",
+        "F-032"
+      ],
+      "scope": "Regional grid, logistics hub, research array; scalable solo goals and optional collective projects",
+      "acceptance": "Each project creates distinct coordination/optimization challenge and durable payoff",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-034",
+      "name": "Complete UX and presentation",
+      "milestone": "M9",
+      "scope_class": "proposed_1.0",
+      "source": "11; 19; 23",
+      "dependencies": [
+        "F-013",
+        "F-033"
+      ],
+      "scope": "Settings, map, research, factory overlays, permissions, trade, vehicle and rail UI; final assets/audio",
+      "acceptance": "All mandatory UI states, localization and representative scene quality accepted",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-035",
+      "name": "Server lifecycle and distribution",
+      "milestone": "M10",
+      "scope_class": "proposed_1.0",
+      "source": "18; 06 M10–11",
+      "dependencies": [
+        "F-011",
+        "F-029",
+        "F-034"
+      ],
+      "scope": "Server browser, self-hosted packages, backups, migrations, privacy, support, monitoring",
+      "acceptance": "Clean install/upgrade/restore/rejoin with verified artifact hashes",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-036",
+      "name": "Full 1.0 quality and release readiness",
+      "milestone": "M11/1.0",
+      "scope_class": "proposed_1.0",
+      "source": "24; 06 M9–12",
+      "dependencies": [
+        "F-033",
+        "F-034",
+        "F-035"
+      ],
+      "scope": "Full progression, regression, accessibility, performance, content rights, release package",
+      "acceptance": "All frozen mandatory gates pass; publish only with actual permission",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-101",
+      "name": "Global auction, taxation and complex economy",
+      "milestone": "POST-1.0",
+      "scope_class": "proposed_deferred",
+      "source": "04 §14; 10 §10",
+      "dependencies": [],
+      "scope": "Not necessary to direct trade; requires population/economy evidence",
+      "acceptance": "No advertisement as launch feature",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-102",
+      "name": "Aircraft, drones, maritime freight and specialized cranes",
+      "milestone": "POST-1.0",
+      "scope_class": "proposed_deferred",
+      "source": "16 §6; 09 §4",
+      "dependencies": [],
+      "scope": "Defer advanced vehicle families pending transport proof",
+      "acceptance": "No placeholder launch menus",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-103",
+      "name": "Full voxel world, orbital/planetary megaprojects",
+      "milestone": "POST-1.0",
+      "scope_class": "proposed_deferred",
+      "source": "00 §9; 09 §6",
+      "dependencies": [],
+      "scope": "Outside bounded world baseline",
+      "acceptance": "No implicit launch requirement",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-104",
+      "name": "Executable modding and global cross-server services",
+      "milestone": "POST-1.0",
+      "scope_class": "proposed_deferred",
+      "source": "02 §3; 12 §15; 13 D-16",
+      "dependencies": [],
+      "scope": "Threat model and scale proof required",
+      "acceptance": "No unsupported APIs",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-105",
+      "name": "Complex NPC factions and voiced campaign",
+      "milestone": "POST-1.0",
+      "scope_class": "proposed_deferred",
+      "source": "02 §3; 22",
+      "dependencies": [],
+      "scope": "Environmental storytelling remains in 1.0",
+      "acceptance": "No mandatory narrative lockouts",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-106",
+      "name": "Deep ecological simulation and large-scale collapse",
+      "milestone": "POST-1.0",
+      "scope_class": "proposed_deferred",
+      "source": "14 §5; 17 §5; 20",
+      "dependencies": [],
+      "scope": "Bounded local systems in candidate 1.0; deeper simulation only if proven",
+      "acceptance": "No unbounded physics or population simulation",
+      "status": "draft",
+      "decision": "D-36"
+    },
+    {
+      "id": "F-107",
+      "name": "Coastal biome and marine-specific infrastructure",
+      "milestone": "POST-1.0",
+      "scope_class": "proposed_deferred",
+      "source": "09 §4; 16 §6",
+      "dependencies": [],
+      "scope": "Five candidate biomes in 1.0; coastal shelf paired with later maritime depth",
+      "acceptance": "No claim of coastal content at launch",
+      "status": "draft",
+      "decision": "D-36"
+    }
+  ]
+}

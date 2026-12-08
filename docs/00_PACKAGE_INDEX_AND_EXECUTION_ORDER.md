@@ -151,3 +151,7 @@ Read [the autonomy addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.6.md) and docum
 ## AI-native planning increment v0.7
 
 Read [v0.7 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.7.md), [proposed charter v0.2](01_PROJECT_CHARTER_v0.2.md), [26 governance and conflict ledger](26_GOVERNANCE_RECONCILIATION_AND_CONFLICT_LEDGER_v0.1.md), [27 decision contracts](27_AUTONOMOUS_DECISION_CONTRACTS_v0.1.md) and [machine-readable registry](../planning/decisions.v0.1.json). All remain draft until freeze; no gameplay implementation authorized.
+
+## AI-native planning increment v0.8
+
+Read [v0.8 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.8.md), [28 source inventory](28_SOURCE_INVENTORY_AND_REQUIREMENT_NORMALIZATION_v0.1.md), [29 feature scope](29_FULL_RELEASE_FEATURE_SCOPE_AND_PLAYER_JOURNEY_v0.1.md), [30 balance fixture](30_FIRST_PLAYABLE_BOOTSTRAP_AND_BALANCE_FIXTURE_v0.1.md) and [31 content identity](31_CONTENT_INVENTORY_AND_WORLD_IDENTITY_v0.1.md). The structured source index and candidates in planning/ do not supersede canonical requirements; no freeze or implementation authorization.
