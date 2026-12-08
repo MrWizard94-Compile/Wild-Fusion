@@ -1,6 +1,6 @@
 # Wild Fusion
 
-**Current planning entry point (v0.25):** [Candidate baseline and open gates](docs/87_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.10.md) · [Pinned registry manifest](planning/current-baseline.v0.25.json). Not a production freeze.
+**Current planning entry point (v0.26):** [Candidate baseline and open gates](docs/90_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.11.md) · [Pinned registry manifest](planning/current-baseline.v0.26.json). Not a production freeze.
 
 
 
@@ -244,3 +244,9 @@ Candidate definitions only; no production lock or implementation evidence.
 
 - [86 Regional infrastructure and distributed production](docs/86_REGIONAL_INFRASTRUCTURE_AND_DISTRIBUTED_PRODUCTION_CONTRACT_v0.1.md), [fixture](planning/regional-infrastructure-fixture.v0.1.json), [report and traces](planning/regional-infrastructure-report.v0.1.json), [tool](planning/tools/regional-infrastructure-screen.mjs).
 - [87 Current candidate baseline](docs/87_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.10.md), [v0.25 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.25.md).
+
+## Planning increment v0.26 — Deep production planning
+
+- [88 Deep production planning and contract bindings](docs/88_DEEP_PRODUCTION_PLANNING_AND_CONTRACT_BINDINGS_v0.1.md), [contract overlay](planning/deep-contract-bindings.v0.1.json), [task slices](planning/deep-task-packets.v0.1.json), [package audit](planning/deep-package-audit.v0.1.json).
+- [89 Combined execution graph and fail-closed readiness](docs/89_COMBINED_EXECUTION_GRAPH_AND_FAIL_CLOSED_READINESS_v0.1.md), [graph](planning/deep-execution-graph.v0.1.json), [replay](planning/tools/deep-execution-graph.mjs).
+- [90 Current candidate baseline](docs/90_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.11.md), [v0.26 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.26.md). No production authorization.

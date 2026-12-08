@@ -1,6 +1,6 @@
 # WILD FUSION
 
-**Current candidate registry selection:** [87 baseline](87_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.10.md) and [manifest](../planning/current-baseline.v0.25.json). Prior sections historical; no freeze.
+**Current candidate registry selection:** [90 baseline](90_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.11.md) and [manifest](../planning/current-baseline.v0.26.json). Prior sections historical; no freeze.
 
 
 ## Detailed Systems Design Package — Read Me and Execution Order
@@ -265,3 +265,7 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 ## AI-native planning increment v0.25
 
 [86 Regional infrastructure and distributed production](86_REGIONAL_INFRASTRUCTURE_AND_DISTRIBUTED_PRODUCTION_CONTRACT_v0.1.md), [87 current candidate baseline](87_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.10.md), [v0.25 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.25.md). Synthetic planning only; no accepted regional topology.
+
+## AI-native planning increment v0.26
+
+[88 Deep production planning](88_DEEP_PRODUCTION_PLANNING_AND_CONTRACT_BINDINGS_v0.1.md), [89 combined execution graph](89_COMBINED_EXECUTION_GRAPH_AND_FAIL_CLOSED_READINESS_v0.1.md), [90 current candidate baseline](90_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.11.md), [v0.26 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.26.md). Candidate overlay only, zero ready tasks.
