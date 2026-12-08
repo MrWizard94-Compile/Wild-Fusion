@@ -1,0 +1,4835 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_not_assignable",
+  "input_commit": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+  "inputs": [
+    {
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.12.json",
+      "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e"
+    },
+    {
+      "path": "planning/milestone-acceptance-bindings.v0.4.json",
+      "blob": "0fc67e88661eb87953d855b4e585de73427f7096"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.7.json",
+      "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35"
+    },
+    {
+      "path": "planning/release-scope.v0.2.json",
+      "blob": "87f7f66d3a0e0432a303365601ae4d8992fd580f"
+    },
+    {
+      "path": "planning/catalog-assertions.v0.2.json",
+      "blob": "7ee6b1155ce7232e804aad0d8b6a9013cb14e65d"
+    },
+    {
+      "path": "planning/asset-ownership.v0.1.json",
+      "blob": "c10d399851af23a398e3e05aac79ac0d23d45802"
+    },
+    {
+      "path": "planning/tests.v0.7.json",
+      "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04"
+    },
+    {
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678"
+    },
+    {
+      "path": "docs/49_CREATIVE_TREATMENTS_AND_QUALITY_BENCHMARKS_v0.1.md",
+      "blob": "b47c1212bd7e5ab3e65a05c27b20042f7c39d0f0"
+    },
+    {
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74"
+    },
+    {
+      "path": "docs/92_EVIDENCE_LIFECYCLE_AND_PHASED_DECISION_READINESS_v0.1.md",
+      "blob": "f02e2e64f9aca4655062e544e52ed9d52bd79d66"
+    },
+    {
+      "path": "docs/106_M10_MEASUREMENT_EVIDENCE_AND_ANTI_SHORTCUT_PROTOCOL_v0.1.md",
+      "blob": "65e4576189ef43cefcb6018dee84c5e2436ebdbe"
+    },
+    {
+      "path": "docs/29_FULL_RELEASE_FEATURE_SCOPE_AND_PLAYER_JOURNEY_v0.1.md",
+      "blob": "3bf6077f4066266dcde539d86b86fe20995768f5"
+    }
+  ],
+  "stats": {
+    "parents": 4,
+    "new_pairs": 22,
+    "new_slices": 44,
+    "owned_m11_cases": 1,
+    "linked_case_ids": 14,
+    "linked_families": 11,
+    "new_asset_slots": 0,
+    "release_scope_feature_entries": 43,
+    "release_scope_definition_entries": 292,
+    "release_scope_asset_entries": 241,
+    "release_scope_variant_entries": 14
+  },
+  "packets": [
+    {
+      "parent_wp": "WP-F-036",
+      "milestone": "M11/1.0",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "planning/release-scope.v0.2.json",
+          "blob": "87f7f66d3a0e0432a303365601ae4d8992fd580f",
+          "id": "release scope"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-CONTENT"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-005",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-33",
+        "D-41",
+        "D-15",
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE",
+        "T-CONTENT",
+        "T-EVIDENCE"
+      ],
+      "deliverable": "Frozen release scope and quality authority",
+      "procedure": "Pin accepted feature, definition, asset, variant, requirement and test manifests, conditional dispositions and approved thresholds; verify no hidden reductions, unresolved scope or deferred prerequisite. Never treat candidate inventory as frozen.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-CONTENT: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [
+        "production/features/F-036/"
+      ],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-F-033",
+        "WP-F-034",
+        "WP-F-035"
+      ],
+      "depends_on": [],
+      "id": "M11P-F-036-001-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-F-036",
+      "milestone": "M11/1.0",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "planning/release-scope.v0.2.json",
+          "blob": "87f7f66d3a0e0432a303365601ae4d8992fd580f",
+          "id": "release scope"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-CONTENT"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-005",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-33",
+        "D-41",
+        "D-15",
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE",
+        "T-CONTENT",
+        "T-EVIDENCE"
+      ],
+      "deliverable": "Frozen release scope and quality authority",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-CONTENT: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-F-033",
+        "WP-F-034",
+        "WP-F-035"
+      ],
+      "depends_on": [
+        "M11P-F-036-001-A"
+      ],
+      "id": "M11P-F-036-001-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-F-036",
+      "milestone": "M11/1.0",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "docs/29_FULL_RELEASE_FEATURE_SCOPE_AND_PLAYER_JOURNEY_v0.1.md",
+          "blob": "3bf6077f4066266dcde539d86b86fe20995768f5",
+          "id": "Seven-stage player journey"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-PLAY-JOURNEY"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-009"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-013"
+        }
+      ],
+      "requirement_ids": [
+        "R-005",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-33",
+        "D-41",
+        "D-15",
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M9-009",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M9-013",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-PLAY-JOURNEY"
+      ],
+      "deliverable": "Player experience and progression quality",
+      "procedure": "Define end-to-end player value for all seven stages, solo and group, alternate progression, diagnostics and recovery; require actual capable evaluator, no claimed human enjoyment without human data.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-PLAY-JOURNEY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M9-009: journey trace, timings and reviewer evidence",
+        "M9-013: project receipts, time trace, re-entry capture and review"
+      ],
+      "logical_write_set": [
+        "production/features/F-036/"
+      ],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-F-033",
+        "WP-F-034",
+        "WP-F-035"
+      ],
+      "depends_on": [],
+      "id": "M11P-F-036-002-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-F-036",
+      "milestone": "M11/1.0",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "docs/29_FULL_RELEASE_FEATURE_SCOPE_AND_PLAYER_JOURNEY_v0.1.md",
+          "blob": "3bf6077f4066266dcde539d86b86fe20995768f5",
+          "id": "Seven-stage player journey"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-PLAY-JOURNEY"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-009"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-013"
+        }
+      ],
+      "requirement_ids": [
+        "R-005",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-33",
+        "D-41",
+        "D-15",
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M9-009",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M9-013",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-PLAY-JOURNEY"
+      ],
+      "deliverable": "Player experience and progression quality",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-PLAY-JOURNEY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M9-009: journey trace, timings and reviewer evidence",
+        "M9-013: project receipts, time trace, re-entry capture and review"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-F-033",
+        "WP-F-034",
+        "WP-F-035"
+      ],
+      "depends_on": [
+        "M11P-F-036-002-A"
+      ],
+      "id": "M11P-F-036-002-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-F-036",
+      "milestone": "M11/1.0",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "docs/49_CREATIVE_TREATMENTS_AND_QUALITY_BENCHMARKS_v0.1.md",
+          "blob": "b47c1212bd7e5ab3e65a05c27b20042f7c39d0f0",
+          "id": "Runtime comparator scenes"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-ASSET-QUALITY"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-UX-ACCESS"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-007"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-008"
+        }
+      ],
+      "requirement_ids": [
+        "R-005",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-33",
+        "D-41",
+        "D-15",
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M9-007",
+          "registered_owner": "WP-F-034",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M9-008",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-ASSET-QUALITY",
+        "T-UX-ACCESS"
+      ],
+      "deliverable": "Cross-discipline quality contract",
+      "procedure": "Maintain visual coherence, responsive interaction, audio mix, animation, accessibility and readable simulation across QSC-01–07; compare actual runtime, no averaging away hard failures; preserve accepted creative direction.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-ASSET-QUALITY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-UX-ACCESS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M9-007: screen-state matrix, input traces, captures",
+        "M9-008: file manifest, hashes, scene captures, review"
+      ],
+      "logical_write_set": [
+        "production/features/F-036/"
+      ],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-F-033",
+        "WP-F-034",
+        "WP-F-035"
+      ],
+      "depends_on": [],
+      "id": "M11P-F-036-003-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-F-036",
+      "milestone": "M11/1.0",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "docs/49_CREATIVE_TREATMENTS_AND_QUALITY_BENCHMARKS_v0.1.md",
+          "blob": "b47c1212bd7e5ab3e65a05c27b20042f7c39d0f0",
+          "id": "Runtime comparator scenes"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-ASSET-QUALITY"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-UX-ACCESS"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-007"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-008"
+        }
+      ],
+      "requirement_ids": [
+        "R-005",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-33",
+        "D-41",
+        "D-15",
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M9-007",
+          "registered_owner": "WP-F-034",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M9-008",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-ASSET-QUALITY",
+        "T-UX-ACCESS"
+      ],
+      "deliverable": "Cross-discipline quality contract",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-ASSET-QUALITY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-UX-ACCESS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M9-007: screen-state matrix, input traces, captures",
+        "M9-008: file manifest, hashes, scene captures, review"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-F-033",
+        "WP-F-034",
+        "WP-F-035"
+      ],
+      "depends_on": [
+        "M11P-F-036-003-A"
+      ],
+      "id": "M11P-F-036-003-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-F-036",
+      "milestone": "M11/1.0",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "docs/106_M10_MEASUREMENT_EVIDENCE_AND_ANTI_SHORTCUT_PROTOCOL_v0.1.md",
+          "blob": "65e4576189ef43cefcb6018dee84c5e2436ebdbe",
+          "id": "Evidence contract"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-CLIENT-PERF"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-SERVER-PERF"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-SOAK"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-003"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-002"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-004"
+        }
+      ],
+      "requirement_ids": [
+        "R-005",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-33",
+        "D-41",
+        "D-15",
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-003",
+          "registered_owner": "WP-1101",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M10-002",
+          "registered_owner": "WP-1003",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M10-004",
+          "registered_owner": "G-M10",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-CLIENT-PERF",
+        "T-SERVER-PERF",
+        "T-SOAK"
+      ],
+      "deliverable": "Performance and stability envelope",
+      "procedure": "Require current client/server workload, actual device, worst-run distributions and soak proof; no synthetic substitution or extrapolation, no silent optimization trade-off.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-CLIENT-PERF: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-SERVER-PERF: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-SOAK: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-003: raw frame/memory data and captures",
+        "M10-002: raw telemetry, crash and restart records",
+        "M10-004: profiling and resource/load envelope"
+      ],
+      "logical_write_set": [
+        "production/features/F-036/"
+      ],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-F-033",
+        "WP-F-034",
+        "WP-F-035"
+      ],
+      "depends_on": [],
+      "id": "M11P-F-036-004-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-F-036",
+      "milestone": "M11/1.0",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "docs/106_M10_MEASUREMENT_EVIDENCE_AND_ANTI_SHORTCUT_PROTOCOL_v0.1.md",
+          "blob": "65e4576189ef43cefcb6018dee84c5e2436ebdbe",
+          "id": "Evidence contract"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-CLIENT-PERF"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-SERVER-PERF"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-SOAK"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-003"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-002"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-004"
+        }
+      ],
+      "requirement_ids": [
+        "R-005",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-33",
+        "D-41",
+        "D-15",
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-003",
+          "registered_owner": "WP-1101",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M10-002",
+          "registered_owner": "WP-1003",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M10-004",
+          "registered_owner": "G-M10",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-CLIENT-PERF",
+        "T-SERVER-PERF",
+        "T-SOAK"
+      ],
+      "deliverable": "Performance and stability envelope",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-CLIENT-PERF: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-SERVER-PERF: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-SOAK: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-003: raw frame/memory data and captures",
+        "M10-002: raw telemetry, crash and restart records",
+        "M10-004: profiling and resource/load envelope"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-F-033",
+        "WP-F-034",
+        "WP-F-035"
+      ],
+      "depends_on": [
+        "M11P-F-036-004-A"
+      ],
+      "id": "M11P-F-036-004-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-F-036",
+      "milestone": "M11/1.0",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "Release gates"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-ADMIN"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-005",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-33",
+        "D-41",
+        "D-15",
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        },
+        {
+          "id": "M10-001",
+          "registered_owner": "WP-1002",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE",
+        "T-OPERATIONS",
+        "T-ADMIN"
+      ],
+      "deliverable": "Release integrity and dependency audit",
+      "procedure": "Reconcile rights, support, compatibility, security and package candidate requirements; classify private readiness separately from 1.0 and public distribution; retain G-1.0 ownership of REL-001.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-ADMIN: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit",
+        "M10-001: audit chain, authorization results, privacy trace",
+        "M10-003: install logs, hashes, restore/rollback evidence"
+      ],
+      "logical_write_set": [
+        "production/features/F-036/"
+      ],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-F-033",
+        "WP-F-034",
+        "WP-F-035"
+      ],
+      "depends_on": [],
+      "id": "M11P-F-036-005-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-F-036",
+      "milestone": "M11/1.0",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "Release gates"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-ADMIN"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-005",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-33",
+        "D-41",
+        "D-15",
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        },
+        {
+          "id": "M10-001",
+          "registered_owner": "WP-1002",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE",
+        "T-OPERATIONS",
+        "T-ADMIN"
+      ],
+      "deliverable": "Release integrity and dependency audit",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-ADMIN: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit",
+        "M10-001: audit chain, authorization results, privacy trace",
+        "M10-003: install logs, hashes, restore/rollback evidence"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-F-033",
+        "WP-F-034",
+        "WP-F-035"
+      ],
+      "depends_on": [
+        "M11P-F-036-005-A"
+      ],
+      "id": "M11P-F-036-005-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-F-036",
+      "milestone": "M11/1.0",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "Regression and recovery"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-005",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-33",
+        "D-41",
+        "D-15",
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        }
+      ],
+      "test_family_refs": [
+        "T-EVIDENCE",
+        "T-RELEASE"
+      ],
+      "deliverable": "Defect disposition and bounded correction",
+      "procedure": "Classify player impact, data risk, security and reproducibility; known critical/severe defects block final 1.0; isolate fixes, rerun affected dependencies, preserve failure and review. Do not allow QA leases to mutate unrelated production.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [
+        "production/features/F-036/"
+      ],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-F-033",
+        "WP-F-034",
+        "WP-F-035"
+      ],
+      "depends_on": [],
+      "id": "M11P-F-036-006-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-F-036",
+      "milestone": "M11/1.0",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-F-036"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "Regression and recovery"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-005",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-33",
+        "D-41",
+        "D-15",
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        }
+      ],
+      "test_family_refs": [
+        "T-EVIDENCE",
+        "T-RELEASE"
+      ],
+      "deliverable": "Defect disposition and bounded correction",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-F-033",
+        "WP-F-034",
+        "WP-F-035"
+      ],
+      "depends_on": [
+        "M11P-F-036-006-A"
+      ],
+      "id": "M11P-F-036-006-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-1101",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1101"
+        },
+        {
+          "path": "docs/29_FULL_RELEASE_FEATURE_SCOPE_AND_PLAYER_JOURNEY_v0.1.md",
+          "blob": "3bf6077f4066266dcde539d86b86fe20995768f5",
+          "id": "Seven-stage player journey"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-PLAY-JOURNEY"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-009"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-013"
+        }
+      ],
+      "requirement_ids": [
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-015",
+        "R-016",
+        "R-019",
+        "R-026",
+        "R-114"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-43"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04",
+        "CAP-08",
+        "CAP-09",
+        "CAP-10",
+        "CAP-12"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M9-009",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M9-013",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-PLAY-JOURNEY"
+      ],
+      "deliverable": "Fresh solo and group journey rehearsal",
+      "procedure": "Actual fresh worlds, all seven stages, complete core capabilities and three project payoffs; record seed, player/person-minutes, assistance, interruptions and alternate route. Never substitute prepared session for fresh journey.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-PLAY-JOURNEY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M9-009: journey trace, timings and reviewer evidence",
+        "M9-013: project receipts, time trace, re-entry capture and review"
+      ],
+      "logical_write_set": [
+        "evidence/release-qa/"
+      ],
+      "parent_dependencies": [
+        "G-M10"
+      ],
+      "depends_on": [],
+      "id": "M11P-1101-007-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-1101",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1101"
+        },
+        {
+          "path": "docs/29_FULL_RELEASE_FEATURE_SCOPE_AND_PLAYER_JOURNEY_v0.1.md",
+          "blob": "3bf6077f4066266dcde539d86b86fe20995768f5",
+          "id": "Seven-stage player journey"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-PLAY-JOURNEY"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-009"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-013"
+        }
+      ],
+      "requirement_ids": [
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-015",
+        "R-016",
+        "R-019",
+        "R-026",
+        "R-114"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-43"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04",
+        "CAP-08",
+        "CAP-09",
+        "CAP-10",
+        "CAP-12"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M9-009",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M9-013",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-PLAY-JOURNEY"
+      ],
+      "deliverable": "Fresh solo and group journey rehearsal",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-PLAY-JOURNEY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M9-009: journey trace, timings and reviewer evidence",
+        "M9-013: project receipts, time trace, re-entry capture and review"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10"
+      ],
+      "depends_on": [
+        "M11P-1101-007-A"
+      ],
+      "id": "M11P-1101-007-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-1101",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1101"
+        },
+        {
+          "path": "docs/29_FULL_RELEASE_FEATURE_SCOPE_AND_PLAYER_JOURNEY_v0.1.md",
+          "blob": "3bf6077f4066266dcde539d86b86fe20995768f5",
+          "id": "Seven-stage player journey"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-PLAY-JOURNEY"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-013"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M8-009"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-005"
+        }
+      ],
+      "requirement_ids": [
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-015",
+        "R-016",
+        "R-019",
+        "R-026",
+        "R-114"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-43"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04",
+        "CAP-08",
+        "CAP-09",
+        "CAP-10",
+        "CAP-12"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M9-013",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M8-009",
+          "registered_owner": "WP-F-002",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M9-005",
+          "registered_owner": "WP-F-033",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-PLAY-JOURNEY"
+      ],
+      "deliverable": "Recovery and progression stress",
+      "procedure": "Interrupt power, logistics, ownership, trade, research, transport and recovery using approved fixtures; no forced PvP, irreversible lockout or duplicate stock; check return J-05 and actual offline behavior.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-PLAY-JOURNEY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M9-013: project receipts, time trace, re-entry capture and review",
+        "M8-009: inventory and life epoch journal, spawn trace",
+        "M9-005: manifest, track reservations, project receipt"
+      ],
+      "logical_write_set": [
+        "evidence/release-qa/"
+      ],
+      "parent_dependencies": [
+        "G-M10"
+      ],
+      "depends_on": [],
+      "id": "M11P-1101-008-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-1101",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1101"
+        },
+        {
+          "path": "docs/29_FULL_RELEASE_FEATURE_SCOPE_AND_PLAYER_JOURNEY_v0.1.md",
+          "blob": "3bf6077f4066266dcde539d86b86fe20995768f5",
+          "id": "Seven-stage player journey"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-PLAY-JOURNEY"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-013"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M8-009"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-005"
+        }
+      ],
+      "requirement_ids": [
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-015",
+        "R-016",
+        "R-019",
+        "R-026",
+        "R-114"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-43"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04",
+        "CAP-08",
+        "CAP-09",
+        "CAP-10",
+        "CAP-12"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M9-013",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M8-009",
+          "registered_owner": "WP-F-002",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M9-005",
+          "registered_owner": "WP-F-033",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-PLAY-JOURNEY"
+      ],
+      "deliverable": "Recovery and progression stress",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-PLAY-JOURNEY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M9-013: project receipts, time trace, re-entry capture and review",
+        "M8-009: inventory and life epoch journal, spawn trace",
+        "M9-005: manifest, track reservations, project receipt"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10"
+      ],
+      "depends_on": [
+        "M11P-1101-008-A"
+      ],
+      "id": "M11P-1101-008-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-1101",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1101"
+        },
+        {
+          "path": "docs/49_CREATIVE_TREATMENTS_AND_QUALITY_BENCHMARKS_v0.1.md",
+          "blob": "b47c1212bd7e5ab3e65a05c27b20042f7c39d0f0",
+          "id": "Runtime comparator scenes"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-ASSET-QUALITY"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-008"
+        }
+      ],
+      "requirement_ids": [
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-015",
+        "R-016",
+        "R-019",
+        "R-026",
+        "R-114"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-43"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04",
+        "CAP-08",
+        "CAP-09",
+        "CAP-10",
+        "CAP-12"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M9-008",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-ASSET-QUALITY"
+      ],
+      "deliverable": "Comparator scene visual quality",
+      "procedure": "All seven actual QSC scenes with camera, settings, scene/build hash; assess silhouettes, affordances, lighting/material continuity, readable hazard/cargo/conflict state and animation; independent capable visual review.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-ASSET-QUALITY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M9-008: file manifest, hashes, scene captures, review"
+      ],
+      "logical_write_set": [
+        "evidence/release-qa/"
+      ],
+      "parent_dependencies": [
+        "G-M10"
+      ],
+      "depends_on": [],
+      "id": "M11P-1101-009-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-1101",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1101"
+        },
+        {
+          "path": "docs/49_CREATIVE_TREATMENTS_AND_QUALITY_BENCHMARKS_v0.1.md",
+          "blob": "b47c1212bd7e5ab3e65a05c27b20042f7c39d0f0",
+          "id": "Runtime comparator scenes"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-ASSET-QUALITY"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-008"
+        }
+      ],
+      "requirement_ids": [
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-015",
+        "R-016",
+        "R-019",
+        "R-026",
+        "R-114"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-43"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04",
+        "CAP-08",
+        "CAP-09",
+        "CAP-10",
+        "CAP-12"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M9-008",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-ASSET-QUALITY"
+      ],
+      "deliverable": "Comparator scene visual quality",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-ASSET-QUALITY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M9-008: file manifest, hashes, scene captures, review"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10"
+      ],
+      "depends_on": [
+        "M11P-1101-009-A"
+      ],
+      "id": "M11P-1101-009-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-1101",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1101"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "Minimum release evidence"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-ASSET-QUALITY"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-UX-ACCESS"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-007"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-008"
+        }
+      ],
+      "requirement_ids": [
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-015",
+        "R-016",
+        "R-019",
+        "R-026",
+        "R-114"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-43"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04",
+        "CAP-08",
+        "CAP-09",
+        "CAP-10",
+        "CAP-12"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M9-007",
+          "registered_owner": "WP-F-034",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M9-008",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-ASSET-QUALITY",
+        "T-UX-ACCESS"
+      ],
+      "deliverable": "Audio and interaction feel",
+      "procedure": "Actual recorded dense mix, loops, transitions, controls, captions, alert intelligibility, reduced effects and feedback timing; reviewer must actually hear/see output; no AI text-only subjective pass.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-ASSET-QUALITY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-UX-ACCESS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M9-007: screen-state matrix, input traces, captures",
+        "M9-008: file manifest, hashes, scene captures, review"
+      ],
+      "logical_write_set": [
+        "evidence/release-qa/"
+      ],
+      "parent_dependencies": [
+        "G-M10"
+      ],
+      "depends_on": [],
+      "id": "M11P-1101-010-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-1101",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1101"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "Minimum release evidence"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-ASSET-QUALITY"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-UX-ACCESS"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-007"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-008"
+        }
+      ],
+      "requirement_ids": [
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-015",
+        "R-016",
+        "R-019",
+        "R-026",
+        "R-114"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-43"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04",
+        "CAP-08",
+        "CAP-09",
+        "CAP-10",
+        "CAP-12"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M9-007",
+          "registered_owner": "WP-F-034",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M9-008",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-ASSET-QUALITY",
+        "T-UX-ACCESS"
+      ],
+      "deliverable": "Audio and interaction feel",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-ASSET-QUALITY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-UX-ACCESS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M9-007: screen-state matrix, input traces, captures",
+        "M9-008: file manifest, hashes, scene captures, review"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10"
+      ],
+      "depends_on": [
+        "M11P-1101-010-A"
+      ],
+      "id": "M11P-1101-010-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-1101",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-UX-ACCESS"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-UX-ACCESS"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-007"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-005"
+        }
+      ],
+      "requirement_ids": [
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-015",
+        "R-016",
+        "R-019",
+        "R-026",
+        "R-114"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-43"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04",
+        "CAP-08",
+        "CAP-09",
+        "CAP-10",
+        "CAP-12"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M9-007",
+          "registered_owner": "WP-F-034",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M10-005",
+          "registered_owner": "WP-M10-UX",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-UX-ACCESS"
+      ],
+      "deliverable": "Accessibility and localization task rehearsal",
+      "procedure": "All frozen screen states, input paths, resolution/scale, keyboard, remaps, captions, non-color/audio-only cues, pseudo-localization and every declared language; actual completion, not option existence.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-UX-ACCESS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M9-007: screen-state matrix, input traces, captures",
+        "M10-005: runtime state matrix, captures, request receipts and server logs"
+      ],
+      "logical_write_set": [
+        "evidence/release-qa/"
+      ],
+      "parent_dependencies": [
+        "G-M10"
+      ],
+      "depends_on": [],
+      "id": "M11P-1101-011-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-1101",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-UX-ACCESS"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-UX-ACCESS"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-007"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-005"
+        }
+      ],
+      "requirement_ids": [
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-015",
+        "R-016",
+        "R-019",
+        "R-026",
+        "R-114"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-43"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04",
+        "CAP-08",
+        "CAP-09",
+        "CAP-10",
+        "CAP-12"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M9-007",
+          "registered_owner": "WP-F-034",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M10-005",
+          "registered_owner": "WP-M10-UX",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-UX-ACCESS"
+      ],
+      "deliverable": "Accessibility and localization task rehearsal",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-UX-ACCESS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M9-007: screen-state matrix, input traces, captures",
+        "M10-005: runtime state matrix, captures, request receipts and server logs"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10"
+      ],
+      "depends_on": [
+        "M11P-1101-011-A"
+      ],
+      "id": "M11P-1101-011-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-1101",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/release-scope.v0.2.json",
+          "blob": "87f7f66d3a0e0432a303365601ae4d8992fd580f",
+          "id": "release scope"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-CONTENT"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-ASSET-QUALITY"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-010"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-008"
+        }
+      ],
+      "requirement_ids": [
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-015",
+        "R-016",
+        "R-019",
+        "R-026",
+        "R-114"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-43"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04",
+        "CAP-08",
+        "CAP-09",
+        "CAP-10",
+        "CAP-12"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M9-010",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M9-008",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-CONTENT",
+        "T-ASSET-QUALITY"
+      ],
+      "deliverable": "Content and reachability audit",
+      "procedure": "Validate actual frozen IDs, recipe/technology graph, rights references, content hash, version and earlier milestone exclusion; reject missing/deferred dependencies and placeholder or missing mandatory asset.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-CONTENT: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-ASSET-QUALITY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M9-010: manifest by milestone, technology/recipe transaction receipts and journal",
+        "M9-008: file manifest, hashes, scene captures, review"
+      ],
+      "logical_write_set": [
+        "evidence/release-qa/"
+      ],
+      "parent_dependencies": [
+        "G-M10"
+      ],
+      "depends_on": [],
+      "id": "M11P-1101-012-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-1101",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/release-scope.v0.2.json",
+          "blob": "87f7f66d3a0e0432a303365601ae4d8992fd580f",
+          "id": "release scope"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-CONTENT"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-ASSET-QUALITY"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-010"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-008"
+        }
+      ],
+      "requirement_ids": [
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-015",
+        "R-016",
+        "R-019",
+        "R-026",
+        "R-114"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-43"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04",
+        "CAP-08",
+        "CAP-09",
+        "CAP-10",
+        "CAP-12"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M9-010",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M9-008",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-CONTENT",
+        "T-ASSET-QUALITY"
+      ],
+      "deliverable": "Content and reachability audit",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-CONTENT: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-ASSET-QUALITY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M9-010: manifest by milestone, technology/recipe transaction receipts and journal",
+        "M9-008: file manifest, hashes, scene captures, review"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10"
+      ],
+      "depends_on": [
+        "M11P-1101-012-A"
+      ],
+      "id": "M11P-1101-012-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-1101",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-003"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-CLIENT-PERF"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-015",
+        "R-016",
+        "R-019",
+        "R-026",
+        "R-114",
+        "R-018",
+        "R-040",
+        "R-044",
+        "R-070"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-43"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04",
+        "CAP-08",
+        "CAP-09",
+        "CAP-10",
+        "CAP-12"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-003",
+          "registered_owner": "WP-1101",
+          "role": "owned_case"
+        }
+      ],
+      "test_family_refs": [
+        "T-CLIENT-PERF"
+      ],
+      "deliverable": "Seven-scene measured client performance",
+      "procedure": "Own REL-003; actual all seven comparator scenes, named reference hardware/preset, three 600s runs after warmup, raw frame/memory and captures; worst-run p95/p99 and peak limits candidate; no failed tier advertised.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-CLIENT-PERF: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-003: raw frame/memory data and captures"
+      ],
+      "logical_write_set": [
+        "evidence/release-qa/"
+      ],
+      "parent_dependencies": [
+        "G-M10"
+      ],
+      "depends_on": [],
+      "id": "M11P-1101-013-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-1101",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-003"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-CLIENT-PERF"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-015",
+        "R-016",
+        "R-019",
+        "R-026",
+        "R-114",
+        "R-018",
+        "R-040",
+        "R-044",
+        "R-070"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-43"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04",
+        "CAP-08",
+        "CAP-09",
+        "CAP-10",
+        "CAP-12"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-003",
+          "registered_owner": "WP-1101",
+          "role": "owned_case"
+        }
+      ],
+      "test_family_refs": [
+        "T-CLIENT-PERF"
+      ],
+      "deliverable": "Seven-scene measured client performance",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-CLIENT-PERF: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-003: raw frame/memory data and captures"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10"
+      ],
+      "depends_on": [
+        "M11P-1101-013-A"
+      ],
+      "id": "M11P-1101-013-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-1101",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1101"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "Regression and recovery"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-015",
+        "R-016",
+        "R-019",
+        "R-026",
+        "R-114"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-43"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04",
+        "CAP-08",
+        "CAP-09",
+        "CAP-10",
+        "CAP-12"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        }
+      ],
+      "test_family_refs": [
+        "T-EVIDENCE",
+        "T-RELEASE"
+      ],
+      "deliverable": "Defect triage and regression rehearsal",
+      "procedure": "Record reproducible failing build/seed, actual expected/observed, severity and impact, source owner; request leased fix, invalidate stale dependent evidence, reproduce fix independently and preserve original failure.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [
+        "evidence/release-qa/"
+      ],
+      "parent_dependencies": [
+        "G-M10"
+      ],
+      "depends_on": [],
+      "id": "M11P-1101-014-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-1101",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1101"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1101"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "Regression and recovery"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-008",
+        "R-009",
+        "R-010",
+        "R-015",
+        "R-016",
+        "R-019",
+        "R-026",
+        "R-114"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-43"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04",
+        "CAP-08",
+        "CAP-09",
+        "CAP-10",
+        "CAP-12"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        }
+      ],
+      "test_family_refs": [
+        "T-EVIDENCE",
+        "T-RELEASE"
+      ],
+      "deliverable": "Defect triage and regression rehearsal",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10"
+      ],
+      "depends_on": [
+        "M11P-1101-014-A"
+      ],
+      "id": "M11P-1101-014-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-1102",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1102"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1102"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "Release gates"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-020",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-13"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        },
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE",
+        "T-OPERATIONS"
+      ],
+      "deliverable": "Reproducible private client/server packaging",
+      "procedure": "Pin QA-reviewed source, accepted dependencies, toolchain, build configuration and content; produce installable private artifacts with immutable digests, manifest and build log. No signature claim without actual authorized signing.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit",
+        "M10-003: install logs, hashes, restore/rollback evidence"
+      ],
+      "logical_write_set": [
+        "release/candidate/"
+      ],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-1101"
+      ],
+      "depends_on": [],
+      "id": "M11P-1102-015-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-1102",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1102"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1102"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "Release gates"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-020",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-13",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        },
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE",
+        "T-OPERATIONS"
+      ],
+      "deliverable": "Reproducible private client/server packaging",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit",
+        "M10-003: install logs, hashes, restore/rollback evidence"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-1101"
+      ],
+      "depends_on": [
+        "M11P-1102-015-A"
+      ],
+      "id": "M11P-1102-015-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-1102",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1102"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1102"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "Content"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-ASSET-QUALITY"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-008"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-020",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-13"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        },
+        {
+          "id": "M9-008",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE",
+        "T-ASSET-QUALITY"
+      ],
+      "deliverable": "Rights and dependency inventory",
+      "procedure": "Record every shipped file or reuse origin, asset provenance, dependency version/license and obligations, notices, source/export hashes; reject missing or unknown rights; no legal assent or unsupported rights claim.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-ASSET-QUALITY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit",
+        "M9-008: file manifest, hashes, scene captures, review"
+      ],
+      "logical_write_set": [
+        "release/candidate/"
+      ],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-1101"
+      ],
+      "depends_on": [],
+      "id": "M11P-1102-016-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-1102",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1102"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1102"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "Content"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-ASSET-QUALITY"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-008"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-020",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-13",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        },
+        {
+          "id": "M9-008",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE",
+        "T-ASSET-QUALITY"
+      ],
+      "deliverable": "Rights and dependency inventory",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-ASSET-QUALITY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit",
+        "M9-008: file manifest, hashes, scene captures, review"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-1101"
+      ],
+      "depends_on": [
+        "M11P-1102-016-A"
+      ],
+      "id": "M11P-1102-016-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-1102",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1102"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1102"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-020",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-13"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-OPERATIONS"
+      ],
+      "deliverable": "Clean candidate install and compatibility",
+      "procedure": "Repeat supported OS install/update/join/uninstall and backup/restore/rollback on exact candidate artifacts; compare manifest and world integrity; preserve user data; no unsupported platform claim.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M10-003: install logs, hashes, restore/rollback evidence"
+      ],
+      "logical_write_set": [
+        "release/candidate/"
+      ],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-1101"
+      ],
+      "depends_on": [],
+      "id": "M11P-1102-017-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-1102",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1102"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1102"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-020",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-13",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-OPERATIONS"
+      ],
+      "deliverable": "Clean candidate install and compatibility",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M10-003: install logs, hashes, restore/rollback evidence"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-1101"
+      ],
+      "depends_on": [
+        "M11P-1102-017-A"
+      ],
+      "id": "M11P-1102-017-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-1102",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1102"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1102"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "Release operations"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-020",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-13"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        },
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE",
+        "T-OPERATIONS"
+      ],
+      "deliverable": "Player and operator documentation",
+      "procedure": "Versioned controls, progression, accessibility, hardware tiers, rules, known limitations, troubleshooting, self-hosting, restore and incident support; commands verified on actual candidate; distinguish measured from proposed.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit",
+        "M10-003: install logs, hashes, restore/rollback evidence"
+      ],
+      "logical_write_set": [
+        "release/candidate/"
+      ],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-1101"
+      ],
+      "depends_on": [],
+      "id": "M11P-1102-018-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-1102",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1102"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1102"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "Release operations"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-020",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-13",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        },
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE",
+        "T-OPERATIONS"
+      ],
+      "deliverable": "Player and operator documentation",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit",
+        "M10-003: install logs, hashes, restore/rollback evidence"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-1101"
+      ],
+      "depends_on": [
+        "M11P-1102-018-A"
+      ],
+      "id": "M11P-1102-018-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-1102",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1102"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1102"
+        },
+        {
+          "path": "planning/decisions.v0.1.json",
+          "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74",
+          "id": "D-39"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-ADMIN"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-020",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-13"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        },
+        {
+          "id": "M10-001",
+          "registered_owner": "WP-1002",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE",
+        "T-ADMIN"
+      ],
+      "deliverable": "Private release handoff and secret scan",
+      "procedure": "Produce artifact index, exact hashes, rights/defect/compatibility reports, release notes and rollback pointer; scan for secrets/private logs, no public upload, billing, account creation, or external signing/assent.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-ADMIN: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit",
+        "M10-001: audit chain, authorization results, privacy trace"
+      ],
+      "logical_write_set": [
+        "release/candidate/"
+      ],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-1101"
+      ],
+      "depends_on": [],
+      "id": "M11P-1102-019-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-1102",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-1102"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-1102"
+        },
+        {
+          "path": "planning/decisions.v0.1.json",
+          "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74",
+          "id": "D-39"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-ADMIN"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-020",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-13",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        },
+        {
+          "id": "M10-001",
+          "registered_owner": "WP-1002",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE",
+        "T-ADMIN"
+      ],
+      "deliverable": "Private release handoff and secret scan",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-ADMIN: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit",
+        "M10-001: audit chain, authorization results, privacy trace"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M10",
+        "WP-1101"
+      ],
+      "depends_on": [
+        "M11P-1102-019-A"
+      ],
+      "id": "M11P-1102-019-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "G-M11",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-M11"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-M11"
+        },
+        {
+          "path": "docs/92_EVIDENCE_LIFECYCLE_AND_PHASED_DECISION_READINESS_v0.1.md",
+          "blob": "f02e2e64f9aca4655062e544e52ed9d52bd79d66",
+          "id": "Evidence lifecycle"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-003"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-003",
+          "registered_owner": "WP-1101",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        }
+      ],
+      "test_family_refs": [
+        "T-EVIDENCE",
+        "T-RELEASE"
+      ],
+      "deliverable": "Candidate evidence identity and completeness",
+      "procedure": "Require accepted WP-1102 and WP-F-036, actual current WP-1101 evidence; exact candidate build/content and policy identity; review all applicable prior gate records, re-run stale evidence, no missing or skipped mandatory pass.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-003: raw frame/memory data and captures",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [
+        "evidence/gates/M11/"
+      ],
+      "parent_dependencies": [
+        "WP-1102",
+        "WP-F-036"
+      ],
+      "depends_on": [],
+      "id": "M11P-G-M11-020-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "G-M11",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-M11"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-M11"
+        },
+        {
+          "path": "docs/92_EVIDENCE_LIFECYCLE_AND_PHASED_DECISION_READINESS_v0.1.md",
+          "blob": "f02e2e64f9aca4655062e544e52ed9d52bd79d66",
+          "id": "Evidence lifecycle"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-003"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-003",
+          "registered_owner": "WP-1101",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        }
+      ],
+      "test_family_refs": [
+        "T-EVIDENCE",
+        "T-RELEASE"
+      ],
+      "deliverable": "Candidate evidence identity and completeness",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-003: raw frame/memory data and captures",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "WP-1102",
+        "WP-F-036"
+      ],
+      "depends_on": [
+        "M11P-G-M11-020-A"
+      ],
+      "id": "M11P-G-M11-020-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "G-M11",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-M11"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-M11"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "Minimum release evidence"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-PLAY-JOURNEY"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-UX-ACCESS"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-ASSET-QUALITY"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-CLIENT-PERF"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-SOAK"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-003"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-009"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-013"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-002"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-003",
+          "registered_owner": "WP-1101",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M9-009",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M9-013",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M10-002",
+          "registered_owner": "WP-1003",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-PLAY-JOURNEY",
+        "T-UX-ACCESS",
+        "T-ASSET-QUALITY",
+        "T-CLIENT-PERF",
+        "T-SOAK",
+        "T-OPERATIONS"
+      ],
+      "deliverable": "Final quality and release rehearsal",
+      "procedure": "Integrated current build, all seven scenes, solo/group journey, accessibility and audio/visual review, measured supported envelope, earlier operational/security and regression evidence; retain source ownership.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-PLAY-JOURNEY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-UX-ACCESS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-ASSET-QUALITY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-CLIENT-PERF: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-SOAK: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-003: raw frame/memory data and captures",
+        "M9-009: journey trace, timings and reviewer evidence",
+        "M9-013: project receipts, time trace, re-entry capture and review",
+        "M10-002: raw telemetry, crash and restart records",
+        "M10-003: install logs, hashes, restore/rollback evidence"
+      ],
+      "logical_write_set": [
+        "evidence/gates/M11/"
+      ],
+      "parent_dependencies": [
+        "WP-1102",
+        "WP-F-036"
+      ],
+      "depends_on": [],
+      "id": "M11P-G-M11-021-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "G-M11",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-M11"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-M11"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "Minimum release evidence"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-PLAY-JOURNEY"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-UX-ACCESS"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-ASSET-QUALITY"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-CLIENT-PERF"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-SOAK"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-003"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-009"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-013"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-002"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-003",
+          "registered_owner": "WP-1101",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M9-009",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M9-013",
+          "registered_owner": "G-M9",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M10-002",
+          "registered_owner": "WP-1003",
+          "role": "cross_gate_regression"
+        },
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-PLAY-JOURNEY",
+        "T-UX-ACCESS",
+        "T-ASSET-QUALITY",
+        "T-CLIENT-PERF",
+        "T-SOAK",
+        "T-OPERATIONS"
+      ],
+      "deliverable": "Final quality and release rehearsal",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-PLAY-JOURNEY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-UX-ACCESS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-ASSET-QUALITY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-CLIENT-PERF: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-SOAK: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-003: raw frame/memory data and captures",
+        "M9-009: journey trace, timings and reviewer evidence",
+        "M9-013: project receipts, time trace, re-entry capture and review",
+        "M10-002: raw telemetry, crash and restart records",
+        "M10-003: install logs, hashes, restore/rollback evidence"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "WP-1102",
+        "WP-F-036"
+      ],
+      "depends_on": [
+        "M11P-G-M11-021-A"
+      ],
+      "id": "M11P-G-M11-021-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "G-M11",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-M11"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-M11"
+        },
+        {
+          "path": "planning/decisions.v0.1.json",
+          "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74",
+          "id": "D-39"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        },
+        {
+          "id": "REL-003",
+          "registered_owner": "WP-1101",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE",
+        "T-EVIDENCE"
+      ],
+      "deliverable": "Independent private candidate verdict",
+      "procedure": "Separate implementation/self-test and independent capable review, actual artifacts and clean install; reject open critical/severe per proposed stricter candidate rule until accepted disposition; no EA relabel or final 1.0/published claim.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit",
+        "REL-003: raw frame/memory data and captures"
+      ],
+      "logical_write_set": [
+        "evidence/gates/M11/"
+      ],
+      "parent_dependencies": [
+        "WP-1102",
+        "WP-F-036"
+      ],
+      "depends_on": [],
+      "id": "M11P-G-M11-022-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "G-M11",
+      "milestone": "M11",
+      "source_baseline": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-M11"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-M11"
+        },
+        {
+          "path": "planning/decisions.v0.1.json",
+          "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74",
+          "id": "D-39"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; accepted value or approved comparator only; D-39 external authority never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "final_gate_requirement_preview_not_final_acceptance"
+        },
+        {
+          "id": "REL-003",
+          "registered_owner": "WP-1101",
+          "role": "cross_gate_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE",
+        "T-EVIDENCE"
+      ],
+      "deliverable": "Independent private candidate verdict",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; inspect actual artifacts and logs; reject stale or incomplete receipt; escalate capability gap.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; missing or stale evidence blocks; no final/public claim.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit",
+        "REL-003: raw frame/memory data and captures"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "WP-1102",
+        "WP-F-036"
+      ],
+      "depends_on": [
+        "M11P-G-M11-022-A"
+      ],
+      "id": "M11P-G-M11-022-B",
+      "kind": "independent_verification_slice"
+    }
+  ],
+  "note": "M11 plus shared M11/1.0 F-036. No new milestone acceptance registry entry invented; REL-003 owned WP-1101; REL-001 remains G-1.0-owned. No new asset ownership or release authority."
+}

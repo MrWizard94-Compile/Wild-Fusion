@@ -1,10 +1,10 @@
 # Wild Fusion — Document order
 
-**Start here:** [Current candidate baseline v0.32](107_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.17.md) and [registry manifest](../planning/current-baseline.v0.32.json). No freeze.
+**Start here:** [Current candidate baseline v0.33](110_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.18.md) and [registry manifest](../planning/current-baseline.v0.33.json). No freeze.
 
 
 
-Master Plan v0.5 + draft autonomy addenda v0.6–v0.32. See [package index](00_PACKAGE_INDEX_AND_EXECUTION_ORDER.md) and [root README](../README.md) for full links. Read 00–06 first, 07–20 domain specs, 21–27 autonomy and decisions, 28–31 source/scope, 32–34 industrial, 35–38 world/player/presentation and integration, 39–40 integration resolutions and economy arithmetic. [Latest addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.32.md). Historical versions preserved; proposed charter v0.2 effective only at final freeze. 02 controls M6 scope. No game implementation before PLAN-010.
+Master Plan v0.5 + draft autonomy addenda v0.6–v0.33. See [package index](00_PACKAGE_INDEX_AND_EXECUTION_ORDER.md) and [root README](../README.md) for full links. Read 00–06 first, 07–20 domain specs, 21–27 autonomy and decisions, 28–31 source/scope, 32–34 industrial, 35–38 world/player/presentation and integration, 39–40 integration resolutions and economy arithmetic. [Latest addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.33.md). Historical versions preserved; proposed charter v0.2 effective only at final freeze. 02 controls M6 scope. No game implementation before PLAN-010.
 
 See 42–43 for capability requirements and draft production DAG. No production authorization.
 
@@ -50,4 +50,9 @@ See 42–43 for capability requirements and draft production DAG. No production 
 
 ## v0.32 candidate extension
 
-[Current baseline](107_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.17.md) · [M10 deep planning](105_M10_CLOSED_BETA_OPERATIONS_PERFORMANCE_AND_POLISH_DEEP_PLANNING_v0.1.md) · [Measurement protocol](106_M10_MEASUREMENT_EVIDENCE_AND_ANTI_SHORTCUT_PROTOCOL_v0.1.md). No freeze.
+[v0.32 baseline](107_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.17.md) · [M10 deep planning](105_M10_CLOSED_BETA_OPERATIONS_PERFORMANCE_AND_POLISH_DEEP_PLANNING_v0.1.md) · [Measurement protocol](106_M10_MEASUREMENT_EVIDENCE_AND_ANTI_SHORTCUT_PROTOCOL_v0.1.md). No freeze.
+
+
+## v0.33 candidate extension
+
+[Current baseline](110_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.18.md) · [M11 deep planning](108_M11_PRIVATE_RELEASE_CANDIDATE_AND_QUALITY_REHEARSAL_v0.1.md) · [Release evidence chain](109_M11_RELEASE_EVIDENCE_CHAIN_AND_FALSE_ACCEPTANCE_SCREEN_v0.1.md). No freeze.

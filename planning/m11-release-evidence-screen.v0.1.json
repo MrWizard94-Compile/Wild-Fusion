@@ -1,0 +1,430 @@
+{
+  "schema_version": "0.1",
+  "status": "synthetic_release_evidence_screen_not_release",
+  "input_commit": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+  "case_refs": [
+    "REL-001",
+    "REL-003"
+  ],
+  "family_refs": [
+    "T-EVIDENCE",
+    "T-RELEASE"
+  ],
+  "assumptions": [
+    "Nine abstract evidence categories, one identity tuple and fixture booleans; not actual 43/292/241/14 scope coverage, rights, authorization, independent review or runtime evidence.",
+    "Fixture origin runtime_fixture deliberately labels generated examples, not actual runtime. Final gate flag is mocked accepted receipt, not proof. Publication receipt is a mock digest and verified flag; no external action taken.",
+    "Private package strict no open critical/severe rule is candidate, actual accepted milestone severity policy required. Actual authority, raw artifact verification, scope and evidence invalidation must be bound to trusted data, not self-reported booleans."
+  ],
+  "results": [
+    {
+      "id": "private_only",
+      "expected": [
+        "pass",
+        false,
+        false,
+        false
+      ],
+      "privateVerdict": "pass",
+      "finalReady": false,
+      "publicationReady": false,
+      "published": false,
+      "fail": [],
+      "missing": []
+    },
+    {
+      "id": "final_ready_not_authorized",
+      "expected": [
+        "pass",
+        true,
+        false,
+        false
+      ],
+      "privateVerdict": "pass",
+      "finalReady": true,
+      "publicationReady": false,
+      "published": false,
+      "fail": [],
+      "missing": []
+    },
+    {
+      "id": "authorized_not_published",
+      "expected": [
+        "pass",
+        true,
+        true,
+        false
+      ],
+      "privateVerdict": "pass",
+      "finalReady": true,
+      "publicationReady": true,
+      "published": false,
+      "fail": [],
+      "missing": []
+    },
+    {
+      "id": "verified_publication_fixture",
+      "expected": [
+        "pass",
+        true,
+        true,
+        true
+      ],
+      "privateVerdict": "pass",
+      "finalReady": true,
+      "publicationReady": true,
+      "published": true,
+      "fail": [],
+      "missing": []
+    },
+    {
+      "id": "stale_content",
+      "expected": [
+        "inconclusive",
+        false,
+        false,
+        false
+      ],
+      "privateVerdict": "inconclusive",
+      "finalReady": false,
+      "publicationReady": false,
+      "published": false,
+      "fail": [],
+      "missing": [
+        "journey:stale"
+      ]
+    },
+    {
+      "id": "same_agent_review",
+      "expected": [
+        "inconclusive",
+        false,
+        false,
+        false
+      ],
+      "privateVerdict": "inconclusive",
+      "finalReady": false,
+      "publicationReady": false,
+      "published": false,
+      "fail": [],
+      "missing": [
+        "scene:review"
+      ]
+    },
+    {
+      "id": "missing_raw",
+      "expected": [
+        "inconclusive",
+        false,
+        false,
+        false
+      ],
+      "privateVerdict": "inconclusive",
+      "finalReady": false,
+      "publicationReady": false,
+      "published": false,
+      "fail": [],
+      "missing": [
+        "accessibility:raw_or_origin"
+      ]
+    },
+    {
+      "id": "synthetic_substituted_for_runtime",
+      "expected": [
+        "inconclusive",
+        false,
+        false,
+        false
+      ],
+      "privateVerdict": "inconclusive",
+      "finalReady": false,
+      "publicationReady": false,
+      "published": false,
+      "fail": [],
+      "missing": [
+        "performance:raw_or_origin"
+      ]
+    },
+    {
+      "id": "open_severe",
+      "expected": [
+        "fail",
+        false,
+        false,
+        false
+      ],
+      "privateVerdict": "fail",
+      "finalReady": false,
+      "publicationReady": false,
+      "published": false,
+      "fail": [
+        "open_blocking_defect"
+      ],
+      "missing": []
+    },
+    {
+      "id": "missing_rights",
+      "expected": [
+        "inconclusive",
+        false,
+        false,
+        false
+      ],
+      "privateVerdict": "inconclusive",
+      "finalReady": false,
+      "publicationReady": false,
+      "published": false,
+      "fail": [],
+      "missing": [
+        "rights:missing"
+      ]
+    },
+    {
+      "id": "missing_required_scope",
+      "expected": [
+        "inconclusive",
+        false,
+        false,
+        false
+      ],
+      "privateVerdict": "inconclusive",
+      "finalReady": false,
+      "publicationReady": false,
+      "published": false,
+      "fail": [],
+      "missing": [
+        "required_inventory_changed"
+      ]
+    },
+    {
+      "id": "duplicate_evidence",
+      "expected": [
+        "inconclusive",
+        false,
+        false,
+        false
+      ],
+      "privateVerdict": "inconclusive",
+      "finalReady": false,
+      "publicationReady": false,
+      "published": false,
+      "fail": [],
+      "missing": [
+        "duplicate_evidence_id"
+      ]
+    },
+    {
+      "id": "package_not_equivalent",
+      "expected": [
+        "inconclusive",
+        false,
+        false,
+        false
+      ],
+      "privateVerdict": "inconclusive",
+      "finalReady": false,
+      "publicationReady": false,
+      "published": false,
+      "fail": [],
+      "missing": [
+        "candidate_package_mismatch"
+      ]
+    },
+    {
+      "id": "package_digest_mismatch",
+      "expected": [
+        "inconclusive",
+        false,
+        false,
+        false
+      ],
+      "privateVerdict": "inconclusive",
+      "finalReady": false,
+      "publicationReady": false,
+      "published": false,
+      "fail": [],
+      "missing": [
+        "candidate_package_mismatch"
+      ]
+    },
+    {
+      "id": "failed_case_plus_missing",
+      "expected": [
+        "fail",
+        false,
+        false,
+        false
+      ],
+      "privateVerdict": "fail",
+      "finalReady": false,
+      "publicationReady": false,
+      "published": false,
+      "fail": [
+        "journey:failed"
+      ],
+      "missing": [
+        "package:missing"
+      ]
+    },
+    {
+      "id": "scope_not_frozen",
+      "expected": [
+        "inconclusive",
+        false,
+        false,
+        false
+      ],
+      "privateVerdict": "inconclusive",
+      "finalReady": false,
+      "publicationReady": false,
+      "published": false,
+      "fail": [],
+      "missing": [
+        "scope_not_frozen"
+      ]
+    },
+    {
+      "id": "prior_gate_missing",
+      "expected": [
+        "inconclusive",
+        false,
+        false,
+        false
+      ],
+      "privateVerdict": "inconclusive",
+      "finalReady": false,
+      "publicationReady": false,
+      "published": false,
+      "fail": [],
+      "missing": [
+        "prior_gate_missing"
+      ]
+    },
+    {
+      "id": "wrong_public_receipt",
+      "expected": [
+        "pass",
+        true,
+        true,
+        false
+      ],
+      "privateVerdict": "pass",
+      "finalReady": true,
+      "publicationReady": true,
+      "published": false,
+      "fail": [],
+      "missing": []
+    },
+    {
+      "id": "receipt_without_authority",
+      "expected": [
+        "pass",
+        true,
+        false,
+        false
+      ],
+      "privateVerdict": "pass",
+      "finalReady": true,
+      "publicationReady": false,
+      "published": false,
+      "fail": [],
+      "missing": []
+    },
+    {
+      "id": "external_capability_missing",
+      "expected": [
+        "pass",
+        true,
+        false,
+        false
+      ],
+      "privateVerdict": "pass",
+      "finalReady": true,
+      "publicationReady": false,
+      "published": false,
+      "fail": [],
+      "missing": []
+    },
+    {
+      "id": "private_boundary_breached",
+      "expected": [
+        "fail",
+        false,
+        false,
+        false
+      ],
+      "privateVerdict": "fail",
+      "finalReady": false,
+      "publicationReady": false,
+      "published": false,
+      "fail": [
+        "private_boundary"
+      ],
+      "missing": []
+    }
+  ],
+  "mutants": [
+    {
+      "mode": "ignore_identity",
+      "false_accepts": [
+        "stale_content"
+      ]
+    },
+    {
+      "mode": "self_review",
+      "false_accepts": [
+        "same_agent_review"
+      ]
+    },
+    {
+      "mode": "ignore_raw",
+      "false_accepts": [
+        "missing_raw",
+        "synthetic_substituted_for_runtime"
+      ]
+    },
+    {
+      "mode": "ignore_severe",
+      "false_accepts": [
+        "open_severe"
+      ]
+    },
+    {
+      "mode": "premature_publish",
+      "false_accepts": [
+        "private_only",
+        "final_ready_not_authorized",
+        "authorized_not_published",
+        "wrong_public_receipt",
+        "receipt_without_authority",
+        "external_capability_missing"
+      ]
+    }
+  ],
+  "summary": {
+    "scenarios": 21,
+    "expected_verdicts_matched": 21,
+    "mutants_detected": 5,
+    "false_accepts_by_mutant": [
+      {
+        "mode": "ignore_identity",
+        "count": 1
+      },
+      {
+        "mode": "self_review",
+        "count": 1
+      },
+      {
+        "mode": "ignore_raw",
+        "count": 2
+      },
+      {
+        "mode": "ignore_severe",
+        "count": 1
+      },
+      {
+        "mode": "premature_publish",
+        "count": 6
+      }
+    ]
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_not_executed",
+  "input_commit": "10707a4b9d89b802ebeb43cd7d74f4509442fde9",
+  "inputs": [
+    {
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.12.json",
+      "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e"
+    },
+    {
+      "path": "planning/milestone-acceptance-bindings.v0.4.json",
+      "blob": "0fc67e88661eb87953d855b4e585de73427f7096"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.7.json",
+      "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35"
+    },
+    {
+      "path": "planning/release-scope.v0.2.json",
+      "blob": "87f7f66d3a0e0432a303365601ae4d8992fd580f"
+    },
+    {
+      "path": "planning/catalog-assertions.v0.2.json",
+      "blob": "7ee6b1155ce7232e804aad0d8b6a9013cb14e65d"
+    },
+    {
+      "path": "planning/asset-ownership.v0.1.json",
+      "blob": "c10d399851af23a398e3e05aac79ac0d23d45802"
+    },
+    {
+      "path": "planning/tests.v0.7.json",
+      "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04"
+    },
+    {
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678"
+    },
+    {
+      "path": "docs/49_CREATIVE_TREATMENTS_AND_QUALITY_BENCHMARKS_v0.1.md",
+      "blob": "b47c1212bd7e5ab3e65a05c27b20042f7c39d0f0"
+    },
+    {
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74"
+    },
+    {
+      "path": "docs/92_EVIDENCE_LIFECYCLE_AND_PHASED_DECISION_READINESS_v0.1.md",
+      "blob": "f02e2e64f9aca4655062e544e52ed9d52bd79d66"
+    },
+    {
+      "path": "docs/106_M10_MEASUREMENT_EVIDENCE_AND_ANTI_SHORTCUT_PROTOCOL_v0.1.md",
+      "blob": "65e4576189ef43cefcb6018dee84c5e2436ebdbe"
+    },
+    {
+      "path": "docs/29_FULL_RELEASE_FEATURE_SCOPE_AND_PLAYER_JOURNEY_v0.1.md",
+      "blob": "3bf6077f4066266dcde539d86b86fe20995768f5"
+    }
+  ],
+  "stats": {
+    "parents": 4,
+    "new_pairs": 22,
+    "new_slices": 44,
+    "owned_m11_cases": 1,
+    "linked_case_ids": 14,
+    "linked_families": 11,
+    "new_asset_slots": 0,
+    "release_scope_feature_entries": 43,
+    "release_scope_definition_entries": 292,
+    "release_scope_asset_entries": 241,
+    "release_scope_variant_entries": 14
+  },
+  "case_refs": [
+    {
+      "id": "REL-001",
+      "owner": "G-1.0",
+      "registered_gate": "1.0",
+      "role": "final_gate_preview_only",
+      "review_slices": [
+        "M11P-F-036-001-B",
+        "M11P-F-036-005-B",
+        "M11P-F-036-006-B",
+        "M11P-1101-014-B",
+        "M11P-1102-015-B",
+        "M11P-1102-016-B",
+        "M11P-1102-018-B",
+        "M11P-1102-019-B",
+        "M11P-G-M11-020-B",
+        "M11P-G-M11-022-B"
+      ],
+      "expected": "Every mandatory gate passes; zero unresolved critical/severe defects; EA not 1.0; publication never claimed without verified authorization.",
+      "evidence": "release manifest, gate records and independent audit"
+    },
+    {
+      "id": "M9-009",
+      "owner": "G-M9",
+      "registered_gate": "M9",
+      "role": "prior_regression",
+      "review_slices": [
+        "M11P-F-036-002-B",
+        "M11P-1101-007-B",
+        "M11P-G-M11-021-B"
+      ],
+      "expected": "All mandatory capabilities reachable, no forced PvP/lockout; candidate >=3/5 each rubric dimension, actual friction recorded, no inferred human enjoyment.",
+      "evidence": "journey trace, timings and reviewer evidence"
+    },
+    {
+      "id": "M9-013",
+      "owner": "G-M9",
+      "registered_gate": "M9",
+      "role": "prior_regression",
+      "review_slices": [
+        "M11P-F-036-002-B",
+        "M11P-1101-007-B",
+        "M11P-1101-008-B",
+        "M11P-G-M11-021-B"
+      ],
+      "expected": "Functional project benefit and recovery or explicit failure/checkpoint; no automatic progress from offline clock, no private data leak; distinguish actual play and subjective quality review.",
+      "evidence": "project receipts, time trace, re-entry capture and review"
+    },
+    {
+      "id": "M9-007",
+      "owner": "WP-F-034",
+      "registered_gate": "M9",
+      "role": "prior_regression",
+      "review_slices": [
+        "M11P-F-036-003-B",
+        "M11P-1101-010-B",
+        "M11P-1101-011-B"
+      ],
+      "expected": "No clipped critical controls, unreachable mandatory action or missing strings; redundant critical cues and actual recovery.",
+      "evidence": "screen-state matrix, input traces, captures"
+    },
+    {
+      "id": "M9-008",
+      "owner": "G-M9",
+      "registered_gate": "M9",
+      "role": "prior_regression",
+      "review_slices": [
+        "M11P-F-036-003-B",
+        "M11P-1101-009-B",
+        "M11P-1101-010-B",
+        "M11P-1101-012-B",
+        "M11P-1102-016-B"
+      ],
+      "expected": "Every frozen mandatory asset passes applicable format/rights/runtime criteria, actual independent rubric and performance evidence.",
+      "evidence": "file manifest, hashes, scene captures, review"
+    },
+    {
+      "id": "REL-003",
+      "owner": "WP-1101",
+      "registered_gate": "M11",
+      "role": "M11_owned",
+      "review_slices": [
+        "M11P-F-036-004-B",
+        "M11P-1101-013-B",
+        "M11P-G-M11-020-B",
+        "M11P-G-M11-021-B",
+        "M11P-G-M11-022-B"
+      ],
+      "expected": "Candidate p95 <=16.7ms, p99 <=33.3ms; RAM/VRAM <=80% declared available budget; no crashes; failed tier unadvertised.",
+      "evidence": "raw frame/memory data and captures"
+    },
+    {
+      "id": "M10-002",
+      "owner": "WP-1003",
+      "registered_gate": "M10",
+      "role": "prior_regression",
+      "review_slices": [
+        "M11P-F-036-004-B",
+        "M11P-G-M11-021-B"
+      ],
+      "expected": "Zero crash/data integrity defect; <=10% steady-state memory growth candidate; no unbounded queues; measured supported load.",
+      "evidence": "raw telemetry, crash and restart records"
+    },
+    {
+      "id": "M10-004",
+      "owner": "G-M10",
+      "registered_gate": "M10",
+      "role": "prior_regression",
+      "review_slices": [
+        "M11P-F-036-004-B"
+      ],
+      "expected": "Worst-run candidate p95/p99 bounds; publish maximum passing workload and headroom, no synthetic-only client acceptance.",
+      "evidence": "profiling and resource/load envelope"
+    },
+    {
+      "id": "M10-001",
+      "owner": "WP-1002",
+      "registered_gate": "M10",
+      "role": "prior_regression",
+      "review_slices": [
+        "M11P-F-036-005-B",
+        "M11P-1102-019-B"
+      ],
+      "expected": "No unlogged privileged mutation or private leak; competitive grants denied; explicit incident/recovery evidence.",
+      "evidence": "audit chain, authorization results, privacy trace"
+    },
+    {
+      "id": "M10-003",
+      "owner": "WP-1004",
+      "registered_gate": "M10",
+      "role": "prior_regression",
+      "review_slices": [
+        "M11P-F-036-005-B",
+        "M11P-1102-015-B",
+        "M11P-1102-017-B",
+        "M11P-1102-018-B",
+        "M11P-G-M11-021-B"
+      ],
+      "expected": "All declared OS paths pass, original backup valid, no loss beyond declared envelope; supported installation documented.",
+      "evidence": "install logs, hashes, restore/rollback evidence"
+    },
+    {
+      "id": "M8-009",
+      "owner": "WP-F-002",
+      "registered_gate": "M8",
+      "role": "prior_regression",
+      "review_slices": [
+        "M11P-1101-008-B"
+      ],
+      "expected": "Exact partition, one container or escrow, no duplicated items, safe fallback, no offensive protection, no repeated tradeable recovery grant.",
+      "evidence": "inventory and life epoch journal, spawn trace"
+    },
+    {
+      "id": "M9-005",
+      "owner": "WP-F-033",
+      "registered_gate": "M9",
+      "role": "prior_regression",
+      "review_slices": [
+        "M11P-1101-008-B"
+      ],
+      "expected": "Correct deliveries and recovery; no cargo duplication/refund; persistent reusable schedule and reliability view.",
+      "evidence": "manifest, track reservations, project receipt"
+    },
+    {
+      "id": "M10-005",
+      "owner": "WP-M10-UX",
+      "registered_gate": "M10",
+      "role": "prior_regression",
+      "review_slices": [
+        "M11P-1101-011-B"
+      ],
+      "expected": "Each declared action and state is reachable, truthful and readable; no privileged setup control for unauthorized user; no stale server list treated as confirmed; all failures actionable.",
+      "evidence": "runtime state matrix, captures, request receipts and server logs"
+    },
+    {
+      "id": "M9-010",
+      "owner": "G-M9",
+      "registered_gate": "M9",
+      "role": "prior_regression",
+      "review_slices": [
+        "M11P-1101-012-B"
+      ],
+      "expected": "Earlier requests rejected even when earlier station is present; all frozen M9 nodes and recipe use exact registered cost, time and prerequisites, unlock once, preserve owner/revision; deferred nodes unavailable.",
+      "evidence": "manifest by milestone, technology/recipe transaction receipts and journal"
+    }
+  ],
+  "families": [
+    {
+      "id": "T-RELEASE",
+      "registered_gate": "1.0",
+      "review_slices": [
+        "M11P-F-036-001-B",
+        "M11P-F-036-005-B",
+        "M11P-F-036-006-B",
+        "M11P-1101-014-B",
+        "M11P-1102-015-B",
+        "M11P-1102-016-B",
+        "M11P-1102-018-B",
+        "M11P-1102-019-B",
+        "M11P-G-M11-020-B",
+        "M11P-G-M11-022-B"
+      ],
+      "threshold": "100% mandatory gates pass and current; 0 critical/severe unresolved defects; no public release without actual authorization; EA distinct"
+    },
+    {
+      "id": "T-CONTENT",
+      "registered_gate": "M3/M9",
+      "review_slices": [
+        "M11P-F-036-001-B",
+        "M11P-1101-012-B"
+      ],
+      "threshold": "all invalid fixtures rejected; canonical bundle repeat hash; 0 orphan required refs; old save migrates or safe explicit refusal"
+    },
+    {
+      "id": "T-EVIDENCE",
+      "registered_gate": "ALL",
+      "review_slices": [
+        "M11P-F-036-001-B",
+        "M11P-F-036-006-B",
+        "M11P-1101-014-B",
+        "M11P-G-M11-020-B",
+        "M11P-G-M11-022-B"
+      ],
+      "threshold": "all five rejected; independent review identity and actual tool outputs recorded"
+    },
+    {
+      "id": "T-PLAY-JOURNEY",
+      "registered_gate": "M9/1.0",
+      "review_slices": [
+        "M11P-F-036-002-B",
+        "M11P-1101-007-B",
+        "M11P-1101-008-B",
+        "M11P-G-M11-021-B"
+      ],
+      "threshold": "all mandatory capabilities reached; no forced PvP or irrecoverable lock; reviewer rubric >=3/5 each dimension candidate; no claim human enjoyment without real evidence"
+    },
+    {
+      "id": "T-ASSET-QUALITY",
+      "registered_gate": "M5/M9",
+      "review_slices": [
+        "M11P-F-036-003-B",
+        "M11P-1101-009-B",
+        "M11P-1101-010-B",
+        "M11P-1101-012-B",
+        "M11P-1102-016-B",
+        "M11P-G-M11-021-B"
+      ],
+      "threshold": "100% frozen mandatory asset manifests accepted; 0 placeholders, missing provenance or invisible mandatory assets; per-scene visual rubric pass"
+    },
+    {
+      "id": "T-UX-ACCESS",
+      "registered_gate": "M6+/1.0",
+      "review_slices": [
+        "M11P-F-036-003-B",
+        "M11P-1101-010-B",
+        "M11P-1101-011-B",
+        "M11P-G-M11-021-B"
+      ],
+      "threshold": "0 clipped critical controls, unreachable mandatory action, missing strings or color/audio-only critical signal; all mandatory tasks complete"
+    },
+    {
+      "id": "T-CLIENT-PERF",
+      "registered_gate": "M5/M9",
+      "review_slices": [
+        "M11P-F-036-004-B",
+        "M11P-1101-013-B",
+        "M11P-G-M11-021-B"
+      ],
+      "threshold": "candidate p95 <=16.7ms, p99 <=33.3ms; no crash; peak RAM/VRAM within 80% measured available budget; failed tier not advertised"
+    },
+    {
+      "id": "T-SERVER-PERF",
+      "registered_gate": "M5/M10",
+      "review_slices": [
+        "M11P-F-036-004-B"
+      ],
+      "threshold": "candidate p95 <=16.67ms, p99 <=33.33ms; no dropped authoritative transactions; publish max passing load with headroom"
+    },
+    {
+      "id": "T-SOAK",
+      "registered_gate": "M10/1.0",
+      "review_slices": [
+        "M11P-F-036-004-B",
+        "M11P-G-M11-021-B"
+      ],
+      "threshold": "0 crash/data integrity defect; memory growth <=10% after steady-state warmup, no monotonically unbounded queue; record resource limits"
+    },
+    {
+      "id": "T-OPERATIONS",
+      "registered_gate": "M10",
+      "review_slices": [
+        "M11P-F-036-005-B",
+        "M11P-1102-015-B",
+        "M11P-1102-017-B",
+        "M11P-1102-018-B",
+        "M11P-G-M11-021-B"
+      ],
+      "threshold": "all declared OS paths pass; 0 lost committed data outside published envelope; rollback verified; recovery instructions reproduce"
+    },
+    {
+      "id": "T-ADMIN",
+      "registered_gate": "M10",
+      "review_slices": [
+        "M11P-F-036-005-B",
+        "M11P-1102-019-B"
+      ],
+      "threshold": "0 unlogged privileged mutation, unauthorized grant or private telemetry leak; competitive grants disabled"
+    }
+  ],
+  "scope_inventory": {
+    "features": 43,
+    "definitions": 292,
+    "assets": 241,
+    "variants": 14,
+    "status": "candidate inventory counts only; freeze and actual per-ID current proof required",
+    "scope_source": {
+      "path": "planning/release-scope.v0.2.json",
+      "blob": "87f7f66d3a0e0432a303365601ae4d8992fd580f",
+      "id": "all"
+    },
+    "assertions_source": {
+      "path": "planning/catalog-assertions.v0.2.json",
+      "blob": "7ee6b1155ce7232e804aad0d8b6a9013cb14e65d",
+      "id": "all"
+    },
+    "asset_ownership_source": {
+      "path": "planning/asset-ownership.v0.1.json",
+      "blob": "c10d399851af23a398e3e05aac79ac0d23d45802",
+      "id": "all"
+    }
+  },
+  "final_gate": {
+    "gate": "G-1.0",
+    "case_ids": [
+      "REL-001",
+      "REL-003"
+    ],
+    "rule": "All frozen mandatory prior gates and applicable regression evidence current, all included conditional scope explicitly accepted; no deferred content prerequisite unless separately approved."
+  },
+  "note": "M11 does not have its own milestone entry in v0.4. Registered final-gate REL-001/003 preserved; no new normalized case or scope; prior mandatory gates rerun as applicable. All actual per-ID evidence and full semantic review remain open."
+}
