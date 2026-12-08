@@ -1,6 +1,6 @@
 # Wild Fusion
 
-**Current planning entry point (v0.24):** [Candidate baseline and open gates](docs/85_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.9.md) · [Pinned registry manifest](planning/current-baseline.v0.24.json). Not a production freeze.
+**Current planning entry point (v0.25):** [Candidate baseline and open gates](docs/87_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.10.md) · [Pinned registry manifest](planning/current-baseline.v0.25.json). Not a production freeze.
 
 
 
@@ -239,3 +239,8 @@ Candidate definitions only; no production lock or implementation evidence.
 
 - [84 Freight, storage and fluid capacity](docs/84_FREIGHT_STORAGE_AND_FLUID_CAPACITY_CONTRACT_v0.1.md), [fixture](planning/freight-storage-fixture.v0.1.json), [report and traces](planning/freight-storage-report.v0.1.json), [tool](planning/tools/freight-storage-screen.mjs).
 - [85 Current candidate baseline](docs/85_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.9.md), [v0.24 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.24.md).
+
+## Planning increment v0.25
+
+- [86 Regional infrastructure and distributed production](docs/86_REGIONAL_INFRASTRUCTURE_AND_DISTRIBUTED_PRODUCTION_CONTRACT_v0.1.md), [fixture](planning/regional-infrastructure-fixture.v0.1.json), [report and traces](planning/regional-infrastructure-report.v0.1.json), [tool](planning/tools/regional-infrastructure-screen.mjs).
+- [87 Current candidate baseline](docs/87_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.10.md), [v0.25 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.25.md).
