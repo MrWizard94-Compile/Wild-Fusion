@@ -1,0 +1,1225 @@
+{
+  "schema_version": "0.1",
+  "baseline": "f9a4bec9ae923f1f2acbd8c2199bfd5402317bb7",
+  "status": "draft",
+  "source": "docs/13_DESIGN_DECISIONS_AND_VALIDATION_MATRIX_v0.2.md",
+  "scoring": "docs/27_AUTONOMOUS_DECISION_CONTRACTS_v0.1.md",
+  "decisions": [
+    {
+      "id": "D-01",
+      "question": "Engine",
+      "authority": "A2",
+      "gate": "M5",
+      "options": "Bevy first; Unreal and Godot alternatives",
+      "protocol": "Run POT-00–07 on same scene, content, networking and headless workload; record build iteration and repair throughput.",
+      "hard_gates": "All critical gates in 03 pass; representative game-ready asset import and headless server proven.",
+      "weights": [
+        {
+          "criterion": "Performance headroom",
+          "weight": 30
+        },
+        {
+          "criterion": "tool/asset throughput",
+          "weight": 30
+        },
+        {
+          "criterion": "maintainability",
+          "weight": 25
+        },
+        {
+          "criterion": "operating cost",
+          "weight": 15
+        }
+      ],
+      "default": "Bevy if tied",
+      "fallback": "Test next candidate; if none passes, block architecture lock.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-02",
+      "question": "Networking",
+      "authority": "A2",
+      "gate": "M2",
+      "options": "Lightyear if Bevy; engine-native or independent compatible alternatives",
+      "protocol": "Run actual multi-client movement, inventory, reconnect, duplicate commands and impairment matrix.",
+      "hard_gates": "No unauthorized mutation, duplication, or divergent authoritative state; impairment targets from 03.",
+      "weights": [
+        {
+          "criterion": "Responsiveness",
+          "weight": 35
+        },
+        {
+          "criterion": "server scale",
+          "weight": 30
+        },
+        {
+          "criterion": "integration",
+          "weight": 20
+        },
+        {
+          "criterion": "maintainability",
+          "weight": 15
+        }
+      ],
+      "default": "Simplest passing stack native to selected candidate",
+      "fallback": "Isolate domain/protocol; test alternate transport; block dependent work if none.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-03",
+      "question": "Camera/input",
+      "authority": "A1",
+      "gate": "M6",
+      "options": "First-person vs extra modes",
+      "protocol": "Run gathering, construction, diagnostic and controlled combat tasks, comfort checks, keyboard remap.",
+      "hard_gates": "First-person core tasks usable; no scope increase to M6.",
+      "weights": [
+        {
+          "criterion": "Task success",
+          "weight": 50
+        },
+        {
+          "criterion": "comfort",
+          "weight": 30
+        },
+        {
+          "criterion": "cost",
+          "weight": 20
+        }
+      ],
+      "default": "First-person only",
+      "fallback": "Tune sensitivity/FOV/interaction; defer extra modes.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-04",
+      "question": "Belts",
+      "authority": "A1",
+      "gate": "M3",
+      "options": "Passive vs powered",
+      "protocol": "Run equal factory layouts with blocked output, power loss and topology changes.",
+      "hard_gates": "Conservation; clear shortage/blocked state; three-stage chain completes.",
+      "weights": [
+        {
+          "criterion": "Readability",
+          "weight": 40
+        },
+        {
+          "criterion": "strategic value",
+          "weight": 35
+        },
+        {
+          "criterion": "complexity",
+          "weight": 25
+        }
+      ],
+      "default": "Passive",
+      "fallback": "Use passive for M6 if powered fails; block if both violate invariants.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-05",
+      "question": "Capacity",
+      "authority": "A1",
+      "gate": "M3",
+      "options": "Slots vs volume or mass",
+      "protocol": "Simulate stacking, splits, concurrent transfers, storage expansion, UI tasks.",
+      "hard_gates": "No negative stock or overflow; deterministic transfer; clear capacity.",
+      "weights": [
+        {
+          "criterion": "Clarity",
+          "weight": 45
+        },
+        {
+          "criterion": "logistical depth",
+          "weight": 30
+        },
+        {
+          "criterion": "simplicity",
+          "weight": 25
+        }
+      ],
+      "default": "Slots",
+      "fallback": "Use slots, defer weight/volume.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-06",
+      "question": "Wood identifier",
+      "authority": "A1",
+      "gate": "M3",
+      "options": "resource.wood vs resource.timber",
+      "protocol": "Scan all canonical definitions/references; trace first-playable scope; test alias/import normalization and conflicting definitions.",
+      "hard_gates": "Single canonical ID, no duplicate content, preserve compatibility.",
+      "weights": [
+        {
+          "criterion": "Authority consistency",
+          "weight": 60
+        },
+        {
+          "criterion": "migration cost",
+          "weight": 40
+        }
+      ],
+      "default": "resource.wood, display name Timber",
+      "fallback": "Block schema freeze until all references reconcile; alias old input only if needed.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-07",
+      "question": "Deposits",
+      "authority": "A1",
+      "gate": "M7",
+      "options": "Finite vs regeneration vs mixed",
+      "protocol": "Simulate resource sources/sinks, monopolies, solo paths and long-lived worlds.",
+      "hard_gates": "No permanent essential-resource lockout; no unlimited free output.",
+      "weights": [
+        {
+          "criterion": "Long-term viability",
+          "weight": 45
+        },
+        {
+          "criterion": "exploration",
+          "weight": 35
+        },
+        {
+          "criterion": "balance cost",
+          "weight": 20
+        }
+      ],
+      "default": "Mixed by resource class",
+      "fallback": "Introduce alternate acquisition or bounded renewal; retest.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-08",
+      "question": "World/regions",
+      "authority": "A2",
+      "gate": "M4",
+      "options": "Candidate extent and region sizes",
+      "protocol": "Sweep candidate sizes on same hardware with streaming, cross-boundary operations, save/load and traversal.",
+      "hard_gates": "No ownership gap/duplication; measured memory and cadence budgets.",
+      "weights": [
+        {
+          "criterion": "Scale",
+          "weight": 35
+        },
+        {
+          "criterion": "persistence",
+          "weight": 30
+        },
+        {
+          "criterion": "traversal",
+          "weight": 20
+        },
+        {
+          "criterion": "cost",
+          "weight": 15
+        }
+      ],
+      "default": "Smallest passing region/extent satisfying content",
+      "fallback": "Reduce test extent, preserve architecture scalability; no launch scale promise.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-09",
+      "question": "Terrain",
+      "authority": "A2",
+      "gate": "M4",
+      "options": "Static heightfield, localized edits, voxel",
+      "protocol": "Prototype excavation, placement, terrain save deltas and collision at boundaries.",
+      "hard_gates": "No collision holes, invalid placements or lost edits; budgets pass.",
+      "weights": [
+        {
+          "criterion": "Gameplay value",
+          "weight": 35
+        },
+        {
+          "criterion": "robustness",
+          "weight": 35
+        },
+        {
+          "criterion": "cost",
+          "weight": 30
+        }
+      ],
+      "default": "Heightfield plus localized edits if proven",
+      "fallback": "Static terrain with resource nodes; defer deformation.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-10",
+      "question": "Dormant industry",
+      "authority": "A2",
+      "gate": "M4",
+      "options": "Pause, capped catch-up, reduced simulation, scheduled events",
+      "protocol": "Compare against active simulation on seeded chains; time skip, restart, boundary crossing.",
+      "hard_gates": "No invented inputs, duplicate output, excess catch-up or unauthorized mutation.",
+      "weights": [
+        {
+          "criterion": "Fairness",
+          "weight": 35
+        },
+        {
+          "criterion": "correctness",
+          "weight": 35
+        },
+        {
+          "criterion": "CPU",
+          "weight": 30
+        }
+      ],
+      "default": "Bounded scheduled/catch-up if proven",
+      "fallback": "Pause affected processes with clear UI and resume.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-11",
+      "question": "Power shedding",
+      "authority": "A1",
+      "gate": "M3",
+      "options": "Priority on/off vs proportional",
+      "protocol": "Test brownouts, reconnection, simultaneous loads, deterministic graph changes.",
+      "hard_gates": "Allocation within generation; starvation observable; no lost items.",
+      "weights": [
+        {
+          "criterion": "Clarity",
+          "weight": 45
+        },
+        {
+          "criterion": "useful decisions",
+          "weight": 30
+        },
+        {
+          "criterion": "complexity",
+          "weight": 25
+        }
+      ],
+      "default": "Priority on/off",
+      "fallback": "Use simple stable priority; defer fractional load.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-12",
+      "question": "Conflict policy",
+      "authority": "A2",
+      "gate": "M8",
+      "options": "Protected core/exposed frontier, contested zones, permissive",
+      "protocol": "Simulate offline owners, solo vs groups, repeated contest and recovery.",
+      "hard_gates": "Rules legible; no indefinite lockout; solo core path viable; no routine total wipes on default.",
+      "weights": [
+        {
+          "criterion": "Recoverability",
+          "weight": 40
+        },
+        {
+          "criterion": "stakes",
+          "weight": 35
+        },
+        {
+          "criterion": "abuse resistance",
+          "weight": 25
+        }
+      ],
+      "default": "Protected core/exposed frontier",
+      "fallback": "Use contested-only default if tests fail; preserve distinct explicitly risky profile.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-13",
+      "question": "Research ownership",
+      "authority": "A1",
+      "gate": "M7",
+      "options": "Personal, group, settlement, server",
+      "protocol": "Test join/leave, group deletion, solo unlocks and ownership transfer.",
+      "hard_gates": "Core unlock path viable and not casually erased; no duplicated rewards.",
+      "weights": [
+        {
+          "criterion": "Fairness",
+          "weight": 45
+        },
+        {
+          "criterion": "specialization",
+          "weight": 35
+        },
+        {
+          "criterion": "clarity",
+          "weight": 20
+        }
+      ],
+      "default": "Personal baseline with shared settlement capability",
+      "fallback": "Use personal unlocks and explicit shared facility access.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-14",
+      "question": "Survival",
+      "authority": "A1",
+      "gate": "M6",
+      "options": "Health/stamina plus hydration vs simpler",
+      "protocol": "Compare objective completion, interruption frequency, recovery and settings.",
+      "hard_gates": "Health/stamina; no obligatory grind or unreachable core tasks.",
+      "weights": [
+        {
+          "criterion": "Pacing",
+          "weight": 50
+        },
+        {
+          "criterion": "clarity",
+          "weight": 30
+        },
+        {
+          "criterion": "depth",
+          "weight": 20
+        }
+      ],
+      "default": "Health and stamina; hydration only if useful",
+      "fallback": "Defer additional needs.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-15",
+      "question": "Server population",
+      "authority": "A2",
+      "gate": "M10",
+      "options": "Measured low/medium/high configurations",
+      "protocol": "Load actual and synthetic clients on representative dense factories; record p95/p99 cadence, bandwidth, memory and soak.",
+      "hard_gates": "All accepted budgets; no security/correctness degradation.",
+      "weights": [
+        {
+          "criterion": "Headroom",
+          "weight": 50
+        },
+        {
+          "criterion": "responsiveness",
+          "weight": 30
+        },
+        {
+          "criterion": "cost",
+          "weight": 20
+        }
+      ],
+      "default": "Highest passing capacity with reserved headroom",
+      "fallback": "Publish lower measured limit, never extrapolate.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-16",
+      "question": "Modding",
+      "authority": "A2",
+      "gate": "POST-1.0",
+      "options": "None, data only, sandboxed scripts",
+      "protocol": "Validate threat model, content compatibility, malicious definitions and migrations.",
+      "hard_gates": "No authority/host escape; reproducible safe updates.",
+      "weights": [
+        {
+          "criterion": "Safety",
+          "weight": 45
+        },
+        {
+          "criterion": "usefulness",
+          "weight": 35
+        },
+        {
+          "criterion": "cost",
+          "weight": 20
+        }
+      ],
+      "default": "No public mod API for 1.0",
+      "fallback": "Retain internal data schema; defer external modding.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-17",
+      "question": "Placement",
+      "authority": "A1",
+      "gate": "M5",
+      "options": "Grid/sockets, hybrid, free anchors",
+      "protocol": "Greybox build/rotate/snap/undo and concurrency, alignment, blueprint tests.",
+      "hard_gates": "No overlap or double spend; reproducible valid placement.",
+      "weights": [
+        {
+          "criterion": "Usability",
+          "weight": 45
+        },
+        {
+          "criterion": "alignment",
+          "weight": 35
+        },
+        {
+          "criterion": "cost",
+          "weight": 20
+        }
+      ],
+      "default": "Hybrid grid/socket",
+      "fallback": "Grid/socket only.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-18",
+      "question": "Support",
+      "authority": "A2",
+      "gate": "M7",
+      "options": "Local graph, bounded clusters, heavy-anchor checks",
+      "protocol": "Stress support removal and repeated save/reload; run affected-cluster benchmark.",
+      "hard_gates": "Deterministic supported state; bounded cost and damage radius.",
+      "weights": [
+        {
+          "criterion": "Clarity",
+          "weight": 35
+        },
+        {
+          "criterion": "correctness",
+          "weight": 35
+        },
+        {
+          "criterion": "cost",
+          "weight": 30
+        }
+      ],
+      "default": "Local support graph",
+      "fallback": "Heavy-anchor checks; no broad collapse.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-19",
+      "question": "Collapse",
+      "authority": "A2",
+      "gate": "M8",
+      "options": "Disabled, telegraphed local, profile-specific",
+      "protocol": "Damage supports in occupied factory; test exploit and loss/recovery.",
+      "hard_gates": "No runaway chain or protected-core bypass; cues clear; budgets pass.",
+      "weights": [
+        {
+          "criterion": "Counterplay",
+          "weight": 40
+        },
+        {
+          "criterion": "clarity",
+          "weight": 30
+        },
+        {
+          "criterion": "stability",
+          "weight": 30
+        }
+      ],
+      "default": "Telegraphed bounded failure if proven",
+      "fallback": "Disable collapse, preserve explicit unsupported state.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-20",
+      "question": "Permissions",
+      "authority": "A2",
+      "gate": "M8",
+      "options": "Owner, group/claim, layered access lists",
+      "protocol": "Generate owner/member/visitor/admin and leaving-member permission matrix; fuzz conflicting actions.",
+      "hard_gates": "Deny by default; server enforcement; no confused deputy or unauthorized access.",
+      "weights": [
+        {
+          "criterion": "Safety",
+          "weight": 50
+        },
+        {
+          "criterion": "explainability",
+          "weight": 30
+        },
+        {
+          "criterion": "flexibility",
+          "weight": 20
+        }
+      ],
+      "default": "Server policy > claim restrictions > explicit grant > role grant; deny wins",
+      "fallback": "Simplify roles and deny by default; quarantine affected shared features.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-21",
+      "question": "Damage resolution",
+      "authority": "A2",
+      "gate": "M8",
+      "options": "Server projectile, bounded rewind, hybrid",
+      "protocol": "Repeat hit tests at accepted RTT/loss; replay/duplicate and invalid movement scenarios.",
+      "hard_gates": "Server validates outcomes; no client-awarded damage, bounded rewind.",
+      "weights": [
+        {
+          "criterion": "Fairness",
+          "weight": 40
+        },
+        {
+          "criterion": "responsiveness",
+          "weight": 35
+        },
+        {
+          "criterion": "cost",
+          "weight": 25
+        }
+      ],
+      "default": "Hybrid by equipment only if justified",
+      "fallback": "Server-only damage model for limited equipment.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-22",
+      "question": "Death inventory",
+      "authority": "A1",
+      "gate": "M8",
+      "options": "Full drop, partial, profile-specific",
+      "protocol": "Repeated death, spawn recovery, offline and contested loot tests.",
+      "hard_gates": "One outcome per death; recoverable solo baseline; clear policy.",
+      "weights": [
+        {
+          "criterion": "Recovery",
+          "weight": 45
+        },
+        {
+          "criterion": "stakes",
+          "weight": 35
+        },
+        {
+          "criterion": "clarity",
+          "weight": 20
+        }
+      ],
+      "default": "Profile-specific partial default",
+      "fallback": "Retain essential starter equipment; simplify loot.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-23",
+      "question": "Raid implementation",
+      "authority": "A2",
+      "gate": "M8",
+      "options": "Protected core, declared windows, open profiles",
+      "protocol": "Use D-12 accepted policy; verify warning, eligibility, objective, end, crash and repair.",
+      "hard_gates": "No offline loophole/indefinite contest; authorized damage only.",
+      "weights": [
+        {
+          "criterion": "Counterplay",
+          "weight": 40
+        },
+        {
+          "criterion": "abuse resistance",
+          "weight": 40
+        },
+        {
+          "criterion": "complexity",
+          "weight": 20
+        }
+      ],
+      "default": "Protected core + exposed assets with bounded declared escalation",
+      "fallback": "Restrict to contested sites; no major core siege until proven.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-24",
+      "question": "Vehicle energy",
+      "authority": "A1",
+      "gate": "M7",
+      "options": "Fuel, battery, hybrid/category",
+      "protocol": "Run freight route with refuel, charging, breakdown and restart.",
+      "hard_gates": "Energy conservation; viable route and understandable recovery.",
+      "weights": [
+        {
+          "criterion": "Logistics",
+          "weight": 40
+        },
+        {
+          "criterion": "clarity",
+          "weight": 35
+        },
+        {
+          "criterion": "cost",
+          "weight": 25
+        }
+      ],
+      "default": "Fuel for first freight vehicle",
+      "fallback": "One energy type only.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-25",
+      "question": "Cargo handoff",
+      "authority": "A2",
+      "gate": "M7",
+      "options": "Atomic durable transfer vs central authority",
+      "protocol": "Crash before/after each transfer stage; replay and concurrent boundary crossing.",
+      "hard_gates": "Exactly one authoritative owner; zero silent loss/duplication in declared durability.",
+      "weights": [
+        {
+          "criterion": "Correctness",
+          "weight": 50
+        },
+        {
+          "criterion": "recovery",
+          "weight": 30
+        },
+        {
+          "criterion": "performance",
+          "weight": 20
+        }
+      ],
+      "default": "Single world authority initially; durable handoff if needed",
+      "fallback": "Keep cargo transfer within authority domain until proven.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-26",
+      "question": "Rail control",
+      "authority": "A2",
+      "gate": "M9 conditional",
+      "options": "Block, moving block, hybrid",
+      "protocol": "Run junctions, braking, reservations, route changes and restart; detect deadlocks.",
+      "hard_gates": "No conflicting reservations; safe stop and recovery.",
+      "weights": [
+        {
+          "criterion": "Safety",
+          "weight": 45
+        },
+        {
+          "criterion": "scalability",
+          "weight": 30
+        },
+        {
+          "criterion": "clarity",
+          "weight": 25
+        }
+      ],
+      "default": "Block reservation",
+      "fallback": "Simpler route layouts; defer rail if not frozen 1.0.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-27",
+      "question": "Dormant ecology",
+      "authority": "A2",
+      "gate": "M7",
+      "options": "Population aggregate, scheduled catch-up, reduced fidelity",
+      "protocol": "Load/unload repeatedly, hunt, migrate, skip time and restart.",
+      "hard_gates": "No reset/duplicate harvest; bounded population and costs.",
+      "weights": [
+        {
+          "criterion": "Integrity",
+          "weight": 40
+        },
+        {
+          "criterion": "performance",
+          "weight": 35
+        },
+        {
+          "criterion": "world credibility",
+          "weight": 25
+        }
+      ],
+      "default": "Aggregate habitat populations",
+      "fallback": "Pause detailed behavior; bounded replenishment.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-28",
+      "question": "Industrial signatures",
+      "authority": "A1",
+      "gate": "M7",
+      "options": "Local fields vs event influence",
+      "protocol": "Compare visible warnings and wildlife behavior in dense factory, active/dormant transitions.",
+      "hard_gates": "Detectable cue and mitigation; no unbounded simulation.",
+      "weights": [
+        {
+          "criterion": "Player agency",
+          "weight": 45
+        },
+        {
+          "criterion": "performance",
+          "weight": 30
+        },
+        {
+          "criterion": "clarity",
+          "weight": 25
+        }
+      ],
+      "default": "Bounded local event-driven fields",
+      "fallback": "One local signature or cosmetic-only if not required.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-29",
+      "question": "Hazards",
+      "authority": "A2",
+      "gate": "M7",
+      "options": "Bounded propagation, no persistent spread, profile-controlled",
+      "protocol": "Stress fire/spill at boundaries, save/load, mitigation and warning.",
+      "hard_gates": "Bounded propagation; no unavoidable mass loss; countermeasures usable.",
+      "weights": [
+        {
+          "criterion": "Safety",
+          "weight": 40
+        },
+        {
+          "criterion": "agency",
+          "weight": 35
+        },
+        {
+          "criterion": "cost",
+          "weight": 25
+        }
+      ],
+      "default": "Bounded local incident",
+      "fallback": "Disable spread; preserve local warning and containment.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-30",
+      "question": "Admin roles",
+      "authority": "A2",
+      "gate": "M10",
+      "options": "Scoped owner/admin/moderator/support",
+      "protocol": "Permission and audit tampering tests, moderation reconstruction, restore.",
+      "hard_gates": "Least privilege; every privileged mutation logged; unauthorized access rejected.",
+      "weights": [
+        {
+          "criterion": "Safety",
+          "weight": 50
+        },
+        {
+          "criterion": "auditability",
+          "weight": 35
+        },
+        {
+          "criterion": "usability",
+          "weight": 15
+        }
+      ],
+      "default": "Scoped roles with durable append-only-style audit",
+      "fallback": "Disable mutation privileges not proven.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-31",
+      "question": "Telemetry",
+      "authority": "A2",
+      "gate": "M10",
+      "options": "Minimal pseudonymous metrics, opt-in optional data, configurable retention",
+      "protocol": "Data inventory, access/deletion/export tests, privacy review, operational drill.",
+      "hard_gates": "No secrets/private chat in general analytics; documented purpose/retention/access; external requirements satisfied.",
+      "weights": [
+        {
+          "criterion": "Privacy",
+          "weight": 50
+        },
+        {
+          "criterion": "usefulness",
+          "weight": 30
+        },
+        {
+          "criterion": "overhead",
+          "weight": 20
+        }
+      ],
+      "default": "Minimal operational telemetry, optional gameplay data",
+      "fallback": "Disable nonessential collection; block publication if legal obligations unresolved.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-32",
+      "question": "Accessibility",
+      "authority": "A1",
+      "gate": "M6+",
+      "options": "Baseline in 19 and iterative task testing",
+      "protocol": "Remapping, scale, reduced motion, captions, non-color/audio-only states, supported resolutions.",
+      "hard_gates": "All mandatory baseline tasks usable; settings persist; real accessibility feedback not fabricated.",
+      "weights": [
+        {
+          "criterion": "Task access",
+          "weight": 50
+        },
+        {
+          "criterion": "clarity",
+          "weight": 30
+        },
+        {
+          "criterion": "consistency",
+          "weight": 20
+        }
+      ],
+      "default": "Apply all mandatory baseline, no tradeoff",
+      "fallback": "Repair failed flows; withhold release, not waive accessibility.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-33",
+      "question": "Asset budgets",
+      "authority": "A2",
+      "gate": "M5/M9",
+      "options": "Measured per-class LOD/material/audio/VFX budgets",
+      "protocol": "Profile reference scenes on defined hardware with dense factories, vehicles and multiplayer.",
+      "hard_gates": "All mandatory frame, memory and simulation targets; required visual readability.",
+      "weights": [
+        {
+          "criterion": "Headroom",
+          "weight": 40
+        },
+        {
+          "criterion": "visual quality",
+          "weight": 35
+        },
+        {
+          "criterion": "authoring yield",
+          "weight": 25
+        }
+      ],
+      "default": "Largest quality tier passing all budgets with headroom",
+      "fallback": "Optimize/re-author, add settings tiers; no silent quality downgrade.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-34",
+      "question": "Recovery grants",
+      "authority": "A2",
+      "gate": "M10",
+      "options": "Disabled, audited profile-limited grants",
+      "protocol": "Test abuse, authority, duplication, audit provenance and recovery dispute.",
+      "hard_gates": "No unlogged grants; no competitive economy bypass; traceable origin.",
+      "weights": [
+        {
+          "criterion": "Integrity",
+          "weight": 50
+        },
+        {
+          "criterion": "support usefulness",
+          "weight": 30
+        },
+        {
+          "criterion": "auditability",
+          "weight": 20
+        }
+      ],
+      "default": "Disabled competitive; audited eligible servers",
+      "fallback": "Disable all grants until proven.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-35",
+      "question": "Creative identity",
+      "authority": "A1",
+      "gate": "PLAN-003",
+      "options": "Treatments A/B/C in 22",
+      "protocol": "Generate comparable style samples and assess coherence, originality, gameplay and asset reuse.",
+      "hard_gates": "Original assets; industrial readability; no mandatory narrative/faction gate.",
+      "weights": [
+        {
+          "criterion": "Distinctiveness",
+          "weight": 30
+        },
+        {
+          "criterion": "gameplay fit",
+          "weight": 30
+        },
+        {
+          "criterion": "coherence",
+          "weight": 25
+        },
+        {
+          "criterion": "production feasibility",
+          "weight": 15
+        }
+      ],
+      "default": "A abandoned industrial frontier",
+      "fallback": "Use simplest coherent passing treatment, revise samples.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-36",
+      "question": "Full release scope",
+      "authority": "A2",
+      "gate": "PLAN-004",
+      "options": "Release ledger candidate baseline vs bounded variants",
+      "protocol": "Enumerate every feature, progression dependency, content/asset/test/capability; model costs and critical path.",
+      "hard_gates": "Complete loop to civilization-scale endgame; solo viable; 1.0 complete and no hidden scope exclusions; approved envelope.",
+      "weights": [
+        {
+          "criterion": "Player completeness",
+          "weight": 40
+        },
+        {
+          "criterion": "integration risk",
+          "weight": 30
+        },
+        {
+          "criterion": "feasible quality",
+          "weight": 30
+        }
+      ],
+      "default": "Full coherent base game rather than breadth at expense of polish",
+      "fallback": "Before freeze revise candidate scope transparently; after freeze block incompatible reductions.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-37",
+      "question": "CGP reuse",
+      "authority": "A2",
+      "gate": "M5",
+      "options": "Standalone game, isolated CGP reuse, full integration",
+      "protocol": "Compare actual interface, test, licensing, performance and integration/rework costs.",
+      "hard_gates": "No dependency on unverified future CGP capability; identical mandatory gameplay gates.",
+      "weights": [
+        {
+          "criterion": "Risk",
+          "weight": 35
+        },
+        {
+          "criterion": "maintainability",
+          "weight": 30
+        },
+        {
+          "criterion": "reuse benefit",
+          "weight": 25
+        },
+        {
+          "criterion": "cost",
+          "weight": 10
+        }
+      ],
+      "default": "Standalone unless reuse measurably wins",
+      "fallback": "Isolate adapters; use independent domain architecture.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-38",
+      "question": "Hosting and server OS",
+      "authority": "A2",
+      "gate": "M10",
+      "options": "Local/self-hosted, managed, hybrid; Windows/Linux candidate",
+      "protocol": "Prove clean installation, backup/restore, load and operating-cost model.",
+      "hard_gates": "No unapproved purchase; operator usability; security and recovery targets.",
+      "weights": [
+        {
+          "criterion": "Cost",
+          "weight": 30
+        },
+        {
+          "criterion": "reliability",
+          "weight": 35
+        },
+        {
+          "criterion": "support",
+          "weight": 20
+        },
+        {
+          "criterion": "performance",
+          "weight": 15
+        }
+      ],
+      "default": "Self-hosted dedicated server on proven supported OS",
+      "fallback": "Produce local package; block managed service if authorization absent.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-39",
+      "question": "Distribution and commercialization",
+      "authority": "X",
+      "gate": "M11",
+      "options": "Private artifact, free distribution, paid distribution; EA vs 1.0",
+      "protocol": "Compare distribution terms, rights, packaging, support, cost and permissions.",
+      "hard_gates": "Actual external authorization and rights; no assumed payment or publication.",
+      "weights": [
+        {
+          "criterion": "Player access",
+          "weight": 35
+        },
+        {
+          "criterion": "sustainability",
+          "weight": 30
+        },
+        {
+          "criterion": "support burden",
+          "weight": 20
+        },
+        {
+          "criterion": "cost",
+          "weight": 15
+        }
+      ],
+      "default": "Private release-ready artifacts pending permission",
+      "fallback": "Deliver validated package; no publication/charge/legal assent.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-40",
+      "question": "Content schema and migration",
+      "authority": "A2",
+      "gate": "M3",
+      "options": "Versioned JSON or equivalent typed schema; binary runtime format optional",
+      "protocol": "Validate IDs, refs, required fields, graph, migrations, deterministic bundle hash and incompatibility handling.",
+      "hard_gates": "No orphan refs or silent destructive migration; content scope enforced.",
+      "weights": [
+        {
+          "criterion": "Correctness",
+          "weight": 40
+        },
+        {
+          "criterion": "tooling",
+          "weight": 35
+        },
+        {
+          "criterion": "compatibility",
+          "weight": 25
+        }
+      ],
+      "default": "Human-readable typed definitions, compiled runtime representation if justified",
+      "fallback": "Use simplest validated schema; block content production until pass.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-41",
+      "question": "Hardware and performance tiers",
+      "authority": "A2",
+      "gate": "M5/M10",
+      "options": "Reference machine plus representative available low/mid/high configurations",
+      "protocol": "Measure all approved scenes with exact hardware/settings and workloads; record unavailable coverage.",
+      "hard_gates": "Accepted targets met on each claimed tier; no untested hardware claims.",
+      "weights": [
+        {
+          "criterion": "Coverage",
+          "weight": 40
+        },
+        {
+          "criterion": "quality",
+          "weight": 35
+        },
+        {
+          "criterion": "performance",
+          "weight": 25
+        }
+      ],
+      "default": "Declare only measured configurations",
+      "fallback": "Restrict supported claims; test broader tiers when tools available.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-42",
+      "question": "AI toolchain/resource envelope",
+      "authority": "A2",
+      "gate": "PLAN-006",
+      "options": "Available local and connected tools; approved alternatives",
+      "protocol": "Execute sample output per role; measure yield, quota, cost, access, import, review and rollback.",
+      "hard_gates": "Each mandatory role has verified tools or authorized fallback; no spend without authority.",
+      "weights": [
+        {
+          "criterion": "Capability",
+          "weight": 40
+        },
+        {
+          "criterion": "reliability",
+          "weight": 30
+        },
+        {
+          "criterion": "cost",
+          "weight": 20
+        },
+        {
+          "criterion": "portability",
+          "weight": 10
+        }
+      ],
+      "default": "Available tools with reproducible source and zero unauthorized spend",
+      "fallback": "Block dependent package, continue independent work, consolidate external blocker.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-43",
+      "question": "Languages and localization",
+      "authority": "A1",
+      "gate": "PLAN-004",
+      "options": "English baseline; additional languages if complete validation feasible",
+      "protocol": "Test text keys, pseudolocalization, overflow, glyphs and translation coverage.",
+      "hard_gates": "All declared languages complete; no missing or truncated critical strings.",
+      "weights": [
+        {
+          "criterion": "Quality",
+          "weight": 50
+        },
+        {
+          "criterion": "coverage",
+          "weight": 30
+        },
+        {
+          "criterion": "cost",
+          "weight": 20
+        }
+      ],
+      "default": "English initially, localization-ready architecture",
+      "fallback": "Do not advertise unverified languages.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    },
+    {
+      "id": "D-44",
+      "question": "Plan format and validation",
+      "authority": "A1",
+      "gate": "PLAN-008",
+      "options": "Versioned JSON registry, Markdown authority, alternative portable formats",
+      "protocol": "Validate schema, IDs, references, DAG, evidence status, stale hashes and negative fixtures.",
+      "hard_gates": "Fresh agent can select next ready WP and trace mandatory requirements; no invalid readiness.",
+      "weights": [
+        {
+          "criterion": "Traceability",
+          "weight": 45
+        },
+        {
+          "criterion": "portability",
+          "weight": 30
+        },
+        {
+          "criterion": "simplicity",
+          "weight": 25
+        }
+      ],
+      "default": "Versioned JSON + Markdown, deterministic validator",
+      "fallback": "Simplify schema, retain exact source traces; no freeze if validation fails.",
+      "status": "proposed_unvalidated",
+      "evidence": []
+    }
+  ]
+}

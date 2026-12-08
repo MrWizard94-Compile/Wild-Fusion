@@ -3,7 +3,7 @@
 **Project:** Wild Fusion  
 **Repository:** `MrWizard94-Compile/Wild-Fusion`  
 **Repository purpose:** Canonical product, game-design, technical, and production-planning documentation.  
-**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addendum v0.6 and supporting specifications.  
+**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.7 and supporting specifications.  
 **Status:** Preproduction planning; no engine, networking stack, content scale, or production milestone is approved solely by these documents.
 
 ## Vision
@@ -78,3 +78,13 @@ The director has specified AI-only production labor and autonomous execution aft
 - [23 AI CONTENT FACTORY AND ART PRODUCTION](docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md)
 - [24 FULL RELEASE QUALITY AND AUTONOMOUS VERIFICATION](docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md)
 - [25 PLANNING COMPILER AND WORK PACKAGE REGISTRY](docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md)
+
+## Planning increment v0.7
+
+- [AI autonomy addendum v0.7](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.7.md)
+- [Proposed Charter v0.2](docs/01_PROJECT_CHARTER_v0.2.md)
+- [26 Governance reconciliation and conflict ledger](docs/26_GOVERNANCE_RECONCILIATION_AND_CONFLICT_LEDGER_v0.1.md)
+- [27 Autonomous decision contracts](docs/27_AUTONOMOUS_DECISION_CONTRACTS_v0.1.md)
+- [Machine-readable decision registry](planning/decisions.v0.1.json)
+
+These are proposed successors/extensions, not a planning freeze or proof of execution.

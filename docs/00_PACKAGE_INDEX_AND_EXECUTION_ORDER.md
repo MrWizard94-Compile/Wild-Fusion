@@ -147,3 +147,7 @@ Read [the autonomy addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.6.md) and docum
 - [23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md](23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md)
 - [24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md](24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md)
 - [25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md](25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md)
+
+## AI-native planning increment v0.7
+
+Read [v0.7 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.7.md), [proposed charter v0.2](01_PROJECT_CHARTER_v0.2.md), [26 governance and conflict ledger](26_GOVERNANCE_RECONCILIATION_AND_CONFLICT_LEDGER_v0.1.md), [27 decision contracts](27_AUTONOMOUS_DECISION_CONTRACTS_v0.1.md) and [machine-readable registry](../planning/decisions.v0.1.json). All remain draft until freeze; no gameplay implementation authorized.
