@@ -1,0 +1,893 @@
+{
+  "schema_version": "0.1",
+  "status": "structural_coverage_audit_not_closure",
+  "input_commit": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+  "stats": {
+    "nodes": 1887,
+    "edges": 4247,
+    "parents": 86,
+    "parents_with_slices": 86,
+    "work_slices": 543,
+    "review_slices": 543,
+    "integration_controls": 543,
+    "residual_barriers": 86,
+    "ready": 0
+  },
+  "node_kinds": {
+    "implementation_slice": 520,
+    "independent_verification_slice": 543,
+    "integration_protocol": 23,
+    "parent_acceptance": 86,
+    "parent_entry": 86,
+    "slice_integration_acceptance": 543,
+    "unresolved_decomposition": 86
+  },
+  "parents": [
+    {
+      "id": "WP-000",
+      "milestone": "M0",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-101",
+      "milestone": "M1",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-102",
+      "milestone": "M1",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-103",
+      "milestone": "M1",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-104",
+      "milestone": "M1",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "G-M1",
+      "milestone": "M1",
+      "status": "draft_not_ready",
+      "implementation": 0,
+      "integration_protocol": 2,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-201",
+      "milestone": "M2",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-202",
+      "milestone": "M2",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "G-M2",
+      "milestone": "M2",
+      "status": "draft_not_ready",
+      "implementation": 0,
+      "integration_protocol": 2,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-301",
+      "milestone": "M3",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-302",
+      "milestone": "M3",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-303",
+      "milestone": "M3",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "G-M3",
+      "milestone": "M3",
+      "status": "draft_not_ready",
+      "implementation": 0,
+      "integration_protocol": 2,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-401",
+      "milestone": "M4",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-402",
+      "milestone": "M4",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-403",
+      "milestone": "M4",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "G-M4",
+      "milestone": "M4",
+      "status": "draft_not_ready",
+      "implementation": 0,
+      "integration_protocol": 2,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-501",
+      "milestone": "M5",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-502",
+      "milestone": "M5",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-503",
+      "milestone": "M5",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-504",
+      "milestone": "M5",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "G-M5",
+      "milestone": "M5",
+      "status": "draft_not_ready",
+      "implementation": 0,
+      "integration_protocol": 2,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-001",
+      "milestone": "M6",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-002",
+      "milestone": "M6",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-003",
+      "milestone": "M6",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-004",
+      "milestone": "M6",
+      "status": "draft_not_ready",
+      "implementation": 4,
+      "integration_protocol": 0,
+      "review": 4,
+      "acceptance_controls": 4,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-005",
+      "milestone": "M6",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-006",
+      "milestone": "M6",
+      "status": "draft_not_ready",
+      "implementation": 4,
+      "integration_protocol": 0,
+      "review": 4,
+      "acceptance_controls": 4,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-007",
+      "milestone": "M6",
+      "status": "draft_not_ready",
+      "implementation": 3,
+      "integration_protocol": 0,
+      "review": 3,
+      "acceptance_controls": 3,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-008",
+      "milestone": "M6",
+      "status": "draft_not_ready",
+      "implementation": 4,
+      "integration_protocol": 0,
+      "review": 4,
+      "acceptance_controls": 4,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-009",
+      "milestone": "M6",
+      "status": "draft_not_ready",
+      "implementation": 3,
+      "integration_protocol": 0,
+      "review": 3,
+      "acceptance_controls": 3,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-010",
+      "milestone": "M6",
+      "status": "draft_not_ready",
+      "implementation": 3,
+      "integration_protocol": 0,
+      "review": 3,
+      "acceptance_controls": 3,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-011",
+      "milestone": "M6",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-012",
+      "milestone": "M6",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-013",
+      "milestone": "M6",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-014",
+      "milestone": "M7",
+      "status": "draft_not_ready",
+      "implementation": 3,
+      "integration_protocol": 0,
+      "review": 3,
+      "acceptance_controls": 3,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-015",
+      "milestone": "M7",
+      "status": "draft_not_ready",
+      "implementation": 3,
+      "integration_protocol": 0,
+      "review": 3,
+      "acceptance_controls": 3,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-016",
+      "milestone": "M7",
+      "status": "draft_not_ready",
+      "implementation": 4,
+      "integration_protocol": 0,
+      "review": 4,
+      "acceptance_controls": 4,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-017",
+      "milestone": "M7",
+      "status": "draft_not_ready",
+      "implementation": 5,
+      "integration_protocol": 0,
+      "review": 5,
+      "acceptance_controls": 5,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-018",
+      "milestone": "M7",
+      "status": "draft_not_ready",
+      "implementation": 3,
+      "integration_protocol": 0,
+      "review": 3,
+      "acceptance_controls": 3,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-019",
+      "milestone": "M7",
+      "status": "draft_not_ready",
+      "implementation": 6,
+      "integration_protocol": 0,
+      "review": 6,
+      "acceptance_controls": 6,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-020",
+      "milestone": "M7",
+      "status": "draft_not_ready",
+      "implementation": 10,
+      "integration_protocol": 0,
+      "review": 10,
+      "acceptance_controls": 10,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-021",
+      "milestone": "M7",
+      "status": "draft_not_ready",
+      "implementation": 3,
+      "integration_protocol": 0,
+      "review": 3,
+      "acceptance_controls": 3,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-022",
+      "milestone": "M7",
+      "status": "draft_not_ready",
+      "implementation": 3,
+      "integration_protocol": 0,
+      "review": 3,
+      "acceptance_controls": 3,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-023",
+      "milestone": "M7",
+      "status": "draft_not_ready",
+      "implementation": 3,
+      "integration_protocol": 0,
+      "review": 3,
+      "acceptance_controls": 3,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-024",
+      "milestone": "M7",
+      "status": "draft_not_ready",
+      "implementation": 10,
+      "integration_protocol": 0,
+      "review": 10,
+      "acceptance_controls": 10,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-025",
+      "milestone": "M8",
+      "status": "draft_not_ready",
+      "implementation": 4,
+      "integration_protocol": 0,
+      "review": 4,
+      "acceptance_controls": 4,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-026",
+      "milestone": "M8",
+      "status": "draft_not_ready",
+      "implementation": 3,
+      "integration_protocol": 0,
+      "review": 3,
+      "acceptance_controls": 3,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-027",
+      "milestone": "M8",
+      "status": "draft_not_ready",
+      "implementation": 4,
+      "integration_protocol": 0,
+      "review": 4,
+      "acceptance_controls": 4,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-028",
+      "milestone": "M8",
+      "status": "draft_not_ready",
+      "implementation": 5,
+      "integration_protocol": 0,
+      "review": 5,
+      "acceptance_controls": 5,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-029",
+      "milestone": "M8",
+      "status": "draft_not_ready",
+      "implementation": 3,
+      "integration_protocol": 0,
+      "review": 3,
+      "acceptance_controls": 3,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-030",
+      "milestone": "M9",
+      "status": "draft_not_ready",
+      "implementation": 4,
+      "integration_protocol": 0,
+      "review": 4,
+      "acceptance_controls": 4,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-031",
+      "milestone": "M9",
+      "status": "draft_not_ready",
+      "implementation": 4,
+      "integration_protocol": 0,
+      "review": 4,
+      "acceptance_controls": 4,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-032",
+      "milestone": "M9",
+      "status": "draft_not_ready",
+      "implementation": 4,
+      "integration_protocol": 0,
+      "review": 4,
+      "acceptance_controls": 4,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-033",
+      "milestone": "M9",
+      "status": "draft_not_ready",
+      "implementation": 5,
+      "integration_protocol": 0,
+      "review": 5,
+      "acceptance_controls": 5,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-034",
+      "milestone": "M9",
+      "status": "draft_not_ready",
+      "implementation": 3,
+      "integration_protocol": 0,
+      "review": 3,
+      "acceptance_controls": 3,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-035",
+      "milestone": "M10",
+      "status": "draft_not_ready",
+      "implementation": 7,
+      "integration_protocol": 0,
+      "review": 7,
+      "acceptance_controls": 7,
+      "residual": 1
+    },
+    {
+      "id": "WP-F-036",
+      "milestone": "M11/1.0",
+      "status": "draft_not_ready",
+      "implementation": 6,
+      "integration_protocol": 0,
+      "review": 6,
+      "acceptance_controls": 6,
+      "residual": 1
+    },
+    {
+      "id": "WP-M6-ART",
+      "milestone": "M6",
+      "status": "draft_not_ready",
+      "implementation": 44,
+      "integration_protocol": 0,
+      "review": 44,
+      "acceptance_controls": 44,
+      "residual": 1
+    },
+    {
+      "id": "WP-M6-AUDIO",
+      "milestone": "M6",
+      "status": "draft_not_ready",
+      "implementation": 17,
+      "integration_protocol": 0,
+      "review": 17,
+      "acceptance_controls": 17,
+      "residual": 1
+    },
+    {
+      "id": "WP-M6-UX",
+      "milestone": "M6",
+      "status": "draft_not_ready",
+      "implementation": 12,
+      "integration_protocol": 0,
+      "review": 12,
+      "acceptance_controls": 12,
+      "residual": 1
+    },
+    {
+      "id": "G-M6",
+      "milestone": "M6",
+      "status": "draft_not_ready",
+      "implementation": 0,
+      "integration_protocol": 3,
+      "review": 3,
+      "acceptance_controls": 3,
+      "residual": 1
+    },
+    {
+      "id": "WP-M7-ART",
+      "milestone": "M7",
+      "status": "draft_not_ready",
+      "implementation": 117,
+      "integration_protocol": 0,
+      "review": 117,
+      "acceptance_controls": 117,
+      "residual": 1
+    },
+    {
+      "id": "WP-M7-AUDIO",
+      "milestone": "M7",
+      "status": "draft_not_ready",
+      "implementation": 36,
+      "integration_protocol": 0,
+      "review": 36,
+      "acceptance_controls": 36,
+      "residual": 1
+    },
+    {
+      "id": "WP-M7-UX",
+      "milestone": "M7",
+      "status": "draft_not_ready",
+      "implementation": 6,
+      "integration_protocol": 0,
+      "review": 6,
+      "acceptance_controls": 6,
+      "residual": 1
+    },
+    {
+      "id": "G-M7",
+      "milestone": "M7",
+      "status": "draft_not_ready",
+      "implementation": 3,
+      "integration_protocol": 10,
+      "review": 13,
+      "acceptance_controls": 13,
+      "residual": 1
+    },
+    {
+      "id": "WP-M8-ART",
+      "milestone": "M8",
+      "status": "draft_not_ready",
+      "implementation": 10,
+      "integration_protocol": 0,
+      "review": 10,
+      "acceptance_controls": 10,
+      "residual": 1
+    },
+    {
+      "id": "WP-M8-AUDIO",
+      "milestone": "M8",
+      "status": "draft_not_ready",
+      "implementation": 2,
+      "integration_protocol": 0,
+      "review": 2,
+      "acceptance_controls": 2,
+      "residual": 1
+    },
+    {
+      "id": "WP-M8-UX",
+      "milestone": "M8",
+      "status": "draft_not_ready",
+      "implementation": 6,
+      "integration_protocol": 0,
+      "review": 6,
+      "acceptance_controls": 6,
+      "residual": 1
+    },
+    {
+      "id": "G-M8",
+      "milestone": "M8",
+      "status": "draft_not_ready",
+      "implementation": 3,
+      "integration_protocol": 0,
+      "review": 3,
+      "acceptance_controls": 3,
+      "residual": 1
+    },
+    {
+      "id": "WP-M9-ART",
+      "milestone": "M9",
+      "status": "draft_not_ready",
+      "implementation": 9,
+      "integration_protocol": 0,
+      "review": 9,
+      "acceptance_controls": 9,
+      "residual": 1
+    },
+    {
+      "id": "WP-M9-AUDIO",
+      "milestone": "M9",
+      "status": "draft_not_ready",
+      "implementation": 6,
+      "integration_protocol": 0,
+      "review": 6,
+      "acceptance_controls": 6,
+      "residual": 1
+    },
+    {
+      "id": "WP-M9-UX",
+      "milestone": "M9",
+      "status": "draft_not_ready",
+      "implementation": 7,
+      "integration_protocol": 0,
+      "review": 7,
+      "acceptance_controls": 7,
+      "residual": 1
+    },
+    {
+      "id": "G-M9",
+      "milestone": "M9",
+      "status": "draft_not_ready",
+      "implementation": 4,
+      "integration_protocol": 0,
+      "review": 4,
+      "acceptance_controls": 4,
+      "residual": 1
+    },
+    {
+      "id": "WP-M10-UX",
+      "milestone": "M10",
+      "status": "draft_not_ready",
+      "implementation": 5,
+      "integration_protocol": 0,
+      "review": 5,
+      "acceptance_controls": 5,
+      "residual": 1
+    },
+    {
+      "id": "WP-1002",
+      "milestone": "M10",
+      "status": "draft_not_ready",
+      "implementation": 5,
+      "integration_protocol": 0,
+      "review": 5,
+      "acceptance_controls": 5,
+      "residual": 1
+    },
+    {
+      "id": "WP-1003",
+      "milestone": "M10",
+      "status": "draft_not_ready",
+      "implementation": 6,
+      "integration_protocol": 0,
+      "review": 6,
+      "acceptance_controls": 6,
+      "residual": 1
+    },
+    {
+      "id": "WP-1004",
+      "milestone": "M10",
+      "status": "draft_not_ready",
+      "implementation": 5,
+      "integration_protocol": 0,
+      "review": 5,
+      "acceptance_controls": 5,
+      "residual": 1
+    },
+    {
+      "id": "G-M10",
+      "milestone": "M10",
+      "status": "draft_not_ready",
+      "implementation": 4,
+      "integration_protocol": 0,
+      "review": 4,
+      "acceptance_controls": 4,
+      "residual": 1
+    },
+    {
+      "id": "WP-1101",
+      "milestone": "M11",
+      "status": "draft_not_ready",
+      "implementation": 8,
+      "integration_protocol": 0,
+      "review": 8,
+      "acceptance_controls": 8,
+      "residual": 1
+    },
+    {
+      "id": "WP-1102",
+      "milestone": "M11",
+      "status": "draft_not_ready",
+      "implementation": 5,
+      "integration_protocol": 0,
+      "review": 5,
+      "acceptance_controls": 5,
+      "residual": 1
+    },
+    {
+      "id": "G-M11",
+      "milestone": "M11",
+      "status": "draft_not_ready",
+      "implementation": 3,
+      "integration_protocol": 0,
+      "review": 3,
+      "acceptance_controls": 3,
+      "residual": 1
+    },
+    {
+      "id": "G-1.0",
+      "milestone": "1.0",
+      "status": "draft_not_ready",
+      "implementation": 7,
+      "integration_protocol": 0,
+      "review": 7,
+      "acceptance_controls": 7,
+      "residual": 1
+    },
+    {
+      "id": "WP-PUBLISH",
+      "milestone": "1.0",
+      "status": "draft_external_blocker",
+      "implementation": 5,
+      "integration_protocol": 0,
+      "review": 5,
+      "acceptance_controls": 5,
+      "residual": 1
+    },
+    {
+      "id": "WP-M12",
+      "milestone": "M12",
+      "status": "draft_external_blocker",
+      "implementation": 7,
+      "integration_protocol": 0,
+      "review": 7,
+      "acceptance_controls": 7,
+      "residual": 1
+    },
+    {
+      "id": "WP-POST-MODS",
+      "milestone": "POST-1.0",
+      "status": "deferred_not_ready",
+      "implementation": 4,
+      "integration_protocol": 0,
+      "review": 4,
+      "acceptance_controls": 4,
+      "residual": 1
+    }
+  ],
+  "authority_checks": {
+    "final_has_no_external_or_deferred_ancestor": true,
+    "live_depends_on_publication": true,
+    "post_mods_depends_on_final": true
+  },
+  "interpretation": "Work slice count includes 23 integration_protocol nodes, not all implementation. Six early gate parents have protocol/review pairs rather than implementation. 86/86 targeted, 86/86 unresolved. Counts derived from reconstructed graph, not increment alone."
+}

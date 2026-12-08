@@ -1,6 +1,6 @@
 # WILD FUSION
 
-**Current candidate registry selection:** [110 baseline](110_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.18.md) and [manifest](../planning/current-baseline.v0.33.json). Prior sections historical; no freeze.
+**Current candidate registry selection:** [113 baseline](113_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.19.md) and [manifest](../planning/current-baseline.v0.34.json). Prior sections historical; no freeze.
 
 
 ## Detailed Systems Design Package — Read Me and Execution Order
@@ -301,4 +301,9 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 
 ## v0.33 candidate extension
 
-[Current baseline](110_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.18.md) · [M11 deep planning](108_M11_PRIVATE_RELEASE_CANDIDATE_AND_QUALITY_REHEARSAL_v0.1.md) · [Release evidence chain](109_M11_RELEASE_EVIDENCE_CHAIN_AND_FALSE_ACCEPTANCE_SCREEN_v0.1.md). No freeze.
+[v0.33 baseline](110_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.18.md) · [M11 deep planning](108_M11_PRIVATE_RELEASE_CANDIDATE_AND_QUALITY_REHEARSAL_v0.1.md) · [Release evidence chain](109_M11_RELEASE_EVIDENCE_CHAIN_AND_FALSE_ACCEPTANCE_SCREEN_v0.1.md). No freeze.
+
+
+## v0.34 candidate extension
+
+[Current baseline](113_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.19.md) · [Final acceptance and operations](111_FINAL_ACCEPTANCE_PUBLICATION_LIVE_OPERATIONS_AND_DEFERRED_EXTENSIBILITY_v0.1.md) · [Full graph structural audit](112_FULL_GRAPH_STRUCTURAL_COVERAGE_AND_CLOSURE_BOUNDARY_v0.1.md). No freeze.

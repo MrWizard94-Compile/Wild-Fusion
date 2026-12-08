@@ -1,13 +1,13 @@
 # Wild Fusion
 
-**Current planning entry point (v0.33):** [Candidate baseline and open gates](docs/110_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.18.md) · [Pinned registry manifest](planning/current-baseline.v0.33.json). Not a production freeze.
+**Current planning entry point (v0.34):** [Candidate baseline and open gates](docs/113_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.19.md) · [Pinned registry manifest](planning/current-baseline.v0.34.json). Not a production freeze.
 
 
 
 **Project:** Wild Fusion  
 **Repository:** `MrWizard94-Compile/Wild-Fusion`  
 **Repository purpose:** Canonical product, game-design, technical, and production-planning documentation.  
-**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.33 and supporting specifications.  
+**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.34 and supporting specifications.  
 **Status:** Preproduction planning; no engine, networking stack, content scale, or production milestone is approved solely by these documents.
 
 ## Vision
@@ -289,3 +289,9 @@ Candidate definitions only; no production lock or implementation evidence.
 - [108 M11 deep planning](docs/108_M11_PRIVATE_RELEASE_CANDIDATE_AND_QUALITY_REHEARSAL_v0.1.md), [packets](planning/m11-task-packets.v0.1.json), [coverage](planning/m11-acceptance-coverage.v0.1.json), [graph overlay](planning/m11-graph-overlay.v0.1.json), [graph replay](planning/tools/m11-graph-overlay.mjs).
 - [109 Release evidence chain and false acceptance](docs/109_M11_RELEASE_EVIDENCE_CHAIN_AND_FALSE_ACCEPTANCE_SCREEN_v0.1.md), [synthetic evaluator](planning/m11-release-evidence-screen.v0.1.json), [replay](planning/tools/m11-release-evidence-screen.mjs).
 - [110 candidate baseline](docs/110_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.18.md), [v0.33 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.33.md). No production authorization.
+
+## Planning increment v0.34 — Final acceptance, publication, operations and deferred extensibility
+
+- [111 Final acceptance and operations](docs/111_FINAL_ACCEPTANCE_PUBLICATION_LIVE_OPERATIONS_AND_DEFERRED_EXTENSIBILITY_v0.1.md), [packets](planning/endgame-task-packets.v0.1.json), [coverage](planning/endgame-acceptance-coverage.v0.1.json).
+- [112 Full graph structural coverage](docs/112_FULL_GRAPH_STRUCTURAL_COVERAGE_AND_CLOSURE_BOUNDARY_v0.1.md), [graph overlay](planning/endgame-graph-overlay.v0.1.json), [coverage audit](planning/full-graph-coverage-audit.v0.1.json), [replay](planning/tools/endgame-graph-overlay.mjs).
+- [113 candidate baseline](docs/113_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.19.md), [v0.34 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.34.md). All 86 parents targeted, all residual barriers open. No production authorization.

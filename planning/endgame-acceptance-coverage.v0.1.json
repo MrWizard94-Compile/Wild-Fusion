@@ -1,0 +1,305 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_not_executed",
+  "input_commit": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+  "inputs": [
+    {
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.12.json",
+      "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e"
+    },
+    {
+      "path": "planning/milestone-acceptance-bindings.v0.4.json",
+      "blob": "0fc67e88661eb87953d855b4e585de73427f7096"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.7.json",
+      "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35"
+    },
+    {
+      "path": "planning/tests.v0.7.json",
+      "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04"
+    },
+    {
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74"
+    },
+    {
+      "path": "planning/release-scope.v0.2.json",
+      "blob": "87f7f66d3a0e0432a303365601ae4d8992fd580f"
+    },
+    {
+      "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+      "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a"
+    },
+    {
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678"
+    },
+    {
+      "path": "docs/109_M11_RELEASE_EVIDENCE_CHAIN_AND_FALSE_ACCEPTANCE_SCREEN_v0.1.md",
+      "blob": "18b8563ef5b191078615ff483e1c635260511698"
+    },
+    {
+      "path": "docs/26_GOVERNANCE_RECONCILIATION_AND_CONFLICT_LEDGER_v0.1.md",
+      "blob": "6e516ff903909588da0ea76e2edf19ddd0754bb9"
+    },
+    {
+      "path": "docs/92_EVIDENCE_LIFECYCLE_AND_PHASED_DECISION_READINESS_v0.1.md",
+      "blob": "f02e2e64f9aca4655062e544e52ed9d52bd79d66"
+    }
+  ],
+  "stats": {
+    "parents": 4,
+    "new_pairs": 23,
+    "new_slices": 46,
+    "owned_cases": 2,
+    "linked_case_ids": 11,
+    "linked_families": 7,
+    "new_asset_slots": 0,
+    "external_blocked_parents": 2,
+    "deferred_parents": 1
+  },
+  "case_refs": [
+    {
+      "id": "REL-001",
+      "owner": "G-1.0",
+      "registered_gate": "1.0",
+      "mandatory_if_frozen": true,
+      "review_slices": [
+        "ENDP-G-1.0-001-B",
+        "ENDP-G-1.0-002-B",
+        "ENDP-G-1.0-005-B",
+        "ENDP-G-1.0-006-B",
+        "ENDP-G-1.0-007-B",
+        "ENDP-PUBLISH-008-B",
+        "ENDP-PUBLISH-009-B",
+        "ENDP-PUBLISH-010-B",
+        "ENDP-PUBLISH-011-B",
+        "ENDP-PUBLISH-012-B",
+        "ENDP-M12-015-B"
+      ],
+      "expected": "Every mandatory gate passes; zero unresolved critical/severe defects; EA not 1.0; publication never claimed without verified authorization.",
+      "evidence": "release manifest, gate records and independent audit"
+    },
+    {
+      "id": "REL-003",
+      "owner": "WP-1101",
+      "registered_gate": "M11",
+      "mandatory_if_frozen": true,
+      "review_slices": [
+        "ENDP-G-1.0-002-B",
+        "ENDP-G-1.0-004-B",
+        "ENDP-G-1.0-007-B"
+      ],
+      "expected": "Candidate p95 <=16.7ms, p99 <=33.3ms; RAM/VRAM <=80% declared available budget; no crashes; failed tier unadvertised.",
+      "evidence": "raw frame/memory data and captures"
+    },
+    {
+      "id": "M9-009",
+      "owner": "G-M9",
+      "registered_gate": "M9",
+      "mandatory_if_frozen": true,
+      "review_slices": [
+        "ENDP-G-1.0-003-B"
+      ],
+      "expected": "All mandatory capabilities reachable, no forced PvP/lockout; candidate >=3/5 each rubric dimension, actual friction recorded, no inferred human enjoyment.",
+      "evidence": "journey trace, timings and reviewer evidence"
+    },
+    {
+      "id": "M9-013",
+      "owner": "G-M9",
+      "registered_gate": "M9",
+      "mandatory_if_frozen": true,
+      "review_slices": [
+        "ENDP-G-1.0-003-B"
+      ],
+      "expected": "Functional project benefit and recovery or explicit failure/checkpoint; no automatic progress from offline clock, no private data leak; distinguish actual play and subjective quality review.",
+      "evidence": "project receipts, time trace, re-entry capture and review"
+    },
+    {
+      "id": "M10-002",
+      "owner": "WP-1003",
+      "registered_gate": "M10",
+      "mandatory_if_frozen": true,
+      "review_slices": [
+        "ENDP-G-1.0-004-B",
+        "ENDP-M12-016-B",
+        "ENDP-M12-018-B"
+      ],
+      "expected": "Zero crash/data integrity defect; <=10% steady-state memory growth candidate; no unbounded queues; measured supported load.",
+      "evidence": "raw telemetry, crash and restart records"
+    },
+    {
+      "id": "M10-003",
+      "owner": "WP-1004",
+      "registered_gate": "M10",
+      "mandatory_if_frozen": true,
+      "review_slices": [
+        "ENDP-G-1.0-004-B",
+        "ENDP-M12-013-B",
+        "ENDP-M12-014-B",
+        "ENDP-M12-016-B",
+        "ENDP-M12-019-B"
+      ],
+      "expected": "All declared OS paths pass, original backup valid, no loss beyond declared envelope; supported installation documented.",
+      "evidence": "install logs, hashes, restore/rollback evidence"
+    },
+    {
+      "id": "M10-004",
+      "owner": "G-M10",
+      "registered_gate": "M10",
+      "mandatory_if_frozen": true,
+      "review_slices": [
+        "ENDP-G-1.0-004-B",
+        "ENDP-M12-018-B"
+      ],
+      "expected": "Worst-run candidate p95/p99 bounds; publish maximum passing workload and headroom, no synthetic-only client acceptance.",
+      "evidence": "profiling and resource/load envelope"
+    },
+    {
+      "id": "M10-001",
+      "owner": "WP-1002",
+      "registered_gate": "M10",
+      "mandatory_if_frozen": true,
+      "review_slices": [
+        "ENDP-G-1.0-005-B",
+        "ENDP-M12-014-B",
+        "ENDP-M12-017-B"
+      ],
+      "expected": "No unlogged privileged mutation or private leak; competitive grants denied; explicit incident/recovery evidence.",
+      "evidence": "audit chain, authorization results, privacy trace"
+    },
+    {
+      "id": "M9-008",
+      "owner": "G-M9",
+      "registered_gate": "M9",
+      "mandatory_if_frozen": true,
+      "review_slices": [
+        "ENDP-G-1.0-005-B"
+      ],
+      "expected": "Every frozen mandatory asset passes applicable format/rights/runtime criteria, actual independent rubric and performance evidence.",
+      "evidence": "file manifest, hashes, scene captures, review"
+    },
+    {
+      "id": "M10-005",
+      "owner": "WP-M10-UX",
+      "registered_gate": "M10",
+      "mandatory_if_frozen": true,
+      "review_slices": [
+        "ENDP-M12-017-B"
+      ],
+      "expected": "Each declared action and state is reachable, truthful and readable; no privileged setup control for unauthorized user; no stale server list treated as confirmed; all failures actionable.",
+      "evidence": "runtime state matrix, captures, request receipts and server logs"
+    },
+    {
+      "id": "REL-002",
+      "owner": "WP-POST-MODS",
+      "registered_gate": "POST-1.0",
+      "mandatory_if_frozen": false,
+      "review_slices": [
+        "ENDP-POST-MODS-020-B",
+        "ENDP-POST-MODS-021-B",
+        "ENDP-POST-MODS-022-B",
+        "ENDP-POST-MODS-023-B"
+      ],
+      "expected": "No untrusted executable mod loaded by base game; no post-launch implementation without scope approval.",
+      "evidence": "loader rejection and separate proposal"
+    }
+  ],
+  "families": [
+    {
+      "id": "T-RELEASE",
+      "registered_gate": "1.0",
+      "review_slices": [
+        "ENDP-G-1.0-001-B",
+        "ENDP-G-1.0-002-B",
+        "ENDP-G-1.0-004-B",
+        "ENDP-G-1.0-005-B",
+        "ENDP-G-1.0-006-B",
+        "ENDP-G-1.0-007-B",
+        "ENDP-PUBLISH-008-B",
+        "ENDP-PUBLISH-009-B",
+        "ENDP-PUBLISH-010-B",
+        "ENDP-PUBLISH-011-B",
+        "ENDP-PUBLISH-012-B"
+      ],
+      "threshold": "100% mandatory gates pass and current; 0 critical/severe unresolved defects; no public release without actual authorization; EA distinct"
+    },
+    {
+      "id": "T-EVIDENCE",
+      "registered_gate": "ALL",
+      "review_slices": [
+        "ENDP-G-1.0-002-B",
+        "ENDP-G-1.0-007-B",
+        "ENDP-M12-013-B",
+        "ENDP-M12-014-B",
+        "ENDP-M12-015-B",
+        "ENDP-M12-017-B",
+        "ENDP-M12-018-B"
+      ],
+      "threshold": "all five rejected; independent review identity and actual tool outputs recorded"
+    },
+    {
+      "id": "T-PLAY-JOURNEY",
+      "registered_gate": "M9/1.0",
+      "review_slices": [
+        "ENDP-G-1.0-003-B"
+      ],
+      "threshold": "all mandatory capabilities reached; no forced PvP or irrecoverable lock; reviewer rubric >=3/5 each dimension candidate; no claim human enjoyment without real evidence"
+    },
+    {
+      "id": "T-SOAK",
+      "registered_gate": "M10/1.0",
+      "review_slices": [
+        "ENDP-G-1.0-004-B"
+      ],
+      "threshold": "0 crash/data integrity defect; memory growth <=10% after steady-state warmup, no monotonically unbounded queue; record resource limits"
+    },
+    {
+      "id": "T-OPERATIONS",
+      "registered_gate": "M10",
+      "review_slices": [
+        "ENDP-M12-013-B",
+        "ENDP-M12-014-B",
+        "ENDP-M12-016-B",
+        "ENDP-M12-017-B",
+        "ENDP-M12-018-B",
+        "ENDP-M12-019-B"
+      ],
+      "threshold": "all declared OS paths pass; 0 lost committed data outside published envelope; rollback verified; recovery instructions reproduce"
+    },
+    {
+      "id": "T-GIT",
+      "registered_gate": "ALL",
+      "review_slices": [
+        "ENDP-M12-015-B",
+        "ENDP-M12-019-B"
+      ],
+      "threshold": "main/staging only; accepted commit published; no open PR or destructive overwrite; stale lease rejects"
+    },
+    {
+      "id": "T-MODDING",
+      "registered_gate": "POST-1.0",
+      "review_slices": [
+        "ENDP-POST-MODS-020-B",
+        "ENDP-POST-MODS-021-B",
+        "ENDP-POST-MODS-022-B",
+        "ENDP-POST-MODS-023-B"
+      ],
+      "threshold": "no untrusted executable content in base game; post-launch separate gate and no claims until tested"
+    }
+  ],
+  "final_gate": {
+    "gate": "G-1.0",
+    "case_ids": [
+      "REL-001",
+      "REL-003"
+    ],
+    "rule": "All frozen mandatory prior gates and applicable regression evidence current, all included conditional scope explicitly accepted; no deferred content prerequisite unless separately approved."
+  },
+  "note": "REL-002 remains nonmandatory deferred. Base loader exclusion earlier coverage is a candidate PLAN-007 reconciliation issue, not a new test or dependency. Exact full frozen inventory and prior gates remain mandatory at final acceptance."
+}

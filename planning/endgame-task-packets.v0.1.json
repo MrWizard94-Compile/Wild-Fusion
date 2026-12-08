@@ -1,0 +1,4546 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_not_assignable",
+  "input_commit": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+  "inputs": [
+    {
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.12.json",
+      "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e"
+    },
+    {
+      "path": "planning/milestone-acceptance-bindings.v0.4.json",
+      "blob": "0fc67e88661eb87953d855b4e585de73427f7096"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.7.json",
+      "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35"
+    },
+    {
+      "path": "planning/tests.v0.7.json",
+      "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04"
+    },
+    {
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74"
+    },
+    {
+      "path": "planning/release-scope.v0.2.json",
+      "blob": "87f7f66d3a0e0432a303365601ae4d8992fd580f"
+    },
+    {
+      "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+      "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a"
+    },
+    {
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678"
+    },
+    {
+      "path": "docs/109_M11_RELEASE_EVIDENCE_CHAIN_AND_FALSE_ACCEPTANCE_SCREEN_v0.1.md",
+      "blob": "18b8563ef5b191078615ff483e1c635260511698"
+    },
+    {
+      "path": "docs/26_GOVERNANCE_RECONCILIATION_AND_CONFLICT_LEDGER_v0.1.md",
+      "blob": "6e516ff903909588da0ea76e2edf19ddd0754bb9"
+    },
+    {
+      "path": "docs/92_EVIDENCE_LIFECYCLE_AND_PHASED_DECISION_READINESS_v0.1.md",
+      "blob": "f02e2e64f9aca4655062e544e52ed9d52bd79d66"
+    }
+  ],
+  "stats": {
+    "parents": 4,
+    "new_pairs": 23,
+    "new_slices": 46,
+    "owned_cases": 2,
+    "linked_case_ids": 11,
+    "linked_families": 7,
+    "new_asset_slots": 0,
+    "external_blocked_parents": 2,
+    "deferred_parents": 1
+  },
+  "packets": [
+    {
+      "parent_wp": "G-1.0",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-1.0"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-1.0"
+        },
+        {
+          "path": "planning/release-scope.v0.2.json",
+          "blob": "87f7f66d3a0e0432a303365601ae4d8992fd580f",
+          "id": "release scope"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026",
+        "R-043",
+        "R-044"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14",
+        "CAP-13"
+      ],
+      "status": "draft_not_assignable",
+      "external_dependencies": [],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "owned_case"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE"
+      ],
+      "deliverable": "Frozen scope and conditional inclusion reconciliation",
+      "procedure": "Enumerate exact frozen IDs, applicable assertions and asset slots, dependency and mandatory test obligations; every included condition has accepted decision; exclude deferred content from launch prerequisites; no inventory counts alone.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [
+        "evidence/gates/1.0/"
+      ],
+      "parent_dependencies": [
+        "G-M11"
+      ],
+      "depends_on": [],
+      "id": "ENDP-G-1.0-001-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "G-1.0",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-1.0"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-1.0"
+        },
+        {
+          "path": "planning/release-scope.v0.2.json",
+          "blob": "87f7f66d3a0e0432a303365601ae4d8992fd580f",
+          "id": "release scope"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026",
+        "R-043",
+        "R-044"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14",
+        "CAP-13",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "external_dependencies": [],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "owned_case"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE"
+      ],
+      "deliverable": "Frozen scope and conditional inclusion reconciliation",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M11"
+      ],
+      "depends_on": [
+        "ENDP-G-1.0-001-A"
+      ],
+      "id": "ENDP-G-1.0-001-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "G-1.0",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-1.0"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-1.0"
+        },
+        {
+          "path": "docs/92_EVIDENCE_LIFECYCLE_AND_PHASED_DECISION_READINESS_v0.1.md",
+          "blob": "f02e2e64f9aca4655062e544e52ed9d52bd79d66",
+          "id": "evidence lifecycle"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026",
+        "R-043",
+        "R-044"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14",
+        "CAP-13"
+      ],
+      "status": "draft_not_assignable",
+      "external_dependencies": [],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "owned_case"
+        },
+        {
+          "id": "REL-003",
+          "registered_owner": "WP-1101",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-EVIDENCE",
+        "T-RELEASE"
+      ],
+      "deliverable": "Current evidence and independent receipt audit",
+      "procedure": "Traverse all prior mandatory accepted gates and relevant regressions, verify candidate identity, raw artifacts, distinct capable reviewers and actual evidence; missing/stale/skipped not pass. Rehearse T-EVIDENCE negative controls.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit",
+        "REL-003: raw frame/memory data and captures"
+      ],
+      "logical_write_set": [
+        "evidence/gates/1.0/"
+      ],
+      "parent_dependencies": [
+        "G-M11"
+      ],
+      "depends_on": [],
+      "id": "ENDP-G-1.0-002-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "G-1.0",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-1.0"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-1.0"
+        },
+        {
+          "path": "docs/92_EVIDENCE_LIFECYCLE_AND_PHASED_DECISION_READINESS_v0.1.md",
+          "blob": "f02e2e64f9aca4655062e544e52ed9d52bd79d66",
+          "id": "evidence lifecycle"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026",
+        "R-043",
+        "R-044"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14",
+        "CAP-13",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "external_dependencies": [],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "owned_case"
+        },
+        {
+          "id": "REL-003",
+          "registered_owner": "WP-1101",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-EVIDENCE",
+        "T-RELEASE"
+      ],
+      "deliverable": "Current evidence and independent receipt audit",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit",
+        "REL-003: raw frame/memory data and captures"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M11"
+      ],
+      "depends_on": [
+        "ENDP-G-1.0-002-A"
+      ],
+      "id": "ENDP-G-1.0-002-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "G-1.0",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-1.0"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-1.0"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "quality contract"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-PLAY-JOURNEY"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-009"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-013"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14",
+        "CAP-13"
+      ],
+      "status": "draft_not_assignable",
+      "external_dependencies": [],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M9-009",
+          "registered_owner": "G-M9",
+          "role": "prior_gate_evidence_or_regression"
+        },
+        {
+          "id": "M9-013",
+          "registered_owner": "G-M9",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-PLAY-JOURNEY"
+      ],
+      "deliverable": "Full progression and endgame acceptance",
+      "procedure": "Actual fresh solo and group full journey, all mandatory progression and project payoff, recovery and accessibility; verify earlier owners' receipts and repeat affected cases; no inferred human enjoyment.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-PLAY-JOURNEY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M9-009: journey trace, timings and reviewer evidence",
+        "M9-013: project receipts, time trace, re-entry capture and review"
+      ],
+      "logical_write_set": [
+        "evidence/gates/1.0/"
+      ],
+      "parent_dependencies": [
+        "G-M11"
+      ],
+      "depends_on": [],
+      "id": "ENDP-G-1.0-003-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "G-1.0",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-1.0"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-1.0"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "quality contract"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-PLAY-JOURNEY"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-009"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-013"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14",
+        "CAP-13",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "external_dependencies": [],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M9-009",
+          "registered_owner": "G-M9",
+          "role": "prior_gate_evidence_or_regression"
+        },
+        {
+          "id": "M9-013",
+          "registered_owner": "G-M9",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-PLAY-JOURNEY"
+      ],
+      "deliverable": "Full progression and endgame acceptance",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-PLAY-JOURNEY: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M9-009: journey trace, timings and reviewer evidence",
+        "M9-013: project receipts, time trace, re-entry capture and review"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M11"
+      ],
+      "depends_on": [
+        "ENDP-G-1.0-003-A"
+      ],
+      "id": "ENDP-G-1.0-003-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "G-1.0",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-1.0"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-1.0"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "performance"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-SOAK"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-003"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-002"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-004"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14",
+        "CAP-13"
+      ],
+      "status": "draft_not_assignable",
+      "external_dependencies": [],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-003",
+          "registered_owner": "WP-1101",
+          "role": "prior_gate_evidence_or_regression"
+        },
+        {
+          "id": "M10-002",
+          "registered_owner": "WP-1003",
+          "role": "prior_gate_evidence_or_regression"
+        },
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "prior_gate_evidence_or_regression"
+        },
+        {
+          "id": "M10-004",
+          "registered_owner": "G-M10",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-SOAK",
+        "T-RELEASE"
+      ],
+      "deliverable": "Stability, capacity and compatibility acceptance",
+      "procedure": "Actual accepted server/client builds and workloads, all seven scenes, supported hardware and OS, current soak and restoration evidence; never extrapolate or average away a failing gate.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-SOAK: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-003: raw frame/memory data and captures",
+        "M10-002: raw telemetry, crash and restart records",
+        "M10-003: install logs, hashes, restore/rollback evidence",
+        "M10-004: profiling and resource/load envelope"
+      ],
+      "logical_write_set": [
+        "evidence/gates/1.0/"
+      ],
+      "parent_dependencies": [
+        "G-M11"
+      ],
+      "depends_on": [],
+      "id": "ENDP-G-1.0-004-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "G-1.0",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-1.0"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-1.0"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "performance"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-SOAK"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-003"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-002"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-004"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14",
+        "CAP-13",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "external_dependencies": [],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-003",
+          "registered_owner": "WP-1101",
+          "role": "prior_gate_evidence_or_regression"
+        },
+        {
+          "id": "M10-002",
+          "registered_owner": "WP-1003",
+          "role": "prior_gate_evidence_or_regression"
+        },
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "prior_gate_evidence_or_regression"
+        },
+        {
+          "id": "M10-004",
+          "registered_owner": "G-M10",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-SOAK",
+        "T-RELEASE"
+      ],
+      "deliverable": "Stability, capacity and compatibility acceptance",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-SOAK: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-003: raw frame/memory data and captures",
+        "M10-002: raw telemetry, crash and restart records",
+        "M10-003: install logs, hashes, restore/rollback evidence",
+        "M10-004: profiling and resource/load envelope"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M11"
+      ],
+      "depends_on": [
+        "ENDP-G-1.0-004-A"
+      ],
+      "id": "ENDP-G-1.0-004-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "G-1.0",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-1.0"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-1.0"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "release operations"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-008"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026",
+        "R-043",
+        "R-044"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14",
+        "CAP-13"
+      ],
+      "status": "draft_not_assignable",
+      "external_dependencies": [],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "owned_case"
+        },
+        {
+          "id": "M10-001",
+          "registered_owner": "WP-1002",
+          "role": "prior_gate_evidence_or_regression"
+        },
+        {
+          "id": "M9-008",
+          "registered_owner": "G-M9",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE"
+      ],
+      "deliverable": "Rights, security, defect and package audit",
+      "procedure": "Exact installed candidate, rights and provenance, dependency notices, security/privacy, support docs and defect register; zero unresolved critical/severe; no waiver by score; no new external commitment.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit",
+        "M10-001: audit chain, authorization results, privacy trace",
+        "M9-008: file manifest, hashes, scene captures, review"
+      ],
+      "logical_write_set": [
+        "evidence/gates/1.0/"
+      ],
+      "parent_dependencies": [
+        "G-M11"
+      ],
+      "depends_on": [],
+      "id": "ENDP-G-1.0-005-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "G-1.0",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-1.0"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-1.0"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "id": "release operations"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M9-008"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026",
+        "R-043",
+        "R-044"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14",
+        "CAP-13",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "external_dependencies": [],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "owned_case"
+        },
+        {
+          "id": "M10-001",
+          "registered_owner": "WP-1002",
+          "role": "prior_gate_evidence_or_regression"
+        },
+        {
+          "id": "M9-008",
+          "registered_owner": "G-M9",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE"
+      ],
+      "deliverable": "Rights, security, defect and package audit",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit",
+        "M10-001: audit chain, authorization results, privacy trace",
+        "M9-008: file manifest, hashes, scene captures, review"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M11"
+      ],
+      "depends_on": [
+        "ENDP-G-1.0-005-A"
+      ],
+      "id": "ENDP-G-1.0-005-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "G-1.0",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-1.0"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-1.0"
+        },
+        {
+          "path": "planning/decisions.v0.1.json",
+          "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74",
+          "id": "D-16"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026",
+        "R-043",
+        "R-044"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14",
+        "CAP-13"
+      ],
+      "status": "draft_not_assignable",
+      "external_dependencies": [],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "owned_case"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE"
+      ],
+      "deliverable": "Deferred executable loader exclusion review",
+      "procedure": "Check base-game loader policy and actual rejection evidence as applicable to frozen requirements; do not depend on post-launch WP-POST-MODS or mark REL-002 mandatory. If coverage missing, record explicit proposed earlier negative check for PLAN-007 review, not a new accepted test.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [
+        "evidence/gates/1.0/"
+      ],
+      "parent_dependencies": [
+        "G-M11"
+      ],
+      "depends_on": [],
+      "id": "ENDP-G-1.0-006-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "G-1.0",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-1.0"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-1.0"
+        },
+        {
+          "path": "planning/decisions.v0.1.json",
+          "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74",
+          "id": "D-16"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026",
+        "R-043",
+        "R-044"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14",
+        "CAP-13",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "external_dependencies": [],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "owned_case"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE"
+      ],
+      "deliverable": "Deferred executable loader exclusion review",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M11"
+      ],
+      "depends_on": [
+        "ENDP-G-1.0-006-A"
+      ],
+      "id": "ENDP-G-1.0-006-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "G-1.0",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-1.0"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-1.0"
+        },
+        {
+          "path": "docs/109_M11_RELEASE_EVIDENCE_CHAIN_AND_FALSE_ACCEPTANCE_SCREEN_v0.1.md",
+          "blob": "18b8563ef5b191078615ff483e1c635260511698",
+          "id": "release evidence chain"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026",
+        "R-043",
+        "R-044"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14",
+        "CAP-13"
+      ],
+      "status": "draft_not_assignable",
+      "external_dependencies": [],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "owned_case"
+        },
+        {
+          "id": "REL-003",
+          "registered_owner": "WP-1101",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE",
+        "T-EVIDENCE"
+      ],
+      "deliverable": "Final private 1.0 disposition",
+      "procedure": "Independent integrated audit binds exact accepted package and freeze, all applicable gates and REL-001/003, critical/severe zero, no release claim or EA relabel. External D-39 status recorded separately; absence of distribution authorization blocks public action, not a private package proof.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit",
+        "REL-003: raw frame/memory data and captures"
+      ],
+      "logical_write_set": [
+        "evidence/gates/1.0/"
+      ],
+      "parent_dependencies": [
+        "G-M11"
+      ],
+      "depends_on": [],
+      "id": "ENDP-G-1.0-007-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "G-1.0",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "G-1.0"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "G-1.0"
+        },
+        {
+          "path": "docs/109_M11_RELEASE_EVIDENCE_CHAIN_AND_FALSE_ACCEPTANCE_SCREEN_v0.1.md",
+          "blob": "18b8563ef5b191078615ff483e1c635260511698",
+          "id": "release evidence chain"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-008",
+        "R-009",
+        "R-017",
+        "R-018",
+        "R-021",
+        "R-023",
+        "R-026",
+        "R-043",
+        "R-044"
+      ],
+      "decision_ids": [
+        "D-36",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14",
+        "CAP-13",
+        "CAP-04"
+      ],
+      "status": "draft_not_assignable",
+      "external_dependencies": [],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "owned_case"
+        },
+        {
+          "id": "REL-003",
+          "registered_owner": "WP-1101",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE",
+        "T-EVIDENCE"
+      ],
+      "deliverable": "Final private 1.0 disposition",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit",
+        "REL-003: raw frame/memory data and captures"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-M11"
+      ],
+      "depends_on": [
+        "ENDP-G-1.0-007-A"
+      ],
+      "id": "ENDP-G-1.0-007-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-PUBLISH",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "planning/decisions.v0.1.json",
+          "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74",
+          "id": "D-39"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "explicit distribution account, legal/commercial, hosting and publication authorization",
+        "actual CAP-16 verified"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE"
+      ],
+      "deliverable": "External authority and scope preflight",
+      "procedure": "Verify explicit current D-39 authority, account capability CAP-16, approved channel, artifact, territory/visibility, pricing/terms, resources, legal/rights and hosting as applicable. Unknown or revoked field blocks; no assumed permission from G-1.0 or Git access.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [
+        "release/publication/"
+      ],
+      "parent_dependencies": [
+        "G-1.0"
+      ],
+      "depends_on": [],
+      "id": "ENDP-PUBLISH-008-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-PUBLISH",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "planning/decisions.v0.1.json",
+          "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74",
+          "id": "D-39"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16",
+        "CAP-04"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "explicit distribution account, legal/commercial, hosting and publication authorization",
+        "actual CAP-16 verified"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE"
+      ],
+      "deliverable": "External authority and scope preflight",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-1.0"
+      ],
+      "depends_on": [
+        "ENDP-PUBLISH-008-A"
+      ],
+      "id": "ENDP-PUBLISH-008-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-PUBLISH",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "docs/109_M11_RELEASE_EVIDENCE_CHAIN_AND_FALSE_ACCEPTANCE_SCREEN_v0.1.md",
+          "blob": "18b8563ef5b191078615ff483e1c635260511698",
+          "id": "private boundary"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "explicit distribution account, legal/commercial, hosting and publication authorization",
+        "actual CAP-16 verified"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE"
+      ],
+      "deliverable": "Private distribution rehearsal",
+      "procedure": "Produce local manifest, release notes, compatibility, support and channel-neutral metadata; rehearse with mock adapter only until actual authority. No public upload, payment, store creation or legal assent.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [
+        "release/publication/"
+      ],
+      "parent_dependencies": [
+        "G-1.0"
+      ],
+      "depends_on": [],
+      "id": "ENDP-PUBLISH-009-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-PUBLISH",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "docs/109_M11_RELEASE_EVIDENCE_CHAIN_AND_FALSE_ACCEPTANCE_SCREEN_v0.1.md",
+          "blob": "18b8563ef5b191078615ff483e1c635260511698",
+          "id": "private boundary"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16",
+        "CAP-04"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "explicit distribution account, legal/commercial, hosting and publication authorization",
+        "actual CAP-16 verified"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE"
+      ],
+      "deliverable": "Private distribution rehearsal",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-1.0"
+      ],
+      "depends_on": [
+        "ENDP-PUBLISH-009-A"
+      ],
+      "id": "ENDP-PUBLISH-009-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-PUBLISH",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "planning/decisions.v0.1.json",
+          "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74",
+          "id": "D-39"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "explicit distribution account, legal/commercial, hosting and publication authorization",
+        "actual CAP-16 verified"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE"
+      ],
+      "deliverable": "Authorized publication intent and reconciliation",
+      "procedure": "Only under verified authority, bind operation identity, exact artifact digest, channel/account, approved visibility and scope; query external state before retry; ambiguous outcome pauses until verified; no duplicate upload, pricing or unintended public action.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [
+        "release/publication/"
+      ],
+      "parent_dependencies": [
+        "G-1.0"
+      ],
+      "depends_on": [],
+      "id": "ENDP-PUBLISH-010-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-PUBLISH",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "planning/decisions.v0.1.json",
+          "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74",
+          "id": "D-39"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16",
+        "CAP-04"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "explicit distribution account, legal/commercial, hosting and publication authorization",
+        "actual CAP-16 verified"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE"
+      ],
+      "deliverable": "Authorized publication intent and reconciliation",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-1.0"
+      ],
+      "depends_on": [
+        "ENDP-PUBLISH-010-A"
+      ],
+      "id": "ENDP-PUBLISH-010-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-PUBLISH",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "docs/109_M11_RELEASE_EVIDENCE_CHAIN_AND_FALSE_ACCEPTANCE_SCREEN_v0.1.md",
+          "blob": "18b8563ef5b191078615ff483e1c635260511698",
+          "id": "publication receipt"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "explicit distribution account, legal/commercial, hosting and publication authorization",
+        "actual CAP-16 verified"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE"
+      ],
+      "deliverable": "Receipt and external status verification",
+      "procedure": "Require actual verified external receipt and matching artifact/channel/visibility; distinguish staged, submitted, review pending, publicly available and blocked; no infer publication from upload or candidate acceptance. Reconcile unknown response before another action.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [
+        "release/publication/"
+      ],
+      "parent_dependencies": [
+        "G-1.0"
+      ],
+      "depends_on": [],
+      "id": "ENDP-PUBLISH-011-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-PUBLISH",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "docs/109_M11_RELEASE_EVIDENCE_CHAIN_AND_FALSE_ACCEPTANCE_SCREEN_v0.1.md",
+          "blob": "18b8563ef5b191078615ff483e1c635260511698",
+          "id": "publication receipt"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16",
+        "CAP-04"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "explicit distribution account, legal/commercial, hosting and publication authorization",
+        "actual CAP-16 verified"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE"
+      ],
+      "deliverable": "Receipt and external status verification",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-1.0"
+      ],
+      "depends_on": [
+        "ENDP-PUBLISH-011-A"
+      ],
+      "id": "ENDP-PUBLISH-011-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-PUBLISH",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+          "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a",
+          "id": "updates and incident handling"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "explicit distribution account, legal/commercial, hosting and publication authorization",
+        "actual CAP-16 verified"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE"
+      ],
+      "deliverable": "Withdrawal and escalation boundary",
+      "procedure": "If wrong artifact or unauthorized exposure, preserve evidence and stop; withdrawal, rollback or external notification only under explicit authorized policy; no unilateral account changes or spend; report blocked status truthfully.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [
+        "release/publication/"
+      ],
+      "parent_dependencies": [
+        "G-1.0"
+      ],
+      "depends_on": [],
+      "id": "ENDP-PUBLISH-012-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-PUBLISH",
+      "milestone": "1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-PUBLISH"
+        },
+        {
+          "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+          "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a",
+          "id": "updates and incident handling"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-RELEASE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-017",
+        "R-021",
+        "R-023"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16",
+        "CAP-04"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "explicit distribution account, legal/commercial, hosting and publication authorization",
+        "actual CAP-16 verified"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-RELEASE"
+      ],
+      "deliverable": "Withdrawal and escalation boundary",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-RELEASE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-1.0"
+      ],
+      "depends_on": [
+        "ENDP-PUBLISH-012-A"
+      ],
+      "id": "ENDP-PUBLISH-012-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-M12",
+      "milestone": "M12",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-M12"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-M12"
+        },
+        {
+          "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+          "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a",
+          "id": "operational principles"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-017",
+        "R-020",
+        "R-022",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-38",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "authorized live service or release distribution and resources"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-OPERATIONS",
+        "T-EVIDENCE"
+      ],
+      "deliverable": "Live service authority and ownership handoff",
+      "procedure": "Require accepted publication dependency and approved operating resources, access, supported service and privacy/moderation policy; private simulation can prepare playbook but cannot claim active support. No scheduled work assumed without actual capability.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M10-003: install logs, hashes, restore/rollback evidence"
+      ],
+      "logical_write_set": [
+        "operations/live/"
+      ],
+      "parent_dependencies": [
+        "WP-PUBLISH"
+      ],
+      "depends_on": [],
+      "id": "ENDP-M12-013-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-M12",
+      "milestone": "M12",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-M12"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-M12"
+        },
+        {
+          "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+          "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a",
+          "id": "operational principles"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-017",
+        "R-020",
+        "R-022",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-38",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16",
+        "CAP-04"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "authorized live service or release distribution and resources"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-OPERATIONS",
+        "T-EVIDENCE"
+      ],
+      "deliverable": "Live service authority and ownership handoff",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M10-003: install logs, hashes, restore/rollback evidence"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "WP-PUBLISH"
+      ],
+      "depends_on": [
+        "ENDP-M12-013-A"
+      ],
+      "id": "ENDP-M12-013-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-M12",
+      "milestone": "M12",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-M12"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-M12"
+        },
+        {
+          "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+          "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a",
+          "id": "security and observability"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-017",
+        "R-020",
+        "R-022",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-38",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "authorized live service or release distribution and resources"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M10-001",
+          "registered_owner": "WP-1002",
+          "role": "prior_gate_evidence_or_regression"
+        },
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-OPERATIONS",
+        "T-EVIDENCE"
+      ],
+      "deliverable": "Incident intake, classification and containment",
+      "procedure": "Record build/world/profile, player impact, severity, raw authorized evidence, correlation and ownership; data/security issue prioritizes integrity; isolate with least privilege, no private logs in public report; use approved incident/escalation authority.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M10-001: audit chain, authorization results, privacy trace",
+        "M10-003: install logs, hashes, restore/rollback evidence"
+      ],
+      "logical_write_set": [
+        "operations/live/"
+      ],
+      "parent_dependencies": [
+        "WP-PUBLISH"
+      ],
+      "depends_on": [],
+      "id": "ENDP-M12-014-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-M12",
+      "milestone": "M12",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-M12"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-M12"
+        },
+        {
+          "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+          "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a",
+          "id": "security and observability"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-017",
+        "R-020",
+        "R-022",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-38",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16",
+        "CAP-04"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "authorized live service or release distribution and resources"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M10-001",
+          "registered_owner": "WP-1002",
+          "role": "prior_gate_evidence_or_regression"
+        },
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-OPERATIONS",
+        "T-EVIDENCE"
+      ],
+      "deliverable": "Incident intake, classification and containment",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M10-001: audit chain, authorization results, privacy trace",
+        "M10-003: install logs, hashes, restore/rollback evidence"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "WP-PUBLISH"
+      ],
+      "depends_on": [
+        "ENDP-M12-014-A"
+      ],
+      "id": "ENDP-M12-014-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-M12",
+      "milestone": "M12",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-M12"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-M12"
+        },
+        {
+          "path": "docs/26_GOVERNANCE_RECONCILIATION_AND_CONFLICT_LEDGER_v0.1.md",
+          "blob": "6e516ff903909588da0ea76e2edf19ddd0754bb9",
+          "id": "governance"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-GIT"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-017",
+        "R-020",
+        "R-022",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-38",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "authorized live service or release distribution and resources"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-EVIDENCE",
+        "T-GIT"
+      ],
+      "deliverable": "Patch intake and regression cycle",
+      "procedure": "Pin accepted baseline and defect; assign actual owner under lease; isolated fix, actual tests, impact and independent review; preserve raw failure and current evidence; commit/push per governance, reject stale lease and unreviewed destructive action.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-GIT: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [
+        "operations/live/"
+      ],
+      "parent_dependencies": [
+        "WP-PUBLISH"
+      ],
+      "depends_on": [],
+      "id": "ENDP-M12-015-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-M12",
+      "milestone": "M12",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-M12"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-M12"
+        },
+        {
+          "path": "docs/26_GOVERNANCE_RECONCILIATION_AND_CONFLICT_LEDGER_v0.1.md",
+          "blob": "6e516ff903909588da0ea76e2edf19ddd0754bb9",
+          "id": "governance"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-GIT"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-001"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-017",
+        "R-020",
+        "R-022",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-38",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16",
+        "CAP-04"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "authorized live service or release distribution and resources"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-001",
+          "registered_owner": "G-1.0",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-EVIDENCE",
+        "T-GIT"
+      ],
+      "deliverable": "Patch intake and regression cycle",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-GIT: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-001: release manifest, gate records and independent audit"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "WP-PUBLISH"
+      ],
+      "depends_on": [
+        "ENDP-M12-015-A"
+      ],
+      "id": "ENDP-M12-015-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-M12",
+      "milestone": "M12",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-M12"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-M12"
+        },
+        {
+          "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+          "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a",
+          "id": "updates and compatibility"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-002"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-017",
+        "R-020",
+        "R-022",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-38",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "authorized live service or release distribution and resources"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "prior_gate_evidence_or_regression"
+        },
+        {
+          "id": "M10-002",
+          "registered_owner": "WP-1003",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-OPERATIONS"
+      ],
+      "deliverable": "Migration, staged rollout and rollback drill",
+      "procedure": "Validate compatible client/server versions, isolated backup and restore, approved deployment/canary policy, health checks and rollback triggers; no actual live deployment without authority. Failed/unknown state stops promotion.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M10-003: install logs, hashes, restore/rollback evidence",
+        "M10-002: raw telemetry, crash and restart records"
+      ],
+      "logical_write_set": [
+        "operations/live/"
+      ],
+      "parent_dependencies": [
+        "WP-PUBLISH"
+      ],
+      "depends_on": [],
+      "id": "ENDP-M12-016-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-M12",
+      "milestone": "M12",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-M12"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-M12"
+        },
+        {
+          "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+          "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a",
+          "id": "updates and compatibility"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-002"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-017",
+        "R-020",
+        "R-022",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-38",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16",
+        "CAP-04"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "authorized live service or release distribution and resources"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "prior_gate_evidence_or_regression"
+        },
+        {
+          "id": "M10-002",
+          "registered_owner": "WP-1003",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-OPERATIONS"
+      ],
+      "deliverable": "Migration, staged rollout and rollback drill",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M10-003: install logs, hashes, restore/rollback evidence",
+        "M10-002: raw telemetry, crash and restart records"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "WP-PUBLISH"
+      ],
+      "depends_on": [
+        "ENDP-M12-016-A"
+      ],
+      "id": "ENDP-M12-016-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-M12",
+      "milestone": "M12",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-M12"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-M12"
+        },
+        {
+          "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+          "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a",
+          "id": "moderation and privacy"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-005"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-017",
+        "R-020",
+        "R-022",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-38",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "authorized live service or release distribution and resources"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M10-001",
+          "registered_owner": "WP-1002",
+          "role": "prior_gate_evidence_or_regression"
+        },
+        {
+          "id": "M10-005",
+          "registered_owner": "WP-M10-UX",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-OPERATIONS",
+        "T-EVIDENCE"
+      ],
+      "deliverable": "Player support, moderation and privacy",
+      "procedure": "Versioned troubleshooting and report/appeal path, minimal authorized data, scoped staff actions, audit and recovery grant rules; no invasive analytics, private data exposure or unapproved punitive action.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M10-001: audit chain, authorization results, privacy trace",
+        "M10-005: runtime state matrix, captures, request receipts and server logs"
+      ],
+      "logical_write_set": [
+        "operations/live/"
+      ],
+      "parent_dependencies": [
+        "WP-PUBLISH"
+      ],
+      "depends_on": [],
+      "id": "ENDP-M12-017-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-M12",
+      "milestone": "M12",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-M12"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-M12"
+        },
+        {
+          "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+          "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a",
+          "id": "moderation and privacy"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-001"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-005"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-017",
+        "R-020",
+        "R-022",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-38",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16",
+        "CAP-04"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "authorized live service or release distribution and resources"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M10-001",
+          "registered_owner": "WP-1002",
+          "role": "prior_gate_evidence_or_regression"
+        },
+        {
+          "id": "M10-005",
+          "registered_owner": "WP-M10-UX",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-OPERATIONS",
+        "T-EVIDENCE"
+      ],
+      "deliverable": "Player support, moderation and privacy",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M10-001: audit chain, authorization results, privacy trace",
+        "M10-005: runtime state matrix, captures, request receipts and server logs"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "WP-PUBLISH"
+      ],
+      "depends_on": [
+        "ENDP-M12-017-A"
+      ],
+      "id": "ENDP-M12-017-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-M12",
+      "milestone": "M12",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-M12"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-M12"
+        },
+        {
+          "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+          "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a",
+          "id": "service objectives"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-002"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-004"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-017",
+        "R-020",
+        "R-022",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-38",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "authorized live service or release distribution and resources"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M10-002",
+          "registered_owner": "WP-1003",
+          "role": "prior_gate_evidence_or_regression"
+        },
+        {
+          "id": "M10-004",
+          "registered_owner": "G-M10",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-OPERATIONS",
+        "T-EVIDENCE"
+      ],
+      "deliverable": "Reliability and capacity review",
+      "procedure": "Measure actual availability, crashes, queue, save age, restore drills and supported workload; distinguish measured SLO from candidate targets; no invented uptime, unapproved service cost or monitoring schedule.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M10-002: raw telemetry, crash and restart records",
+        "M10-004: profiling and resource/load envelope"
+      ],
+      "logical_write_set": [
+        "operations/live/"
+      ],
+      "parent_dependencies": [
+        "WP-PUBLISH"
+      ],
+      "depends_on": [],
+      "id": "ENDP-M12-018-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-M12",
+      "milestone": "M12",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-M12"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-M12"
+        },
+        {
+          "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+          "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a",
+          "id": "service objectives"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-EVIDENCE"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-002"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-004"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-017",
+        "R-020",
+        "R-022",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-38",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16",
+        "CAP-04"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "authorized live service or release distribution and resources"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M10-002",
+          "registered_owner": "WP-1003",
+          "role": "prior_gate_evidence_or_regression"
+        },
+        {
+          "id": "M10-004",
+          "registered_owner": "G-M10",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-OPERATIONS",
+        "T-EVIDENCE"
+      ],
+      "deliverable": "Reliability and capacity review",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-EVIDENCE: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M10-002: raw telemetry, crash and restart records",
+        "M10-004: profiling and resource/load envelope"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "WP-PUBLISH"
+      ],
+      "depends_on": [
+        "ENDP-M12-018-A"
+      ],
+      "id": "ENDP-M12-018-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-M12",
+      "milestone": "M12",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-M12"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-M12"
+        },
+        {
+          "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+          "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a",
+          "id": "world lifecycle"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-GIT"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-017",
+        "R-020",
+        "R-022",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-38",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "authorized live service or release distribution and resources"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-OPERATIONS",
+        "T-GIT"
+      ],
+      "deliverable": "Maintenance and archival playbook",
+      "procedure": "Retain versioned accepted builds, manifests, migrations, support and incident history under approved retention; distinguish maintenance, end-of-support and archive; no unsupported shutdown, data deletion or wipe.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-GIT: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M10-003: install logs, hashes, restore/rollback evidence"
+      ],
+      "logical_write_set": [
+        "operations/live/"
+      ],
+      "parent_dependencies": [
+        "WP-PUBLISH"
+      ],
+      "depends_on": [],
+      "id": "ENDP-M12-019-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-M12",
+      "milestone": "M12",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-M12"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-M12"
+        },
+        {
+          "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+          "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a",
+          "id": "world lifecycle"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-OPERATIONS"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-GIT"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "M10-003"
+        }
+      ],
+      "requirement_ids": [
+        "R-003",
+        "R-017",
+        "R-020",
+        "R-022",
+        "R-026"
+      ],
+      "decision_ids": [
+        "D-38",
+        "D-39"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-16",
+        "CAP-04"
+      ],
+      "status": "draft_external_blocker_not_assignable",
+      "external_dependencies": [
+        "authorized live service or release distribution and resources"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "M10-003",
+          "registered_owner": "WP-1004",
+          "role": "prior_gate_evidence_or_regression"
+        }
+      ],
+      "test_family_refs": [
+        "T-OPERATIONS",
+        "T-GIT"
+      ],
+      "deliverable": "Maintenance and archival playbook",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-OPERATIONS: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "T-GIT: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "M10-003: install logs, hashes, restore/rollback evidence"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "WP-PUBLISH"
+      ],
+      "depends_on": [
+        "ENDP-M12-019-A"
+      ],
+      "id": "ENDP-M12-019-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-POST-MODS",
+      "milestone": "POST-1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-POST-MODS"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-POST-MODS"
+        },
+        {
+          "path": "planning/decisions.v0.1.json",
+          "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74",
+          "id": "D-16"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-MODDING"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-002"
+        }
+      ],
+      "requirement_ids": [
+        "R-024",
+        "R-052"
+      ],
+      "decision_ids": [
+        "D-16"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-10",
+        "CAP-11",
+        "CAP-14"
+      ],
+      "status": "deferred_not_assignable",
+      "external_dependencies": [
+        "separate post-launch authorization and scope"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-002",
+          "registered_owner": "WP-POST-MODS",
+          "role": "owned_case"
+        }
+      ],
+      "test_family_refs": [
+        "T-MODDING"
+      ],
+      "deliverable": "Deferred scope and option inventory",
+      "procedure": "F-104 remains post-1.0. Evaluate none, data-only or sandboxed scripts only as separate D-16 proposal; no public API for base game or automatic authorization; no launch blocker edge from deferred package.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-MODDING: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-002: loader rejection and separate proposal"
+      ],
+      "logical_write_set": [
+        "planning/post-release/modding/"
+      ],
+      "parent_dependencies": [
+        "G-1.0"
+      ],
+      "depends_on": [],
+      "id": "ENDP-POST-MODS-020-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-POST-MODS",
+      "milestone": "POST-1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-POST-MODS"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-POST-MODS"
+        },
+        {
+          "path": "planning/decisions.v0.1.json",
+          "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74",
+          "id": "D-16"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-MODDING"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-002"
+        }
+      ],
+      "requirement_ids": [
+        "R-024",
+        "R-052"
+      ],
+      "decision_ids": [
+        "D-16"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-10",
+        "CAP-11",
+        "CAP-14",
+        "CAP-04"
+      ],
+      "status": "deferred_not_assignable",
+      "external_dependencies": [
+        "separate post-launch authorization and scope"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-002",
+          "registered_owner": "WP-POST-MODS",
+          "role": "owned_case"
+        }
+      ],
+      "test_family_refs": [
+        "T-MODDING"
+      ],
+      "deliverable": "Deferred scope and option inventory",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-MODDING: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-002: loader rejection and separate proposal"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-1.0"
+      ],
+      "depends_on": [
+        "ENDP-POST-MODS-020-A"
+      ],
+      "id": "ENDP-POST-MODS-020-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-POST-MODS",
+      "milestone": "POST-1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-POST-MODS"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-POST-MODS"
+        },
+        {
+          "path": "planning/decisions.v0.1.json",
+          "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74",
+          "id": "D-16"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-MODDING"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-002"
+        }
+      ],
+      "requirement_ids": [
+        "R-024",
+        "R-052"
+      ],
+      "decision_ids": [
+        "D-16"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-10",
+        "CAP-11",
+        "CAP-14"
+      ],
+      "status": "deferred_not_assignable",
+      "external_dependencies": [
+        "separate post-launch authorization and scope"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-002",
+          "registered_owner": "WP-POST-MODS",
+          "role": "owned_case"
+        }
+      ],
+      "test_family_refs": [
+        "T-MODDING"
+      ],
+      "deliverable": "Hostile content threat model",
+      "procedure": "Map loader, schema, file/archive boundaries, resource limits, authority, persistence and dependency surfaces; evaluate invalid content and isolation requirements without implementing external loader or granting arbitrary script access.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-MODDING: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-002: loader rejection and separate proposal"
+      ],
+      "logical_write_set": [
+        "planning/post-release/modding/"
+      ],
+      "parent_dependencies": [
+        "G-1.0"
+      ],
+      "depends_on": [],
+      "id": "ENDP-POST-MODS-021-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-POST-MODS",
+      "milestone": "POST-1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-POST-MODS"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-POST-MODS"
+        },
+        {
+          "path": "planning/decisions.v0.1.json",
+          "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74",
+          "id": "D-16"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-MODDING"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-002"
+        }
+      ],
+      "requirement_ids": [
+        "R-024",
+        "R-052"
+      ],
+      "decision_ids": [
+        "D-16"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-10",
+        "CAP-11",
+        "CAP-14",
+        "CAP-04"
+      ],
+      "status": "deferred_not_assignable",
+      "external_dependencies": [
+        "separate post-launch authorization and scope"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-002",
+          "registered_owner": "WP-POST-MODS",
+          "role": "owned_case"
+        }
+      ],
+      "test_family_refs": [
+        "T-MODDING"
+      ],
+      "deliverable": "Hostile content threat model",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-MODDING: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-002: loader rejection and separate proposal"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-1.0"
+      ],
+      "depends_on": [
+        "ENDP-POST-MODS-021-A"
+      ],
+      "id": "ENDP-POST-MODS-021-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-POST-MODS",
+      "milestone": "POST-1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-POST-MODS"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-POST-MODS"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-002"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-MODDING"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-002"
+        }
+      ],
+      "requirement_ids": [
+        "R-024",
+        "R-052"
+      ],
+      "decision_ids": [
+        "D-16"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-10",
+        "CAP-11",
+        "CAP-14"
+      ],
+      "status": "deferred_not_assignable",
+      "external_dependencies": [
+        "separate post-launch authorization and scope"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-002",
+          "registered_owner": "WP-POST-MODS",
+          "role": "owned_case"
+        }
+      ],
+      "test_family_refs": [
+        "T-MODDING"
+      ],
+      "deliverable": "Base loader exclusion and compatibility evidence",
+      "procedure": "Own REL-002 as currently nonmandatory and deferred; inspect actual base-game loader when authorized, reject untrusted executable content and preserve saved-world compatibility. Earlier launch exclusion evidence must not depend on deferred completion.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-MODDING: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-002: loader rejection and separate proposal"
+      ],
+      "logical_write_set": [
+        "planning/post-release/modding/"
+      ],
+      "parent_dependencies": [
+        "G-1.0"
+      ],
+      "depends_on": [],
+      "id": "ENDP-POST-MODS-022-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-POST-MODS",
+      "milestone": "POST-1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-POST-MODS"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-POST-MODS"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-002"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-MODDING"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-002"
+        }
+      ],
+      "requirement_ids": [
+        "R-024",
+        "R-052"
+      ],
+      "decision_ids": [
+        "D-16"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-10",
+        "CAP-11",
+        "CAP-14",
+        "CAP-04"
+      ],
+      "status": "deferred_not_assignable",
+      "external_dependencies": [
+        "separate post-launch authorization and scope"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-002",
+          "registered_owner": "WP-POST-MODS",
+          "role": "owned_case"
+        }
+      ],
+      "test_family_refs": [
+        "T-MODDING"
+      ],
+      "deliverable": "Base loader exclusion and compatibility evidence",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-MODDING: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-002: loader rejection and separate proposal"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-1.0"
+      ],
+      "depends_on": [
+        "ENDP-POST-MODS-022-A"
+      ],
+      "id": "ENDP-POST-MODS-022-B",
+      "kind": "independent_verification_slice"
+    },
+    {
+      "parent_wp": "WP-POST-MODS",
+      "milestone": "POST-1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-POST-MODS"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-POST-MODS"
+        },
+        {
+          "path": "planning/decisions.v0.1.json",
+          "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74",
+          "id": "D-16"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-MODDING"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-002"
+        }
+      ],
+      "requirement_ids": [
+        "R-024",
+        "R-052"
+      ],
+      "decision_ids": [
+        "D-16"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-10",
+        "CAP-11",
+        "CAP-14"
+      ],
+      "status": "deferred_not_assignable",
+      "external_dependencies": [
+        "separate post-launch authorization and scope"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-002",
+          "registered_owner": "WP-POST-MODS",
+          "role": "owned_case"
+        }
+      ],
+      "test_family_refs": [
+        "T-MODDING"
+      ],
+      "deliverable": "Separate proposal and decision gate",
+      "procedure": "Compare safety, usefulness and cost with testable constraints; require explicit scope/authority, reviewed threat model and verified migration/isolation before any implementation or public claim; fallback retain internal schemas and defer.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-MODDING: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-002: loader rejection and separate proposal"
+      ],
+      "logical_write_set": [
+        "planning/post-release/modding/"
+      ],
+      "parent_dependencies": [
+        "G-1.0"
+      ],
+      "depends_on": [],
+      "id": "ENDP-POST-MODS-023-A",
+      "kind": "implementation_slice"
+    },
+    {
+      "parent_wp": "WP-POST-MODS",
+      "milestone": "POST-1.0",
+      "source_baseline": "a9fe52a1d51b7ba349934c4b073eb002f6342f1a",
+      "source_refs": [
+        {
+          "path": "planning/work-packages.v0.1.json",
+          "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+          "id": "WP-POST-MODS"
+        },
+        {
+          "path": "planning/work-package-bindings.v0.12.json",
+          "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+          "id": "WP-POST-MODS"
+        },
+        {
+          "path": "planning/decisions.v0.1.json",
+          "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74",
+          "id": "D-16"
+        },
+        {
+          "path": "planning/tests.v0.7.json",
+          "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+          "id": "T-MODDING"
+        },
+        {
+          "path": "planning/extended-test-cases.v0.7.json",
+          "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+          "id": "REL-002"
+        }
+      ],
+      "requirement_ids": [
+        "R-024",
+        "R-052"
+      ],
+      "decision_ids": [
+        "D-16"
+      ],
+      "decision_role": "pending exact role review; D-39 external authority and D-16 separate scope never delegated by packet",
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-10",
+        "CAP-11",
+        "CAP-14",
+        "CAP-04"
+      ],
+      "status": "deferred_not_assignable",
+      "external_dependencies": [
+        "separate post-launch authorization and scope"
+      ],
+      "execution_baseline": null,
+      "actual_write_lease": null,
+      "command_binding": null,
+      "allocation": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "rollback": "Quarantine rejected output; retain raw evidence; reviewed revert; external action only under separate authority; no force overwrite.",
+      "case_refs": [
+        {
+          "id": "REL-002",
+          "registered_owner": "WP-POST-MODS",
+          "role": "owned_case"
+        }
+      ],
+      "test_family_refs": [
+        "T-MODDING"
+      ],
+      "deliverable": "Separate proposal and decision gate",
+      "procedure": "Distinct capable reviewer reproduces exact candidate and original obligations; verify actual authority where relevant, raw artifacts and receipts; reject stale, blocked or incomplete acceptance.",
+      "acceptance": "All applicable approved mandatory criteria and negative controls; no missing authority, stale evidence or hidden scope; blocked/deferred status is not acceptance.",
+      "evidence_required": [
+        "T-MODDING: commit and content hashes; environment and scenario seed; actual command or task protocol; raw logs/captures and metric values; pass/fail/inconclusive; reviewer and defect refs",
+        "REL-002: loader rejection and separate proposal"
+      ],
+      "logical_write_set": [],
+      "parent_dependencies": [
+        "G-1.0"
+      ],
+      "depends_on": [
+        "ENDP-POST-MODS-023-A"
+      ],
+      "id": "ENDP-POST-MODS-023-B",
+      "kind": "independent_verification_slice"
+    }
+  ],
+  "note": "Final gate, external publication, live operations and deferred post-release modding; no external action or implementation."
+}
