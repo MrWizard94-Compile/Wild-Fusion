@@ -997,3 +997,875 @@ Use a combination of:
 - Explicit schema migrations.
 
 The precise database and storage technology should be selected after profiling write volume, recovery behavior, and operational complexity.
+A sensible prototype can use a local embedded database plus region data files, but the final choice must be based on benchmarks. Avoid introducing a distributed database or microservice platform before the game needs one.
+
+## 16.2 Save transaction rules
+
+Critical actions should have clear transactional boundaries:
+
+- Item transfer.
+- Crafting completion.
+- Machine input consumption and output creation.
+- Structure placement and material consumption.
+- Trade completion.
+- Loot transfer.
+- Resource depletion.
+
+These operations must not duplicate or lose items after a crash or reconnect.
+
+## 16.3 Crash recovery tests
+
+Test forced shutdown during:
+
+- Building placement.
+- Machine completion.
+- Container transfer.
+- Trade confirmation.
+- Resource extraction.
+- Snapshot creation.
+- Region unloading.
+
+After recovery, the world must be in a valid state with no duplicated inventory, orphaned structures, or silently lost completed transactions.
+
+## 16.4 Schema and content versioning
+
+A world must record:
+
+- Game build version.
+- World generator version.
+- Content definition version.
+- Persistence schema version.
+- Relevant configuration and ruleset version.
+
+Every migration needs a backup and a tested rollback or restore strategy. Never assume an old world will remain compatible with new content automatically.
+
+---
+
+# 17. Security, anti-cheat, moderation, and trust
+
+A persistent multiplayer game is also a public service. Operational and community safety must be planned from the beginning.
+
+## 17.1 Security foundations
+
+- Server-side validation for valuable actions.
+- Authentication tokens with bounded lifetime and scope.
+- No secrets embedded in the client.
+- Rate limiting and message-size limits.
+- Permission checks on every protected operation.
+- Secure handling of save files and admin commands.
+- Audit logs for economy and moderation actions.
+- Dependency scanning and reproducible build practices where feasible.
+
+## 17.2 Anti-cheat philosophy
+
+Prevent high-value cheating through architecture first:
+
+- The server owns inventory, resource, combat, and construction truth.
+- Clients cannot submit arbitrary world-state changes.
+- Movement and action requests are validated.
+- Duplicated transactions are rejected through unique operation IDs or equivalent safeguards.
+- Suspicious behavior is logged and reviewed.
+
+Do not begin with invasive client surveillance. Use the minimum client-side anti-cheat approach that is justified by measured abuse.
+
+## 17.3 Moderation
+
+Provide:
+
+- Player reports.
+- Mute and block controls.
+- Server rules and visible enforcement policy.
+- Admin audit trail.
+- Ban and appeal workflow.
+- Group and territory abuse reporting.
+- Tools to investigate item duplication and exploit patterns.
+
+Private community servers should have meaningful owner controls, while public matchmaking needs consistent baseline protections.
+
+---
+
+# 18. Content pipeline and production tools
+
+## 18.1 Asset pipeline
+
+Define and automate:
+
+- Naming conventions.
+- Scale and unit conventions.
+- Material standards.
+- Texture resolution and compression targets.
+- Collision rules.
+- Level-of-detail requirements.
+- Animation import settings.
+- Audio import and loudness standards.
+- Asset references and dependency validation.
+
+## 18.2 World-building tools
+
+Build editor utilities for:
+
+- Biome authoring.
+- Resource deposit placement.
+- Point-of-interest placement.
+- Terrain validation.
+- Spawn and safe-zone configuration.
+- World seed inspection.
+- Navigation and transport testing.
+
+## 18.3 Machine and recipe tools
+
+Provide a data editor or robust text-data workflow that can:
+
+- Create and validate item definitions.
+- Define machine inputs and outputs.
+- Calculate recipe dependencies.
+- Detect impossible or circular production chains.
+- Estimate throughput and power use.
+- Generate in-game descriptions and icons.
+- Validate localization and asset references.
+
+## 18.4 Developer tools
+
+Required tools should include:
+
+- Server console and structured logs.
+- World and region inspector.
+- Player and inventory inspector for authorized developers.
+- Machine/network graph visualization.
+- Simulation tick profiler.
+- Replication and bandwidth profiler.
+- Save-file validator.
+- Content validator.
+- Automated synthetic players.
+- Reproducible bug-report capture.
+
+These tools will save more time than adding new content before the simulation is understandable.
+
+---
+
+# 19. Performance and scaling strategy
+
+## 19.1 Performance is a design requirement
+
+A factory game can create an enormous amount of state. A survival game can create many dynamic entities. Multiplayer adds replication, persistence, and security costs. The design must budget all of these from the beginning.
+
+Track at minimum:
+
+- Client frame time and frame-time spikes.
+- Server simulation tick time.
+- Factory simulation time by subsystem.
+- Active and dormant machine counts.
+- Belt and pipe network sizes.
+- Network bytes and packets per client.
+- Persistence write latency.
+- Save and load time.
+- Memory use by region.
+- Entity and asset counts.
+
+## 19.2 Scaling order
+
+Scale in this order:
+
+1. One player, one small factory.
+2. One player, large factory.
+3. Several players, one shared factory.
+4. Several players, multiple operating regions.
+5. Dormant and offline regions.
+6. Larger server population.
+7. Multiple server instances and account/session services.
+
+Do not optimize for an unproven MMO-scale target before the core game has been measured.
+
+## 19.3 Performance budgets
+
+Set budgets after the first representative benchmark, not by arbitrary optimism.
+
+The first benchmark should record:
+
+- Client frame time in an empty world and a dense factory.
+- Server tick time with a defined machine and player workload.
+- Network traffic per client during movement, combat, and factory observation.
+- Save/load time at increasing world sizes.
+- Memory use during region streaming.
+
+Every later feature should be measured against these baselines.
+
+---
+
+# 20. Testing and quality strategy
+
+## 20.1 Test layers
+
+**Unit tests:** item accounting, recipes, power calculations, permissions, resource extraction, and state transitions.
+
+**Property-based tests:** inventory conservation, network graph validity, recipe invariants, and transaction idempotency.
+
+**Integration tests:** machine-to-belt-to-storage chains, power distribution, construction, group permissions, and saving.
+
+**Simulation tests:** long-running automated factories, blocked networks, power failures, region unload/reload, and offline catch-up.
+
+**Multiplayer tests:** concurrent interactions, reconnects, latency, packet loss, cheating attempts, and desynchronization.
+
+**Performance tests:** large worlds, dense bases, active transport networks, many clients, and repeated region streaming.
+
+**Playtests:** onboarding, factory clarity, survival pressure, PvP fairness, and the value of each player role.
+
+## 20.2 Reproducibility
+
+Every bug involving simulation should capture enough information to reproduce it:
+
+- World seed and generator version.
+- Game build and content version.
+- Server configuration.
+- Relevant player actions or replay data.
+- Region state or save snapshot.
+- Network conditions when applicable.
+
+Randomized tests should record their seed.
+
+## 20.3 Release gates
+
+A milestone is not complete because a feature appears to work once. It is complete when:
+
+- Its acceptance criteria pass.
+- Relevant automated tests pass.
+- It behaves correctly under multiplayer authority.
+- It persists across restart where required.
+- It has been tested at expected load.
+- Known failure modes are documented.
+- Its user-facing behavior is understandable.
+
+---
+
+# 21. Production roadmap: concept to play
+
+This roadmap is organized around evidence-based gates. Calendar estimates should be added only after team size, available hours, art capacity, and implementation tooling are known.
+
+## Phase 0 — Concept and product definition
+
+**Purpose:** agree on what game is being built and what it is not.
+
+Deliverables:
+
+- Vision and product pillars.
+- Core gameplay loops.
+- Initial target audience.
+- Provisional server model.
+- Initial scope boundaries.
+- Risk register.
+- Glossary and naming conventions.
+- Design decision log.
+
+Exit criteria:
+
+- The team can describe the game in one paragraph.
+- Each proposed system supports a pillar or is explicitly deferred.
+- The first playable experience is defined.
+
+## Phase 1 — Technical proof-of-technology
+
+**Purpose:** test the riskiest assumptions before building a large codebase.
+
+Build small isolated prototypes for:
+
+1. First-person movement, interaction, and a representative outdoor environment.
+2. Placement of foundations and machines with snapping and connectivity previews.
+3. Machine production and conveyor simulation using logical items.
+4. A dedicated server with multiple clients.
+5. Server-authoritative player movement and a basic interaction.
+6. Save, shutdown, restart, and recovery.
+7. A synthetic factory stress test.
+8. A representative asset import and content iteration workflow.
+
+Exit criteria:
+
+- The engine can support the target visual and interaction style.
+- The server runs headlessly and is testable in CI.
+- Two or more clients can interact with shared authoritative state.
+- Factory simulation has a credible scaling path.
+- Save recovery survives forced termination tests.
+- The team understands the main tooling limitations.
+
+**Decision gate:** choose the engine and networking foundation, or revise the design before proceeding.
+
+## Phase 2 — Core simulation prototype
+
+**Purpose:** prove the industrial loop without building the full world.
+
+Scope:
+
+- One small test environment.
+- A minimal resource set.
+- Player inventory and hand crafting.
+- A few extractors and processing machines.
+- Conveyors, storage, and power.
+- Basic building placement and dismantling.
+- Machine state and failure feedback.
+- Local save/load.
+
+Exit criteria:
+
+- A player can gather raw materials and build an automated production chain.
+- The chain behaves correctly when inputs, outputs, or power are blocked.
+- Production state is inspectable and debuggable.
+- The system scales beyond a hand-built demo.
+
+## Phase 3 — First multiplayer vertical slice
+
+**Purpose:** prove the complete promise in a small, controlled experience.
+
+Scope:
+
+- Dedicated server.
+- Several connected players.
+- One biome or compact test region.
+- A small survival loop.
+- Resource extraction and crafting.
+- Basic factories, belts, and electricity.
+- Basic construction and storage.
+- Basic combat or a simple conflict test.
+- Group permissions.
+- Persistence and restart recovery.
+
+Exit criteria:
+
+- A new player can join, gather, craft, construct, and automate.
+- Another player can cooperate and interact with the same systems.
+- The server remains authoritative for valuable state.
+- Both players see consistent machine and inventory results.
+- The world survives server restart without item duplication or state corruption.
+- The loop is enjoyable enough that testers voluntarily continue playing.
+
+This is the most important early milestone. If it is not fun, do not expand the world or technology tree.
+
+## Phase 4 — Internal playable prototype
+
+**Purpose:** make the game loop substantial enough for repeated internal play.
+
+Add:
+
+- More resource types and recipe chains.
+- More machine families.
+- Better factory information overlays.
+- A larger test map with resource geography.
+- A small set of survival hazards.
+- Basic vehicles or hauling improvements if the loop needs them.
+- More complete building pieces.
+- A first research progression path.
+- Basic hostile environment or AI threat.
+
+Exit criteria:
+
+- Early progression has a clear purpose.
+- Players can establish and improve a small industrial operation.
+- Exploration changes what players can build or produce.
+- The user interface exposes production problems clearly.
+
+## Phase 5 — Multiplayer systems alpha
+
+**Purpose:** test social and competitive systems with real groups.
+
+Add:
+
+- Group membership and permissions.
+- Trade and item transfer safeguards.
+- Territory or access-control experiments.
+- Basic PvP and structure damage.
+- Defenses and repair.
+- Raid rules prototype.
+- Server administration and moderation tools.
+- Region interest management.
+- Offline region behavior.
+
+Exit criteria:
+
+- Small groups can cooperate without permission confusion.
+- Conflict is legible and has counterplay.
+- Offline loss is within the intended fairness envelope.
+- Item duplication and economy exploits are actively tested.
+- Server owners can administer a world safely.
+
+## Phase 6 — Content and systems alpha
+
+**Purpose:** broaden the game while stabilizing the foundation.
+
+Potential additions:
+
+- More biomes and resource families.
+- Pipes and fluid networks.
+- Expanded power systems.
+- More transportation options.
+- Rail logistics.
+- Advanced research.
+- Trade contracts and player markets.
+- Additional server profiles.
+- More points of interest and world events.
+
+Exit criteria:
+
+- Content is data-driven and validated.
+- New content does not require fragile one-off code.
+- Existing worlds can migrate safely.
+- Performance remains within measured budgets.
+
+## Phase 7 — Closed beta and hardening
+
+**Purpose:** test the complete experience under realistic conditions.
+
+Focus:
+
+- Onboarding and tutorial clarity.
+- Large factory performance.
+- Server load and recovery.
+- Anti-cheat and exploit testing.
+- Save migrations.
+- Moderation workflows.
+- Network instability.
+- PvP balance and offline protection.
+- Crash reporting and telemetry.
+- Accessibility and usability.
+
+Feature additions should become increasingly rare during this phase.
+
+## Phase 8 — Early Access / public release decision
+
+A public release should happen only when:
+
+- The core loop is repeatably enjoyable.
+- Dedicated servers are stable.
+- World persistence and migration are dependable.
+- Known exploits are controlled or clearly disclosed.
+- Server administration is usable.
+- Performance is acceptable at the advertised scale.
+- Content is sufficient for meaningful progression.
+- Support, moderation, update, and rollback procedures exist.
+
+Do not advertise concurrency, world size, or server performance beyond what has been demonstrated in load tests.
+
+## Phase 9 — Post-release development
+
+Possible priorities:
+
+- More biomes and regions.
+- New industrial branches.
+- Expanded logistics and automation.
+- More vehicles.
+- Better blueprint sharing.
+- Additional server profiles.
+- Regional megaprojects.
+- Modding support after security and compatibility design.
+- Carefully measured server scale improvements.
+
+Post-release development should be guided by telemetry and player feedback, not by feature volume alone.
+
+---
+
+# 22. First playable: exact scope proposal
+
+The first playable should be deliberately small but demonstrate the complete identity.
+
+## 22.1 Player journey
+
+1. Join a persistent dedicated server and spawn in a safe starting area.
+2. Gather basic natural resources.
+3. Craft a basic tool and starter equipment.
+4. Locate a useful resource deposit.
+5. Establish a small shelter or workshop.
+6. Build a basic extractor or manually load a processing machine.
+7. Produce a refined material.
+8. Build a second machine and connect production with a conveyor.
+9. Generate and distribute power.
+10. Store the output and use it to build a more advanced component.
+11. Meet another player, cooperate, trade, or contest access to a resource.
+12. Log out; the server saves the world.
+13. Rejoin later and find the operation in a valid, persistent state.
+
+## 22.2 First playable content limits
+
+Recommended initial limits:
+
+- One biome.
+- One compact test map.
+- A small, deliberately selected resource catalog.
+- A few machine families.
+- One basic conveyor system.
+- One basic power network.
+- A limited set of building parts.
+- Basic inventory, crafting, and storage.
+- One or two survival pressures.
+- A minimal combat or contested-resource test.
+- Basic group permissions.
+- Dedicated server persistence.
+
+Do not include at this stage:
+
+- Full rail systems.
+- Complex fluids.
+- Large-scale programmable logic.
+- Dozens of weapons.
+- Multiple continents or planets.
+- Full economy simulation.
+- NPC civilizations.
+- Advanced aircraft or orbital systems.
+- Universal modding framework.
+
+## 22.3 First playable acceptance checklist
+
+- [ ] A new player can join without manual database editing.
+- [ ] Player movement and interaction are responsive.
+- [ ] Gathering and crafting work on the server.
+- [ ] Inventory transactions cannot duplicate items through repeated requests.
+- [ ] Structures are placed and removed authoritatively.
+- [ ] Machines consume inputs and create outputs correctly.
+- [ ] Conveyors transfer items without loss or duplication.
+- [ ] Power shortage produces understandable behavior.
+- [ ] A second player can use the same factory.
+- [ ] Permissions prevent unauthorized access to protected storage.
+- [ ] The world saves and reloads correctly.
+- [ ] A forced server shutdown does not corrupt completed transactions.
+- [ ] Network loss and reconnect do not create divergent inventory state.
+- [ ] The experience is fun enough to justify expanding it.
+
+---
+
+# 23. Major risks and mitigation
+
+| Risk | Consequence | Mitigation |
+|---|---|---|
+| Scope explosion | The project never reaches a playable state | Protect the first playable scope and use milestone gates |
+| Factory simulation cost | Server stalls as factories expand | Event-driven simulation, compact data structures, stress tests |
+| Replication overload | Lag and bandwidth saturation | Interest management, batching, local visual interpolation |
+| Offline raiding | Players abandon persistent worlds | Protected cores, limited siege windows, defender counterplay |
+| Resource monopolies | New players cannot compete | Resource distribution, alternative sources, server rules |
+| Content authoring burden | Every new machine requires engineering work | Data-driven definitions and validation tools |
+| Save corruption | Loss of trust and player progress | Transaction rules, snapshots, journals, crash tests, backups |
+| Engine tooling gaps | Slow asset and world production | Technical spike and engine decision gate |
+| Cheating and duplication | Economy and PvP become untrustworthy | Server authority, transaction IDs, validation, audit logs |
+| Solo-player disadvantage | Only large groups can progress | Multiple viable playstyles and group-size-aware systems |
+| Excessive survival chores | Automation is delayed by repetitive maintenance | Keep survival pressure light and purposeful |
+| Long-term world stagnation | Mature servers become static or monopolized | Events, resource cycles, infrastructure goals, optional seasonal rules |
+| Poor onboarding | New players leave before reaching automation | Guided first factory, contextual help, low-friction recovery |
+
+---
+
+# 24. Decisions that must be made before production lock
+
+These are not reasons to stop planning; they are explicit decision points.
+
+1. **Setting:** grounded industrial frontier, alien world, post-collapse Earth, or another identity?
+2. **Visual target:** stylized, grounded semi-realistic, or realistic?
+3. **World format:** heightfield/landscape with localized excavation, or full editable voxel terrain?
+4. **Primary multiplayer ruleset:** cooperative, mixed PvP, or open PvP?
+5. **Server population target:** what concurrency can be supported at acceptable factory density?
+6. **World persistence:** permanent community worlds, seasonal worlds, or both?
+7. **Death and loot rules:** what is lost, recoverable, protected, or insured?
+8. **Raid rules:** what can be attacked, when, at what cost, and with what warning?
+9. **Solo balance:** what content and production scale should remain practical for one player?
+10. **Economy:** direct barter first, contracts, player markets, or a combination?
+11. **NPCs:** environmental creatures only at first, or intelligent factions later?
+12. **Modding:** official mod support, server-only content configuration, or no public modding initially?
+13. **Distribution and monetization:** paid game, other model, and server-hosting policy?
+14. **Target hardware:** minimum and recommended client/server specifications?
+15. **Production capacity:** solo development, small team, or larger team?
+
+The initial prototype can proceed without final answers to every question, but decisions affecting the engine, world format, persistence, and PvP model must be validated early.
+
+---
+
+# 25. Immediate next steps
+
+The correct next step is not to start building a huge game. It is to create a controlled preproduction baseline and prove the highest-risk technology.
+
+## Step 1 — Create the project foundation
+
+- Create a canonical project repository.
+- Establish the project charter and this master plan as version-controlled documents.
+- Establish architecture decision records (ADRs).
+- Define source-of-truth ownership for design, code, content, and build configuration.
+- Set up CI for formatting, linting, unit tests, headless build, and smoke tests.
+- Define contribution and agent execution rules if AI development tools are used.
+
+## Step 2 — Write the first supporting specifications
+
+Create separate, focused documents for:
+
+1. Game Design Document (GDD): player experience, rules, loops, content, and progression.
+2. Technical Design Document (TDD): architecture, runtime, simulation, persistence, and networking.
+3. First Playable Specification: exact features and acceptance criteria.
+4. Risk Register: risks, probability, impact, owner, mitigation, and validation status.
+5. Engine Evaluation Matrix: Bevy, Unreal, and Godot against representative tests.
+6. Content Schema Specification: item, recipe, machine, building, and resource definitions.
+7. Multiplayer Rules Specification: authority, permissions, combat, raids, and server profiles.
+
+## Step 3 — Run the proof-of-technology
+
+Build the smallest representative test that combines:
+
+- First-person character movement.
+- A small outdoor environment.
+- Placeable foundations and machines.
+- A working extractor, processor, and belt.
+- A basic power network.
+- Two or more networked clients.
+- One dedicated headless server.
+- Save, restart, and recovery.
+
+Profile it, break it deliberately, and document what fails.
+
+## Step 4 — Decide, then build the vertical slice
+
+Only after the proof-of-technology passes should the project lock its initial engine/networking foundation and proceed to the first multiplayer vertical slice.
+
+---
+
+# 26. Definition of success
+
+The project is succeeding when players naturally create stories such as:
+
+- A solo player establishes a remote mine and builds an efficient supply chain back to a small workshop.
+- A group specializes into extraction, manufacturing, logistics, and defense roles.
+- A trading settlement becomes valuable because it connects several resource regions.
+- A rival group disrupts a transport route, creating a reason for diplomacy, escorts, repairs, or retaliation.
+- A power failure reveals an overlooked bottleneck in a sprawling factory.
+- A server community builds a shared rail network that no single player could reasonably construct alone.
+- A player returns after several days and finds a changed but fair world with their important progress intact.
+
+The strongest measure is not the number of machines, weapons, biomes, or players advertised. It is whether the game's systems consistently produce meaningful decisions, satisfying construction, memorable cooperation, and fair consequences.
+
+---
+
+# 27. Research references for the initial technical baseline
+
+These are references for the engine and multiplayer evaluation, not endorsements or proof that the project will scale without testing.
+
+- [Bevy 0.20 release notes](https://bevy.org/news/bevy-0-20/) — current Bevy release notes and engine changes, published 8 October 2026.
+- [Lightyear 0.31 documentation on docs.rs](https://docs.rs/crate/lightyear/latest) — documents Bevy 0.20 compatibility and the Lightyear networking feature set, including authoritative client-server operation, prediction, interpolation, interest management, and bandwidth controls.
+- [Unreal Engine — Setting Up Dedicated Servers](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-dedicated-servers-in-unreal-engine) — authoritative dedicated-server model.
+- [Unreal Engine — Networking Overview](https://dev.epicgames.com/documentation/en-us/unreal-engine/networking-overview-for-unreal-engine) — replication, relevancy, and network architecture concepts.
+- [Unreal Engine — Introduction to Iris](https://dev.epicgames.com/documentation/unreal-engine/introduction-to-iris-in-unreal-engine) — Iris replication design and current cautions.
+- [Godot 4.6 release notes](https://godotengine.org/releases/4.6/) — current Godot release notes.
+- [Godot dedicated-server export documentation](https://docs.godotengine.org/en/latest/tutorials/export/exporting_for_dedicated_servers.html) — headless server export workflow.
+- [Factorio multiplayer architecture](https://wiki.factorio.com/Multiplayer) — reference for deterministic lockstep and the trade-offs of synchronizing inputs rather than full world state.
+- [Satisfactory dedicated-server documentation](https://satisfactory.wiki.gg/wiki/Server) — reference for persistent dedicated-server operations and administration.
+
+---
+
+**End of Master Plan v0.1 source baseline**  
+**Next formal deliverable:** Project Charter + First Playable Specification + Technical Proof-of-Technology Plan.
+
+
+---
+
+# 28. Preproduction package and authority
+
+The initial master plan is a broad concept and system inventory. It is now supplemented by three production-facing documents:
+
+- `01_PROJECT_CHARTER_v0.1.md`
+- `02_FIRST_PLAYABLE_SPEC_v0.1.md`
+- `03_TECHNICAL_PROOF_OF_TECHNOLOGY_v0.1.md`
+
+These documents define the product boundary, the smallest complete playable loop, and the experiments required before the architecture is locked. The package README defines the recommended approval and execution order.
+
+The charter governs product goals and scope. The first-playable specification governs that milestone's content and acceptance tests. The proof-of-technology plan governs the technical experiments and decision gates. Architecture choices are not final until recorded in accepted ADRs supported by measurements.
+
+# 29. Clarifications to the initial technical direction
+
+## 29.1 Bevy is the first candidate to test, not an engine lock
+
+Bevy 0.20 was released on 8 October 2026. Lightyear 0.31 documents compatibility with Bevy 0.20 and identifies itself as a server-authoritative multiplayer library for Bevy. Its package documentation lists prediction, interpolation, bandwidth management, lag compensation, and multiple network topologies. Lightyear's documentation also states a Rust 1.97.1 minimum for the Bevy 0.20 pairing. These facts make the combination a credible first proof-of-technology candidate; they do not prove that it meets the game's performance, content-authoring, or production requirements.
+
+Unreal remains a legitimate alternative. Unreal Engine 5.9 documentation describes Iris as experimental and advises caution when shipping with it. This does not disqualify Unreal: its existing generic replication path remains an option and must be evaluated fairly. Godot remains a possible lower-cost/open-source alternative; its 4.6 documentation includes dedicated-server export support. All engine comparisons must use the same representative workload.
+
+References:
+
+- [Bevy 0.20 release announcement](https://bevy.org/news/bevy-0-20/)
+- [Lightyear 0.31 package documentation](https://docs.rs/crate/lightyear/0.31.0)
+- [Unreal Engine 5.9 Iris documentation](https://dev.epicgames.com/documentation/unreal-engine/iris-replication-system-in-unreal-engine?lang=en-US)
+- [Godot 4.6 export documentation](https://docs.godotengine.org/en/4.6/tutorials/export/exporting_projects.html)
+- [Factorio multiplayer architecture reference](https://wiki.factorio.com/Multiplayer)
+- [Satisfactory dedicated-server reference](https://satisfactory.wiki.gg/wiki/Server)
+
+## 29.2 Dedicated server and factory simulation must be designed together
+
+Do not treat networking as a later wrapper around a single-player simulation. The server must own inventory, machine, resource, construction, permissions, combat, and persistence truth from the first multiplayer prototype. Clients should receive relevant state and render machine/conveyor animation locally; they should not require every visual item position to be replicated every frame.
+
+## 29.3 Avoid premature player-count promises
+
+The first functional network target is two to four real clients on one dedicated server. This proves shared state and interaction, not production capacity. A later benchmark must include synthetic clients and increasing machine/structure complexity before a production server population is selected.
+
+## 29.4 The development machine is a benchmark baseline, not a minimum spec
+
+The presently known Windows development machine (i7-9700, GTX 1660 Ti 6 GB, 48 GB RAM) is useful as a recorded test baseline. It does not establish minimum, recommended, or server hardware requirements. Benchmark reports must include exact OS, driver, build, settings, workload seed, and measurement method.
+
+# 30. First playable: locked scope candidates
+
+The first playable should prove one complete loop on a compact test map:
+
+**gather → craft → build → extract → process → transport → power → manufacture → cooperate/contest → save → restart → return.**
+
+The candidate scope includes one biome, a compact region, six basic raw-resource categories at most, a small construction kit, extractor, smelter, assembler, generator, one basic power network, one conveyor system, storage, simple permissions, two to four real clients, and a limited conflict/repair test. It excludes full voxel terrain, fluids, rail, complex vehicles, programmable logic, broad weapon catalogs, large-scale economy, multiple biomes, and full NPC factions.
+
+The exact catalog and acceptance criteria are defined in `02_FIRST_PLAYABLE_SPEC_v0.1.md`. This section is a summary, not a second competing specification.
+
+# 31. Required architecture decision records
+
+Before production lock, create and accept ADRs for:
+
+1. Engine and runtime.
+2. Client/server networking and replication policy.
+3. Industrial simulation representation and scheduling.
+4. World terrain, region, and generation/persistence model.
+5. Persistence backend, transaction boundaries, snapshot/journal format, and recovery policy.
+6. Content definition and validation pipeline.
+7. Build, CI, packaging, and server deployment baseline.
+
+Each ADR must include context, options, decision, evidence, consequences, rejected alternatives, migration impact, and revisit triggers.
+
+# 32. Definition of technical proof completion
+
+The proof-of-technology is complete only when the selected candidate has demonstrated:
+
+- A reproducible client and headless server build.
+- First-person movement and a representative outdoor scene.
+- Two or more clients sharing authoritative world state.
+- Server-validated interactions and inventory transactions.
+- A small industrial chain with item-conservation invariants.
+- Conveyor and power network behavior.
+- Save/load and crash-recovery behavior.
+- Network impairment and reconnect behavior.
+- Performance results at 100, 500, and 1,000 logical machine loads, with active/idle mixtures.
+- A maintainable content/asset authoring workflow.
+- Accepted ADRs for foundational choices.
+
+A failed candidate is an acceptable result if the experiment is reproducible and prevents a more expensive production mistake.
+
+# 33. Version and status note
+
+**Master Plan v0.2** is a consolidated planning baseline: it preserves the original vision and system inventory while adding the preproduction authority, technical clarifications, first-playable scope summary, required ADRs, and PoT exit criteria. The three companion specifications remain the detailed source of truth for their respective subjects. No implementation milestone is authorized merely by creating these documents.
+
+**End of Master Plan v0.2 source baseline**
+
+
+---
+
+# 34. Detailed gameplay and technical specifications
+
+The next design layer is contained in four companion documents:
+
+- `04_GAME_DESIGN_DOCUMENT_v0.1.md` — player experience, world, survival, economy, manufacturing, logistics, progression, multiplayer society, combat, UX, and validation questions.
+- `05_TECHNICAL_DESIGN_DOCUMENT_v0.1.md` — runtime boundaries, simulation model, industrial graph representations, world regions, networking, persistence, security, observability, and operations.
+- `06_PRODUCTION_ROADMAP_v0.1.md` — milestone dependencies, vertical-slice definition, delivery gates, CI, and release discipline.
+- `07_RISK_REGISTER_AND_TEST_STRATEGY_v0.1.md` — ranked risks, mitigations, automated verification, performance testing, security testing, and playtest measures.
+
+The GDD and TDD are drafts. They do not override the charter or accepted ADRs. Where a technical capability is not yet demonstrated, the TDD describes a design target and a test rather than claiming it already works.
+
+# 35. Design recommendation: protected settlement core, vulnerable industrial frontier
+
+For the first serious PvP ruleset experiment, test a settlement-core model. The settlement's core and essential protected storage should not be casually erased while owners are offline. Exposed outposts, remote machinery, vehicles, and cargo can remain vulnerable according to clear server rules. Major settlement attacks should have visible prerequisites, a defined conflict state, meaningful cost, and defender counterplay.
+
+This is not a final raid rule. It is the recommended test candidate because it preserves meaningful risk while reducing the chance that a player's entire long-term project is deleted during ordinary offline time. Compare it with more permissive and more protective models before selecting the default.
+
+# 36. Design recommendation: separate first playable from full world simulation
+
+The first playable uses one compact region, one biome, a small resource catalog, a small machine set, one conveyor system, one power network, simple group permissions, and a controlled conflict/repair interaction. It does not require rail, advanced fluids, complex vehicles, full voxel terrain, large NPC factions, or endgame megastructures.
+
+The full GDD explains how those later systems can fit together, but they must not be pulled into the first playable by default.
+
+# 37. Consolidated production sequence
+
+The recommended production sequence is:
+
+1. Approve charter and first-playable boundaries.
+2. Complete engine/toolchain and first-person content workflow PoT.
+3. Complete dedicated-server and multiplayer authority PoT.
+4. Complete industrial simulation and benchmark PoT.
+5. Complete world region and terrain PoT.
+6. Complete persistence and crash-recovery PoT.
+7. Accept architecture ADRs.
+8. Build the vertical slice.
+9. Complete and playtest the first playable.
+10. Expand world, progression, logistics, economy, and conflict through gated alpha milestones.
+11. Complete server operations, moderation, backup/restore, compatibility, and performance work before beta.
+12. Release only after the release candidate checklist passes.
+
+No calendar estimate is assigned until the project has a defined team/capacity and measured implementation throughput.
+
+**End of Master Plan v0.3**
+
+---
+
+# MASTER PLAN ADDENDUM — VERSION 0.4
+
+**Addendum date:** 8 December 2026  
+**Status:** Detailed systems-design package drafted; decisions remain subject to validation.
+
+## 28. Detailed systems design package
+
+The project now has a second detailed design layer covering the systems required to turn the product vision and first playable into a coherent full-game design. The new canonical supporting documents are:
+
+- `08_RESOURCE_ECONOMY_AND_RECIPE_CATALOG_v0.1.md`
+- `09_WORLD_GENERATION_AND_ENVIRONMENT_v0.1.md`
+- `10_MULTIPLAYER_SOCIETY_AND_CONFLICT_RULES_v0.1.md`
+- `11_PLAYER_EXPERIENCE_AND_UX_SPEC_v0.1.md`
+- `12_CONTENT_PIPELINE_AND_BALANCE_SPEC_v0.1.md`
+- `13_DESIGN_DECISIONS_AND_VALIDATION_MATRIX_v0.1.md`
+
+These documents are drafts for design review, not authorization to implement every listed item. The First Playable Specification remains the scope authority for the first playable.
+
+## 29. Economy and industrial progression
+
+The expanded catalog defines raw resources, refined materials, components, consumables, capital goods, and knowledge inputs. It proposes a tiered machine progression from manual extraction and basic processing through mechanization, industrial networks, chemical processing, advanced manufacturing, and civilization-scale projects.
+
+The catalog intentionally separates first-playable content from later content. Recipe values, durations, energy use, deposit distribution, and machine throughput remain tunable until validated through a balance simulator and playtests.
+
+A concrete unresolved ID conflict has been recorded: the First Playable Specification uses `resource.wood`; the expanded catalog proposes `resource.timber`. Canonical IDs must be reconciled before content schema freeze or persistent saves.
+
+The first-playable production chain is clarified as a candidate experiment: fuel-fired smelting, generator-powered extraction and assembly, and conveyors whose power dependency must be tested. This is a provisional design recommendation, not a locked rule.
+
+## 30. World and environment
+
+The world design now treats geography as a strategic system. Biomes should offer different resources, construction conditions, travel constraints, and industrial opportunities without making essential progression permanently dependent on one location. The world remains bounded and region-streamed as a provisional product direction.
+
+World generation must be seed/version based. Existing generated regions must not be silently regenerated after a generator update. Dormant simulation, region dimensions, resource regeneration, terrain deformation, and environmental effects require proof-of-technology or playtest evidence.
+
+## 31. Multiplayer society and conflict
+
+The multiplayer specification formalizes player identity, groups, roles, capability-based permissions, settlements, outposts, server profiles, trade integrity, conflict escalation, offline protection, and moderation requirements.
+
+The mixed-frontier protected-core model remains the candidate default, not a final raid policy. Exact conflict declaration, preparation period, damage envelope, loss rules, and offline protection require attacker/defender/solo/offline playtests. All profiles must communicate their material rule differences before players invest in a world.
+
+## 32. Player experience and UX
+
+The UX specification now covers first-session onboarding, interaction lifecycle, inventory and crafting, construction placement, machine diagnostics, logistics/power overlays, map information, permissions, trade, notifications, re-entry summaries, accessibility, and usability telemetry.
+
+The essential UX promise is that players can diagnose normal industrial failures in-game without relying on external spreadsheets or developer assistance.
+
+## 33. Content production and balance
+
+Content definitions must use stable IDs, explicit schema/content versions, known units, validated references, and a reproducible manifest. Data should express item/recipe/machine/technology values; code should preserve security and simulation invariants.
+
+The content pipeline must validate references, technology graphs, production cycles, asset availability, localization, scope tags, and migrations before a content bundle is accepted. Modding remains deferred until a security model and compatibility strategy are proven.
+
+## 34. Updated decision governance
+
+The new design decision register distinguishes established principles, provisional recommendations, unresolved decisions, deferred capabilities, and rejected options. This prevents prototype preferences from becoming undocumented production facts.
+
+No engine, world format, networking stack, region size, raid rule, or persistence strategy is considered permanently locked until its decision gate passes and the relevant ADR/DDR is accepted.
+
+## 35. Immediate planning sequence
+
+1. Review and approve the detailed design package at the concept/rule level.
+2. Reconcile first-playable item IDs and choose the canonical content schema.
+3. Simulate the first-playable recipe/economy graph and prove no free-output loops or inaccessible inputs exist.
+4. Prototype the first production chain, including fuel-fired smelting and both passive/powered conveyor alternatives.
+5. Produce greybox UX flows for construction, machine diagnosis, power, logistics, and group permissions.
+6. Define and run world/region persistence experiments.
+7. Run solo, small-group, offline-owner, attacker, defender, and moderator multiplayer scenarios.
+8. Complete the engine/networking/persistence proof-of-technology and record ADRs.
+9. Freeze the first-playable content list and authorize only its implementation.
+
+## 36. What is not yet complete
+
+This planning package does not yet contain final combat design, detailed building/structural-integrity rules, full vehicle and rail specifications, detailed NPC/ecology design, exact balance tables, complete asset production briefs, server economics/hosting budgets, distribution/monetization policy, or release operations runbooks. These are separate design workstreams and should be elaborated only when their dependencies and target milestone are clear.
+
+The project is still in preproduction. The plan is intended to make implementation safer and more measurable, not to imply that the game has been built or that the technical assumptions have been proven.
