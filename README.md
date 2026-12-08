@@ -125,3 +125,5 @@ Candidate definitions only; no production lock or implementation evidence.
 - [39 Integration and civilization projects](docs/39_INTEGRATION_RESOLUTIONS_AND_CIVILIZATION_PROJECTS_v0.1.md)
 - [40 Quantity-aware progression model](docs/40_QUANTITY_AWARE_PROGRESSION_MODEL_v0.1.md)
 - [Integration contracts](planning/integration-contracts.v0.1.json), [economy fixture](planning/economy-fixture.v0.1.json), [arithmetic report](planning/economy-report.v0.1.json), [planning-only tool](planning/tools/economy-ledger.mjs).
+
+- [41 Quality gates and acceptance test families](docs/41_QUALITY_GATES_AND_ACCEPTANCE_TEST_REGISTRY_v0.1.md), [test registry](planning/tests.v0.1.json). Candidate thresholds only; no runtime tests executed.
