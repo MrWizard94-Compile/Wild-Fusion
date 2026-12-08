@@ -1,6 +1,6 @@
 # WILD FUSION
 
-**Current candidate registry selection:** [93 baseline](93_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.12.md) and [manifest](../planning/current-baseline.v0.27.json). Prior sections historical; no freeze.
+**Current candidate registry selection:** [96 baseline](96_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.13.md) and [manifest](../planning/current-baseline.v0.28.json). Prior sections historical; no freeze.
 
 
 ## Detailed Systems Design Package — Read Me and Execution Order
@@ -268,8 +268,12 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 
 ## AI-native planning increment v0.26
 
-[88 Deep production planning](88_DEEP_PRODUCTION_PLANNING_AND_CONTRACT_BINDINGS_v0.1.md), [89 combined execution graph](89_COMBINED_EXECUTION_GRAPH_AND_FAIL_CLOSED_READINESS_v0.1.md), [90 current candidate baseline](93_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.12.md), [v0.26 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.26.md). Candidate overlay only, zero ready tasks.
+[88 Deep production planning](88_DEEP_PRODUCTION_PLANNING_AND_CONTRACT_BINDINGS_v0.1.md), [89 combined execution graph](89_COMBINED_EXECUTION_GRAPH_AND_FAIL_CLOSED_READINESS_v0.1.md), [90 current candidate baseline](96_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.13.md), [v0.26 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.26.md). Candidate overlay only, zero ready tasks.
 
 ## Deep planning v0.27
 
-[91 Foundation decomposition](91_ARCHITECTURE_PROOF_AND_FOUNDATION_TASK_DECOMPOSITION_v0.1.md) · [92 Evidence lifecycle](92_EVIDENCE_LIFECYCLE_AND_PHASED_DECISION_READINESS_v0.1.md) · [93 Candidate baseline](93_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.12.md). Graph v0.2 replaces v0.1 readiness; no freeze.
+[91 Foundation decomposition](91_ARCHITECTURE_PROOF_AND_FOUNDATION_TASK_DECOMPOSITION_v0.1.md) · [92 Evidence lifecycle](92_EVIDENCE_LIFECYCLE_AND_PHASED_DECISION_READINESS_v0.1.md) · [93 Candidate baseline](96_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.13.md). Graph v0.2 replaces v0.1 readiness; no freeze.
+
+## Deep planning v0.28
+
+[94 M6 decomposition](94_FIRST_PLAYABLE_DEEP_DECOMPOSITION_AND_ACCEPTANCE_MATRIX_v0.1.md) · [95 M6 graph and handoff](95_M6_EXECUTION_GRAPH_AND_CROSS_SYSTEM_HANDOFF_v0.1.md) · [96 Candidate baseline](96_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.13.md). Graph v0.3 supersedes v0.2 inventory; no freeze.
