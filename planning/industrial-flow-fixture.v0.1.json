@@ -1,0 +1,62 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_industrial_accounting",
+  "input_commit": "7d5d75ec6503556044fbcff9ebcd4156ede332a5",
+  "inputs": [
+    {
+      "path": "planning/industrial-catalog.v0.1.json",
+      "blob": "feee02107e1abe095ffa35ad94b1cadc85e44b2c"
+    },
+    {
+      "path": "planning/world-catalog.v0.1.json",
+      "blob": "7bb2563e97108ca3d94f242209f7027e1b49ce8a"
+    },
+    {
+      "path": "planning/player-catalog.v0.1.json",
+      "blob": "ed8388a9db7bb5374c61b0dab1a61796265a13db"
+    },
+    {
+      "path": "planning/operating-cost-report.v0.1.json",
+      "blob": "7f36cdac5682e63158e50eff6990bcdf60415481"
+    },
+    {
+      "path": "planning/integration-contracts.v0.1.json",
+      "blob": "167d679ac7c141bdd2ec637c91da5de0adaa93b4"
+    },
+    {
+      "path": "planning/first-playable-balance.v0.1.json",
+      "blob": "4cdf9100375a842e3168f34876fa1bf1561fb846"
+    }
+  ],
+  "days": 30,
+  "players": [
+    1,
+    4,
+    8
+  ],
+  "residue_slots": [
+    1,
+    2
+  ],
+  "active_seconds_per_day": [
+    600,
+    1800
+  ],
+  "reprocess_policies": [
+    "none",
+    "one_batch_per_player",
+    "demand_driven"
+  ],
+  "target_per_player_day": {
+    "material.plastic": 16,
+    "material.rubber": 6,
+    "material.rare_earth_concentrate": 4
+  },
+  "notes": [
+    "Post-capital chemistry stress; opening residue from peaceful historical capital/operating ledger. Opening other stock zero; no other historical stock transferred. Daily useful-product orders consumed at delivery and not claimed as revenue or progression.",
+    "Single candidate 10kW generator, one refinery and one chemical plant, all already built/unlocked. Serial jobs share active seconds; no parallelism, idle burn, network losses or actual extraction. Candidate 60 active seconds per coal, remaining cycle carries across days. All recipe inputs externally supplied just in time and counted; fuel is external input too.",
+    "Residue cap is dedicated hypothetical 1/2 stacks at catalog candidate stack size; not actual warehouse slots or machine output allocation. Primary products removed into orders; no output inventory except excess plastic/rubber/concentrate retained. Before a job, reserve capacity for all residue output; no overflow deletion. No new disposal sink.",
+    "Daily FIFO per product; deterministic priority reprocess, plastic, rubber, concentrate. Reprocess only while plastic backlog exceeds current plastic stock and residue/seconds available. Policy none/one per player/unbounded by policy but bounded by residue, demand and time. Virgin recipes run only when backlog remains. Partial final output batch held. Late orders remain pending; each due-day miss recorded once.",
+    "No actual map, stage unlock execution, input scarcity, fluid delivery, fuel supply, machinery wear, capital cost or player experience simulated. Not an optimized schedule or evidence of supported population."
+  ]
+}
