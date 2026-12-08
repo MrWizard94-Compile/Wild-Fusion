@@ -1,0 +1,275 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_logical_interfaces_not_code",
+  "input_commit": "acda9f620ea9ae1b6bafa2bcc28d61b82829f297",
+  "interfaces": [
+    {
+      "id": "IF-01",
+      "name": "command envelope",
+      "owner_wp": "WP-202",
+      "consumer_wps": [
+        "WP-201",
+        "WP-301",
+        "WP-402",
+        "WP-F-011"
+      ],
+      "fields": "actor/session, request ID, operation, target revision, schema version, bounded payload",
+      "outputs": "receipt or typed denial, no client state mutation",
+      "negative": "same ID same payload returns receipt; different payload rejects",
+      "phase": "candidate_contract_only",
+      "actual_schema": null,
+      "actual_path": null,
+      "adapter_command": null
+    },
+    {
+      "id": "IF-02",
+      "name": "typed stock and escrow",
+      "owner_wp": "WP-301",
+      "consumer_wps": [
+        "WP-302",
+        "WP-402",
+        "WP-F-004",
+        "WP-F-024"
+      ],
+      "fields": "container/source/item ID, integer amount, unit, revision, capacity, reservation ID",
+      "outputs": "atomic debit/credit/escrow and explicit source/sink",
+      "negative": "concurrent withdrawal, cancellation, overflow, restart",
+      "phase": "candidate_contract_only",
+      "actual_schema": null,
+      "actual_path": null,
+      "adapter_command": null
+    },
+    {
+      "id": "IF-03",
+      "name": "machine event lifecycle",
+      "owner_wp": "WP-302",
+      "consumer_wps": [
+        "WP-303",
+        "WP-402",
+        "WP-F-006",
+        "WP-F-007"
+      ],
+      "fields": "operation ID, recipe revision, input/output reservation, schedule epoch, power status",
+      "outputs": "one committed output receipt or typed blocked/cancelled state",
+      "negative": "stale completion and full buffer rejection",
+      "phase": "candidate_contract_only",
+      "actual_schema": null,
+      "actual_path": null,
+      "adapter_command": null
+    },
+    {
+      "id": "IF-04",
+      "name": "power allocation",
+      "owner_wp": "WP-303",
+      "consumer_wps": [
+        "WP-302",
+        "WP-402",
+        "WP-F-008",
+        "WP-F-018"
+      ],
+      "fields": "network revision, generation, demand, priority, interval, fuel remainder",
+      "outputs": "bounded allocation and persisted fuel debit",
+      "negative": "split/overload, exact interval and fuel balance",
+      "phase": "candidate_contract_only",
+      "actual_schema": null,
+      "actual_path": null,
+      "adapter_command": null
+    },
+    {
+      "id": "IF-05",
+      "name": "world/region identity",
+      "owner_wp": "WP-401",
+      "consumer_wps": [
+        "WP-403",
+        "WP-402",
+        "WP-F-010",
+        "WP-F-020"
+      ],
+      "fields": "seed, generator/config version, region ID, coordinates, source ID, edits",
+      "outputs": "stable baseline and delta, rejected attempt",
+      "negative": "generation order, boundary and no reroll",
+      "phase": "candidate_contract_only",
+      "actual_schema": null,
+      "actual_path": null,
+      "adapter_command": null
+    },
+    {
+      "id": "IF-06",
+      "name": "durable mutation",
+      "owner_wp": "WP-402",
+      "consumer_wps": [
+        "WP-201",
+        "WP-301",
+        "WP-302",
+        "WP-303",
+        "WP-403",
+        "WP-F-011"
+      ],
+      "fields": "transaction ID, expected revision, typed pre/post delta, durability class",
+      "outputs": "durable commit receipt or valid pre-state",
+      "negative": "kill before/after commit and ack, corrupt copy",
+      "phase": "candidate_contract_only",
+      "actual_schema": null,
+      "actual_path": null,
+      "adapter_command": null
+    },
+    {
+      "id": "IF-07",
+      "name": "authority handoff",
+      "owner_wp": "WP-403",
+      "consumer_wps": [
+        "WP-F-011",
+        "WP-F-024",
+        "WP-F-030"
+      ],
+      "fields": "region/entity ID, owner epoch, source/destination, escrow, checkpoint",
+      "outputs": "atomic authority transfer, stale epoch denial",
+      "negative": "restart in-flight, no dual owners",
+      "phase": "candidate_contract_only",
+      "actual_schema": null,
+      "actual_path": null,
+      "adapter_command": null
+    },
+    {
+      "id": "IF-08",
+      "name": "presentation projection",
+      "owner_wp": "WP-502",
+      "consumer_wps": [
+        "WP-503",
+        "WP-504",
+        "WP-F-009",
+        "WP-M6-UX"
+      ],
+      "fields": "read-only authoritative snapshot/events, relevance and revision, prediction tags",
+      "outputs": "display projection and reconciled intent only",
+      "negative": "stale state discarded, no direct mutation",
+      "phase": "candidate_contract_only",
+      "actual_schema": null,
+      "actual_path": null,
+      "adapter_command": null
+    },
+    {
+      "id": "IF-09",
+      "name": "evidence and lease",
+      "owner_wp": "WP-104",
+      "consumer_wps": [
+        "WP-000",
+        "WP-501",
+        "WP-502",
+        "G-M6",
+        "G-1.0"
+      ],
+      "fields": "task ID, revision, baseline, artifact hashes, actual commands, reviewer, lease scope",
+      "outputs": "verified evidence/receipt or typed nonpass",
+      "negative": "stale evidence, unverified reviewer, conflicting lease",
+      "phase": "candidate_contract_only",
+      "actual_schema": null,
+      "actual_path": null,
+      "adapter_command": null
+    },
+    {
+      "id": "IF-10",
+      "name": "content import and asset manifest",
+      "owner_wp": "WP-103",
+      "consumer_wps": [
+        "WP-503",
+        "WP-504",
+        "WP-M6-ART",
+        "WP-M6-AUDIO",
+        "WP-M6-UX"
+      ],
+      "fields": "stable asset ID, editable source, export/import settings, rights, budget, revision",
+      "outputs": "imported artifact/hash and inspection verdict",
+      "negative": "invalid socket, missing source/rights, budget failure",
+      "phase": "candidate_contract_only",
+      "actual_schema": null,
+      "actual_path": null,
+      "adapter_command": null
+    }
+  ],
+  "decision_gates": {
+    "M5": [
+      "D-01",
+      "D-17",
+      "D-37"
+    ],
+    "M2": [
+      "D-02"
+    ],
+    "M6": [
+      "D-03",
+      "D-14"
+    ],
+    "M3": [
+      "D-04",
+      "D-05",
+      "D-06",
+      "D-11",
+      "D-40"
+    ],
+    "M7": [
+      "D-07",
+      "D-13",
+      "D-18",
+      "D-24",
+      "D-25",
+      "D-27",
+      "D-28",
+      "D-29"
+    ],
+    "M4": [
+      "D-08",
+      "D-09",
+      "D-10"
+    ],
+    "M8": [
+      "D-12",
+      "D-19",
+      "D-20",
+      "D-21",
+      "D-22",
+      "D-23"
+    ],
+    "M10": [
+      "D-15",
+      "D-30",
+      "D-31",
+      "D-34",
+      "D-38"
+    ],
+    "POST-1.0": [
+      "D-16"
+    ],
+    "M9 conditional": [
+      "D-26"
+    ],
+    "M6+": [
+      "D-32"
+    ],
+    "M5/M9": [
+      "D-33"
+    ],
+    "PLAN-003": [
+      "D-35"
+    ],
+    "PLAN-004": [
+      "D-36",
+      "D-43"
+    ],
+    "M11": [
+      "D-39"
+    ],
+    "M5/M10": [
+      "D-41"
+    ],
+    "PLAN-006": [
+      "D-42"
+    ],
+    "PLAN-008": [
+      "D-44"
+    ]
+  },
+  "notes": [
+    "Field names are conceptual; exact types, schema, actual owners and path contracts require M5 lock. Producer-consumer links are not automatic parent DAG edges. WP-201/WP-202 and WP-302/WP-303 are sibling proofs; use shared approved candidate fixture/interface, integrate at gate, not wait on one another's acceptance. WP-402 durability adapter is later than M2/M3 proof; early probes test logical atomicity and explicit mock adapter only, final durable acknowledgement requires M4 and M6 real backend. WP-000 activation protocol depends on prefreeze evidence; WP-104 proves runtime harness after activation, not prerequisite for actual freeze."
+  ]
+}
