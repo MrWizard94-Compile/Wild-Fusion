@@ -181,3 +181,7 @@ Candidate definitions only; no production lock or implementation evidence.
 - [Cases v0.5](planning/extended-test-cases.v0.5.json), [bindings v0.8](planning/work-package-bindings.v0.8.json), [milestone bindings v0.2](planning/milestone-acceptance-bindings.v0.2.json).
 
 - [62 Current candidate planning baseline](docs/62_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.1.md), [v0.16 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.16.md).
+
+## Planning increment v0.17
+
+- [63 Combat and society requirements](docs/63_COMBAT_AND_SOCIETY_REQUIREMENT_NORMALIZATION_v0.1.md), [requirements v0.7](planning/requirements.v0.7.json), [tests v0.6](planning/tests.v0.6.json), [bindings v0.9](planning/work-package-bindings.v0.9.json). Draft only.

@@ -211,3 +211,7 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 [61 Finite reserves and resource stress fixture](61_FINITE_RESERVES_AND_RESOURCE_STRESS_FIXTURE_v0.1.md). Arithmetic only, no production authorized.
 
 [62 current candidate baseline](62_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.1.md); [v0.16 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.16.md).
+
+## AI-native planning increment v0.17
+
+[63 Combat and society requirements](63_COMBAT_AND_SOCIETY_REQUIREMENT_NORMALIZATION_v0.1.md). Draft.
