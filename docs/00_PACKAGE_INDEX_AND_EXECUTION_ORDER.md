@@ -1,6 +1,6 @@
 # WILD FUSION
 
-**Current candidate registry selection:** [83 baseline](83_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.8.md) and [manifest](../planning/current-baseline.v0.23.json). Prior sections historical; no freeze.
+**Current candidate registry selection:** [85 baseline](85_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.9.md) and [manifest](../planning/current-baseline.v0.24.json). Prior sections historical; no freeze.
 
 
 ## Detailed Systems Design Package — Read Me and Execution Order
@@ -257,3 +257,7 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 ## AI-native planning increment v0.23
 
 [82 Starter throughput corrected v0.2](82_STARTER_FACTORY_THROUGHPUT_AND_POWER_CONTRACT_v0.2.md), [83 current candidate baseline](83_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.8.md), [v0.23 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.23.md). Synthetic planning only; original v0.1 rejected.
+
+## AI-native planning increment v0.24
+
+[84 Freight, storage and fluid capacity](84_FREIGHT_STORAGE_AND_FLUID_CAPACITY_CONTRACT_v0.1.md), [85 current candidate baseline](85_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.9.md), [v0.24 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.24.md). Synthetic planning only; no accepted transport or storage policy.

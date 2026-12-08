@@ -1,6 +1,6 @@
 # Wild Fusion
 
-**Current planning entry point (v0.23):** [Candidate baseline and open gates](docs/83_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.8.md) · [Pinned registry manifest](planning/current-baseline.v0.23.json). Not a production freeze.
+**Current planning entry point (v0.24):** [Candidate baseline and open gates](docs/85_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.9.md) · [Pinned registry manifest](planning/current-baseline.v0.24.json). Not a production freeze.
 
 
 
@@ -234,3 +234,8 @@ Candidate definitions only; no production lock or implementation evidence.
 
 - [82 Starter factory throughput and power, corrected v0.2](docs/82_STARTER_FACTORY_THROUGHPUT_AND_POWER_CONTRACT_v0.2.md), [fixture](planning/starter-throughput-fixture.v0.2.json), [report and traces](planning/starter-throughput-report.v0.2.json), [bounds](planning/starter-throughput-bounds.v0.1.json), [tool](planning/tools/starter-throughput-screen-v0.2.mjs).
 - [83 Current candidate baseline](docs/83_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.8.md), [v0.23 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.23.md). Original starter throughput v0.1 results rejected; retained only for audit.
+
+## Planning increment v0.24
+
+- [84 Freight, storage and fluid capacity](docs/84_FREIGHT_STORAGE_AND_FLUID_CAPACITY_CONTRACT_v0.1.md), [fixture](planning/freight-storage-fixture.v0.1.json), [report and traces](planning/freight-storage-report.v0.1.json), [tool](planning/tools/freight-storage-screen.mjs).
+- [85 Current candidate baseline](docs/85_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.9.md), [v0.24 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.24.md).
