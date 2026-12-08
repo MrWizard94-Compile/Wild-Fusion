@@ -1,0 +1,83 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_bounded_fairness_screen",
+  "input_commit": "bd61453c9e79653afae93f58e9aba21ff6386296",
+  "inputs": [
+    {
+      "path": "planning/spatial-access-fixture.v0.1.json",
+      "blob": "a1fd589c8b9f045924495298386482048162bbf1"
+    },
+    {
+      "path": "planning/staged-demand-report.v0.1.json",
+      "blob": "d627164320d3777e7b90a386a53479d45b469abe"
+    },
+    {
+      "path": "planning/tools/staged-geography-screen.mjs",
+      "blob": "97dc4033a5ba73be13092e63dd5eb3fca56965b5"
+    }
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "masks": [
+    "historical_protected",
+    "unprotected"
+  ],
+  "policies": [
+    "resilient_nearest",
+    "balanced_pair",
+    "balanced_shift"
+  ],
+  "threshold_ratio": 2,
+  "shortlist": 5,
+  "offsets": [
+    1,
+    2,
+    -1
+  ],
+  "notes": [
+    "40 of original 100 seeds; no inference for untested seeds. Larger attempted factorial run timed out before completion; no results used.",
+    "One shifted start pair selected from fixed offsets by first valid open forest pair, before resource placement; no reroll or mask change. If none, mark shifted policy unavailable rather than copy baseline.",
+    "Pair strategy chooses first two sites from union of 5 nearest each start, minimax and balanced rankings plus 2 per biome. Remaining sites use nearest minimax order. Recompute ratios afterward.",
+    "Normal and fallback ratio compare each start's own nearest/second-nearest, not same physical outage or route cut. Absolute distance and paired degradation reported. No actual terrain or cost proof."
+  ]
+}

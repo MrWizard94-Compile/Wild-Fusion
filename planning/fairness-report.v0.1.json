@@ -1,0 +1,168 @@
+{
+  "schema_version": "0.1",
+  "status": "executed_synthetic_not_runtime",
+  "input_commit": "bd61453c9e79653afae93f58e9aba21ff6386296",
+  "layout_evaluations": 2880,
+  "spawn_search_groups": 160,
+  "summary": [
+    {
+      "mask": "historical_protected",
+      "policy": "resilient_nearest",
+      "total": 480,
+      "packed": 480,
+      "normal": 0,
+      "fallback": 2,
+      "both": 0,
+      "p95_normal_worst_m": 6656,
+      "p95_fallback_worst_m": 7168,
+      "p95_fallback_sum_m": 81408
+    },
+    {
+      "mask": "historical_protected",
+      "policy": "balanced_pair",
+      "total": 480,
+      "packed": 480,
+      "normal": 0,
+      "fallback": 12,
+      "both": 0,
+      "p95_normal_worst_m": 6656,
+      "p95_fallback_worst_m": 7168,
+      "p95_fallback_sum_m": 84992
+    },
+    {
+      "mask": "historical_protected",
+      "policy": "balanced_shift",
+      "total": 480,
+      "packed": 480,
+      "normal": 25,
+      "fallback": 22,
+      "both": 1,
+      "p95_normal_worst_m": 6400,
+      "p95_fallback_worst_m": 6912,
+      "p95_fallback_sum_m": 86016
+    },
+    {
+      "mask": "unprotected",
+      "policy": "resilient_nearest",
+      "total": 480,
+      "packed": 474,
+      "normal": 2,
+      "fallback": 8,
+      "both": 2,
+      "p95_normal_worst_m": 7168,
+      "p95_fallback_worst_m": 7680,
+      "p95_fallback_sum_m": 94464
+    },
+    {
+      "mask": "unprotected",
+      "policy": "balanced_pair",
+      "total": 480,
+      "packed": 474,
+      "normal": 25,
+      "fallback": 80,
+      "both": 6,
+      "p95_normal_worst_m": 7168,
+      "p95_fallback_worst_m": 7680,
+      "p95_fallback_sum_m": 98560
+    },
+    {
+      "mask": "unprotected",
+      "policy": "balanced_shift",
+      "total": 480,
+      "packed": 462,
+      "normal": 34,
+      "fallback": 58,
+      "both": 11,
+      "p95_normal_worst_m": 6912,
+      "p95_fallback_worst_m": 7424,
+      "p95_fallback_sum_m": 92672
+    }
+  ],
+  "paired": [
+    {
+      "mask": "historical_protected",
+      "policy": "balanced_pair",
+      "comparable": 480,
+      "farther": 456,
+      "closer": 16,
+      "newPass": 0,
+      "lostPass": 0
+    },
+    {
+      "mask": "historical_protected",
+      "policy": "balanced_shift",
+      "comparable": 480,
+      "farther": 388,
+      "closer": 73,
+      "newPass": 1,
+      "lostPass": 0
+    },
+    {
+      "mask": "unprotected",
+      "policy": "balanced_pair",
+      "comparable": 474,
+      "farther": 439,
+      "closer": 26,
+      "newPass": 6,
+      "lostPass": 2
+    },
+    {
+      "mask": "unprotected",
+      "policy": "balanced_shift",
+      "comparable": 456,
+      "farther": 184,
+      "closer": 267,
+      "newPass": 11,
+      "lostPass": 2
+    }
+  ],
+  "row_columns": [
+    "extent",
+    "mask",
+    "seed",
+    "players",
+    "alt_sulfur",
+    "policy",
+    "offset",
+    "packed",
+    "placed",
+    "normal",
+    "fallback",
+    "both",
+    "normal_violations",
+    "fallback_violations",
+    "normal_worst_m",
+    "fallback_worst_m",
+    "normal_sum_m",
+    "fallback_sum_m",
+    "issues"
+  ],
+  "row_shards": [
+    "planning/fairness-results/rows-1.json",
+    "planning/fairness-results/rows-2.json"
+  ],
+  "spawn_attempt_columns": [
+    "extent",
+    "mask",
+    "seed",
+    "offset_checks",
+    "chosen_offset"
+  ],
+  "spawn_attempts_path": "planning/fairness-results/spawn-attempts.json",
+  "sample_metric_columns": [
+    "resource_id",
+    "nearest_ratio",
+    "second_nearest_ratio",
+    "max_nearest_m",
+    "max_second_m",
+    "sum_nearest_m",
+    "sum_second_m"
+  ],
+  "samples_path": "planning/fairness-results/sample-layouts.json",
+  "notes": [
+    "40 of original 100 seeds; no inference for untested seeds. Larger attempted factorial run timed out before completion; no results used.",
+    "One shifted start pair selected from fixed offsets by first valid open forest pair, before resource placement; no reroll or mask change. If none, mark shifted policy unavailable rather than copy baseline.",
+    "Pair strategy chooses first two sites from union of 5 nearest each start, minimax and balanced rankings plus 2 per biome. Remaining sites use nearest minimax order. Recompute ratios afterward.",
+    "Normal and fallback ratio compare each start's own nearest/second-nearest, not same physical outage or route cut. Absolute distance and paired degradation reported. No actual terrain or cost proof."
+  ]
+}
