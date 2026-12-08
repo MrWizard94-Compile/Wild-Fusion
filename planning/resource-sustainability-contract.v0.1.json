@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "baseline": "bcd55fda8449c129e03718c48cddca86feeadafe",
+  "status": "proposed_D-07_D-08_D-10_D-36",
+  "ordinary_nodes": "Finite deposits and POI salvage remain finite and persistent. Wood, biomass, water replenish only by scheduled bounded ledger. No unload, restart, ownership or client-request reset.",
+  "reserve_candidate": "M7+ public reserve sectors with prevalidated compatible terrain, independent access routes and fixed extraction slots. A fully depleted reserve slot may generate one new finite instance after 24 active-world hours candidate, with versioned ordinal, stable ID, scheduled server authority and maximum quantity from original deposit definition. Old node tombstone retained; no regeneration inside a player build, no displacement of claim or cargo, no unbounded new world extent. Expose clearly as a rotating public reserve mechanism distinct from finite private nodes. If eligibility/geometry fails, block and report capacity problem; never spawn resources to silently satisfy demand. Reserve slots count against map and performance envelope.",
+  "quota": "Fixed site count/renewal rate selected before seed validation using declared supported player/workload. At least two independent accessible sites for essential materials; stress loss of one. Candidate daily wood/biomass 10% of min-capacity fixture, water 25%, not final balance. Sulfur public alternative in geothermal corridor or approved distinct sample source; not forced hazardous gear or PvP. Keep safe hand gathering, scrap/repair and fuel access. No unconditional promise of infinite output; if reserve scheme fails geography/fairness or feels artificial, compare replenishment, salvage/recycling and controlled expansion alternatives under D-07.",
+  "monitoring": [
+    "remaining stock and source/sink by typed unit",
+    "new seam ordinal and reason",
+    "site accessibility and claim/corridor mask",
+    "unserved demand and depletion forecast",
+    "manual effort and transport time",
+    "fuel/repair recovery availability",
+    "abuse via reload, claim, depletion, multi-client reservation or generation"
+  ],
+  "rail_cost_delta": {
+    "baseline_segments": 10,
+    "candidate_segments": 32,
+    "additional_segments": 22,
+    "additional_direct_materials": {
+      "material.steel_ingot": 88,
+      "material.concrete": 44
+    },
+    "note": "Direct bill-of-material delta only; prior seven-stage ledger and current resource fixture exclude this increase and other route/station geometry changes. Re-run full upstream model before accepting D-26/D-36."
+  },
+  "status_limits": [
+    "Arithmetic stress test uses abstract accessible stocks; no map, actual elapsed time, storage, transport, machinery, claims, combat, concurrency or economy simulation.",
+    "No real player population claim, no long-term sustainability proof, and no accepted reserve mechanism."
+  ]
+}

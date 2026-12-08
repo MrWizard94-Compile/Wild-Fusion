@@ -1,0 +1,152 @@
+{
+  "schema_version": "0.1",
+  "baseline": "bcd55fda8449c129e03718c48cddca86feeadafe",
+  "status": "candidate_arithmetic_stress_fixture",
+  "days": 30,
+  "cohorts": [
+    1,
+    4,
+    8
+  ],
+  "initial_sites_per_resource": 2,
+  "reserve_delay_days": 1,
+  "extra_daily_per_player": {
+    "resource.iron_ore": 120,
+    "resource.coal": 40,
+    "resource.scrap": 2
+  },
+  "demand": "Prior seven-stage raw acquisition budget per player evenly apportioned across 30 active days, plus an independent 10-minute-per-day full starter iron chain (120 ore, 40 coal) and 2 scrap repair allowance per player. This intentionally stacks workloads; not predicted gameplay, population promise or actual economic demand. No M6 renewal mechanism.",
+  "deposits": [
+    {
+      "id": "deposit.wood",
+      "item": "resource.wood",
+      "unit": "item",
+      "capacity": 80,
+      "renewal": "bounded_regrowth",
+      "progression_quantity": 48,
+      "daily_regrowth": 8
+    },
+    {
+      "id": "deposit.stone",
+      "item": "resource.stone",
+      "unit": "item",
+      "capacity": 120,
+      "renewal": "finite",
+      "progression_quantity": 120,
+      "daily_regrowth": 0
+    },
+    {
+      "id": "deposit.iron_ore",
+      "item": "resource.iron_ore",
+      "unit": "item",
+      "capacity": 100,
+      "renewal": "finite",
+      "progression_quantity": 1296,
+      "daily_regrowth": 0
+    },
+    {
+      "id": "deposit.copper_ore",
+      "item": "resource.copper_ore",
+      "unit": "item",
+      "capacity": 80,
+      "renewal": "finite",
+      "progression_quantity": 292,
+      "daily_regrowth": 0
+    },
+    {
+      "id": "deposit.coal",
+      "item": "resource.coal",
+      "unit": "item",
+      "capacity": 150,
+      "renewal": "finite",
+      "progression_quantity": 819,
+      "daily_regrowth": 0
+    },
+    {
+      "id": "deposit.scrap",
+      "item": "resource.scrap",
+      "unit": "item",
+      "capacity": 40,
+      "renewal": "finite",
+      "progression_quantity": 24,
+      "daily_regrowth": 0
+    },
+    {
+      "id": "deposit.water",
+      "item": "resource.water",
+      "unit": "L",
+      "capacity": 1000,
+      "renewal": "bounded_replenishment",
+      "progression_quantity": 84,
+      "daily_regrowth": 250
+    },
+    {
+      "id": "deposit.silica",
+      "item": "resource.silica",
+      "unit": "item",
+      "capacity": 150,
+      "renewal": "finite",
+      "progression_quantity": 57,
+      "daily_regrowth": 0
+    },
+    {
+      "id": "deposit.limestone",
+      "item": "resource.limestone",
+      "unit": "item",
+      "capacity": 150,
+      "renewal": "finite",
+      "progression_quantity": 33,
+      "daily_regrowth": 0
+    },
+    {
+      "id": "deposit.sulfur",
+      "item": "resource.sulfur",
+      "unit": "item",
+      "capacity": 60,
+      "renewal": "finite",
+      "progression_quantity": 4,
+      "daily_regrowth": 0
+    },
+    {
+      "id": "deposit.crude_oil",
+      "item": "resource.crude_oil",
+      "unit": "L",
+      "capacity": 300,
+      "renewal": "finite",
+      "progression_quantity": 124,
+      "daily_regrowth": 0
+    },
+    {
+      "id": "deposit.biomass",
+      "item": "resource.biomass",
+      "unit": "item",
+      "capacity": 80,
+      "renewal": "bounded_regrowth",
+      "progression_quantity": 6,
+      "daily_regrowth": 8
+    },
+    {
+      "id": "deposit.bauxite",
+      "item": "resource.bauxite",
+      "unit": "item",
+      "capacity": 80,
+      "renewal": "finite",
+      "progression_quantity": 44,
+      "daily_regrowth": 0
+    },
+    {
+      "id": "deposit.rare_earth_ore",
+      "item": "resource.rare_earth_ore",
+      "unit": "item",
+      "capacity": 60,
+      "renewal": "finite",
+      "progression_quantity": 68,
+      "daily_regrowth": 0
+    }
+  ],
+  "policies": {
+    "finite": "Ordinary finite nodes stay finite forever. Hypothetical public reserve slots expose one distinct new finite seam instance no earlier than next active-world day after depletion. No replacement of ordinary player mines; no client-triggered reroll. Access, placement and geographic viability must be proven.",
+    "renewable": "Bounded regrowth/replenishment daily up to original capacity, only scheduled once per day; persist next ordinal and capacity.",
+    "resilience": "Compare min-capacity sites; one unavailable site for entire fixture in resilience runs; scale fixed counts before world creation, not on player request."
+  }
+}
