@@ -224,3 +224,7 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 [67 Player and freight milestone reconciliation](67_PLAYER_AND_FREIGHT_MILESTONE_RECONCILIATION_v0.1.md).
 
 [68 Current candidate baseline](68_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.2.md); [v0.17 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.17.md).
+
+## AI-native planning increment v0.18
+
+[69 Economy and world requirements](69_ECONOMY_AND_WORLD_REQUIREMENT_NORMALIZATION_v0.1.md). Draft.

@@ -194,3 +194,7 @@ Candidate definitions only; no production lock or implementation evidence.
 - [67 Player and freight milestone reconciliation](docs/67_PLAYER_AND_FREIGHT_MILESTONE_RECONCILIATION_v0.1.md), [milestone bindings v0.3](planning/milestone-acceptance-bindings.v0.3.json).
 
 - [68 Current candidate planning baseline](docs/68_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.2.md), [v0.17 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.17.md).
+
+## Planning increment v0.18
+
+- [69 Economy and world requirements](docs/69_ECONOMY_AND_WORLD_REQUIREMENT_NORMALIZATION_v0.1.md), [requirements v0.8](planning/requirements.v0.8.json), [tests v0.7](planning/tests.v0.7.json), [bindings v0.11](planning/work-package-bindings.v0.11.json), [conflicts](planning/economy-world-conflicts.v0.1.json).

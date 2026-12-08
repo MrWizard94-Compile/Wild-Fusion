@@ -1,0 +1,42 @@
+{
+  "baseline": "f12b5295f0891d2d80b165c5e2abcae88a2981cb",
+  "status": "candidate_unaccepted",
+  "issues": [
+    {
+      "id": "EW-01",
+      "issue": "08 lists FP water, plate/rod and alternative recipe inputs; 02 and 30 exclude industrial water/plate/rod and set exact starter recipes",
+      "decision": "D-06/D-14/D-36",
+      "proposal": "Keep 02 starter boundary, water scenery only; no hydration system; 30 exact candidate numerical fixture. Water as typed M7 sample."
+    },
+    {
+      "id": "EW-02",
+      "issue": "09 requires essentials not exclusive to one biome; sulfur catalog geothermal only",
+      "decision": "D-07/D-08",
+      "proposal": "Two separate geothermal regions and a safe public approach meet geographic resilience but not literal multi-biome rule; propose low-grade sulfur seam in coal basin (catalog change and art/terrain review) or explicit alternative source. Test both; no silent acceptance."
+    },
+    {
+      "id": "EW-03",
+      "issue": "08 mentions uranium, drones/robotic cells and broader consumables; 29 defers or omits",
+      "decision": "D-36",
+      "proposal": "No nuclear, aircraft or robotics expansion by implication; explicit deferred classification, preserve bounded control."
+    },
+    {
+      "id": "EW-04",
+      "issue": "09 includes coastal and survival refill; scope 29 defers coast, no hydration",
+      "decision": "D-14/D-36",
+      "proposal": "Keep five biome candidate, coast/waterways transport deferred; M6 dry-land survival baseline."
+    },
+    {
+      "id": "EW-05",
+      "issue": "08 expects positive-cycle and byproduct checks; prior arithmetic ledger excludes reprocess recipe and assumes storage",
+      "decision": "D-40",
+      "proposal": "Add explicit cycle and residue capacity audit; no claim full economy safety from reachability."
+    },
+    {
+      "id": "EW-06",
+      "issue": "09 starting fairness and persistent population vs 61 abstract reserve counts",
+      "decision": "D-07/D-08/D-15",
+      "proposal": "Test candidate spatial fixtures with two distinct resource regions, safe corridors, one unavailable site; actual generator, settlement capacity, travel and player fairness require evidence."
+    }
+  ]
+}
