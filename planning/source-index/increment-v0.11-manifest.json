@@ -1,0 +1,27 @@
+{
+  "baseline": "513a5270452b383e9b2f3a76e2b83dac4a7169c4",
+  "previous_baseline": "edb8dbfddb5008350d772189453fec7c761d4f95",
+  "status": "mechanical_inventory_not_semantic_audit",
+  "changed_document_revisions": 21,
+  "nonblank_lines": 1121,
+  "shards": [
+    {
+      "path": "planning/source-index/07-increment-navigation.json",
+      "blob": "ccff36479faea935888491e7e010bbe0321d6d3a",
+      "documents": 7,
+      "lines": 269
+    },
+    {
+      "path": "planning/source-index/08-increment-content.json",
+      "blob": "6756ad313e848328c5e9c3406a97b83a99e95476",
+      "documents": 7,
+      "lines": 561
+    },
+    {
+      "path": "planning/source-index/09-increment-integration.json",
+      "blob": "741ff678826d3adef5dc573bb73835684dd99ef6",
+      "documents": 7,
+      "lines": 291
+    }
+  ]
+}

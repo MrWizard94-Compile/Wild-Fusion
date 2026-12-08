@@ -169,3 +169,7 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 [Addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.11.md), [39 integration](39_INTEGRATION_RESOLUTIONS_AND_CIVILIZATION_PROJECTS_v0.1.md), [40 economy](40_QUANTITY_AWARE_PROGRESSION_MODEL_v0.1.md). Proposed, no runtime acceptance.
 
 [41 quality gates/test families](41_QUALITY_GATES_AND_ACCEPTANCE_TEST_REGISTRY_v0.1.md); structured registry under planning/; PLAN-007 draft only.
+
+## AI-native planning increment v0.12
+
+[42 AI production capability](42_AI_PRODUCTION_CAPABILITY_AND_RESOURCE_CONTRACT_v0.1.md), [43 work-package graph](43_PRODUCTION_WORK_PACKAGE_DEPENDENCY_GRAPH_v0.1.md). Graph is draft, all production blocked pending freeze.

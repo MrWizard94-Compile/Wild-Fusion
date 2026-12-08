@@ -1,0 +1,228 @@
+{
+  "schema_version": "0.1",
+  "baseline": "513a5270452b383e9b2f3a76e2b83dac4a7169c4",
+  "status": "draft_capabilities_unverified_for_production",
+  "capabilities": [
+    {
+      "id": "CAP-01",
+      "name": "Repository and publication",
+      "role": "producer/integration",
+      "probe": "Read pinned tree, commit planning fixture, compare remote hash, reject stale lease; verify allowed branches and no open PR",
+      "tool_class": "Git CLI or authorized GitHub API; never require either specific vendor",
+      "status": "Observed remote planning publication; stale lease negative test and production use not yet verified",
+      "verified_for_production": false,
+      "fallback": "Local patch + authenticated integrator; never claim push if denied",
+      "test": "T-CAPABILITY",
+      "evidence": []
+    },
+    {
+      "id": "CAP-02",
+      "name": "Build and shell execution",
+      "role": "engineer/build",
+      "probe": "Clean isolated checkout, toolchain lock, build two deterministic test artifacts, capture exit status/stdout and hashes",
+      "tool_class": "Agent-controlled shell, compiler, package manager and filesystem",
+      "status": "Unverified production environment",
+      "verified_for_production": false,
+      "fallback": "Route to build-capable agent; no text-only completion",
+      "test": "T-CAPABILITY",
+      "evidence": []
+    },
+    {
+      "id": "CAP-03",
+      "name": "Automated tests and planning validation",
+      "role": "QA",
+      "probe": "Execute positive and intentional negative fixtures; pin seed; compare raw logs and exit code; repeat on clean checkout",
+      "tool_class": "Runtime test framework and deterministic planning validator",
+      "status": "Planning JS arithmetic observed; actual game/test harness unverified",
+      "verified_for_production": false,
+      "fallback": "Separate QA runner; retain logs",
+      "test": "T-CAPABILITY",
+      "evidence": []
+    },
+    {
+      "id": "CAP-04",
+      "name": "Engine and graphics runtime",
+      "role": "engineer/render QA",
+      "probe": "Build and run interactive representative scene, record actual framebuffer, frame timings, input and crash logs; headless server separately",
+      "tool_class": "Supported local/remote GPU and GUI; engine selected by D-01",
+      "status": "Unverified; GPU/access not assumed",
+      "verified_for_production": false,
+      "fallback": "Approved alternative engine/device; block if none",
+      "test": "T-CAPABILITY",
+      "evidence": []
+    },
+    {
+      "id": "CAP-05",
+      "name": "3D source and runtime mesh",
+      "role": "art/technical art",
+      "probe": "Author one machine with editable geometry/materials, UV, LOD, collision, sockets and import; compare scale and runtime capture",
+      "tool_class": "Agent-driven Blender-compatible or equivalent scriptable DCC/exporter",
+      "status": "Unverified; concept images do not satisfy",
+      "verified_for_production": false,
+      "fallback": "Procedural modeling or approved DCC; never substitute flat image",
+      "test": "T-CAPABILITY",
+      "evidence": []
+    },
+    {
+      "id": "CAP-06",
+      "name": "Original concept and image production",
+      "role": "art",
+      "probe": "Produce three comparable original style boards, edit source, preserve provenance and compare readability; actual visual inspection",
+      "tool_class": "Image generation or procedural/digital illustration with rights and source control",
+      "status": "Unverified for project",
+      "verified_for_production": false,
+      "fallback": "Agent-authored vector/procedural concepts; if no visual evaluator, hold decision",
+      "test": "T-CAPABILITY",
+      "evidence": []
+    },
+    {
+      "id": "CAP-07",
+      "name": "Rigging and animation",
+      "role": "technical art",
+      "probe": "Rig one character and creature, skin weights and named clips, attach equipment, export and inspect in runtime",
+      "tool_class": "Scriptable rigging/animation toolchain",
+      "status": "Unverified",
+      "verified_for_production": false,
+      "fallback": "Procedural animation with explicit rig/clip contract; no placeholder acceptance",
+      "test": "T-CAPABILITY",
+      "evidence": []
+    },
+    {
+      "id": "CAP-08",
+      "name": "Audio/music generation and inspection",
+      "role": "audio",
+      "probe": "Original lossless masters and editable stems/session, loop/caption metadata; import, listen and measure actual mix, clipping and voice counts",
+      "tool_class": "Audio synthesis/DAW/scriptable editor and audio-capable evaluator",
+      "status": "Unverified; text description not evidence",
+      "verified_for_production": false,
+      "fallback": "Procedural original sound/music, independent capable listener; block subjective gate if unavailable",
+      "test": "T-CAPABILITY",
+      "evidence": []
+    },
+    {
+      "id": "CAP-09",
+      "name": "UI and visual accessibility",
+      "role": "UX/QA",
+      "probe": "Render UI in runtime at fixture resolutions/scales, keyboard navigation, error states, captions and pseudo-locale; capture images",
+      "tool_class": "Runtime GUI automation and accessible inspection",
+      "status": "Unverified",
+      "verified_for_production": false,
+      "fallback": "Manual-like agent computer-use or deterministic input harness; actual captures mandatory",
+      "test": "T-CAPABILITY",
+      "evidence": []
+    },
+    {
+      "id": "CAP-10",
+      "name": "Networking and multiple clients",
+      "role": "network QA",
+      "probe": "Run dedicated server and 2–4 real clients, impairment and reconnect, separate synthetic load; inspect network logs",
+      "tool_class": "Local/remote process orchestration, network simulator, permitted ports",
+      "status": "Unverified",
+      "verified_for_production": false,
+      "fallback": "Isolated local loopback clients and impairment proxy if compliant; no synthetic-only acceptance",
+      "test": "T-CAPABILITY",
+      "evidence": []
+    },
+    {
+      "id": "CAP-11",
+      "name": "Persistence, crash and security testing",
+      "role": "QA/security",
+      "probe": "Kill process at transaction boundaries, restore, migrate, fuzz unauthorized requests and audit output",
+      "tool_class": "Isolated disposable test environment and fault injection",
+      "status": "Unverified",
+      "verified_for_production": false,
+      "fallback": "Dedicated fault-injection runner; never test on public/live data without authorization",
+      "test": "T-CAPABILITY",
+      "evidence": []
+    },
+    {
+      "id": "CAP-12",
+      "name": "Performance profiling and soak",
+      "role": "performance",
+      "probe": "Measure actual CPU/GPU/frame/server timings, RAM/VRAM, load and 24h candidate soak; preserve raw telemetry",
+      "tool_class": "Named reference hardware, metrics collectors, sufficient compute/storage/time",
+      "status": "Unverified; exact hardware and availability unknown",
+      "verified_for_production": false,
+      "fallback": "Smaller authorized benchmark first; cannot advertise untested target",
+      "test": "T-CAPABILITY",
+      "evidence": []
+    },
+    {
+      "id": "CAP-13",
+      "name": "Asset/content manifest and rights",
+      "role": "content/build",
+      "probe": "Validate stable IDs, source/export hashes, licenses, scope, reference integrity and migration; negative rights fixture",
+      "tool_class": "Hashing, file/schema inspection, provenance ledger",
+      "status": "Structural registry checks observed; asset rights/runtime unknown",
+      "verified_for_production": false,
+      "fallback": "Quarantine missing rights; regenerate original asset",
+      "test": "T-CAPABILITY",
+      "evidence": []
+    },
+    {
+      "id": "CAP-14",
+      "name": "Independent review and task rehydration",
+      "role": "reviewer",
+      "probe": "Fresh separate invocation receives task packet only, reproduces actual evidence, challenges failure and verifies diff",
+      "tool_class": "Separate review invocation with necessary inspection tools and repo access",
+      "status": "Not independently demonstrated",
+      "verified_for_production": false,
+      "fallback": "Route to another capable agent/invocation; self-review cannot count",
+      "test": "T-CAPABILITY",
+      "evidence": []
+    },
+    {
+      "id": "CAP-15",
+      "name": "Packaging and operating systems",
+      "role": "release",
+      "probe": "Clean install/update/uninstall client and dedicated server, backup restore and rollback on declared OS",
+      "tool_class": "Authorized disposable Windows/server environment and packaging tools",
+      "status": "Unverified",
+      "verified_for_production": false,
+      "fallback": "Produce private candidate artifacts, block unsupported platform",
+      "test": "T-CAPABILITY",
+      "evidence": []
+    },
+    {
+      "id": "CAP-16",
+      "name": "External hosting/distribution/legal",
+      "role": "release/operations",
+      "probe": "Verify approved account permissions, resource ceiling, publication/commercial terms and incident process",
+      "tool_class": "Explicit external permissions; no credential storage in repo",
+      "status": "Not authorized; no spending/publication",
+      "verified_for_production": false,
+      "fallback": "Private release-ready package; external publication blocked, not faked",
+      "test": "T-CAPABILITY",
+      "evidence": []
+    }
+  ],
+  "envelope": {
+    "status": "proposed_pending_PLAN-006_and_freeze",
+    "incremental_external_spend_usd": 0,
+    "purchases": "prohibited without explicit external authorization",
+    "public_release": "not authorized",
+    "production_compute": "unknown; must inventory actual machine, quota, storage and access",
+    "per_package_candidate": {
+      "same_approach_attempts": 3,
+      "distinct_approaches": 2,
+      "max_concurrent_writers_per_lease": 1,
+      "checkpoint_after_each_attempt": true
+    },
+    "budget_rule": "Before assignment reserve actual time/compute/storage quota; stop at first exhausted bound; unknown ceiling blocks assignment, not permission to assume unlimited. No schedule or cost forecast until representative accepted yield measured.",
+    "measurement": {
+      "samples_per_family": 3,
+      "metrics": [
+        "attempt count",
+        "accepted outputs",
+        "rework minutes",
+        "generation and verification elapsed time",
+        "peak RAM/VRAM and disk",
+        "actual incremental cost",
+        "source editability/import success",
+        "review rejection reasons"
+      ],
+      "yield_formula": "accepted deliverables / attempted deliverables",
+      "capacity_formula": "measured accepted deliverables per available resource unit; use conservative observed yield, report range and unknowns"
+    }
+  }
+}

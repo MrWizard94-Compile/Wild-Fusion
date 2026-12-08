@@ -127,3 +127,9 @@ Candidate definitions only; no production lock or implementation evidence.
 - [Integration contracts](planning/integration-contracts.v0.1.json), [economy fixture](planning/economy-fixture.v0.1.json), [arithmetic report](planning/economy-report.v0.1.json), [planning-only tool](planning/tools/economy-ledger.mjs).
 
 - [41 Quality gates and acceptance test families](docs/41_QUALITY_GATES_AND_ACCEPTANCE_TEST_REGISTRY_v0.1.md), [test registry](planning/tests.v0.1.json). Candidate thresholds only; no runtime tests executed.
+
+## Planning increment v0.12
+
+- [42 AI production capabilities and resources](docs/42_AI_PRODUCTION_CAPABILITY_AND_RESOURCE_CONTRACT_v0.1.md), [capability registry](planning/capabilities.v0.1.json).
+- [43 Production work-package graph](docs/43_PRODUCTION_WORK_PACKAGE_DEPENDENCY_GRAPH_v0.1.md), [work-package registry](planning/work-packages.v0.1.json).
+- [Incremental source index](planning/source-index/increment-v0.11-manifest.json). Draft only; no production authorized.
