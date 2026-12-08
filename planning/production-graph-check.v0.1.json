@@ -1,0 +1,74 @@
+{
+  "baseline": "6d0026a8eab05dda7dd2749069e0b6a44ed5cd09",
+  "status": "executed_structural_planning_check_not_independent_review",
+  "result": {
+    "positive": {
+      "packages": 86,
+      "capabilities": 16,
+      "requirements": 48,
+      "tests": 41,
+      "features": 43,
+      "decisions": 44,
+      "asset_bundles": 241,
+      "deliverable_slots": 1292,
+      "rooted_packages": 86,
+      "production_ready": 0
+    },
+    "negatives": [
+      {
+        "id": "cycle",
+        "result": "rejected",
+        "reason": "cycle: WP-101"
+      },
+      {
+        "id": "orphan dependency",
+        "result": "rejected",
+        "reason": "orphan dependency: WP-MISSING"
+      },
+      {
+        "id": "freeze bypass",
+        "result": "rejected",
+        "reason": "freeze bypass: WP-101"
+      },
+      {
+        "id": "missing freeze prerequisite",
+        "result": "rejected",
+        "reason": "missing freeze prerequisite"
+      },
+      {
+        "id": "unauthorized publishing",
+        "result": "rejected",
+        "reason": "missing publication authorization"
+      },
+      {
+        "id": "orphan capability",
+        "result": "rejected",
+        "reason": "orphan capability: CAP-UNKNOWN"
+      },
+      {
+        "id": "wrong asset scope",
+        "result": "rejected",
+        "reason": "asset owner scope/role mismatch asset.icon.resource.wood.deliverable.01"
+      },
+      {
+        "id": "duplicate slot",
+        "result": "rejected",
+        "reason": "duplicate or missing slot: asset.icon.resource.wood.deliverable.01"
+      },
+      {
+        "id": "missing feature edge",
+        "result": "rejected",
+        "reason": "missing feature edge F-007 F-006"
+      },
+      {
+        "id": "orphan requirement test",
+        "result": "rejected",
+        "reason": "orphan requirement test: T-MISSING"
+      }
+    ]
+  },
+  "limitations": [
+    "JS evaluated in current authoring environment, not external Node or independent agent.",
+    "Checks references, draft state, root dependency paths, asset ownership and selected negative cases; does not prove semantic completeness, actual capability, resource allocation, full readiness logic or executable tasks."
+  ]
+}

@@ -137,3 +137,5 @@ Candidate definitions only; no production lock or implementation evidence.
 - [44 Asset ownership and deliverable slots](docs/44_ASSET_OWNERSHIP_AND_DELIVERABLE_SLOTS_v0.1.md), [asset ownership registry](planning/asset-ownership.v0.1.json).
 - [45 Requirements normalization pilot](docs/45_REQUIREMENTS_NORMALIZATION_PILOT_v0.1.md), [requirement register v0.2](planning/requirements.v0.2.json).
 - [Autonomy addendum v0.12](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.12.md).
+
+- [Production graph structural check](planning/production-graph-check.v0.1.json) and [planning-only validator](planning/tools/validate-production-graph.mjs). No game code or freeze.
