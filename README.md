@@ -166,3 +166,5 @@ Candidate definitions only; no production lock or implementation evidence.
 
 - [55 Machine UI, research and repair reconciliation](docs/55_MACHINE_UI_RESEARCH_AND_REPAIR_RECONCILIATION_v0.1.md), [domain contracts](planning/domain-reconciliation.v0.1.json), [extended cases v0.2](planning/extended-test-cases.v0.2.json), [bindings v0.4](planning/work-package-bindings.v0.4.json).
 - [Autonomy addendum v0.15](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.15.md). Draft; no game implementation authorized.
+
+- [56 Milestone acceptance bindings](docs/56_MILESTONE_ACCEPTANCE_BINDINGS_v0.1.md), [scope v0.2](planning/release-scope.v0.2.json), [assertions v0.2](planning/catalog-assertions.v0.2.json), [cases v0.3](planning/extended-test-cases.v0.3.json), [bindings v0.5](planning/work-package-bindings.v0.5.json), [packets v0.2](planning/task-packets.v0.2.json), [gate bindings](planning/milestone-acceptance-bindings.v0.1.json).

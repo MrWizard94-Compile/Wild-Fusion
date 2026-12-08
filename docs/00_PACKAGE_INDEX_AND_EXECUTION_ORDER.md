@@ -197,3 +197,5 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 [54 Candidate release scope and catalog assertions](54_RELEASE_SCOPE_AND_CATALOG_ACCEPTANCE_v0.1.md). No scope freeze or runtime evidence.
 
 [55 machine UI/research/repair](55_MACHINE_UI_RESEARCH_AND_REPAIR_RECONCILIATION_v0.1.md), [v0.15 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.15.md). Candidate only.
+
+[56 Milestone acceptance bindings](56_MILESTONE_ACCEPTANCE_BINDINGS_v0.1.md); latest overlays referenced therein.
