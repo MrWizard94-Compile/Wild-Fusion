@@ -1,0 +1,1297 @@
+{
+  "schema_version": "0.1",
+  "revision": "v0.20",
+  "baseline": "4e83055b5b78becf38bf39c13ece1b5860c74a56",
+  "status": "current_candidate_navigation_not_frozen_authority",
+  "freeze": {
+    "accepted": false,
+    "production_authorized": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "precedence": [
+    "Explicit director constraints, legal/permission/resource restrictions.",
+    "Accepted frozen charter/scope/quality/first-playable boundary once they exist.",
+    "Accepted decisions and resolved interface specifications.",
+    "Versioned candidate registries and explicit overlays, subject to conflict reconciliation; latest selection is navigation, not automatic approval.",
+    "Actual evidence is evidence, not authority; historical records preserve traceability."
+  ],
+  "registries": [
+    {
+      "id": "governance",
+      "path": "docs/01_PROJECT_CHARTER_v0.2.md",
+      "blob": "7af02dc8a3628445f2a62fbf2c6c9b8835e84d8c",
+      "purpose": "proposed successor charter; not approved"
+    },
+    {
+      "id": "master_plan",
+      "path": "docs/00_MASTER_PLAN_v0.5.md",
+      "blob": "316874f5853ba0960530a1c39978983eab638624",
+      "purpose": "base design authority subject to reconciled charter and documented conflicts"
+    },
+    {
+      "id": "first_playable",
+      "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+      "blob": "c8f812c5224cc957b854d310731357dcf322f0fe",
+      "purpose": "preserved boundary"
+    },
+    {
+      "id": "decisions",
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74",
+      "purpose": "44 candidate resolution contracts; none approved by registry presence"
+    },
+    {
+      "id": "requirements",
+      "path": "planning/requirements.v0.8.json",
+      "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+      "purpose": "170 candidates, 157 exact source anchors; partial audit"
+    },
+    {
+      "id": "feature_families",
+      "path": "planning/features.v0.1.json",
+      "blob": "a90beb37e8bb1b29f2c9bdbbd820aa3f2bf434b6",
+      "purpose": "candidate feature dependencies"
+    },
+    {
+      "id": "release_scope",
+      "path": "planning/release-scope.v0.2.json",
+      "blob": "87f7f66d3a0e0432a303365601ae4d8992fd580f",
+      "purpose": "292 base definitions and 14 separate UI variants; supplementary event contracts below"
+    },
+    {
+      "id": "industrial_catalog",
+      "path": "planning/industrial-catalog.v0.1.json",
+      "blob": "feee02107e1abe095ffa35ad94b1cadc85e44b2c",
+      "purpose": "base industrial definitions"
+    },
+    {
+      "id": "world_catalog",
+      "path": "planning/world-catalog.v0.1.json",
+      "blob": "7bb2563e97108ca3d94f242209f7027e1b49ce8a",
+      "purpose": "base biome/deposit/POI/hazard/fauna definitions"
+    },
+    {
+      "id": "player_catalog",
+      "path": "planning/player-catalog.v0.1.json",
+      "blob": "ed8388a9db7bb5374c61b0dab1a61796265a13db",
+      "purpose": "equipment/profile/character"
+    },
+    {
+      "id": "presentation_catalog",
+      "path": "planning/presentation-catalog.v0.1.json",
+      "blob": "94b8b649bca753bb34ee78036caac858809d39c6",
+      "purpose": "screens/audio/VFX/assets"
+    },
+    {
+      "id": "starter_balance",
+      "path": "planning/first-playable-balance.v0.1.json",
+      "blob": "4cdf9100375a842e3168f34876fa1bf1561fb846",
+      "purpose": "candidate numeric starter fixture"
+    },
+    {
+      "id": "integration",
+      "path": "planning/integration-contracts.v0.1.json",
+      "blob": "167d679ac7c141bdd2ec637c91da5de0adaa93b4",
+      "purpose": "candidate integration extensions/projects"
+    },
+    {
+      "id": "starter_reconciliation",
+      "path": "planning/first-playable-reconciliation.v0.1.json",
+      "blob": "48b6b37291ecb883d3a825f58fd36ced6e75d477",
+      "purpose": "five embedded surfaces and throughput distinction"
+    },
+    {
+      "id": "gdd_reconciliation",
+      "path": "planning/gdd-reconciliation.v0.1.json",
+      "blob": "51547f59010438569a4798ce67a1306b5fa3f5c1",
+      "purpose": "eight candidate scope conflicts"
+    },
+    {
+      "id": "domain_reconciliation",
+      "path": "planning/domain-reconciliation.v0.1.json",
+      "blob": "549f09bf6207f4694f9c5b095538a8aa09364207",
+      "purpose": "14 inspector variants, research ownership, repair and refund"
+    },
+    {
+      "id": "structural_transport_ecology",
+      "path": "planning/structural-transport-event-contracts.v0.1.json",
+      "blob": "421e0d1920f01d96cad3c318d914bf36f93e4d39",
+      "purpose": "support, route, ten event contracts; supplemental, not approved"
+    },
+    {
+      "id": "resource_sustainability",
+      "path": "planning/resource-sustainability-contract.v0.1.json",
+      "blob": "7c79149a79472cfbab1fea3ae1eac78c1632bb07",
+      "purpose": "reserve mechanism candidate, rail cost delta"
+    },
+    {
+      "id": "catalog_assertions",
+      "path": "planning/catalog-assertions.v0.2.json",
+      "blob": "7ee6b1155ce7232e804aad0d8b6a9013cb14e65d",
+      "purpose": "531 base assertion statements + 14 variants; supplemental domain cases required"
+    },
+    {
+      "id": "test_families",
+      "path": "planning/tests.v0.7.json",
+      "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04",
+      "purpose": "41 families and expanded requirement links"
+    },
+    {
+      "id": "starter_cases",
+      "path": "planning/first-playable-test-cases.v0.1.json",
+      "blob": "2cd30b626b1ef8f740c8af6ca726c0ba914117b8",
+      "purpose": "28 original M6 case specifications"
+    },
+    {
+      "id": "extended_cases",
+      "path": "planning/extended-test-cases.v0.7.json",
+      "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35",
+      "purpose": "69 additional cases plus 28 original M6 cases = 97"
+    },
+    {
+      "id": "milestone_bindings",
+      "path": "planning/milestone-acceptance-bindings.v0.4.json",
+      "blob": "0fc67e88661eb87953d855b4e585de73427f7096",
+      "purpose": "latest stage cases and candidate overlays"
+    },
+    {
+      "id": "work_graph",
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+      "purpose": "86 draft work packages; no readiness"
+    },
+    {
+      "id": "work_bindings",
+      "path": "planning/work-package-bindings.v0.12.json",
+      "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e",
+      "purpose": "latest requirement and case ownership"
+    },
+    {
+      "id": "task_templates",
+      "path": "planning/task-packets.v0.3.json",
+      "blob": "11f9cc80c9020d1b603ea28ca29e31ca316c9483",
+      "purpose": "Five reference templates; M6 QA aligned to 30 cases; no assignments"
+    },
+    {
+      "id": "evidence",
+      "path": "planning/evidence-state-contract.v0.1.json",
+      "blob": "1619d383195b4ef37d335175c6d9e278c33acfde",
+      "purpose": "proposed evidence contract; trusted verifier absent"
+    },
+    {
+      "id": "capabilities",
+      "path": "planning/capabilities.v0.1.json",
+      "blob": "062ee2484d28588abd566bf2b3e0fd19317045de",
+      "purpose": "16 classes, zero accepted production proofs"
+    },
+    {
+      "id": "asset_ownership",
+      "path": "planning/asset-ownership.v0.1.json",
+      "blob": "c10d399851af23a398e3e05aac79ac0d23d45802",
+      "purpose": "241 bundles, 1292 slots; no actual files"
+    },
+    {
+      "id": "creative",
+      "path": "planning/creative-benchmarks.v0.1.json",
+      "blob": "4fa2315ab8663bb20c2aeeab800c8bfc2c74f627",
+      "purpose": "three textual briefs and seven scene comparators; no accepted style"
+    },
+    {
+      "id": "source_inventory",
+      "path": "planning/source-index/manifest.v0.1.json",
+      "blob": "8507b9e274f6bea4ce912e5c539de435b7302a79",
+      "purpose": "historical mechanical source snapshot"
+    },
+    {
+      "id": "source_increment",
+      "path": "planning/source-index/increment-v0.11-manifest.json",
+      "blob": "b96f05927066b8a8dcdeb5e004806a82a60ff309",
+      "purpose": "incremental historical snapshot through v0.11; later revisions not indexed"
+    },
+    {
+      "id": "economy_fixture",
+      "path": "planning/economy-fixture.v0.2.json",
+      "blob": "9957b5fd97e9cae2eea75b75ae8e1d6d621fad0c",
+      "purpose": "candidate expanded freight corridor arithmetic"
+    },
+    {
+      "id": "economy_report",
+      "path": "planning/economy-report.v0.2.json",
+      "blob": "3edfee7a891de20ee67a1fd6ccacc569dcca738a",
+      "purpose": "reproduced historical ledger, revised candidate capital comparison"
+    },
+    {
+      "id": "sustainability_fixture",
+      "path": "planning/resource-sustainability-fixture.v0.1.json",
+      "blob": "5005a60840d800aedc7d82d60c4520a6235f5f27",
+      "purpose": "30-day abstract stress fixture"
+    },
+    {
+      "id": "sustainability_report",
+      "path": "planning/resource-sustainability-report.v0.1.json",
+      "blob": "ce8ff614af937be196e63cc9c0aeb1da93ec3b94",
+      "purpose": "Historical 30-day arithmetic uses old 40m freight fixture; revised demand and map unvalidated"
+    },
+    {
+      "id": "graph_check",
+      "path": "planning/production-graph-check.v0.1.json",
+      "blob": "cf2901c8b166e5eb6804fce771899e24649fad86",
+      "purpose": "historical structural validation with v0.12 inputs"
+    },
+    {
+      "id": "readiness_report",
+      "path": "planning/readiness-simulation-report.v0.1.json",
+      "blob": "a4c1e46e9c06db75cf17bb5b4c9d9cd04eb88c82",
+      "purpose": "historical synthetic simulation; fails closed"
+    },
+    {
+      "id": "economy_tool",
+      "path": "planning/tools/economy-ledger-v0.2.mjs",
+      "blob": "60b16d5ee82e41c110bb0ca065187dc9f1235666",
+      "purpose": "reproduces revised arithmetic fixture"
+    },
+    {
+      "id": "sustainability_tool",
+      "path": "planning/tools/resource-sustainability.mjs",
+      "blob": "1659f8153065eed1780b41a1e7b3a2a79532b821",
+      "purpose": "reproduces candidate resource stress fixture"
+    },
+    {
+      "id": "graph_tool",
+      "path": "planning/tools/validate-production-graph.mjs",
+      "blob": "1a5a545beee779b23b1cf21fde2e049b461a26d0",
+      "purpose": "historical structural validation, not latest whole-plan proof"
+    },
+    {
+      "id": "readiness_tool",
+      "path": "planning/tools/simulate-readiness.mjs",
+      "blob": "1837a17ba04794aacb4ad83e3fbaf321bef2f9af",
+      "purpose": "synthetic readiness simulation only"
+    },
+    {
+      "id": "player_conflict",
+      "path": "planning/player-conflict-contracts.v0.2.json",
+      "blob": "e883204109a148479cd82a763c4ff3fcd8465bcf",
+      "purpose": "candidate damage, equipment repair, claims, two objective types and death disposition; overrides v0.1 candidate inconsistencies"
+    },
+    {
+      "id": "historical_economy_tool",
+      "path": "planning/tools/economy-ledger.mjs",
+      "blob": "07d8d03d0a3b4d80f51fb5a43abf4d021427051e",
+      "purpose": "historical v0.1 reproducibility only"
+    },
+    {
+      "id": "economy_world_conflicts",
+      "path": "planning/economy-world-conflicts.v0.1.json",
+      "blob": "aaf8ccd0f1295b7bbf51cbaccbed1dd9e075fa05",
+      "purpose": "six explicit unresolved source/catalog conflicts"
+    },
+    {
+      "id": "operating_cost_fixture",
+      "path": "planning/operating-cost-fixture.v0.1.json",
+      "blob": "375379dd5c09425cf7b137b8e93f7af724c52c8b",
+      "purpose": "candidate shared vs independent capital, gear and operating-input pricing"
+    },
+    {
+      "id": "operating_cost_report",
+      "path": "planning/operating-cost-report.v0.1.json",
+      "blob": "7f36cdac5682e63158e50eff6990bcdf60415481",
+      "purpose": "six deterministic cost scenarios; not actual operations or session time"
+    },
+    {
+      "id": "operating_cost_tool",
+      "path": "planning/tools/operating-cost-ledger.mjs",
+      "blob": "5ad4fe73ae1aa1c710bcceab3b53fabfcd1dc5c2",
+      "purpose": "reproduce operating-cost arithmetic"
+    },
+    {
+      "id": "spatial_access_fixture",
+      "path": "planning/spatial-access-fixture.v0.1.json",
+      "blob": "a1fd589c8b9f045924495298386482048162bbf1",
+      "purpose": "coarse lattice, smoothed demand, 100 seeds, two sulfur options"
+    },
+    {
+      "id": "spatial_access_report",
+      "path": "planning/spatial-access-report.v0.1.json",
+      "blob": "af1653782c310570b3e375be4bf580a0dd66121d",
+      "purpose": "2,400 simplified release layouts, 100 starter layouts; all packing/reachability pass, not actual geography"
+    },
+    {
+      "id": "spatial_access_tool",
+      "path": "planning/tools/spatial-access-screen.mjs",
+      "blob": "9c7b4a0701264e067a81e03171d64e77a2544ab2",
+      "purpose": "reproduce lattice checks"
+    },
+    {
+      "id": "staged_demand_fixture",
+      "path": "planning/staged-demand-fixture.v0.1.json",
+      "blob": "7261f3d7ce846fd7aa89924d7f1dc7387f9c1db4",
+      "purpose": "60-day hypothetical stage request peaks and 30-day operation inputs"
+    },
+    {
+      "id": "staged_demand_report",
+      "path": "planning/staged-demand-report.v0.1.json",
+      "blob": "d627164320d3777e7b90a386a53479d45b469abe",
+      "purpose": "all three smoothed shared capacities show at least one staged shortage; revised counts not spatially packed"
+    },
+    {
+      "id": "staged_demand_tool",
+      "path": "planning/tools/staged-demand-screen.mjs",
+      "blob": "3856e188caf3d3cc29511b05ca34386f5e22c029",
+      "purpose": "reproduce demand-peak arithmetic"
+    },
+    {
+      "id": "world_progression",
+      "path": "planning/world-progression-contract.v0.1.json",
+      "blob": "fb0eeb1a599f7d107283b4815dd86fbae7a08eea",
+      "purpose": "actual generation acceptance and five session protocols, candidate"
+    },
+    {
+      "id": "stage_inventory_fixture",
+      "path": "planning/stage-inventory-fixture.v0.1.json",
+      "blob": "fa9f876304b642fa5cd8e3d3723dc20b255cbb4e",
+      "purpose": "candidate bounded stock, delivery fraction and reserve-clock factorial fixture"
+    },
+    {
+      "id": "stage_inventory_report",
+      "path": "planning/stage-inventory-report.v0.1.json",
+      "blob": "c58aef7fd36bea41d7d93d365ae29705e808434f",
+      "purpose": "216 synthetic cases, 29 pass; no actual logistics or player evidence"
+    },
+    {
+      "id": "stage_inventory_tool",
+      "path": "planning/tools/stage-inventory-screen.mjs",
+      "blob": "861be8b22425eb0a26391d38bbd9cdbe65718ed3",
+      "purpose": "reproduce typed stock and order conservation screen"
+    },
+    {
+      "id": "staged_geography_fixture",
+      "path": "planning/staged-geography-fixture.v0.1.json",
+      "blob": "b044bb62e05cf5223a70ee78816b0a8bfaa11c51",
+      "purpose": "candidate staged layout and shared-haul sensitivity inputs"
+    },
+    {
+      "id": "staged_geography_report",
+      "path": "planning/staged-geography-report.v0.1.json",
+      "blob": "35af7c049305e2a680943ea553d72e949c7f0cbd",
+      "purpose": "4800 evaluations; 3926 resilient, 12 resilience plus candidate fairness; indexed result shards"
+    },
+    {
+      "id": "staged_geography_tool",
+      "path": "planning/tools/staged-geography-screen.mjs",
+      "blob": "97dc4033a5ba73be13092e63dd5eb3fca56965b5",
+      "purpose": "reproduce graph, route and solid-haul workload screen"
+    },
+    {
+      "id": "staged_geography_rows_1",
+      "path": "planning/staged-geography-results/rows-1.json",
+      "blob": "6bfa891775b110d4b6d67da48b466872630e56f0",
+      "purpose": "1200 compact scenario records; columns in report"
+    },
+    {
+      "id": "staged_geography_rows_2",
+      "path": "planning/staged-geography-results/rows-2.json",
+      "blob": "f123383b65a6011161b2f39adfd4c928ff866116",
+      "purpose": "1200 compact scenario records; columns in report"
+    },
+    {
+      "id": "staged_geography_rows_3",
+      "path": "planning/staged-geography-results/rows-3.json",
+      "blob": "a0a5c3d9e4320bacf0a4ff971c686e51776480fd",
+      "purpose": "1200 compact scenario records; columns in report"
+    },
+    {
+      "id": "staged_geography_rows_4",
+      "path": "planning/staged-geography-results/rows-4.json",
+      "blob": "eb592726e9ede4fc257443d23c7a46600bd7889e",
+      "purpose": "1200 compact scenario records; columns in report"
+    },
+    {
+      "id": "staged_geography_samples",
+      "path": "planning/staged-geography-results/sample-layouts.json",
+      "blob": "3de3f193707684ccbeb7360f149beb1fe22d7bb7",
+      "purpose": "48 first-seed placement records; replay all other seeds from fixture"
+    }
+  ],
+  "historical_registries": [
+    {
+      "path": "planning/catalog-assertions.v0.1.json",
+      "blob": "553e31c1f7802b85e3b244b26f285f5870a61449",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/current-baseline.v0.16.json",
+      "blob": "619cf17a1f7b93196e5eec854b55e11a8207423a",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/current-baseline.v0.17.json",
+      "blob": "9b61b3e797e3ae67aeff2fcefbb2e60c69dd6c0e",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/economy-fixture.v0.1.json",
+      "blob": "749067afd75d730954d7f58fedcd4be238788860",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/economy-report.v0.1.json",
+      "blob": "9714c725862c596b39028e54ee6515b8f49a968b",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.1.json",
+      "blob": "77683063795a0843ead021050cac59a53aa972eb",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.2.json",
+      "blob": "30d0eb865403b1fcfa2f77dffef2b0a334c471db",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.3.json",
+      "blob": "aa2fafd28127fab55bc063306c6ac15812eb0321",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.4.json",
+      "blob": "13314c5194facbec543151a430356d2c3af94586",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.5.json",
+      "blob": "1a1676c4857c386276cab6a3fcf743c06553512e",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.6.json",
+      "blob": "1ffbee3e25dd820f8af92a5997d64a4f0cbfbafd",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/milestone-acceptance-bindings.v0.1.json",
+      "blob": "626ae93b3d247fddad272257a269676f090c8feb",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/milestone-acceptance-bindings.v0.2.json",
+      "blob": "2d54dd8c6cd6334e39a33756882ce2ed6e7afdee",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/milestone-acceptance-bindings.v0.3.json",
+      "blob": "dbecb312fe4b7489c1c3d2952faabc72a612f244",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/player-conflict-contracts.v0.1.json",
+      "blob": "1635c7a592b2cc16dcb9030e0020213820f32959",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/release-scope.v0.1.json",
+      "blob": "2aed3f1a9d5a9242cb74e61c3563732885962344",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/requirements.v0.1.json",
+      "blob": "f12183e94631f26eb6ebb77a7ecf37687ddac759",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/requirements.v0.2.json",
+      "blob": "c6579de7e1bdc3009f4d37531ec89557b4fbcff7",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/requirements.v0.3.json",
+      "blob": "73cca9331169eb26558092dd562f47e486659916",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/requirements.v0.4.json",
+      "blob": "18546f61fd0666fb52bf9deb01b8be3c4c215eec",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/requirements.v0.5.json",
+      "blob": "f6139d2227bbed460a44a058d0bbb04f4b881865",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/requirements.v0.6.json",
+      "blob": "08b31b2c7e6e5316c70aa5e8d3ea437fa5eb6057",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/requirements.v0.7.json",
+      "blob": "f36c60f21a7d8eb95da48ae3cd94cd81bb9044ec",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/task-packets.v0.1.json",
+      "blob": "db51f1a4832aa87f1342a2ecf09e70b099d4346f",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/task-packets.v0.2.json",
+      "blob": "1bc7ffecf1eb1dbf87ef49b0f201620e33cc5755",
+      "status": "historical_or_superseded_registry; retain for trace"
+    },
+    {
+      "path": "planning/tests.v0.1.json",
+      "blob": "8e01b4591851b2038c5a3c59de7cbfca9c444b79",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/tests.v0.2.json",
+      "blob": "75838cc6283237bac69088136ff4fbf1140843cc",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/tests.v0.3.json",
+      "blob": "5a361d9317bbe24ace90bd51252719ec68ab1604",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/tests.v0.4.json",
+      "blob": "3c746f92391afbf8708b0bf74ae5f6c786361295",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/tests.v0.5.json",
+      "blob": "9dbc634f4c8a32d6157cbcda1cf12e72f4dca7ca",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/tests.v0.6.json",
+      "blob": "b75d071f945cd434d9a4f82fb4de8ee5d7cc4d5f",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.1.json",
+      "blob": "ba9be05748dd60458dbfe83a7da24391c3c41e16",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.10.json",
+      "blob": "39bb6fed656e323b8d41c58e5b66d0209abe65e3",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.11.json",
+      "blob": "78bbe58f9a8b9e406d5893df79c5befb8438f79f",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.2.json",
+      "blob": "8e563b9d0f151a7c02fd01d332c24d7bfe430ceb",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.3.json",
+      "blob": "7cb0fe38d6b2f82950294bb29382ee334c86f610",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.4.json",
+      "blob": "fe1f73863e8b47b351011f244c33a89308d4e8b1",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.5.json",
+      "blob": "c2b911920d6891ffda9cae818f210a78dc4d542d",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.6.json",
+      "blob": "62cfa1426fef18da0bb3ab0aed18e6036ec1d7d8",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.7.json",
+      "blob": "1861dc7cecc5be10672bae78f29e595498cc575f",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.8.json",
+      "blob": "4ad795789cc474edba6a32752cb2278634689a93",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.9.json",
+      "blob": "c4c7e36a8814539be04b7c77a576aa9d80ab8896",
+      "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/current-baseline.v0.18.json",
+      "blob": "9ea76c0a4918da3ec563d7572ff8d4ba74b4d31b",
+      "status": "historical_candidate_navigation"
+    },
+    {
+      "path": "planning/current-baseline.v0.19.json",
+      "blob": "7459393749869aba4e906b8b942487ffa0c22996",
+      "status": "historical_candidate_navigation"
+    }
+  ],
+  "source_documents": [
+    {
+      "path": "docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md",
+      "blob": "206b93aee2c1e677f8f81f933b33219dad1f2404",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.11.md",
+      "blob": "331163c1d1d5e188f81dbe5218a5fd23a96634a3",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.12.md",
+      "blob": "2f1e3a5336eb6c9e5ed7db20c7feb3b69ecd01af",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.13.md",
+      "blob": "4bebeb0066c3915dc4c6266de87cfc739276d899",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.14.md",
+      "blob": "2afb42f5223e7972cea4fa2581d2f9cbaa38f892",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.15.md",
+      "blob": "b72f145f463a01bddf96504c6a9cdf77793186ef",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.16.md",
+      "blob": "b868f4e4203d6119db20c3657506267efe3e1339",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.17.md",
+      "blob": "6fff31bf52510a18baa275659dc6cd17e85b88ca",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.6.md",
+      "blob": "e64c965a32a90e281086b8f33bc62d97e1dd2ce1",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.7.md",
+      "blob": "b84ef851359c4a9431c56fa7f96d6795c3bcd7ce",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.8.md",
+      "blob": "b6976acad53151d442815397c8b7d9b67f1f4cec",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.9.md",
+      "blob": "8a6ed790c31b16e2463ddbbff0644f40c9085378",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/00_MASTER_PLAN_v0.4.md",
+      "blob": "6bf6b96d9c7d615223efeb69c845e844aec85a2c",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/00_MASTER_PLAN_v0.5.md",
+      "blob": "316874f5853ba0960530a1c39978983eab638624",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/01_PROJECT_CHARTER_v0.1.md",
+      "blob": "15637d37e25f1671f4cb853a52ef3b69515649de",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/01_PROJECT_CHARTER_v0.2.md",
+      "blob": "7af02dc8a3628445f2a62fbf2c6c9b8835e84d8c",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+      "blob": "c8f812c5224cc957b854d310731357dcf322f0fe",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/03_TECHNICAL_PROOF_OF_TECHNOLOGY_v0.1.md",
+      "blob": "ee310be9fc01da57f023a6564b204610667b2f1c",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/04_GAME_DESIGN_DOCUMENT_v0.1.md",
+      "blob": "85f576047a0d4ee4b0c2b50f462325e940215902",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/05_TECHNICAL_DESIGN_DOCUMENT_v0.1.md",
+      "blob": "775cf6b6b6cdbac6916acb0f96a57b3aff302677",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/06_PRODUCTION_ROADMAP_v0.1.md",
+      "blob": "05bef7e4c766d45022632f68ea20b59367fe6901",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/07_RISK_REGISTER_AND_TEST_STRATEGY_v0.1.md",
+      "blob": "8f1549654b48ad336172183a02fa6da6b7333d24",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/08_RESOURCE_ECONOMY_AND_RECIPE_CATALOG_v0.1.md",
+      "blob": "e5e7fcab1bdd0063ef04261cb48f2c8d4d87c450",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/09_WORLD_GENERATION_AND_ENVIRONMENT_v0.1.md",
+      "blob": "0c4fd8e05c5a210194cb37d3e820c71e1cba24cb",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/10_MULTIPLAYER_SOCIETY_AND_CONFLICT_RULES_v0.1.md",
+      "blob": "7a7b4798d1dcda121c167d8ddd14bbc167960266",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/11_PLAYER_EXPERIENCE_AND_UX_SPEC_v0.1.md",
+      "blob": "277dda9c9fee4c8b5c74253d527fc28ad9fafea8",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/12_CONTENT_PIPELINE_AND_BALANCE_SPEC_v0.1.md",
+      "blob": "036b9edfcd2826495d126662b35d9f863fcf6c62",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/13_DESIGN_DECISIONS_AND_VALIDATION_MATRIX_v0.1.md",
+      "blob": "0591beb000e9d122bfdaf963a45043c47f04006e",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/13_DESIGN_DECISIONS_AND_VALIDATION_MATRIX_v0.2.md",
+      "blob": "0cf6a6da1137e445b08024ef6c9aad65dbe4acec",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/14_CONSTRUCTION_AND_STRUCTURAL_SYSTEMS_v0.1.md",
+      "blob": "7f2ead32004bf8cfb72c0be242e93eff0993be3b",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/15_COMBAT_DAMAGE_EQUIPMENT_AND_RAID_DESIGN_v0.1.md",
+      "blob": "b2f8adea2f8232f6c85f5e4e5f6cba6bf04d4879",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/16_VEHICLES_TRANSPORT_AND_INFRASTRUCTURE_v0.1.md",
+      "blob": "71f2ba7690cf56cd5aab661b3ea611e9daea37ee",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/17_ECOLOGY_FAUNA_AND_WORLD_THREATS_v0.1.md",
+      "blob": "6ee81c84cfb032059eab4a9c9524d6a2fd91b1e6",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+      "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/19_AUDIOVISUAL_FEEDBACK_ACCESSIBILITY_AND_PRESENTATION_v0.1.md",
+      "blob": "9fd7fe02839c84ef1a9059627d600a4e6c55d9e4",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/20_SYSTEMS_INTEGRATION_AND_IMPLEMENTATION_SEQUENCING_v0.1.md",
+      "blob": "f6a2f5257044487fc9853a2f4726c6dcbf8c664d",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/22_CREATIVE_DIRECTION_AND_FULL_GAME_SCOPE_v0.1.md",
+      "blob": "d228a8870e5586ed4a0be423cc6227bc969980d4",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/26_GOVERNANCE_RECONCILIATION_AND_CONFLICT_LEDGER_v0.1.md",
+      "blob": "6e516ff903909588da0ea76e2edf19ddd0754bb9",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/27_AUTONOMOUS_DECISION_CONTRACTS_v0.1.md",
+      "blob": "f2a6b3abf5faa28f5336fe51ecfbdeddbe97d30c",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/28_SOURCE_INVENTORY_AND_REQUIREMENT_NORMALIZATION_v0.1.md",
+      "blob": "4df70d0fc6c2f812fe7bde2aaf0e5bb3050300be",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/29_FULL_RELEASE_FEATURE_SCOPE_AND_PLAYER_JOURNEY_v0.1.md",
+      "blob": "3bf6077f4066266dcde539d86b86fe20995768f5",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/30_FIRST_PLAYABLE_BOOTSTRAP_AND_BALANCE_FIXTURE_v0.1.md",
+      "blob": "a95b6af695a978c5da581b2a5782405da8da4616",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/31_CONTENT_INVENTORY_AND_WORLD_IDENTITY_v0.1.md",
+      "blob": "3614228726c90eeeffb7967dbf184ce4b11b682a",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/32_INDUSTRIAL_CONTENT_AND_RESEARCH_CATALOG_v0.1.md",
+      "blob": "556c47891aceaf8befef66267b315330143d9a54",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/33_MACHINE_BEHAVIOR_AND_SPATIAL_CONTRACTS_v0.1.md",
+      "blob": "75fe27420a29b921c8af1195c185e5cd662451ab",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/34_CONSTRUCTION_TRANSPORT_AND_ASSET_BRIEFS_v0.1.md",
+      "blob": "54f01109dda42a2c59a17c76ce01898f33db3514",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/35_WORLD_GENERATION_AND_ECOLOGY_CONTRACTS_v0.1.md",
+      "blob": "0aa4c35533d8fa38747572885baca8a636ce7a47",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/36_PLAYER_SURVIVAL_AND_SOCIETY_CONTRACTS_v0.1.md",
+      "blob": "55e074c1e092d0b3ee73836402e302e0e2f3ea25",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/37_UX_CHARACTER_AUDIO_AND_PRESENTATION_CATALOG_v0.1.md",
+      "blob": "6dedceae4f89f5aee8a91d12af9a90b095831ac4",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/38_CROSS_CATALOG_INTEGRATION_LEDGER_v0.1.md",
+      "blob": "f4e17a799738483e641e9bb04a4a013b8553c40c",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/39_INTEGRATION_RESOLUTIONS_AND_CIVILIZATION_PROJECTS_v0.1.md",
+      "blob": "fa51284a9a160f9c7a76494ebb1ed006953e3b8a",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/40_QUANTITY_AWARE_PROGRESSION_MODEL_v0.1.md",
+      "blob": "92048a45eae349925306466284100fc8888228b6",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/41_QUALITY_GATES_AND_ACCEPTANCE_TEST_REGISTRY_v0.1.md",
+      "blob": "324fce73a10d27074720513258d9e6a75ce5d898",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/42_AI_PRODUCTION_CAPABILITY_AND_RESOURCE_CONTRACT_v0.1.md",
+      "blob": "89451bc5dca186fce9db8a53257a61cc895e9c63",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/43_PRODUCTION_WORK_PACKAGE_DEPENDENCY_GRAPH_v0.1.md",
+      "blob": "f2c0f5c0442f71b777fb175e04aa7ce2c519a045",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/44_ASSET_OWNERSHIP_AND_DELIVERABLE_SLOTS_v0.1.md",
+      "blob": "b6c71fe87783a6e9258aba620de684e6ad0998b9",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/45_REQUIREMENTS_NORMALIZATION_PILOT_v0.1.md",
+      "blob": "7f0d38c8637f87866b4d22be3e2a4d756f7193ec",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/46_FIRST_PLAYABLE_REQUIREMENTS_AND_TEST_CASES_v0.1.md",
+      "blob": "d98577b32d2e25447175e4d9f9edfea8080fb2d1",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/47_AGENT_TASK_PACKETS_AND_EVIDENCE_CONTRACT_v0.1.md",
+      "blob": "727347a985d4b0cba4a69f4c7ff4e5b056733de5",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/48_READINESS_AND_DECISION_SIMULATION_v0.1.md",
+      "blob": "33624c3ac7650443f6a7e93a56ba0f451a72a5e6",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/49_CREATIVE_TREATMENTS_AND_QUALITY_BENCHMARKS_v0.1.md",
+      "blob": "b47c1212bd7e5ab3e65a05c27b20042f7c39d0f0",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/50_FIRST_PLAYABLE_INTERFACE_AND_THROUGHPUT_RECONCILIATION_v0.1.md",
+      "blob": "dae8fb6368b7b99b306d5ce5454217891b204965",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/51_TECHNICAL_REQUIREMENT_NORMALIZATION_TRANCHE_1_v0.1.md",
+      "blob": "3d2a5faa7eb6b8ce9d986fc5a964b36331b99964",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/52_EXTENDED_VERIFICATION_CASE_REGISTRY_v0.1.md",
+      "blob": "0e3e673d8786e391102319f884657e89f3d49b65",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/53_GAME_DESIGN_SEMANTIC_RECONCILIATION_v0.1.md",
+      "blob": "181888ce4b6aace36093f4f68aedfaaf16fac227",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/54_RELEASE_SCOPE_AND_CATALOG_ACCEPTANCE_v0.1.md",
+      "blob": "fcae02b5732ce67ed4b42c55e06cf217b5e2052a",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/55_MACHINE_UI_RESEARCH_AND_REPAIR_RECONCILIATION_v0.1.md",
+      "blob": "95289884b6ca748ea5061b2c878b71e0dbcd63ba",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/56_MILESTONE_ACCEPTANCE_BINDINGS_v0.1.md",
+      "blob": "10449e6c91d57da62586bc82ac4daa097b94c2d2",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/57_CONSTRUCTION_TRANSPORT_ECOLOGY_REQUIREMENTS_v0.1.md",
+      "blob": "eeaf8eee6cfd33daf44105ce6aa9e2cffc966a81",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/58_STRUCTURAL_GEOMETRY_AND_SUPPORT_CONTRACT_v0.1.md",
+      "blob": "65411df70056eab31e40600c4d47f7f6e1331130",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/59_TRANSPORT_DISPATCH_AND_RAIL_CONTRACT_v0.1.md",
+      "blob": "174705ca3a6a82b5befe62a07c593e11a6ff0895",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/60_ENVIRONMENTAL_INCIDENT_AND_ECOLOGY_CONTRACT_v0.1.md",
+      "blob": "b33b1facfb3617aff8a7cc37a541a850a573467d",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/61_FINITE_RESERVES_AND_RESOURCE_STRESS_FIXTURE_v0.1.md",
+      "blob": "10741e7974f2ed22c4bb9f0fb70a3e4b6e12ee9e",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/62_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.1.md",
+      "blob": "8963a01cbe11312acf32f73a30762f56aac5d5fb",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/63_COMBAT_AND_SOCIETY_REQUIREMENT_NORMALIZATION_v0.1.md",
+      "blob": "2dce7a502be203ddcebdb2b4042babc5ea5faad3",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/64_DAMAGE_EQUIPMENT_AND_REPAIR_CONTRACT_v0.1.md",
+      "blob": "9257e314c5e9737e62a837e5a2432cd858c16a76",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/65_CLAIM_CONTEST_AND_DEATH_RECOVERY_CONTRACT_v0.1.md",
+      "blob": "912ef125ba87429c960f7d1b8198525184bfb1f3",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/66_FREIGHT_CAPITAL_COST_RECONCILIATION_v0.1.md",
+      "blob": "6db6cbd5a6fb3ac6967e0bc80ba20df64efad4f6",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/67_PLAYER_AND_FREIGHT_MILESTONE_RECONCILIATION_v0.1.md",
+      "blob": "c2f2dd4b29fbc0c1efdee09c76ab642c5bd3b9b8",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/68_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.2.md",
+      "blob": "8fb4d8248ac877079ed86995ee36ba7ade82f492",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/69_ECONOMY_AND_WORLD_REQUIREMENT_NORMALIZATION_v0.1.md",
+      "blob": "e3704a7cd2826aca93eb40719fcd568673670aff",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/70_INTEGRATED_CAPITAL_AND_OPERATING_COST_STRESS_v0.1.md",
+      "blob": "0822ce5df3ec5e0934aff7f3257fbb40241db693",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/71_COARSE_SPATIAL_RESOURCE_ACCESS_SCREEN_v0.1.md",
+      "blob": "544d09abe7494c33e3d7f0a3ba56511122735f2b",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/72_STAGE_DEMAND_AND_PLAYER_SESSION_PROGRESSION_v0.1.md",
+      "blob": "ee3e733eab6e175d9927e9c6405154b7636024b6",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.18.md",
+      "blob": "76694528e59dc3cde2fab4ecc6e3833727d8bf18",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.19.md",
+      "blob": "7037efaaa11d8b33487d8f0b030acada3ce65b74",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/73_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.3.md",
+      "blob": "9c54d0bcf05d3d890a3616b7fdf6b5d8edbb93b7",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/74_STAGE_INVENTORY_AND_DELIVERY_CONTRACT_v0.1.md",
+      "blob": "a2942aa064d4e596e8b79330ced0116a0430640c",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.20.md",
+      "blob": "12d353400112901d553b1b077275a4bba51273fe",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/75_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.4.md",
+      "blob": "91e173d80ddaae4729b3968b9fe289803169b43c",
+      "role": "historical_or_progress_record",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    },
+    {
+      "path": "docs/76_STAGED_GEOGRAPHY_AND_SHARED_HAUL_v0.1.md",
+      "blob": "e3c392908f66f301780118b5d48e946bf7650400",
+      "role": "candidate_source_or_supplement",
+      "note": "Source authority remains subject to governance reconciliation, not lexical version priority."
+    }
+  ],
+  "conflict_policy": "Never resolve conflict by filename recency. Record affected IDs, source versions, decision authority, candidate alternatives, evidence and downstream migration; block dependent production until accepted. Current docs 58–61 supplement base scope without counting new event IDs as approved base content; existing historical ledger retains old freight cost. Current player-conflict v0.2 corrects starter repair and protected-intent transition; freight economy v0.2 is candidate 128m capital only, M9-005 amendment contingent. No base catalog mutation; old 40m and sustainability fixtures remain historical. Candidate proposals never imply accepted decision. Operating and spatial screens are supplementary arithmetic, not accepted balance. EW-01 through EW-06 remain open; no new sulfur source until D-07/D-08 and catalog changes accepted. Smoothed capacity sizing is not a stage schedule; new staged counts are not spatially packed. Earlier sustainability and capital fixtures remain historical/reference as applicable. v0.19 stock and delivery screen is supplemental; six INV and six IV proposals are not normalized requirements, accepted decisions or registered cases. No reserve/warehouse policy selected. v0.20 staged shared counts tested on abstract lattice; 12/4800 satisfy resilience and candidate fairness. No geography, population, sulfur or payload policy accepted; GEO/GV proposals not normalized or registered.",
+  "navigation_files_not_pinned": [
+    "README.md",
+    "docs/README_AND_DOCUMENT_ORDER.md",
+    "docs/00_PACKAGE_INDEX_AND_EXECUTION_ORDER.md",
+    "docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.20.md",
+    "docs/77_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.5.md",
+    "planning/current-baseline.v0.20.json"
+  ],
+  "blockers": [
+    {
+      "id": "PLAN-001",
+      "issue": "Charter and governance reconciliation remains proposed; freeze and D-20 precedence unresolved.",
+      "status": "open"
+    },
+    {
+      "id": "PLAN-002",
+      "issue": "Partial semantic audit: 14 documents reviewed including partial TDD; 157 exact anchored of 170, 13 original unanchored; remaining sources and compound obligations open, source index through v0.11 only.",
+      "status": "open"
+    },
+    {
+      "id": "PLAN-003",
+      "issue": "Actual comparable original concept art/audio, D-35 evidence and selected visual identity absent.",
+      "status": "open"
+    },
+    {
+      "id": "PLAN-004",
+      "issue": "Cost and coarse spatial arithmetic plus stage-demand screen and five session protocols exist. Stage peaks exceed smoothed counts; staged shared counts now tested in coarse packing. Actual geography, public path independence, reserve clocks, full maintenance/transport/output/stock flow, residue handling and positive cycles, sulfur alternative, progression pacing and balance remain open. Bounded prefetch/delivery/clock sensitivity: 29/216 cases pass, four smoothed cases pass; independent resource delivery budgets and free storage optimistic. Actual stage unlock, shared transport, footprint/cost and actual terrain remain open. v0.20: 3926/4800 resilient, 12/4800 also candidate fairness; solid haul sensitivity excludes stage unlock, fluid delivery, actual source throughput, fuel replenishment and storage. Fair placement and integrated economy still open.",
+      "status": "open"
+    },
+    {
+      "id": "PLAN-005",
+      "issue": "44 decision contracts remain unaccepted; actual validation and scope selection outstanding.",
+      "status": "open"
+    },
+    {
+      "id": "PLAN-006",
+      "issue": "16 capability contracts, no accepted production evidence or resource inventory/allocation; no external spending/publication.",
+      "status": "open"
+    },
+    {
+      "id": "PLAN-007",
+      "issue": "97 specified cases, 531 base assertion statements, 14 variants and supplemental contracts; actual adapters, quantitative gates and independent evidence pending.",
+      "status": "open"
+    },
+    {
+      "id": "PLAN-008",
+      "issue": "86 draft work packages; only five representative task templates; full atomic task decomposition, exact dependency/asset file ownership and actual command binding pending.",
+      "status": "open"
+    },
+    {
+      "id": "PLAN-009",
+      "issue": "Deterministic planning arithmetic and synthetic checks exist; independent five-role fresh-agent review and standalone reproduction not established.",
+      "status": "open"
+    },
+    {
+      "id": "PLAN-010",
+      "issue": "No approval, no freeze, all game production blocked.",
+      "status": "open"
+    }
+  ],
+  "counts": {
+    "requirements": 170,
+    "exact_anchored": 157,
+    "test_families": 41,
+    "cases": 97,
+    "work_packages": 86,
+    "base_definitions": 292,
+    "embedded_machine_variants": 14,
+    "supplemental_event_contracts": 10,
+    "asset_bundles": 241,
+    "asset_slots": 1292,
+    "base_assertions": 531,
+    "equipment_condition_contracts": 18,
+    "conflict_objective_types": 2,
+    "session_protocols": 5,
+    "coarse_release_layout_evaluations": 2400,
+    "coarse_starter_layout_evaluations": 100,
+    "stage_inventory_synthetic_cases": 216,
+    "stage_inventory_synthetic_passes": 29,
+    "staged_geography_evaluations": 4800,
+    "staged_geography_resilient": 3926,
+    "staged_geography_candidate_fairness": 12,
+    "staged_geography_oracle_pairs": 1566
+  },
+  "note": "Snapshot pinned to parent commit; final navigation additions are not self-hashed. No production readiness claim. Historical tools intentionally read historical registries; don't mistake their pass for latest plan-wide validation."
+}

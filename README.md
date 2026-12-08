@@ -1,6 +1,6 @@
 # Wild Fusion
 
-**Current planning entry point (v0.19):** [Candidate baseline and open gates](docs/75_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.4.md) · [Pinned registry manifest](planning/current-baseline.v0.19.json). Not a production freeze.
+**Current planning entry point (v0.20):** [Candidate baseline and open gates](docs/77_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.5.md) · [Pinned registry manifest](planning/current-baseline.v0.20.json). Not a production freeze.
 
 
 
@@ -214,3 +214,8 @@ Candidate definitions only; no production lock or implementation evidence.
 
 - [74 Stage inventory and delivery contract](docs/74_STAGE_INVENTORY_AND_DELIVERY_CONTRACT_v0.1.md), [fixture](planning/stage-inventory-fixture.v0.1.json), [report](planning/stage-inventory-report.v0.1.json), [tool](planning/tools/stage-inventory-screen.mjs). 216 synthetic scenarios, 29 passes; no runtime evidence.
 - [75 Current candidate baseline](docs/75_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.4.md), [v0.19 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.19.md).
+
+## Planning increment v0.20
+
+- [76 Staged geography and shared haul](docs/76_STAGED_GEOGRAPHY_AND_SHARED_HAUL_v0.1.md), [fixture](planning/staged-geography-fixture.v0.1.json), [report and evidence shards](planning/staged-geography-report.v0.1.json), [tool](planning/tools/staged-geography-screen.mjs).
+- [77 Current candidate baseline](docs/77_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.5.md), [v0.20 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.20.md).
