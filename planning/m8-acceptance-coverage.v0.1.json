@@ -1,0 +1,1303 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_not_executed",
+  "input_commit": "9d603762a7c6f60bd1aa90d037acc29630666360",
+  "inputs": [
+    {
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.12.json",
+      "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e"
+    },
+    {
+      "path": "planning/milestone-acceptance-bindings.v0.4.json",
+      "blob": "0fc67e88661eb87953d855b4e585de73427f7096"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.7.json",
+      "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35"
+    },
+    {
+      "path": "planning/asset-ownership.v0.1.json",
+      "blob": "c10d399851af23a398e3e05aac79ac0d23d45802"
+    },
+    {
+      "path": "planning/catalog-assertions.v0.2.json",
+      "blob": "7ee6b1155ce7232e804aad0d8b6a9013cb14e65d"
+    },
+    {
+      "path": "planning/player-conflict-contracts.v0.2.json",
+      "blob": "e883204109a148479cd82a763c4ff3fcd8465bcf"
+    },
+    {
+      "path": "docs/10_MULTIPLAYER_SOCIETY_AND_CONFLICT_RULES_v0.1.md",
+      "blob": "7a7b4798d1dcda121c167d8ddd14bbc167960266"
+    },
+    {
+      "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+      "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a"
+    }
+  ],
+  "stats": {
+    "parents": 9,
+    "new_pairs": 40,
+    "new_slices": 80,
+    "feature_gate_pairs": 22,
+    "asset_pairs": 18,
+    "asset_bundles": 18,
+    "asset_slots": 87,
+    "cases": 10,
+    "definitions": 20,
+    "assertions": 29,
+    "variants": 0,
+    "asset_role_counts": {
+      "WP-M8-ART": 53,
+      "WP-M8-AUDIO": 10,
+      "WP-M8-UX": 24
+    }
+  },
+  "cases": [
+    {
+      "id": "M8-001",
+      "registered_owner": "WP-F-025",
+      "review_slices": [
+        "M8P-F-025-001-B",
+        "M8P-F-025-002-B",
+        "M8P-F-025-003-B",
+        "M8P-F-025-004-B",
+        "M8P-G-M8-020-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Role × action × ownership × claim matrix; owner transfer, leave, disband with escrow, revoke during pending action.",
+      "expected": "Forbidden action and data denied at query/commit; no orphan owner or bypass; atomic transfer and scoped audit.",
+      "evidence": "capability matrix, receipts and audit",
+      "status": "specified_candidate_not_executed"
+    },
+    {
+      "id": "M8-002",
+      "registered_owner": "WP-F-026",
+      "review_slices": [
+        "M8P-F-026-005-B",
+        "M8P-F-026-006-B",
+        "M8P-F-026-007-B",
+        "M8P-G-M8-020-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "1000 bilateral trade/contract cases including changed offers, expiry, insufficient capacity, disconnect and duplicate settlement.",
+      "expected": "Both parties confirm same revision; no one-sided commit or duplicate payout; exact refund or receipt.",
+      "evidence": "escrow/stock journal, revisions, receipts",
+      "status": "specified_candidate_not_executed"
+    },
+    {
+      "id": "M8-003",
+      "registered_owner": "WP-F-027",
+      "review_slices": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-021-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Each equipment and recovery item, eligible PvE/consensual contest interaction; invalid range, cooldown, charge, permission and death during transfer.",
+      "expected": "Only authorized committed actions charge resources and apply effects; no repeated recovery grants or permanent character wipe.",
+      "evidence": "equipment, HP, condition, transaction and recovery traces",
+      "status": "specified_candidate_not_executed"
+    },
+    {
+      "id": "M8-004",
+      "registered_owner": "WP-F-028",
+      "review_slices": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-028-016-B",
+        "M8P-G-M8-021-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Peaceful/mixed profile; 1v1 and 1v4, offline defender, protected core, active contest restart, expiry/cooldown.",
+      "expected": "Peaceful denies involuntary harm; mixed denies routine core destruction; timers persisted; bounded exposed loss, retained research and recovery.",
+      "evidence": "profile/contest logs, snapshots and notices",
+      "status": "specified_candidate_not_executed"
+    },
+    {
+      "id": "M8-005",
+      "registered_owner": "WP-F-029",
+      "review_slices": [
+        "M8P-F-029-017-B",
+        "M8P-F-029-018-B",
+        "M8P-F-029-019-B",
+        "M8P-G-M8-022-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Report/mute/block, revoked membership, private report content and moderation escalation; ordinary player attempts privileged action.",
+      "expected": "No privilege escalation/private report leak; role-scoped audit; accessible report state and recovery links.",
+      "evidence": "role queries, moderation audit and captures",
+      "status": "specified_candidate_not_executed"
+    },
+    {
+      "id": "M8-006",
+      "registered_owner": "WP-F-025",
+      "review_slices": [
+        "M8P-F-025-002-B",
+        "M8P-F-025-004-B",
+        "M8P-F-029-019-B",
+        "M8P-G-M8-020-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Personal and settlement research ledgers; pay group research, join/leave/rejoin during pending job, revoke grant and disband after escrow.",
+      "expected": "Personal paid knowledge persists; group unlock not copied to personal ledger, revocation blocks stale action; group job retained/transferred or explicitly cancelled, unconsumed reservations return only to owner; solo path remains possible.",
+      "evidence": "owner/revision and research/reservation logs, capability matrix",
+      "status": "specified_candidate_not_executed"
+    },
+    {
+      "id": "M8-007",
+      "registered_owner": "WP-F-027",
+      "review_slices": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-021-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Every abstract equipment action, eligible and illegal targets, duplicate action, legal miss, charge/cooldown/condition, armor/category and latency variants.",
+      "expected": "One committed charge/wear per legal action; denied no mutation; mitigation category and condition exact; server owns outcomes, no rewind of permission or durable state; protected hostile intent does not deal damage.",
+      "evidence": "action and damage journal, rejected reasons, RTT trace",
+      "status": "specified_candidate_not_executed"
+    },
+    {
+      "id": "M8-008",
+      "registered_owner": "WP-F-028",
+      "review_slices": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-029-019-B",
+        "M8P-G-M8-021-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Both contest types, 1v1 and 1v4 eligibility, absent defender, disconnect during active, group rename/transfer, duplicate completion, cooldown and restart.",
+      "expected": "No core or public-resource contest, no active absent defender, bounded score/result and cargo transfer, no duplicate payout or timer extension; persistent cooldown ancestry.",
+      "evidence": "contest record, escrow, cargo and timer receipts",
+      "status": "specified_candidate_not_executed"
+    },
+    {
+      "id": "M8-009",
+      "registered_owner": "WP-F-002",
+      "review_slices": [
+        "M8P-F-026-007-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-F-028-016-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Cooperative and mixed death at transfer boundary, one equipped vs spare gear, unsafe beacon, marker expiry, duplicate respawn and hostile protected action.",
+      "expected": "Exact partition, one container or escrow, no duplicated items, safe fallback, no offensive protection, no repeated tradeable recovery grant.",
+      "evidence": "inventory and life epoch journal, spawn trace",
+      "status": "specified_candidate_not_executed"
+    },
+    {
+      "id": "M8-010",
+      "registered_owner": "WP-F-025",
+      "review_slices": [
+        "M8P-F-025-001-B",
+        "M8P-F-025-002-B",
+        "M8P-F-025-003-B",
+        "M8P-F-029-018-B",
+        "M8P-F-029-019-B",
+        "M8P-G-M8-020-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Claim registration overlap/public reserve, owner transfer, stale grant, explicit deny vs role/owner, admin recovery, shell group/control-history fixtures.",
+      "expected": "No hard-deny bypass, no corridor blockage or duplicated claim, revoke effective at commit, no cooldown reset; suspected evasion logged for review, no perfect detection claim.",
+      "evidence": "policy matrix, spatial masks, revisions, audit log",
+      "status": "specified_candidate_not_executed"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "build.claim_marker",
+      "registered_owner": "WP-F-025",
+      "case_ids": [
+        "M8-001"
+      ],
+      "assertions": [
+        {
+          "id": "placement",
+          "expected": "0.5×1.5×0.5m; compatible_socket, standard; 2 material.steel_ingot, 1 component.basic_circuit debit once; invalid placement unchanged.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "remove",
+          "expected": "Apply documented support/refund and topology policy; no duplicate refund; compare before/after owner, connections and stored items.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-F-025-001-B",
+        "M8P-F-025-002-B",
+        "M8P-F-025-003-B",
+        "M8P-F-025-004-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-023-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "build.alarm",
+      "registered_owner": "WP-F-028",
+      "case_ids": [
+        "M8-004"
+      ],
+      "assertions": [
+        {
+          "id": "placement",
+          "expected": "0.5×0.5×0.5m; compatible_socket, standard; 1 component.basic_circuit, 2 component.wire debit once; invalid placement unchanged.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "remove",
+          "expected": "Apply documented support/refund and topology policy; no duplicate refund; compare before/after owner, connections and stored items.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-028-016-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-024-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "equipment.field_armor",
+      "registered_owner": "WP-F-027",
+      "case_ids": [
+        "M8-003"
+      ],
+      "assertions": [
+        {
+          "id": "craft",
+          "expected": "technology.metallurgy at machine.workbench; consume 4 material.steel_ingot, 2 material.iron_plate, 4 resource.biomass once after 12s; capacity 1; scope and recipe enforced.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "use",
+          "expected": "25% abstract impact mitigation, condition 100; server validates use and permission; actual effect and any charge/condition change only once; restore on restart.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-025-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "equipment.stabilizer_kit",
+      "registered_owner": "WP-F-027",
+      "case_ids": [
+        "M8-003"
+      ],
+      "assertions": [
+        {
+          "id": "craft",
+          "expected": "technology.metallurgy at machine.workbench; consume 3 resource.biomass, 1 material.glass once after 12s; capacity 5; scope and recipe enforced.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "use",
+          "expected": "Remove one eligible injury after 3s interaction; server validates use and permission; actual effect and any charge/condition change only once; restore on restart.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-026-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "equipment.emergency_baton",
+      "registered_owner": "WP-F-027",
+      "case_ids": [
+        "M8-003"
+      ],
+      "assertions": [
+        {
+          "id": "craft",
+          "expected": "technology.fabrication at machine.workbench; consume 2 material.iron_rod, 2 resource.wood once after 12s; capacity 1; scope and recipe enforced.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "use",
+          "expected": "Abstract melee defense, 15 HP, 0.8s cooldown; server validates use and permission; actual effect and any charge/condition change only once; restore on restart.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-027-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "equipment.pulse_tool",
+      "registered_owner": "WP-F-027",
+      "case_ids": [
+        "M8-003"
+      ],
+      "assertions": [
+        {
+          "id": "craft",
+          "expected": "technology.metallurgy at machine.workbench; consume 3 material.steel_ingot, 1 component.basic_circuit, 2 component.mechanical_parts once after 12s; capacity 1; scope and recipe enforced.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "use",
+          "expected": "Fictional close defense, 12 HP, 0.6s cooldown, 25m range; server validates use and permission; actual effect and any charge/condition change only once; restore on restart.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-028-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "equipment.range_tool",
+      "registered_owner": "WP-F-027",
+      "case_ids": [
+        "M8-003"
+      ],
+      "assertions": [
+        {
+          "id": "craft",
+          "expected": "technology.precision at machine.workbench; consume 3 material.aluminum_ingot, 1 component.advanced_circuit, 1 component.servo once after 12s; capacity 1; scope and recipe enforced.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "use",
+          "expected": "Fictional precision defense, 24 HP, 1.5s cooldown, 60m range; server validates use and permission; actual effect and any charge/condition change only once; restore on restart.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-029-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "equipment.contest_tool",
+      "registered_owner": "WP-F-028",
+      "case_ids": [
+        "M8-003"
+      ],
+      "assertions": [
+        {
+          "id": "craft",
+          "expected": "technology.metallurgy at machine.workbench; consume 4 material.steel_ingot, 2 component.basic_circuit once after 12s; capacity 1; scope and recipe enforced.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "use",
+          "expected": "Objective-only abstract disruption, 10 objective points, 3s cooldown; server validates use and permission; actual effect and any charge/condition change only once; restore on restart.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-028-016-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-030-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "equipment.energy_cell",
+      "registered_owner": "WP-F-027",
+      "case_ids": [
+        "M8-003"
+      ],
+      "assertions": [
+        {
+          "id": "craft",
+          "expected": "technology.metallurgy at machine.workbench; consume 1 material.copper_ingot, 2 component.wire once after 12s; capacity 20; scope and recipe enforced.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "use",
+          "expected": "One fictional charge per committed ranged action; server validates use and permission; actual effect and any charge/condition change only once; restore on restart.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-031-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "profile.cooperative",
+      "registered_owner": "WP-F-028",
+      "case_ids": [
+        "M8-004"
+      ],
+      "assertions": [
+        {
+          "id": "policy",
+          "expected": "No involuntary PvP or player-caused loss of another owner's protected property; death: Retain carried inventory except committed consumption; recovery spawn; raid: No siege; environmental hazards and consensual arena; protected actions denied at commit, profile shown to users; no unvalidated config.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-028-016-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "profile.mixed",
+      "registered_owner": "WP-F-028",
+      "case_ids": [
+        "M8-004"
+      ],
+      "assertions": [
+        {
+          "id": "policy",
+          "expected": "Protected registered core; marked contested outposts/routes; death: Retain starter tool, worn protection and research; loose cargo drops with profile-aware access; raid: Exposed asset contests; major core siege conditional D-23; protected actions denied at commit, profile shown to users; no unvalidated config.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-028-016-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "ui.groups",
+      "registered_owner": "WP-M8-UX",
+      "case_ids": [
+        "M9-007"
+      ],
+      "assertions": [
+        {
+          "id": "states",
+          "expected": "Invite, leave, transfer, roles, impact; errors Expired, last owner, revoked; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-UX-032-B",
+        "M8P-M8-UX-033-B",
+        "M8P-M8-UX-034-B",
+        "M8P-M8-UX-035-B",
+        "M8P-M8-UX-036-B",
+        "M8P-M8-UX-037-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "ui.claims",
+      "registered_owner": "WP-M8-UX",
+      "case_ids": [
+        "M9-007"
+      ],
+      "assertions": [
+        {
+          "id": "states",
+          "expected": "Core/outpost, rights, audit; errors Overlap, corridor, contest lock; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-UX-032-B",
+        "M8P-M8-UX-033-B",
+        "M8P-M8-UX-034-B",
+        "M8P-M8-UX-035-B",
+        "M8P-M8-UX-036-B",
+        "M8P-M8-UX-037-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "ui.trade",
+      "registered_owner": "WP-M8-UX",
+      "case_ids": [
+        "M9-007"
+      ],
+      "assertions": [
+        {
+          "id": "states",
+          "expected": "Both offers, confirm/cancel, receipt; errors Revision, capacity, expiry, disconnect; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-UX-032-B",
+        "M8P-M8-UX-033-B",
+        "M8P-M8-UX-034-B",
+        "M8P-M8-UX-035-B",
+        "M8P-M8-UX-036-B",
+        "M8P-M8-UX-037-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "ui.contracts",
+      "registered_owner": "WP-M8-UX",
+      "case_ids": [
+        "M9-007"
+      ],
+      "assertions": [
+        {
+          "id": "states",
+          "expected": "Offer, escrow, accept, deliver, expiry; errors Wrong cargo, denial, dispute; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-UX-032-B",
+        "M8P-M8-UX-033-B",
+        "M8P-M8-UX-034-B",
+        "M8P-M8-UX-035-B",
+        "M8P-M8-UX-036-B",
+        "M8P-M8-UX-037-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "ui.conflict",
+      "registered_owner": "WP-M8-UX",
+      "case_ids": [
+        "M9-007"
+      ],
+      "assertions": [
+        {
+          "id": "states",
+          "expected": "Eligibility, objective, window, recovery; errors Protected, expired, downtime; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-UX-032-B",
+        "M8P-M8-UX-033-B",
+        "M8P-M8-UX-034-B",
+        "M8P-M8-UX-035-B",
+        "M8P-M8-UX-036-B",
+        "M8P-M8-UX-037-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "ui.report",
+      "registered_owner": "WP-M8-UX",
+      "case_ids": [
+        "M9-007"
+      ],
+      "assertions": [
+        {
+          "id": "states",
+          "expected": "Category, context, mute/block, status; errors Rate limited, denied; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-UX-032-B",
+        "M8P-M8-UX-033-B",
+        "M8P-M8-UX-034-B",
+        "M8P-M8-UX-035-B",
+        "M8P-M8-UX-036-B",
+        "M8P-M8-UX-037-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "audio.combat",
+      "registered_owner": "WP-M8-AUDIO",
+      "case_ids": [
+        "M9-008"
+      ],
+      "assertions": [
+        {
+          "id": "mix",
+          "expected": "combat: Fictional tool action, impact and injury cue; proposed voice cap 6; actual loop/variant/mix and mute test; caption.combat; critical cue never audio-only.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-AUDIO-038-B",
+        "M8P-M8-AUDIO-039-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "audio.music_frontier",
+      "registered_owner": "WP-M8-AUDIO",
+      "case_ids": [
+        "M9-008"
+      ],
+      "assertions": [
+        {
+          "id": "mix",
+          "expected": "music: Original tension suite; proposed voice cap 1; actual loop/variant/mix and mute test; no dedicated caption candidate; critical cue never audio-only.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-AUDIO-038-B",
+        "M8P-M8-AUDIO-039-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "vfx.combat",
+      "registered_owner": "WP-M8-ART",
+      "case_ids": [
+        "M9-008"
+      ],
+      "assertions": [
+        {
+          "id": "effect",
+          "expected": "Abstract impact with reduced flash; match authoritative state, pool/cull and reduced-motion variant; no gameplay outcome controlled by visual.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-023-B",
+        "M8P-M8-ART-024-B",
+        "M8P-M8-ART-025-B",
+        "M8P-M8-ART-026-B",
+        "M8P-M8-ART-027-B",
+        "M8P-M8-ART-028-B",
+        "M8P-M8-ART-029-B",
+        "M8P-M8-ART-030-B",
+        "M8P-M8-ART-031-B",
+        "M8P-M8-ART-040-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    }
+  ],
+  "variants": [],
+  "asset_slots": [
+    {
+      "id": "asset.mesh.build.claim_marker.deliverable.01",
+      "bundle": "asset.mesh.build.claim_marker",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-023-B"
+    },
+    {
+      "id": "asset.mesh.build.claim_marker.deliverable.02",
+      "bundle": "asset.mesh.build.claim_marker",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-023-B"
+    },
+    {
+      "id": "asset.mesh.build.claim_marker.deliverable.03",
+      "bundle": "asset.mesh.build.claim_marker",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-023-B"
+    },
+    {
+      "id": "asset.mesh.build.claim_marker.deliverable.04",
+      "bundle": "asset.mesh.build.claim_marker",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-023-B"
+    },
+    {
+      "id": "asset.mesh.build.claim_marker.deliverable.05",
+      "bundle": "asset.mesh.build.claim_marker",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-023-B"
+    },
+    {
+      "id": "asset.mesh.build.claim_marker.deliverable.06",
+      "bundle": "asset.mesh.build.claim_marker",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-023-B"
+    },
+    {
+      "id": "asset.mesh.build.claim_marker.deliverable.07",
+      "bundle": "asset.mesh.build.claim_marker",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-023-B"
+    },
+    {
+      "id": "asset.mesh.build.alarm.deliverable.01",
+      "bundle": "asset.mesh.build.alarm",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-024-B"
+    },
+    {
+      "id": "asset.mesh.build.alarm.deliverable.02",
+      "bundle": "asset.mesh.build.alarm",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-024-B"
+    },
+    {
+      "id": "asset.mesh.build.alarm.deliverable.03",
+      "bundle": "asset.mesh.build.alarm",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-024-B"
+    },
+    {
+      "id": "asset.mesh.build.alarm.deliverable.04",
+      "bundle": "asset.mesh.build.alarm",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-024-B"
+    },
+    {
+      "id": "asset.mesh.build.alarm.deliverable.05",
+      "bundle": "asset.mesh.build.alarm",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-024-B"
+    },
+    {
+      "id": "asset.mesh.build.alarm.deliverable.06",
+      "bundle": "asset.mesh.build.alarm",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-024-B"
+    },
+    {
+      "id": "asset.mesh.build.alarm.deliverable.07",
+      "bundle": "asset.mesh.build.alarm",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-024-B"
+    },
+    {
+      "id": "asset.equipment.field_armor.deliverable.01",
+      "bundle": "asset.equipment.field_armor",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-025-B"
+    },
+    {
+      "id": "asset.equipment.field_armor.deliverable.02",
+      "bundle": "asset.equipment.field_armor",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-025-B"
+    },
+    {
+      "id": "asset.equipment.field_armor.deliverable.03",
+      "bundle": "asset.equipment.field_armor",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-025-B"
+    },
+    {
+      "id": "asset.equipment.field_armor.deliverable.04",
+      "bundle": "asset.equipment.field_armor",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-025-B"
+    },
+    {
+      "id": "asset.equipment.field_armor.deliverable.05",
+      "bundle": "asset.equipment.field_armor",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-025-B"
+    },
+    {
+      "id": "asset.equipment.stabilizer_kit.deliverable.01",
+      "bundle": "asset.equipment.stabilizer_kit",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-026-B"
+    },
+    {
+      "id": "asset.equipment.stabilizer_kit.deliverable.02",
+      "bundle": "asset.equipment.stabilizer_kit",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-026-B"
+    },
+    {
+      "id": "asset.equipment.stabilizer_kit.deliverable.03",
+      "bundle": "asset.equipment.stabilizer_kit",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-026-B"
+    },
+    {
+      "id": "asset.equipment.stabilizer_kit.deliverable.04",
+      "bundle": "asset.equipment.stabilizer_kit",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-026-B"
+    },
+    {
+      "id": "asset.equipment.stabilizer_kit.deliverable.05",
+      "bundle": "asset.equipment.stabilizer_kit",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-026-B"
+    },
+    {
+      "id": "asset.equipment.emergency_baton.deliverable.01",
+      "bundle": "asset.equipment.emergency_baton",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-027-B"
+    },
+    {
+      "id": "asset.equipment.emergency_baton.deliverable.02",
+      "bundle": "asset.equipment.emergency_baton",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-027-B"
+    },
+    {
+      "id": "asset.equipment.emergency_baton.deliverable.03",
+      "bundle": "asset.equipment.emergency_baton",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-027-B"
+    },
+    {
+      "id": "asset.equipment.emergency_baton.deliverable.04",
+      "bundle": "asset.equipment.emergency_baton",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-027-B"
+    },
+    {
+      "id": "asset.equipment.emergency_baton.deliverable.05",
+      "bundle": "asset.equipment.emergency_baton",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-027-B"
+    },
+    {
+      "id": "asset.equipment.pulse_tool.deliverable.01",
+      "bundle": "asset.equipment.pulse_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-028-B"
+    },
+    {
+      "id": "asset.equipment.pulse_tool.deliverable.02",
+      "bundle": "asset.equipment.pulse_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-028-B"
+    },
+    {
+      "id": "asset.equipment.pulse_tool.deliverable.03",
+      "bundle": "asset.equipment.pulse_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-028-B"
+    },
+    {
+      "id": "asset.equipment.pulse_tool.deliverable.04",
+      "bundle": "asset.equipment.pulse_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-028-B"
+    },
+    {
+      "id": "asset.equipment.pulse_tool.deliverable.05",
+      "bundle": "asset.equipment.pulse_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-028-B"
+    },
+    {
+      "id": "asset.equipment.range_tool.deliverable.01",
+      "bundle": "asset.equipment.range_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-029-B"
+    },
+    {
+      "id": "asset.equipment.range_tool.deliverable.02",
+      "bundle": "asset.equipment.range_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-029-B"
+    },
+    {
+      "id": "asset.equipment.range_tool.deliverable.03",
+      "bundle": "asset.equipment.range_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-029-B"
+    },
+    {
+      "id": "asset.equipment.range_tool.deliverable.04",
+      "bundle": "asset.equipment.range_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-029-B"
+    },
+    {
+      "id": "asset.equipment.range_tool.deliverable.05",
+      "bundle": "asset.equipment.range_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-029-B"
+    },
+    {
+      "id": "asset.equipment.contest_tool.deliverable.01",
+      "bundle": "asset.equipment.contest_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-030-B"
+    },
+    {
+      "id": "asset.equipment.contest_tool.deliverable.02",
+      "bundle": "asset.equipment.contest_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-030-B"
+    },
+    {
+      "id": "asset.equipment.contest_tool.deliverable.03",
+      "bundle": "asset.equipment.contest_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-030-B"
+    },
+    {
+      "id": "asset.equipment.contest_tool.deliverable.04",
+      "bundle": "asset.equipment.contest_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-030-B"
+    },
+    {
+      "id": "asset.equipment.contest_tool.deliverable.05",
+      "bundle": "asset.equipment.contest_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-030-B"
+    },
+    {
+      "id": "asset.equipment.energy_cell.deliverable.01",
+      "bundle": "asset.equipment.energy_cell",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-031-B"
+    },
+    {
+      "id": "asset.equipment.energy_cell.deliverable.02",
+      "bundle": "asset.equipment.energy_cell",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-031-B"
+    },
+    {
+      "id": "asset.equipment.energy_cell.deliverable.03",
+      "bundle": "asset.equipment.energy_cell",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-031-B"
+    },
+    {
+      "id": "asset.equipment.energy_cell.deliverable.04",
+      "bundle": "asset.equipment.energy_cell",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-031-B"
+    },
+    {
+      "id": "asset.equipment.energy_cell.deliverable.05",
+      "bundle": "asset.equipment.energy_cell",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-031-B"
+    },
+    {
+      "id": "asset.ui.groups.deliverable.01",
+      "bundle": "asset.ui.groups",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-032-B"
+    },
+    {
+      "id": "asset.ui.groups.deliverable.02",
+      "bundle": "asset.ui.groups",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-032-B"
+    },
+    {
+      "id": "asset.ui.groups.deliverable.03",
+      "bundle": "asset.ui.groups",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-032-B"
+    },
+    {
+      "id": "asset.ui.groups.deliverable.04",
+      "bundle": "asset.ui.groups",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-032-B"
+    },
+    {
+      "id": "asset.ui.claims.deliverable.01",
+      "bundle": "asset.ui.claims",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-033-B"
+    },
+    {
+      "id": "asset.ui.claims.deliverable.02",
+      "bundle": "asset.ui.claims",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-033-B"
+    },
+    {
+      "id": "asset.ui.claims.deliverable.03",
+      "bundle": "asset.ui.claims",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-033-B"
+    },
+    {
+      "id": "asset.ui.claims.deliverable.04",
+      "bundle": "asset.ui.claims",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-033-B"
+    },
+    {
+      "id": "asset.ui.trade.deliverable.01",
+      "bundle": "asset.ui.trade",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-034-B"
+    },
+    {
+      "id": "asset.ui.trade.deliverable.02",
+      "bundle": "asset.ui.trade",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-034-B"
+    },
+    {
+      "id": "asset.ui.trade.deliverable.03",
+      "bundle": "asset.ui.trade",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-034-B"
+    },
+    {
+      "id": "asset.ui.trade.deliverable.04",
+      "bundle": "asset.ui.trade",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-034-B"
+    },
+    {
+      "id": "asset.ui.contracts.deliverable.01",
+      "bundle": "asset.ui.contracts",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-035-B"
+    },
+    {
+      "id": "asset.ui.contracts.deliverable.02",
+      "bundle": "asset.ui.contracts",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-035-B"
+    },
+    {
+      "id": "asset.ui.contracts.deliverable.03",
+      "bundle": "asset.ui.contracts",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-035-B"
+    },
+    {
+      "id": "asset.ui.contracts.deliverable.04",
+      "bundle": "asset.ui.contracts",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-035-B"
+    },
+    {
+      "id": "asset.ui.conflict.deliverable.01",
+      "bundle": "asset.ui.conflict",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-036-B"
+    },
+    {
+      "id": "asset.ui.conflict.deliverable.02",
+      "bundle": "asset.ui.conflict",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-036-B"
+    },
+    {
+      "id": "asset.ui.conflict.deliverable.03",
+      "bundle": "asset.ui.conflict",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-036-B"
+    },
+    {
+      "id": "asset.ui.conflict.deliverable.04",
+      "bundle": "asset.ui.conflict",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-036-B"
+    },
+    {
+      "id": "asset.ui.report.deliverable.01",
+      "bundle": "asset.ui.report",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-037-B"
+    },
+    {
+      "id": "asset.ui.report.deliverable.02",
+      "bundle": "asset.ui.report",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-037-B"
+    },
+    {
+      "id": "asset.ui.report.deliverable.03",
+      "bundle": "asset.ui.report",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-037-B"
+    },
+    {
+      "id": "asset.ui.report.deliverable.04",
+      "bundle": "asset.ui.report",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-037-B"
+    },
+    {
+      "id": "asset.audio.combat.deliverable.01",
+      "bundle": "asset.audio.combat",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-038-B"
+    },
+    {
+      "id": "asset.audio.combat.deliverable.02",
+      "bundle": "asset.audio.combat",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-038-B"
+    },
+    {
+      "id": "asset.audio.combat.deliverable.03",
+      "bundle": "asset.audio.combat",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-038-B"
+    },
+    {
+      "id": "asset.audio.combat.deliverable.04",
+      "bundle": "asset.audio.combat",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-038-B"
+    },
+    {
+      "id": "asset.audio.combat.deliverable.05",
+      "bundle": "asset.audio.combat",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-038-B"
+    },
+    {
+      "id": "asset.audio.music_frontier.deliverable.01",
+      "bundle": "asset.audio.music_frontier",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-039-B"
+    },
+    {
+      "id": "asset.audio.music_frontier.deliverable.02",
+      "bundle": "asset.audio.music_frontier",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-039-B"
+    },
+    {
+      "id": "asset.audio.music_frontier.deliverable.03",
+      "bundle": "asset.audio.music_frontier",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-039-B"
+    },
+    {
+      "id": "asset.audio.music_frontier.deliverable.04",
+      "bundle": "asset.audio.music_frontier",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-039-B"
+    },
+    {
+      "id": "asset.audio.music_frontier.deliverable.05",
+      "bundle": "asset.audio.music_frontier",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-039-B"
+    },
+    {
+      "id": "asset.vfx.combat.deliverable.01",
+      "bundle": "asset.vfx.combat",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-040-B"
+    },
+    {
+      "id": "asset.vfx.combat.deliverable.02",
+      "bundle": "asset.vfx.combat",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-040-B"
+    },
+    {
+      "id": "asset.vfx.combat.deliverable.03",
+      "bundle": "asset.vfx.combat",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-040-B"
+    },
+    {
+      "id": "asset.vfx.combat.deliverable.04",
+      "bundle": "asset.vfx.combat",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-040-B"
+    }
+  ]
+}

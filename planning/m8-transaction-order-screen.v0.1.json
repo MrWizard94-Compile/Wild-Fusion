@@ -1,0 +1,746 @@
+{
+  "schema_version": "0.1",
+  "status": "synthetic_planning_model_not_game_runtime",
+  "input_commit": "9d603762a7c6f60bd1aa90d037acc29630666360",
+  "registered_case_refs": [
+    "M8-001",
+    "M8-002",
+    "M8-006",
+    "M8-009",
+    "M8-010"
+  ],
+  "assumptions": [
+    "Two unique inventory tokens; one trade revision; one authority revocation and one death; no actual concurrency, persistence, capacity, network or engine.",
+    "All seven events ordered exactly once; settle and retry share one operation identity; denial receipt terminal in this model only.",
+    "Offer edit changes revision, not payload; death moves remaining A inventory into recovery; abstract conservation check, not a chosen gameplay loss policy.",
+    "Intentional mutants are negative controls, not product defects. No claim of exhaustive game behavior."
+  ],
+  "events": [
+    "confirmA",
+    "confirmB",
+    "edit",
+    "revoke",
+    "death",
+    "settle",
+    "retry"
+  ],
+  "summary": {
+    "none": {
+      "orders": 5040,
+      "invalid_orders": 0,
+      "orders_with_commit": 120,
+      "violation_counts": {},
+      "first_witnesses": {}
+    },
+    "stale_confirmation": {
+      "orders": 5040,
+      "invalid_orders": 48,
+      "orders_with_commit": 168,
+      "violation_counts": {
+        "stale_confirmation": 48
+      },
+      "first_witnesses": {
+        "stale_confirmation": {
+          "order": [
+            "confirmA",
+            "confirmB",
+            "edit",
+            "settle",
+            "revoke",
+            "death",
+            "retry"
+          ],
+          "trace": [
+            {
+              "event": "confirmA",
+              "result": "confirmed",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 0,
+              "inventory": {
+                "A": [
+                  "ore"
+                ],
+                "B": [
+                  "gear"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "confirmB",
+              "result": "confirmed",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 0,
+              "inventory": {
+                "A": [
+                  "ore"
+                ],
+                "B": [
+                  "gear"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "edit",
+              "result": "edited",
+              "revision": 2,
+              "allowed": true,
+              "alive": true,
+              "commits": 0,
+              "inventory": {
+                "A": [
+                  "ore"
+                ],
+                "B": [
+                  "gear"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "settle",
+              "result": "committed",
+              "revision": 2,
+              "allowed": true,
+              "alive": true,
+              "commits": 1,
+              "inventory": {
+                "A": [
+                  "gear"
+                ],
+                "B": [
+                  "ore"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "revoke",
+              "result": "revoked",
+              "revision": 2,
+              "allowed": false,
+              "alive": true,
+              "commits": 1,
+              "inventory": {
+                "A": [
+                  "gear"
+                ],
+                "B": [
+                  "ore"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "death",
+              "result": "death",
+              "revision": 2,
+              "allowed": false,
+              "alive": false,
+              "commits": 1,
+              "inventory": {
+                "A": [],
+                "B": [
+                  "ore"
+                ],
+                "recovery": [
+                  "gear"
+                ]
+              }
+            },
+            {
+              "event": "retry",
+              "result": "cached_committed",
+              "revision": 2,
+              "allowed": false,
+              "alive": false,
+              "commits": 1,
+              "inventory": {
+                "A": [],
+                "B": [
+                  "ore"
+                ],
+                "recovery": [
+                  "gear"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "stale_authority": {
+      "orders": 5040,
+      "invalid_orders": 40,
+      "orders_with_commit": 160,
+      "violation_counts": {
+        "revoked_commit": 40
+      },
+      "first_witnesses": {
+        "revoked_commit": {
+          "order": [
+            "confirmA",
+            "confirmB",
+            "revoke",
+            "edit",
+            "settle",
+            "death",
+            "retry"
+          ],
+          "trace": [
+            {
+              "event": "confirmA",
+              "result": "confirmed",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 0,
+              "inventory": {
+                "A": [
+                  "ore"
+                ],
+                "B": [
+                  "gear"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "confirmB",
+              "result": "confirmed",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 0,
+              "inventory": {
+                "A": [
+                  "ore"
+                ],
+                "B": [
+                  "gear"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "revoke",
+              "result": "revoked",
+              "revision": 1,
+              "allowed": false,
+              "alive": true,
+              "commits": 0,
+              "inventory": {
+                "A": [
+                  "ore"
+                ],
+                "B": [
+                  "gear"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "edit",
+              "result": "noop",
+              "revision": 1,
+              "allowed": false,
+              "alive": true,
+              "commits": 0,
+              "inventory": {
+                "A": [
+                  "ore"
+                ],
+                "B": [
+                  "gear"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "settle",
+              "result": "committed",
+              "revision": 1,
+              "allowed": false,
+              "alive": true,
+              "commits": 1,
+              "inventory": {
+                "A": [
+                  "gear"
+                ],
+                "B": [
+                  "ore"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "death",
+              "result": "death",
+              "revision": 1,
+              "allowed": false,
+              "alive": false,
+              "commits": 1,
+              "inventory": {
+                "A": [],
+                "B": [
+                  "ore"
+                ],
+                "recovery": [
+                  "gear"
+                ]
+              }
+            },
+            {
+              "event": "retry",
+              "result": "cached_committed",
+              "revision": 1,
+              "allowed": false,
+              "alive": false,
+              "commits": 1,
+              "inventory": {
+                "A": [],
+                "B": [
+                  "ore"
+                ],
+                "recovery": [
+                  "gear"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "duplicate_retry": {
+      "orders": 5040,
+      "invalid_orders": 40,
+      "orders_with_commit": 192,
+      "violation_counts": {
+        "conservation": 40,
+        "duplicate_commit": 40,
+        "invalid_source": 40
+      },
+      "first_witnesses": {
+        "conservation": {
+          "order": [
+            "confirmA",
+            "confirmB",
+            "settle",
+            "edit",
+            "retry",
+            "revoke",
+            "death"
+          ],
+          "trace": [
+            {
+              "event": "confirmA",
+              "result": "confirmed",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 0,
+              "inventory": {
+                "A": [
+                  "ore"
+                ],
+                "B": [
+                  "gear"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "confirmB",
+              "result": "confirmed",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 0,
+              "inventory": {
+                "A": [
+                  "ore"
+                ],
+                "B": [
+                  "gear"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "settle",
+              "result": "committed",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 1,
+              "inventory": {
+                "A": [
+                  "gear"
+                ],
+                "B": [
+                  "ore"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "edit",
+              "result": "noop",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 1,
+              "inventory": {
+                "A": [
+                  "gear"
+                ],
+                "B": [
+                  "ore"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "retry",
+              "result": "committed",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 2,
+              "inventory": {
+                "A": [
+                  "gear",
+                  "gear"
+                ],
+                "B": [
+                  "ore",
+                  "ore"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "revoke",
+              "result": "revoked",
+              "revision": 1,
+              "allowed": false,
+              "alive": true,
+              "commits": 2,
+              "inventory": {
+                "A": [
+                  "gear",
+                  "gear"
+                ],
+                "B": [
+                  "ore",
+                  "ore"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "death",
+              "result": "death",
+              "revision": 1,
+              "allowed": false,
+              "alive": false,
+              "commits": 2,
+              "inventory": {
+                "A": [],
+                "B": [
+                  "ore",
+                  "ore"
+                ],
+                "recovery": [
+                  "gear",
+                  "gear"
+                ]
+              }
+            }
+          ]
+        },
+        "duplicate_commit": {
+          "order": [
+            "confirmA",
+            "confirmB",
+            "settle",
+            "edit",
+            "retry",
+            "revoke",
+            "death"
+          ],
+          "trace": [
+            {
+              "event": "confirmA",
+              "result": "confirmed",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 0,
+              "inventory": {
+                "A": [
+                  "ore"
+                ],
+                "B": [
+                  "gear"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "confirmB",
+              "result": "confirmed",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 0,
+              "inventory": {
+                "A": [
+                  "ore"
+                ],
+                "B": [
+                  "gear"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "settle",
+              "result": "committed",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 1,
+              "inventory": {
+                "A": [
+                  "gear"
+                ],
+                "B": [
+                  "ore"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "edit",
+              "result": "noop",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 1,
+              "inventory": {
+                "A": [
+                  "gear"
+                ],
+                "B": [
+                  "ore"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "retry",
+              "result": "committed",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 2,
+              "inventory": {
+                "A": [
+                  "gear",
+                  "gear"
+                ],
+                "B": [
+                  "ore",
+                  "ore"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "revoke",
+              "result": "revoked",
+              "revision": 1,
+              "allowed": false,
+              "alive": true,
+              "commits": 2,
+              "inventory": {
+                "A": [
+                  "gear",
+                  "gear"
+                ],
+                "B": [
+                  "ore",
+                  "ore"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "death",
+              "result": "death",
+              "revision": 1,
+              "allowed": false,
+              "alive": false,
+              "commits": 2,
+              "inventory": {
+                "A": [],
+                "B": [
+                  "ore",
+                  "ore"
+                ],
+                "recovery": [
+                  "gear",
+                  "gear"
+                ]
+              }
+            }
+          ]
+        },
+        "invalid_source": {
+          "order": [
+            "confirmA",
+            "confirmB",
+            "settle",
+            "edit",
+            "retry",
+            "revoke",
+            "death"
+          ],
+          "trace": [
+            {
+              "event": "confirmA",
+              "result": "confirmed",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 0,
+              "inventory": {
+                "A": [
+                  "ore"
+                ],
+                "B": [
+                  "gear"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "confirmB",
+              "result": "confirmed",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 0,
+              "inventory": {
+                "A": [
+                  "ore"
+                ],
+                "B": [
+                  "gear"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "settle",
+              "result": "committed",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 1,
+              "inventory": {
+                "A": [
+                  "gear"
+                ],
+                "B": [
+                  "ore"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "edit",
+              "result": "noop",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 1,
+              "inventory": {
+                "A": [
+                  "gear"
+                ],
+                "B": [
+                  "ore"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "retry",
+              "result": "committed",
+              "revision": 1,
+              "allowed": true,
+              "alive": true,
+              "commits": 2,
+              "inventory": {
+                "A": [
+                  "gear",
+                  "gear"
+                ],
+                "B": [
+                  "ore",
+                  "ore"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "revoke",
+              "result": "revoked",
+              "revision": 1,
+              "allowed": false,
+              "alive": true,
+              "commits": 2,
+              "inventory": {
+                "A": [
+                  "gear",
+                  "gear"
+                ],
+                "B": [
+                  "ore",
+                  "ore"
+                ],
+                "recovery": []
+              }
+            },
+            {
+              "event": "death",
+              "result": "death",
+              "revision": 1,
+              "allowed": false,
+              "alive": false,
+              "commits": 2,
+              "inventory": {
+                "A": [],
+                "B": [
+                  "ore",
+                  "ore"
+                ],
+                "recovery": [
+                  "gear",
+                  "gear"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}
