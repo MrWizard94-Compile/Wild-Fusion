@@ -1,0 +1,2058 @@
+{
+  "schema_version": "0.1",
+  "status": "synthetic_planning_model_not_game_runtime",
+  "input_commit": "52da0902fceed43329060dacc34160954002df8d",
+  "source": "docs/59_TRANSPORT_DISPATCH_AND_RAIL_CONTRACT_v0.1.md",
+  "case_refs": [
+    "M9-001",
+    "M9-012"
+  ],
+  "assumptions": [
+    "Abstract game braking comparator v*0.5+v²/6 <= d, 25m/s cap, 32m candidate blocks. Integer mm and mm/s. Clear distance is assumed measured from train front, not inferred from actual track or consist geometry.",
+    "Single contested block and two actors; A only enters; one reserve attempt per actor with idempotent retry; release and tail clear separate; restart modeled as serialization, not real storage. Denial receipt terminal for fixture only.",
+    "No real route topology, moving physics, clearance, network, deadlock liveness, multi-block allocation or fuel. Negative controls are injected models, not product defects."
+  ],
+  "braking": {
+    "cases": 210,
+    "unsafe_if_uncapped": 83,
+    "admitted_unsafe": 0,
+    "rows": [
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 0,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 0,
+        "requested_mmps": 1000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 0,
+        "requested_mmps": 5000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 0,
+        "requested_mmps": 10000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 0,
+        "requested_mmps": 15000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 0,
+        "requested_mmps": 20000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 0,
+        "requested_mmps": 25000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 1000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 5000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 10000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 15000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 20000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 25000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 1000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 5000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 10000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 15000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 20000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 25000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 1000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 5000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 10000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 15000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 20000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 25000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 1000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 5000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 10000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 15000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 20000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 25000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 1000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 5000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 10000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 15000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 20000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 0,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 0,
+        "requested_mmps": 25000,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 32000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 32000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 32000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 32000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 32000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 12437,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 32000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 12437,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 32000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 12437,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 31000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 31000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 31000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 31000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 31000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 12220,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 31000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 12220,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 31000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 12220,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 24000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 24000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 24000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 24000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 24000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 10593,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 24000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 10593,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 24000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 10593,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 16000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 16000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 16000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 16000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 8412,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 16000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 8412,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 16000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 8412,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 16000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 8412,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 9000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 9000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 9000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 9000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 6000,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 9000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 6000,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 9000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 6000,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 9000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 6000,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 1000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 1000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 1000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 1372,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 1000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 1372,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 1000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 1372,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 1000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 1372,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 1,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 1000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 1372,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 64000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 64000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 64000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 64000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 64000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 15000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 64000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 18153,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 64000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 18153,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 63000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 63000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 63000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 63000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 63000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 15000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 63000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 18000,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 63000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 18000,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 56000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 56000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 56000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 56000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 56000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 15000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 56000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 16891,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 56000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 16891,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 48000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 48000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 48000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 48000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 48000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 15000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 48000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 15536,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 48000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 15536,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 41000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 41000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 41000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 41000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 41000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 14255,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 41000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 14255,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 41000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 14255,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 33000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 33000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 33000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 33000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 33000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 12650,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 33000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 12650,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 2,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 33000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 12650,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 96000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 96000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 96000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 96000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 96000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 15000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 96000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 20000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 96000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 22546,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 95000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 95000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 95000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 95000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 95000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 15000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 95000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 20000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 95000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 22421,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 88000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 88000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 88000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 88000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 88000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 15000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 88000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 20000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 88000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 21527,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 80000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 80000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 80000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 80000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 80000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 15000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 80000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 20000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 80000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 20460,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 73000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 73000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 73000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 73000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 73000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 15000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 73000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 19482,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 73000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 19482,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 65000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 65000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 65000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 65000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 65000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 15000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 65000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 18305,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 3,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 65000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 18305,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 128000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 128000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 128000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 128000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 128000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 15000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 128000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 20000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 0,
+        "clear_distance_mm": 128000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 25000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 127000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 127000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 127000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 127000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 127000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 15000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 127000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 20000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 1000,
+        "clear_distance_mm": 127000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 25000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 120000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 120000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 120000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 120000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 120000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 15000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 120000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 20000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 8000,
+        "clear_distance_mm": 120000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 25000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 112000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 112000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 112000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 112000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 112000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 15000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 112000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 20000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 16000,
+        "clear_distance_mm": 112000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 24466,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 105000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 105000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 105000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 105000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 105000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 15000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 105000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 20000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 23000,
+        "clear_distance_mm": 105000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 23644,
+        "uncapped_unsafe": true
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 97000,
+        "requested_mmps": 0,
+        "admitted_mmps": 0,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 97000,
+        "requested_mmps": 1000,
+        "admitted_mmps": 1000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 97000,
+        "requested_mmps": 5000,
+        "admitted_mmps": 5000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 97000,
+        "requested_mmps": 10000,
+        "admitted_mmps": 10000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 97000,
+        "requested_mmps": 15000,
+        "admitted_mmps": 15000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 97000,
+        "requested_mmps": 20000,
+        "admitted_mmps": 20000,
+        "uncapped_unsafe": false
+      },
+      {
+        "reserved_blocks": 4,
+        "front_offset_mm": 31000,
+        "clear_distance_mm": 97000,
+        "requested_mmps": 25000,
+        "admitted_mmps": 22671,
+        "uncapped_unsafe": true
+      }
+    ],
+    "example_caps": [
+      {
+        "clear_distance_mm": 0,
+        "max_speed_mmps": 0
+      },
+      {
+        "clear_distance_mm": 32000,
+        "max_speed_mmps": 12437
+      },
+      {
+        "clear_distance_mm": 64000,
+        "max_speed_mmps": 18153
+      },
+      {
+        "clear_distance_mm": 96000,
+        "max_speed_mmps": 22546
+      },
+      {
+        "clear_distance_mm": 128000,
+        "max_speed_mmps": 25000
+      }
+    ]
+  },
+  "reservation": {
+    "events": [
+      "reserveA",
+      "reserveB",
+      "enterA",
+      "tailA",
+      "releaseA",
+      "restart",
+      "retryB"
+    ],
+    "summary": {
+      "baseline": {
+        "orders": 5040,
+        "invalid_orders": 0,
+        "orders_with_entry": 756,
+        "orders_with_tail_clear": 364,
+        "first_witness": null
+      },
+      "overwrite_reservation": {
+        "orders": 5040,
+        "invalid_orders": 266,
+        "orders_with_entry": 1260,
+        "orders_with_tail_clear": 476,
+        "first_witness": {
+          "order": [
+            "reserveA",
+            "enterA",
+            "reserveB",
+            "tailA",
+            "releaseA",
+            "restart",
+            "retryB"
+          ],
+          "trace": [
+            {
+              "event": "reserveA",
+              "result": "accepted",
+              "reservation": "A",
+              "occupied": null,
+              "entered": false,
+              "cleared": false,
+              "receipts": {
+                "A": "accepted"
+              }
+            },
+            {
+              "event": "enterA",
+              "result": "entered",
+              "reservation": "A",
+              "occupied": "A",
+              "entered": true,
+              "cleared": false,
+              "receipts": {
+                "A": "accepted"
+              }
+            },
+            {
+              "event": "reserveB",
+              "result": "accepted",
+              "reservation": "B",
+              "occupied": "A",
+              "entered": true,
+              "cleared": false,
+              "receipts": {
+                "A": "accepted",
+                "B": "accepted"
+              }
+            },
+            {
+              "event": "tailA",
+              "result": "cleared",
+              "reservation": "B",
+              "occupied": null,
+              "entered": true,
+              "cleared": true,
+              "receipts": {
+                "A": "accepted",
+                "B": "accepted"
+              }
+            },
+            {
+              "event": "releaseA",
+              "result": "noop",
+              "reservation": "B",
+              "occupied": null,
+              "entered": true,
+              "cleared": true,
+              "receipts": {
+                "A": "accepted",
+                "B": "accepted"
+              }
+            },
+            {
+              "event": "restart",
+              "result": "reloaded",
+              "reservation": "B",
+              "occupied": null,
+              "entered": true,
+              "cleared": true,
+              "receipts": {
+                "A": "accepted",
+                "B": "accepted"
+              }
+            },
+            {
+              "event": "retryB",
+              "result": "cached_accepted",
+              "reservation": "B",
+              "occupied": null,
+              "entered": true,
+              "cleared": true,
+              "receipts": {
+                "A": "accepted",
+                "B": "accepted"
+              }
+            }
+          ],
+          "violations": [
+            "occupied_without_matching_reservation"
+          ]
+        }
+      },
+      "release_occupied": {
+        "orders": 5040,
+        "invalid_orders": 364,
+        "orders_with_entry": 756,
+        "orders_with_tail_clear": 364,
+        "first_witness": {
+          "order": [
+            "reserveA",
+            "reserveB",
+            "enterA",
+            "releaseA",
+            "tailA",
+            "restart",
+            "retryB"
+          ],
+          "trace": [
+            {
+              "event": "reserveA",
+              "result": "accepted",
+              "reservation": "A",
+              "occupied": null,
+              "entered": false,
+              "cleared": false,
+              "receipts": {
+                "A": "accepted"
+              }
+            },
+            {
+              "event": "reserveB",
+              "result": "denied",
+              "reservation": "A",
+              "occupied": null,
+              "entered": false,
+              "cleared": false,
+              "receipts": {
+                "A": "accepted",
+                "B": "denied"
+              }
+            },
+            {
+              "event": "enterA",
+              "result": "entered",
+              "reservation": "A",
+              "occupied": "A",
+              "entered": true,
+              "cleared": false,
+              "receipts": {
+                "A": "accepted",
+                "B": "denied"
+              }
+            },
+            {
+              "event": "releaseA",
+              "result": "released",
+              "reservation": null,
+              "occupied": "A",
+              "entered": true,
+              "cleared": false,
+              "receipts": {
+                "A": "accepted",
+                "B": "denied"
+              }
+            },
+            {
+              "event": "tailA",
+              "result": "cleared",
+              "reservation": null,
+              "occupied": null,
+              "entered": true,
+              "cleared": true,
+              "receipts": {
+                "A": "accepted",
+                "B": "denied"
+              }
+            },
+            {
+              "event": "restart",
+              "result": "reloaded",
+              "reservation": null,
+              "occupied": null,
+              "entered": true,
+              "cleared": true,
+              "receipts": {
+                "A": "accepted",
+                "B": "denied"
+              }
+            },
+            {
+              "event": "retryB",
+              "result": "cached_denied",
+              "reservation": null,
+              "occupied": null,
+              "entered": true,
+              "cleared": true,
+              "receipts": {
+                "A": "accepted",
+                "B": "denied"
+              }
+            }
+          ],
+          "violations": [
+            "occupied_without_matching_reservation"
+          ]
+        }
+      },
+      "lose_reservation": {
+        "orders": 5040,
+        "invalid_orders": 254,
+        "orders_with_entry": 798,
+        "orders_with_tail_clear": 342,
+        "first_witness": {
+          "order": [
+            "reserveA",
+            "reserveB",
+            "enterA",
+            "releaseA",
+            "restart",
+            "tailA",
+            "retryB"
+          ],
+          "trace": [
+            {
+              "event": "reserveA",
+              "result": "accepted",
+              "reservation": "A",
+              "occupied": null,
+              "entered": false,
+              "cleared": false,
+              "receipts": {
+                "A": "accepted"
+              }
+            },
+            {
+              "event": "reserveB",
+              "result": "denied",
+              "reservation": "A",
+              "occupied": null,
+              "entered": false,
+              "cleared": false,
+              "receipts": {
+                "A": "accepted",
+                "B": "denied"
+              }
+            },
+            {
+              "event": "enterA",
+              "result": "entered",
+              "reservation": "A",
+              "occupied": "A",
+              "entered": true,
+              "cleared": false,
+              "receipts": {
+                "A": "accepted",
+                "B": "denied"
+              }
+            },
+            {
+              "event": "releaseA",
+              "result": "noop",
+              "reservation": "A",
+              "occupied": "A",
+              "entered": true,
+              "cleared": false,
+              "receipts": {
+                "A": "accepted",
+                "B": "denied"
+              }
+            },
+            {
+              "event": "restart",
+              "result": "reloaded",
+              "reservation": null,
+              "occupied": "A",
+              "entered": true,
+              "cleared": false,
+              "receipts": {
+                "A": "accepted",
+                "B": "denied"
+              }
+            },
+            {
+              "event": "tailA",
+              "result": "cleared",
+              "reservation": null,
+              "occupied": null,
+              "entered": true,
+              "cleared": true,
+              "receipts": {
+                "A": "accepted",
+                "B": "denied"
+              }
+            },
+            {
+              "event": "retryB",
+              "result": "cached_denied",
+              "reservation": null,
+              "occupied": null,
+              "entered": true,
+              "cleared": true,
+              "receipts": {
+                "A": "accepted",
+                "B": "denied"
+              }
+            }
+          ],
+          "violations": [
+            "occupied_without_matching_reservation"
+          ]
+        }
+      }
+    }
+  }
+}

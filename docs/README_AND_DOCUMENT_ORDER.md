@@ -1,10 +1,10 @@
 # Wild Fusion — Document order
 
-**Start here:** [Current candidate baseline v0.30](101_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.15.md) and [registry manifest](../planning/current-baseline.v0.30.json). No freeze.
+**Start here:** [Current candidate baseline v0.31](104_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.16.md) and [registry manifest](../planning/current-baseline.v0.31.json). No freeze.
 
 
 
-Master Plan v0.5 + draft autonomy addenda v0.6–v0.30. See [package index](00_PACKAGE_INDEX_AND_EXECUTION_ORDER.md) and [root README](../README.md) for full links. Read 00–06 first, 07–20 domain specs, 21–27 autonomy and decisions, 28–31 source/scope, 32–34 industrial, 35–38 world/player/presentation and integration, 39–40 integration resolutions and economy arithmetic. [Latest addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.30.md). Historical versions preserved; proposed charter v0.2 effective only at final freeze. 02 controls M6 scope. No game implementation before PLAN-010.
+Master Plan v0.5 + draft autonomy addenda v0.6–v0.31. See [package index](00_PACKAGE_INDEX_AND_EXECUTION_ORDER.md) and [root README](../README.md) for full links. Read 00–06 first, 07–20 domain specs, 21–27 autonomy and decisions, 28–31 source/scope, 32–34 industrial, 35–38 world/player/presentation and integration, 39–40 integration resolutions and economy arithmetic. [Latest addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.31.md). Historical versions preserved; proposed charter v0.2 effective only at final freeze. 02 controls M6 scope. No game implementation before PLAN-010.
 
 See 42–43 for capability requirements and draft production DAG. No production authorization.
 
@@ -22,22 +22,27 @@ See 42–43 for capability requirements and draft production DAG. No production 
 
 ## Deep planning v0.26
 
-[88 Contract bindings](88_DEEP_PRODUCTION_PLANNING_AND_CONTRACT_BINDINGS_v0.1.md) → [89 combined graph](89_COMBINED_EXECUTION_GRAPH_AND_FAIL_CLOSED_READINESS_v0.1.md) → [90 candidate baseline](101_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.15.md).
+[88 Contract bindings](88_DEEP_PRODUCTION_PLANNING_AND_CONTRACT_BINDINGS_v0.1.md) → [89 combined graph](89_COMBINED_EXECUTION_GRAPH_AND_FAIL_CLOSED_READINESS_v0.1.md) → [90 candidate baseline](104_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.16.md).
 
 ## Deep planning v0.27
 
-[91 Foundation decomposition](91_ARCHITECTURE_PROOF_AND_FOUNDATION_TASK_DECOMPOSITION_v0.1.md) · [92 Evidence lifecycle](92_EVIDENCE_LIFECYCLE_AND_PHASED_DECISION_READINESS_v0.1.md) · [93 Candidate baseline](101_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.15.md). Graph v0.2 replaces v0.1 readiness; no freeze.
+[91 Foundation decomposition](91_ARCHITECTURE_PROOF_AND_FOUNDATION_TASK_DECOMPOSITION_v0.1.md) · [92 Evidence lifecycle](92_EVIDENCE_LIFECYCLE_AND_PHASED_DECISION_READINESS_v0.1.md) · [93 Candidate baseline](104_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.16.md). Graph v0.2 replaces v0.1 readiness; no freeze.
 
 ## Deep planning v0.28
 
-[94 M6 decomposition](94_FIRST_PLAYABLE_DEEP_DECOMPOSITION_AND_ACCEPTANCE_MATRIX_v0.1.md) · [95 M6 graph and handoff](95_M6_EXECUTION_GRAPH_AND_CROSS_SYSTEM_HANDOFF_v0.1.md) · [96 Candidate baseline](101_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.15.md). Graph v0.3 supersedes v0.2 inventory; no freeze.
+[94 M6 decomposition](94_FIRST_PLAYABLE_DEEP_DECOMPOSITION_AND_ACCEPTANCE_MATRIX_v0.1.md) · [95 M6 graph and handoff](95_M6_EXECUTION_GRAPH_AND_CROSS_SYSTEM_HANDOFF_v0.1.md) · [96 Candidate baseline](104_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.16.md). Graph v0.3 supersedes v0.2 inventory; no freeze.
 
 
 ## v0.29 candidate extension
 
-[Current baseline](101_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.15.md) · [M7 industrial expansion](97_M7_INDUSTRIAL_EXPANSION_DEEP_PLANNING_v0.1.md). Candidate only; prior authority and gate blockers remain.
+[Current baseline](104_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.16.md) · [M7 industrial expansion](97_M7_INDUSTRIAL_EXPANSION_DEEP_PLANNING_v0.1.md). Candidate only; prior authority and gate blockers remain.
 
 
 ## v0.30 candidate extension
 
-[Current baseline](101_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.15.md) · [M8 deep planning](99_M8_SOCIETY_TRADE_CONFLICT_DEEP_PLANNING_v0.1.md) · [Transaction ordering](100_M8_TRANSACTION_ORDER_AND_FAILURE_BOUNDARIES_v0.1.md). No freeze.
+[Current baseline](104_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.16.md) · [M8 deep planning](99_M8_SOCIETY_TRADE_CONFLICT_DEEP_PLANNING_v0.1.md) · [Transaction ordering](100_M8_TRANSACTION_ORDER_AND_FAILURE_BOUNDARIES_v0.1.md). No freeze.
+
+
+## v0.31 candidate extension
+
+[Current baseline](104_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.16.md) · [M9 deep planning](102_M9_INFRASTRUCTURE_AUTOMATION_CIVILIZATION_DEEP_PLANNING_v0.1.md) · [Rail screen](103_M9_RAIL_RESERVATION_AND_SPEED_ADMISSION_SCREEN_v0.1.md). No freeze.

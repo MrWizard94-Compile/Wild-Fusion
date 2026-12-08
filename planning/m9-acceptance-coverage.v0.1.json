@@ -1,0 +1,1654 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_not_executed",
+  "input_commit": "52da0902fceed43329060dacc34160954002df8d",
+  "inputs": [
+    {
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.12.json",
+      "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e"
+    },
+    {
+      "path": "planning/milestone-acceptance-bindings.v0.4.json",
+      "blob": "0fc67e88661eb87953d855b4e585de73427f7096"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.7.json",
+      "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35"
+    },
+    {
+      "path": "planning/asset-ownership.v0.1.json",
+      "blob": "c10d399851af23a398e3e05aac79ac0d23d45802"
+    },
+    {
+      "path": "planning/catalog-assertions.v0.2.json",
+      "blob": "7ee6b1155ce7232e804aad0d8b6a9013cb14e65d"
+    },
+    {
+      "path": "docs/59_TRANSPORT_DISPATCH_AND_RAIL_CONTRACT_v0.1.md",
+      "blob": "174705ca3a6a82b5befe62a07c593e11a6ff0895"
+    },
+    {
+      "path": "docs/39_INTEGRATION_RESOLUTIONS_AND_CIVILIZATION_PROJECTS_v0.1.md",
+      "blob": "fa51284a9a160f9c7a76494ebb1ed006953e3b8a"
+    },
+    {
+      "path": "docs/66_FREIGHT_CAPITAL_COST_RECONCILIATION_v0.1.md",
+      "blob": "6db6cbd5a6fb3ac6967e0bc80ba20df64efad4f6"
+    },
+    {
+      "path": "planning/domain-reconciliation.v0.1.json",
+      "blob": "549f09bf6207f4694f9c5b095538a8aa09364207"
+    },
+    {
+      "path": "docs/37_UX_CHARACTER_AUDIO_AND_PRESENTATION_CATALOG_v0.1.md",
+      "blob": "6dedceae4f89f5aee8a91d12af9a90b095831ac4"
+    },
+    {
+      "path": "docs/29_FULL_RELEASE_FEATURE_SCOPE_AND_PLAYER_JOURNEY_v0.1.md",
+      "blob": "3bf6077f4066266dcde539d86b86fe20995768f5"
+    },
+    {
+      "path": "planning/world-progression-contract.v0.1.json",
+      "blob": "fb0eeb1a599f7d107283b4815dd86fbae7a08eea"
+    }
+  ],
+  "stats": {
+    "parents": 9,
+    "new_pairs": 46,
+    "new_slices": 92,
+    "feature_gate_pairs": 24,
+    "asset_pairs": 22,
+    "asset_bundles": 18,
+    "asset_slots": 102,
+    "cases": 13,
+    "definitions": 22,
+    "assertions": 39,
+    "variants": 2,
+    "asset_role_counts": {
+      "WP-M9-ART": 60,
+      "WP-M9-AUDIO": 14,
+      "WP-M9-UX": 28
+    }
+  },
+  "cases": [
+    {
+      "id": "M9-001",
+      "registered_owner": "WP-F-030",
+      "review_slices": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Two trains request same block; junction, invalid coupling, blocked braking route, deadlock and restart.",
+      "expected": "No conflicting block reservation; stop before unavailable block; deterministic recovery with exact cargo ownership.",
+      "evidence": "reservation log, route and cargo trace",
+      "status": "specified_candidate_not_executed",
+      "conditional_amendments": []
+    },
+    {
+      "id": "M9-002",
+      "registered_owner": "WP-F-031",
+      "review_slices": [
+        "M9P-F-031-005-B",
+        "M9P-F-031-006-B",
+        "M9P-F-031-007-B",
+        "M9P-F-031-008-B",
+        "M9P-G-M9-021-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Three scheduled deliveries with exact manifest; blocked route, full destination, fuel shortage, cancel and restart.",
+      "expected": "All accepted deliveries correct; no duplicate/lost cargo; documented blocked-route recovery; no fake successful schedule.",
+      "evidence": "route schedule, fuel and receipts",
+      "status": "specified_candidate_not_executed",
+      "conditional_amendments": []
+    },
+    {
+      "id": "M9-003",
+      "registered_owner": "WP-F-032",
+      "review_slices": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B",
+        "M9P-G-M9-022-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "16-rule, 4Hz candidate controller fixture; invalid type/cycle/range, denied output and power loss; repeat same input.",
+      "expected": "Bounded deterministic evaluation, invalid graph rejected, no permission bypass; visible fault reason.",
+      "evidence": "rule graph, evaluation counts and outputs",
+      "status": "specified_candidate_not_executed",
+      "conditional_amendments": []
+    },
+    {
+      "id": "M9-004",
+      "registered_owner": "WP-F-033",
+      "review_slices": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-G-M9-021-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Regional grid: 2 sites, 300s trial, 4kW critical load, 60s interruption; interrupt contribution and restart.",
+      "expected": "Zero unserved critical seconds candidate; exact escrow and infrastructure ownership; dashboard works without free energy.",
+      "evidence": "power telemetry, contribution ledger and UI capture",
+      "status": "specified_candidate_not_executed",
+      "conditional_amendments": []
+    },
+    {
+      "id": "M9-005",
+      "registered_owner": "WP-F-033",
+      "review_slices": [
+        "M9P-F-030-004-B",
+        "M9P-F-033-013-B",
+        "M9P-F-033-015-B",
+        "M9P-G-M9-021-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Freight hub: two stations, at least 40m fixture, three 20-ingot deliveries and blocked-route recovery.",
+      "expected": "Correct deliveries and recovery; no cargo duplication/refund; persistent reusable schedule and reliability view.",
+      "evidence": "manifest, track reservations, project receipt",
+      "status": "specified_candidate_not_executed",
+      "conditional_amendments": [
+        {
+          "id": "M9-005",
+          "status": "candidate_D-26_D-36",
+          "expected": "If the 128m option is accepted, use 32 rail segments, 128m corridor, actual 32m station usable track and dynamically speed-limited reservations; same three deliveries and blocked-route recovery. Older 40m case remains historical candidate until decision acceptance. Verify actual operational trial; ledger only capital.",
+          "source": "planning/economy-fixture.v0.2.json"
+        }
+      ]
+    },
+    {
+      "id": "M9-006",
+      "registered_owner": "WP-F-033",
+      "review_slices": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-016-B",
+        "M9P-G-M9-021-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Research array: 3 distinct surveys, 180s analysis, >=5kW and restart; duplicate contribution/finish attempt.",
+      "expected": "Exact consumption and durable progress, no repeat reward; persistent survey comparison and process-analysis view.",
+      "evidence": "survey IDs, power/progress ledger, capture",
+      "status": "specified_candidate_not_executed",
+      "conditional_amendments": []
+    },
+    {
+      "id": "M9-007",
+      "registered_owner": "WP-F-034",
+      "review_slices": [
+        "M9P-F-034-018-B",
+        "M9P-F-034-019-B",
+        "M9P-F-034-020-B",
+        "M9P-G-M9-024-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "All frozen UI surfaces and states; 720p–4K, scale 75–200%, remap, keyboard, captions and +30% pseudo-localization.",
+      "expected": "No clipped critical controls, unreachable mandatory action or missing strings; redundant critical cues and actual recovery.",
+      "evidence": "screen-state matrix, input traces, captures",
+      "status": "specified_candidate_not_executed",
+      "conditional_amendments": []
+    },
+    {
+      "id": "M9-008",
+      "registered_owner": "G-M9",
+      "review_slices": [
+        "M9P-F-034-020-B",
+        "M9P-G-M9-024-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "All mandatory asset deliverable slots resolve to actual source/export/reuse; seven comparator scenes; reject missing provenance, placeholder and invalid LOD/collision.",
+      "expected": "Every frozen mandatory asset passes applicable format/rights/runtime criteria, actual independent rubric and performance evidence.",
+      "evidence": "file manifest, hashes, scene captures, review",
+      "status": "specified_candidate_not_executed",
+      "conditional_amendments": []
+    },
+    {
+      "id": "M9-009",
+      "registered_owner": "G-M9",
+      "review_slices": [
+        "M9P-F-033-017-B",
+        "M9P-G-M9-023-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Fresh solo and group full seven-stage journey with interruption, alternate routes, cooperative/mixed policy and all project benefits.",
+      "expected": "All mandatory capabilities reachable, no forced PvP/lockout; candidate >=3/5 each rubric dimension, actual friction recorded, no inferred human enjoyment.",
+      "evidence": "journey trace, timings and reviewer evidence",
+      "status": "specified_candidate_not_executed",
+      "conditional_amendments": []
+    },
+    {
+      "id": "M9-010",
+      "registered_owner": "G-M9",
+      "review_slices": [
+        "M9P-F-032-012-B",
+        "M9P-G-M9-022-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "At M7 and M8 try rail/control/civilization unlocks and sensor recipe; then at M9 with accepted D-36 scope and paid prerequisites unlock them and craft sensor at precision assembler. Repeat requests, save/reload and attempt unavailable scope.",
+      "expected": "Earlier requests rejected even when earlier station is present; all frozen M9 nodes and recipe use exact registered cost, time and prerequisites, unlock once, preserve owner/revision; deferred nodes unavailable.",
+      "evidence": "manifest by milestone, technology/recipe transaction receipts and journal",
+      "status": "specified_candidate_not_executed",
+      "conditional_amendments": []
+    },
+    {
+      "id": "M9-011",
+      "registered_owner": "WP-F-031",
+      "review_slices": [
+        "M9P-F-031-005-B",
+        "M9P-F-031-006-B",
+        "M9P-F-031-007-B",
+        "M9P-F-031-008-B",
+        "M9P-G-M9-021-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Schedule 8-stop maximum, route edit while active, missed intervals, duplicate dispatch, fuel shortage, blocked path/retry, permission revoke and restart.",
+      "expected": "One dispatch per ordinal, one active route, no replay burst; bounded retries, safe stop and cargo preservation; no later route capability in M7.",
+      "evidence": "route state and dispatch IDs, cargo/fuel ledger, restart trace",
+      "status": "specified_candidate_not_executed",
+      "conditional_amendments": []
+    },
+    {
+      "id": "M9-012",
+      "registered_owner": "WP-F-030",
+      "review_slices": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-F-033-015-B",
+        "M9P-G-M9-021-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "23m candidate consist in 128m test corridor, competing block request, insufficient lookahead at speed, blocked junction and deadlock, tail clearance/restart.",
+      "expected": "No occupied block release/overlap; stop inside reserved distance, dynamic speed cap, bounded replan; single-authority consist/cargo; verify actual geometry before project trial.",
+      "evidence": "block and consist snapshots, speed/stopping trace, receipts",
+      "status": "specified_candidate_not_executed",
+      "conditional_amendments": []
+    },
+    {
+      "id": "M9-013",
+      "registered_owner": "G-M9",
+      "review_slices": [
+        "M9P-F-033-017-B",
+        "M9P-G-M9-023-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Prepared 120min project session J-04 and return J-05 after recorded offline interval; solo and cooperative, actual interruption and authorized re-entry.",
+      "expected": "Functional project benefit and recovery or explicit failure/checkpoint; no automatic progress from offline clock, no private data leak; distinguish actual play and subjective quality review.",
+      "evidence": "project receipts, time trace, re-entry capture and review",
+      "status": "specified_candidate_not_executed",
+      "conditional_amendments": []
+    }
+  ],
+  "definitions": [
+    {
+      "id": "component.sensor",
+      "registered_owner": "WP-F-032",
+      "case_ids": [
+        "M7-003",
+        "M9-010"
+      ],
+      "assertions": [
+        {
+          "id": "quantity",
+          "expected": "Unit item, solid, capacity 25 (stack_limit_candidate); reject invalid quantity/overflow; preserve authoritative ID on transfer, save and reload.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "identity",
+          "expected": "Display Sensor, localization component.sensor.name; no ID alias or missing icon.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-025-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "technology.rail",
+      "registered_owner": "WP-F-030",
+      "case_ids": [
+        "M7-002",
+        "M9-010"
+      ],
+      "assertions": [
+        {
+          "id": "unlock",
+          "expected": "technology.rail: prerequisites technology.freight, technology.grid; pay 12 material.steel_ingot, 4 component.motor, 4 component.basic_circuit exactly once, 100s at machine.research_lab; reject earlier scope or unmet prerequisite.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "persistence",
+          "expected": "Restart/retry preserves unlock and ownership, no duplicate payment or group-to-personal grant.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "technology.control",
+      "registered_owner": "WP-F-032",
+      "case_ids": [
+        "M7-002",
+        "M9-010"
+      ],
+      "assertions": [
+        {
+          "id": "unlock",
+          "expected": "technology.control: prerequisites technology.precision; pay 4 component.advanced_circuit, 2 component.servo exactly once, 100s at machine.research_lab; reject earlier scope or unmet prerequisite.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "persistence",
+          "expected": "Restart/retry preserves unlock and ownership, no duplicate payment or group-to-personal grant.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "technology.civilization",
+      "registered_owner": "WP-F-033",
+      "case_ids": [
+        "M7-002",
+        "M9-010"
+      ],
+      "assertions": [
+        {
+          "id": "unlock",
+          "expected": "technology.civilization: prerequisites technology.rail, technology.control; pay 8 component.advanced_circuit, 8 component.machine_frame, 4 component.servo exactly once, 150s at machine.research_lab; reject earlier scope or unmet prerequisite.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "persistence",
+          "expected": "Restart/retry preserves unlock and ownership, no duplicate payment or group-to-personal grant.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-F-033-015-B",
+        "M9P-F-033-016-B",
+        "M9P-F-033-017-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "recipe.sensor",
+      "registered_owner": "WP-F-032",
+      "case_ids": [
+        "M7-003",
+        "M9-010"
+      ],
+      "assertions": [
+        {
+          "id": "batch",
+          "expected": "At machine.precision_assembler, technology.control, reserve/debit 1 component.advanced_circuit, 1 material.glass, 2 component.cable; commit 2 component.sensor once after 15s at 10kW.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "negative",
+          "expected": "Insufficient input, wrong station, unavailable technology, full output, insufficient power and retries cannot generate free/duplicated output; all byproducts accounted.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "machine.rail_station",
+      "registered_owner": "WP-F-030",
+      "case_ids": [
+        "M9-001"
+      ],
+      "assertions": [
+        {
+          "id": "placement",
+          "expected": "Dimensions 12×3.5×6m; footprint 6×3 cells; clearance 1m; debit 16 material.steel_ingot, 4 component.machine_frame, 2 component.motor, 4 component.basic_circuit, 12 material.concrete once; enforce scope/unlock/permission and collisions.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "ports",
+          "expected": "Each declared typed port matches authored runtime socket item_in:item/in@-6,0.65,0; item_out:item/out@6,0.65,0; power:power/in@0.5,1,3; reject incompatible connection.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "operation",
+          "expected": "Mode cargo, input 24 slots/output 24 slots; demand ≤5kW, generation ≤0kW; operational state and valid recipes/role; restart and removal conserve contents.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-026-B",
+        "M9P-M9-AUDIO-027-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "machine.controller",
+      "registered_owner": "WP-F-032",
+      "case_ids": [
+        "M9-003"
+      ],
+      "assertions": [
+        {
+          "id": "placement",
+          "expected": "Dimensions 2×1.4×2m; footprint 1×1 cells; clearance 1m; debit 2 component.advanced_circuit, 1 component.servo, 2 component.cable, 2 material.steel_ingot once; enforce scope/unlock/permission and collisions.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "ports",
+          "expected": "Each declared typed port matches authored runtime socket power:power/in@0.5,1,1; control_in:signal/in@-1,0.65,0; control_out:signal/out@1,0.65,0; reject incompatible connection.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "operation",
+          "expected": "Mode control, input 0 slots/output 0 slots; demand ≤1kW, generation ≤0kW; operational state and valid recipes/role; restart and removal conserve contents.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-028-B",
+        "M9P-M9-AUDIO-029-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "build.rail_segment",
+      "registered_owner": "WP-F-030",
+      "case_ids": [
+        "M9-001"
+      ],
+      "assertions": [
+        {
+          "id": "placement",
+          "expected": "4×0.2×2m; path_anchor, heavy; 4 material.steel_ingot, 2 material.concrete debit once; invalid placement unchanged.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "remove",
+          "expected": "Apply documented support/refund and topology policy; no duplicate refund; compare before/after owner, connections and stored items.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-030-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "build.rail_signal",
+      "registered_owner": "WP-F-030",
+      "case_ids": [
+        "M9-001"
+      ],
+      "assertions": [
+        {
+          "id": "placement",
+          "expected": "0.5×2×0.5m; path_anchor, heavy; 1 material.steel_ingot, 1 component.basic_circuit, 2 component.wire debit once; invalid placement unchanged.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "remove",
+          "expected": "Apply documented support/refund and topology policy; no duplicate refund; compare before/after owner, connections and stored items.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-031-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "build.sensor_block",
+      "registered_owner": "WP-F-032",
+      "case_ids": [
+        "M9-003"
+      ],
+      "assertions": [
+        {
+          "id": "placement",
+          "expected": "0.5×0.5×0.5m; compatible_socket, standard; 1 component.sensor, 1 component.cable debit once; invalid placement unchanged.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "remove",
+          "expected": "Apply documented support/refund and topology policy; no duplicate refund; compare before/after owner, connections and stored items.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-032-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "vehicle.locomotive",
+      "registered_owner": "WP-F-030",
+      "case_ids": [
+        "M9-001"
+      ],
+      "assertions": [
+        {
+          "id": "cargo",
+          "expected": "8 slots, dimensions 3×4×12m, build 24 material.steel_ingot, 6 component.motor, 5 component.machine_frame, 4 component.basic_circuit; one cargo owner through load, move, unload and restart.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "motion",
+          "expected": "Speed cap 25m/s; 40 fuel capacity, 3 units/km; wagon towed only; stop safely at fuel zero; no unauthorized movement.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-033-B",
+        "M9P-M9-AUDIO-034-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "vehicle.freight_wagon",
+      "registered_owner": "WP-F-030",
+      "case_ids": [
+        "M9-001"
+      ],
+      "assertions": [
+        {
+          "id": "cargo",
+          "expected": "96 slots, dimensions 3×3.4×10m, build 14 material.steel_ingot, 3 component.machine_frame, 2 material.concrete; one cargo owner through load, move, unload and restart.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "motion",
+          "expected": "Speed cap 0m/s; 0 fuel capacity, 0 units/km; wagon towed only; stop safely at fuel zero; no unauthorized movement.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-035-B",
+        "M9P-M9-AUDIO-036-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "ui.routes",
+      "registered_owner": "WP-M9-UX",
+      "case_ids": [
+        "M9-007"
+      ],
+      "assertions": [
+        {
+          "id": "states",
+          "expected": "Stops, schedule, load policy, forecast; errors Unreachable, invalid route, fuel; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-037-B",
+        "M9P-M9-UX-038-B",
+        "M9P-M9-UX-039-B",
+        "M9P-M9-UX-040-B",
+        "M9P-M9-UX-044-B",
+        "M9P-M9-UX-045-B",
+        "M9P-M9-UX-046-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "ui.rail",
+      "registered_owner": "WP-M9-UX",
+      "case_ids": [
+        "M9-007"
+      ],
+      "assertions": [
+        {
+          "id": "states",
+          "expected": "Blocks, occupancy, signals, stop/reset; errors Deadlock, coupling, reservation; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-037-B",
+        "M9P-M9-UX-038-B",
+        "M9P-M9-UX-039-B",
+        "M9P-M9-UX-040-B",
+        "M9P-M9-UX-044-B",
+        "M9P-M9-UX-045-B",
+        "M9P-M9-UX-046-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "ui.controls",
+      "registered_owner": "WP-M9-UX",
+      "case_ids": [
+        "M9-007"
+      ],
+      "assertions": [
+        {
+          "id": "states",
+          "expected": "Typed sensor/rule/output/diagnostics; errors Invalid type, cycle, limit; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-037-B",
+        "M9P-M9-UX-038-B",
+        "M9P-M9-UX-039-B",
+        "M9P-M9-UX-040-B",
+        "M9P-M9-UX-044-B",
+        "M9P-M9-UX-045-B",
+        "M9P-M9-UX-046-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "ui.projects",
+      "registered_owner": "WP-M9-UX",
+      "case_ids": [
+        "M9-007"
+      ],
+      "assertions": [
+        {
+          "id": "states",
+          "expected": "Inputs, phases, contribution, payoff; errors Insufficient network, paused, duplicate; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-037-B",
+        "M9P-M9-UX-038-B",
+        "M9P-M9-UX-039-B",
+        "M9P-M9-UX-040-B",
+        "M9P-M9-UX-044-B",
+        "M9P-M9-UX-045-B",
+        "M9P-M9-UX-046-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "audio.rail",
+      "registered_owner": "WP-M9-AUDIO",
+      "case_ids": [
+        "M9-008"
+      ],
+      "assertions": [
+        {
+          "id": "mix",
+          "expected": "transport: Approach, wheel loop, signal, brake; proposed voice cap 6; actual loop/variant/mix and mute test; no dedicated caption candidate; critical cue never audio-only.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-AUDIO-027-B",
+        "M9P-M9-AUDIO-029-B",
+        "M9P-M9-AUDIO-034-B",
+        "M9P-M9-AUDIO-036-B",
+        "M9P-M9-AUDIO-041-B",
+        "M9P-M9-AUDIO-042-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "audio.music_civilization",
+      "registered_owner": "WP-M9-AUDIO",
+      "case_ids": [
+        "M9-008"
+      ],
+      "assertions": [
+        {
+          "id": "mix",
+          "expected": "music: Original expansive resolution theme; proposed voice cap 1; actual loop/variant/mix and mute test; no dedicated caption candidate; critical cue never audio-only.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-AUDIO-027-B",
+        "M9P-M9-AUDIO-029-B",
+        "M9P-M9-AUDIO-034-B",
+        "M9P-M9-AUDIO-036-B",
+        "M9P-M9-AUDIO-041-B",
+        "M9P-M9-AUDIO-042-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "vfx.rail",
+      "registered_owner": "WP-M9-ART",
+      "case_ids": [
+        "M9-008"
+      ],
+      "assertions": [
+        {
+          "id": "effect",
+          "expected": "Signal and cargo feedback; match authoritative state, pool/cull and reduced-motion variant; no gameplay outcome controlled by visual.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-025-B",
+        "M9P-M9-ART-026-B",
+        "M9P-M9-ART-028-B",
+        "M9P-M9-ART-030-B",
+        "M9P-M9-ART-031-B",
+        "M9P-M9-ART-032-B",
+        "M9P-M9-ART-033-B",
+        "M9P-M9-ART-035-B",
+        "M9P-M9-ART-043-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "project.regional_grid",
+      "registered_owner": "WP-F-033",
+      "case_ids": [
+        "M9-004"
+      ],
+      "assertions": [
+        {
+          "id": "contribution",
+          "expected": "Pay 24 material.steel_ingot, 16 component.wire, 8 component.basic_circuit, 4 component.machine_frame exactly once; required 2 machine.substation, 2 machine.battery, 2 machine.wind_generator separately owned; verify {\"duration_seconds\":300,\"sites\":2,\"critical_load_kw\":4,\"interruption_seconds\":60,\"unserved_critical_seconds_max\":0} with actual telemetry.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "payoff",
+          "expected": "Persistent grid reliability dashboard and authorized alerts; no free energy.; recovery: Release unconsumed escrow only; commissioned equipment remains owned; repeat after repair.; retry cannot duplicate contribution, output or refund.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-F-033-015-B",
+        "M9P-F-033-016-B",
+        "M9P-F-033-017-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-044-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "project.freight_hub",
+      "registered_owner": "WP-F-033",
+      "case_ids": [
+        "M9-005"
+      ],
+      "assertions": [
+        {
+          "id": "contribution",
+          "expected": "Pay 20 material.steel_ingot, 4 component.motor, 4 component.machine_frame, 16 material.concrete exactly once; required 2 machine.rail_station, 1 vehicle.locomotive, 1 vehicle.freight_wagon, 10 build.rail_segment, 2 build.rail_signal separately owned; verify {\"deliveries\":3,\"units_per_delivery\":20,\"cargo\":\"material.iron_ingot\",\"min_route_m\":40,\"blocked_route_recoveries\":1} with actual telemetry.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "payoff",
+          "expected": "Reusable route schedule and reliability dashboard; no duplicated cargo or free fuel.; recovery: Return undelivered cargo to authorized storage, no duplicate payout or construction refund.; retry cannot duplicate contribution, output or refund.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-F-033-015-B",
+        "M9P-F-033-016-B",
+        "M9P-F-033-017-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-045-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "project.research_array",
+      "registered_owner": "WP-F-033",
+      "case_ids": [
+        "M9-006"
+      ],
+      "assertions": [
+        {
+          "id": "contribution",
+          "expected": "Pay 6 component.advanced_circuit, 4 component.servo, 4 component.sensor, 12 material.glass, 4 component.machine_frame exactly once; required 1 machine.research_lab, 1 machine.survey_station, 1 machine.controller separately owned; verify {\"distinct_survey_records\":3,\"analysis_seconds\":180,\"min_power_kw\":5,\"restart_tests\":1} with actual telemetry.",
+          "status": "specified_not_executed"
+        },
+        {
+          "id": "payoff",
+          "expected": "Reusable survey comparison and process analysis; no generated resources or hidden combat advantage.; recovery: Persist progress and committed inputs; release unconsumed reservations; repeat with new samples.; retry cannot duplicate contribution, output or refund.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-F-033-015-B",
+        "M9P-F-033-016-B",
+        "M9P-F-033-017-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-046-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    }
+  ],
+  "variants": [
+    {
+      "id": "ui.machine.cargo",
+      "scopes": [
+        "M7",
+        "M9"
+      ],
+      "owner_wps": [
+        "WP-M7-UX",
+        "WP-M9-UX"
+      ],
+      "case_ids": [
+        "M7-011",
+        "M9-001",
+        "M9-002"
+      ],
+      "expected": "For machine.freight_depot, machine.rail_station render Authorized cargo manifest and capacity, docked vehicle/station, load/unload, route; exercise not_docked, full, insufficient_cargo, denied, pending_handoff; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "status": "specified_not_executed",
+      "review_slices": [
+        "M9P-F-034-018-B",
+        "M9P-F-034-019-B",
+        "M9P-F-034-020-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-037-B",
+        "M9P-M9-UX-038-B",
+        "M9P-M9-UX-039-B",
+        "M9P-M9-UX-040-B",
+        "M9P-M9-UX-044-B",
+        "M9P-M9-UX-045-B",
+        "M9P-M9-UX-046-B"
+      ],
+      "note": "Embedded in existing inspector; do not invent new full screen or asset slot."
+    },
+    {
+      "id": "ui.machine.control",
+      "scopes": [
+        "M9"
+      ],
+      "owner_wps": [
+        "WP-M9-UX"
+      ],
+      "case_ids": [
+        "M9-003"
+      ],
+      "expected": "For machine.controller render Typed sensor/input, rule revision, enable, output target, evaluation limit and fault; exercise invalid_type, cycle, denied_output, evaluation_limit, power_starved; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "status": "specified_not_executed",
+      "review_slices": [
+        "M9P-F-034-018-B",
+        "M9P-F-034-019-B",
+        "M9P-F-034-020-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-037-B",
+        "M9P-M9-UX-038-B",
+        "M9P-M9-UX-039-B",
+        "M9P-M9-UX-040-B",
+        "M9P-M9-UX-044-B",
+        "M9P-M9-UX-045-B",
+        "M9P-M9-UX-046-B"
+      ],
+      "note": "Embedded in existing inspector; do not invent new full screen or asset slot."
+    }
+  ],
+  "asset_slots": [
+    {
+      "id": "asset.icon.component.sensor.deliverable.01",
+      "bundle": "asset.icon.component.sensor",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-025-B"
+    },
+    {
+      "id": "asset.icon.component.sensor.deliverable.02",
+      "bundle": "asset.icon.component.sensor",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-025-B"
+    },
+    {
+      "id": "asset.icon.component.sensor.deliverable.03",
+      "bundle": "asset.icon.component.sensor",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-025-B"
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.01",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-026-B"
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.02",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-026-B"
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.03",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-026-B"
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.04",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-026-B"
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.05",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-026-B"
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.06",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-026-B"
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.07",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-026-B"
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.09",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-026-B"
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.10",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-026-B"
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.08",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-027-B"
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.01",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-028-B"
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.02",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-028-B"
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.03",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-028-B"
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.04",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-028-B"
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.05",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-028-B"
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.06",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-028-B"
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.07",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-028-B"
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.09",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-028-B"
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.10",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-028-B"
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.08",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-029-B"
+    },
+    {
+      "id": "asset.mesh.build.rail_segment.deliverable.01",
+      "bundle": "asset.mesh.build.rail_segment",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-030-B"
+    },
+    {
+      "id": "asset.mesh.build.rail_segment.deliverable.02",
+      "bundle": "asset.mesh.build.rail_segment",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-030-B"
+    },
+    {
+      "id": "asset.mesh.build.rail_segment.deliverable.03",
+      "bundle": "asset.mesh.build.rail_segment",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-030-B"
+    },
+    {
+      "id": "asset.mesh.build.rail_segment.deliverable.04",
+      "bundle": "asset.mesh.build.rail_segment",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-030-B"
+    },
+    {
+      "id": "asset.mesh.build.rail_segment.deliverable.05",
+      "bundle": "asset.mesh.build.rail_segment",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-030-B"
+    },
+    {
+      "id": "asset.mesh.build.rail_segment.deliverable.06",
+      "bundle": "asset.mesh.build.rail_segment",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-030-B"
+    },
+    {
+      "id": "asset.mesh.build.rail_segment.deliverable.07",
+      "bundle": "asset.mesh.build.rail_segment",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-030-B"
+    },
+    {
+      "id": "asset.mesh.build.rail_signal.deliverable.01",
+      "bundle": "asset.mesh.build.rail_signal",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-031-B"
+    },
+    {
+      "id": "asset.mesh.build.rail_signal.deliverable.02",
+      "bundle": "asset.mesh.build.rail_signal",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-031-B"
+    },
+    {
+      "id": "asset.mesh.build.rail_signal.deliverable.03",
+      "bundle": "asset.mesh.build.rail_signal",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-031-B"
+    },
+    {
+      "id": "asset.mesh.build.rail_signal.deliverable.04",
+      "bundle": "asset.mesh.build.rail_signal",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-031-B"
+    },
+    {
+      "id": "asset.mesh.build.rail_signal.deliverable.05",
+      "bundle": "asset.mesh.build.rail_signal",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-031-B"
+    },
+    {
+      "id": "asset.mesh.build.rail_signal.deliverable.06",
+      "bundle": "asset.mesh.build.rail_signal",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-031-B"
+    },
+    {
+      "id": "asset.mesh.build.rail_signal.deliverable.07",
+      "bundle": "asset.mesh.build.rail_signal",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-031-B"
+    },
+    {
+      "id": "asset.mesh.build.sensor_block.deliverable.01",
+      "bundle": "asset.mesh.build.sensor_block",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-032-B"
+    },
+    {
+      "id": "asset.mesh.build.sensor_block.deliverable.02",
+      "bundle": "asset.mesh.build.sensor_block",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-032-B"
+    },
+    {
+      "id": "asset.mesh.build.sensor_block.deliverable.03",
+      "bundle": "asset.mesh.build.sensor_block",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-032-B"
+    },
+    {
+      "id": "asset.mesh.build.sensor_block.deliverable.04",
+      "bundle": "asset.mesh.build.sensor_block",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-032-B"
+    },
+    {
+      "id": "asset.mesh.build.sensor_block.deliverable.05",
+      "bundle": "asset.mesh.build.sensor_block",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-032-B"
+    },
+    {
+      "id": "asset.mesh.build.sensor_block.deliverable.06",
+      "bundle": "asset.mesh.build.sensor_block",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-032-B"
+    },
+    {
+      "id": "asset.mesh.build.sensor_block.deliverable.07",
+      "bundle": "asset.mesh.build.sensor_block",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-032-B"
+    },
+    {
+      "id": "asset.mesh.vehicle.locomotive.deliverable.01",
+      "bundle": "asset.mesh.vehicle.locomotive",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-033-B"
+    },
+    {
+      "id": "asset.mesh.vehicle.locomotive.deliverable.02",
+      "bundle": "asset.mesh.vehicle.locomotive",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-033-B"
+    },
+    {
+      "id": "asset.mesh.vehicle.locomotive.deliverable.03",
+      "bundle": "asset.mesh.vehicle.locomotive",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-033-B"
+    },
+    {
+      "id": "asset.mesh.vehicle.locomotive.deliverable.04",
+      "bundle": "asset.mesh.vehicle.locomotive",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-033-B"
+    },
+    {
+      "id": "asset.mesh.vehicle.locomotive.deliverable.05",
+      "bundle": "asset.mesh.vehicle.locomotive",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-033-B"
+    },
+    {
+      "id": "asset.mesh.vehicle.locomotive.deliverable.07",
+      "bundle": "asset.mesh.vehicle.locomotive",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-033-B"
+    },
+    {
+      "id": "asset.mesh.vehicle.locomotive.deliverable.08",
+      "bundle": "asset.mesh.vehicle.locomotive",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-033-B"
+    },
+    {
+      "id": "asset.mesh.vehicle.locomotive.deliverable.06",
+      "bundle": "asset.mesh.vehicle.locomotive",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-034-B"
+    },
+    {
+      "id": "asset.mesh.vehicle.freight_wagon.deliverable.01",
+      "bundle": "asset.mesh.vehicle.freight_wagon",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-035-B"
+    },
+    {
+      "id": "asset.mesh.vehicle.freight_wagon.deliverable.02",
+      "bundle": "asset.mesh.vehicle.freight_wagon",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-035-B"
+    },
+    {
+      "id": "asset.mesh.vehicle.freight_wagon.deliverable.03",
+      "bundle": "asset.mesh.vehicle.freight_wagon",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-035-B"
+    },
+    {
+      "id": "asset.mesh.vehicle.freight_wagon.deliverable.04",
+      "bundle": "asset.mesh.vehicle.freight_wagon",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-035-B"
+    },
+    {
+      "id": "asset.mesh.vehicle.freight_wagon.deliverable.05",
+      "bundle": "asset.mesh.vehicle.freight_wagon",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-035-B"
+    },
+    {
+      "id": "asset.mesh.vehicle.freight_wagon.deliverable.07",
+      "bundle": "asset.mesh.vehicle.freight_wagon",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-035-B"
+    },
+    {
+      "id": "asset.mesh.vehicle.freight_wagon.deliverable.08",
+      "bundle": "asset.mesh.vehicle.freight_wagon",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-035-B"
+    },
+    {
+      "id": "asset.mesh.vehicle.freight_wagon.deliverable.06",
+      "bundle": "asset.mesh.vehicle.freight_wagon",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-036-B"
+    },
+    {
+      "id": "asset.ui.routes.deliverable.01",
+      "bundle": "asset.ui.routes",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-037-B"
+    },
+    {
+      "id": "asset.ui.routes.deliverable.02",
+      "bundle": "asset.ui.routes",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-037-B"
+    },
+    {
+      "id": "asset.ui.routes.deliverable.03",
+      "bundle": "asset.ui.routes",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-037-B"
+    },
+    {
+      "id": "asset.ui.routes.deliverable.04",
+      "bundle": "asset.ui.routes",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-037-B"
+    },
+    {
+      "id": "asset.ui.rail.deliverable.01",
+      "bundle": "asset.ui.rail",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-038-B"
+    },
+    {
+      "id": "asset.ui.rail.deliverable.02",
+      "bundle": "asset.ui.rail",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-038-B"
+    },
+    {
+      "id": "asset.ui.rail.deliverable.03",
+      "bundle": "asset.ui.rail",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-038-B"
+    },
+    {
+      "id": "asset.ui.rail.deliverable.04",
+      "bundle": "asset.ui.rail",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-038-B"
+    },
+    {
+      "id": "asset.ui.controls.deliverable.01",
+      "bundle": "asset.ui.controls",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-039-B"
+    },
+    {
+      "id": "asset.ui.controls.deliverable.02",
+      "bundle": "asset.ui.controls",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-039-B"
+    },
+    {
+      "id": "asset.ui.controls.deliverable.03",
+      "bundle": "asset.ui.controls",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-039-B"
+    },
+    {
+      "id": "asset.ui.controls.deliverable.04",
+      "bundle": "asset.ui.controls",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-039-B"
+    },
+    {
+      "id": "asset.ui.projects.deliverable.01",
+      "bundle": "asset.ui.projects",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-040-B"
+    },
+    {
+      "id": "asset.ui.projects.deliverable.02",
+      "bundle": "asset.ui.projects",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-040-B"
+    },
+    {
+      "id": "asset.ui.projects.deliverable.03",
+      "bundle": "asset.ui.projects",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-040-B"
+    },
+    {
+      "id": "asset.ui.projects.deliverable.04",
+      "bundle": "asset.ui.projects",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-040-B"
+    },
+    {
+      "id": "asset.audio.rail.deliverable.01",
+      "bundle": "asset.audio.rail",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-041-B"
+    },
+    {
+      "id": "asset.audio.rail.deliverable.02",
+      "bundle": "asset.audio.rail",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-041-B"
+    },
+    {
+      "id": "asset.audio.rail.deliverable.03",
+      "bundle": "asset.audio.rail",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-041-B"
+    },
+    {
+      "id": "asset.audio.rail.deliverable.04",
+      "bundle": "asset.audio.rail",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-041-B"
+    },
+    {
+      "id": "asset.audio.rail.deliverable.05",
+      "bundle": "asset.audio.rail",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-041-B"
+    },
+    {
+      "id": "asset.audio.music_civilization.deliverable.01",
+      "bundle": "asset.audio.music_civilization",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-042-B"
+    },
+    {
+      "id": "asset.audio.music_civilization.deliverable.02",
+      "bundle": "asset.audio.music_civilization",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-042-B"
+    },
+    {
+      "id": "asset.audio.music_civilization.deliverable.03",
+      "bundle": "asset.audio.music_civilization",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-042-B"
+    },
+    {
+      "id": "asset.audio.music_civilization.deliverable.04",
+      "bundle": "asset.audio.music_civilization",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-042-B"
+    },
+    {
+      "id": "asset.audio.music_civilization.deliverable.05",
+      "bundle": "asset.audio.music_civilization",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-042-B"
+    },
+    {
+      "id": "asset.vfx.rail.deliverable.01",
+      "bundle": "asset.vfx.rail",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-043-B"
+    },
+    {
+      "id": "asset.vfx.rail.deliverable.02",
+      "bundle": "asset.vfx.rail",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-043-B"
+    },
+    {
+      "id": "asset.vfx.rail.deliverable.03",
+      "bundle": "asset.vfx.rail",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-043-B"
+    },
+    {
+      "id": "asset.vfx.rail.deliverable.04",
+      "bundle": "asset.vfx.rail",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-043-B"
+    },
+    {
+      "id": "asset.project.regional_grid.deliverable.01",
+      "bundle": "asset.project.regional_grid",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-044-B"
+    },
+    {
+      "id": "asset.project.regional_grid.deliverable.02",
+      "bundle": "asset.project.regional_grid",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-044-B"
+    },
+    {
+      "id": "asset.project.regional_grid.deliverable.03",
+      "bundle": "asset.project.regional_grid",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-044-B"
+    },
+    {
+      "id": "asset.project.regional_grid.deliverable.04",
+      "bundle": "asset.project.regional_grid",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-044-B"
+    },
+    {
+      "id": "asset.project.freight_hub.deliverable.01",
+      "bundle": "asset.project.freight_hub",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-045-B"
+    },
+    {
+      "id": "asset.project.freight_hub.deliverable.02",
+      "bundle": "asset.project.freight_hub",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-045-B"
+    },
+    {
+      "id": "asset.project.freight_hub.deliverable.03",
+      "bundle": "asset.project.freight_hub",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-045-B"
+    },
+    {
+      "id": "asset.project.freight_hub.deliverable.04",
+      "bundle": "asset.project.freight_hub",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-045-B"
+    },
+    {
+      "id": "asset.project.research_array.deliverable.01",
+      "bundle": "asset.project.research_array",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-046-B"
+    },
+    {
+      "id": "asset.project.research_array.deliverable.02",
+      "bundle": "asset.project.research_array",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-046-B"
+    },
+    {
+      "id": "asset.project.research_array.deliverable.03",
+      "bundle": "asset.project.research_array",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-046-B"
+    },
+    {
+      "id": "asset.project.research_array.deliverable.04",
+      "bundle": "asset.project.research_array",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-046-B"
+    }
+  ]
+}
