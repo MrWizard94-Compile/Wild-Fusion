@@ -1,0 +1,3415 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_semantic_mapping_not_acceptance",
+  "input_commit": "734b01f214201991e1b56227c011eeff827a367e",
+  "inputs": [
+    {
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2"
+    },
+    {
+      "path": "planning/m8-task-packets.v0.1.json",
+      "blob": "fa0c5d1deb314ccb1bf0931a8fed9ed553c96bee"
+    },
+    {
+      "path": "planning/m8-acceptance-coverage.v0.1.json",
+      "blob": "c4c987686eb638bf89f38ce64a25843b57cbe9e6"
+    },
+    {
+      "path": "planning/obligation-parent-inventory.v0.1.json",
+      "blob": "cfed24646d5f2f4d05192ffd0af904a0f36a2029"
+    },
+    {
+      "path": "planning/obligation-assertion-index.v0.1.json",
+      "blob": "98a61b4816520ca6ee680ffd79e4980b8753595d"
+    },
+    {
+      "path": "planning/m7-output-dispositions.v0.1.json",
+      "blob": "b5c008d4089c28bc8d7209caaab12d59a8711eee"
+    },
+    {
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74"
+    },
+    {
+      "path": "planning/foundation-output-dispositions.v0.1.json",
+      "blob": "d2a7c24d4da5f5cebac41f64cb0d4d5262391696"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "WP-F-025/OUT-01",
+      "parent": "WP-F-025",
+      "statement": "Roles, settlement core, outposts, group exit, claim rules",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/46/outputs/0"
+      },
+      "work_ids": [
+        "M8P-F-025-001-A",
+        "M8P-F-025-002-A",
+        "M8P-F-025-003-A",
+        "M8P-F-025-004-A"
+      ],
+      "review_ids": [
+        "M8P-F-025-001-B",
+        "M8P-F-025-002-B",
+        "M8P-F-025-003-B",
+        "M8P-F-025-004-B"
+      ],
+      "case_ids": [
+        "M8-001",
+        "M8-006",
+        "M8-010"
+      ],
+      "positive_oracle": "Stable identity and membership lifecycle, role/claim resolution at query and commit, supported legal core/outpost footprints and atomic ownership; group exit preserves personal paid research and settles assets/jobs/escrow to rightful owner",
+      "negative_control": "last owner orphan, revoked pending action, explicit deny overridden, public corridor blocked, shell rename resets ancestry or group entitlement copied to personal ledger",
+      "required_evidence": "role/action/ownership/claim matrix, identity and authority revisions, claim masks, paid research/escrow receipts and exit audit",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-025/OUT-02",
+      "parent": "WP-F-025",
+      "statement": "versioned interfaces and failure/recovery contract",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/46/outputs/1"
+      },
+      "work_ids": [
+        "M8P-F-025-001-A",
+        "M8P-F-025-002-A",
+        "M8P-F-025-003-A",
+        "M8P-F-025-004-A"
+      ],
+      "review_ids": [
+        "M8P-F-025-001-B",
+        "M8P-F-025-002-B",
+        "M8P-F-025-003-B",
+        "M8P-F-025-004-B"
+      ],
+      "case_ids": [
+        "M8-001",
+        "M8-006",
+        "M8-010"
+      ],
+      "positive_oracle": "Versioned interfaces for every declared function: actor/session, authority and revision, operation ID, ownership and escrow, legal transitions, durable retry/cancellation and recovery; explicit allowed visibility; fixture vs actual provider distinguished",
+      "negative_control": "unaccepted schema/owner, missing deny or recovery path, unscoped private projection, circular prerequisite, provisional adapter certified as runtime",
+      "required_evidence": "versioned interface and authority manifest, state transition and permission matrix, dependency/compatibility diff, raw failure and integrated recovery receipts",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-025/OUT-03",
+      "parent": "WP-F-025",
+      "statement": "unit/integration cases and runtime evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/46/outputs/2"
+      },
+      "work_ids": [
+        "M8P-F-025-001-A",
+        "M8P-F-025-002-A",
+        "M8P-F-025-003-A",
+        "M8P-F-025-004-A"
+      ],
+      "review_ids": [
+        "M8P-F-025-001-B",
+        "M8P-F-025-002-B",
+        "M8P-F-025-003-B",
+        "M8P-F-025-004-B"
+      ],
+      "case_ids": [
+        "M8-001",
+        "M8-006",
+        "M8-010"
+      ],
+      "positive_oracle": "Applicable registered unit/integration/runtime cases and exact per-ID oracles on approved policy; distinct review reproduces critical adversarial controls and actual runtime traces",
+      "negative_control": "skipped mandatory case, changed threshold, stale or self-reviewed evidence, mock-only outcome, unsupported security guarantee",
+      "required_evidence": "case applicability, commands, build/seed and artifact hashes, raw trace/capture, explicit verdict, distinct reviewer and integrated commit",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-026/OUT-01",
+      "parent": "WP-F-026",
+      "statement": "Atomic direct trade and simple delivery contracts",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/47/outputs/0"
+      },
+      "work_ids": [
+        "M8P-F-026-005-A",
+        "M8P-F-026-006-A",
+        "M8P-F-026-007-A"
+      ],
+      "review_ids": [
+        "M8P-F-026-005-B",
+        "M8P-F-026-006-B",
+        "M8P-F-026-007-B"
+      ],
+      "case_ids": [
+        "M8-002",
+        "M8-009"
+      ],
+      "positive_oracle": "Both parties confirm exact current offer revision; reserve legal consideration, validate current capacity/rights and atomic exchange or delivery predicate, expiry and refund; serializable against death, group exit, cargo handoff and restart",
+      "negative_control": "stale confirmation, changed-payload retry, one-sided commit, double payout, wrong cargo, lost escrow or unauthorized mutation",
+      "required_evidence": "1000 registered trade/contract fixture results, offer revision and exact per-party ownership, escrow, inventory/cargo and settlement journal",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-026/OUT-02",
+      "parent": "WP-F-026",
+      "statement": "no global auction",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/47/outputs/1"
+      },
+      "work_ids": [
+        "M8P-F-026-005-A",
+        "M8P-F-026-006-A"
+      ],
+      "review_ids": [
+        "M8P-F-026-005-B",
+        "M8P-F-026-006-B"
+      ],
+      "case_ids": [
+        "M8-002"
+      ],
+      "positive_oracle": "Only scoped direct trade and bilateral delivery contracts exposed; no global auction or unsupported currency; server rejects prohibited entry points without state change",
+      "negative_control": "hidden auction endpoint, global order matching, implicit currency or out-of-scope interface",
+      "required_evidence": "scope manifest, endpoint/UI inventory and denied requests with pre/post state",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-026/OUT-03",
+      "parent": "WP-F-026",
+      "statement": "versioned interfaces and failure/recovery contract",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/47/outputs/2"
+      },
+      "work_ids": [
+        "M8P-F-026-005-A",
+        "M8P-F-026-006-A",
+        "M8P-F-026-007-A"
+      ],
+      "review_ids": [
+        "M8P-F-026-005-B",
+        "M8P-F-026-006-B",
+        "M8P-F-026-007-B"
+      ],
+      "case_ids": [
+        "M8-002",
+        "M8-009"
+      ],
+      "positive_oracle": "Versioned interfaces for every declared function: actor/session, authority and revision, operation ID, ownership and escrow, legal transitions, durable retry/cancellation and recovery; explicit allowed visibility; fixture vs actual provider distinguished",
+      "negative_control": "unaccepted schema/owner, missing deny or recovery path, unscoped private projection, circular prerequisite, provisional adapter certified as runtime",
+      "required_evidence": "versioned interface and authority manifest, state transition and permission matrix, dependency/compatibility diff, raw failure and integrated recovery receipts",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-026/OUT-04",
+      "parent": "WP-F-026",
+      "statement": "unit/integration cases and runtime evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/47/outputs/3"
+      },
+      "work_ids": [
+        "M8P-F-026-005-A",
+        "M8P-F-026-006-A",
+        "M8P-F-026-007-A"
+      ],
+      "review_ids": [
+        "M8P-F-026-005-B",
+        "M8P-F-026-006-B",
+        "M8P-F-026-007-B"
+      ],
+      "case_ids": [
+        "M8-002",
+        "M8-009"
+      ],
+      "positive_oracle": "Applicable registered unit/integration/runtime cases and exact per-ID oracles on approved policy; distinct review reproduces critical adversarial controls and actual runtime traces",
+      "negative_control": "skipped mandatory case, changed threshold, stale or self-reviewed evidence, mock-only outcome, unsupported security guarantee",
+      "required_evidence": "case applicability, commands, build/seed and artifact hashes, raw trace/capture, explicit verdict, distinct reviewer and integrated commit",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-027/OUT-01",
+      "parent": "WP-F-027",
+      "statement": "Abstract melee, ranged, armor, medical and utility equipment, server damage",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/48/outputs/0"
+      },
+      "work_ids": [
+        "M8P-F-027-008-A",
+        "M8P-F-027-009-A",
+        "M8P-F-027-010-A",
+        "M8P-F-027-011-A"
+      ],
+      "review_ids": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B"
+      ],
+      "case_ids": [
+        "M8-003",
+        "M8-007",
+        "M8-009"
+      ],
+      "positive_oracle": "Every included fictional equipment item, action, mitigation and treatment follows approved abstract gameplay policy, authority, life epoch and legal target; exact committed condition/charge and resource accounting; eligible recovery and safe restart",
+      "negative_control": "client-awarded outcome, denied action charges stock, stale permission, protected hostile damage, duplicate treatment, repair of consumed item or free healing",
+      "required_evidence": "per-ID craft/action/health/condition/charge/treatment receipts, network traces, actual runtime feedback and death/recovery journal",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-027/OUT-02",
+      "parent": "WP-F-027",
+      "statement": "versioned interfaces and failure/recovery contract",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/48/outputs/1"
+      },
+      "work_ids": [
+        "M8P-F-027-008-A",
+        "M8P-F-027-009-A",
+        "M8P-F-027-010-A",
+        "M8P-F-027-011-A"
+      ],
+      "review_ids": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B"
+      ],
+      "case_ids": [
+        "M8-003",
+        "M8-007",
+        "M8-009"
+      ],
+      "positive_oracle": "Versioned interfaces for every declared function: actor/session, authority and revision, operation ID, ownership and escrow, legal transitions, durable retry/cancellation and recovery; explicit allowed visibility; fixture vs actual provider distinguished",
+      "negative_control": "unaccepted schema/owner, missing deny or recovery path, unscoped private projection, circular prerequisite, provisional adapter certified as runtime",
+      "required_evidence": "versioned interface and authority manifest, state transition and permission matrix, dependency/compatibility diff, raw failure and integrated recovery receipts",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-027/OUT-03",
+      "parent": "WP-F-027",
+      "statement": "unit/integration cases and runtime evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/48/outputs/2"
+      },
+      "work_ids": [
+        "M8P-F-027-008-A",
+        "M8P-F-027-009-A",
+        "M8P-F-027-010-A",
+        "M8P-F-027-011-A"
+      ],
+      "review_ids": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B"
+      ],
+      "case_ids": [
+        "M8-003",
+        "M8-007",
+        "M8-009"
+      ],
+      "positive_oracle": "Applicable registered unit/integration/runtime cases and exact per-ID oracles on approved policy; distinct review reproduces critical adversarial controls and actual runtime traces",
+      "negative_control": "skipped mandatory case, changed threshold, stale or self-reviewed evidence, mock-only outcome, unsupported security guarantee",
+      "required_evidence": "case applicability, commands, build/seed and artifact hashes, raw trace/capture, explicit verdict, distinct reviewer and integrated commit",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-028/OUT-01",
+      "parent": "WP-F-028",
+      "statement": "Peaceful and mixed-frontier candidate",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/49/outputs/0"
+      },
+      "work_ids": [
+        "M8P-F-028-012-A",
+        "M8P-F-028-016-A"
+      ],
+      "review_ids": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-016-B"
+      ],
+      "case_ids": [
+        "M8-004",
+        "M8-008",
+        "M8-009"
+      ],
+      "positive_oracle": "Disclose versioned cooperative and mixed-frontier candidate rules before join, enforce hard public/core protections and approved death policy; no involuntary harm on cooperative profile, no high-risk profile included",
+      "negative_control": "client override, profile mismatch, hidden risk, protected state mutation or deferred profile exposed",
+      "required_evidence": "profile/ruleset hashes, join disclosure captures, deny matrix, death and spawn receipts",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-028/OUT-02",
+      "parent": "WP-F-028",
+      "statement": "protected cores and bounded contest",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/49/outputs/1"
+      },
+      "work_ids": [
+        "M8P-F-028-012-A",
+        "M8P-F-028-013-A",
+        "M8P-F-028-014-A",
+        "M8P-F-028-015-A"
+      ],
+      "review_ids": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B"
+      ],
+      "case_ids": [
+        "M8-004",
+        "M8-008"
+      ],
+      "positive_oracle": "Only authorized bounded exposed-objective contest, eligible participants and defender opt-in/availability, exact escrow, persisted time and ancestry, paused score/damage on defender absence, once-only outcome within approved caps",
+      "negative_control": "core/public target, offline loophole, overlap, rename/transfer timer extension, duplicate settlement, indefinite lockout or major core siege without approved scope",
+      "required_evidence": "contest ID/ordinal, eligibility, escrow and timer journal, offline/restart and bounded cargo/disable receipts",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-028/OUT-03",
+      "parent": "WP-F-028",
+      "statement": "versioned interfaces and failure/recovery contract",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/49/outputs/2"
+      },
+      "work_ids": [
+        "M8P-F-028-012-A",
+        "M8P-F-028-013-A",
+        "M8P-F-028-014-A",
+        "M8P-F-028-015-A",
+        "M8P-F-028-016-A"
+      ],
+      "review_ids": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-028-016-B"
+      ],
+      "case_ids": [
+        "M8-004",
+        "M8-008",
+        "M8-009"
+      ],
+      "positive_oracle": "Versioned interfaces for every declared function: actor/session, authority and revision, operation ID, ownership and escrow, legal transitions, durable retry/cancellation and recovery; explicit allowed visibility; fixture vs actual provider distinguished",
+      "negative_control": "unaccepted schema/owner, missing deny or recovery path, unscoped private projection, circular prerequisite, provisional adapter certified as runtime",
+      "required_evidence": "versioned interface and authority manifest, state transition and permission matrix, dependency/compatibility diff, raw failure and integrated recovery receipts",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-028/OUT-04",
+      "parent": "WP-F-028",
+      "statement": "unit/integration cases and runtime evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/49/outputs/3"
+      },
+      "work_ids": [
+        "M8P-F-028-012-A",
+        "M8P-F-028-013-A",
+        "M8P-F-028-014-A",
+        "M8P-F-028-015-A",
+        "M8P-F-028-016-A"
+      ],
+      "review_ids": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-028-016-B"
+      ],
+      "case_ids": [
+        "M8-004",
+        "M8-008",
+        "M8-009"
+      ],
+      "positive_oracle": "Applicable registered unit/integration/runtime cases and exact per-ID oracles on approved policy; distinct review reproduces critical adversarial controls and actual runtime traces",
+      "negative_control": "skipped mandatory case, changed threshold, stale or self-reviewed evidence, mock-only outcome, unsupported security guarantee",
+      "required_evidence": "case applicability, commands, build/seed and artifact hashes, raw trace/capture, explicit verdict, distinct reviewer and integrated commit",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-029/OUT-01",
+      "parent": "WP-F-029",
+      "statement": "Reports, evidence review, role-scoped admin, group exit and recovery",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/50/outputs/0"
+      },
+      "work_ids": [
+        "M8P-F-029-017-A",
+        "M8P-F-029-018-A",
+        "M8P-F-029-019-A"
+      ],
+      "review_ids": [
+        "M8P-F-029-017-B",
+        "M8P-F-029-018-B",
+        "M8P-F-029-019-B"
+      ],
+      "case_ids": [
+        "M8-005",
+        "M8-006",
+        "M8-008",
+        "M8-010"
+      ],
+      "positive_oracle": "Actual report/mute/block, private evidence access, moderation queue and incident reconstruction; role-scoped audit and safe group-exit/recovery linkage; privileged mutation only under an already authorized policy, otherwise deny",
+      "negative_control": "private report leakage, ordinary escalation, unlogged mutation, unapproved recovery grant, suspected evasion automatically treated as proven",
+      "required_evidence": "redacted role/query matrix, correlation-linked audit, report/appeal status capture, membership/claim/trade/contest receipts and denied action logs",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-029/OUT-02",
+      "parent": "WP-F-029",
+      "statement": "versioned interfaces and failure/recovery contract",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/50/outputs/1"
+      },
+      "work_ids": [
+        "M8P-F-029-017-A",
+        "M8P-F-029-018-A",
+        "M8P-F-029-019-A"
+      ],
+      "review_ids": [
+        "M8P-F-029-017-B",
+        "M8P-F-029-018-B",
+        "M8P-F-029-019-B"
+      ],
+      "case_ids": [
+        "M8-005",
+        "M8-006",
+        "M8-008",
+        "M8-010"
+      ],
+      "positive_oracle": "Versioned interfaces for every declared function: actor/session, authority and revision, operation ID, ownership and escrow, legal transitions, durable retry/cancellation and recovery; explicit allowed visibility; fixture vs actual provider distinguished",
+      "negative_control": "unaccepted schema/owner, missing deny or recovery path, unscoped private projection, circular prerequisite, provisional adapter certified as runtime",
+      "required_evidence": "versioned interface and authority manifest, state transition and permission matrix, dependency/compatibility diff, raw failure and integrated recovery receipts",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-029/OUT-03",
+      "parent": "WP-F-029",
+      "statement": "unit/integration cases and runtime evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/50/outputs/2"
+      },
+      "work_ids": [
+        "M8P-F-029-017-A",
+        "M8P-F-029-018-A",
+        "M8P-F-029-019-A"
+      ],
+      "review_ids": [
+        "M8P-F-029-017-B",
+        "M8P-F-029-018-B",
+        "M8P-F-029-019-B"
+      ],
+      "case_ids": [
+        "M8-005",
+        "M8-006",
+        "M8-008",
+        "M8-010"
+      ],
+      "positive_oracle": "Applicable registered unit/integration/runtime cases and exact per-ID oracles on approved policy; distinct review reproduces critical adversarial controls and actual runtime traces",
+      "negative_control": "skipped mandatory case, changed threshold, stale or self-reviewed evidence, mock-only outcome, unsupported security guarantee",
+      "required_evidence": "case applicability, commands, build/seed and artifact hashes, raw trace/capture, explicit verdict, distinct reviewer and integrated commit",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-M8-ART/OUT-01",
+      "parent": "WP-M8-ART",
+      "statement": "All in-scope art/animation bundles assigned and generated with source, runtime exports, provenance and actual captures",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/66/outputs/0"
+      },
+      "work_ids": [
+        "M8P-M8-ART-023-A",
+        "M8P-M8-ART-024-A",
+        "M8P-M8-ART-025-A",
+        "M8P-M8-ART-026-A",
+        "M8P-M8-ART-027-A",
+        "M8P-M8-ART-028-A",
+        "M8P-M8-ART-029-A",
+        "M8P-M8-ART-030-A",
+        "M8P-M8-ART-031-A",
+        "M8P-M8-ART-040-A"
+      ],
+      "review_ids": [
+        "M8P-M8-ART-023-B",
+        "M8P-M8-ART-024-B",
+        "M8P-M8-ART-025-B",
+        "M8P-M8-ART-026-B",
+        "M8P-M8-ART-027-B",
+        "M8P-M8-ART-028-B",
+        "M8P-M8-ART-029-B",
+        "M8P-M8-ART-030-B",
+        "M8P-M8-ART-031-B",
+        "M8P-M8-ART-040-B"
+      ],
+      "case_ids": [],
+      "positive_oracle": "All 53 exact art slots have original editable source or approved reuse, provenance, source/export/import, style, actual captures and applicable collision/socket/rig/effects/condition variants",
+      "negative_control": "placeholder, missing rights, unapproved reuse, absent slot or misleading visual outcome",
+      "required_evidence": "per-slot manifest, source/export/import hashes, runtime captures and technical validation",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-M8-ART/OUT-02",
+      "parent": "WP-M8-ART",
+      "statement": "technical art review",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/66/outputs/1"
+      },
+      "work_ids": [
+        "M8P-M8-ART-023-A",
+        "M8P-M8-ART-024-A",
+        "M8P-M8-ART-025-A",
+        "M8P-M8-ART-026-A",
+        "M8P-M8-ART-027-A",
+        "M8P-M8-ART-028-A",
+        "M8P-M8-ART-029-A",
+        "M8P-M8-ART-030-A",
+        "M8P-M8-ART-031-A",
+        "M8P-M8-ART-040-A"
+      ],
+      "review_ids": [
+        "M8P-M8-ART-023-B",
+        "M8P-M8-ART-024-B",
+        "M8P-M8-ART-025-B",
+        "M8P-M8-ART-026-B",
+        "M8P-M8-ART-027-B",
+        "M8P-M8-ART-028-B",
+        "M8P-M8-ART-029-B",
+        "M8P-M8-ART-030-B",
+        "M8P-M8-ART-031-B",
+        "M8P-M8-ART-040-B"
+      ],
+      "case_ids": [],
+      "positive_oracle": "Independent technical and creative review of each required bundle, actual game state alignment, accessibility and approved runtime budget",
+      "negative_control": "concept-only pass, self-review, missing defect or unmeasured budget",
+      "required_evidence": "per-bundle rubric, runtime review and rework record",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-M8-AUDIO/OUT-01",
+      "parent": "WP-M8-AUDIO",
+      "statement": "Original audio and music masters/stems, export, captions, spatial/priority settings and actual mix evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/67/outputs/0"
+      },
+      "work_ids": [
+        "M8P-M8-AUDIO-038-A",
+        "M8P-M8-AUDIO-039-A"
+      ],
+      "review_ids": [
+        "M8P-M8-AUDIO-038-B",
+        "M8P-M8-AUDIO-039-B"
+      ],
+      "case_ids": [],
+      "positive_oracle": "All 10 audio slots carry original masters/stems or approved compatible reuse, export, applicable loop/spatial/priority/caption and actual mix; critical cues have redundant nonaudio feedback",
+      "negative_control": "clipping, masked warning, missing source/rights, absent required caption or non-runtime output",
+      "required_evidence": "per-slot hashes, actual mix and listening/capture, provenance and voice measurements",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-M8-UX/OUT-01",
+      "parent": "WP-M8-UX",
+      "statement": "All milestone screen states, localized text and input/accessibility flows",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/68/outputs/0"
+      },
+      "work_ids": [
+        "M8P-M8-UX-032-A",
+        "M8P-M8-UX-033-A",
+        "M8P-M8-UX-034-A",
+        "M8P-M8-UX-035-A",
+        "M8P-M8-UX-036-A",
+        "M8P-M8-UX-037-A"
+      ],
+      "review_ids": [
+        "M8P-M8-UX-032-B",
+        "M8P-M8-UX-033-B",
+        "M8P-M8-UX-034-B",
+        "M8P-M8-UX-035-B",
+        "M8P-M8-UX-036-B",
+        "M8P-M8-UX-037-B"
+      ],
+      "case_ids": [
+        "M8-001",
+        "M8-002",
+        "M8-004",
+        "M8-005",
+        "M8-006",
+        "M8-008",
+        "M8-010"
+      ],
+      "positive_oracle": "All 24 UX slots and six exact screen-state contracts; actual authoritative pending/confirmed/rejected state, visibility, locale, keyboard/focus, scale and redundant cues; M8 local review before M9 full cross-stage regression",
+      "negative_control": "mock-only screen, stale confirmation, private leak, missing denial/recovery or inaccessible critical control",
+      "required_evidence": "per-slot manifest, screen/state and role matrix, actual input receipts and capture",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-M8-UX/OUT-02",
+      "parent": "WP-M8-UX",
+      "statement": "runtime captures",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/68/outputs/1"
+      },
+      "work_ids": [
+        "M8P-M8-UX-032-A",
+        "M8P-M8-UX-033-A",
+        "M8P-M8-UX-034-A",
+        "M8P-M8-UX-035-A",
+        "M8P-M8-UX-036-A",
+        "M8P-M8-UX-037-A"
+      ],
+      "review_ids": [
+        "M8P-M8-UX-032-B",
+        "M8P-M8-UX-033-B",
+        "M8P-M8-UX-034-B",
+        "M8P-M8-UX-035-B",
+        "M8P-M8-UX-036-B",
+        "M8P-M8-UX-037-B"
+      ],
+      "case_ids": [
+        "M8-001",
+        "M8-002",
+        "M8-004",
+        "M8-005",
+        "M8-006",
+        "M8-008",
+        "M8-010"
+      ],
+      "positive_oracle": "Actual capture for every required screen state and applicable permitted/denied action; pinned build and authoritative receipt, independent inspection",
+      "negative_control": "selective successful capture, wrong build, hidden failure state or fabricated UI state",
+      "required_evidence": "capture index, build/state/action hashes and review verdict",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "G-M8/OUT-01",
+      "parent": "G-M8",
+      "statement": "M8 integrated playable and full applicable regression evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/69/outputs/0"
+      },
+      "work_ids": [
+        "M8P-G-M8-020-A",
+        "M8P-G-M8-021-A",
+        "M8P-G-M8-022-A"
+      ],
+      "review_ids": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B"
+      ],
+      "case_ids": [
+        "M8-001",
+        "M8-002",
+        "M8-003",
+        "M8-004",
+        "M8-005",
+        "M8-006",
+        "M8-007",
+        "M8-008",
+        "M8-009",
+        "M8-010"
+      ],
+      "positive_oracle": "Actual integrated M8 on compatible M7 baseline: all ten registered cases, exact applicable 29 assertions and 87 slots, M6/M7 regression, cooperative and mixed-profile solo/group continuity, protected core and public resources, adversarial authority, paid trade and recovery; no high-risk or unapproved siege",
+      "negative_control": "mandatory test fail/skip/inconclusive, unauthorized grant, offline loophole, one-sided trade, privacy leak, simulated client proof or forced PvP core progression",
+      "required_evidence": "integrated build, actual process/role records, transaction/contest/death/claim/research/audit ledgers, per-ID evidence and distinct review",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "G-M8/OUT-02",
+      "parent": "G-M8",
+      "statement": "accepted milestone record",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/69/outputs/1"
+      },
+      "work_ids": [
+        "M8P-G-M8-020-A",
+        "M8P-G-M8-021-A",
+        "M8P-G-M8-022-A"
+      ],
+      "review_ids": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B"
+      ],
+      "case_ids": [
+        "M8-001",
+        "M8-002",
+        "M8-003",
+        "M8-004",
+        "M8-005",
+        "M8-006",
+        "M8-007",
+        "M8-008",
+        "M8-009",
+        "M8-010"
+      ],
+      "positive_oracle": "Gate accepts only current predecessor and actual compatible integrated receipts, all approved hard gates, scope exclusions and explicit defects/limitations; no external publication or M10 privilege approval",
+      "negative_control": "stale or missing evidence, open mandatory residual, unauthorized authority, unapproved threshold or concealed defect",
+      "required_evidence": "gate receipt, independent verdicts, artifact hashes and remote ancestry",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    }
+  ],
+  "assertions": [
+    {
+      "id": "build.claim_marker/placement",
+      "definition": "build.claim_marker",
+      "assertion": "placement",
+      "owner_wp": "WP-F-025",
+      "expected": "0.5×1.5×0.5m; compatible_socket, standard; 2 material.steel_ingot, 1 component.basic_circuit debit once; invalid placement unchanged.",
+      "original_case_ids": [
+        "M8-001"
+      ],
+      "original_review_refs": [
+        "M8P-F-025-001-B",
+        "M8P-F-025-002-B",
+        "M8P-F-025-003-B",
+        "M8P-F-025-004-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-023-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-001",
+        "M8-010"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-025-002-A",
+        "M8P-F-025-003-A"
+      ],
+      "provider_review": [
+        "M8P-F-025-002-B",
+        "M8P-F-025-003-B"
+      ],
+      "contributor_work": [
+        "M8P-M8-ART-023-A"
+      ],
+      "contributor_review": [
+        "M8P-M8-ART-023-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Place exact claim marker with approved geometry/cost and claim rights; verify legal footprint and public mask, invalid overlap or stale grant leaves state unchanged.",
+      "evidence": "claim geometry, rights revision, cost/ownership and before/after receipts",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "build.claim_marker/remove",
+      "definition": "build.claim_marker",
+      "assertion": "remove",
+      "owner_wp": "WP-F-025",
+      "expected": "Apply documented support/refund and topology policy; no duplicate refund; compare before/after owner, connections and stored items.",
+      "original_case_ids": [
+        "M8-001"
+      ],
+      "original_review_refs": [
+        "M8P-F-025-001-B",
+        "M8P-F-025-002-B",
+        "M8P-F-025-003-B",
+        "M8P-F-025-004-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-023-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-001",
+        "M8-010"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-025-002-A",
+        "M8P-F-025-003-A"
+      ],
+      "provider_review": [
+        "M8P-F-025-002-B",
+        "M8P-F-025-003-B"
+      ],
+      "contributor_work": [
+        "M8P-M8-ART-023-A"
+      ],
+      "contributor_review": [
+        "M8P-M8-ART-023-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Remove/transfer exact claim marker using approved claim/support/refund rules; preserve owner ancestry, no duplicate refund or reset of cooldown.",
+      "evidence": "claim geometry, rights revision, cost/ownership and before/after receipts",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "build.alarm/placement",
+      "definition": "build.alarm",
+      "assertion": "placement",
+      "owner_wp": "WP-F-028",
+      "expected": "0.5×0.5×0.5m; compatible_socket, standard; 1 component.basic_circuit, 2 component.wire debit once; invalid placement unchanged.",
+      "original_case_ids": [
+        "M8-004"
+      ],
+      "original_review_refs": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-028-016-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-024-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-004",
+        "M8-008"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-028-012-A",
+        "M8P-F-028-013-A",
+        "M8P-F-028-015-A"
+      ],
+      "provider_review": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-015-B"
+      ],
+      "contributor_work": [
+        "M8P-M8-ART-024-A"
+      ],
+      "contributor_review": [
+        "M8P-M8-ART-024-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Place exact alarm on valid approved footprint once with exact paid cost; reject invalid or protected placement.",
+      "evidence": "definition ID, cost/action/contest/ownership receipts and capture",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "build.alarm/remove",
+      "definition": "build.alarm",
+      "assertion": "remove",
+      "owner_wp": "WP-F-028",
+      "expected": "Apply documented support/refund and topology policy; no duplicate refund; compare before/after owner, connections and stored items.",
+      "original_case_ids": [
+        "M8-004"
+      ],
+      "original_review_refs": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-028-016-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-024-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-004",
+        "M8-008"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-028-012-A",
+        "M8P-F-028-013-A",
+        "M8P-F-028-015-A"
+      ],
+      "provider_review": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-015-B"
+      ],
+      "contributor_work": [
+        "M8P-M8-ART-024-A"
+      ],
+      "contributor_review": [
+        "M8P-M8-ART-024-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Remove exact alarm, preserve approved ownership/topology, refund once under paid-cost rule.",
+      "evidence": "definition ID, cost/action/contest/ownership receipts and capture",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "equipment.field_armor/craft",
+      "definition": "equipment.field_armor",
+      "assertion": "craft",
+      "owner_wp": "WP-F-027",
+      "expected": "technology.metallurgy at machine.workbench; consume 4 material.steel_ingot, 2 material.iron_plate, 4 resource.biomass once after 12s; capacity 1; scope and recipe enforced.",
+      "original_case_ids": [
+        "M8-003"
+      ],
+      "original_review_refs": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-025-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-003",
+        "M8-007",
+        "M8-009"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-027-008-A",
+        "M8P-F-027-011-A"
+      ],
+      "provider_review": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-011-B"
+      ],
+      "contributor_work": [
+        "M8P-M8-ART-025-A"
+      ],
+      "contributor_review": [
+        "M8P-M8-ART-025-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Acquire exact scoped equipment through approved paid recipe, prerequisite and station; check wrong recipe/capacity/duplicate request without extra debit.",
+      "evidence": "equipment ID, recipe/revision, condition/charge/health and denial receipts",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "equipment.field_armor/use",
+      "definition": "equipment.field_armor",
+      "assertion": "use",
+      "owner_wp": "WP-F-027",
+      "expected": "25% abstract impact mitigation, condition 100; server validates use and permission; actual effect and any charge/condition change only once; restore on restart.",
+      "original_case_ids": [
+        "M8-003"
+      ],
+      "original_review_refs": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-025-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-003",
+        "M8-007",
+        "M8-009"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-027-008-A",
+        "M8P-F-027-009-A",
+        "M8P-F-027-010-A",
+        "M8P-F-027-011-A"
+      ],
+      "provider_review": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B"
+      ],
+      "contributor_work": [
+        "M8P-M8-ART-025-A"
+      ],
+      "contributor_review": [
+        "M8P-M8-ART-025-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Exercise actual approved fictional action/mitigation/treatment, legal and denied intent, condition/charge/consumption distinction, interruption and restart; no unauthorized effect or free restoration.",
+      "evidence": "equipment ID, recipe/revision, condition/charge/health and denial receipts",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "equipment.stabilizer_kit/craft",
+      "definition": "equipment.stabilizer_kit",
+      "assertion": "craft",
+      "owner_wp": "WP-F-027",
+      "expected": "technology.metallurgy at machine.workbench; consume 3 resource.biomass, 1 material.glass once after 12s; capacity 5; scope and recipe enforced.",
+      "original_case_ids": [
+        "M8-003"
+      ],
+      "original_review_refs": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-026-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-003",
+        "M8-007",
+        "M8-009"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-027-008-A",
+        "M8P-F-027-011-A"
+      ],
+      "provider_review": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-011-B"
+      ],
+      "contributor_work": [
+        "M8P-M8-ART-026-A"
+      ],
+      "contributor_review": [
+        "M8P-M8-ART-026-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Acquire exact scoped equipment through approved paid recipe, prerequisite and station; check wrong recipe/capacity/duplicate request without extra debit.",
+      "evidence": "equipment ID, recipe/revision, condition/charge/health and denial receipts",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "equipment.stabilizer_kit/use",
+      "definition": "equipment.stabilizer_kit",
+      "assertion": "use",
+      "owner_wp": "WP-F-027",
+      "expected": "Remove one eligible injury after 3s interaction; server validates use and permission; actual effect and any charge/condition change only once; restore on restart.",
+      "original_case_ids": [
+        "M8-003"
+      ],
+      "original_review_refs": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-026-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-003",
+        "M8-007",
+        "M8-009"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-027-008-A",
+        "M8P-F-027-009-A",
+        "M8P-F-027-010-A",
+        "M8P-F-027-011-A"
+      ],
+      "provider_review": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B"
+      ],
+      "contributor_work": [
+        "M8P-M8-ART-026-A"
+      ],
+      "contributor_review": [
+        "M8P-M8-ART-026-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Exercise actual approved fictional action/mitigation/treatment, legal and denied intent, condition/charge/consumption distinction, interruption and restart; no unauthorized effect or free restoration.",
+      "evidence": "equipment ID, recipe/revision, condition/charge/health and denial receipts",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "equipment.emergency_baton/craft",
+      "definition": "equipment.emergency_baton",
+      "assertion": "craft",
+      "owner_wp": "WP-F-027",
+      "expected": "technology.fabrication at machine.workbench; consume 2 material.iron_rod, 2 resource.wood once after 12s; capacity 1; scope and recipe enforced.",
+      "original_case_ids": [
+        "M8-003"
+      ],
+      "original_review_refs": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-027-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-003",
+        "M8-007",
+        "M8-009"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-027-008-A",
+        "M8P-F-027-011-A"
+      ],
+      "provider_review": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-011-B"
+      ],
+      "contributor_work": [
+        "M8P-M8-ART-027-A"
+      ],
+      "contributor_review": [
+        "M8P-M8-ART-027-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Acquire exact scoped equipment through approved paid recipe, prerequisite and station; check wrong recipe/capacity/duplicate request without extra debit.",
+      "evidence": "equipment ID, recipe/revision, condition/charge/health and denial receipts",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "equipment.emergency_baton/use",
+      "definition": "equipment.emergency_baton",
+      "assertion": "use",
+      "owner_wp": "WP-F-027",
+      "expected": "Abstract melee defense, 15 HP, 0.8s cooldown; server validates use and permission; actual effect and any charge/condition change only once; restore on restart.",
+      "original_case_ids": [
+        "M8-003"
+      ],
+      "original_review_refs": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-027-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-003",
+        "M8-007",
+        "M8-009"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-027-008-A",
+        "M8P-F-027-009-A",
+        "M8P-F-027-010-A",
+        "M8P-F-027-011-A"
+      ],
+      "provider_review": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B"
+      ],
+      "contributor_work": [
+        "M8P-M8-ART-027-A"
+      ],
+      "contributor_review": [
+        "M8P-M8-ART-027-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Exercise actual approved fictional action/mitigation/treatment, legal and denied intent, condition/charge/consumption distinction, interruption and restart; no unauthorized effect or free restoration.",
+      "evidence": "equipment ID, recipe/revision, condition/charge/health and denial receipts",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "equipment.pulse_tool/craft",
+      "definition": "equipment.pulse_tool",
+      "assertion": "craft",
+      "owner_wp": "WP-F-027",
+      "expected": "technology.metallurgy at machine.workbench; consume 3 material.steel_ingot, 1 component.basic_circuit, 2 component.mechanical_parts once after 12s; capacity 1; scope and recipe enforced.",
+      "original_case_ids": [
+        "M8-003"
+      ],
+      "original_review_refs": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-028-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-003",
+        "M8-007",
+        "M8-009"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-027-008-A",
+        "M8P-F-027-011-A"
+      ],
+      "provider_review": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-011-B"
+      ],
+      "contributor_work": [
+        "M8P-M8-ART-028-A"
+      ],
+      "contributor_review": [
+        "M8P-M8-ART-028-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Acquire exact scoped equipment through approved paid recipe, prerequisite and station; check wrong recipe/capacity/duplicate request without extra debit.",
+      "evidence": "equipment ID, recipe/revision, condition/charge/health and denial receipts",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "equipment.pulse_tool/use",
+      "definition": "equipment.pulse_tool",
+      "assertion": "use",
+      "owner_wp": "WP-F-027",
+      "expected": "Fictional close defense, 12 HP, 0.6s cooldown, 25m range; server validates use and permission; actual effect and any charge/condition change only once; restore on restart.",
+      "original_case_ids": [
+        "M8-003"
+      ],
+      "original_review_refs": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-028-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-003",
+        "M8-007",
+        "M8-009"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-027-008-A",
+        "M8P-F-027-009-A",
+        "M8P-F-027-010-A",
+        "M8P-F-027-011-A"
+      ],
+      "provider_review": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B"
+      ],
+      "contributor_work": [
+        "M8P-M8-ART-028-A"
+      ],
+      "contributor_review": [
+        "M8P-M8-ART-028-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Exercise actual approved fictional action/mitigation/treatment, legal and denied intent, condition/charge/consumption distinction, interruption and restart; no unauthorized effect or free restoration.",
+      "evidence": "equipment ID, recipe/revision, condition/charge/health and denial receipts",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "equipment.range_tool/craft",
+      "definition": "equipment.range_tool",
+      "assertion": "craft",
+      "owner_wp": "WP-F-027",
+      "expected": "technology.precision at machine.workbench; consume 3 material.aluminum_ingot, 1 component.advanced_circuit, 1 component.servo once after 12s; capacity 1; scope and recipe enforced.",
+      "original_case_ids": [
+        "M8-003"
+      ],
+      "original_review_refs": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-029-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-003",
+        "M8-007",
+        "M8-009"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-027-008-A",
+        "M8P-F-027-011-A"
+      ],
+      "provider_review": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-011-B"
+      ],
+      "contributor_work": [
+        "M8P-M8-ART-029-A"
+      ],
+      "contributor_review": [
+        "M8P-M8-ART-029-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Acquire exact scoped equipment through approved paid recipe, prerequisite and station; check wrong recipe/capacity/duplicate request without extra debit.",
+      "evidence": "equipment ID, recipe/revision, condition/charge/health and denial receipts",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "equipment.range_tool/use",
+      "definition": "equipment.range_tool",
+      "assertion": "use",
+      "owner_wp": "WP-F-027",
+      "expected": "Fictional precision defense, 24 HP, 1.5s cooldown, 60m range; server validates use and permission; actual effect and any charge/condition change only once; restore on restart.",
+      "original_case_ids": [
+        "M8-003"
+      ],
+      "original_review_refs": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-029-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-003",
+        "M8-007",
+        "M8-009"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-027-008-A",
+        "M8P-F-027-009-A",
+        "M8P-F-027-010-A",
+        "M8P-F-027-011-A"
+      ],
+      "provider_review": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B"
+      ],
+      "contributor_work": [
+        "M8P-M8-ART-029-A"
+      ],
+      "contributor_review": [
+        "M8P-M8-ART-029-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Exercise actual approved fictional action/mitigation/treatment, legal and denied intent, condition/charge/consumption distinction, interruption and restart; no unauthorized effect or free restoration.",
+      "evidence": "equipment ID, recipe/revision, condition/charge/health and denial receipts",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "equipment.contest_tool/craft",
+      "definition": "equipment.contest_tool",
+      "assertion": "craft",
+      "owner_wp": "WP-F-028",
+      "expected": "technology.metallurgy at machine.workbench; consume 4 material.steel_ingot, 2 component.basic_circuit once after 12s; capacity 1; scope and recipe enforced.",
+      "original_case_ids": [
+        "M8-003"
+      ],
+      "original_review_refs": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-028-016-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-030-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-003",
+        "M8-004"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-028-012-A",
+        "M8P-F-028-013-A",
+        "M8P-F-028-014-A",
+        "M8P-F-028-015-A"
+      ],
+      "provider_review": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B"
+      ],
+      "contributor_work": [
+        "M8P-M8-ART-030-A",
+        "M8P-F-027-008-A"
+      ],
+      "contributor_review": [
+        "M8P-M8-ART-030-B",
+        "M8P-F-027-008-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Acquire exact fictional contest tool through approved paid recipe; deny incorrect prerequisites or duplicate debit.",
+      "evidence": "definition ID, cost/action/contest/ownership receipts and capture",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "equipment.contest_tool/use",
+      "definition": "equipment.contest_tool",
+      "assertion": "use",
+      "owner_wp": "WP-F-028",
+      "expected": "Objective-only abstract disruption, 10 objective points, 3s cooldown; server validates use and permission; actual effect and any charge/condition change only once; restore on restart.",
+      "original_case_ids": [
+        "M8-003"
+      ],
+      "original_review_refs": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-028-016-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-030-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-004",
+        "M8-008"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-028-012-A",
+        "M8P-F-028-013-A",
+        "M8P-F-028-014-A",
+        "M8P-F-028-015-A"
+      ],
+      "provider_review": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B"
+      ],
+      "contributor_work": [
+        "M8P-M8-ART-030-A",
+        "M8P-F-027-008-A"
+      ],
+      "contributor_review": [
+        "M8P-M8-ART-030-B",
+        "M8P-F-027-008-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Exercise exact fictional contest objective action only on eligible target under approved active contest, deny prohibited use without extra charge or score; repeat/restart once-only effect.",
+      "evidence": "definition ID, cost/action/contest/ownership receipts and capture",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "equipment.energy_cell/craft",
+      "definition": "equipment.energy_cell",
+      "assertion": "craft",
+      "owner_wp": "WP-F-027",
+      "expected": "technology.metallurgy at machine.workbench; consume 1 material.copper_ingot, 2 component.wire once after 12s; capacity 20; scope and recipe enforced.",
+      "original_case_ids": [
+        "M8-003"
+      ],
+      "original_review_refs": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-031-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-003",
+        "M8-007",
+        "M8-009"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-027-008-A",
+        "M8P-F-027-011-A"
+      ],
+      "provider_review": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-011-B"
+      ],
+      "contributor_work": [
+        "M8P-M8-ART-031-A"
+      ],
+      "contributor_review": [
+        "M8P-M8-ART-031-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Acquire exact scoped equipment through approved paid recipe, prerequisite and station; check wrong recipe/capacity/duplicate request without extra debit.",
+      "evidence": "equipment ID, recipe/revision, condition/charge/health and denial receipts",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "equipment.energy_cell/use",
+      "definition": "equipment.energy_cell",
+      "assertion": "use",
+      "owner_wp": "WP-F-027",
+      "expected": "One fictional charge per committed ranged action; server validates use and permission; actual effect and any charge/condition change only once; restore on restart.",
+      "original_case_ids": [
+        "M8-003"
+      ],
+      "original_review_refs": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-031-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-003",
+        "M8-007",
+        "M8-009"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-027-008-A",
+        "M8P-F-027-009-A",
+        "M8P-F-027-010-A",
+        "M8P-F-027-011-A"
+      ],
+      "provider_review": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B"
+      ],
+      "contributor_work": [
+        "M8P-M8-ART-031-A"
+      ],
+      "contributor_review": [
+        "M8P-M8-ART-031-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Exercise actual approved fictional action/mitigation/treatment, legal and denied intent, condition/charge/consumption distinction, interruption and restart; no unauthorized effect or free restoration.",
+      "evidence": "equipment ID, recipe/revision, condition/charge/health and denial receipts",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "profile.cooperative/policy",
+      "definition": "profile.cooperative",
+      "assertion": "policy",
+      "owner_wp": "WP-F-028",
+      "expected": "No involuntary PvP or player-caused loss of another owner's protected property; death: Retain carried inventory except committed consumption; recovery spawn; raid: No siege; environmental hazards and consensual arena; protected actions denied at commit, profile shown to users; no unvalidated config.",
+      "original_case_ids": [
+        "M8-004"
+      ],
+      "original_review_refs": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-028-016-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-004",
+        "M8-008",
+        "M8-009"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-028-012-A",
+        "M8P-F-028-013-A",
+        "M8P-F-028-014-A",
+        "M8P-F-028-015-A",
+        "M8P-F-028-016-A"
+      ],
+      "provider_review": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-028-016-B"
+      ],
+      "contributor_work": [],
+      "contributor_review": [],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Join exact included profile, inspect versioned rule disclosure; execute protected and exposed/consensual actions per approved policy, offline/reconnect, recovery and deny tests; high-risk and conditional siege excluded unless separately authorized.",
+      "evidence": "profile hash, join capture, actual eligibility, death/contest and denied-action journal",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "profile.mixed/policy",
+      "definition": "profile.mixed",
+      "assertion": "policy",
+      "owner_wp": "WP-F-028",
+      "expected": "Protected registered core; marked contested outposts/routes; death: Retain starter tool, worn protection and research; loose cargo drops with profile-aware access; raid: Exposed asset contests; major core siege conditional D-23; protected actions denied at commit, profile shown to users; no unvalidated config.",
+      "original_case_ids": [
+        "M8-004"
+      ],
+      "original_review_refs": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-028-016-B",
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-004",
+        "M8-008",
+        "M8-009"
+      ],
+      "later_regression_cases": [],
+      "provider_work": [
+        "M8P-F-028-012-A",
+        "M8P-F-028-013-A",
+        "M8P-F-028-014-A",
+        "M8P-F-028-015-A",
+        "M8P-F-028-016-A"
+      ],
+      "provider_review": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-028-016-B"
+      ],
+      "contributor_work": [],
+      "contributor_review": [],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Join exact included profile, inspect versioned rule disclosure; execute protected and exposed/consensual actions per approved policy, offline/reconnect, recovery and deny tests; high-risk and conditional siege excluded unless separately authorized.",
+      "evidence": "profile hash, join capture, actual eligibility, death/contest and denied-action journal",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "ui.groups/states",
+      "definition": "ui.groups",
+      "assertion": "states",
+      "owner_wp": "WP-M8-UX",
+      "expected": "Invite, leave, transfer, roles, impact; errors Expired, last owner, revoked; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+      "original_case_ids": [
+        "M9-007"
+      ],
+      "original_review_refs": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-UX-032-B",
+        "M8P-M8-UX-033-B",
+        "M8P-M8-UX-034-B",
+        "M8P-M8-UX-035-B",
+        "M8P-M8-UX-036-B",
+        "M8P-M8-UX-037-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-001",
+        "M8-006",
+        "M8-010"
+      ],
+      "later_regression_cases": [
+        "M9-007"
+      ],
+      "provider_work": [
+        "M8P-M8-UX-032-A"
+      ],
+      "provider_review": [
+        "M8P-M8-UX-032-B"
+      ],
+      "contributor_work": [
+        "M8P-F-025-001-A",
+        "M8P-F-025-002-A",
+        "M8P-F-025-003-A",
+        "M8P-F-025-004-A"
+      ],
+      "contributor_review": [
+        "M8P-F-025-001-B",
+        "M8P-F-025-002-B",
+        "M8P-F-025-003-B",
+        "M8P-F-025-004-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Render each registered field and error plus loading/empty/ready/pending/confirmed/rejected/disconnected; exercise applicable authorized/denied/stale/retry actions, keyboard/focus, localization, scale, visibility and authoritative revision; use actual corresponding M8 case as state fixture, not later M9 gate.",
+      "evidence": "exact screen/state matrix, authoritative request and outcome, build-pinned capture and input trace",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "ui.claims/states",
+      "definition": "ui.claims",
+      "assertion": "states",
+      "owner_wp": "WP-M8-UX",
+      "expected": "Core/outpost, rights, audit; errors Overlap, corridor, contest lock; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+      "original_case_ids": [
+        "M9-007"
+      ],
+      "original_review_refs": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-UX-032-B",
+        "M8P-M8-UX-033-B",
+        "M8P-M8-UX-034-B",
+        "M8P-M8-UX-035-B",
+        "M8P-M8-UX-036-B",
+        "M8P-M8-UX-037-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-001",
+        "M8-010"
+      ],
+      "later_regression_cases": [
+        "M9-007"
+      ],
+      "provider_work": [
+        "M8P-M8-UX-033-A"
+      ],
+      "provider_review": [
+        "M8P-M8-UX-033-B"
+      ],
+      "contributor_work": [
+        "M8P-F-025-001-A",
+        "M8P-F-025-002-A",
+        "M8P-F-025-003-A",
+        "M8P-F-025-004-A"
+      ],
+      "contributor_review": [
+        "M8P-F-025-001-B",
+        "M8P-F-025-002-B",
+        "M8P-F-025-003-B",
+        "M8P-F-025-004-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Render each registered field and error plus loading/empty/ready/pending/confirmed/rejected/disconnected; exercise applicable authorized/denied/stale/retry actions, keyboard/focus, localization, scale, visibility and authoritative revision; use actual corresponding M8 case as state fixture, not later M9 gate.",
+      "evidence": "exact screen/state matrix, authoritative request and outcome, build-pinned capture and input trace",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "ui.trade/states",
+      "definition": "ui.trade",
+      "assertion": "states",
+      "owner_wp": "WP-M8-UX",
+      "expected": "Both offers, confirm/cancel, receipt; errors Revision, capacity, expiry, disconnect; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+      "original_case_ids": [
+        "M9-007"
+      ],
+      "original_review_refs": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-UX-032-B",
+        "M8P-M8-UX-033-B",
+        "M8P-M8-UX-034-B",
+        "M8P-M8-UX-035-B",
+        "M8P-M8-UX-036-B",
+        "M8P-M8-UX-037-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-002"
+      ],
+      "later_regression_cases": [
+        "M9-007"
+      ],
+      "provider_work": [
+        "M8P-M8-UX-034-A"
+      ],
+      "provider_review": [
+        "M8P-M8-UX-034-B"
+      ],
+      "contributor_work": [
+        "M8P-F-026-005-A",
+        "M8P-F-026-006-A",
+        "M8P-F-026-007-A"
+      ],
+      "contributor_review": [
+        "M8P-F-026-005-B",
+        "M8P-F-026-006-B",
+        "M8P-F-026-007-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Render each registered field and error plus loading/empty/ready/pending/confirmed/rejected/disconnected; exercise applicable authorized/denied/stale/retry actions, keyboard/focus, localization, scale, visibility and authoritative revision; use actual corresponding M8 case as state fixture, not later M9 gate.",
+      "evidence": "exact screen/state matrix, authoritative request and outcome, build-pinned capture and input trace",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "ui.contracts/states",
+      "definition": "ui.contracts",
+      "assertion": "states",
+      "owner_wp": "WP-M8-UX",
+      "expected": "Offer, escrow, accept, deliver, expiry; errors Wrong cargo, denial, dispute; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+      "original_case_ids": [
+        "M9-007"
+      ],
+      "original_review_refs": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-UX-032-B",
+        "M8P-M8-UX-033-B",
+        "M8P-M8-UX-034-B",
+        "M8P-M8-UX-035-B",
+        "M8P-M8-UX-036-B",
+        "M8P-M8-UX-037-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-002"
+      ],
+      "later_regression_cases": [
+        "M9-007"
+      ],
+      "provider_work": [
+        "M8P-M8-UX-035-A"
+      ],
+      "provider_review": [
+        "M8P-M8-UX-035-B"
+      ],
+      "contributor_work": [
+        "M8P-F-026-005-A",
+        "M8P-F-026-006-A",
+        "M8P-F-026-007-A"
+      ],
+      "contributor_review": [
+        "M8P-F-026-005-B",
+        "M8P-F-026-006-B",
+        "M8P-F-026-007-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Render each registered field and error plus loading/empty/ready/pending/confirmed/rejected/disconnected; exercise applicable authorized/denied/stale/retry actions, keyboard/focus, localization, scale, visibility and authoritative revision; use actual corresponding M8 case as state fixture, not later M9 gate.",
+      "evidence": "exact screen/state matrix, authoritative request and outcome, build-pinned capture and input trace",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "ui.conflict/states",
+      "definition": "ui.conflict",
+      "assertion": "states",
+      "owner_wp": "WP-M8-UX",
+      "expected": "Eligibility, objective, window, recovery; errors Protected, expired, downtime; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+      "original_case_ids": [
+        "M9-007"
+      ],
+      "original_review_refs": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-UX-032-B",
+        "M8P-M8-UX-033-B",
+        "M8P-M8-UX-034-B",
+        "M8P-M8-UX-035-B",
+        "M8P-M8-UX-036-B",
+        "M8P-M8-UX-037-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-004",
+        "M8-008",
+        "M8-009"
+      ],
+      "later_regression_cases": [
+        "M9-007"
+      ],
+      "provider_work": [
+        "M8P-M8-UX-036-A"
+      ],
+      "provider_review": [
+        "M8P-M8-UX-036-B"
+      ],
+      "contributor_work": [
+        "M8P-F-028-012-A",
+        "M8P-F-028-013-A",
+        "M8P-F-028-014-A",
+        "M8P-F-028-015-A",
+        "M8P-F-028-016-A"
+      ],
+      "contributor_review": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-028-016-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Render each registered field and error plus loading/empty/ready/pending/confirmed/rejected/disconnected; exercise applicable authorized/denied/stale/retry actions, keyboard/focus, localization, scale, visibility and authoritative revision; use actual corresponding M8 case as state fixture, not later M9 gate.",
+      "evidence": "exact screen/state matrix, authoritative request and outcome, build-pinned capture and input trace",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "ui.report/states",
+      "definition": "ui.report",
+      "assertion": "states",
+      "owner_wp": "WP-M8-UX",
+      "expected": "Category, context, mute/block, status; errors Rate limited, denied; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+      "original_case_ids": [
+        "M9-007"
+      ],
+      "original_review_refs": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-UX-032-B",
+        "M8P-M8-UX-033-B",
+        "M8P-M8-UX-034-B",
+        "M8P-M8-UX-035-B",
+        "M8P-M8-UX-036-B",
+        "M8P-M8-UX-037-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-005"
+      ],
+      "later_regression_cases": [
+        "M9-007"
+      ],
+      "provider_work": [
+        "M8P-M8-UX-037-A"
+      ],
+      "provider_review": [
+        "M8P-M8-UX-037-B"
+      ],
+      "contributor_work": [
+        "M8P-F-029-017-A",
+        "M8P-F-029-018-A",
+        "M8P-F-029-019-A"
+      ],
+      "contributor_review": [
+        "M8P-F-029-017-B",
+        "M8P-F-029-018-B",
+        "M8P-F-029-019-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Render each registered field and error plus loading/empty/ready/pending/confirmed/rejected/disconnected; exercise applicable authorized/denied/stale/retry actions, keyboard/focus, localization, scale, visibility and authoritative revision; use actual corresponding M8 case as state fixture, not later M9 gate.",
+      "evidence": "exact screen/state matrix, authoritative request and outcome, build-pinned capture and input trace",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "audio.combat/mix",
+      "definition": "audio.combat",
+      "assertion": "mix",
+      "owner_wp": "WP-M8-AUDIO",
+      "expected": "combat: Fictional tool action, impact and injury cue; proposed voice cap 6; actual loop/variant/mix and mute test; caption.combat; critical cue never audio-only.",
+      "original_case_ids": [
+        "M9-008"
+      ],
+      "original_review_refs": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-AUDIO-038-B",
+        "M8P-M8-AUDIO-039-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-003",
+        "M8-007"
+      ],
+      "later_regression_cases": [
+        "M9-008"
+      ],
+      "provider_work": [
+        "M8P-M8-AUDIO-038-A"
+      ],
+      "provider_review": [
+        "M8P-M8-AUDIO-038-B"
+      ],
+      "contributor_work": [
+        "M8P-F-027-008-A",
+        "M8P-F-027-009-A"
+      ],
+      "contributor_review": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Trigger exact cue/music state in actual runtime, inspect synchronization, approved voice limit, loops/variants, mix and mute; captions as required and critical cues never audio-only. Local M8 review plus later M9 regression.",
+      "evidence": "original source/export/import hash, runtime mix and listening/capture, cue/state and mute trace",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "audio.music_frontier/mix",
+      "definition": "audio.music_frontier",
+      "assertion": "mix",
+      "owner_wp": "WP-M8-AUDIO",
+      "expected": "music: Original tension suite; proposed voice cap 1; actual loop/variant/mix and mute test; no dedicated caption candidate; critical cue never audio-only.",
+      "original_case_ids": [
+        "M9-008"
+      ],
+      "original_review_refs": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-AUDIO-038-B",
+        "M8P-M8-AUDIO-039-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-004",
+        "M8-008"
+      ],
+      "later_regression_cases": [
+        "M9-008"
+      ],
+      "provider_work": [
+        "M8P-M8-AUDIO-039-A"
+      ],
+      "provider_review": [
+        "M8P-M8-AUDIO-039-B"
+      ],
+      "contributor_work": [
+        "M8P-F-028-012-A",
+        "M8P-F-028-014-A"
+      ],
+      "contributor_review": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-014-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Trigger exact cue/music state in actual runtime, inspect synchronization, approved voice limit, loops/variants, mix and mute; captions as required and critical cues never audio-only. Local M8 review plus later M9 regression.",
+      "evidence": "original source/export/import hash, runtime mix and listening/capture, cue/state and mute trace",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "vfx.combat/effect",
+      "definition": "vfx.combat",
+      "assertion": "effect",
+      "owner_wp": "WP-M8-ART",
+      "expected": "Abstract impact with reduced flash; match authoritative state, pool/cull and reduced-motion variant; no gameplay outcome controlled by visual.",
+      "original_case_ids": [
+        "M9-008"
+      ],
+      "original_review_refs": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M8P-M8-ART-023-B",
+        "M8P-M8-ART-024-B",
+        "M8P-M8-ART-025-B",
+        "M8P-M8-ART-026-B",
+        "M8P-M8-ART-027-B",
+        "M8P-M8-ART-028-B",
+        "M8P-M8-ART-029-B",
+        "M8P-M8-ART-030-B",
+        "M8P-M8-ART-031-B",
+        "M8P-M8-ART-040-B"
+      ],
+      "m8_local_case_candidates": [
+        "M8-003",
+        "M8-007"
+      ],
+      "later_regression_cases": [
+        "M9-008"
+      ],
+      "provider_work": [
+        "M8P-M8-ART-040-A"
+      ],
+      "provider_review": [
+        "M8P-M8-ART-040-B"
+      ],
+      "contributor_work": [
+        "M8P-F-027-008-A",
+        "M8P-F-027-009-A"
+      ],
+      "contributor_review": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B"
+      ],
+      "integration_review": [
+        "M8P-G-M8-022-B"
+      ],
+      "procedure": "Trigger exact VFX with authoritative abstract gameplay event, inspect match, pooling/culling and reduced-motion variant; visual never determines result. Local M8 review plus later M9 regression.",
+      "evidence": "effect source/export/import hashes, authoritative event ID, actual captures and frame trace",
+      "case_binding_status": "proposed local subprocedure; registered case oracle unchanged; independently reconcile actual sufficiency",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    }
+  ],
+  "asset_slots": [
+    {
+      "id": "asset.mesh.build.claim_marker.deliverable.01",
+      "bundle": "asset.mesh.build.claim_marker",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-023-B",
+      "work_slice": "M8P-M8-ART-023-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.claim_marker.deliverable.02",
+      "bundle": "asset.mesh.build.claim_marker",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-023-B",
+      "work_slice": "M8P-M8-ART-023-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.claim_marker.deliverable.03",
+      "bundle": "asset.mesh.build.claim_marker",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-023-B",
+      "work_slice": "M8P-M8-ART-023-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.claim_marker.deliverable.04",
+      "bundle": "asset.mesh.build.claim_marker",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-023-B",
+      "work_slice": "M8P-M8-ART-023-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.claim_marker.deliverable.05",
+      "bundle": "asset.mesh.build.claim_marker",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-023-B",
+      "work_slice": "M8P-M8-ART-023-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.claim_marker.deliverable.06",
+      "bundle": "asset.mesh.build.claim_marker",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-023-B",
+      "work_slice": "M8P-M8-ART-023-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.claim_marker.deliverable.07",
+      "bundle": "asset.mesh.build.claim_marker",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-023-B",
+      "work_slice": "M8P-M8-ART-023-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.alarm.deliverable.01",
+      "bundle": "asset.mesh.build.alarm",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-024-B",
+      "work_slice": "M8P-M8-ART-024-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.alarm.deliverable.02",
+      "bundle": "asset.mesh.build.alarm",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-024-B",
+      "work_slice": "M8P-M8-ART-024-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.alarm.deliverable.03",
+      "bundle": "asset.mesh.build.alarm",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-024-B",
+      "work_slice": "M8P-M8-ART-024-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.alarm.deliverable.04",
+      "bundle": "asset.mesh.build.alarm",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-024-B",
+      "work_slice": "M8P-M8-ART-024-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.alarm.deliverable.05",
+      "bundle": "asset.mesh.build.alarm",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-024-B",
+      "work_slice": "M8P-M8-ART-024-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.alarm.deliverable.06",
+      "bundle": "asset.mesh.build.alarm",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-024-B",
+      "work_slice": "M8P-M8-ART-024-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.alarm.deliverable.07",
+      "bundle": "asset.mesh.build.alarm",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-024-B",
+      "work_slice": "M8P-M8-ART-024-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.field_armor.deliverable.01",
+      "bundle": "asset.equipment.field_armor",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-025-B",
+      "work_slice": "M8P-M8-ART-025-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.field_armor.deliverable.02",
+      "bundle": "asset.equipment.field_armor",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-025-B",
+      "work_slice": "M8P-M8-ART-025-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.field_armor.deliverable.03",
+      "bundle": "asset.equipment.field_armor",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-025-B",
+      "work_slice": "M8P-M8-ART-025-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.field_armor.deliverable.04",
+      "bundle": "asset.equipment.field_armor",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-025-B",
+      "work_slice": "M8P-M8-ART-025-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.field_armor.deliverable.05",
+      "bundle": "asset.equipment.field_armor",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-025-B",
+      "work_slice": "M8P-M8-ART-025-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.stabilizer_kit.deliverable.01",
+      "bundle": "asset.equipment.stabilizer_kit",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-026-B",
+      "work_slice": "M8P-M8-ART-026-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.stabilizer_kit.deliverable.02",
+      "bundle": "asset.equipment.stabilizer_kit",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-026-B",
+      "work_slice": "M8P-M8-ART-026-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.stabilizer_kit.deliverable.03",
+      "bundle": "asset.equipment.stabilizer_kit",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-026-B",
+      "work_slice": "M8P-M8-ART-026-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.stabilizer_kit.deliverable.04",
+      "bundle": "asset.equipment.stabilizer_kit",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-026-B",
+      "work_slice": "M8P-M8-ART-026-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.stabilizer_kit.deliverable.05",
+      "bundle": "asset.equipment.stabilizer_kit",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-026-B",
+      "work_slice": "M8P-M8-ART-026-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.emergency_baton.deliverable.01",
+      "bundle": "asset.equipment.emergency_baton",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-027-B",
+      "work_slice": "M8P-M8-ART-027-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.emergency_baton.deliverable.02",
+      "bundle": "asset.equipment.emergency_baton",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-027-B",
+      "work_slice": "M8P-M8-ART-027-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.emergency_baton.deliverable.03",
+      "bundle": "asset.equipment.emergency_baton",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-027-B",
+      "work_slice": "M8P-M8-ART-027-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.emergency_baton.deliverable.04",
+      "bundle": "asset.equipment.emergency_baton",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-027-B",
+      "work_slice": "M8P-M8-ART-027-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.emergency_baton.deliverable.05",
+      "bundle": "asset.equipment.emergency_baton",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-027-B",
+      "work_slice": "M8P-M8-ART-027-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.pulse_tool.deliverable.01",
+      "bundle": "asset.equipment.pulse_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-028-B",
+      "work_slice": "M8P-M8-ART-028-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.pulse_tool.deliverable.02",
+      "bundle": "asset.equipment.pulse_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-028-B",
+      "work_slice": "M8P-M8-ART-028-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.pulse_tool.deliverable.03",
+      "bundle": "asset.equipment.pulse_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-028-B",
+      "work_slice": "M8P-M8-ART-028-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.pulse_tool.deliverable.04",
+      "bundle": "asset.equipment.pulse_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-028-B",
+      "work_slice": "M8P-M8-ART-028-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.pulse_tool.deliverable.05",
+      "bundle": "asset.equipment.pulse_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-028-B",
+      "work_slice": "M8P-M8-ART-028-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.range_tool.deliverable.01",
+      "bundle": "asset.equipment.range_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-029-B",
+      "work_slice": "M8P-M8-ART-029-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.range_tool.deliverable.02",
+      "bundle": "asset.equipment.range_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-029-B",
+      "work_slice": "M8P-M8-ART-029-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.range_tool.deliverable.03",
+      "bundle": "asset.equipment.range_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-029-B",
+      "work_slice": "M8P-M8-ART-029-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.range_tool.deliverable.04",
+      "bundle": "asset.equipment.range_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-029-B",
+      "work_slice": "M8P-M8-ART-029-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.range_tool.deliverable.05",
+      "bundle": "asset.equipment.range_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-029-B",
+      "work_slice": "M8P-M8-ART-029-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.contest_tool.deliverable.01",
+      "bundle": "asset.equipment.contest_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-030-B",
+      "work_slice": "M8P-M8-ART-030-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.contest_tool.deliverable.02",
+      "bundle": "asset.equipment.contest_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-030-B",
+      "work_slice": "M8P-M8-ART-030-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.contest_tool.deliverable.03",
+      "bundle": "asset.equipment.contest_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-030-B",
+      "work_slice": "M8P-M8-ART-030-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.contest_tool.deliverable.04",
+      "bundle": "asset.equipment.contest_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-030-B",
+      "work_slice": "M8P-M8-ART-030-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.contest_tool.deliverable.05",
+      "bundle": "asset.equipment.contest_tool",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-030-B",
+      "work_slice": "M8P-M8-ART-030-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.energy_cell.deliverable.01",
+      "bundle": "asset.equipment.energy_cell",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-031-B",
+      "work_slice": "M8P-M8-ART-031-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.energy_cell.deliverable.02",
+      "bundle": "asset.equipment.energy_cell",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-031-B",
+      "work_slice": "M8P-M8-ART-031-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.energy_cell.deliverable.03",
+      "bundle": "asset.equipment.energy_cell",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-031-B",
+      "work_slice": "M8P-M8-ART-031-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.energy_cell.deliverable.04",
+      "bundle": "asset.equipment.energy_cell",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-031-B",
+      "work_slice": "M8P-M8-ART-031-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.equipment.energy_cell.deliverable.05",
+      "bundle": "asset.equipment.energy_cell",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-031-B",
+      "work_slice": "M8P-M8-ART-031-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.groups.deliverable.01",
+      "bundle": "asset.ui.groups",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-032-B",
+      "work_slice": "M8P-M8-UX-032-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.groups.deliverable.02",
+      "bundle": "asset.ui.groups",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-032-B",
+      "work_slice": "M8P-M8-UX-032-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.groups.deliverable.03",
+      "bundle": "asset.ui.groups",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-032-B",
+      "work_slice": "M8P-M8-UX-032-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.groups.deliverable.04",
+      "bundle": "asset.ui.groups",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-032-B",
+      "work_slice": "M8P-M8-UX-032-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.claims.deliverable.01",
+      "bundle": "asset.ui.claims",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-033-B",
+      "work_slice": "M8P-M8-UX-033-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.claims.deliverable.02",
+      "bundle": "asset.ui.claims",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-033-B",
+      "work_slice": "M8P-M8-UX-033-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.claims.deliverable.03",
+      "bundle": "asset.ui.claims",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-033-B",
+      "work_slice": "M8P-M8-UX-033-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.claims.deliverable.04",
+      "bundle": "asset.ui.claims",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-033-B",
+      "work_slice": "M8P-M8-UX-033-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.trade.deliverable.01",
+      "bundle": "asset.ui.trade",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-034-B",
+      "work_slice": "M8P-M8-UX-034-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.trade.deliverable.02",
+      "bundle": "asset.ui.trade",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-034-B",
+      "work_slice": "M8P-M8-UX-034-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.trade.deliverable.03",
+      "bundle": "asset.ui.trade",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-034-B",
+      "work_slice": "M8P-M8-UX-034-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.trade.deliverable.04",
+      "bundle": "asset.ui.trade",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-034-B",
+      "work_slice": "M8P-M8-UX-034-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.contracts.deliverable.01",
+      "bundle": "asset.ui.contracts",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-035-B",
+      "work_slice": "M8P-M8-UX-035-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.contracts.deliverable.02",
+      "bundle": "asset.ui.contracts",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-035-B",
+      "work_slice": "M8P-M8-UX-035-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.contracts.deliverable.03",
+      "bundle": "asset.ui.contracts",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-035-B",
+      "work_slice": "M8P-M8-UX-035-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.contracts.deliverable.04",
+      "bundle": "asset.ui.contracts",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-035-B",
+      "work_slice": "M8P-M8-UX-035-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.conflict.deliverable.01",
+      "bundle": "asset.ui.conflict",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-036-B",
+      "work_slice": "M8P-M8-UX-036-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.conflict.deliverable.02",
+      "bundle": "asset.ui.conflict",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-036-B",
+      "work_slice": "M8P-M8-UX-036-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.conflict.deliverable.03",
+      "bundle": "asset.ui.conflict",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-036-B",
+      "work_slice": "M8P-M8-UX-036-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.conflict.deliverable.04",
+      "bundle": "asset.ui.conflict",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-036-B",
+      "work_slice": "M8P-M8-UX-036-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.report.deliverable.01",
+      "bundle": "asset.ui.report",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-037-B",
+      "work_slice": "M8P-M8-UX-037-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.report.deliverable.02",
+      "bundle": "asset.ui.report",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-037-B",
+      "work_slice": "M8P-M8-UX-037-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.report.deliverable.03",
+      "bundle": "asset.ui.report",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-037-B",
+      "work_slice": "M8P-M8-UX-037-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.report.deliverable.04",
+      "bundle": "asset.ui.report",
+      "owner_wp": "WP-M8-UX",
+      "review_slice": "M8P-M8-UX-037-B",
+      "work_slice": "M8P-M8-UX-037-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.combat.deliverable.01",
+      "bundle": "asset.audio.combat",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-038-B",
+      "work_slice": "M8P-M8-AUDIO-038-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.combat.deliverable.02",
+      "bundle": "asset.audio.combat",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-038-B",
+      "work_slice": "M8P-M8-AUDIO-038-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.combat.deliverable.03",
+      "bundle": "asset.audio.combat",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-038-B",
+      "work_slice": "M8P-M8-AUDIO-038-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.combat.deliverable.04",
+      "bundle": "asset.audio.combat",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-038-B",
+      "work_slice": "M8P-M8-AUDIO-038-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.combat.deliverable.05",
+      "bundle": "asset.audio.combat",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-038-B",
+      "work_slice": "M8P-M8-AUDIO-038-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.music_frontier.deliverable.01",
+      "bundle": "asset.audio.music_frontier",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-039-B",
+      "work_slice": "M8P-M8-AUDIO-039-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.music_frontier.deliverable.02",
+      "bundle": "asset.audio.music_frontier",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-039-B",
+      "work_slice": "M8P-M8-AUDIO-039-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.music_frontier.deliverable.03",
+      "bundle": "asset.audio.music_frontier",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-039-B",
+      "work_slice": "M8P-M8-AUDIO-039-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.music_frontier.deliverable.04",
+      "bundle": "asset.audio.music_frontier",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-039-B",
+      "work_slice": "M8P-M8-AUDIO-039-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.music_frontier.deliverable.05",
+      "bundle": "asset.audio.music_frontier",
+      "owner_wp": "WP-M8-AUDIO",
+      "review_slice": "M8P-M8-AUDIO-039-B",
+      "work_slice": "M8P-M8-AUDIO-039-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.vfx.combat.deliverable.01",
+      "bundle": "asset.vfx.combat",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-040-B",
+      "work_slice": "M8P-M8-ART-040-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.vfx.combat.deliverable.02",
+      "bundle": "asset.vfx.combat",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-040-B",
+      "work_slice": "M8P-M8-ART-040-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.vfx.combat.deliverable.03",
+      "bundle": "asset.vfx.combat",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-040-B",
+      "work_slice": "M8P-M8-ART-040-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.vfx.combat.deliverable.04",
+      "bundle": "asset.vfx.combat",
+      "owner_wp": "WP-M8-ART",
+      "review_slice": "M8P-M8-ART-040-B",
+      "work_slice": "M8P-M8-ART-040-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    }
+  ],
+  "integrated_suites": [
+    {
+      "id": "M8-SYS-01",
+      "name": "Authority under concurrent change",
+      "cases": [
+        "M8-001",
+        "M8-006",
+        "M8-010"
+      ],
+      "work": [
+        "M8P-G-M8-020-A"
+      ],
+      "review": [
+        "M8P-G-M8-020-B"
+      ],
+      "protocol": [
+        "Use actual clients and existing approved M7 settlement/research fixtures; enumerate actor × action × owner × claim × profile, with hard-deny precedence.",
+        "Schedule pending valuable requests, revoke access, transfer owner, leave/disband, and restart; compare commit-time revision and query filtering. Test public routes and stable claim ancestry.",
+        "Record allowed controls as well as denials; reconstruct ownership and escrow without exposing private records."
+      ],
+      "oracle": "No orphaned ownership, hard-deny bypass, stale commit, public obstruction or loss/duplication of paid personal knowledge; flagged shell-control pattern is evidence for review, not automatic guilt.",
+      "evidence": "capability matrix, revision and spatial masks, identity/ownership/research/escrow receipts and redacted audit",
+      "status": "candidate_not_executed"
+    },
+    {
+      "id": "M8-SYS-02",
+      "name": "Bilateral economy under disruption",
+      "cases": [
+        "M8-002",
+        "M8-006",
+        "M8-009"
+      ],
+      "work": [
+        "M8P-G-M8-020-A",
+        "M8P-G-M8-021-A"
+      ],
+      "review": [
+        "M8P-G-M8-020-B",
+        "M8P-G-M8-021-B"
+      ],
+      "protocol": [
+        "Use declared actual inventories, cargo and parties; execute the registered 1000-case trade/contract scenario set; record seed, permutations and failures.",
+        "Change offer after confirmation, fill receiving capacity, revoke access, expire/cancel, interrupt delivery, change group and die at transaction boundary; retry with same and different payload.",
+        "Recover durable state, identify unique owner of all paid stock/escrow and exactly one final receipt; no global auction or hidden currency."
+      ],
+      "oracle": "Both parties confirm same revision; atomic exchange or documented refund, no loss, duplicate payout, hidden grant or one-sided result.",
+      "evidence": "offer revision, seed, per-party typed stock and cargo/escrow journals, expiry and restart traces",
+      "status": "candidate_not_executed"
+    },
+    {
+      "id": "M8-SYS-03",
+      "name": "Protected continuity and bounded contest",
+      "cases": [
+        "M8-003",
+        "M8-004",
+        "M8-007",
+        "M8-008",
+        "M8-009"
+      ],
+      "work": [
+        "M8P-G-M8-021-A"
+      ],
+      "review": [
+        "M8P-G-M8-021-B"
+      ],
+      "protocol": [
+        "Exercise included cooperative and mixed profiles with actual clients; solo, 1v1 and 1v4 fixture cases; test denial of involuntary harm and protected core/public targets.",
+        "Exercise declared exposed objective with eligible defender, disconnect/reconnect, pause, expiry, ancestry change, duplicate resolution and restart; verify score/damage and timers follow approved clock.",
+        "Interrupt equipment action and transfer with death, reconcile one partition and safe respawn; verify retained personal research and viable recovery with no repeated tradeable grant."
+      ],
+      "oracle": "No protected mutation, absent-defender active scoring, timer reset, duplicate payout/death, forced core PvP or irreversible progression loss outside approved scope.",
+      "evidence": "profile/eligibility and timer logs, actual client and event IDs, equipment/health/condition, life-epoch and cargo/stock journals",
+      "status": "candidate_not_executed"
+    },
+    {
+      "id": "M8-SYS-04",
+      "name": "Moderation, privacy and incident recovery",
+      "cases": [
+        "M8-005",
+        "M8-006",
+        "M8-008",
+        "M8-010"
+      ],
+      "work": [
+        "M8P-G-M8-022-A"
+      ],
+      "review": [
+        "M8P-G-M8-022-B"
+      ],
+      "protocol": [
+        "Use synthetic in-game report fixture data and scoped roles, query ordinary/privileged and revoked sessions; verify mute/block, accessible report status and restricted evidence.",
+        "Reconstruct dispute from membership, claim, trade, contest, death and audit receipts; validate correlation, redaction and appeal/reversal handling.",
+        "Attempt unauthorized privilege escalation and recovery grant. Only authorized already-proven controls allowed; full D-30/31/34 policy deferred to M10."
+      ],
+      "oracle": "Private content inaccessible to unauthorized roles; no hidden mutation or unlogged grant; no claim of perfect abuse detection or automated punitive authority.",
+      "evidence": "redacted role/query matrix, audit chain/correlation, incident record and actual report capture",
+      "status": "candidate_not_executed"
+    },
+    {
+      "id": "M8-SYS-05",
+      "name": "Integrated scope and presentation",
+      "cases": [
+        "M8-001",
+        "M8-002",
+        "M8-003",
+        "M8-004",
+        "M8-005",
+        "M8-006",
+        "M8-007",
+        "M8-008",
+        "M8-009",
+        "M8-010"
+      ],
+      "work": [
+        "M8P-G-M8-022-A"
+      ],
+      "review": [
+        "M8P-G-M8-022-B"
+      ],
+      "protocol": [
+        "Clean compatible integrated build; all ten cases, every exact M8 assertion/slot and relevant M6/M7 regressions; earlier owner M8-009 rerun with actual life epoch.",
+        "Verify six UI screen-state contracts and exact audio/VFX on actual game state; local checks precede later M9 cross-stage presentation suite.",
+        "Attempt deferred profile, unapproved core siege, auction, rail and other out-of-scope entry; record rejected requests and preserve raw failures."
+      ],
+      "oracle": "All approved mandatory criteria pass; no future-stage test as earlier gate dependency, no actual human enjoyment or unsupported scale/security claim.",
+      "evidence": "build/manifest, exact case and slot receipts, runtime captures and review evidence",
+      "status": "candidate_not_executed"
+    }
+  ],
+  "decision_phase_candidates": [
+    {
+      "decision": "D-13",
+      "role": "consume compatible M7 research policy; test actual membership/exit in M8; reopen only by authority",
+      "registered_gate": "M7",
+      "status": "candidate_role_not_accepted"
+    },
+    {
+      "decision": "D-12",
+      "role": "evaluate approved profile policy at M8, accept only designated decision checkpoint; no high-risk expansion",
+      "registered_gate": "M8",
+      "status": "candidate_role_not_accepted"
+    },
+    {
+      "decision": "D-20",
+      "role": "evaluate/implement commit-time permissions with hard-deny precedence; exact authorization and query filtering",
+      "registered_gate": "M8",
+      "status": "candidate_role_not_accepted"
+    },
+    {
+      "decision": "D-21",
+      "role": "evaluate abstract game outcome comparator; no client authority or rewind of permission/durable state",
+      "registered_gate": "M8",
+      "status": "candidate_role_not_accepted"
+    },
+    {
+      "decision": "D-22",
+      "role": "evaluate profile-aware death partition with F-002 provider and M8 actual proof",
+      "registered_gate": "M8",
+      "status": "candidate_role_not_accepted"
+    },
+    {
+      "decision": "D-23",
+      "role": "evaluate bounded exposed contest; major core siege conditional, not assumed",
+      "registered_gate": "M8",
+      "status": "candidate_role_not_accepted"
+    },
+    {
+      "decision": "D-30",
+      "role": "M8 scoped report/access and audit interface fixture; M10 final admin roles; disable unproven mutation",
+      "registered_gate": "M10",
+      "status": "candidate_role_not_accepted"
+    },
+    {
+      "decision": "D-31",
+      "role": "M8 privacy-minimal scoped evidence only; M10 telemetry/retention/legal policy; no collection expansion",
+      "registered_gate": "M10",
+      "status": "candidate_role_not_accepted"
+    },
+    {
+      "decision": "D-34",
+      "role": "M8 deny grants unless already explicitly authorized and proven; use isolated negative fixture; M10 final recovery grants",
+      "registered_gate": "M10",
+      "status": "candidate_role_not_accepted"
+    },
+    {
+      "decision": "D-36",
+      "role": "consume frozen release scope; profile.high_risk POST-1.0 excluded, no owner assigned",
+      "registered_gate": "PLAN-004",
+      "status": "candidate_role_not_accepted"
+    }
+  ],
+  "deferred_profile": {
+    "id": "profile.high_risk",
+    "registered_scope": "POST-1.0",
+    "owner": null,
+    "rule": "No launch implementation or mandatory gameplay case. M8-004 only included cooperative/mixed profiles; negative test high-risk configuration/selection/action denied without mutation under frozen scope. Preserve separate future scope decision and external authority.",
+    "work": [
+      "M8P-F-028-012-A",
+      "M8P-G-M8-022-A"
+    ],
+    "review": [
+      "M8P-F-028-012-B",
+      "M8P-G-M8-022-B"
+    ],
+    "status": "candidate_exclusion_not_accepted"
+  },
+  "inspector_remediation": {
+    "id": "GAP-M7-INSPECTOR",
+    "status": "candidate_remediation_design_not_integrated",
+    "source": "planning/m7-output-dispositions.v0.1.json",
+    "proposed_owner": "WP-M7-UX (logical integration owner, pending accepted allocation and exact path ownership)",
+    "proposed_pair_ids": [
+      "M7-INSPECTOR-EXT-A",
+      "M7-INSPECTOR-EXT-B"
+    ],
+    "prior_provider": "WP-M6-UX inherited inspector and accepted M5/M6 presentation interface",
+    "domain_providers": [
+      "WP-F-015",
+      "WP-F-016",
+      "WP-F-018",
+      "WP-F-019",
+      "WP-F-020",
+      "WP-F-021",
+      "WP-F-024"
+    ],
+    "inputs": "12 M7 variant rows from v0.39, original machine/state oracles, accepted M6 inspector source/import, domain projection schemas and scope allowlist",
+    "deliverable": "One versioned inspector extension contract with exact machine/field/state/authority/localization matrix, actual path lease and runtime bindings; preserve existing art/UX slot ownership and no fictitious asset.",
+    "review": "Distinct review tests each actual machine/variant state and denied/stale request, keyboard/focus/scale, earlier regression instances and later excluded instances; no screen bundle review substitutes for inspector implementation.",
+    "graph_rule": "Proposed pair IDs are not registered or schedulable. Integrate via reviewed overlay only; depend on accepted interface fixtures and existing relevant work, actual cross-system proof at G-M7. Check DAG, no reverse parent edges. No M8/M9 implementation required for M7.",
+    "later_rule": "M8 adds group/research permission changes to actual M7 regression; M9 later cargo/control extension separate. Do not claim M7 gap closed."
+  },
+  "earlier_owner_case": {
+    "id": "M8-009",
+    "registered_owner": "WP-F-002",
+    "registered_gate": "M8",
+    "phase": "M8",
+    "planning_work": [],
+    "planning_review": [],
+    "provider_work": [
+      "M6P-F-002-02-A"
+    ],
+    "provider_review": [
+      "M6P-F-002-02-B"
+    ],
+    "existing_explicit_reruns": [
+      {
+        "id": "M8P-F-026-007-A",
+        "parent": "WP-F-026",
+        "kind": "implementation_slice"
+      },
+      {
+        "id": "M8P-F-026-007-B",
+        "parent": "WP-F-026",
+        "kind": "independent_verification_slice"
+      },
+      {
+        "id": "M8P-F-027-010-A",
+        "parent": "WP-F-027",
+        "kind": "implementation_slice"
+      },
+      {
+        "id": "M8P-F-027-010-B",
+        "parent": "WP-F-027",
+        "kind": "independent_verification_slice"
+      },
+      {
+        "id": "M8P-F-027-011-A",
+        "parent": "WP-F-027",
+        "kind": "implementation_slice"
+      },
+      {
+        "id": "M8P-F-027-011-B",
+        "parent": "WP-F-027",
+        "kind": "independent_verification_slice"
+      },
+      {
+        "id": "M8P-F-028-016-A",
+        "parent": "WP-F-028",
+        "kind": "implementation_slice"
+      },
+      {
+        "id": "M8P-F-028-016-B",
+        "parent": "WP-F-028",
+        "kind": "independent_verification_slice"
+      },
+      {
+        "id": "M8P-G-M8-021-A",
+        "parent": "G-M8",
+        "kind": "implementation_slice"
+      },
+      {
+        "id": "M8P-G-M8-021-B",
+        "parent": "G-M8",
+        "kind": "independent_verification_slice"
+      },
+      {
+        "id": "M8P-G-M8-022-A",
+        "parent": "G-M8",
+        "kind": "implementation_slice"
+      },
+      {
+        "id": "M8P-G-M8-022-B",
+        "parent": "G-M8",
+        "kind": "independent_verification_slice"
+      },
+      {
+        "id": "M11P-1101-008-A",
+        "parent": "WP-1101",
+        "kind": "implementation_slice"
+      },
+      {
+        "id": "M11P-1101-008-B",
+        "parent": "WP-1101",
+        "kind": "independent_verification_slice"
+      }
+    ],
+    "registered_oracle": "Exact partition, one container or escrow, no duplicated items, safe fallback, no offensive protection, no repeated tradeable recovery grant.",
+    "registered_evidence": "inventory and life epoch journal, spawn trace",
+    "rule": "M6 provider delivers bounded recovery contract; full profile/death inventory policy at M8 after relevant decisions. Owner retained; no M8 evidence prerequisite to M6.",
+    "status": "candidate_phase_route_not_accepted"
+  },
+  "summary": {
+    "parents": 9,
+    "output_candidates": 24,
+    "cumulative_output_candidates": 161,
+    "total_outputs": 211,
+    "unmapped_outputs": 50,
+    "assertions": 29,
+    "later_only_presentation_assertions": 9,
+    "asset_slots": 87,
+    "asset_pairs": 18,
+    "integrated_suites": 5,
+    "decision_phase_routes": 10,
+    "residuals_closed": 0,
+    "gates_accepted": 0,
+    "ready": 0
+  }
+}
