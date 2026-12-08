@@ -175,3 +175,7 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 [42 AI production capability](42_AI_PRODUCTION_CAPABILITY_AND_RESOURCE_CONTRACT_v0.1.md), [43 work-package graph](43_PRODUCTION_WORK_PACKAGE_DEPENDENCY_GRAPH_v0.1.md). Graph is draft, all production blocked pending freeze.
 
 [44 asset ownership](44_ASSET_OWNERSHIP_AND_DELIVERABLE_SLOTS_v0.1.md), [45 requirements pilot](45_REQUIREMENTS_NORMALIZATION_PILOT_v0.1.md), [v0.12 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.12.md). Draft, not a freeze.
+
+## AI-native planning increment v0.13
+
+[46 First-playable requirements and test cases](46_FIRST_PLAYABLE_REQUIREMENTS_AND_TEST_CASES_v0.1.md), structured registries under planning/. No runtime testing or implementation.
