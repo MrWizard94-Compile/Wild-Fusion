@@ -230,3 +230,5 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 [69 Economy and world requirements](69_ECONOMY_AND_WORLD_REQUIREMENT_NORMALIZATION_v0.1.md). Draft.
 
 [70 Integrated capital and operating cost stress](70_INTEGRATED_CAPITAL_AND_OPERATING_COST_STRESS_v0.1.md); arithmetic only.
+
+[71 Coarse spatial resource access screen](71_COARSE_SPATIAL_RESOURCE_ACCESS_SCREEN_v0.1.md). Planning-only.

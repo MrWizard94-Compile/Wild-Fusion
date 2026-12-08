@@ -1,0 +1,431 @@
+{
+  "schema_version": "0.1",
+  "baseline": "7a11a704bf66f7b8a763891245c449b561fc3593",
+  "status": "candidate_coarse_spatial_screen",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+  ],
+  "extents_m": [
+    4096,
+    8192
+  ],
+  "cell_m": 256,
+  "obstruction_percent": 15,
+  "days": 30,
+  "reserve_delay_days": 1,
+  "cohorts": [
+    1,
+    4,
+    8
+  ],
+  "resources": [
+    {
+      "id": "resource.wood",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.wetlands"
+      ],
+      "capacity": 80,
+      "renewal": "bounded_regrowth",
+      "regrowth": 8,
+      "unit": "item"
+    },
+    {
+      "id": "resource.stone",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.coal_basin",
+        "biome.geothermal_basin"
+      ],
+      "capacity": 120,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    },
+    {
+      "id": "resource.iron_ore",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.coal_basin"
+      ],
+      "capacity": 100,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    },
+    {
+      "id": "resource.copper_ore",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.coal_basin"
+      ],
+      "capacity": 80,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    },
+    {
+      "id": "resource.coal",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.coal_basin"
+      ],
+      "capacity": 150,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    },
+    {
+      "id": "resource.scrap",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.coal_basin",
+        "biome.wetlands",
+        "biome.geothermal_basin"
+      ],
+      "capacity": 40,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    },
+    {
+      "id": "resource.water",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.wetlands"
+      ],
+      "capacity": 1000,
+      "renewal": "bounded_replenishment",
+      "regrowth": 250,
+      "unit": "L"
+    },
+    {
+      "id": "resource.silica",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.wetlands",
+        "biome.geothermal_basin"
+      ],
+      "capacity": 150,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    },
+    {
+      "id": "resource.limestone",
+      "biomes": [
+        "biome.rocky_uplands",
+        "biome.coal_basin",
+        "biome.geothermal_basin"
+      ],
+      "capacity": 150,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    },
+    {
+      "id": "resource.sulfur",
+      "biomes": [
+        "biome.geothermal_basin"
+      ],
+      "capacity": 60,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    },
+    {
+      "id": "resource.crude_oil",
+      "biomes": [
+        "biome.coal_basin",
+        "biome.wetlands"
+      ],
+      "capacity": 300,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "L"
+    },
+    {
+      "id": "resource.biomass",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.wetlands"
+      ],
+      "capacity": 80,
+      "renewal": "bounded_regrowth",
+      "regrowth": 8,
+      "unit": "item"
+    },
+    {
+      "id": "resource.bauxite",
+      "biomes": [
+        "biome.rocky_uplands",
+        "biome.geothermal_basin"
+      ],
+      "capacity": 80,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    },
+    {
+      "id": "resource.rare_earth_ore",
+      "biomes": [
+        "biome.rocky_uplands",
+        "biome.geothermal_basin"
+      ],
+      "capacity": 60,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    }
+  ],
+  "demand": [
+    {
+      "players": 1,
+      "shared": {
+        "resource.wood": 56,
+        "resource.stone": 156,
+        "resource.scrap": 98,
+        "resource.iron_ore": 5024,
+        "resource.coal": 2256,
+        "resource.copper_ore": 304,
+        "resource.limestone": 48,
+        "resource.water": 108,
+        "resource.crude_oil": 132,
+        "resource.sulfur": 4,
+        "resource.silica": 60,
+        "resource.biomass": 93,
+        "resource.rare_earth_ore": 72,
+        "resource.bauxite": 56
+      },
+      "independent": {
+        "resource.wood": 56,
+        "resource.stone": 156,
+        "resource.scrap": 98,
+        "resource.iron_ore": 5024,
+        "resource.coal": 2256,
+        "resource.copper_ore": 304,
+        "resource.limestone": 48,
+        "resource.water": 108,
+        "resource.crude_oil": 132,
+        "resource.sulfur": 4,
+        "resource.silica": 60,
+        "resource.biomass": 93,
+        "resource.rare_earth_ore": 72,
+        "resource.bauxite": 56
+      }
+    },
+    {
+      "players": 4,
+      "shared": {
+        "resource.wood": 76,
+        "resource.stone": 162,
+        "resource.scrap": 320,
+        "resource.iron_ore": 15932,
+        "resource.coal": 5946,
+        "resource.copper_ore": 344,
+        "resource.limestone": 48,
+        "resource.water": 112,
+        "resource.crude_oil": 148,
+        "resource.sulfur": 4,
+        "resource.silica": 72,
+        "resource.biomass": 357,
+        "resource.rare_earth_ore": 84,
+        "resource.bauxite": 84
+      },
+      "independent": {
+        "resource.wood": 224,
+        "resource.stone": 624,
+        "resource.scrap": 392,
+        "resource.iron_ore": 20096,
+        "resource.coal": 9024,
+        "resource.copper_ore": 1216,
+        "resource.limestone": 192,
+        "resource.water": 432,
+        "resource.crude_oil": 528,
+        "resource.sulfur": 16,
+        "resource.silica": 240,
+        "resource.biomass": 372,
+        "resource.rare_earth_ore": 288,
+        "resource.bauxite": 224
+      }
+    },
+    {
+      "players": 8,
+      "shared": {
+        "resource.wood": 108,
+        "resource.stone": 171,
+        "resource.scrap": 616,
+        "resource.iron_ore": 30480,
+        "resource.coal": 10866,
+        "resource.copper_ore": 400,
+        "resource.limestone": 48,
+        "resource.water": 120,
+        "resource.crude_oil": 172,
+        "resource.sulfur": 4,
+        "resource.silica": 90,
+        "resource.biomass": 708,
+        "resource.rare_earth_ore": 100,
+        "resource.bauxite": 124
+      },
+      "independent": {
+        "resource.wood": 448,
+        "resource.stone": 1248,
+        "resource.scrap": 784,
+        "resource.iron_ore": 40192,
+        "resource.coal": 18048,
+        "resource.copper_ore": 2432,
+        "resource.limestone": 384,
+        "resource.water": 864,
+        "resource.crude_oil": 1056,
+        "resource.sulfur": 32,
+        "resource.silica": 480,
+        "resource.biomass": 744,
+        "resource.rare_earth_ore": 576,
+        "resource.bauxite": 448
+      }
+    }
+  ],
+  "rules": [
+    "One extraction-site slot per 256m cell, one blocked site per resource in sizing (not simultaneous route blockade). All placed sites must be reachable from both start cells along cardinal passable cells. Distinct cells imply distinct 256m logical regions in this fixture only.",
+    "Entire priced capital + 30-day operating demand evenly apportioned over 30 abstract days to compare capacity; deliberately smooths capital timing, NOT a valid progression schedule or actual active-world time model.",
+    "All finite sites in this screen are hypothetical public rotating reserve slots; ordinary private finite deposits not represented. Renewables use capped daily regrowth. No placement on obstructed cell or spawn cell. No actual heightfield, travel speeds, claims, terrain masks, station geometry, inventory or player count promise.",
+    "Compare existing geothermal-only sulfur against proposed secondary coal-basin site. At least two compatible biomes among actual selected sites where feasible; sulfur must have two biomes for alternate-biome option. No change to base catalog.",
+    "Spatial selection deterministic greedy by scarcity and shortest max distance to both starts, then stable cell index; a failed packing may reflect algorithm, not impossibility. No re-roll accepted failed seeds. No guarantee of independent paths, public corridor width or usable gameplay terrain."
+  ],
+  "m6": {
+    "cell_m": 16,
+    "extent_m": 1024,
+    "radius_m": 180,
+    "remote_min_m": 250,
+    "remote_max_m": 450,
+    "starter_resources": [
+      "resource.wood",
+      "resource.stone",
+      "resource.iron_ore",
+      "resource.copper_ore",
+      "resource.coal",
+      "resource.scrap"
+    ],
+    "demand": {
+      "resource.wood": 40,
+      "resource.stone": 24,
+      "resource.scrap": 24,
+      "resource.iron_ore": 44,
+      "resource.coal": 15,
+      "resource.copper_ore": 8,
+      "resource.limestone": 0,
+      "resource.water": 0,
+      "resource.crude_oil": 0,
+      "resource.sulfur": 0,
+      "resource.silica": 0,
+      "resource.biomass": 0,
+      "resource.rare_earth_ore": 0,
+      "resource.bauxite": 0
+    }
+  }
+}

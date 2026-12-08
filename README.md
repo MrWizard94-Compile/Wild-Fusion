@@ -200,3 +200,5 @@ Candidate definitions only; no production lock or implementation evidence.
 - [69 Economy and world requirements](docs/69_ECONOMY_AND_WORLD_REQUIREMENT_NORMALIZATION_v0.1.md), [requirements v0.8](planning/requirements.v0.8.json), [tests v0.7](planning/tests.v0.7.json), [bindings v0.11](planning/work-package-bindings.v0.11.json), [conflicts](planning/economy-world-conflicts.v0.1.json).
 
 - [70 Integrated capital and operating costs](docs/70_INTEGRATED_CAPITAL_AND_OPERATING_COST_STRESS_v0.1.md), [fixture](planning/operating-cost-fixture.v0.1.json), [report](planning/operating-cost-report.v0.1.json), [tool](planning/tools/operating-cost-ledger.mjs).
+
+- [71 Coarse spatial resource access](docs/71_COARSE_SPATIAL_RESOURCE_ACCESS_SCREEN_v0.1.md), [fixture](planning/spatial-access-fixture.v0.1.json), [report](planning/spatial-access-report.v0.1.json), [tool](planning/tools/spatial-access-screen.mjs).
