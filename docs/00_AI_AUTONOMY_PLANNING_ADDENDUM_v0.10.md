@@ -1,0 +1,6 @@
+# Wild Fusion — AI-native planning increment v0.10
+**Date:** 2026-12-08 | **Status:** Draft; no production authorization.
+
+[35 world/ecology](35_WORLD_GENERATION_AND_ECOLOGY_CONTRACTS_v0.1.md), [36 player/society](36_PLAYER_SURVIVAL_AND_SOCIETY_CONTRACTS_v0.1.md), [37 UX/presentation](37_UX_CHARACTER_AUDIO_AND_PRESENTATION_CATALOG_v0.1.md), [38 integration ledger](38_CROSS_CATALOG_INTEGRATION_LEDGER_v0.1.md). Structured catalogs: [world](../planning/world-catalog.v0.1.json), [player](../planning/player-catalog.v0.1.json), [presentation](../planning/presentation-catalog.v0.1.json).
+
+Candidate counts: {"biomes":5,"deposits":14,"poi":7,"hazards":10,"fauna":4,"equipment":17,"profiles":4,"screens":30,"audio":28,"vfx":14,"character":1,"assets":130,"newIds":264}. All IDs checked for collision with industrial catalog and relevant reference integrity. Prior industrial and M6 source unchanged. No world generation, asset or gameplay implementation. PLAN-004 advanced, not complete; 15 cross-catalog issues, full quantity-aware economy/endgame/asset file inventory, semantic requirements extraction, art concepts, capabilities, thresholds, test registry, execution DAG and independent dry-runs remain. No plan freeze.

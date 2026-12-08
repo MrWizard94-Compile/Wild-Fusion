@@ -3,7 +3,7 @@
 **Project:** Wild Fusion  
 **Repository:** `MrWizard94-Compile/Wild-Fusion`  
 **Repository purpose:** Canonical product, game-design, technical, and production-planning documentation.  
-**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.9 and supporting specifications.  
+**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.10 and supporting specifications.  
 **Status:** Preproduction planning; no engine, networking stack, content scale, or production milestone is approved solely by these documents.
 
 ## Vision
@@ -109,3 +109,12 @@ All are planning drafts, not approved mechanics or implementation evidence.
 - [Structured industrial catalog](planning/industrial-catalog.v0.1.json)
 
 Candidate definitions only; no production lock or implementation evidence.
+
+## Planning increment v0.10
+
+- [Autonomy addendum v0.10](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md)
+- [35 World/ecology](docs/35_WORLD_GENERATION_AND_ECOLOGY_CONTRACTS_v0.1.md)
+- [36 Player/society](docs/36_PLAYER_SURVIVAL_AND_SOCIETY_CONTRACTS_v0.1.md)
+- [37 UX/presentation](docs/37_UX_CHARACTER_AUDIO_AND_PRESENTATION_CATALOG_v0.1.md)
+- [38 Integration ledger](docs/38_CROSS_CATALOG_INTEGRATION_LEDGER_v0.1.md)
+- [World](planning/world-catalog.v0.1.json), [player](planning/player-catalog.v0.1.json), [presentation](planning/presentation-catalog.v0.1.json) catalogs. All draft, no implementation authorization.

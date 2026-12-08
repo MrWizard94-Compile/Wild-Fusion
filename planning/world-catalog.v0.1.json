@@ -1,0 +1,888 @@
+{
+  "schema_version": "0.1",
+  "baseline": "d00e1420913c8ea8317e4400acc2b88d19b0996b",
+  "status": "proposed_not_frozen",
+  "biomes": [
+    {
+      "id": "biome.temperate_forest",
+      "name": "Temperate Forest",
+      "scope": "M6",
+      "resources": [
+        "resource.wood",
+        "resource.stone",
+        "resource.iron_ore",
+        "resource.copper_ore",
+        "resource.coal",
+        "resource.scrap",
+        "resource.water",
+        "resource.biomass",
+        "resource.silica"
+      ],
+      "hazards": [
+        "hazard.wet_ground",
+        "hazard.storm"
+      ],
+      "brief": "Conifers, moss, river terraces, old pump towers; sheltered starter building pads",
+      "feature": "F-010",
+      "status": "proposed",
+      "asset_id": "asset.biome.temperate_forest",
+      "test_id": "T-BIOME-TEMPERATE_FOREST",
+      "localization_key": "biome.temperate_forest.name"
+    },
+    {
+      "id": "biome.rocky_uplands",
+      "name": "Rocky Uplands",
+      "scope": "M7",
+      "resources": [
+        "resource.stone",
+        "resource.iron_ore",
+        "resource.copper_ore",
+        "resource.coal",
+        "resource.silica",
+        "resource.limestone",
+        "resource.bauxite",
+        "resource.rare_earth_ore",
+        "resource.scrap"
+      ],
+      "hazards": [
+        "hazard.exposure",
+        "hazard.storm"
+      ],
+      "brief": "Slate ridges, mineral cliffs, old hoists; contour roads and alternate mineral access",
+      "feature": "F-020",
+      "status": "proposed",
+      "asset_id": "asset.biome.rocky_uplands",
+      "test_id": "T-BIOME-ROCKY_UPLANDS",
+      "localization_key": "biome.rocky_uplands.name"
+    },
+    {
+      "id": "biome.coal_basin",
+      "name": "Coal Basin",
+      "scope": "M7",
+      "resources": [
+        "resource.coal",
+        "resource.iron_ore",
+        "resource.stone",
+        "resource.limestone",
+        "resource.copper_ore",
+        "resource.crude_oil",
+        "resource.scrap"
+      ],
+      "hazards": [
+        "hazard.dust",
+        "hazard.unstable_ground"
+      ],
+      "brief": "Layered escarpments, rusted loaders, broad factory flats with marked unstable pockets",
+      "feature": "F-020",
+      "status": "proposed",
+      "asset_id": "asset.biome.coal_basin",
+      "test_id": "T-BIOME-COAL_BASIN",
+      "localization_key": "biome.coal_basin.name"
+    },
+    {
+      "id": "biome.wetlands",
+      "name": "Wetlands",
+      "scope": "M7",
+      "resources": [
+        "resource.water",
+        "resource.biomass",
+        "resource.wood",
+        "resource.silica",
+        "resource.crude_oil",
+        "resource.scrap"
+      ],
+      "hazards": [
+        "hazard.flood",
+        "hazard.wet_ground"
+      ],
+      "brief": "Reed channels, alder stands, mist, abandoned waterworks; raised routes",
+      "feature": "F-020",
+      "status": "proposed",
+      "asset_id": "asset.biome.wetlands",
+      "test_id": "T-BIOME-WETLANDS",
+      "localization_key": "biome.wetlands.name"
+    },
+    {
+      "id": "biome.geothermal_basin",
+      "name": "Geothermal Basin",
+      "scope": "M7",
+      "resources": [
+        "resource.sulfur",
+        "resource.stone",
+        "resource.silica",
+        "resource.rare_earth_ore",
+        "resource.bauxite",
+        "resource.limestone",
+        "resource.scrap"
+      ],
+      "hazards": [
+        "hazard.heat",
+        "hazard.toxic_pocket"
+      ],
+      "brief": "Mineral terraces, steam and black rock; visible safe corridors around vents",
+      "feature": "F-020",
+      "status": "proposed",
+      "asset_id": "asset.biome.geothermal_basin",
+      "test_id": "T-BIOME-GEOTHERMAL_BASIN",
+      "localization_key": "biome.geothermal_basin.name"
+    }
+  ],
+  "deposits": [
+    {
+      "id": "deposit.wood",
+      "item": "resource.wood",
+      "scope": "M6",
+      "capacity": [
+        80,
+        240
+      ],
+      "yield_per_action": 2,
+      "action_seconds": 3,
+      "renewal": "bounded_regrowth",
+      "unit": "item",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.wetlands"
+      ],
+      "brief": "wood readable source, depletion states and survey marker",
+      "feature": "F-003",
+      "status": "proposed",
+      "asset_id": "asset.deposit.wood",
+      "test_id": "T-DEPOSIT-WOOD",
+      "localization_key": "deposit.wood.name"
+    },
+    {
+      "id": "deposit.stone",
+      "item": "resource.stone",
+      "scope": "M6",
+      "capacity": [
+        120,
+        400
+      ],
+      "yield_per_action": 3,
+      "action_seconds": 2,
+      "renewal": "finite",
+      "unit": "item",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.coal_basin",
+        "biome.geothermal_basin"
+      ],
+      "brief": "stone readable source, depletion states and survey marker",
+      "feature": "F-003",
+      "status": "proposed",
+      "asset_id": "asset.deposit.stone",
+      "test_id": "T-DEPOSIT-STONE",
+      "localization_key": "deposit.stone.name"
+    },
+    {
+      "id": "deposit.iron_ore",
+      "item": "resource.iron_ore",
+      "scope": "M6",
+      "capacity": [
+        100,
+        600
+      ],
+      "yield_per_action": 2,
+      "action_seconds": 3,
+      "renewal": "finite",
+      "unit": "item",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.coal_basin"
+      ],
+      "brief": "iron ore readable source, depletion states and survey marker",
+      "feature": "F-003",
+      "status": "proposed",
+      "asset_id": "asset.deposit.iron_ore",
+      "test_id": "T-DEPOSIT-IRON_ORE",
+      "localization_key": "deposit.iron_ore.name"
+    },
+    {
+      "id": "deposit.copper_ore",
+      "item": "resource.copper_ore",
+      "scope": "M6",
+      "capacity": [
+        80,
+        400
+      ],
+      "yield_per_action": 2,
+      "action_seconds": 3,
+      "renewal": "finite",
+      "unit": "item",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.coal_basin"
+      ],
+      "brief": "copper ore readable source, depletion states and survey marker",
+      "feature": "F-003",
+      "status": "proposed",
+      "asset_id": "asset.deposit.copper_ore",
+      "test_id": "T-DEPOSIT-COPPER_ORE",
+      "localization_key": "deposit.copper_ore.name"
+    },
+    {
+      "id": "deposit.coal",
+      "item": "resource.coal",
+      "scope": "M6",
+      "capacity": [
+        150,
+        600
+      ],
+      "yield_per_action": 3,
+      "action_seconds": 3,
+      "renewal": "finite",
+      "unit": "item",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.coal_basin"
+      ],
+      "brief": "coal readable source, depletion states and survey marker",
+      "feature": "F-003",
+      "status": "proposed",
+      "asset_id": "asset.deposit.coal",
+      "test_id": "T-DEPOSIT-COAL",
+      "localization_key": "deposit.coal.name"
+    },
+    {
+      "id": "deposit.scrap",
+      "item": "resource.scrap",
+      "scope": "M6",
+      "capacity": [
+        40,
+        120
+      ],
+      "yield_per_action": 2,
+      "action_seconds": 4,
+      "renewal": "finite",
+      "unit": "item",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.coal_basin",
+        "biome.wetlands",
+        "biome.geothermal_basin"
+      ],
+      "brief": "scrap readable source, depletion states and survey marker",
+      "feature": "F-003",
+      "status": "proposed",
+      "asset_id": "asset.deposit.scrap",
+      "test_id": "T-DEPOSIT-SCRAP",
+      "localization_key": "deposit.scrap.name"
+    },
+    {
+      "id": "deposit.water",
+      "item": "resource.water",
+      "scope": "M7",
+      "capacity": [
+        1000,
+        5000
+      ],
+      "yield_per_action": 4,
+      "action_seconds": 1,
+      "renewal": "bounded_replenishment",
+      "unit": "L",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.wetlands"
+      ],
+      "brief": "water readable source, depletion states and survey marker",
+      "feature": "F-003",
+      "status": "proposed",
+      "asset_id": "asset.deposit.water",
+      "test_id": "T-DEPOSIT-WATER",
+      "localization_key": "deposit.water.name"
+    },
+    {
+      "id": "deposit.silica",
+      "item": "resource.silica",
+      "scope": "M7",
+      "capacity": [
+        150,
+        600
+      ],
+      "yield_per_action": 3,
+      "action_seconds": 3,
+      "renewal": "finite",
+      "unit": "item",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.wetlands",
+        "biome.geothermal_basin"
+      ],
+      "brief": "silica readable source, depletion states and survey marker",
+      "feature": "F-003",
+      "status": "proposed",
+      "asset_id": "asset.deposit.silica",
+      "test_id": "T-DEPOSIT-SILICA",
+      "localization_key": "deposit.silica.name"
+    },
+    {
+      "id": "deposit.limestone",
+      "item": "resource.limestone",
+      "scope": "M7",
+      "capacity": [
+        150,
+        600
+      ],
+      "yield_per_action": 3,
+      "action_seconds": 3,
+      "renewal": "finite",
+      "unit": "item",
+      "biomes": [
+        "biome.rocky_uplands",
+        "biome.coal_basin",
+        "biome.geothermal_basin"
+      ],
+      "brief": "limestone readable source, depletion states and survey marker",
+      "feature": "F-003",
+      "status": "proposed",
+      "asset_id": "asset.deposit.limestone",
+      "test_id": "T-DEPOSIT-LIMESTONE",
+      "localization_key": "deposit.limestone.name"
+    },
+    {
+      "id": "deposit.sulfur",
+      "item": "resource.sulfur",
+      "scope": "M7",
+      "capacity": [
+        60,
+        300
+      ],
+      "yield_per_action": 2,
+      "action_seconds": 4,
+      "renewal": "finite",
+      "unit": "item",
+      "biomes": [
+        "biome.geothermal_basin"
+      ],
+      "brief": "sulfur readable source, depletion states and survey marker",
+      "feature": "F-003",
+      "status": "proposed",
+      "asset_id": "asset.deposit.sulfur",
+      "test_id": "T-DEPOSIT-SULFUR",
+      "localization_key": "deposit.sulfur.name"
+    },
+    {
+      "id": "deposit.crude_oil",
+      "item": "resource.crude_oil",
+      "scope": "M7",
+      "capacity": [
+        300,
+        1500
+      ],
+      "yield_per_action": 4,
+      "action_seconds": 5,
+      "renewal": "finite",
+      "unit": "L",
+      "biomes": [
+        "biome.coal_basin",
+        "biome.wetlands"
+      ],
+      "brief": "crude oil readable source, depletion states and survey marker",
+      "feature": "F-003",
+      "status": "proposed",
+      "asset_id": "asset.deposit.crude_oil",
+      "test_id": "T-DEPOSIT-CRUDE_OIL",
+      "localization_key": "deposit.crude_oil.name"
+    },
+    {
+      "id": "deposit.biomass",
+      "item": "resource.biomass",
+      "scope": "M7",
+      "capacity": [
+        80,
+        240
+      ],
+      "yield_per_action": 3,
+      "action_seconds": 3,
+      "renewal": "bounded_regrowth",
+      "unit": "item",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.wetlands"
+      ],
+      "brief": "biomass readable source, depletion states and survey marker",
+      "feature": "F-003",
+      "status": "proposed",
+      "asset_id": "asset.deposit.biomass",
+      "test_id": "T-DEPOSIT-BIOMASS",
+      "localization_key": "deposit.biomass.name"
+    },
+    {
+      "id": "deposit.bauxite",
+      "item": "resource.bauxite",
+      "scope": "M7",
+      "capacity": [
+        80,
+        400
+      ],
+      "yield_per_action": 2,
+      "action_seconds": 4,
+      "renewal": "finite",
+      "unit": "item",
+      "biomes": [
+        "biome.rocky_uplands",
+        "biome.geothermal_basin"
+      ],
+      "brief": "bauxite readable source, depletion states and survey marker",
+      "feature": "F-003",
+      "status": "proposed",
+      "asset_id": "asset.deposit.bauxite",
+      "test_id": "T-DEPOSIT-BAUXITE",
+      "localization_key": "deposit.bauxite.name"
+    },
+    {
+      "id": "deposit.rare_earth_ore",
+      "item": "resource.rare_earth_ore",
+      "scope": "M7",
+      "capacity": [
+        60,
+        240
+      ],
+      "yield_per_action": 1,
+      "action_seconds": 5,
+      "renewal": "finite",
+      "unit": "item",
+      "biomes": [
+        "biome.rocky_uplands",
+        "biome.geothermal_basin"
+      ],
+      "brief": "rare earth ore readable source, depletion states and survey marker",
+      "feature": "F-003",
+      "status": "proposed",
+      "asset_id": "asset.deposit.rare_earth_ore",
+      "test_id": "T-DEPOSIT-RARE_EARTH_ORE",
+      "localization_key": "deposit.rare_earth_ore.name"
+    }
+  ],
+  "poi": [
+    {
+      "id": "poi.salvage_wreck",
+      "scope": "M6",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.coal_basin"
+      ],
+      "reward": {
+        "item": "resource.scrap",
+        "min": 8,
+        "max": 20,
+        "renewal": "finite_per_instance"
+      },
+      "brief": "Damaged machine shell, safe approach, finite salvage",
+      "feature": "F-010",
+      "status": "proposed",
+      "asset_id": "asset.poi.salvage_wreck",
+      "test_id": "T-POI-SALVAGE_WRECK",
+      "localization_key": "poi.salvage_wreck.name"
+    },
+    {
+      "id": "poi.survey_landmark",
+      "scope": "M6",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.coal_basin",
+        "biome.wetlands",
+        "biome.geothermal_basin"
+      ],
+      "reward": null,
+      "brief": "Distinct tower or rock silhouette and map marker",
+      "feature": "F-010",
+      "status": "proposed",
+      "asset_id": "asset.poi.survey_landmark",
+      "test_id": "T-POI-SURVEY_LANDMARK",
+      "localization_key": "poi.survey_landmark.name"
+    },
+    {
+      "id": "poi.abandoned_mine",
+      "scope": "M7",
+      "biomes": [
+        "biome.rocky_uplands",
+        "biome.coal_basin"
+      ],
+      "reward": {
+        "item": "resource.iron_ore",
+        "min": 12,
+        "max": 36,
+        "renewal": "finite_per_instance"
+      },
+      "brief": "Open excavation and broken loading platform",
+      "feature": "F-021",
+      "status": "proposed",
+      "asset_id": "asset.poi.abandoned_mine",
+      "test_id": "T-POI-ABANDONED_MINE",
+      "localization_key": "poi.abandoned_mine.name"
+    },
+    {
+      "id": "poi.relay",
+      "scope": "M7",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.geothermal_basin"
+      ],
+      "reward": {
+        "item": "component.wire",
+        "min": 2,
+        "max": 8,
+        "renewal": "finite_per_instance"
+      },
+      "brief": "Collapsed mast, terminal and route clue",
+      "feature": "F-021",
+      "status": "proposed",
+      "asset_id": "asset.poi.relay",
+      "test_id": "T-POI-RELAY",
+      "localization_key": "poi.relay.name"
+    },
+    {
+      "id": "poi.field_lab",
+      "scope": "M7",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.wetlands",
+        "biome.geothermal_basin"
+      ],
+      "reward": {
+        "item": "component.basic_circuit",
+        "min": 1,
+        "max": 4,
+        "renewal": "finite_per_instance"
+      },
+      "brief": "Field modules with original environmental records",
+      "feature": "F-021",
+      "status": "proposed",
+      "asset_id": "asset.poi.field_lab",
+      "test_id": "T-POI-FIELD_LAB",
+      "localization_key": "poi.field_lab.name"
+    },
+    {
+      "id": "poi.substation",
+      "scope": "M7",
+      "biomes": [
+        "biome.coal_basin",
+        "biome.rocky_uplands",
+        "biome.temperate_forest"
+      ],
+      "reward": {
+        "item": "material.copper_ingot",
+        "min": 4,
+        "max": 12,
+        "renewal": "finite_per_instance"
+      },
+      "brief": "Decommissioned power yard, grid route clue",
+      "feature": "F-021",
+      "status": "proposed",
+      "asset_id": "asset.poi.substation",
+      "test_id": "T-POI-SUBSTATION",
+      "localization_key": "poi.substation.name"
+    },
+    {
+      "id": "poi.vent_survey",
+      "scope": "M7",
+      "biomes": [
+        "biome.geothermal_basin"
+      ],
+      "reward": {
+        "item": "resource.sulfur",
+        "min": 4,
+        "max": 12,
+        "renewal": "finite_per_instance"
+      },
+      "brief": "Warning signs, optional hazardous sample and safe bypass",
+      "feature": "F-021",
+      "status": "proposed",
+      "asset_id": "asset.poi.vent_survey",
+      "test_id": "T-POI-VENT_SURVEY",
+      "localization_key": "poi.vent_survey.name"
+    }
+  ],
+  "hazards": [
+    {
+      "id": "hazard.wet_ground",
+      "scope": "M7",
+      "cue": "Wet surface and puddles",
+      "effect": "Placement restrictions",
+      "mitigation": "Elevated support or bypass",
+      "damage_hp_per_second": 0,
+      "warning_seconds": 5,
+      "max_incident_seconds": 120,
+      "feature": "F-023",
+      "brief": "Wet surface and puddles; redundant visual/audio warnings",
+      "status": "proposed",
+      "asset_id": "asset.hazard.wet_ground",
+      "test_id": "T-HAZARD-WET_GROUND",
+      "localization_key": "hazard.wet_ground.name"
+    },
+    {
+      "id": "hazard.storm",
+      "scope": "M7",
+      "cue": "Cloud buildup, wind, thunder caption",
+      "effect": "Visibility/exposure",
+      "mitigation": "Shelter or route delay",
+      "damage_hp_per_second": 0,
+      "warning_seconds": 5,
+      "max_incident_seconds": 120,
+      "feature": "F-023",
+      "brief": "Cloud buildup, wind, thunder caption; redundant visual/audio warnings",
+      "status": "proposed",
+      "asset_id": "asset.hazard.storm",
+      "test_id": "T-HAZARD-STORM",
+      "localization_key": "hazard.storm.name"
+    },
+    {
+      "id": "hazard.exposure",
+      "scope": "M7",
+      "cue": "Temperature meter and wind warning",
+      "effect": "Health damage",
+      "mitigation": "Shelter/weather gear",
+      "damage_hp_per_second": 2,
+      "warning_seconds": 5,
+      "max_incident_seconds": 120,
+      "feature": "F-023",
+      "brief": "Temperature meter and wind warning; redundant visual/audio warnings",
+      "status": "proposed",
+      "asset_id": "asset.hazard.exposure",
+      "test_id": "T-HAZARD-EXPOSURE",
+      "localization_key": "hazard.exposure.name"
+    },
+    {
+      "id": "hazard.dust",
+      "scope": "M7",
+      "cue": "Dust plume and caption",
+      "effect": "Visibility/stamina pressure",
+      "mitigation": "Mask or bypass",
+      "damage_hp_per_second": 0,
+      "warning_seconds": 5,
+      "max_incident_seconds": 120,
+      "feature": "F-023",
+      "brief": "Dust plume and caption; redundant visual/audio warnings",
+      "status": "proposed",
+      "asset_id": "asset.hazard.dust",
+      "test_id": "T-HAZARD-DUST",
+      "localization_key": "hazard.dust.name"
+    },
+    {
+      "id": "hazard.unstable_ground",
+      "scope": "M7",
+      "cue": "Cracks and survey warning",
+      "effect": "Reject heavy placement",
+      "mitigation": "Reinforcement or alternate site",
+      "damage_hp_per_second": 0,
+      "warning_seconds": 5,
+      "max_incident_seconds": 120,
+      "feature": "F-023",
+      "brief": "Cracks and survey warning; redundant visual/audio warnings",
+      "status": "proposed",
+      "asset_id": "asset.hazard.unstable_ground",
+      "test_id": "T-HAZARD-UNSTABLE_GROUND",
+      "localization_key": "hazard.unstable_ground.name"
+    },
+    {
+      "id": "hazard.flood",
+      "scope": "M7",
+      "cue": "Water marker and advance warning",
+      "effect": "Low route blocked",
+      "mitigation": "Elevated path",
+      "damage_hp_per_second": 0,
+      "warning_seconds": 5,
+      "max_incident_seconds": 120,
+      "feature": "F-023",
+      "brief": "Water marker and advance warning; redundant visual/audio warnings",
+      "status": "proposed",
+      "asset_id": "asset.hazard.flood",
+      "test_id": "T-HAZARD-FLOOD",
+      "localization_key": "hazard.flood.name"
+    },
+    {
+      "id": "hazard.heat",
+      "scope": "M7",
+      "cue": "Heat shimmer, icon and caption",
+      "effect": "Health damage",
+      "mitigation": "Heat gear or retreat",
+      "damage_hp_per_second": 3,
+      "warning_seconds": 5,
+      "max_incident_seconds": 120,
+      "feature": "F-023",
+      "brief": "Heat shimmer, icon and caption; redundant visual/audio warnings",
+      "status": "proposed",
+      "asset_id": "asset.hazard.heat",
+      "test_id": "T-HAZARD-HEAT",
+      "localization_key": "hazard.heat.name"
+    },
+    {
+      "id": "hazard.toxic_pocket",
+      "scope": "M7",
+      "cue": "Vent plume and sign",
+      "effect": "Local health damage",
+      "mitigation": "Mask or safe corridor",
+      "damage_hp_per_second": 4,
+      "warning_seconds": 5,
+      "max_incident_seconds": 120,
+      "feature": "F-023",
+      "brief": "Vent plume and sign; redundant visual/audio warnings",
+      "status": "proposed",
+      "asset_id": "asset.hazard.toxic_pocket",
+      "test_id": "T-HAZARD-TOXIC_POCKET",
+      "localization_key": "hazard.toxic_pocket.name"
+    },
+    {
+      "id": "hazard.industrial_fire",
+      "scope": "M7",
+      "cue": "Flame and alarm",
+      "effect": "Bounded local damage",
+      "mitigation": "Isolate or suppress",
+      "damage_hp_per_second": 4,
+      "warning_seconds": 5,
+      "max_incident_seconds": 120,
+      "feature": "F-023",
+      "brief": "Flame and alarm; redundant visual/audio warnings",
+      "status": "proposed",
+      "asset_id": "asset.hazard.industrial_fire",
+      "test_id": "T-HAZARD-INDUSTRIAL_FIRE",
+      "localization_key": "hazard.industrial_fire.name"
+    },
+    {
+      "id": "hazard.electrical_fault",
+      "scope": "M7",
+      "cue": "Breaker trip and warning",
+      "effect": "Local shock/network outage",
+      "mitigation": "Isolate and repair",
+      "damage_hp_per_second": 3,
+      "warning_seconds": 5,
+      "max_incident_seconds": 120,
+      "feature": "F-023",
+      "brief": "Breaker trip and warning; redundant visual/audio warnings",
+      "status": "proposed",
+      "asset_id": "asset.hazard.electrical_fault",
+      "test_id": "T-HAZARD-ELECTRICAL_FAULT",
+      "localization_key": "hazard.electrical_fault.name"
+    }
+  ],
+  "fauna": [
+    {
+      "id": "fauna.mossback",
+      "name": "Mossback",
+      "role": "passive grazer",
+      "scope": "M7",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.wetlands"
+      ],
+      "hp": 45,
+      "max_speed_mps": 5,
+      "damage_hp": 0,
+      "detection_radius_m": 18,
+      "pursuit_seconds": 0,
+      "cap_per_active_region": 12,
+      "brief": "Low quadruped, moss-patterned hide, rounded head",
+      "feature": "F-022",
+      "status": "proposed",
+      "asset_id": "asset.fauna.mossback",
+      "test_id": "T-FAUNA-MOSSBACK",
+      "localization_key": "fauna.mossback.name"
+    },
+    {
+      "id": "fauna.cinder_scavenger",
+      "name": "Cinder Scavenger",
+      "role": "scavenger",
+      "scope": "M7",
+      "biomes": [
+        "biome.coal_basin",
+        "biome.geothermal_basin"
+      ],
+      "hp": 35,
+      "max_speed_mps": 6,
+      "damage_hp": 4,
+      "detection_radius_m": 24,
+      "pursuit_seconds": 10,
+      "cap_per_active_region": 6,
+      "brief": "Long-legged ash-patterned birdlike creature",
+      "feature": "F-022",
+      "status": "proposed",
+      "asset_id": "asset.fauna.cinder_scavenger",
+      "test_id": "T-FAUNA-CINDER_SCAVENGER",
+      "localization_key": "fauna.cinder_scavenger.name"
+    },
+    {
+      "id": "fauna.ridge_burrower",
+      "name": "Ridge Burrower",
+      "role": "territorial defender",
+      "scope": "M7",
+      "biomes": [
+        "biome.rocky_uplands",
+        "biome.geothermal_basin"
+      ],
+      "hp": 90,
+      "max_speed_mps": 4,
+      "damage_hp": 14,
+      "detection_radius_m": 18,
+      "pursuit_seconds": 12,
+      "cap_per_active_region": 6,
+      "brief": "Armored digging quadruped with stout forelimbs",
+      "feature": "F-022",
+      "status": "proposed",
+      "asset_id": "asset.fauna.ridge_burrower",
+      "test_id": "T-FAUNA-RIDGE_BURROWER",
+      "localization_key": "fauna.ridge_burrower.name"
+    },
+    {
+      "id": "fauna.reed_stalker",
+      "name": "Reed Stalker",
+      "role": "cautious predator",
+      "scope": "M7",
+      "biomes": [
+        "biome.wetlands",
+        "biome.temperate_forest"
+      ],
+      "hp": 75,
+      "max_speed_mps": 7,
+      "damage_hp": 12,
+      "detection_radius_m": 32,
+      "pursuit_seconds": 18,
+      "cap_per_active_region": 6,
+      "brief": "Lean six-limbed low-slung silhouette",
+      "feature": "F-022",
+      "status": "proposed",
+      "asset_id": "asset.fauna.reed_stalker",
+      "test_id": "T-FAUNA-REED_STALKER",
+      "localization_key": "fauna.reed_stalker.name"
+    }
+  ],
+  "fixture": {
+    "M6": {
+      "extent_m": [
+        1024,
+        1024
+      ],
+      "region_edge_m": 256,
+      "spawn_count": 1,
+      "starter_radius_m": 180,
+      "remote_deposit_distance_m": [
+        250,
+        450
+      ],
+      "biome": "biome.temperate_forest"
+    },
+    "release_experiment": {
+      "extent_candidates_m": [
+        4096,
+        8192
+      ],
+      "region_edge_candidates_m": [
+        128,
+        256,
+        512
+      ],
+      "seed_count": 100,
+      "min_alternate_sites": 2
+    }
+  }
+}

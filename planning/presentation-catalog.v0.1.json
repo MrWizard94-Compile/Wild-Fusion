@@ -1,0 +1,3025 @@
+{
+  "schema_version": "0.1",
+  "baseline": "d00e1420913c8ea8317e4400acc2b88d19b0996b",
+  "status": "proposed_not_frozen",
+  "screens": [
+    {
+      "id": "ui.title",
+      "scope": "M6",
+      "feature": "F-013",
+      "actions": "Local/join/settings/credits/quit",
+      "errors": "Incompatible build, exit confirmation",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Local/join/settings/credits/quit; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.title",
+      "test_id": "T-UI-TITLE",
+      "localization_key": "ui.title.name"
+    },
+    {
+      "id": "ui.server_browser",
+      "scope": "M10",
+      "feature": "F-035",
+      "actions": "Filter profile, latency, population, version",
+      "errors": "Stale, full, denied, password",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Filter profile, latency, population, version; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.server_browser",
+      "test_id": "T-UI-SERVER_BROWSER",
+      "localization_key": "ui.server_browser.name"
+    },
+    {
+      "id": "ui.server_setup",
+      "scope": "M10",
+      "feature": "F-035",
+      "actions": "Seed, profile, backup, start/stop",
+      "errors": "Port, disk, config, shutdown",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Seed, profile, backup, start/stop; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.server_setup",
+      "test_id": "T-UI-SERVER_SETUP",
+      "localization_key": "ui.server_setup.name"
+    },
+    {
+      "id": "ui.join",
+      "scope": "M6",
+      "feature": "F-011",
+      "actions": "Handshake, progress, cancel/retry",
+      "errors": "Timeout, mismatch, lost connection",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Handshake, progress, cancel/retry; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.join",
+      "test_id": "T-UI-JOIN",
+      "localization_key": "ui.join.name"
+    },
+    {
+      "id": "ui.spawn",
+      "scope": "M6",
+      "feature": "F-002",
+      "actions": "Eligible spawn, recovery/protection",
+      "errors": "Unavailable spawn, danger",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Eligible spawn, recovery/protection; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.spawn",
+      "test_id": "T-UI-SPAWN",
+      "localization_key": "ui.spawn.name"
+    },
+    {
+      "id": "ui.settings",
+      "scope": "M6",
+      "feature": "F-013",
+      "actions": "Video/audio/input/accessibility, reset/revert",
+      "errors": "Unsupported mode, key conflict",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Video/audio/input/accessibility, reset/revert; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.settings",
+      "test_id": "T-UI-SETTINGS",
+      "localization_key": "ui.settings.name"
+    },
+    {
+      "id": "ui.hud",
+      "scope": "M6",
+      "feature": "F-013",
+      "actions": "HP/stamina, hotbar, target, objective",
+      "errors": "No target, range, denial",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "HP/stamina, hotbar, target, objective; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.hud",
+      "test_id": "T-UI-HUD",
+      "localization_key": "ui.hud.name"
+    },
+    {
+      "id": "ui.inventory",
+      "scope": "M6",
+      "feature": "F-004",
+      "actions": "Transfer, split, sort, equip, capacity",
+      "errors": "Full, locked, stale, reserved",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Transfer, split, sort, equip, capacity; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.inventory",
+      "test_id": "T-UI-INVENTORY",
+      "localization_key": "ui.inventory.name"
+    },
+    {
+      "id": "ui.crafting",
+      "scope": "M6",
+      "feature": "F-004",
+      "actions": "Recipe, cost, station, queue, cancel",
+      "errors": "Missing input, output full, busy",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Recipe, cost, station, queue, cancel; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.crafting",
+      "test_id": "T-UI-CRAFTING",
+      "localization_key": "ui.crafting.name"
+    },
+    {
+      "id": "ui.build",
+      "scope": "M6",
+      "feature": "F-005",
+      "actions": "Ghost, snap, rotate, cost, confirm",
+      "errors": "Collision, slope, support, denied",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Ghost, snap, rotate, cost, confirm; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.build",
+      "test_id": "T-UI-BUILD",
+      "localization_key": "ui.build.name"
+    },
+    {
+      "id": "ui.blueprints",
+      "scope": "M7",
+      "feature": "F-014",
+      "actions": "Save/select versioned layout, preview, staged build",
+      "errors": "Missing ID, incompatible, partial",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Save/select versioned layout, preview, staged build; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.blueprints",
+      "test_id": "T-UI-BLUEPRINTS",
+      "localization_key": "ui.blueprints.name"
+    },
+    {
+      "id": "ui.machine_inspector",
+      "scope": "M6",
+      "feature": "F-009",
+      "actions": "Recipe, buffers, reservations, progress, power, controls",
+      "errors": "Starved, blocked, disabled, fault",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Recipe, buffers, reservations, progress, power, controls; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.machine_inspector",
+      "test_id": "T-UI-MACHINE_INSPECTOR",
+      "localization_key": "ui.machine_inspector.name"
+    },
+    {
+      "id": "ui.power_overlay",
+      "scope": "M6",
+      "feature": "F-008",
+      "actions": "Supply, demand, topology, priority",
+      "errors": "No network, overload, isolated",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Supply, demand, topology, priority; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.power_overlay",
+      "test_id": "T-UI-POWER_OVERLAY",
+      "localization_key": "ui.power_overlay.name"
+    },
+    {
+      "id": "ui.logistics_overlay",
+      "scope": "M7",
+      "feature": "F-017",
+      "actions": "Flow, filters, capacity, blocked routes",
+      "errors": "Disconnected, congestion, stale",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Flow, filters, capacity, blocked routes; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.logistics_overlay",
+      "test_id": "T-UI-LOGISTICS_OVERLAY",
+      "localization_key": "ui.logistics_overlay.name"
+    },
+    {
+      "id": "ui.map",
+      "scope": "M7",
+      "feature": "F-021",
+      "actions": "Terrain, markers, survey, route, layers",
+      "errors": "Undiscovered, private, unavailable",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Terrain, markers, survey, route, layers; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.map",
+      "test_id": "T-UI-MAP",
+      "localization_key": "ui.map.name"
+    },
+    {
+      "id": "ui.research",
+      "scope": "M7",
+      "feature": "F-015",
+      "actions": "Prereqs, costs, owner, station, progress",
+      "errors": "Locked, lacking inputs, denied",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Prereqs, costs, owner, station, progress; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.research",
+      "test_id": "T-UI-RESEARCH",
+      "localization_key": "ui.research.name"
+    },
+    {
+      "id": "ui.groups",
+      "scope": "M8",
+      "feature": "F-025",
+      "actions": "Invite, leave, transfer, roles, impact",
+      "errors": "Expired, last owner, revoked",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Invite, leave, transfer, roles, impact; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.groups",
+      "test_id": "T-UI-GROUPS",
+      "localization_key": "ui.groups.name"
+    },
+    {
+      "id": "ui.claims",
+      "scope": "M8",
+      "feature": "F-025",
+      "actions": "Core/outpost, rights, audit",
+      "errors": "Overlap, corridor, contest lock",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Core/outpost, rights, audit; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.claims",
+      "test_id": "T-UI-CLAIMS",
+      "localization_key": "ui.claims.name"
+    },
+    {
+      "id": "ui.trade",
+      "scope": "M8",
+      "feature": "F-026",
+      "actions": "Both offers, confirm/cancel, receipt",
+      "errors": "Revision, capacity, expiry, disconnect",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Both offers, confirm/cancel, receipt; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.trade",
+      "test_id": "T-UI-TRADE",
+      "localization_key": "ui.trade.name"
+    },
+    {
+      "id": "ui.contracts",
+      "scope": "M8",
+      "feature": "F-026",
+      "actions": "Offer, escrow, accept, deliver, expiry",
+      "errors": "Wrong cargo, denial, dispute",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Offer, escrow, accept, deliver, expiry; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.contracts",
+      "test_id": "T-UI-CONTRACTS",
+      "localization_key": "ui.contracts.name"
+    },
+    {
+      "id": "ui.cargo",
+      "scope": "M7",
+      "feature": "F-024",
+      "actions": "Slots, fuel, condition, load/unload",
+      "errors": "Full, no fuel, handoff",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Slots, fuel, condition, load/unload; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.cargo",
+      "test_id": "T-UI-CARGO",
+      "localization_key": "ui.cargo.name"
+    },
+    {
+      "id": "ui.routes",
+      "scope": "M9",
+      "feature": "F-031",
+      "actions": "Stops, schedule, load policy, forecast",
+      "errors": "Unreachable, invalid route, fuel",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Stops, schedule, load policy, forecast; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.routes",
+      "test_id": "T-UI-ROUTES",
+      "localization_key": "ui.routes.name"
+    },
+    {
+      "id": "ui.rail",
+      "scope": "M9",
+      "feature": "F-030",
+      "actions": "Blocks, occupancy, signals, stop/reset",
+      "errors": "Deadlock, coupling, reservation",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Blocks, occupancy, signals, stop/reset; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.rail",
+      "test_id": "T-UI-RAIL",
+      "localization_key": "ui.rail.name"
+    },
+    {
+      "id": "ui.controls",
+      "scope": "M9",
+      "feature": "F-032",
+      "actions": "Typed sensor/rule/output/diagnostics",
+      "errors": "Invalid type, cycle, limit",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Typed sensor/rule/output/diagnostics; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.controls",
+      "test_id": "T-UI-CONTROLS",
+      "localization_key": "ui.controls.name"
+    },
+    {
+      "id": "ui.conflict",
+      "scope": "M8",
+      "feature": "F-028",
+      "actions": "Eligibility, objective, window, recovery",
+      "errors": "Protected, expired, downtime",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Eligibility, objective, window, recovery; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.conflict",
+      "test_id": "T-UI-CONFLICT",
+      "localization_key": "ui.conflict.name"
+    },
+    {
+      "id": "ui.death",
+      "scope": "M6",
+      "feature": "F-002",
+      "actions": "Cause, item disposition, spawn, marker",
+      "errors": "No spawn, expired, collected",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Cause, item disposition, spawn, marker; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.death",
+      "test_id": "T-UI-DEATH",
+      "localization_key": "ui.death.name"
+    },
+    {
+      "id": "ui.return_summary",
+      "scope": "M7",
+      "feature": "F-034",
+      "actions": "Prioritized events and action links",
+      "errors": "No events, stale, inaccessible",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Prioritized events and action links; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.return_summary",
+      "test_id": "T-UI-RETURN_SUMMARY",
+      "localization_key": "ui.return_summary.name"
+    },
+    {
+      "id": "ui.report",
+      "scope": "M8",
+      "feature": "F-029",
+      "actions": "Category, context, mute/block, status",
+      "errors": "Rate limited, denied",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Category, context, mute/block, status; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.report",
+      "test_id": "T-UI-REPORT",
+      "localization_key": "ui.report.name"
+    },
+    {
+      "id": "ui.projects",
+      "scope": "M9",
+      "feature": "F-033",
+      "actions": "Inputs, phases, contribution, payoff",
+      "errors": "Insufficient network, paused, duplicate",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Inputs, phases, contribution, payoff; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.projects",
+      "test_id": "T-UI-PROJECTS",
+      "localization_key": "ui.projects.name"
+    },
+    {
+      "id": "ui.help",
+      "scope": "M6",
+      "feature": "F-013",
+      "actions": "Context tips, replay/skip, glossary",
+      "errors": "No eligible objective",
+      "states": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "brief": "Context tips, replay/skip, glossary; accessible layout and specific error feedback",
+      "status": "proposed",
+      "asset_id": "asset.ui.help",
+      "test_id": "T-UI-HELP",
+      "localization_key": "ui.help.name"
+    }
+  ],
+  "audio": [
+    {
+      "id": "audio.forest",
+      "bus": "ambience",
+      "scope": "M6",
+      "brief": "Wind, foliage and distant calls",
+      "voice_limit_candidate": 4,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.forest",
+      "test_id": "T-AUDIO-FOREST",
+      "localization_key": "audio.forest.name"
+    },
+    {
+      "id": "audio.uplands",
+      "bus": "ambience",
+      "scope": "M7",
+      "brief": "Wind gust and rock echoes",
+      "voice_limit_candidate": 4,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.uplands",
+      "test_id": "T-AUDIO-UPLANDS",
+      "localization_key": "audio.uplands.name"
+    },
+    {
+      "id": "audio.coal_basin",
+      "bus": "ambience",
+      "scope": "M7",
+      "brief": "Dry wind and dust",
+      "voice_limit_candidate": 4,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.coal_basin",
+      "test_id": "T-AUDIO-COAL_BASIN",
+      "localization_key": "audio.coal_basin.name"
+    },
+    {
+      "id": "audio.wetlands",
+      "bus": "ambience",
+      "scope": "M7",
+      "brief": "Water and reeds",
+      "voice_limit_candidate": 4,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.wetlands",
+      "test_id": "T-AUDIO-WETLANDS",
+      "localization_key": "audio.wetlands.name"
+    },
+    {
+      "id": "audio.geothermal",
+      "bus": "ambience",
+      "scope": "M7",
+      "brief": "Steam and vent texture",
+      "voice_limit_candidate": 4,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.geothermal",
+      "test_id": "T-AUDIO-GEOTHERMAL",
+      "localization_key": "audio.geothermal.name"
+    },
+    {
+      "id": "audio.rain",
+      "bus": "weather",
+      "scope": "M7",
+      "brief": "Rain/wind and sheltered variant",
+      "voice_limit_candidate": 3,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.rain",
+      "test_id": "T-AUDIO-RAIN",
+      "localization_key": "audio.rain.name"
+    },
+    {
+      "id": "audio.storm_warning",
+      "bus": "warning",
+      "scope": "M7",
+      "brief": "Storm cue and caption",
+      "voice_limit_candidate": 3,
+      "caption_key": "caption.storm_warning",
+      "status": "proposed",
+      "asset_id": "asset.audio.storm_warning",
+      "test_id": "T-AUDIO-STORM_WARNING",
+      "localization_key": "audio.storm_warning.name"
+    },
+    {
+      "id": "audio.footsteps",
+      "bus": "player",
+      "scope": "M6",
+      "brief": "Timber, soil, stone, metal, water variants",
+      "voice_limit_candidate": 6,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.footsteps",
+      "test_id": "T-AUDIO-FOOTSTEPS",
+      "localization_key": "audio.footsteps.name"
+    },
+    {
+      "id": "audio.gather",
+      "bus": "player",
+      "scope": "M6",
+      "brief": "Resource hit and collect",
+      "voice_limit_candidate": 4,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.gather",
+      "test_id": "T-AUDIO-GATHER",
+      "localization_key": "audio.gather.name"
+    },
+    {
+      "id": "audio.build",
+      "bus": "ui",
+      "scope": "M6",
+      "brief": "Place, reject, repair distinct cues",
+      "voice_limit_candidate": 4,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.build",
+      "test_id": "T-AUDIO-BUILD",
+      "localization_key": "audio.build.name"
+    },
+    {
+      "id": "audio.inventory",
+      "bus": "ui",
+      "scope": "M6",
+      "brief": "Move, confirm, reject, no capacity",
+      "voice_limit_candidate": 4,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.inventory",
+      "test_id": "T-AUDIO-INVENTORY",
+      "localization_key": "audio.inventory.name"
+    },
+    {
+      "id": "audio.machine_start",
+      "bus": "industrial",
+      "scope": "M6",
+      "brief": "Start transient by family",
+      "voice_limit_candidate": 3,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.machine_start",
+      "test_id": "T-AUDIO-MACHINE_START",
+      "localization_key": "audio.machine_start.name"
+    },
+    {
+      "id": "audio.machine_run",
+      "bus": "industrial",
+      "scope": "M6",
+      "brief": "Cycle loop by family",
+      "voice_limit_candidate": 8,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.machine_run",
+      "test_id": "T-AUDIO-MACHINE_RUN",
+      "localization_key": "audio.machine_run.name"
+    },
+    {
+      "id": "audio.machine_stop",
+      "bus": "industrial",
+      "scope": "M6",
+      "brief": "Normal stop and loss of power",
+      "voice_limit_candidate": 3,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.machine_stop",
+      "test_id": "T-AUDIO-MACHINE_STOP",
+      "localization_key": "audio.machine_stop.name"
+    },
+    {
+      "id": "audio.machine_fault",
+      "bus": "warning",
+      "scope": "M6",
+      "brief": "Blocked, unsafe, unpowered",
+      "voice_limit_candidate": 4,
+      "caption_key": "caption.machine_fault",
+      "status": "proposed",
+      "asset_id": "asset.audio.machine_fault",
+      "test_id": "T-AUDIO-MACHINE_FAULT",
+      "localization_key": "audio.machine_fault.name"
+    },
+    {
+      "id": "audio.belt",
+      "bus": "industrial",
+      "scope": "M6",
+      "brief": "Movement, loading, aggregate loop",
+      "voice_limit_candidate": 4,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.belt",
+      "test_id": "T-AUDIO-BELT",
+      "localization_key": "audio.belt.name"
+    },
+    {
+      "id": "audio.grid",
+      "bus": "industrial",
+      "scope": "M7",
+      "brief": "Generator hum and breaker trip",
+      "voice_limit_candidate": 4,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.grid",
+      "test_id": "T-AUDIO-GRID",
+      "localization_key": "audio.grid.name"
+    },
+    {
+      "id": "audio.fluid",
+      "bus": "industrial",
+      "scope": "M7",
+      "brief": "Pump, valve and flow",
+      "voice_limit_candidate": 4,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.fluid",
+      "test_id": "T-AUDIO-FLUID",
+      "localization_key": "audio.fluid.name"
+    },
+    {
+      "id": "audio.vehicle",
+      "bus": "transport",
+      "scope": "M7",
+      "brief": "Engine, loading, braking, idle",
+      "voice_limit_candidate": 6,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.vehicle",
+      "test_id": "T-AUDIO-VEHICLE",
+      "localization_key": "audio.vehicle.name"
+    },
+    {
+      "id": "audio.rail",
+      "bus": "transport",
+      "scope": "M9",
+      "brief": "Approach, wheel loop, signal, brake",
+      "voice_limit_candidate": 6,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.rail",
+      "test_id": "T-AUDIO-RAIL",
+      "localization_key": "audio.rail.name"
+    },
+    {
+      "id": "audio.fauna",
+      "bus": "wildlife",
+      "scope": "M7",
+      "brief": "Idle, alert, warning, retreat",
+      "voice_limit_candidate": 6,
+      "caption_key": "caption.fauna",
+      "status": "proposed",
+      "asset_id": "asset.audio.fauna",
+      "test_id": "T-AUDIO-FAUNA",
+      "localization_key": "audio.fauna.name"
+    },
+    {
+      "id": "audio.hazard",
+      "bus": "warning",
+      "scope": "M7",
+      "brief": "Heat, toxin, fire and flood warning",
+      "voice_limit_candidate": 6,
+      "caption_key": "caption.hazard",
+      "status": "proposed",
+      "asset_id": "asset.audio.hazard",
+      "test_id": "T-AUDIO-HAZARD",
+      "localization_key": "audio.hazard.name"
+    },
+    {
+      "id": "audio.combat",
+      "bus": "combat",
+      "scope": "M8",
+      "brief": "Fictional tool action, impact and injury cue",
+      "voice_limit_candidate": 6,
+      "caption_key": "caption.combat",
+      "status": "proposed",
+      "asset_id": "asset.audio.combat",
+      "test_id": "T-AUDIO-COMBAT",
+      "localization_key": "audio.combat.name"
+    },
+    {
+      "id": "audio.notification",
+      "bus": "ui",
+      "scope": "M6",
+      "brief": "Important and critical cues",
+      "voice_limit_candidate": 3,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.notification",
+      "test_id": "T-AUDIO-NOTIFICATION",
+      "localization_key": "audio.notification.name"
+    },
+    {
+      "id": "audio.music_arrival",
+      "bus": "music",
+      "scope": "M6",
+      "brief": "Original sparse exploration motif",
+      "voice_limit_candidate": 1,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.music_arrival",
+      "test_id": "T-AUDIO-MUSIC_ARRIVAL",
+      "localization_key": "audio.music_arrival.name"
+    },
+    {
+      "id": "audio.music_industry",
+      "bus": "music",
+      "scope": "M7",
+      "brief": "Original rhythmic industrial suite",
+      "voice_limit_candidate": 1,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.music_industry",
+      "test_id": "T-AUDIO-MUSIC_INDUSTRY",
+      "localization_key": "audio.music_industry.name"
+    },
+    {
+      "id": "audio.music_frontier",
+      "bus": "music",
+      "scope": "M8",
+      "brief": "Original tension suite",
+      "voice_limit_candidate": 1,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.music_frontier",
+      "test_id": "T-AUDIO-MUSIC_FRONTIER",
+      "localization_key": "audio.music_frontier.name"
+    },
+    {
+      "id": "audio.music_civilization",
+      "bus": "music",
+      "scope": "M9",
+      "brief": "Original expansive resolution theme",
+      "voice_limit_candidate": 1,
+      "caption_key": null,
+      "status": "proposed",
+      "asset_id": "asset.audio.music_civilization",
+      "test_id": "T-AUDIO-MUSIC_CIVILIZATION",
+      "localization_key": "audio.music_civilization.name"
+    }
+  ],
+  "vfx": [
+    {
+      "id": "vfx.placement",
+      "scope": "M6",
+      "brief": "Ghost valid/invalid with symbol and text",
+      "status": "proposed",
+      "asset_id": "asset.vfx.placement",
+      "test_id": "T-VFX-PLACEMENT",
+      "localization_key": "vfx.placement.name"
+    },
+    {
+      "id": "vfx.resource_hit",
+      "scope": "M6",
+      "brief": "Small debris, gather feedback",
+      "status": "proposed",
+      "asset_id": "asset.vfx.resource_hit",
+      "test_id": "T-VFX-RESOURCE_HIT",
+      "localization_key": "vfx.resource_hit.name"
+    },
+    {
+      "id": "vfx.smelter",
+      "scope": "M6",
+      "brief": "Bounded glow and heat plume",
+      "status": "proposed",
+      "asset_id": "asset.vfx.smelter",
+      "test_id": "T-VFX-SMELTER",
+      "localization_key": "vfx.smelter.name"
+    },
+    {
+      "id": "vfx.extractor",
+      "scope": "M6",
+      "brief": "Dust and drill motion",
+      "status": "proposed",
+      "asset_id": "asset.vfx.extractor",
+      "test_id": "T-VFX-EXTRACTOR",
+      "localization_key": "vfx.extractor.name"
+    },
+    {
+      "id": "vfx.assembler",
+      "scope": "M6",
+      "brief": "Cycle and confirmed product",
+      "status": "proposed",
+      "asset_id": "asset.vfx.assembler",
+      "test_id": "T-VFX-ASSEMBLER",
+      "localization_key": "vfx.assembler.name"
+    },
+    {
+      "id": "vfx.power",
+      "scope": "M6",
+      "brief": "Connection and fault; nonflashing option",
+      "status": "proposed",
+      "asset_id": "asset.vfx.power",
+      "test_id": "T-VFX-POWER",
+      "localization_key": "vfx.power.name"
+    },
+    {
+      "id": "vfx.conveyor",
+      "scope": "M6",
+      "brief": "Visual item flow",
+      "status": "proposed",
+      "asset_id": "asset.vfx.conveyor",
+      "test_id": "T-VFX-CONVEYOR",
+      "localization_key": "vfx.conveyor.name"
+    },
+    {
+      "id": "vfx.weather",
+      "scope": "M7",
+      "brief": "Rain, mist, dust and reduced option",
+      "status": "proposed",
+      "asset_id": "asset.vfx.weather",
+      "test_id": "T-VFX-WEATHER",
+      "localization_key": "vfx.weather.name"
+    },
+    {
+      "id": "vfx.fluid",
+      "scope": "M7",
+      "brief": "Flow and bounded spill",
+      "status": "proposed",
+      "asset_id": "asset.vfx.fluid",
+      "test_id": "T-VFX-FLUID",
+      "localization_key": "vfx.fluid.name"
+    },
+    {
+      "id": "vfx.vehicle",
+      "scope": "M7",
+      "brief": "Dust, exhaust, lamps",
+      "status": "proposed",
+      "asset_id": "asset.vfx.vehicle",
+      "test_id": "T-VFX-VEHICLE",
+      "localization_key": "vfx.vehicle.name"
+    },
+    {
+      "id": "vfx.rail",
+      "scope": "M9",
+      "brief": "Signal and cargo feedback",
+      "status": "proposed",
+      "asset_id": "asset.vfx.rail",
+      "test_id": "T-VFX-RAIL",
+      "localization_key": "vfx.rail.name"
+    },
+    {
+      "id": "vfx.combat",
+      "scope": "M8",
+      "brief": "Abstract impact with reduced flash",
+      "status": "proposed",
+      "asset_id": "asset.vfx.combat",
+      "test_id": "T-VFX-COMBAT",
+      "localization_key": "vfx.combat.name"
+    },
+    {
+      "id": "vfx.repair",
+      "scope": "M6",
+      "brief": "Progress and restored state",
+      "status": "proposed",
+      "asset_id": "asset.vfx.repair",
+      "test_id": "T-VFX-REPAIR",
+      "localization_key": "vfx.repair.name"
+    },
+    {
+      "id": "vfx.research",
+      "scope": "M7",
+      "brief": "Completion cue",
+      "status": "proposed",
+      "asset_id": "asset.vfx.research",
+      "test_id": "T-VFX-RESEARCH",
+      "localization_key": "vfx.research.name"
+    }
+  ],
+  "assets": [
+    {
+      "id": "asset.biome.temperate_forest",
+      "for": "biome.temperate_forest",
+      "scope": "M6",
+      "brief": "Conifers, moss, river terraces, old pump towers; sheltered starter building pads",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.biome.rocky_uplands",
+      "for": "biome.rocky_uplands",
+      "scope": "M7",
+      "brief": "Slate ridges, mineral cliffs, old hoists; contour roads and alternate mineral access",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.biome.coal_basin",
+      "for": "biome.coal_basin",
+      "scope": "M7",
+      "brief": "Layered escarpments, rusted loaders, broad factory flats with marked unstable pockets",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.biome.wetlands",
+      "for": "biome.wetlands",
+      "scope": "M7",
+      "brief": "Reed channels, alder stands, mist, abandoned waterworks; raised routes",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.biome.geothermal_basin",
+      "for": "biome.geothermal_basin",
+      "scope": "M7",
+      "brief": "Mineral terraces, steam and black rock; visible safe corridors around vents",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.deposit.wood",
+      "for": "deposit.wood",
+      "scope": "M6",
+      "brief": "wood readable source, depletion states and survey marker",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.deposit.stone",
+      "for": "deposit.stone",
+      "scope": "M6",
+      "brief": "stone readable source, depletion states and survey marker",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.deposit.iron_ore",
+      "for": "deposit.iron_ore",
+      "scope": "M6",
+      "brief": "iron ore readable source, depletion states and survey marker",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.deposit.copper_ore",
+      "for": "deposit.copper_ore",
+      "scope": "M6",
+      "brief": "copper ore readable source, depletion states and survey marker",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.deposit.coal",
+      "for": "deposit.coal",
+      "scope": "M6",
+      "brief": "coal readable source, depletion states and survey marker",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.deposit.scrap",
+      "for": "deposit.scrap",
+      "scope": "M6",
+      "brief": "scrap readable source, depletion states and survey marker",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.deposit.water",
+      "for": "deposit.water",
+      "scope": "M7",
+      "brief": "water readable source, depletion states and survey marker",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.deposit.silica",
+      "for": "deposit.silica",
+      "scope": "M7",
+      "brief": "silica readable source, depletion states and survey marker",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.deposit.limestone",
+      "for": "deposit.limestone",
+      "scope": "M7",
+      "brief": "limestone readable source, depletion states and survey marker",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.deposit.sulfur",
+      "for": "deposit.sulfur",
+      "scope": "M7",
+      "brief": "sulfur readable source, depletion states and survey marker",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.deposit.crude_oil",
+      "for": "deposit.crude_oil",
+      "scope": "M7",
+      "brief": "crude oil readable source, depletion states and survey marker",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.deposit.biomass",
+      "for": "deposit.biomass",
+      "scope": "M7",
+      "brief": "biomass readable source, depletion states and survey marker",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.deposit.bauxite",
+      "for": "deposit.bauxite",
+      "scope": "M7",
+      "brief": "bauxite readable source, depletion states and survey marker",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.deposit.rare_earth_ore",
+      "for": "deposit.rare_earth_ore",
+      "scope": "M7",
+      "brief": "rare earth ore readable source, depletion states and survey marker",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.poi.salvage_wreck",
+      "for": "poi.salvage_wreck",
+      "scope": "M6",
+      "brief": "Damaged machine shell, safe approach, finite salvage",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.poi.survey_landmark",
+      "for": "poi.survey_landmark",
+      "scope": "M6",
+      "brief": "Distinct tower or rock silhouette and map marker",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.poi.abandoned_mine",
+      "for": "poi.abandoned_mine",
+      "scope": "M7",
+      "brief": "Open excavation and broken loading platform",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.poi.relay",
+      "for": "poi.relay",
+      "scope": "M7",
+      "brief": "Collapsed mast, terminal and route clue",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.poi.field_lab",
+      "for": "poi.field_lab",
+      "scope": "M7",
+      "brief": "Field modules with original environmental records",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.poi.substation",
+      "for": "poi.substation",
+      "scope": "M7",
+      "brief": "Decommissioned power yard, grid route clue",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.poi.vent_survey",
+      "for": "poi.vent_survey",
+      "scope": "M7",
+      "brief": "Warning signs, optional hazardous sample and safe bypass",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.hazard.wet_ground",
+      "for": "hazard.wet_ground",
+      "scope": "M7",
+      "brief": "Wet surface and puddles; redundant visual/audio warnings",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.hazard.storm",
+      "for": "hazard.storm",
+      "scope": "M7",
+      "brief": "Cloud buildup, wind, thunder caption; redundant visual/audio warnings",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.hazard.exposure",
+      "for": "hazard.exposure",
+      "scope": "M7",
+      "brief": "Temperature meter and wind warning; redundant visual/audio warnings",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.hazard.dust",
+      "for": "hazard.dust",
+      "scope": "M7",
+      "brief": "Dust plume and caption; redundant visual/audio warnings",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.hazard.unstable_ground",
+      "for": "hazard.unstable_ground",
+      "scope": "M7",
+      "brief": "Cracks and survey warning; redundant visual/audio warnings",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.hazard.flood",
+      "for": "hazard.flood",
+      "scope": "M7",
+      "brief": "Water marker and advance warning; redundant visual/audio warnings",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.hazard.heat",
+      "for": "hazard.heat",
+      "scope": "M7",
+      "brief": "Heat shimmer, icon and caption; redundant visual/audio warnings",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.hazard.toxic_pocket",
+      "for": "hazard.toxic_pocket",
+      "scope": "M7",
+      "brief": "Vent plume and sign; redundant visual/audio warnings",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.hazard.industrial_fire",
+      "for": "hazard.industrial_fire",
+      "scope": "M7",
+      "brief": "Flame and alarm; redundant visual/audio warnings",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.hazard.electrical_fault",
+      "for": "hazard.electrical_fault",
+      "scope": "M7",
+      "brief": "Breaker trip and warning; redundant visual/audio warnings",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.fauna.mossback",
+      "for": "fauna.mossback",
+      "scope": "M7",
+      "brief": "Low quadruped, moss-patterned hide, rounded head",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.fauna.cinder_scavenger",
+      "for": "fauna.cinder_scavenger",
+      "scope": "M7",
+      "brief": "Long-legged ash-patterned birdlike creature",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.fauna.ridge_burrower",
+      "for": "fauna.ridge_burrower",
+      "scope": "M7",
+      "brief": "Armored digging quadruped with stout forelimbs",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.fauna.reed_stalker",
+      "for": "fauna.reed_stalker",
+      "scope": "M7",
+      "brief": "Lean six-limbed low-slung silhouette",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.equipment.gather_tool",
+      "for": "equipment.gather_tool",
+      "scope": "M6",
+      "brief": "Salvage Multi-tool; original readable silhouette and use feedback",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.equipment.repair_tool",
+      "for": "equipment.repair_tool",
+      "scope": "M6",
+      "brief": "Field Repair Tool; original readable silhouette and use feedback",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.equipment.survey_tool",
+      "for": "equipment.survey_tool",
+      "scope": "M7",
+      "brief": "Survey Scanner; original readable silhouette and use feedback",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.equipment.workwear",
+      "for": "equipment.workwear",
+      "scope": "M7",
+      "brief": "Frontier Workwear; original readable silhouette and use feedback",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.equipment.weather_gear",
+      "for": "equipment.weather_gear",
+      "scope": "M7",
+      "brief": "Weather Suit; original readable silhouette and use feedback",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.equipment.heat_gear",
+      "for": "equipment.heat_gear",
+      "scope": "M7",
+      "brief": "Heat Shield Suit; original readable silhouette and use feedback",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.equipment.filter_mask",
+      "for": "equipment.filter_mask",
+      "scope": "M7",
+      "brief": "Filter Mask; original readable silhouette and use feedback",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.equipment.field_armor",
+      "for": "equipment.field_armor",
+      "scope": "M8",
+      "brief": "Field Armor; original readable silhouette and use feedback",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.equipment.recovery_wrap",
+      "for": "equipment.recovery_wrap",
+      "scope": "M7",
+      "brief": "Recovery Wrap; original readable silhouette and use feedback",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.equipment.stabilizer_kit",
+      "for": "equipment.stabilizer_kit",
+      "scope": "M8",
+      "brief": "Stabilizer Kit; original readable silhouette and use feedback",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.equipment.emergency_baton",
+      "for": "equipment.emergency_baton",
+      "scope": "M8",
+      "brief": "Emergency Baton; original readable silhouette and use feedback",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.equipment.pulse_tool",
+      "for": "equipment.pulse_tool",
+      "scope": "M8",
+      "brief": "Pulse Defender; original readable silhouette and use feedback",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.equipment.range_tool",
+      "for": "equipment.range_tool",
+      "scope": "M8",
+      "brief": "Range Sentinel; original readable silhouette and use feedback",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.equipment.contest_tool",
+      "for": "equipment.contest_tool",
+      "scope": "M8",
+      "brief": "Contest Disruptor; original readable silhouette and use feedback",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.equipment.energy_cell",
+      "for": "equipment.energy_cell",
+      "scope": "M8",
+      "brief": "Energy Cell; original readable silhouette and use feedback",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.equipment.beacon",
+      "for": "equipment.beacon",
+      "scope": "M7",
+      "brief": "Recovery Beacon; original readable silhouette and use feedback",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.equipment.signal_marker",
+      "for": "equipment.signal_marker",
+      "scope": "M7",
+      "brief": "Signal Marker; original readable silhouette and use feedback",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.title",
+      "for": "ui.title",
+      "scope": "M6",
+      "brief": "Local/join/settings/credits/quit; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.server_browser",
+      "for": "ui.server_browser",
+      "scope": "M10",
+      "brief": "Filter profile, latency, population, version; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.server_setup",
+      "for": "ui.server_setup",
+      "scope": "M10",
+      "brief": "Seed, profile, backup, start/stop; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.join",
+      "for": "ui.join",
+      "scope": "M6",
+      "brief": "Handshake, progress, cancel/retry; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.spawn",
+      "for": "ui.spawn",
+      "scope": "M6",
+      "brief": "Eligible spawn, recovery/protection; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.settings",
+      "for": "ui.settings",
+      "scope": "M6",
+      "brief": "Video/audio/input/accessibility, reset/revert; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.hud",
+      "for": "ui.hud",
+      "scope": "M6",
+      "brief": "HP/stamina, hotbar, target, objective; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.inventory",
+      "for": "ui.inventory",
+      "scope": "M6",
+      "brief": "Transfer, split, sort, equip, capacity; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.crafting",
+      "for": "ui.crafting",
+      "scope": "M6",
+      "brief": "Recipe, cost, station, queue, cancel; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.build",
+      "for": "ui.build",
+      "scope": "M6",
+      "brief": "Ghost, snap, rotate, cost, confirm; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.blueprints",
+      "for": "ui.blueprints",
+      "scope": "M7",
+      "brief": "Save/select versioned layout, preview, staged build; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.machine_inspector",
+      "for": "ui.machine_inspector",
+      "scope": "M6",
+      "brief": "Recipe, buffers, reservations, progress, power, controls; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.power_overlay",
+      "for": "ui.power_overlay",
+      "scope": "M6",
+      "brief": "Supply, demand, topology, priority; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.logistics_overlay",
+      "for": "ui.logistics_overlay",
+      "scope": "M7",
+      "brief": "Flow, filters, capacity, blocked routes; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.map",
+      "for": "ui.map",
+      "scope": "M7",
+      "brief": "Terrain, markers, survey, route, layers; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.research",
+      "for": "ui.research",
+      "scope": "M7",
+      "brief": "Prereqs, costs, owner, station, progress; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.groups",
+      "for": "ui.groups",
+      "scope": "M8",
+      "brief": "Invite, leave, transfer, roles, impact; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.claims",
+      "for": "ui.claims",
+      "scope": "M8",
+      "brief": "Core/outpost, rights, audit; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.trade",
+      "for": "ui.trade",
+      "scope": "M8",
+      "brief": "Both offers, confirm/cancel, receipt; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.contracts",
+      "for": "ui.contracts",
+      "scope": "M8",
+      "brief": "Offer, escrow, accept, deliver, expiry; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.cargo",
+      "for": "ui.cargo",
+      "scope": "M7",
+      "brief": "Slots, fuel, condition, load/unload; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.routes",
+      "for": "ui.routes",
+      "scope": "M9",
+      "brief": "Stops, schedule, load policy, forecast; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.rail",
+      "for": "ui.rail",
+      "scope": "M9",
+      "brief": "Blocks, occupancy, signals, stop/reset; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.controls",
+      "for": "ui.controls",
+      "scope": "M9",
+      "brief": "Typed sensor/rule/output/diagnostics; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.conflict",
+      "for": "ui.conflict",
+      "scope": "M8",
+      "brief": "Eligibility, objective, window, recovery; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.death",
+      "for": "ui.death",
+      "scope": "M6",
+      "brief": "Cause, item disposition, spawn, marker; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.return_summary",
+      "for": "ui.return_summary",
+      "scope": "M7",
+      "brief": "Prioritized events and action links; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.report",
+      "for": "ui.report",
+      "scope": "M8",
+      "brief": "Category, context, mute/block, status; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.projects",
+      "for": "ui.projects",
+      "scope": "M9",
+      "brief": "Inputs, phases, contribution, payoff; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.ui.help",
+      "for": "ui.help",
+      "scope": "M6",
+      "brief": "Context tips, replay/skip, glossary; accessible layout and specific error feedback",
+      "deliverables": [
+        "editable layout and icons",
+        "runtime layout",
+        "focus/localization map",
+        "all-state captures"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.forest",
+      "for": "audio.forest",
+      "scope": "M6",
+      "brief": "Wind, foliage and distant calls",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.uplands",
+      "for": "audio.uplands",
+      "scope": "M7",
+      "brief": "Wind gust and rock echoes",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.coal_basin",
+      "for": "audio.coal_basin",
+      "scope": "M7",
+      "brief": "Dry wind and dust",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.wetlands",
+      "for": "audio.wetlands",
+      "scope": "M7",
+      "brief": "Water and reeds",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.geothermal",
+      "for": "audio.geothermal",
+      "scope": "M7",
+      "brief": "Steam and vent texture",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.rain",
+      "for": "audio.rain",
+      "scope": "M7",
+      "brief": "Rain/wind and sheltered variant",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.storm_warning",
+      "for": "audio.storm_warning",
+      "scope": "M7",
+      "brief": "Storm cue and caption",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.footsteps",
+      "for": "audio.footsteps",
+      "scope": "M6",
+      "brief": "Timber, soil, stone, metal, water variants",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.gather",
+      "for": "audio.gather",
+      "scope": "M6",
+      "brief": "Resource hit and collect",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.build",
+      "for": "audio.build",
+      "scope": "M6",
+      "brief": "Place, reject, repair distinct cues",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.inventory",
+      "for": "audio.inventory",
+      "scope": "M6",
+      "brief": "Move, confirm, reject, no capacity",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.machine_start",
+      "for": "audio.machine_start",
+      "scope": "M6",
+      "brief": "Start transient by family",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.machine_run",
+      "for": "audio.machine_run",
+      "scope": "M6",
+      "brief": "Cycle loop by family",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.machine_stop",
+      "for": "audio.machine_stop",
+      "scope": "M6",
+      "brief": "Normal stop and loss of power",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.machine_fault",
+      "for": "audio.machine_fault",
+      "scope": "M6",
+      "brief": "Blocked, unsafe, unpowered",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.belt",
+      "for": "audio.belt",
+      "scope": "M6",
+      "brief": "Movement, loading, aggregate loop",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.grid",
+      "for": "audio.grid",
+      "scope": "M7",
+      "brief": "Generator hum and breaker trip",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.fluid",
+      "for": "audio.fluid",
+      "scope": "M7",
+      "brief": "Pump, valve and flow",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.vehicle",
+      "for": "audio.vehicle",
+      "scope": "M7",
+      "brief": "Engine, loading, braking, idle",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.rail",
+      "for": "audio.rail",
+      "scope": "M9",
+      "brief": "Approach, wheel loop, signal, brake",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.fauna",
+      "for": "audio.fauna",
+      "scope": "M7",
+      "brief": "Idle, alert, warning, retreat",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.hazard",
+      "for": "audio.hazard",
+      "scope": "M7",
+      "brief": "Heat, toxin, fire and flood warning",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.combat",
+      "for": "audio.combat",
+      "scope": "M8",
+      "brief": "Fictional tool action, impact and injury cue",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.notification",
+      "for": "audio.notification",
+      "scope": "M6",
+      "brief": "Important and critical cues",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.music_arrival",
+      "for": "audio.music_arrival",
+      "scope": "M6",
+      "brief": "Original sparse exploration motif",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.music_industry",
+      "for": "audio.music_industry",
+      "scope": "M7",
+      "brief": "Original rhythmic industrial suite",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.music_frontier",
+      "for": "audio.music_frontier",
+      "scope": "M8",
+      "brief": "Original tension suite",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.audio.music_civilization",
+      "for": "audio.music_civilization",
+      "scope": "M9",
+      "brief": "Original expansive resolution theme",
+      "deliverables": [
+        "editable original session/stems",
+        "48 kHz WAV master",
+        "runtime export",
+        "loop/variant metadata",
+        "runtime mix capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.vfx.placement",
+      "for": "vfx.placement",
+      "scope": "M6",
+      "brief": "Ghost valid/invalid with symbol and text",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.vfx.resource_hit",
+      "for": "vfx.resource_hit",
+      "scope": "M6",
+      "brief": "Small debris, gather feedback",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.vfx.smelter",
+      "for": "vfx.smelter",
+      "scope": "M6",
+      "brief": "Bounded glow and heat plume",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.vfx.extractor",
+      "for": "vfx.extractor",
+      "scope": "M6",
+      "brief": "Dust and drill motion",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.vfx.assembler",
+      "for": "vfx.assembler",
+      "scope": "M6",
+      "brief": "Cycle and confirmed product",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.vfx.power",
+      "for": "vfx.power",
+      "scope": "M6",
+      "brief": "Connection and fault; nonflashing option",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.vfx.conveyor",
+      "for": "vfx.conveyor",
+      "scope": "M6",
+      "brief": "Visual item flow",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.vfx.weather",
+      "for": "vfx.weather",
+      "scope": "M7",
+      "brief": "Rain, mist, dust and reduced option",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.vfx.fluid",
+      "for": "vfx.fluid",
+      "scope": "M7",
+      "brief": "Flow and bounded spill",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.vfx.vehicle",
+      "for": "vfx.vehicle",
+      "scope": "M7",
+      "brief": "Dust, exhaust, lamps",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.vfx.rail",
+      "for": "vfx.rail",
+      "scope": "M9",
+      "brief": "Signal and cargo feedback",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.vfx.combat",
+      "for": "vfx.combat",
+      "scope": "M8",
+      "brief": "Abstract impact with reduced flash",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.vfx.repair",
+      "for": "vfx.repair",
+      "scope": "M6",
+      "brief": "Progress and restored state",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.vfx.research",
+      "for": "vfx.research",
+      "scope": "M7",
+      "brief": "Completion cue",
+      "deliverables": [
+        "editable effect source",
+        "runtime effect",
+        "reduced-motion fallback",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    },
+    {
+      "id": "asset.character.frontier_worker",
+      "for": "character.frontier_worker",
+      "scope": "M6",
+      "brief": "Original modular workwear, inclusive appearance variants; first-person hands and third-person body; no appearance-based gameplay advantage.",
+      "deliverables": [
+        "editable source",
+        "runtime export",
+        "LOD/collision or rig if applicable",
+        "icons and audio/VFX hooks if applicable",
+        "runtime capture"
+      ],
+      "rights_status": "not_generated",
+      "status": "brief_only"
+    }
+  ],
+  "fixture": {
+    "ui_scale_percent": [
+      75,
+      100,
+      125,
+      150,
+      200
+    ],
+    "fov_degrees": [
+      70,
+      100,
+      110
+    ],
+    "resolution_test": [
+      "1280x720",
+      "1920x1080",
+      "2560x1440",
+      "3840x2160"
+    ],
+    "reduced_motion": true,
+    "subtitles": true,
+    "remap": true,
+    "hold_toggle": true
+  }
+}

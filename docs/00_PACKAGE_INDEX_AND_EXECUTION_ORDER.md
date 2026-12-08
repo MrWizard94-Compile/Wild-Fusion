@@ -159,3 +159,7 @@ Read [v0.8 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.8.md), [28 source inven
 ## AI-native planning increment v0.9
 
 Read [v0.9 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.9.md), [32 industrial content](32_INDUSTRIAL_CONTENT_AND_RESEARCH_CATALOG_v0.1.md), [33 machine contracts](33_MACHINE_BEHAVIOR_AND_SPATIAL_CONTRACTS_v0.1.md), [34 construction, transport and assets](34_CONSTRUCTION_TRANSPORT_AND_ASSET_BRIEFS_v0.1.md) and the [structured catalog](../planning/industrial-catalog.v0.1.json). M6 fixture remains unchanged; all additions are draft, not implementation authorization.
+
+## AI-native planning increment v0.10
+
+Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecology](35_WORLD_GENERATION_AND_ECOLOGY_CONTRACTS_v0.1.md), [36 player/society](36_PLAYER_SURVIVAL_AND_SOCIETY_CONTRACTS_v0.1.md), [37 UX/presentation](37_UX_CHARACTER_AUDIO_AND_PRESENTATION_CATALOG_v0.1.md), [38 integration ledger](38_CROSS_CATALOG_INTEGRATION_LEDGER_v0.1.md). Structured catalogs under planning/. Draft only.

@@ -1,0 +1,440 @@
+{
+  "schema_version": "0.1",
+  "baseline": "d00e1420913c8ea8317e4400acc2b88d19b0996b",
+  "status": "proposed_not_frozen",
+  "equipment": [
+    {
+      "id": "equipment.gather_tool",
+      "name": "Salvage Multi-tool",
+      "scope": "M6",
+      "technology": "technology.starter",
+      "stack_limit": 1,
+      "ingredients": {
+        "resource.wood": 2,
+        "resource.stone": 2,
+        "resource.scrap": 1
+      },
+      "effect": "Starter gathering tool, condition 100",
+      "feature": "F-003",
+      "station": "hand",
+      "craft_seconds": 5,
+      "brief": "Salvage Multi-tool; original readable silhouette and use feedback",
+      "status": "proposed",
+      "asset_id": "asset.equipment.gather_tool",
+      "test_id": "T-EQUIPMENT-GATHER_TOOL",
+      "localization_key": "equipment.gather_tool.name"
+    },
+    {
+      "id": "equipment.repair_tool",
+      "name": "Field Repair Tool",
+      "scope": "M6",
+      "technology": "technology.starter",
+      "stack_limit": 1,
+      "ingredients": {
+        "resource.wood": 2,
+        "resource.scrap": 3
+      },
+      "effect": "Repair interaction; separate material charge",
+      "feature": "F-012",
+      "station": "hand",
+      "craft_seconds": 5,
+      "brief": "Field Repair Tool; original readable silhouette and use feedback",
+      "status": "proposed",
+      "asset_id": "asset.equipment.repair_tool",
+      "test_id": "T-EQUIPMENT-REPAIR_TOOL",
+      "localization_key": "equipment.repair_tool.name"
+    },
+    {
+      "id": "equipment.survey_tool",
+      "name": "Survey Scanner",
+      "scope": "M7",
+      "technology": "technology.survey",
+      "stack_limit": 1,
+      "ingredients": {
+        "component.basic_circuit": 1,
+        "component.wire": 2,
+        "material.iron_ingot": 2
+      },
+      "effect": "Local resource survey 60 m candidate",
+      "feature": "F-021",
+      "station": "machine.workbench",
+      "craft_seconds": 12,
+      "brief": "Survey Scanner; original readable silhouette and use feedback",
+      "status": "proposed",
+      "asset_id": "asset.equipment.survey_tool",
+      "test_id": "T-EQUIPMENT-SURVEY_TOOL",
+      "localization_key": "equipment.survey_tool.name"
+    },
+    {
+      "id": "equipment.workwear",
+      "name": "Frontier Workwear",
+      "scope": "M7",
+      "technology": "technology.fabrication",
+      "stack_limit": 1,
+      "ingredients": {
+        "resource.biomass": 4,
+        "material.plank": 2
+      },
+      "effect": "Baseline environmental comfort",
+      "feature": "F-023",
+      "station": "machine.workbench",
+      "craft_seconds": 12,
+      "brief": "Frontier Workwear; original readable silhouette and use feedback",
+      "status": "proposed",
+      "asset_id": "asset.equipment.workwear",
+      "test_id": "T-EQUIPMENT-WORKWEAR",
+      "localization_key": "equipment.workwear.name"
+    },
+    {
+      "id": "equipment.weather_gear",
+      "name": "Weather Suit",
+      "scope": "M7",
+      "technology": "technology.fabrication",
+      "stack_limit": 1,
+      "ingredients": {
+        "resource.biomass": 6,
+        "material.iron_plate": 1
+      },
+      "effect": "50% exposure mitigation",
+      "feature": "F-023",
+      "station": "machine.workbench",
+      "craft_seconds": 12,
+      "brief": "Weather Suit; original readable silhouette and use feedback",
+      "status": "proposed",
+      "asset_id": "asset.equipment.weather_gear",
+      "test_id": "T-EQUIPMENT-WEATHER_GEAR",
+      "localization_key": "equipment.weather_gear.name"
+    },
+    {
+      "id": "equipment.heat_gear",
+      "name": "Heat Shield Suit",
+      "scope": "M7",
+      "technology": "technology.metallurgy",
+      "stack_limit": 1,
+      "ingredients": {
+        "material.steel_ingot": 2,
+        "material.glass": 1,
+        "resource.biomass": 6
+      },
+      "effect": "60% heat mitigation",
+      "feature": "F-023",
+      "station": "machine.workbench",
+      "craft_seconds": 12,
+      "brief": "Heat Shield Suit; original readable silhouette and use feedback",
+      "status": "proposed",
+      "asset_id": "asset.equipment.heat_gear",
+      "test_id": "T-EQUIPMENT-HEAT_GEAR",
+      "localization_key": "equipment.heat_gear.name"
+    },
+    {
+      "id": "equipment.filter_mask",
+      "name": "Filter Mask",
+      "scope": "M7",
+      "technology": "technology.metallurgy",
+      "stack_limit": 1,
+      "ingredients": {
+        "material.iron_plate": 1,
+        "resource.biomass": 4,
+        "material.glass": 1
+      },
+      "effect": "Dust/toxin mitigation, charge 100",
+      "feature": "F-023",
+      "station": "machine.workbench",
+      "craft_seconds": 12,
+      "brief": "Filter Mask; original readable silhouette and use feedback",
+      "status": "proposed",
+      "asset_id": "asset.equipment.filter_mask",
+      "test_id": "T-EQUIPMENT-FILTER_MASK",
+      "localization_key": "equipment.filter_mask.name"
+    },
+    {
+      "id": "equipment.field_armor",
+      "name": "Field Armor",
+      "scope": "M8",
+      "technology": "technology.metallurgy",
+      "stack_limit": 1,
+      "ingredients": {
+        "material.steel_ingot": 4,
+        "material.iron_plate": 2,
+        "resource.biomass": 4
+      },
+      "effect": "25% abstract impact mitigation, condition 100",
+      "feature": "F-027",
+      "station": "machine.workbench",
+      "craft_seconds": 12,
+      "brief": "Field Armor; original readable silhouette and use feedback",
+      "status": "proposed",
+      "asset_id": "asset.equipment.field_armor",
+      "test_id": "T-EQUIPMENT-FIELD_ARMOR",
+      "localization_key": "equipment.field_armor.name"
+    },
+    {
+      "id": "equipment.recovery_wrap",
+      "name": "Recovery Wrap",
+      "scope": "M7",
+      "technology": "technology.fabrication",
+      "stack_limit": 10,
+      "ingredients": {
+        "resource.biomass": 2
+      },
+      "effect": "Restore 20 HP over 10s if uninterrupted",
+      "feature": "F-002",
+      "station": "machine.workbench",
+      "craft_seconds": 12,
+      "brief": "Recovery Wrap; original readable silhouette and use feedback",
+      "status": "proposed",
+      "asset_id": "asset.equipment.recovery_wrap",
+      "test_id": "T-EQUIPMENT-RECOVERY_WRAP",
+      "localization_key": "equipment.recovery_wrap.name"
+    },
+    {
+      "id": "equipment.stabilizer_kit",
+      "name": "Stabilizer Kit",
+      "scope": "M8",
+      "technology": "technology.metallurgy",
+      "stack_limit": 5,
+      "ingredients": {
+        "resource.biomass": 3,
+        "material.glass": 1
+      },
+      "effect": "Remove one eligible injury after 3s interaction",
+      "feature": "F-027",
+      "station": "machine.workbench",
+      "craft_seconds": 12,
+      "brief": "Stabilizer Kit; original readable silhouette and use feedback",
+      "status": "proposed",
+      "asset_id": "asset.equipment.stabilizer_kit",
+      "test_id": "T-EQUIPMENT-STABILIZER_KIT",
+      "localization_key": "equipment.stabilizer_kit.name"
+    },
+    {
+      "id": "equipment.emergency_baton",
+      "name": "Emergency Baton",
+      "scope": "M8",
+      "technology": "technology.fabrication",
+      "stack_limit": 1,
+      "ingredients": {
+        "material.iron_rod": 2,
+        "resource.wood": 2
+      },
+      "effect": "Abstract melee defense, 15 HP, 0.8s cooldown",
+      "feature": "F-027",
+      "station": "machine.workbench",
+      "craft_seconds": 12,
+      "brief": "Emergency Baton; original readable silhouette and use feedback",
+      "status": "proposed",
+      "asset_id": "asset.equipment.emergency_baton",
+      "test_id": "T-EQUIPMENT-EMERGENCY_BATON",
+      "localization_key": "equipment.emergency_baton.name"
+    },
+    {
+      "id": "equipment.pulse_tool",
+      "name": "Pulse Defender",
+      "scope": "M8",
+      "technology": "technology.metallurgy",
+      "stack_limit": 1,
+      "ingredients": {
+        "material.steel_ingot": 3,
+        "component.basic_circuit": 1,
+        "component.mechanical_parts": 2
+      },
+      "effect": "Fictional close defense, 12 HP, 0.6s cooldown, 25m range",
+      "feature": "F-027",
+      "station": "machine.workbench",
+      "craft_seconds": 12,
+      "brief": "Pulse Defender; original readable silhouette and use feedback",
+      "status": "proposed",
+      "asset_id": "asset.equipment.pulse_tool",
+      "test_id": "T-EQUIPMENT-PULSE_TOOL",
+      "localization_key": "equipment.pulse_tool.name"
+    },
+    {
+      "id": "equipment.range_tool",
+      "name": "Range Sentinel",
+      "scope": "M8",
+      "technology": "technology.precision",
+      "stack_limit": 1,
+      "ingredients": {
+        "material.aluminum_ingot": 3,
+        "component.advanced_circuit": 1,
+        "component.servo": 1
+      },
+      "effect": "Fictional precision defense, 24 HP, 1.5s cooldown, 60m range",
+      "feature": "F-027",
+      "station": "machine.workbench",
+      "craft_seconds": 12,
+      "brief": "Range Sentinel; original readable silhouette and use feedback",
+      "status": "proposed",
+      "asset_id": "asset.equipment.range_tool",
+      "test_id": "T-EQUIPMENT-RANGE_TOOL",
+      "localization_key": "equipment.range_tool.name"
+    },
+    {
+      "id": "equipment.contest_tool",
+      "name": "Contest Disruptor",
+      "scope": "M8",
+      "technology": "technology.metallurgy",
+      "stack_limit": 1,
+      "ingredients": {
+        "material.steel_ingot": 4,
+        "component.basic_circuit": 2
+      },
+      "effect": "Objective-only abstract disruption, 10 objective points, 3s cooldown",
+      "feature": "F-028",
+      "station": "machine.workbench",
+      "craft_seconds": 12,
+      "brief": "Contest Disruptor; original readable silhouette and use feedback",
+      "status": "proposed",
+      "asset_id": "asset.equipment.contest_tool",
+      "test_id": "T-EQUIPMENT-CONTEST_TOOL",
+      "localization_key": "equipment.contest_tool.name"
+    },
+    {
+      "id": "equipment.energy_cell",
+      "name": "Energy Cell",
+      "scope": "M8",
+      "technology": "technology.metallurgy",
+      "stack_limit": 20,
+      "ingredients": {
+        "material.copper_ingot": 1,
+        "component.wire": 2
+      },
+      "effect": "One fictional charge per committed ranged action",
+      "feature": "F-027",
+      "station": "machine.workbench",
+      "craft_seconds": 12,
+      "brief": "Energy Cell; original readable silhouette and use feedback",
+      "status": "proposed",
+      "asset_id": "asset.equipment.energy_cell",
+      "test_id": "T-EQUIPMENT-ENERGY_CELL",
+      "localization_key": "equipment.energy_cell.name"
+    },
+    {
+      "id": "equipment.beacon",
+      "name": "Recovery Beacon",
+      "scope": "M7",
+      "technology": "technology.fabrication",
+      "stack_limit": 1,
+      "ingredients": {
+        "component.basic_circuit": 1,
+        "component.wire": 2
+      },
+      "effect": "Eligible recovery spawn registration",
+      "feature": "F-002",
+      "station": "machine.workbench",
+      "craft_seconds": 12,
+      "brief": "Recovery Beacon; original readable silhouette and use feedback",
+      "status": "proposed",
+      "asset_id": "asset.equipment.beacon",
+      "test_id": "T-EQUIPMENT-BEACON",
+      "localization_key": "equipment.beacon.name"
+    },
+    {
+      "id": "equipment.signal_marker",
+      "name": "Signal Marker",
+      "scope": "M7",
+      "technology": "technology.survey",
+      "stack_limit": 5,
+      "ingredients": {
+        "resource.wood": 1,
+        "component.wire": 1
+      },
+      "effect": "Permission-aware local waypoint",
+      "feature": "F-021",
+      "station": "machine.workbench",
+      "craft_seconds": 12,
+      "brief": "Signal Marker; original readable silhouette and use feedback",
+      "status": "proposed",
+      "asset_id": "asset.equipment.signal_marker",
+      "test_id": "T-EQUIPMENT-SIGNAL_MARKER",
+      "localization_key": "equipment.signal_marker.name"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "profile.cooperative",
+      "scope": "M8",
+      "conflict": "No involuntary PvP or player-caused loss of another owner's protected property",
+      "death": "Retain carried inventory except committed consumption; recovery spawn",
+      "raid": "No siege; environmental hazards and consensual arena",
+      "feature": "F-028",
+      "test_id": "T-PROFILE-COOPERATIVE",
+      "status": "proposed"
+    },
+    {
+      "id": "profile.mixed",
+      "scope": "M8",
+      "conflict": "Protected registered core; marked contested outposts/routes",
+      "death": "Retain starter tool, worn protection and research; loose cargo drops with profile-aware access",
+      "raid": "Exposed asset contests; major core siege conditional D-23",
+      "feature": "F-028",
+      "test_id": "T-PROFILE-MIXED",
+      "status": "proposed"
+    },
+    {
+      "id": "profile.high_risk",
+      "scope": "POST-1.0",
+      "conflict": "Broader competitive conflict candidate",
+      "death": "Unspecified",
+      "raid": "Separate scope and recovery validation required",
+      "feature": "F-028",
+      "test_id": "T-PROFILE-HIGH_RISK",
+      "status": "proposed"
+    },
+    {
+      "id": "profile.custom",
+      "scope": "M10",
+      "conflict": "Only validated profile presets/configuration",
+      "death": "Inherit selected profile",
+      "raid": "No arbitrary combinations or silent changes",
+      "feature": "F-028",
+      "test_id": "T-PROFILE-CUSTOM",
+      "status": "proposed"
+    }
+  ],
+  "character": {
+    "id": "character.frontier_worker",
+    "scope": "M6",
+    "feature": "F-001",
+    "height_m": 1.75,
+    "brief": "Original modular workwear, inclusive appearance variants; first-person hands and third-person body; no appearance-based gameplay advantage.",
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "sprint",
+      "jump",
+      "fall",
+      "land",
+      "interact",
+      "gather",
+      "repair",
+      "carry",
+      "use_tool",
+      "equip",
+      "hurt",
+      "death",
+      "respawn",
+      "sit_driver",
+      "exit_vehicle"
+    ],
+    "status": "proposed",
+    "asset_id": "asset.character.frontier_worker",
+    "test_id": "T-CHARACTER-FRONTIER_WORKER",
+    "localization_key": "character.frontier_worker.name"
+  },
+  "fixture": {
+    "health_max": 100,
+    "stamina_max": 100,
+    "walk_mps": 3.5,
+    "sprint_mps": 6,
+    "sprint_drain_per_second": 12,
+    "stamina_regen_per_second": 15,
+    "recovery_delay_seconds": 2,
+    "interaction_range_m": 3,
+    "inventory_slots": 24,
+    "hotbar_slots": 8,
+    "spawn_protection_seconds": 30,
+    "loot_recovery_seconds": 900
+  }
+}
