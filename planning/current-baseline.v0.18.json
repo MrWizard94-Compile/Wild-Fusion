@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
   "revision": "v0.18",
-  "baseline": "778b2ff89e3381b6f7dc2c60d8ede4ab4b45dc1c",
+  "baseline": "2d712e6d2ac2cf91a59cabed3f39f5c52ca078f9",
   "status": "current_candidate_navigation_not_frozen_authority",
   "freeze": {
     "accepted": false,
@@ -169,9 +169,9 @@
     },
     {
       "id": "task_templates",
-      "path": "planning/task-packets.v0.2.json",
-      "blob": "1bc7ffecf1eb1dbf87ef49b0f201620e33cc5755",
-      "purpose": "five illustrative templates; full decomposition pending"
+      "path": "planning/task-packets.v0.3.json",
+      "blob": "11f9cc80c9020d1b603ea28ca29e31ca316c9483",
+      "purpose": "Five reference templates; M6 QA aligned to 30 cases; no assignments"
     },
     {
       "id": "evidence",
@@ -468,6 +468,11 @@
       "path": "planning/task-packets.v0.1.json",
       "blob": "db51f1a4832aa87f1342a2ecf09e70b099d4346f",
       "status": "historical_or_superseded_registry; retain for trace and prior tool reproduction"
+    },
+    {
+      "path": "planning/task-packets.v0.2.json",
+      "blob": "1bc7ffecf1eb1dbf87ef49b0f201620e33cc5755",
+      "status": "historical_or_superseded_registry; retain for trace"
     },
     {
       "path": "planning/tests.v0.1.json",

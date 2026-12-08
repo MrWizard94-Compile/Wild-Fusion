@@ -1,7 +1,7 @@
 # Wild Fusion — Current candidate planning baseline (v0.18)
 **Status:** Navigation manifest; no scope freeze, approval or game implementation. [Machine-readable baseline](../planning/current-baseline.v0.18.json).
 
-Start from this selection pinned to 778b2ff89e3381b6f7dc2c60d8ede4ab4b45dc1c; read charter, master and first-playable boundary, applicable decisions, scope, requirements, verification and supplemental contracts. Resolve conflicts through explicit authority rather than file recency. Historical tools preserve arithmetic traceability; none establishes production readiness.
+Start from this selection pinned to 2d712e6d2ac2cf91a59cabed3f39f5c52ca078f9; read charter, master and first-playable boundary, applicable decisions, scope, requirements, verification and supplemental contracts. Resolve conflicts through explicit authority rather than file recency. Historical tools preserve arithmetic traceability; none establishes production readiness.
 
 | Registry | Current path | Interpretation |
 |---|---|---|
@@ -30,7 +30,7 @@ Start from this selection pinned to 778b2ff89e3381b6f7dc2c60d8ede4ab4b45dc1c; re
 | milestone_bindings | [planning/milestone-acceptance-bindings.v0.4.json](../planning/milestone-acceptance-bindings.v0.4.json) | latest stage cases and candidate overlays |
 | work_graph | [planning/work-packages.v0.1.json](../planning/work-packages.v0.1.json) | 86 draft work packages; no readiness |
 | work_bindings | [planning/work-package-bindings.v0.12.json](../planning/work-package-bindings.v0.12.json) | latest requirement and case ownership |
-| task_templates | [planning/task-packets.v0.2.json](../planning/task-packets.v0.2.json) | five illustrative templates; full decomposition pending |
+| task_templates | [planning/task-packets.v0.3.json](../planning/task-packets.v0.3.json) | Five reference templates; M6 QA aligned to 30 cases; no assignments |
 | evidence | [planning/evidence-state-contract.v0.1.json](../planning/evidence-state-contract.v0.1.json) | proposed evidence contract; trusted verifier absent |
 | capabilities | [planning/capabilities.v0.1.json](../planning/capabilities.v0.1.json) | 16 classes, zero accepted production proofs |
 | asset_ownership | [planning/asset-ownership.v0.1.json](../planning/asset-ownership.v0.1.json) | 241 bundles, 1292 slots; no actual files |
