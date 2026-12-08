@@ -1,6 +1,6 @@
 # Wild Fusion
 
-**Current planning entry point (v0.21):** [Candidate baseline and open gates](docs/79_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.6.md) · [Pinned registry manifest](planning/current-baseline.v0.21.json). Not a production freeze.
+**Current planning entry point (v0.22):** [Candidate baseline and open gates](docs/81_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.7.md) · [Pinned registry manifest](planning/current-baseline.v0.22.json). Not a production freeze.
 
 
 
@@ -224,3 +224,8 @@ Candidate definitions only; no production lock or implementation evidence.
 
 - [78 Fair resource placement and spawn contract](docs/78_FAIR_RESOURCE_PLACEMENT_AND_SPAWN_CONTRACT_v0.1.md), [fixture](planning/fairness-fixture.v0.1.json), [report and evidence shards](planning/fairness-report.v0.1.json), [tool](planning/tools/fairness-screen.mjs).
 - [79 Current candidate baseline](docs/79_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.6.md), [v0.21 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.21.md).
+
+## Planning increment v0.22
+
+- [80 Industrial conservation and residue contract](docs/80_INDUSTRIAL_CONSERVATION_AND_RESIDUE_CONTRACT_v0.1.md), [fixture](planning/industrial-flow-fixture.v0.1.json), [report and traces](planning/industrial-flow-report.v0.1.json), [tool](planning/tools/industrial-flow-screen.mjs).
+- [81 Current candidate baseline](docs/81_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.7.md), [v0.22 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.22.md).
