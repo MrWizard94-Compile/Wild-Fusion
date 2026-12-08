@@ -1,13 +1,13 @@
 # Wild Fusion
 
-**Current planning entry point (v0.28):** [Candidate baseline and open gates](docs/96_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.13.md) · [Pinned registry manifest](planning/current-baseline.v0.28.json). Not a production freeze.
+**Current planning entry point (v0.29):** [Candidate baseline and open gates](docs/98_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.14.md) · [Pinned registry manifest](planning/current-baseline.v0.29.json). Not a production freeze.
 
 
 
 **Project:** Wild Fusion  
 **Repository:** `MrWizard94-Compile/Wild-Fusion`  
 **Repository purpose:** Canonical product, game-design, technical, and production-planning documentation.  
-**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.28 and supporting specifications.  
+**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.29 and supporting specifications.  
 **Status:** Preproduction planning; no engine, networking stack, content scale, or production milestone is approved solely by these documents.
 
 ## Vision
@@ -260,3 +260,8 @@ Candidate definitions only; no production lock or implementation evidence.
 
 - [94 M6 deep decomposition](docs/94_FIRST_PLAYABLE_DEEP_DECOMPOSITION_AND_ACCEPTANCE_MATRIX_v0.1.md), [task registry](planning/m6-task-packets.v0.1.json), [coverage](planning/m6-acceptance-coverage.v0.1.json).
 - [95 M6 graph and handoff](docs/95_M6_EXECUTION_GRAPH_AND_CROSS_SYSTEM_HANDOFF_v0.1.md), [graph v0.3](planning/deep-execution-graph.v0.3.json), [replay](planning/tools/deep-execution-graph-v0.3.mjs), [96 candidate baseline](docs/96_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.13.md).
+
+## Planning increment v0.29 — Industrial expansion
+
+- [97 M7 deep planning](docs/97_M7_INDUSTRIAL_EXPANSION_DEEP_PLANNING_v0.1.md), [packets](planning/m7-task-packets.v0.1.json), [coverage](planning/m7-acceptance-coverage.v0.1.json), [graph overlay](planning/m7-graph-overlay.v0.1.json), [replay](planning/tools/m7-graph-overlay.mjs).
+- [98 current candidate baseline](docs/98_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.14.md), [v0.29 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.29.md). All ten gates open.
