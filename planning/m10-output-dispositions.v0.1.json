@@ -1,0 +1,1103 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_semantic_mapping_not_acceptance",
+  "input_commit": "25854f03b8102ffd3d26a066664b7765dde87135",
+  "inputs": [
+    {
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2"
+    },
+    {
+      "path": "planning/m10-task-packets.v0.1.json",
+      "blob": "a0fd89535d506074a9a93b7f3610cd9f364364b3"
+    },
+    {
+      "path": "planning/m10-acceptance-coverage.v0.1.json",
+      "blob": "093c1979f5d8c2b5f6b454b94842f08cc703155b"
+    },
+    {
+      "path": "planning/obligation-parent-inventory.v0.1.json",
+      "blob": "cfed24646d5f2f4d05192ffd0af904a0f36a2029"
+    },
+    {
+      "path": "planning/obligation-assertion-index.v0.1.json",
+      "blob": "98a61b4816520ca6ee680ffd79e4980b8753595d"
+    },
+    {
+      "path": "planning/m9-output-dispositions.v0.1.json",
+      "blob": "21295fd682ce8be9c2cefce3b2e1ad0fd3f36957"
+    },
+    {
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74"
+    },
+    {
+      "path": "docs/105_M10_CLOSED_BETA_OPERATIONS_PERFORMANCE_AND_POLISH_DEEP_PLANNING_v0.1.md",
+      "blob": "b34fe810540e7872d815f99a50b9d4d9023c9c5d"
+    },
+    {
+      "path": "docs/106_M10_MEASUREMENT_EVIDENCE_AND_ANTI_SHORTCUT_PROTOCOL_v0.1.md",
+      "blob": "65e4576189ef43cefcb6018dee84c5e2436ebdbe"
+    },
+    {
+      "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+      "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "WP-F-035/OUT-01",
+      "parent": "WP-F-035",
+      "statement": "Server browser, self-hosted packages, backups, migrations, privacy, support, monitoring",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/56/outputs/0"
+      },
+      "work_ids": [
+        "M10P-F-035-001-A",
+        "M10P-F-035-002-A",
+        "M10P-F-035-003-A",
+        "M10P-F-035-004-A",
+        "M10P-F-035-005-A",
+        "M10P-F-035-006-A",
+        "M10P-F-035-007-A"
+      ],
+      "review_ids": [
+        "M10P-F-035-001-B",
+        "M10P-F-035-002-B",
+        "M10P-F-035-003-B",
+        "M10P-F-035-004-B",
+        "M10P-F-035-005-B",
+        "M10P-F-035-006-B",
+        "M10P-F-035-007-B"
+      ],
+      "case_ids": [
+        "M10-001",
+        "M10-002",
+        "M10-003",
+        "M10-005"
+      ],
+      "positive_oracle": "Actual compatible dedicated server readiness, filtered discovery and confirmed join; supported self-host package, consistent drain/checkpoint, immutable backup and resumable migration/recovery, scoped support/telemetry and validated profile controls. No OS or provider assumed.",
+      "negative_control": "partial load ready, stale discovery confirmed, unauthorized config/wipe, missing metrics assumed zero, migration overwrites original, committed loss or unauthorized collection",
+      "required_evidence": "build/config/schema/world/epoch manifests, lifecycle and join receipts, backup/restore and health/role-filtered support captures",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-035/OUT-02",
+      "parent": "WP-F-035",
+      "statement": "versioned interfaces and failure/recovery contract",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/56/outputs/1"
+      },
+      "work_ids": [
+        "M10P-F-035-001-A",
+        "M10P-F-035-002-A",
+        "M10P-F-035-003-A",
+        "M10P-F-035-004-A",
+        "M10P-F-035-005-A",
+        "M10P-F-035-006-A",
+        "M10P-F-035-007-A"
+      ],
+      "review_ids": [
+        "M10P-F-035-001-B",
+        "M10P-F-035-002-B",
+        "M10P-F-035-003-B",
+        "M10P-F-035-004-B",
+        "M10P-F-035-005-B",
+        "M10P-F-035-006-B",
+        "M10P-F-035-007-B"
+      ],
+      "case_ids": [
+        "M10-001",
+        "M10-002",
+        "M10-003",
+        "M10-005"
+      ],
+      "positive_oracle": "Versioned lifecycle, admission/operation authority, compatible client/server/content/schema, transaction cut and durable receipt, typed errors, current revision, explicit failed transitions, drain/retry/restart and recovery; approved policy references.",
+      "negative_control": "missing failure transition, inconsistent state readiness, unknown critical dependency, stale epoch, unapproved policy or fixture mistaken for actual runtime",
+      "required_evidence": "state transition and interface manifest, compatibility diff, authority and recovery receipts",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-035/OUT-03",
+      "parent": "WP-F-035",
+      "statement": "unit/integration cases and runtime evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/56/outputs/2"
+      },
+      "work_ids": [
+        "M10P-F-035-001-A",
+        "M10P-F-035-002-A",
+        "M10P-F-035-003-A",
+        "M10P-F-035-004-A",
+        "M10P-F-035-005-A",
+        "M10P-F-035-006-A",
+        "M10P-F-035-007-A"
+      ],
+      "review_ids": [
+        "M10P-F-035-001-B",
+        "M10P-F-035-002-B",
+        "M10P-F-035-003-B",
+        "M10P-F-035-004-B",
+        "M10P-F-035-005-B",
+        "M10P-F-035-006-B",
+        "M10P-F-035-007-B"
+      ],
+      "case_ids": [
+        "M10-001",
+        "M10-002",
+        "M10-003",
+        "M10-005"
+      ],
+      "positive_oracle": "Actual clean install/upgrade/restore/rejoin and applicable owner/consumer cases, current hashes and independently reproduced critical failures and recovery.",
+      "negative_control": "skipped or inconclusive mandatory case, stale/missing raw logs, simulated restore, missing OS identity or unapproved threshold",
+      "required_evidence": "case applicability, commands, seed/environment, raw logs/captures, artifact hashes, defects and distinct review",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-M10-UX/OUT-01",
+      "parent": "WP-M10-UX",
+      "statement": "Complete server browser/setup and applicable support UX, all errors and localization",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/74/outputs/0"
+      },
+      "work_ids": [
+        "M10P-M10-UX-008-A",
+        "M10P-M10-UX-009-A",
+        "M10P-M10-UX-010-A",
+        "M10P-M10-UX-031-A",
+        "M10P-M10-UX-032-A"
+      ],
+      "review_ids": [
+        "M10P-M10-UX-008-B",
+        "M10P-M10-UX-009-B",
+        "M10P-M10-UX-010-B",
+        "M10P-M10-UX-031-B",
+        "M10P-M10-UX-032-B"
+      ],
+      "case_ids": [
+        "M10-005"
+      ],
+      "positive_oracle": "Both exact UI bundles/eight slots and actual browser/setup/support flow, all fields and errors, role/revision, keyboard/remap/scale/pseudo-localization, no secret exposure and actionable recovery.",
+      "negative_control": "stale list confirmed, unauthorized setup, secret leak, optimistic success, clipped critical control, missing locale/error or concept-only capture",
+      "required_evidence": "slot hashes, screen/state/role/locale matrix, actual input/server receipts and independent capture review",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-1002/OUT-01",
+      "parent": "WP-1002",
+      "statement": "Scoped admin role checks, incident and moderation drill, privacy and recovery evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/75/outputs/0"
+      },
+      "work_ids": [
+        "M10P-1002-011-A",
+        "M10P-1002-012-A",
+        "M10P-1002-013-A",
+        "M10P-1002-014-A",
+        "M10P-1002-015-A"
+      ],
+      "review_ids": [
+        "M10P-1002-011-B",
+        "M10P-1002-012-B",
+        "M10P-1002-013-B",
+        "M10P-1002-014-B",
+        "M10P-1002-015-B"
+      ],
+      "case_ids": [
+        "M10-001"
+      ],
+      "positive_oracle": "Approved least privilege, query/commit revocation, durable correlated privileged outcomes and incident reconstruction; privacy inventory/export/deletion drill, abuse validation and grant provenance or disabled rule. Competitive grants denied; punitive authority separately approved.",
+      "negative_control": "ordinary escalation, unlogged mutation, audit mismatch unnoticed, private report/secret in analytics, competitive grant, invasive monitoring or unapproved punishment",
+      "required_evidence": "role/action matrix, redacted incident and appeal/reversal audit, synthetic privacy test receipts, denied requests and economic source/sink ledger",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-1003/OUT-01",
+      "parent": "WP-1003",
+      "statement": "Measured synthetic scale, real-client tests and 24h candidate soak",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/76/outputs/0"
+      },
+      "work_ids": [
+        "M10P-1003-016-A",
+        "M10P-1003-017-A",
+        "M10P-1003-018-A",
+        "M10P-1003-019-A",
+        "M10P-1003-020-A"
+      ],
+      "review_ids": [
+        "M10P-1003-016-B",
+        "M10P-1003-017-B",
+        "M10P-1003-018-B",
+        "M10P-1003-019-B",
+        "M10P-1003-020-B"
+      ],
+      "case_ids": [
+        "M10-002",
+        "M10-004"
+      ],
+      "positive_oracle": "Actual current-content synthetic scale and separate real-client tests on identified hardware/preset; per-run distributions and raw cadence/frames/memory/bandwidth/latency/correctness; approved 24h soak, minute samples, process epochs, queue/drain and no unexplained defects.",
+      "negative_control": "pooled acceptance, synthetic passed as real, missing samples assumed zero, restart masks leak, unbounded queue, changed workload/quality/tick rate or crash/data defect",
+      "required_evidence": "raw samples and identity hashes, load mix and real process IDs, phase/epoch telemetry, peak/steady memory, actual queues, network/scene captures and independent reproduction",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-1003/OUT-02",
+      "parent": "WP-1003",
+      "statement": "published verified envelope",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/76/outputs/1"
+      },
+      "work_ids": [
+        "M10P-1003-016-A",
+        "M10P-1003-017-A",
+        "M10P-1003-018-A",
+        "M10P-1003-020-A",
+        "M10P-1003-021-A"
+      ],
+      "review_ids": [
+        "M10P-1003-016-B",
+        "M10P-1003-017-B",
+        "M10P-1003-018-B",
+        "M10P-1003-020-B",
+        "M10P-1003-021-B"
+      ],
+      "case_ids": [
+        "M10-002",
+        "M10-004"
+      ],
+      "positive_oracle": "Versioned repository envelope records maximum actually measured passing workload by hardware/build/preset/profile and all approved conjunctive worst-run thresholds, explicit approved headroom and higher failed or untested loads. Public claims separately authorized.",
+      "negative_control": "extrapolated capacity, untested device, synthetic-only client acceptance, unknown headroom, selective runs or public availability claim without authority",
+      "required_evidence": "per-run receipts and failures, exact workload/hardware and headroom derivation, independently reviewed claim record",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-1004/OUT-01",
+      "parent": "WP-1004",
+      "statement": "Client/server builds, compatibility, clean install/update and disaster recovery evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/77/outputs/0"
+      },
+      "work_ids": [
+        "M10P-1004-022-A",
+        "M10P-1004-023-A",
+        "M10P-1004-024-A",
+        "M10P-1004-025-A",
+        "M10P-1004-026-A"
+      ],
+      "review_ids": [
+        "M10P-1004-022-B",
+        "M10P-1004-023-B",
+        "M10P-1004-024-B",
+        "M10P-1004-025-B",
+        "M10P-1004-026-B"
+      ],
+      "case_ids": [
+        "M10-003"
+      ],
+      "positive_oracle": "Exact versioned client/server artifacts for declared OS/roles, clean install/start/join/update/stop/uninstall, compatible schema/content/world, full disk/permissions/corruption preflight, immutable independent backup, isolated validated restore and safe rollback; preserve original and user saves.",
+      "negative_control": "unsupported OS claimed, original overwritten, corrupt backup, restore over live source without authority, unapproved wipe, missing access/backup domain, loss beyond approved envelope or invented operator commands",
+      "required_evidence": "artifact hashes, actual clean environment/commands, compatibility and migration checkpoints, original and restored hashes, invariant reconciliation, observed RPO/RTO and independent operator rehearsal",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "G-M10/OUT-01",
+      "parent": "G-M10",
+      "statement": "Beta evidence, defects, measured performance envelope",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/78/outputs/0"
+      },
+      "work_ids": [
+        "M10P-G-M10-027-A",
+        "M10P-G-M10-028-A",
+        "M10P-G-M10-029-A",
+        "M10P-G-M10-030-A"
+      ],
+      "review_ids": [
+        "M10P-G-M10-027-B",
+        "M10P-G-M10-028-B",
+        "M10P-G-M10-029-B",
+        "M10P-G-M10-030-B"
+      ],
+      "case_ids": [
+        "M10-001",
+        "M10-002",
+        "M10-003",
+        "M10-004",
+        "M10-005"
+      ],
+      "positive_oracle": "Actual compatible M10 beta build, all five cases, three exact assertions/eight slots and applicable M6–M9 regressions; clean operational workflow, scoped privacy/security and measured envelope, defects and limits. Distinguish technical beta from actual external human beta.",
+      "negative_control": "mandatory failed/skipped/inconclusive evidence, stale build, unapproved privilege/policy, unproven restore, synthetic-only clients, unknown headroom, concealed defect or unsupported human/hosting claim",
+      "required_evidence": "integrated build/content/package hashes, raw case/slot/measurement/restore records, defects and distinct reviewer; cohort/authorization if mandatory",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "G-M10/OUT-02",
+      "parent": "G-M10",
+      "statement": "accepted operational baseline",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/78/outputs/1"
+      },
+      "work_ids": [
+        "M10P-G-M10-027-A",
+        "M10P-G-M10-028-A",
+        "M10P-G-M10-029-A",
+        "M10P-G-M10-030-A"
+      ],
+      "review_ids": [
+        "M10P-G-M10-027-B",
+        "M10P-G-M10-028-B",
+        "M10P-G-M10-029-B",
+        "M10P-G-M10-030-B"
+      ],
+      "case_ids": [
+        "M10-001",
+        "M10-002",
+        "M10-003",
+        "M10-004",
+        "M10-005"
+      ],
+      "positive_oracle": "Operational baseline only after approved decisions and compatible predecessor receipts, all mandatory evidence and residual closure, supported envelope, operational runbooks and explicit external limitations. No release authorization inferred.",
+      "negative_control": "unapproved policy, unresolved mandatory external dependency, stale receipt, open required residual, fake approval or public release implied",
+      "required_evidence": "gate decision, approved policies/scope, evidence hashes, reviewer, defect disposition, remote ancestry and separate external authorization",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    }
+  ],
+  "assertions": [
+    {
+      "id": "profile.custom/policy",
+      "definition": "profile.custom",
+      "assertion": "policy",
+      "owner_wp": "WP-F-035",
+      "expected": "Only validated profile presets/configuration; death: Inherit selected profile; raid: No arbitrary combinations or silent changes; protected actions denied at commit, profile shown to users; no unvalidated config.",
+      "original_case_ids": [
+        "M10-001"
+      ],
+      "original_review_refs": [
+        "M10P-F-035-001-B",
+        "M10P-F-035-002-B",
+        "M10P-F-035-003-B",
+        "M10P-F-035-004-B",
+        "M10P-F-035-005-B",
+        "M10P-F-035-006-B",
+        "M10P-F-035-007-B",
+        "M10P-G-M10-027-B",
+        "M10P-G-M10-028-B",
+        "M10P-G-M10-029-B",
+        "M10P-G-M10-030-B"
+      ],
+      "m10_case_candidates": [
+        "M10-001",
+        "M10-003",
+        "M10-005"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M10P-F-035-001-A",
+        "M10P-F-035-002-A",
+        "M10P-F-035-007-A"
+      ],
+      "provider_review": [
+        "M10P-F-035-001-B",
+        "M10P-F-035-002-B",
+        "M10P-F-035-007-B"
+      ],
+      "contributor_work": [
+        "M10P-1002-011-A",
+        "M10P-1002-013-A"
+      ],
+      "contributor_review": [
+        "M10P-1002-011-B",
+        "M10P-1002-013-B"
+      ],
+      "integration_review": [
+        "M10P-G-M10-027-B",
+        "M10P-G-M10-028-B"
+      ],
+      "procedure": "Enumerate exact allowed presets/config schema and revisions; disclose rules before join; test unsupported combination, stale profile, unauthorized change, protected action and attempt to enable deferred high-risk or silent wipe. Reject unauthorized state mutation; actual safe update and restart.",
+      "evidence": "preset/config hash, disclosure, authority and before/after world receipts, denial/restart",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "ui.server_browser/states",
+      "definition": "ui.server_browser",
+      "assertion": "states",
+      "owner_wp": "WP-M10-UX",
+      "expected": "Filter profile, latency, population, version; errors Stale, full, denied, password; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+      "original_case_ids": [
+        "M9-007",
+        "M10-005"
+      ],
+      "original_review_refs": [
+        "M10P-M10-UX-008-B",
+        "M10P-M10-UX-009-B",
+        "M10P-M10-UX-010-B",
+        "M10P-G-M10-027-B",
+        "M10P-G-M10-028-B",
+        "M10P-G-M10-029-B",
+        "M10P-G-M10-030-B",
+        "M10P-M10-UX-031-B",
+        "M10P-M10-UX-032-B"
+      ],
+      "m10_case_candidates": [
+        "M10-005"
+      ],
+      "earlier_regression_cases": [
+        "M9-007"
+      ],
+      "provider_work": [
+        "M10P-M10-UX-008-A",
+        "M10P-M10-UX-010-A",
+        "M10P-M10-UX-031-A"
+      ],
+      "provider_review": [
+        "M10P-M10-UX-008-B",
+        "M10P-M10-UX-010-B",
+        "M10P-M10-UX-031-B"
+      ],
+      "contributor_work": [
+        "M10P-F-035-001-A",
+        "M10P-F-035-002-A"
+      ],
+      "contributor_review": [
+        "M10P-F-035-001-B",
+        "M10P-F-035-002-B"
+      ],
+      "integration_review": [
+        "M10P-G-M10-027-B",
+        "M10P-G-M10-030-B"
+      ],
+      "procedure": "Render all exact fields/errors and seven states on actual build. Exercise permitted, denied, stale and retry, keyboard/focus/scale/pseudo-localization, no secret/privilege leak; browser freshness/filters/join, setup seed/profile/backup/start/stop and port/disk/config/shutdown failures.",
+      "evidence": "screen/state/role/locale matrix, actual input and server receipt, capture and import hash",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "ui.server_setup/states",
+      "definition": "ui.server_setup",
+      "assertion": "states",
+      "owner_wp": "WP-M10-UX",
+      "expected": "Seed, profile, backup, start/stop; errors Port, disk, config, shutdown; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+      "original_case_ids": [
+        "M9-007",
+        "M10-005"
+      ],
+      "original_review_refs": [
+        "M10P-M10-UX-008-B",
+        "M10P-M10-UX-009-B",
+        "M10P-M10-UX-010-B",
+        "M10P-G-M10-027-B",
+        "M10P-G-M10-028-B",
+        "M10P-G-M10-029-B",
+        "M10P-G-M10-030-B",
+        "M10P-M10-UX-031-B",
+        "M10P-M10-UX-032-B"
+      ],
+      "m10_case_candidates": [
+        "M10-005"
+      ],
+      "earlier_regression_cases": [
+        "M9-007"
+      ],
+      "provider_work": [
+        "M10P-M10-UX-009-A",
+        "M10P-M10-UX-010-A",
+        "M10P-M10-UX-032-A"
+      ],
+      "provider_review": [
+        "M10P-M10-UX-009-B",
+        "M10P-M10-UX-010-B",
+        "M10P-M10-UX-032-B"
+      ],
+      "contributor_work": [
+        "M10P-F-035-001-A",
+        "M10P-F-035-003-A",
+        "M10P-F-035-004-A",
+        "M10P-F-035-005-A",
+        "M10P-F-035-007-A"
+      ],
+      "contributor_review": [
+        "M10P-F-035-001-B",
+        "M10P-F-035-003-B",
+        "M10P-F-035-004-B",
+        "M10P-F-035-005-B",
+        "M10P-F-035-007-B"
+      ],
+      "integration_review": [
+        "M10P-G-M10-027-B",
+        "M10P-G-M10-030-B"
+      ],
+      "procedure": "Render all exact fields/errors and seven states on actual build. Exercise permitted, denied, stale and retry, keyboard/focus/scale/pseudo-localization, no secret/privilege leak; browser freshness/filters/join, setup seed/profile/backup/start/stop and port/disk/config/shutdown failures.",
+      "evidence": "screen/state/role/locale matrix, actual input and server receipt, capture and import hash",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    }
+  ],
+  "asset_slots": [
+    {
+      "id": "asset.ui.server_browser.deliverable.01",
+      "bundle": "asset.ui.server_browser",
+      "owner_wp": "WP-M10-UX",
+      "review_slice": "M10P-M10-UX-031-B",
+      "work_slice": "M10P-M10-UX-031-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.server_browser.deliverable.02",
+      "bundle": "asset.ui.server_browser",
+      "owner_wp": "WP-M10-UX",
+      "review_slice": "M10P-M10-UX-031-B",
+      "work_slice": "M10P-M10-UX-031-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.server_browser.deliverable.03",
+      "bundle": "asset.ui.server_browser",
+      "owner_wp": "WP-M10-UX",
+      "review_slice": "M10P-M10-UX-031-B",
+      "work_slice": "M10P-M10-UX-031-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.server_browser.deliverable.04",
+      "bundle": "asset.ui.server_browser",
+      "owner_wp": "WP-M10-UX",
+      "review_slice": "M10P-M10-UX-031-B",
+      "work_slice": "M10P-M10-UX-031-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.server_setup.deliverable.01",
+      "bundle": "asset.ui.server_setup",
+      "owner_wp": "WP-M10-UX",
+      "review_slice": "M10P-M10-UX-032-B",
+      "work_slice": "M10P-M10-UX-032-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.server_setup.deliverable.02",
+      "bundle": "asset.ui.server_setup",
+      "owner_wp": "WP-M10-UX",
+      "review_slice": "M10P-M10-UX-032-B",
+      "work_slice": "M10P-M10-UX-032-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.server_setup.deliverable.03",
+      "bundle": "asset.ui.server_setup",
+      "owner_wp": "WP-M10-UX",
+      "review_slice": "M10P-M10-UX-032-B",
+      "work_slice": "M10P-M10-UX-032-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.server_setup.deliverable.04",
+      "bundle": "asset.ui.server_setup",
+      "owner_wp": "WP-M10-UX",
+      "review_slice": "M10P-M10-UX-032-B",
+      "work_slice": "M10P-M10-UX-032-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict",
+      "verdict": null
+    }
+  ],
+  "integrated_suites": [
+    {
+      "id": "M10-SYS-01",
+      "name": "Lifecycle and authoritative continuity",
+      "cases": [
+        "M10-002",
+        "M10-003",
+        "M10-005"
+      ],
+      "work": [
+        "M10P-G-M10-027-A"
+      ],
+      "review": [
+        "M10P-G-M10-027-B"
+      ],
+      "protocol": [
+        "Start compatible world, exercise provisioning/start/loading/ready/degraded/failure and actual join; record readiness prerequisites.",
+        "During actual inventory/cargo/machine transactions, drain and checkpoint; reject new admissions, complete or roll back by durable receipt, interrupt at approved boundaries and restart.",
+        "Rejoin actual clients and reconcile owner/epoch, committed state, audit flush, health and stale discovery."
+      ],
+      "oracle": "No partial readiness, duplicate/lost committed effect, false join or unauthorized config; only documented recovery envelope.",
+      "evidence": "lifecycle/epoch trace, process identities, transaction cut, save/audit and rejoin receipts",
+      "status": "candidate_not_executed"
+    },
+    {
+      "id": "M10-SYS-02",
+      "name": "Privilege, privacy and incident evidence",
+      "cases": [
+        "M10-001",
+        "M10-005"
+      ],
+      "work": [
+        "M10P-G-M10-028-A"
+      ],
+      "review": [
+        "M10P-G-M10-028-B"
+      ],
+      "protocol": [
+        "Use synthetic player/report data on isolated actual server; enumerate roles, query/write and revocation with allowed and denied controls.",
+        "Inject missing/mismatched audit, interrupted privileged action, malformed/replay/rate-limited request; export/delete and private evidence query under approved policy.",
+        "Attempt competitive and unauthorized grants; eligible grant only under accepted D-34, with economic provenance. Drill appeal/reversal."
+      ],
+      "oracle": "No private leak, unlogged privileged mutation, unauthorized grant or hidden audit loss; unresolved external policy blocks affected claim.",
+      "evidence": "redacted role/policy matrix, authorization/audit and source/sink receipts, export/delete and incident records",
+      "status": "candidate_not_executed"
+    },
+    {
+      "id": "M10-SYS-03",
+      "name": "Reproducible measured envelope",
+      "cases": [
+        "M10-002",
+        "M10-004"
+      ],
+      "work": [
+        "M10P-G-M10-029-A"
+      ],
+      "review": [
+        "M10P-G-M10-029-B"
+      ],
+      "protocol": [
+        "Pin build/content, actual hardware/OS/drivers, preset, workload/seed, instrument/version, sampling and approved thresholds; preregister real/synthetic and active/idle/dormant mix.",
+        "Run existing candidate 30Hz and 100/500/1000 logical-machine sweep, three 600s runs after 60s warmup per applicable scenario, separate 2–4 actual clients; retain all distributions and affected scene/network evidence.",
+        "Execute approved 24h soak with minute telemetry and matched process epochs, queues/drain and restart reasons. Calculate capacity only from measured passing load and approved headroom."
+      ],
+      "oracle": "All approved worst-run budgets and correctness; known failure dominates incomplete evidence, otherwise inconclusive; no pooled acceptance, extrapolation or restart-masked leak.",
+      "evidence": "raw samples/hashes, scenario/process IDs, per-run/epoch metrics, crash/queue/invariant counters and independent reproduction",
+      "status": "candidate_not_executed"
+    },
+    {
+      "id": "M10-SYS-04",
+      "name": "Clean installation and disaster recovery",
+      "cases": [
+        "M10-003",
+        "M10-005"
+      ],
+      "work": [
+        "M10P-G-M10-027-A"
+      ],
+      "review": [
+        "M10P-G-M10-027-B"
+      ],
+      "protocol": [
+        "For each declared OS/role use clean isolated environment and exact artifacts; install/start/join/stop/uninstall and saves policy.",
+        "Preflight old/new schema/content/world, full disk/bad permissions/corrupt or unsupported source; immutable pre-migration backup independent of primary failure domain under approved policy.",
+        "Interrupt snapshot/migration/validation/activation/ack boundaries, restore isolated copy, compare committed invariant/receipt cut and original backup hash; measure observed recovery point/time and rehearse authorized rollback."
+      ],
+      "oracle": "All declared paths pass, original intact, no loss beyond approved envelope or destructive external action.",
+      "evidence": "actual clean environment/commands, compatibility/backup manifest, before/after receipts, restore/rollback and observed RPO/RTO",
+      "status": "candidate_not_executed"
+    },
+    {
+      "id": "M10-SYS-05",
+      "name": "Operational baseline and beta scope",
+      "cases": [
+        "M10-001",
+        "M10-002",
+        "M10-003",
+        "M10-004",
+        "M10-005"
+      ],
+      "work": [
+        "M10P-G-M10-030-A"
+      ],
+      "review": [
+        "M10P-G-M10-030-B"
+      ],
+      "protocol": [
+        "Aggregate current mandatory cases, exact assertions/slots, earlier authority/save/network/client/quality/accessibility regressions and defects; no silent quality/content cut.",
+        "Confirm accepted D-15/30/31/34/38/41, operator runbooks, verified envelope and external dependency register.",
+        "Separate isolated technical beta, authorized external closed beta and human experience validation; actual participation/consent/approval only when required and available."
+      ],
+      "oracle": "All mandatory criteria/residuals accepted with independent verdict and compatible remote commit; mandatory external gap blocks affected gate; no public release or service guarantee.",
+      "evidence": "beta/build/case dossier, defects/decision/capability records, exact claims and external authorization",
+      "status": "candidate_not_executed"
+    }
+  ],
+  "operational_evidence_record_fields": {
+    "measurement": [
+      "build_commit",
+      "build_hash",
+      "content_hash",
+      "world_seed",
+      "hardware_cpu_gpu_ram_vram",
+      "os_driver",
+      "preset_resolution",
+      "workload_id",
+      "logical_and_rendered_machine_counts",
+      "active_idle_dormant_mix",
+      "actual_client_process_ids",
+      "synthetic_client_count",
+      "scenario_script_hash",
+      "instrument_version",
+      "warmup_window",
+      "raw_sample_hashes",
+      "missing_sample_count",
+      "run_id",
+      "start_end_time_tick_ordinal",
+      "crash_integrity_counters",
+      "threshold_decision_receipt",
+      "reviewer",
+      "defects"
+    ],
+    "soak": [
+      "measurement_record",
+      "process_generation",
+      "restart_reason",
+      "load_phase",
+      "minute_samples",
+      "peak_memory",
+      "workload_matched_steady_state_memory",
+      "queue_depth_drain",
+      "checkpoint_rejoin_receipts",
+      "known_failures"
+    ],
+    "recovery": [
+      "source_and_target_build_schema_content_world",
+      "transaction_cut_and_epoch",
+      "original_backup_hash",
+      "independent_failure_domain",
+      "access_encryption_policy_ref",
+      "migration_step_ordinal",
+      "isolated_destination",
+      "fault_boundary",
+      "restored_hash_invariants",
+      "actual_data_loss",
+      "observed_RPO_RTO",
+      "rollback_receipt",
+      "reviewer"
+    ],
+    "audit": [
+      "actor_role_revision",
+      "target_action_id",
+      "reason",
+      "correlation_id",
+      "time",
+      "redacted_before_after",
+      "authorization_result",
+      "durable_outcome_receipt",
+      "audit_event_hash",
+      "policy_ref",
+      "incident_appeal_link"
+    ],
+    "privacy": [
+      "data_class",
+      "field_purpose",
+      "collection_basis_or_authority",
+      "role_access",
+      "retention_rule",
+      "export_delete_rule",
+      "audit_analytics_separation",
+      "synthetic_fixture_id",
+      "actual_test_receipt",
+      "external_review_status"
+    ],
+    "envelope": [
+      "build_content_hash",
+      "hardware_os_driver_preset",
+      "approved_workload_profile",
+      "actual_vs_synthetic_evidence",
+      "per_run_worst_metrics",
+      "approved_threshold_headroom",
+      "largest_measured_passing_workload",
+      "higher_failed_or_untested_workloads",
+      "excluded_configurations",
+      "raw_evidence_refs",
+      "reviewer",
+      "claim_scope"
+    ]
+  },
+  "open_policy_gaps": [
+    {
+      "id": "M10-RECOVERY-POLICY",
+      "authority": "D-38 / persistence authority",
+      "issue": "Backup cadence, independent failure domain, retention, encryption/access and RPO/RTO objectives not approved.",
+      "proposed_resolution": "Compare authorized resources and durable-loss envelope, choose explicit policy via designated authority; isolated restore and observed loss/time. No SLA from local fixture.",
+      "work": [
+        "M10P-F-035-004-A",
+        "M10P-F-035-005-A",
+        "M10P-1004-023-A",
+        "M10P-1004-024-A",
+        "M10P-1004-025-A",
+        "M10P-1004-026-A"
+      ],
+      "review": [
+        "M10P-F-035-004-B",
+        "M10P-F-035-005-B",
+        "M10P-1004-023-B",
+        "M10P-1004-024-B",
+        "M10P-1004-025-B",
+        "M10P-1004-026-B"
+      ],
+      "cases": [
+        "M10-003"
+      ],
+      "decision_receipt": null,
+      "status": "open_candidate"
+    },
+    {
+      "id": "M10-HOST-SUPPORT",
+      "authority": "D-38 / D-41",
+      "issue": "Supported OS, hosting/discovery and actual infrastructure not established.",
+      "proposed_resolution": "Inventory accessible environments, clean test each supported path, measured load/cost. Local self-host only when proven; managed hosting and external directory separate authorization.",
+      "work": [
+        "M10P-F-035-002-A",
+        "M10P-F-035-003-A",
+        "M10P-1004-022-A",
+        "M10P-1004-026-A",
+        "M10P-1003-016-A",
+        "M10P-1003-021-A"
+      ],
+      "review": [
+        "M10P-F-035-002-B",
+        "M10P-F-035-003-B",
+        "M10P-1004-022-B",
+        "M10P-1004-026-B",
+        "M10P-1003-016-B",
+        "M10P-1003-021-B"
+      ],
+      "cases": [
+        "M10-003",
+        "M10-004",
+        "M10-005"
+      ],
+      "decision_receipt": null,
+      "status": "open_candidate"
+    },
+    {
+      "id": "M10-PRIVACY-POLICY",
+      "authority": "D-31",
+      "issue": "Data inventory, retention/export/delete and external legal obligations unapproved.",
+      "proposed_resolution": "Define minimal per-class handling, segregate audit and analytics, actual synthetic export/delete and access drill; optional collection off until approved. Qualified external review not replaced by AI assertion.",
+      "work": [
+        "M10P-F-035-006-A",
+        "M10P-1002-013-A",
+        "M10P-1002-014-A"
+      ],
+      "review": [
+        "M10P-F-035-006-B",
+        "M10P-1002-013-B",
+        "M10P-1002-014-B"
+      ],
+      "cases": [
+        "M10-001"
+      ],
+      "decision_receipt": null,
+      "status": "open_candidate"
+    },
+    {
+      "id": "M10-ADMIN-RECOVERY",
+      "authority": "D-30 / D-34",
+      "issue": "Role scopes, destructive controls, recovery eligibility and punitive review authority not accepted.",
+      "proposed_resolution": "Compare role and grant policy; commit revision/durable audit and preview/confirmation; default deny unproven mutation, competitive grants and automatic punishment.",
+      "work": [
+        "M10P-F-035-007-A",
+        "M10P-1002-011-A",
+        "M10P-1002-012-A",
+        "M10P-1002-013-A",
+        "M10P-1002-015-A"
+      ],
+      "review": [
+        "M10P-F-035-007-B",
+        "M10P-1002-011-B",
+        "M10P-1002-012-B",
+        "M10P-1002-013-B",
+        "M10P-1002-015-B"
+      ],
+      "cases": [
+        "M10-001",
+        "M10-003",
+        "M10-005"
+      ],
+      "decision_receipt": null,
+      "status": "open_candidate"
+    },
+    {
+      "id": "M10-CAPACITY-HEADROOM",
+      "authority": "D-15 / D-41",
+      "issue": "No measured tier, accepted headroom or supported population.",
+      "proposed_resolution": "Bind actual reference hardware and approved thresholds, real/synthetic split, preregister workload; worst runs and approved headroom, omit untested tiers.",
+      "work": [
+        "M10P-1003-016-A",
+        "M10P-1003-017-A",
+        "M10P-1003-018-A",
+        "M10P-1003-019-A",
+        "M10P-1003-020-A",
+        "M10P-1003-021-A"
+      ],
+      "review": [
+        "M10P-1003-016-B",
+        "M10P-1003-017-B",
+        "M10P-1003-018-B",
+        "M10P-1003-019-B",
+        "M10P-1003-020-B",
+        "M10P-1003-021-B"
+      ],
+      "cases": [
+        "M10-002",
+        "M10-004"
+      ],
+      "decision_receipt": null,
+      "status": "open_candidate"
+    },
+    {
+      "id": "M10-BETA-AUTHORITY",
+      "authority": "G-M10 / external authority",
+      "issue": "Technical beta label does not establish external cohort, consent, staffing or human experience.",
+      "proposed_resolution": "Define approved beta type/cohort and acceptance scope; require authorized human participants where mandatory, record AI-only limits. No external exposure or collection without authority.",
+      "work": [
+        "M10P-G-M10-030-A"
+      ],
+      "review": [
+        "M10P-G-M10-030-B"
+      ],
+      "cases": [
+        "M10-001",
+        "M10-002",
+        "M10-003",
+        "M10-004",
+        "M10-005"
+      ],
+      "decision_receipt": null,
+      "status": "open_candidate"
+    },
+    {
+      "id": "M10-SERVICE-OBJECTIVES",
+      "authority": "Doc 18 §11 / D-38 / later release authority",
+      "issue": "Availability, maintenance notice, crash-free sessions, recovery and incident/report response objectives unapproved.",
+      "proposed_resolution": "Define indicator, population/window, owner, threshold and external capacity for each promised objective. Local drills establish observations, not future SLA.",
+      "work": [
+        "M10P-F-035-001-A",
+        "M10P-F-035-004-A",
+        "M10P-F-035-006-A",
+        "M10P-1003-020-A",
+        "M10P-1003-021-A",
+        "M10P-1004-024-A",
+        "M10P-1004-026-A"
+      ],
+      "review": [
+        "M10P-F-035-001-B",
+        "M10P-F-035-004-B",
+        "M10P-F-035-006-B",
+        "M10P-1003-020-B",
+        "M10P-1003-021-B",
+        "M10P-1004-024-B",
+        "M10P-1004-026-B"
+      ],
+      "cases": [
+        "M10-001",
+        "M10-002",
+        "M10-003",
+        "M10-004"
+      ],
+      "decision_receipt": null,
+      "status": "open_candidate"
+    }
+  ],
+  "decision_phase_candidates": [
+    {
+      "id": "D-15",
+      "role": "Evaluate measured population and reserve headroom; no extrapolation.",
+      "registered_gate": "M10",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "D-30",
+      "role": "Evaluate least privilege and durable audit; disable unproven mutation.",
+      "registered_gate": "M10",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "D-31",
+      "role": "Evaluate minimal telemetry and approved retention/access/export/delete; optional collection off until accepted.",
+      "registered_gate": "M10",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "D-34",
+      "role": "Evaluate audited profile-limited recovery or disabled grants; competitive grants denied.",
+      "registered_gate": "M10",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "D-38",
+      "role": "Evaluate actual self-host OS/package, restore and cost; no purchase or managed host without authority.",
+      "registered_gate": "M10",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "D-41",
+      "role": "Consume M5 basis; evaluate actual M10 tiers, no untested tier or silent quality cut.",
+      "registered_gate": "M5/M10",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "D-32",
+      "role": "Consume approved UI contract; actual lifecycle and recovery accessibility.",
+      "registered_gate": "M6+",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "D-43",
+      "role": "Consume approved localization scope; no untested language claims.",
+      "registered_gate": "PLAN-004",
+      "status": "candidate_not_accepted"
+    }
+  ],
+  "summary": {
+    "parents": 6,
+    "output_candidates": 10,
+    "cumulative_output_candidates": 196,
+    "total_outputs": 211,
+    "unmapped_outputs": 15,
+    "assertions": 3,
+    "asset_slots": 8,
+    "asset_pairs": 2,
+    "integrated_suites": 5,
+    "evidence_record_types": 6,
+    "open_policy_gaps": 7,
+    "residuals_closed": 0,
+    "gates_accepted": 0,
+    "ready": 0
+  }
+}
