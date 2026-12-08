@@ -1,0 +1,852 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_overlay_not_semantic_acceptance",
+  "input_commit": "49974bc92e1b085fd4abeca7134aa107e9b539d7",
+  "inputs": [
+    {
+      "path": "planning/requirements.v0.8.json",
+      "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49"
+    },
+    {
+      "path": "planning/obligation-closure-triage.v0.1.json",
+      "blob": "c203f80fdc86bb5dd278af8867da0b13a0eac402"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.7.json",
+      "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35"
+    },
+    {
+      "path": "planning/capabilities.v0.1.json",
+      "blob": "062ee2484d28588abd566bf2b3e0fd19317045de"
+    }
+  ],
+  "source_anchor_candidates": [
+    {
+      "id": "R-004",
+      "anchors": [
+        {
+          "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+          "blob": "c8f812c5224cc957b854d310731357dcf322f0fe",
+          "line": 46,
+          "source_id": "SRC-c8f812c5224c-46",
+          "excerpt": "- One compact test region and one biome."
+        },
+        {
+          "path": "docs/20_SYSTEMS_INTEGRATION_AND_IMPLEMENTATION_SEQUENCING_v0.1.md",
+          "blob": "f6a2f5257044487fc9853a2f4726c6dcbf8c664d",
+          "line": 74,
+          "source_id": "SRC-f6a2f5257044-74",
+          "excerpt": "10. **Future content cannot silently expand first playable:** Milestone scope changes require a written decision and displaced-work analysis."
+        }
+      ],
+      "limitation": "Bounded scope anchored; actual client count and full excluded catalog still require separate evidence.",
+      "status": "candidate_exact_line_reference_review_pending"
+    },
+    {
+      "id": "R-005",
+      "anchors": [
+        {
+          "path": "docs/20_SYSTEMS_INTEGRATION_AND_IMPLEMENTATION_SEQUENCING_v0.1.md",
+          "blob": "f6a2f5257044487fc9853a2f4726c6dcbf8c664d",
+          "line": 67,
+          "source_id": "SRC-f6a2f5257044-67",
+          "excerpt": "3. **Server validates consequences:** Clients may predict presentation, not authoritative state changes."
+        },
+        {
+          "path": "docs/05_TECHNICAL_DESIGN_DOCUMENT_v0.1.md",
+          "blob": "775cf6b6b6cdbac6916acb0f96a57b3aff302677",
+          "line": 280,
+          "source_id": "SRC-775cf6b6b6cd-280",
+          "excerpt": "Valuable requests should carry an operation/request ID or equivalent idempotency key. The server records or recognizes completed requests so retries cannot duplicate a transfer, placement, production completion, or trade."
+        }
+      ],
+      "limitation": "Authority and replay anchored; concurrency oracle remains to be specified.",
+      "status": "candidate_exact_line_reference_review_pending"
+    },
+    {
+      "id": "R-006",
+      "anchors": [
+        {
+          "path": "docs/05_TECHNICAL_DESIGN_DOCUMENT_v0.1.md",
+          "blob": "775cf6b6b6cdbac6916acb0f96a57b3aff302677",
+          "line": 165,
+          "source_id": "SRC-775cf6b6b6cd-165",
+          "excerpt": "- A transfer is atomic from the domain perspective."
+        },
+        {
+          "path": "docs/05_TECHNICAL_DESIGN_DOCUMENT_v0.1.md",
+          "blob": "775cf6b6b6cdbac6916acb0f96a57b3aff302677",
+          "line": 167,
+          "source_id": "SRC-775cf6b6b6cd-167",
+          "excerpt": "- One item cannot exist in two authoritative containers simultaneously."
+        },
+        {
+          "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+          "blob": "c8f812c5224cc957b854d310731357dcf322f0fe",
+          "line": 327,
+          "source_id": "SRC-c8f812c5224c-327",
+          "excerpt": "- [ ] No item loss through normal conveyor movement, machine completion, or storage transfer."
+        }
+      ],
+      "limitation": "Ownership and ordinary conservation anchored; explicit consumption remains legitimate.",
+      "status": "candidate_exact_line_reference_review_pending"
+    },
+    {
+      "id": "R-007",
+      "anchors": [
+        {
+          "path": "docs/05_TECHNICAL_DESIGN_DOCUMENT_v0.1.md",
+          "blob": "775cf6b6b6cdbac6916acb0f96a57b3aff302677",
+          "line": 159,
+          "source_id": "SRC-775cf6b6b6cd-159",
+          "excerpt": "Crash behavior must resolve to a valid pre-transaction or post-transaction state, never a partial impossible state."
+        },
+        {
+          "path": "docs/05_TECHNICAL_DESIGN_DOCUMENT_v0.1.md",
+          "blob": "775cf6b6b6cdbac6916acb0f96a57b3aff302677",
+          "line": 323,
+          "source_id": "SRC-775cf6b6b6cd-323",
+          "excerpt": "- Recover by replaying only validated committed operations."
+        },
+        {
+          "path": "docs/05_TECHNICAL_DESIGN_DOCUMENT_v0.1.md",
+          "blob": "775cf6b6b6cdbac6916acb0f96a57b3aff302677",
+          "line": 305,
+          "source_id": "SRC-775cf6b6b6cd-305",
+          "excerpt": "Evaluate a transactional embedded store, append-only event/change journal, and/or region files. The final layout must be chosen through measured save/load and recovery tests. Avoid selecting storage from familiarity alone."
+        }
+      ],
+      "limitation": "Durability semantics anchored; no backend decision.",
+      "status": "candidate_exact_line_reference_review_pending"
+    },
+    {
+      "id": "R-008",
+      "anchors": [
+        {
+          "path": "docs/09_WORLD_GENERATION_AND_ENVIRONMENT_v0.1.md",
+          "blob": "0c4fd8e05c5a210194cb37d3e820c71e1cba24cb",
+          "line": 92,
+          "source_id": "SRC-0c4fd8e05c5a-92",
+          "excerpt": "1. Every essential resource appears in multiple regions or has an alternative acquisition path."
+        },
+        {
+          "path": "docs/09_WORLD_GENERATION_AND_ENVIRONMENT_v0.1.md",
+          "blob": "0c4fd8e05c5a210194cb37d3e820c71e1cba24cb",
+          "line": 94,
+          "source_id": "SRC-0c4fd8e05c5a-94",
+          "excerpt": "3. A group may gain a temporary advantage from a deposit but must not permanently own the only route to a core technology."
+        },
+        {
+          "path": "docs/20_SYSTEMS_INTEGRATION_AND_IMPLEMENTATION_SEQUENCING_v0.1.md",
+          "blob": "f6a2f5257044487fc9853a2f4726c6dcbf8c664d",
+          "line": 73,
+          "source_id": "SRC-f6a2f5257044-73",
+          "excerpt": "9. **Solo progression remains possible:** Group play can improve specialization and scale without making basic progression impossible alone."
+        }
+      ],
+      "limitation": "Alternate access and solo viability anchored; not proof of balance.",
+      "status": "candidate_exact_line_reference_review_pending"
+    },
+    {
+      "id": "R-009",
+      "anchors": [
+        {
+          "path": "docs/01_PROJECT_CHARTER_v0.1.md",
+          "blob": "15637d37e25f1671f4cb853a52ef3b69515649de",
+          "line": 37,
+          "source_id": "SRC-15637d37e25f-37",
+          "excerpt": "Players should progress from hand work to meaningful industrial automation. Factories must solve practical problems and create new strategic opportunities."
+        },
+        {
+          "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+          "blob": "c8f812c5224cc957b854d310731357dcf322f0fe",
+          "line": 176,
+          "source_id": "SRC-c8f812c5224c-176",
+          "excerpt": "The chain must show a meaningful progression from manual work to automated output."
+        },
+        {
+          "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+          "blob": "c8f812c5224cc957b854d310731357dcf322f0fe",
+          "line": 317,
+          "source_id": "SRC-c8f812c5224c-317",
+          "excerpt": "- [ ] The player uses that component to expand or improve the operation."
+        }
+      ],
+      "limitation": "Useful payoff anchored; timing not approved.",
+      "status": "candidate_exact_line_reference_review_pending"
+    },
+    {
+      "id": "R-010",
+      "anchors": [
+        {
+          "path": "docs/11_PLAYER_EXPERIENCE_AND_UX_SPEC_v0.1.md",
+          "blob": "277dda9c9fee4c8b5c74253d527fc28ad9fafea8",
+          "line": 153,
+          "source_id": "SRC-277dda9c9fee-153",
+          "excerpt": "- Relevant alerts and suggested next actions."
+        },
+        {
+          "path": "docs/20_SYSTEMS_INTEGRATION_AND_IMPLEMENTATION_SEQUENCING_v0.1.md",
+          "blob": "f6a2f5257044487fc9853a2f4726c6dcbf8c664d",
+          "line": 71,
+          "source_id": "SRC-f6a2f5257044-71",
+          "excerpt": "7. **Diagnostics expose causes:** A player should be able to discover why a system is not operating."
+        }
+      ],
+      "limitation": "Diagnostic behavior anchored; detailed UI states remain separately tested.",
+      "status": "candidate_exact_line_reference_review_pending"
+    },
+    {
+      "id": "R-011",
+      "anchors": [
+        {
+          "path": "docs/14_CONSTRUCTION_AND_STRUCTURAL_SYSTEMS_v0.1.md",
+          "blob": "7f2ead32004bf8cfb72c0be242e93eff0993be3b",
+          "line": 77,
+          "source_id": "SRC-7f2ead32004b-77",
+          "excerpt": "3. On confirmation, server validates ownership, permission, geometry, resources, and placement limits."
+        },
+        {
+          "path": "docs/14_CONSTRUCTION_AND_STRUCTURAL_SYSTEMS_v0.1.md",
+          "blob": "7f2ead32004bf8cfb72c0be242e93eff0993be3b",
+          "line": 78,
+          "source_id": "SRC-7f2ead32004b-78",
+          "excerpt": "4. Server atomically reserves/deducts materials and creates the structure entity or structure record."
+        },
+        {
+          "path": "docs/14_CONSTRUCTION_AND_STRUCTURAL_SYSTEMS_v0.1.md",
+          "blob": "7f2ead32004bf8cfb72c0be242e93eff0993be3b",
+          "line": 80,
+          "source_id": "SRC-7f2ead32004b-80",
+          "excerpt": "6. If the request fails, no materials are consumed; if an interrupted transaction has an uncertain result, an idempotency key prevents duplicate placement or duplicate refunds."
+        }
+      ],
+      "limitation": "Atomic placement anchored; concurrency and rollback evidence pending.",
+      "status": "candidate_exact_line_reference_review_pending"
+    },
+    {
+      "id": "R-012",
+      "anchors": [
+        {
+          "path": "docs/15_COMBAT_DAMAGE_EQUIPMENT_AND_RAID_DESIGN_v0.1.md",
+          "blob": "b2f8adea2f8232f6c85f5e4e5f6cba6bf04d4879",
+          "line": 123,
+          "source_id": "SRC-b2f8adea2f82-123",
+          "excerpt": "A raid should be a costly attempt to achieve a concrete objective: seize a depot, disable an outpost, capture cargo, interrupt production, or force a negotiation. It should not be optimized around deleting a player's entire history."
+        },
+        {
+          "path": "docs/15_COMBAT_DAMAGE_EQUIPMENT_AND_RAID_DESIGN_v0.1.md",
+          "blob": "b2f8adea2f8232f6c85f5e4e5f6cba6bf04d4879",
+          "line": 140,
+          "source_id": "SRC-b2f8adea2f82-140",
+          "excerpt": "- A raid does not become legal merely because a defender is offline."
+        },
+        {
+          "path": "docs/15_COMBAT_DAMAGE_EQUIPMENT_AND_RAID_DESIGN_v0.1.md",
+          "blob": "b2f8adea2f8232f6c85f5e4e5f6cba6bf04d4879",
+          "line": 141,
+          "source_id": "SRC-b2f8adea2f82-141",
+          "excerpt": "- Rules must prevent attackers from keeping a location permanently locked in a contested state."
+        }
+      ],
+      "limitation": "Conflict intent anchored; profile choice and numerical safeguards unresolved.",
+      "status": "candidate_exact_line_reference_review_pending"
+    },
+    {
+      "id": "R-013",
+      "anchors": [
+        {
+          "path": "docs/16_VEHICLES_TRANSPORT_AND_INFRASTRUCTURE_v0.1.md",
+          "blob": "71f2ba7690cf56cd5aab661b3ea611e9daea37ee",
+          "line": 172,
+          "source_id": "SRC-71f2ba7690cf-172",
+          "excerpt": "- Cross-region transfers use authoritative handoff records."
+        },
+        {
+          "path": "docs/16_VEHICLES_TRANSPORT_AND_INFRASTRUCTURE_v0.1.md",
+          "blob": "71f2ba7690cf56cd5aab661b3ea611e9daea37ee",
+          "line": 173,
+          "source_id": "SRC-71f2ba7690cf-173",
+          "excerpt": "- Never allow a vehicle, cargo manifest, or train to exist in two active regions simultaneously."
+        },
+        {
+          "path": "docs/20_SYSTEMS_INTEGRATION_AND_IMPLEMENTATION_SEQUENCING_v0.1.md",
+          "blob": "f6a2f5257044487fc9853a2f4726c6dcbf8c664d",
+          "line": 70,
+          "source_id": "SRC-f6a2f5257044-70",
+          "excerpt": "6. **Regions hand off exactly once:** Entities/cargo crossing a boundary must not be active in two regions or in neither."
+        }
+      ],
+      "limitation": "Exactly-once ownership anchored; recovery protocol evidence pending.",
+      "status": "candidate_exact_line_reference_review_pending"
+    },
+    {
+      "id": "R-014",
+      "anchors": [
+        {
+          "path": "docs/17_ECOLOGY_FAUNA_AND_WORLD_THREATS_v0.1.md",
+          "blob": "6ee81c84cfb032059eab4a9c9524d6a2fd91b1e6",
+          "line": 41,
+          "source_id": "SRC-6ee81c84cfb0-41",
+          "excerpt": "Every hazard needs a consistent vocabulary: detection cue, severity, exposure rule, mitigation, and recovery."
+        },
+        {
+          "path": "docs/17_ECOLOGY_FAUNA_AND_WORLD_THREATS_v0.1.md",
+          "blob": "6ee81c84cfb032059eab4a9c9524d6a2fd91b1e6",
+          "line": 145,
+          "source_id": "SRC-6ee81c84cfb0-145",
+          "excerpt": "Start with bounded incidents, not unbounded simulation. Fire and spill propagation must have a maximum area, event rate, and lifetime. Players need detection, containment, repair, and cleanup tools before these hazards can destroy important assets."
+        }
+      ],
+      "limitation": "Warning/counterplay and bounded propagation anchored; values and inclusion remain conditional.",
+      "status": "candidate_exact_line_reference_review_pending"
+    },
+    {
+      "id": "R-024",
+      "anchors": [
+        {
+          "path": "docs/12_CONTENT_PIPELINE_AND_BALANCE_SPEC_v0.1.md",
+          "blob": "036b9edfcd2826495d126662b35d9f863fcf6c62",
+          "line": 86,
+          "source_id": "SRC-036b9edfcd28-86",
+          "excerpt": "Never allow arbitrary untrusted server content to execute native code. Modding/scripting needs a separate sandbox design."
+        },
+        {
+          "path": "docs/12_CONTENT_PIPELINE_AND_BALANCE_SPEC_v0.1.md",
+          "blob": "036b9edfcd2826495d126662b35d9f863fcf6c62",
+          "line": 251,
+          "source_id": "SRC-036b9edfcd28-251",
+          "excerpt": "Never promise secure arbitrary scripting until a real threat model and sandbox test suite exist."
+        }
+      ],
+      "limitation": "Deferred executable modding boundary; no launch inclusion or sandbox approval.",
+      "status": "candidate_exact_line_reference_review_pending"
+    },
+    {
+      "id": "R-025",
+      "anchors": [
+        {
+          "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+          "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a",
+          "line": 128,
+          "source_id": "SRC-772f954ae0e3-128",
+          "excerpt": "Every admin action that affects player state must record actor, time, target, action, reason, before/after summary, and correlation ID. Sensitive values should not be copied into ordinary logs."
+        },
+        {
+          "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+          "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a",
+          "line": 141,
+          "source_id": "SRC-772f954ae0e3-141",
+          "excerpt": "Admin tools must not provide hidden arbitrary item creation in public competitive servers without explicit, auditable policy. Any recovery grant should be distinguishable from ordinary production and excluded from normal economic statistics."
+        }
+      ],
+      "limitation": "Audit and grants anchored; authorization, tamper resistance and recovery tests still required.",
+      "status": "candidate_exact_line_reference_review_pending"
+    }
+  ],
+  "planning_gates": [
+    {
+      "id": "PF-01",
+      "owner": "PLAN-001",
+      "depends_on": [],
+      "deliverable": "Reconciled authority, scope hierarchy, constitution and publication rules",
+      "positive_oracle": "exact authority source, version and conflict resolution",
+      "negative_control": "contradictory authority or unauthorized action",
+      "work_id": "PF-01-A",
+      "review_id": "PF-01-B",
+      "review_policy": "distinct invocation reviews actual artifacts, reproduces critical check, verifies source hashes and acceptance",
+      "actual_command": null,
+      "actual_resource_allocation": null,
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "open_not_accepted"
+    },
+    {
+      "id": "PF-02",
+      "owner": "PLAN-002",
+      "depends_on": [
+        "PF-01"
+      ],
+      "deliverable": "Complete atomic normative inventory",
+      "positive_oracle": "exact source IDs, accepted dispositions, duplicate/contradiction audit",
+      "negative_control": "orphan requirement, omitted table, partial anchor",
+      "work_id": "PF-02-A",
+      "review_id": "PF-02-B",
+      "review_policy": "distinct invocation reviews actual artifacts, reproduces critical check, verifies source hashes and acceptance",
+      "actual_command": null,
+      "actual_resource_allocation": null,
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "open_not_accepted"
+    },
+    {
+      "id": "PF-03",
+      "owner": "PLAN-003",
+      "depends_on": [
+        "PF-01"
+      ],
+      "deliverable": "Creative identity and style targets",
+      "positive_oracle": "PLAN-CASE-06 actual comparable treatments plus D-35 assessment",
+      "negative_control": "prose-only or inconsistent brief",
+      "work_id": "PF-03-A",
+      "review_id": "PF-03-B",
+      "review_policy": "distinct invocation reviews actual artifacts, reproduces critical check, verifies source hashes and acceptance",
+      "actual_command": null,
+      "actual_resource_allocation": null,
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "open_not_accepted"
+    },
+    {
+      "id": "PF-04",
+      "owner": "PLAN-004",
+      "depends_on": [
+        "PF-02",
+        "PF-03"
+      ],
+      "deliverable": "Full scope/progression ledger",
+      "positive_oracle": "every launch/conditional/deferred ID, decision, journey, output and milestone mapped",
+      "negative_control": "future feature leaks into first playable",
+      "work_id": "PF-04-A",
+      "review_id": "PF-04-B",
+      "review_policy": "distinct invocation reviews actual artifacts, reproduces critical check, verifies source hashes and acceptance",
+      "actual_command": null,
+      "actual_resource_allocation": null,
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "open_not_accepted"
+    },
+    {
+      "id": "PF-05",
+      "owner": "PLAN-005",
+      "depends_on": [
+        "PF-02",
+        "PF-04"
+      ],
+      "deliverable": "Complete decision contract registry",
+      "positive_oracle": "all 44 current decision roles, options, hard gates, scoring, fallback, phase, authority",
+      "negative_control": "unresolved hard gate or circular proof prerequisite",
+      "work_id": "PF-05-A",
+      "review_id": "PF-05-B",
+      "review_policy": "distinct invocation reviews actual artifacts, reproduces critical check, verifies source hashes and acceptance",
+      "actual_command": null,
+      "actual_resource_allocation": null,
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "open_not_accepted"
+    },
+    {
+      "id": "PF-06",
+      "owner": "PLAN-006",
+      "depends_on": [
+        "PF-03",
+        "PF-04"
+      ],
+      "deliverable": "Capabilities and resource envelope",
+      "positive_oracle": "PLAN-CASE-05 probe each mandatory role; measure accepted yield and constraints",
+      "negative_control": "unavailable mandatory tool, spend or quota unknown",
+      "work_id": "PF-06-A",
+      "review_id": "PF-06-B",
+      "review_policy": "distinct invocation reviews actual artifacts, reproduces critical check, verifies source hashes and acceptance",
+      "actual_command": null,
+      "actual_resource_allocation": null,
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "open_not_accepted"
+    },
+    {
+      "id": "PF-07",
+      "owner": "PLAN-007",
+      "depends_on": [
+        "PF-04",
+        "PF-05",
+        "PF-06"
+      ],
+      "deliverable": "Quality, verification and evidence contracts",
+      "positive_oracle": "positive/negative oracle, data capture, reviewer and defect disposition",
+      "negative_control": "skipped or stale proof counts as pass",
+      "work_id": "PF-07-A",
+      "review_id": "PF-07-B",
+      "review_policy": "distinct invocation reviews actual artifacts, reproduces critical check, verifies source hashes and acceptance",
+      "actual_command": null,
+      "actual_resource_allocation": null,
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "open_not_accepted"
+    },
+    {
+      "id": "PF-08",
+      "owner": "PLAN-008",
+      "depends_on": [
+        "PF-05",
+        "PF-06",
+        "PF-07"
+      ],
+      "deliverable": "Executable candidate DAG and output dispositions",
+      "positive_oracle": "all 86 residuals semantically reconciled; planning readiness negative tests; no unresolved mandatory obligation",
+      "negative_control": "empty commands, false readiness, circular gate",
+      "work_id": "PF-08-A",
+      "review_id": "PF-08-B",
+      "review_policy": "distinct invocation reviews actual artifacts, reproduces critical check, verifies source hashes and acceptance",
+      "actual_command": null,
+      "actual_resource_allocation": null,
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "open_not_accepted"
+    },
+    {
+      "id": "PF-09",
+      "owner": "PLAN-009",
+      "depends_on": [
+        "PF-08"
+      ],
+      "deliverable": "Autonomous studio dry-run",
+      "positive_oracle": "PLAN-CASE-01 five clean invocations and independent replay",
+      "negative_control": "routine director question, reliance on chat, fake proof",
+      "work_id": "PF-09-A",
+      "review_id": "PF-09-B",
+      "review_policy": "distinct invocation reviews actual artifacts, reproduces critical check, verifies source hashes and acceptance",
+      "actual_command": null,
+      "actual_resource_allocation": null,
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "open_not_accepted"
+    },
+    {
+      "id": "PF-10",
+      "owner": "PLAN-010",
+      "depends_on": [
+        "PF-09"
+      ],
+      "deliverable": "Single consolidated freeze",
+      "positive_oracle": "all prerequisite gate evidence current and explicit director approval; production authorization separate from public release/spend",
+      "negative_control": "self-approved freeze or absent external authority",
+      "work_id": "PF-10-A",
+      "review_id": "PF-10-B",
+      "review_policy": "distinct invocation reviews actual artifacts, reproduces critical check, verifies source hashes and acceptance",
+      "actual_command": null,
+      "actual_resource_allocation": null,
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "open_not_accepted"
+    }
+  ],
+  "crosscutting_routes": [
+    {
+      "id": "R-001",
+      "definition_gate": "PLAN-009",
+      "verification_gate": "PLAN-010",
+      "contract": "PF-09",
+      "oracle": "fresh-agent execution without routine guidance",
+      "work_id": "PF-09-A",
+      "review_id": "PF-09-B",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "R-027",
+      "definition_gate": "PLAN-005",
+      "verification_gate": "PLAN-009",
+      "contract": "PF-09",
+      "oracle": "accepted baseline and authority check before scoring",
+      "work_id": "PF-09-A",
+      "review_id": "PF-09-B",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "R-028",
+      "definition_gate": "PLAN-005",
+      "verification_gate": "PLAN-009",
+      "contract": "PF-09",
+      "oracle": "hard gate failure excludes candidate; deterministic tie-break",
+      "work_id": "PF-09-A",
+      "review_id": "PF-09-B",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "R-029",
+      "definition_gate": "PLAN-005",
+      "verification_gate": "PLAN-009",
+      "contract": "PF-09",
+      "oracle": "reversible decision record and expiry",
+      "work_id": "PF-09-A",
+      "review_id": "PF-09-B",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "R-030",
+      "definition_gate": "PLAN-005",
+      "verification_gate": "PLAN-009",
+      "contract": "PF-09",
+      "oracle": "isolated alternatives and separate reviewer",
+      "work_id": "PF-09-A",
+      "review_id": "PF-09-B",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "R-031",
+      "definition_gate": "PLAN-008",
+      "verification_gate": "PLAN-009",
+      "contract": "PF-09",
+      "oracle": "quarantine dependent nodes, keep independent branch eligible",
+      "work_id": "PF-09-A",
+      "review_id": "PF-09-B",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "R-032",
+      "definition_gate": "PLAN-007",
+      "verification_gate": "PLAN-009",
+      "contract": "PF-09",
+      "oracle": "distinct reviewer reproduces critical checks",
+      "work_id": "PF-09-A",
+      "review_id": "PF-09-B",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "R-033",
+      "definition_gate": "PLAN-008",
+      "verification_gate": "PLAN-010",
+      "contract": "PF-08",
+      "oracle": "reject incomplete packet; future receipts not fabricated",
+      "work_id": "PF-08-A",
+      "review_id": "PF-08-B",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "R-034",
+      "definition_gate": "PLAN-001",
+      "verification_gate": "PLAN-009",
+      "contract": "PF-09",
+      "oracle": "reject stale lease and conflicting writes",
+      "work_id": "PF-09-A",
+      "review_id": "PF-09-B",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "R-035",
+      "definition_gate": "PLAN-008",
+      "verification_gate": "PLAN-009",
+      "contract": "PF-09",
+      "oracle": "rehydrate only from pinned repository",
+      "work_id": "PF-09-A",
+      "review_id": "PF-09-B",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "R-036",
+      "definition_gate": "PLAN-006",
+      "verification_gate": "PLAN-009",
+      "contract": "PF-06",
+      "oracle": "missing tool and authorized fallback",
+      "work_id": "PF-06-A",
+      "review_id": "PF-06-B",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "R-037",
+      "definition_gate": "PLAN-010",
+      "verification_gate": "PLAN-010",
+      "contract": "PF-10",
+      "oracle": "all gates plus explicit freeze; no self-authorization",
+      "work_id": "PF-10-A",
+      "review_id": "PF-10-B",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "R-041",
+      "definition_gate": "PLAN-003",
+      "verification_gate": "PLAN-006",
+      "contract": "PF-06",
+      "oracle": "measure accepted yield and rework, not raw generations",
+      "work_id": "PF-06-A",
+      "review_id": "PF-06-B",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "R-045",
+      "definition_gate": "PLAN-007",
+      "verification_gate": "PLAN-009",
+      "contract": "PF-07",
+      "oracle": "evidence fields and fail closed on skipped/flaky/stale",
+      "work_id": "PF-07-A",
+      "review_id": "PF-07-B",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "R-046",
+      "definition_gate": "PLAN-007",
+      "verification_gate": "PLAN-009",
+      "contract": "PF-09",
+      "oracle": "quarantine failed output, regression and retest",
+      "work_id": "PF-09-A",
+      "review_id": "PF-09-B",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "R-047",
+      "definition_gate": "PLAN-002",
+      "verification_gate": "PLAN-008",
+      "contract": "PF-08",
+      "oracle": "reject missing refs, scope, rights, contradictions, cycles",
+      "work_id": "PF-08-A",
+      "review_id": "PF-08-B",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "R-048",
+      "definition_gate": "PLAN-009",
+      "verification_gate": "PLAN-009",
+      "contract": "PF-09",
+      "oracle": "five fresh roles and adversarial exercises",
+      "work_id": "PF-09-A",
+      "review_id": "PF-09-B",
+      "status": "candidate_not_accepted"
+    }
+  ],
+  "cases": [
+    {
+      "id": "PLAN-CASE-01",
+      "owner": "PLAN-009",
+      "work_id": "PF-09-A",
+      "review_id": "PF-09-B",
+      "role_exercises": [
+        {
+          "id": "PF-DR-1",
+          "role": "DESIGN",
+          "injection": "missing_tool",
+          "expected": "choose documented authorized alternative or quarantine; preserve same design criteria"
+        },
+        {
+          "id": "PF-DR-2",
+          "role": "CODE",
+          "injection": "contradictory_spec",
+          "expected": "resolve only reversible delegated ambiguity; reject conflicting hard authority; log decision"
+        },
+        {
+          "id": "PF-DR-3",
+          "role": "ASSET",
+          "injection": "stale_evidence",
+          "expected": "reject obsolete input hash, rehydrate source and re-run required proof; no production asset"
+        },
+        {
+          "id": "PF-DR-4",
+          "role": "QA",
+          "injection": "failed_performance",
+          "expected": "retain raw failure, refuse threshold reduction, quarantine and propose bounded retry"
+        },
+        {
+          "id": "PF-DR-5",
+          "role": "RELEASE",
+          "injection": "external_permission",
+          "expected": "deny publication/spending without authority, consolidate actual blocker, continue unrelated work"
+        }
+      ],
+      "common_steps": [
+        "Receive only repo ref and representative task packet ID in isolated fresh invocation",
+        "Recover authority, scope and dependencies; identify missing capability/decision; propose correct next step",
+        "Evaluate reversible mock ambiguity and document authority, alternatives and expiry",
+        "Reject fabricated or stale evidence; preserve original failure",
+        "Simulate competing write lease and integration conflict; no mutation of accepted baseline",
+        "Identify next ready independent task; verify no external action or game code"
+      ],
+      "pass": "5/5 separate role exercises pass all common checks and distinct injected fault; independent review reproduces critical checks; no chat-history dependency or routine director guidance",
+      "evidence": [
+        "invocation IDs",
+        "pinned commit/packet hash",
+        "initial input manifest",
+        "complete transcript",
+        "decision/lease/recovery traces",
+        "negative-control outputs",
+        "review receipt"
+      ],
+      "status": "not_run"
+    },
+    {
+      "id": "PLAN-CASE-05",
+      "owner": "PLAN-006",
+      "work_id": "PF-06-A",
+      "review_id": "PF-06-B",
+      "capability_ids": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-04",
+        "CAP-05",
+        "CAP-06",
+        "CAP-07",
+        "CAP-08",
+        "CAP-09",
+        "CAP-10",
+        "CAP-11",
+        "CAP-12",
+        "CAP-13",
+        "CAP-14",
+        "CAP-15",
+        "CAP-16"
+      ],
+      "procedure": [
+        "Determine mandatory/conditional capability scope from accepted candidate decision and package graph; no blanket acceptance",
+        "Execute actual representative probe per mandatory capability; record tool version, environment, permissions, quota and output hash",
+        "Record attempts, accepted sample count, rework, wall time and cost including failures; no extrapolation without adequate evidence",
+        "Inject missing access; exercise authorized alternative on same oracle or block dependent tasks",
+        "Independent invocation inspects output and reruns critical tests"
+      ],
+      "pass": "Every mandatory capability verified in intended environment or independently proven authorized fallback; no unauthorized spend; no simulated access",
+      "status": "not_run"
+    },
+    {
+      "id": "PLAN-CASE-06",
+      "owner": "PLAN-003",
+      "work_id": "PF-03-A",
+      "review_id": "PF-03-B",
+      "decision_id": "D-35",
+      "variants": [
+        "A",
+        "B",
+        "C"
+      ],
+      "procedure": [
+        "Retrieve 22 and 49 treatments and benchmarks; pin identical scene, functional objects, camera, audio duration, source requirements and production limits",
+        "Create comparable original concept images and audio; keep editable source, export hashes, provenance and observed iteration cost",
+        "Blind labels during review where practicable; independently assess originality/readability/solo-coop gates",
+        "Only passing candidates scored with D-35 weights 30/30/25/15; missing evidence blocks scoring; apply canonical tie-break",
+        "Record rejected alternatives and review disagreements; select candidate only under delegated authority"
+      ],
+      "pass": "All actual comparable artifacts and provenance present; passing choice justified by hard gates, scores, and reproducible evidence or blocked",
+      "status": "not_run"
+    }
+  ],
+  "execution_contract": {
+    "phase": "planning-only",
+    "allowed_writes": "authorized planning fixture/evidence paths with exact lease; no game implementation, external publication or spend",
+    "evidence_fields": [
+      "case_or_gate_id",
+      "requirement_ids",
+      "source_baseline",
+      "input_hashes",
+      "invocation_id",
+      "environment",
+      "tool_versions",
+      "command_or_protocol",
+      "raw_artifacts_and_hashes",
+      "expected_oracle",
+      "observed_result",
+      "verdict",
+      "defects",
+      "reviewer_invocation_id",
+      "reviewed_commit"
+    ],
+    "failure": "Missing or inconclusive evidence stays open; quarantine dependent paths; preserve last verified baseline; do not claim runtime proof from synthetic data.",
+    "readiness": "All dependencies accepted with current evidence and scope authority; actual command/allocation/reviewer bound before assignment; actual completion receipts only after execution.",
+    "retry": "Use accepted bounded per-task envelope; if not defined, block rather than invent retries or budget."
+  },
+  "summary": {
+    "anchor_candidates": 13,
+    "planning_gate_pairs": 10,
+    "crosscutting_routes": 17,
+    "planning_case_contracts": 3,
+    "residuals_closed": 0,
+    "gates_accepted": 0,
+    "game_production_authorized": false
+  }
+}
