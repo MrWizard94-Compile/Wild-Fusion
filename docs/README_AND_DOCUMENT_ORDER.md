@@ -5,3 +5,5 @@ Master Plan v0.5 + draft autonomy addenda v0.6–v0.12. See [package index](00_P
 See 42–43 for capability requirements and draft production DAG. No production authorization.
 
 [Latest addendum v0.12](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.12.md); 44–45 asset ownership and semantic pilot.
+
+[Latest v0.13 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.13.md); 46–49 case contracts, task packets, readiness simulation and creative benchmarks. Draft only.

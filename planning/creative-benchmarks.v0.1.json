@@ -1,0 +1,182 @@
+{
+  "schema_version": "0.1",
+  "baseline": "531c2c6f82c6f356150e3f829cb04b3c080c2a5c",
+  "status": "textual_creative_briefs_not_visual_evidence",
+  "decision": "D-35",
+  "treatments": [
+    {
+      "id": "A",
+      "name": "Abandoned industrial frontier",
+      "environment": "Conifer terrace at morning; collapsed pump tower on distant ridge; old foundations partly swallowed by moss; short readable path to starter ore.",
+      "player": "Layered canvas workwear, salvaged service belt, amber enamel accents; distinguish tool and hand silhouettes.",
+      "machines": "Starter squat refractory smelter and exposed timber/steel bench; advanced precision cell enclosed in graphite steel with service ports.",
+      "poi": "Silent relay; once-functional infrastructure as environmental story, no mandatory lore puzzle.",
+      "audio": "Sparse wind, hollow metallic creaks; gradual rhythmic industrial motif.",
+      "palette": [
+        "#263238",
+        "#78836A",
+        "#C6A56D",
+        "#C9C5B8"
+      ],
+      "risk": "Generic post-abandonment sci-fi; avoid uniform rust and excessive ruin density."
+    },
+    {
+      "id": "B",
+      "name": "Fractured expedition",
+      "environment": "Same terrace and route; expedition cargo containers, downed modular relay, visible improvised camp and split supply caches.",
+      "player": "Expedition harness, bright safety patches, layered utility suit; no faction advantage.",
+      "machines": "Recombined transport modules and clearly labeled salvage interfaces; precision cell becomes clean standardized modular assembly.",
+      "poi": "Fractured logistics terminal showing alternate supply routes, no mandatory competition.",
+      "audio": "Sparse electronic signals and propulsive irregular rhythms; radio-like texture without voiced campaign.",
+      "palette": [
+        "#29323C",
+        "#ACAD9F",
+        "#D7B34B",
+        "#55778C"
+      ],
+      "risk": "May imply hard faction conflict or mandatory story; keep solo/co-op paths complete."
+    },
+    {
+      "id": "C",
+      "name": "Reclaiming wild",
+      "environment": "Same terrace and route; thick root growth, old elevated waterworks, reclaimed industrial frames; clear safe path and readable nodes.",
+      "player": "Weatherproof layered field suit, botanical green/stone palette, functional mask and survey rig.",
+      "machines": "Elevated moisture-resistant starter frames; advanced sealed precision housing, visible maintenance access and weather protection.",
+      "poi": "Old waterworks integrated into habitat; alternate route around environmental pressure.",
+      "audio": "Rich natural ambience balanced against low machine pulses; avoid masking warnings.",
+      "palette": [
+        "#263C37",
+        "#72856D",
+        "#B3A184",
+        "#D9D2B8"
+      ],
+      "risk": "Visual clutter and ecology overreach; no mandatory deep ecology or resource-gated gear."
+    }
+  ],
+  "benchmarks": [
+    {
+      "id": "QSC-01",
+      "name": "Starter terrace, daytime",
+      "control": "same camera 1.75m player reference, starter deposit, shelter, smelter and landmark",
+      "criteria": "Readable path, resource silhouettes, scale and workshop affordance; no hidden essential resource",
+      "status": "draft",
+      "capture_required": [
+        "actual runtime framebuffer and settings",
+        "frame timing and workload",
+        "UI state and input trace",
+        "audio mix/captions where relevant",
+        "independent rubric review"
+      ]
+    },
+    {
+      "id": "QSC-02",
+      "name": "Workshop, night",
+      "control": "same layout and lit service panels; idle, running, blocked, unpowered",
+      "criteria": "Legible navigation, ports and states with captions and non-color cues",
+      "status": "draft",
+      "capture_required": [
+        "actual runtime framebuffer and settings",
+        "frame timing and workload",
+        "UI state and input trace",
+        "audio mix/captions where relevant",
+        "independent rubric review"
+      ]
+    },
+    {
+      "id": "QSC-03",
+      "name": "Dense industrial hall",
+      "control": "same 100/500/1000 logical machine workload; actual rendered subset recorded",
+      "criteria": "Readable flow at close and distance, coherent materials, bounded frame/voice budgets",
+      "status": "draft",
+      "capture_required": [
+        "actual runtime framebuffer and settings",
+        "frame timing and workload",
+        "UI state and input trace",
+        "audio mix/captions where relevant",
+        "independent rubric review"
+      ]
+    },
+    {
+      "id": "QSC-04",
+      "name": "Wetland or geothermal route",
+      "control": "same safe path, warning and bypass, environmental effects normal/reduced",
+      "criteria": "Hazard readable, no hidden path or mandatory effects setting",
+      "status": "draft",
+      "capture_required": [
+        "actual runtime framebuffer and settings",
+        "frame timing and workload",
+        "UI state and input trace",
+        "audio mix/captions where relevant",
+        "independent rubric review"
+      ]
+    },
+    {
+      "id": "QSC-05",
+      "name": "Regional freight",
+      "control": "same two endpoints, freight vehicle, station and cargo interface",
+      "criteria": "Visual loading/handling, route feedback, readable signals, no cargo ambiguity",
+      "status": "draft",
+      "capture_required": [
+        "actual runtime framebuffer and settings",
+        "frame timing and workload",
+        "UI state and input trace",
+        "audio mix/captions where relevant",
+        "independent rubric review"
+      ]
+    },
+    {
+      "id": "QSC-06",
+      "name": "Shared construction/conflict recovery",
+      "control": "same two real clients, exposed non-core test structure, repair",
+      "criteria": "Legible permissions, damage, repair and recovery; no core-destruction assumption",
+      "status": "draft",
+      "capture_required": [
+        "actual runtime framebuffer and settings",
+        "frame timing and workload",
+        "UI state and input trace",
+        "audio mix/captions where relevant",
+        "independent rubric review"
+      ]
+    },
+    {
+      "id": "QSC-07",
+      "name": "Full player UI journey",
+      "control": "same starter objective, inventory, machine diagnosis, research and project view",
+      "criteria": "Consistent hierarchy, actual keyboard access, localized layout, clear next goal",
+      "status": "draft",
+      "capture_required": [
+        "actual runtime framebuffer and settings",
+        "frame timing and workload",
+        "UI state and input trace",
+        "audio mix/captions where relevant",
+        "independent rubric review"
+      ]
+    }
+  ],
+  "comparison": {
+    "same_brief": "same terrace topology, camera, player scale, machine dimensions, POI function, lighting variants and gameplay affordances; render original comparable environment/player/starter+advanced machine/POI concept and audio sample for each",
+    "weights": {
+      "distinctiveness": 30,
+      "gameplay_fit": 30,
+      "coherence": 25,
+      "production_feasibility": 15
+    },
+    "hard_gates": [
+      "original and rights-cleared",
+      "industrial states and ports readable",
+      "no mandatory faction/narrative gate",
+      "solo/co-op routes unchanged"
+    ],
+    "score_anchors": [
+      "0 absent or broken",
+      "1 unusable",
+      "2 below target",
+      "3 coherent and functional",
+      "4 polished across normal/failure states",
+      "5 excellent and repeatably evidenced"
+    ],
+    "minimum_candidate": 3,
+    "release_polish_target_candidate": 4,
+    "evidence": "Actual generated comparable visual/audio samples and reviewer required; no scores assigned."
+  }
+}

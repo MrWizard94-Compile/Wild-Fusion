@@ -1,0 +1,230 @@
+{
+  "baseline": "531c2c6f82c6f356150e3f829cb04b3c080c2a5c",
+  "result": {
+    "status": "synthetic_planning_simulation_only",
+    "assignment_cases": [
+      {
+        "name": "valid hypothetical assignment",
+        "expected_ready": true,
+        "id": "WP-101",
+        "ready": true,
+        "blockers": []
+      },
+      {
+        "name": "missing freeze",
+        "expected_ready": false,
+        "id": "WP-101",
+        "ready": false,
+        "blockers": [
+          "FREEZE_INVALID"
+        ]
+      },
+      {
+        "name": "stale dependency hash",
+        "expected_ready": false,
+        "id": "WP-101",
+        "ready": false,
+        "blockers": [
+          "DEPENDENCY_INVALID:WP-000"
+        ]
+      },
+      {
+        "name": "self-reviewed dependency",
+        "expected_ready": false,
+        "id": "WP-101",
+        "ready": false,
+        "blockers": [
+          "DEPENDENCY_INVALID:WP-000"
+        ]
+      },
+      {
+        "name": "missing capability",
+        "expected_ready": false,
+        "id": "WP-101",
+        "ready": false,
+        "blockers": [
+          "CAPABILITY_INVALID:CAP-02"
+        ]
+      },
+      {
+        "name": "expired capability",
+        "expected_ready": false,
+        "id": "WP-101",
+        "ready": false,
+        "blockers": [
+          "CAPABILITY_INVALID:CAP-02"
+        ]
+      },
+      {
+        "name": "unknown resource allocation",
+        "expected_ready": false,
+        "id": "WP-101",
+        "ready": false,
+        "blockers": [
+          "ALLOCATION_INVALID"
+        ]
+      },
+      {
+        "name": "exhausted budget",
+        "expected_ready": false,
+        "id": "WP-101",
+        "ready": false,
+        "blockers": [
+          "ALLOCATION_INVALID"
+        ]
+      },
+      {
+        "name": "unauthorized spending",
+        "expected_ready": false,
+        "id": "WP-101",
+        "ready": false,
+        "blockers": [
+          "ALLOCATION_INVALID"
+        ]
+      },
+      {
+        "name": "stale task binding",
+        "expected_ready": false,
+        "id": "WP-101",
+        "ready": false,
+        "blockers": [
+          "BINDING_INVALID"
+        ]
+      },
+      {
+        "name": "path escape",
+        "expected_ready": false,
+        "id": "WP-101",
+        "ready": false,
+        "blockers": [
+          "BINDING_INVALID"
+        ]
+      },
+      {
+        "name": "missing command binding",
+        "expected_ready": false,
+        "id": "WP-101",
+        "ready": false,
+        "blockers": [
+          "BINDING_INVALID"
+        ]
+      },
+      {
+        "name": "overlapping active lease",
+        "expected_ready": false,
+        "id": "WP-101",
+        "ready": false,
+        "blockers": [
+          "LEASE_CONFLICT:other"
+        ]
+      },
+      {
+        "name": "unrelated lease",
+        "expected_ready": true,
+        "id": "WP-101",
+        "ready": true,
+        "blockers": []
+      },
+      {
+        "name": "external publication denied",
+        "expected_ready": false,
+        "id": "WP-PUBLISH",
+        "ready": false,
+        "blockers": [
+          "EXTERNAL_AUTHORIZATION_MISSING"
+        ]
+      },
+      {
+        "name": "publication authorized hypothetically",
+        "expected_ready": true,
+        "id": "WP-PUBLISH",
+        "ready": true,
+        "blockers": []
+      }
+    ],
+    "decision_cases": [
+      {
+        "name": "hard gate beats score",
+        "expected": "B",
+        "selected": "B",
+        "disposition": "synthetic_selection_only",
+        "ranked": [
+          {
+            "id": "B",
+            "weighted": 3
+          }
+        ]
+      },
+      {
+        "name": "all candidates fail",
+        "expected": null,
+        "selected": null,
+        "disposition": "blocked_no_passing_option",
+        "ranked": []
+      },
+      {
+        "name": "risk before default",
+        "expected": "B",
+        "selected": "B",
+        "disposition": "synthetic_selection_only",
+        "ranked": [
+          {
+            "id": "B",
+            "weighted": 3
+          },
+          {
+            "id": "A",
+            "weighted": 3
+          }
+        ]
+      },
+      {
+        "name": "default on equal risk/cost/score",
+        "expected": "A",
+        "selected": "A",
+        "disposition": "synthetic_selection_only",
+        "ranked": [
+          {
+            "id": "A",
+            "weighted": 3
+          },
+          {
+            "id": "B",
+            "weighted": 3
+          }
+        ]
+      },
+      {
+        "name": "lexical tie-break",
+        "expected": "B",
+        "selected": "B",
+        "disposition": "synthetic_selection_only",
+        "ranked": [
+          {
+            "id": "B",
+            "weighted": 3
+          },
+          {
+            "id": "C",
+            "weighted": 3
+          }
+        ]
+      },
+      {
+        "name": "missing score rejected",
+        "expected": "B",
+        "selected": "B",
+        "disposition": "synthetic_selection_only",
+        "ranked": [
+          {
+            "id": "B",
+            "weighted": 3
+          }
+        ]
+      }
+    ],
+    "production_ready": 0,
+    "production_evaluated": 86
+  },
+  "limitations": "Synthetic data only; no actual capability or permission proof, external Node replay and independent review pending."
+}

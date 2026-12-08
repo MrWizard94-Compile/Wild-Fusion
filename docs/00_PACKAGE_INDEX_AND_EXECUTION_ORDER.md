@@ -181,3 +181,5 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 [46 First-playable requirements and test cases](46_FIRST_PLAYABLE_REQUIREMENTS_AND_TEST_CASES_v0.1.md), structured registries under planning/. No runtime testing or implementation.
 
 [47 Agent task packets and evidence](47_AGENT_TASK_PACKETS_AND_EVIDENCE_CONTRACT_v0.1.md). Five draft templates; no assigned work.
+
+[48 readiness simulation](48_READINESS_AND_DECISION_SIMULATION_v0.1.md), [49 creative benchmarks](49_CREATIVE_TREATMENTS_AND_QUALITY_BENCHMARKS_v0.1.md), [v0.13 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.13.md). No production freeze.
