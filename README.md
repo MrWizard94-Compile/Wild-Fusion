@@ -163,3 +163,6 @@ Candidate definitions only; no production lock or implementation evidence.
 - [53 Game-design semantic reconciliation](docs/53_GAME_DESIGN_SEMANTIC_RECONCILIATION_v0.1.md), [requirements v0.5](planning/requirements.v0.5.json), [tests v0.4](planning/tests.v0.4.json), [bindings v0.3](planning/work-package-bindings.v0.3.json), [GDD reconciliation](planning/gdd-reconciliation.v0.1.json).
 
 - [54 Release scope and catalog acceptance](docs/54_RELEASE_SCOPE_AND_CATALOG_ACCEPTANCE_v0.1.md), [release manifest](planning/release-scope.v0.1.json), [catalog assertions](planning/catalog-assertions.v0.1.json).
+
+- [55 Machine UI, research and repair reconciliation](docs/55_MACHINE_UI_RESEARCH_AND_REPAIR_RECONCILIATION_v0.1.md), [domain contracts](planning/domain-reconciliation.v0.1.json), [extended cases v0.2](planning/extended-test-cases.v0.2.json), [bindings v0.4](planning/work-package-bindings.v0.4.json).
+- [Autonomy addendum v0.15](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.15.md). Draft; no game implementation authorized.
