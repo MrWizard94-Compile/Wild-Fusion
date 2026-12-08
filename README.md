@@ -3,7 +3,7 @@
 **Project:** Wild Fusion  
 **Repository:** `MrWizard94-Compile/Wild-Fusion`  
 **Repository purpose:** Canonical product, game-design, technical, and production-planning documentation.  
-**Planning baseline:** Master Plan v0.5 and supporting specifications v0.1–v0.2.  
+**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addendum v0.6 and supporting specifications.  
 **Status:** Preproduction planning; no engine, networking stack, content scale, or production milestone is approved solely by these documents.
 
 ## Vision
@@ -26,7 +26,9 @@ The design combines deep factory automation, first-person 3D construction and ex
 
 | Document | Purpose |
 |---|---|
-| [00 — Master Plan v0.4](docs/00_MASTER_PLAN_v0.4.md) | Consolidated end-to-end plan |
+| [00 — Master Plan v0.5](docs/00_MASTER_PLAN_v0.5.md) | Current consolidated end-to-end plan |
+| [00 — Master Plan v0.4](docs/00_MASTER_PLAN_v0.4.md) | Historical baseline |
+| [00 — AI autonomy addendum v0.6](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.6.md) | Proposed autonomous production extension |
 | [01 — Project Charter](docs/01_PROJECT_CHARTER_v0.1.md) | Product authority and governance |
 | [02 — First Playable Specification](docs/02_FIRST_PLAYABLE_SPEC_v0.1.md) | First playable scope and acceptance |
 | [03 — Technical Proof-of-Technology](docs/03_TECHNICAL_PROOF_OF_TECHNOLOGY_v0.1.md) | Engine and architecture experiments |
@@ -48,7 +50,11 @@ The design combines deep factory automation, first-person 3D construction and ex
 | [19 — Audio-Visual Feedback and Accessibility](docs/19_AUDIOVISUAL_FEEDBACK_ACCESSIBILITY_AND_PRESENTATION_v0.1.md) | Presentation, diagnostics, accessibility and localization |
 | [20 — Systems Integration and Sequencing](docs/20_SYSTEMS_INTEGRATION_AND_IMPLEMENTATION_SEQUENCING_v0.1.md) | Dependencies, invariants and vertical slices |
 
-## Current planning baseline\n\nThe current consolidated baseline is [Master Plan v0.5](docs/00_MASTER_PLAN_v0.5.md). Documents 14–20 expand long-term design and production requirements but do not enlarge the first playable. The decision register v0.2 identifies unresolved choices and required evidence.\n\n## Authority and status
+## Current planning baseline
+
+The current consolidated baseline is [Master Plan v0.5](docs/00_MASTER_PLAN_v0.5.md). Documents 14–20 expand long-term design and production requirements but do not enlarge the first playable. The decision register v0.2 identifies unresolved choices and required evidence.
+
+## Authority and status
 
 These files are planning specifications, not evidence that proposed systems have been implemented or technically validated. The Project Charter governs product identity and scope governance. The First Playable Specification governs first-playable scope. The Technical Proof-of-Technology results and approved architecture decisions must govern final technology selection. Provisional values remain tunable until validated.
 
@@ -62,3 +68,13 @@ When documents conflict, use the authority and conflict-resolution rules in the 
 - Do not add an engine, library, performance, player-count, or schedule commitment without evidence and a recorded decision.
 - Do not treat future-scope catalog items as first-playable requirements.
 - Do not add a license until the project owner explicitly selects one.
+
+## AI-native production planning
+
+The director has specified AI-only production labor and autonomous execution after the complete plan is approved. The [v0.6 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.6.md) introduces the following drafts; the current charter and first-playable scope remain authoritative until governance is reconciled.
+
+- [21 AUTONOMOUS AI STUDIO AND DECISION AUTHORITY](docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md)
+- [22 CREATIVE DIRECTION AND FULL GAME SCOPE](docs/22_CREATIVE_DIRECTION_AND_FULL_GAME_SCOPE_v0.1.md)
+- [23 AI CONTENT FACTORY AND ART PRODUCTION](docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md)
+- [24 FULL RELEASE QUALITY AND AUTONOMOUS VERIFICATION](docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md)
+- [25 PLANNING COMPILER AND WORK PACKAGE REGISTRY](docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md)

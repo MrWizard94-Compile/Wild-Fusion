@@ -138,3 +138,12 @@ Use document 20 as the integration checklist. No system is implementation-ready 
 ## Package version 0.2 scope note
 
 Documents 14–20 extend the long-term game design and production architecture. They do not expand the approved first-playable scope. The first playable remains controlled by document 02 and the Project Charter.
+
+## AI autonomy planning extension (draft v0.6)
+
+Read [the autonomy addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.6.md) and documents 21–25 before any production authorization. Execute PLAN-001–PLAN-010 in document 25. Existing scope and evidence gates remain intact; reconcile approval authority explicitly before freezing the complete plan.
+- [21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md](21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md)
+- [22_CREATIVE_DIRECTION_AND_FULL_GAME_SCOPE_v0.1.md](22_CREATIVE_DIRECTION_AND_FULL_GAME_SCOPE_v0.1.md)
+- [23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md](23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md)
+- [24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md](24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md)
+- [25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md](25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md)
