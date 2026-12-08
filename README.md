@@ -1,6 +1,7 @@
 # Wild Fusion
 
-**Current planning entry point (v0.16):** [Candidate baseline and open gates](docs/62_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.1.md) · [Pinned registry manifest](planning/current-baseline.v0.16.json). This is not a production freeze.
+**Current planning entry point (v0.17):** [Candidate baseline and open gates](docs/68_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.2.md) · [Pinned registry manifest](planning/current-baseline.v0.17.json). Not a production freeze.
+
 
 **Project:** Wild Fusion  
 **Repository:** `MrWizard94-Compile/Wild-Fusion`  
@@ -191,3 +192,5 @@ Candidate definitions only; no production lock or implementation evidence.
 - [66 Freight capital cost reconciliation](docs/66_FREIGHT_CAPITAL_COST_RECONCILIATION_v0.1.md), [revised economy fixture](planning/economy-fixture.v0.2.json), [report](planning/economy-report.v0.2.json), [reproduction tool](planning/tools/economy-ledger-v0.2.mjs), [player conflict contract v0.2](planning/player-conflict-contracts.v0.2.json).
 
 - [67 Player and freight milestone reconciliation](docs/67_PLAYER_AND_FREIGHT_MILESTONE_RECONCILIATION_v0.1.md), [milestone bindings v0.3](planning/milestone-acceptance-bindings.v0.3.json).
+
+- [68 Current candidate planning baseline](docs/68_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.2.md), [v0.17 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.17.md).

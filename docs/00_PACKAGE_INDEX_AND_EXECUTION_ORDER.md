@@ -1,6 +1,7 @@
 # WILD FUSION
 
-**Current candidate registry selection:** [62 baseline](62_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.1.md) and [manifest](../planning/current-baseline.v0.16.json). Prior sections retained as history; no automatic authority.
+**Current candidate registry selection:** [68 baseline](68_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.2.md) and [manifest](../planning/current-baseline.v0.17.json). Prior sections historical; no freeze.
+
 ## Detailed Systems Design Package — Read Me and Execution Order
 
 **Package version:** 0.2  
@@ -221,3 +222,5 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 [66 freight capital cost](66_FREIGHT_CAPITAL_COST_RECONCILIATION_v0.1.md); candidate arithmetic, not game implementation.
 
 [67 Player and freight milestone reconciliation](67_PLAYER_AND_FREIGHT_MILESTONE_RECONCILIATION_v0.1.md).
+
+[68 Current candidate baseline](68_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.2.md); [v0.17 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.17.md).
