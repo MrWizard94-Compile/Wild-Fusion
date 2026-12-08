@@ -1,6 +1,6 @@
 # WILD FUSION
 
-**Current candidate registry selection:** [77 baseline](77_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.5.md) and [manifest](../planning/current-baseline.v0.20.json). Prior sections historical; no freeze.
+**Current candidate registry selection:** [79 baseline](79_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.6.md) and [manifest](../planning/current-baseline.v0.21.json). Prior sections historical; no freeze.
 
 
 ## Detailed Systems Design Package — Read Me and Execution Order
@@ -245,3 +245,7 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 ## AI-native planning increment v0.20
 
 [76 Staged geography and shared haul](76_STAGED_GEOGRAPHY_AND_SHARED_HAUL_v0.1.md), [77 current candidate baseline](77_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.5.md), [v0.20 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.20.md). Synthetic planning only.
+
+## AI-native planning increment v0.21
+
+[78 Fair resource placement and spawn contract](78_FAIR_RESOURCE_PLACEMENT_AND_SPAWN_CONTRACT_v0.1.md), [79 current candidate baseline](79_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.6.md), [v0.21 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.21.md). Synthetic planning only; no accepted fairness policy.

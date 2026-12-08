@@ -1,6 +1,6 @@
 # Wild Fusion
 
-**Current planning entry point (v0.20):** [Candidate baseline and open gates](docs/77_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.5.md) · [Pinned registry manifest](planning/current-baseline.v0.20.json). Not a production freeze.
+**Current planning entry point (v0.21):** [Candidate baseline and open gates](docs/79_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.6.md) · [Pinned registry manifest](planning/current-baseline.v0.21.json). Not a production freeze.
 
 
 
@@ -219,3 +219,8 @@ Candidate definitions only; no production lock or implementation evidence.
 
 - [76 Staged geography and shared haul](docs/76_STAGED_GEOGRAPHY_AND_SHARED_HAUL_v0.1.md), [fixture](planning/staged-geography-fixture.v0.1.json), [report and evidence shards](planning/staged-geography-report.v0.1.json), [tool](planning/tools/staged-geography-screen.mjs).
 - [77 Current candidate baseline](docs/77_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.5.md), [v0.20 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.20.md).
+
+## Planning increment v0.21
+
+- [78 Fair resource placement and spawn contract](docs/78_FAIR_RESOURCE_PLACEMENT_AND_SPAWN_CONTRACT_v0.1.md), [fixture](planning/fairness-fixture.v0.1.json), [report and evidence shards](planning/fairness-report.v0.1.json), [tool](planning/tools/fairness-screen.mjs).
+- [79 Current candidate baseline](docs/79_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.6.md), [v0.21 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.21.md).
