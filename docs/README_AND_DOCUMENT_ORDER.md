@@ -1,6 +1,7 @@
 # Wild Fusion — Document order
 
-**Start here:** [Current candidate baseline v0.17](68_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.2.md) and [registry manifest](../planning/current-baseline.v0.17.json). No freeze.
+**Start here:** [Current candidate baseline v0.18](73_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.3.md) and [registry manifest](../planning/current-baseline.v0.18.json). No freeze.
+
 
 
 Master Plan v0.5 + draft autonomy addenda v0.6–v0.12. See [package index](00_PACKAGE_INDEX_AND_EXECUTION_ORDER.md) and [root README](../README.md) for full links. Read 00–06 first, 07–20 domain specs, 21–27 autonomy and decisions, 28–31 source/scope, 32–34 industrial, 35–38 world/player/presentation and integration, 39–40 integration resolutions and economy arithmetic. [Latest addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.11.md). Historical versions preserved; proposed charter v0.2 effective only at final freeze. 02 controls M6 scope. No game implementation before PLAN-010.
@@ -16,3 +17,5 @@ See 42–43 for capability requirements and draft production DAG. No production 
 [Latest v0.16 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.16.md).
 
 [Latest v0.17 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.17.md).
+
+[Latest v0.18 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.18.md).

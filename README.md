@@ -1,6 +1,7 @@
 # Wild Fusion
 
-**Current planning entry point (v0.17):** [Candidate baseline and open gates](docs/68_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.2.md) · [Pinned registry manifest](planning/current-baseline.v0.17.json). Not a production freeze.
+**Current planning entry point (v0.18):** [Candidate baseline and open gates](docs/73_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.3.md) · [Pinned registry manifest](planning/current-baseline.v0.18.json). Not a production freeze.
+
 
 
 **Project:** Wild Fusion  
@@ -204,3 +205,5 @@ Candidate definitions only; no production lock or implementation evidence.
 - [71 Coarse spatial resource access](docs/71_COARSE_SPATIAL_RESOURCE_ACCESS_SCREEN_v0.1.md), [fixture](planning/spatial-access-fixture.v0.1.json), [report](planning/spatial-access-report.v0.1.json), [tool](planning/tools/spatial-access-screen.mjs).
 
 - [72 Stage demand and player session progression](docs/72_STAGE_DEMAND_AND_PLAYER_SESSION_PROGRESSION_v0.1.md), [world progression contract](planning/world-progression-contract.v0.1.json), [staged fixture](planning/staged-demand-fixture.v0.1.json), [report](planning/staged-demand-report.v0.1.json), [tool](planning/tools/staged-demand-screen.mjs), [cases v0.7](planning/extended-test-cases.v0.7.json), [bindings v0.12](planning/work-package-bindings.v0.12.json), [milestone bindings v0.4](planning/milestone-acceptance-bindings.v0.4.json).
+
+- [73 Current candidate baseline](docs/73_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.3.md), [v0.18 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.18.md).

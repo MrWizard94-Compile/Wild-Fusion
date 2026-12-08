@@ -1,6 +1,7 @@
 # WILD FUSION
 
-**Current candidate registry selection:** [68 baseline](68_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.2.md) and [manifest](../planning/current-baseline.v0.17.json). Prior sections historical; no freeze.
+**Current candidate registry selection:** [73 baseline](73_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.3.md) and [manifest](../planning/current-baseline.v0.18.json). Prior sections historical; no freeze.
+
 
 ## Detailed Systems Design Package — Read Me and Execution Order
 
@@ -234,3 +235,5 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 [71 Coarse spatial resource access screen](71_COARSE_SPATIAL_RESOURCE_ACCESS_SCREEN_v0.1.md). Planning-only.
 
 [72 Stage demand and session progression](72_STAGE_DEMAND_AND_PLAYER_SESSION_PROGRESSION_v0.1.md). Candidate, no runtime.
+
+[73 Current candidate baseline](73_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.3.md); [v0.18 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.18.md).
