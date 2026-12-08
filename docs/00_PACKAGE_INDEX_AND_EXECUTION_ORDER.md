@@ -1,4 +1,6 @@
 # WILD FUSION
+
+**Current candidate registry selection:** [62 baseline](62_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.1.md) and [manifest](../planning/current-baseline.v0.16.json). Prior sections retained as history; no automatic authority.
 ## Detailed Systems Design Package — Read Me and Execution Order
 
 **Package version:** 0.2  
@@ -207,3 +209,5 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 [58 structural geometry](58_STRUCTURAL_GEOMETRY_AND_SUPPORT_CONTRACT_v0.1.md), [59 dispatch/rail](59_TRANSPORT_DISPATCH_AND_RAIL_CONTRACT_v0.1.md), [60 ecology/events](60_ENVIRONMENTAL_INCIDENT_AND_ECOLOGY_CONTRACT_v0.1.md). Candidate, no implementation.
 
 [61 Finite reserves and resource stress fixture](61_FINITE_RESERVES_AND_RESOURCE_STRESS_FIXTURE_v0.1.md). Arithmetic only, no production authorized.
+
+[62 current candidate baseline](62_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.1.md); [v0.16 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.16.md).

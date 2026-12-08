@@ -1,5 +1,7 @@
 # Wild Fusion
 
+**Current planning entry point (v0.16):** [Candidate baseline and open gates](docs/62_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.1.md) · [Pinned registry manifest](planning/current-baseline.v0.16.json). This is not a production freeze.
+
 **Project:** Wild Fusion  
 **Repository:** `MrWizard94-Compile/Wild-Fusion`  
 **Repository purpose:** Canonical product, game-design, technical, and production-planning documentation.  
@@ -177,3 +179,5 @@ Candidate definitions only; no production lock or implementation evidence.
 
 - [61 Finite reserves and resource stress fixture](docs/61_FINITE_RESERVES_AND_RESOURCE_STRESS_FIXTURE_v0.1.md), [contract](planning/resource-sustainability-contract.v0.1.json), [fixture](planning/resource-sustainability-fixture.v0.1.json), [report](planning/resource-sustainability-report.v0.1.json), [tool](planning/tools/resource-sustainability.mjs).
 - [Cases v0.5](planning/extended-test-cases.v0.5.json), [bindings v0.8](planning/work-package-bindings.v0.8.json), [milestone bindings v0.2](planning/milestone-acceptance-bindings.v0.2.json).
+
+- [62 Current candidate planning baseline](docs/62_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.1.md), [v0.16 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.16.md).
