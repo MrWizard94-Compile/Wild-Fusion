@@ -168,3 +168,7 @@ Candidate definitions only; no production lock or implementation evidence.
 - [Autonomy addendum v0.15](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.15.md). Draft; no game implementation authorized.
 
 - [56 Milestone acceptance bindings](docs/56_MILESTONE_ACCEPTANCE_BINDINGS_v0.1.md), [scope v0.2](planning/release-scope.v0.2.json), [assertions v0.2](planning/catalog-assertions.v0.2.json), [cases v0.3](planning/extended-test-cases.v0.3.json), [bindings v0.5](planning/work-package-bindings.v0.5.json), [packets v0.2](planning/task-packets.v0.2.json), [gate bindings](planning/milestone-acceptance-bindings.v0.1.json).
+
+## Planning increment v0.16
+
+- [57 Construction, transport and ecology requirements](docs/57_CONSTRUCTION_TRANSPORT_ECOLOGY_REQUIREMENTS_v0.1.md), [requirements v0.6](planning/requirements.v0.6.json), [tests v0.5](planning/tests.v0.5.json), [bindings v0.6](planning/work-package-bindings.v0.6.json). Draft.

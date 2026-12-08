@@ -199,3 +199,7 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 [55 machine UI/research/repair](55_MACHINE_UI_RESEARCH_AND_REPAIR_RECONCILIATION_v0.1.md), [v0.15 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.15.md). Candidate only.
 
 [56 Milestone acceptance bindings](56_MILESTONE_ACCEPTANCE_BINDINGS_v0.1.md); latest overlays referenced therein.
+
+## AI-native planning increment v0.16
+
+[57 Construction, transport and ecology requirements](57_CONSTRUCTION_TRANSPORT_ECOLOGY_REQUIREMENTS_v0.1.md). Draft.
