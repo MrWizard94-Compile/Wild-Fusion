@@ -1,0 +1,6536 @@
+{
+  "status": "arithmetic_fixture_executed_not_gameplay",
+  "stages": [
+    {
+      "id": "S0_arrival",
+      "raw_increment": {
+        "resource.wood": 30,
+        "resource.stone": 9,
+        "resource.scrap": 4
+      },
+      "serial_work_seconds": 59,
+      "generator_coal": 0,
+      "vehicle_coal": 0,
+      "cumulative": {
+        "stock": {
+          "resource.wood": 0,
+          "resource.stone": 1,
+          "resource.scrap": 0
+        },
+        "raw": {
+          "resource.wood": 30,
+          "resource.stone": 9,
+          "resource.scrap": 4
+        },
+        "built": {
+          "machine.workbench": 1,
+          "build.foundation": 2,
+          "build.wall": 2,
+          "build.opening": 1,
+          "build.storage": 1
+        },
+        "tech": [
+          "technology.starter"
+        ],
+        "batches": {},
+        "gatherSeconds": 59,
+        "processSeconds": 0,
+        "researchSeconds": 0,
+        "poweredSeconds": 0,
+        "energyKwh": 0,
+        "generatorCoal": 0,
+        "vehicleCoal": 0,
+        "serialWorkSeconds": 59
+      }
+    },
+    {
+      "id": "S1_workshop",
+      "raw_increment": {
+        "resource.wood": 6,
+        "resource.stone": 12,
+        "resource.scrap": 16,
+        "resource.iron_ore": 44,
+        "resource.coal": 15,
+        "resource.copper_ore": 8
+      },
+      "serial_work_seconds": 518,
+      "generator_coal": 2,
+      "vehicle_coal": 0,
+      "cumulative": {
+        "stock": {
+          "resource.wood": 0,
+          "resource.stone": 1,
+          "resource.scrap": 1,
+          "resource.iron_ore": 0,
+          "resource.coal": 0,
+          "material.iron_ingot": 2,
+          "resource.copper_ore": 0,
+          "material.copper_ingot": 0,
+          "component.wire": 0,
+          "component.mechanical_parts": 6,
+          "component.conveyor_segment": 0,
+          "component.basic_circuit": 2
+        },
+        "raw": {
+          "resource.wood": 36,
+          "resource.stone": 21,
+          "resource.scrap": 20,
+          "resource.iron_ore": 44,
+          "resource.coal": 15,
+          "resource.copper_ore": 8
+        },
+        "built": {
+          "machine.workbench": 1,
+          "build.foundation": 2,
+          "build.wall": 2,
+          "build.opening": 1,
+          "build.storage": 1,
+          "machine.smelter": 1,
+          "machine.generator": 1,
+          "machine.extractor": 1,
+          "machine.assembler": 1,
+          "build.power_node": 2,
+          "build.conveyor": 4
+        },
+        "tech": [
+          "technology.starter"
+        ],
+        "batches": {
+          "recipe.iron_ingot": 11,
+          "recipe.copper_ingot": 2,
+          "recipe.wire": 8,
+          "recipe.mechanical_parts": 8,
+          "recipe.conveyor_segment": 2,
+          "recipe.basic_circuit": 2
+        },
+        "gatherSeconds": 183,
+        "processSeconds": 394,
+        "researchSeconds": 0,
+        "poweredSeconds": 100,
+        "energyKwh": 0.0911,
+        "generatorCoal": 2,
+        "vehicleCoal": 0,
+        "serialWorkSeconds": 577
+      }
+    },
+    {
+      "id": "S2_settlement",
+      "raw_increment": {
+        "resource.wood": 12,
+        "resource.scrap": 4,
+        "resource.iron_ore": 72,
+        "resource.coal": 24,
+        "resource.copper_ore": 8
+      },
+      "serial_work_seconds": 786,
+      "generator_coal": 3,
+      "vehicle_coal": 0,
+      "cumulative": {
+        "stock": {
+          "resource.wood": 0,
+          "resource.stone": 1,
+          "resource.scrap": 1,
+          "resource.iron_ore": 0,
+          "resource.coal": 1,
+          "material.iron_ingot": 2,
+          "resource.copper_ore": 0,
+          "material.copper_ingot": 2,
+          "component.wire": 0,
+          "component.mechanical_parts": 0,
+          "component.conveyor_segment": 0,
+          "component.basic_circuit": 0,
+          "material.iron_plate": 0,
+          "component.machine_frame": 0,
+          "material.plank": 8
+        },
+        "raw": {
+          "resource.wood": 48,
+          "resource.stone": 21,
+          "resource.scrap": 24,
+          "resource.iron_ore": 116,
+          "resource.coal": 39,
+          "resource.copper_ore": 16
+        },
+        "built": {
+          "machine.workbench": 1,
+          "build.foundation": 2,
+          "build.wall": 2,
+          "build.opening": 1,
+          "build.storage": 1,
+          "machine.smelter": 1,
+          "machine.generator": 1,
+          "machine.extractor": 1,
+          "machine.assembler": 1,
+          "build.power_node": 2,
+          "build.conveyor": 4,
+          "machine.research_lab": 1,
+          "machine.press": 1,
+          "machine.lathe": 1,
+          "machine.sawmill": 1,
+          "build.bulk_storage": 1,
+          "build.belt_splitter": 1,
+          "build.belt_merger": 1
+        },
+        "tech": [
+          "technology.starter",
+          "technology.fabrication"
+        ],
+        "batches": {
+          "recipe.iron_ingot": 29,
+          "recipe.copper_ingot": 4,
+          "recipe.wire": 14,
+          "recipe.mechanical_parts": 22,
+          "recipe.conveyor_segment": 2,
+          "recipe.basic_circuit": 4,
+          "recipe.iron_plate": 7,
+          "recipe.machine_frame": 1,
+          "recipe.plank": 2
+        },
+        "gatherSeconds": 353,
+        "processSeconds": 980,
+        "researchSeconds": 30,
+        "poweredSeconds": 298,
+        "energyKwh": 0.3017,
+        "generatorCoal": 5,
+        "vehicleCoal": 0,
+        "serialWorkSeconds": 1363
+      }
+    },
+    {
+      "id": "S3_regional",
+      "raw_increment": {
+        "resource.stone": 57,
+        "resource.iron_ore": 200,
+        "resource.coal": 111,
+        "resource.copper_ore": 32,
+        "resource.limestone": 18,
+        "resource.water": 20
+      },
+      "serial_work_seconds": 3313,
+      "generator_coal": 26,
+      "vehicle_coal": 4,
+      "cumulative": {
+        "stock": {
+          "resource.wood": 0,
+          "resource.stone": 0,
+          "resource.scrap": 1,
+          "resource.iron_ore": 0,
+          "resource.coal": 0,
+          "material.iron_ingot": 0,
+          "resource.copper_ore": 0,
+          "material.copper_ingot": 0,
+          "component.wire": 0,
+          "component.mechanical_parts": 0,
+          "component.conveyor_segment": 0,
+          "component.basic_circuit": 0,
+          "material.iron_plate": 0,
+          "component.machine_frame": 0,
+          "material.plank": 8,
+          "material.iron_rod": 0,
+          "material.steel_ingot": 0,
+          "component.gear": 0,
+          "component.motor": 0,
+          "resource.limestone": 2,
+          "material.cement": 2,
+          "resource.water": 0,
+          "material.concrete": 8
+        },
+        "raw": {
+          "resource.wood": 48,
+          "resource.stone": 78,
+          "resource.scrap": 24,
+          "resource.iron_ore": 316,
+          "resource.coal": 150,
+          "resource.copper_ore": 48,
+          "resource.limestone": 18,
+          "resource.water": 20
+        },
+        "built": {
+          "machine.workbench": 1,
+          "build.foundation": 2,
+          "build.wall": 2,
+          "build.opening": 1,
+          "build.storage": 1,
+          "machine.smelter": 1,
+          "machine.generator": 1,
+          "machine.extractor": 1,
+          "machine.assembler": 1,
+          "build.power_node": 2,
+          "build.conveyor": 4,
+          "machine.research_lab": 1,
+          "machine.press": 1,
+          "machine.lathe": 1,
+          "machine.sawmill": 1,
+          "build.bulk_storage": 1,
+          "build.belt_splitter": 1,
+          "build.belt_merger": 1,
+          "machine.alloy_furnace": 1,
+          "machine.survey_station": 1,
+          "machine.kiln": 1,
+          "machine.concrete_mixer": 1,
+          "machine.freight_depot": 2,
+          "vehicle.utility_cart": 1,
+          "vehicle.freight_truck": 1,
+          "build.road_segment": 4
+        },
+        "tech": [
+          "technology.starter",
+          "technology.fabrication",
+          "technology.survey",
+          "technology.metallurgy",
+          "technology.grid",
+          "technology.freight"
+        ],
+        "batches": {
+          "recipe.iron_ingot": 79,
+          "recipe.copper_ingot": 12,
+          "recipe.wire": 48,
+          "recipe.mechanical_parts": 52,
+          "recipe.conveyor_segment": 2,
+          "recipe.basic_circuit": 14,
+          "recipe.iron_plate": 42,
+          "recipe.machine_frame": 11,
+          "recipe.plank": 2,
+          "recipe.iron_rod": 10,
+          "recipe.steel_ingot": 12,
+          "recipe.gear": 6,
+          "recipe.motor": 6,
+          "recipe.cement": 4,
+          "recipe.concrete": 10
+        },
+        "gatherSeconds": 873,
+        "processSeconds": 3598,
+        "researchSeconds": 205,
+        "poweredSeconds": 1829,
+        "energyKwh": 2.3756,
+        "generatorCoal": 31,
+        "vehicleCoal": 4,
+        "serialWorkSeconds": 4676
+      }
+    },
+    {
+      "id": "S4_specialization",
+      "raw_increment": {
+        "resource.iron_ore": 232,
+        "resource.coal": 153,
+        "resource.copper_ore": 52,
+        "resource.water": 4,
+        "resource.crude_oil": 36,
+        "resource.sulfur": 4,
+        "resource.silica": 12,
+        "resource.biomass": 6,
+        "resource.rare_earth_ore": 8
+      },
+      "serial_work_seconds": 4414,
+      "generator_coal": 36,
+      "vehicle_coal": 0,
+      "cumulative": {
+        "stock": {
+          "resource.wood": 0,
+          "resource.stone": 0,
+          "resource.scrap": 1,
+          "resource.iron_ore": 0,
+          "resource.coal": 0,
+          "material.iron_ingot": 2,
+          "resource.copper_ore": 0,
+          "material.copper_ingot": 0,
+          "component.wire": 0,
+          "component.mechanical_parts": 0,
+          "component.conveyor_segment": 0,
+          "component.basic_circuit": 0,
+          "material.iron_plate": 0,
+          "component.machine_frame": 0,
+          "material.plank": 8,
+          "material.iron_rod": 0,
+          "material.steel_ingot": 2,
+          "component.gear": 0,
+          "component.motor": 0,
+          "resource.limestone": 2,
+          "material.cement": 2,
+          "resource.water": 0,
+          "material.concrete": 8,
+          "component.pipe": 2,
+          "resource.crude_oil": 2,
+          "resource.sulfur": 0,
+          "resource.silica": 0,
+          "material.glass": 2,
+          "material.plastic": 0,
+          "material.refinery_residue": 8,
+          "resource.biomass": 2,
+          "material.rubber": 6,
+          "resource.rare_earth_ore": 0,
+          "material.rare_earth_concentrate": 0,
+          "component.advanced_circuit": 4
+        },
+        "raw": {
+          "resource.wood": 48,
+          "resource.stone": 78,
+          "resource.scrap": 24,
+          "resource.iron_ore": 548,
+          "resource.coal": 303,
+          "resource.copper_ore": 100,
+          "resource.limestone": 18,
+          "resource.water": 24,
+          "resource.crude_oil": 36,
+          "resource.sulfur": 4,
+          "resource.silica": 12,
+          "resource.biomass": 6,
+          "resource.rare_earth_ore": 8
+        },
+        "built": {
+          "machine.workbench": 1,
+          "build.foundation": 2,
+          "build.wall": 2,
+          "build.opening": 1,
+          "build.storage": 1,
+          "machine.smelter": 1,
+          "machine.generator": 1,
+          "machine.extractor": 1,
+          "machine.assembler": 1,
+          "build.power_node": 2,
+          "build.conveyor": 4,
+          "machine.research_lab": 1,
+          "machine.press": 1,
+          "machine.lathe": 1,
+          "machine.sawmill": 1,
+          "build.bulk_storage": 1,
+          "build.belt_splitter": 1,
+          "build.belt_merger": 1,
+          "machine.alloy_furnace": 1,
+          "machine.survey_station": 1,
+          "machine.kiln": 1,
+          "machine.concrete_mixer": 1,
+          "machine.freight_depot": 2,
+          "vehicle.utility_cart": 1,
+          "vehicle.freight_truck": 1,
+          "build.road_segment": 4,
+          "machine.refinery": 1,
+          "machine.substation": 1,
+          "machine.battery": 1,
+          "machine.pump": 1,
+          "machine.pumpjack": 1,
+          "machine.tank": 1,
+          "machine.chemical_plant": 1,
+          "machine.precision_assembler": 1,
+          "machine.electric_furnace": 1
+        },
+        "tech": [
+          "technology.starter",
+          "technology.fabrication",
+          "technology.survey",
+          "technology.metallurgy",
+          "technology.grid",
+          "technology.freight",
+          "technology.fluids",
+          "technology.chemistry",
+          "technology.precision"
+        ],
+        "batches": {
+          "recipe.iron_ingot": 137,
+          "recipe.copper_ingot": 25,
+          "recipe.wire": 96,
+          "recipe.mechanical_parts": 77,
+          "recipe.conveyor_segment": 2,
+          "recipe.basic_circuit": 38,
+          "recipe.iron_plate": 70,
+          "recipe.machine_frame": 22,
+          "recipe.plank": 2,
+          "recipe.iron_rod": 18,
+          "recipe.steel_ingot": 35,
+          "recipe.gear": 14,
+          "recipe.motor": 14,
+          "recipe.cement": 4,
+          "recipe.concrete": 10,
+          "recipe.pipe": 8,
+          "recipe.glass": 3,
+          "recipe.plastic": 4,
+          "recipe.rubber": 2,
+          "recipe.rare_earth_concentrate": 2,
+          "recipe.advanced_circuit": 4
+        },
+        "gatherSeconds": 1564,
+        "processSeconds": 7106,
+        "researchSeconds": 420,
+        "poweredSeconds": 3988,
+        "energyKwh": 5.9483,
+        "generatorCoal": 67,
+        "vehicleCoal": 4,
+        "serialWorkSeconds": 9090
+      }
+    },
+    {
+      "id": "S5_society",
+      "raw_increment": {
+        "resource.iron_ore": 32,
+        "resource.coal": 18,
+        "resource.copper_ore": 8
+      },
+      "serial_work_seconds": 461,
+      "generator_coal": 3,
+      "vehicle_coal": 0,
+      "cumulative": {
+        "stock": {
+          "resource.wood": 0,
+          "resource.stone": 0,
+          "resource.scrap": 1,
+          "resource.iron_ore": 0,
+          "resource.coal": 1,
+          "material.iron_ingot": 1,
+          "resource.copper_ore": 0,
+          "material.copper_ingot": 3,
+          "component.wire": 0,
+          "component.mechanical_parts": 10,
+          "component.conveyor_segment": 0,
+          "component.basic_circuit": 0,
+          "material.iron_plate": 1,
+          "component.machine_frame": 0,
+          "material.plank": 8,
+          "material.iron_rod": 0,
+          "material.steel_ingot": 0,
+          "component.gear": 0,
+          "component.motor": 0,
+          "resource.limestone": 2,
+          "material.cement": 2,
+          "resource.water": 0,
+          "material.concrete": 8,
+          "component.pipe": 2,
+          "resource.crude_oil": 2,
+          "resource.sulfur": 0,
+          "resource.silica": 0,
+          "material.glass": 2,
+          "material.plastic": 0,
+          "material.refinery_residue": 8,
+          "resource.biomass": 2,
+          "material.rubber": 6,
+          "resource.rare_earth_ore": 0,
+          "material.rare_earth_concentrate": 0,
+          "component.advanced_circuit": 4
+        },
+        "raw": {
+          "resource.wood": 48,
+          "resource.stone": 78,
+          "resource.scrap": 24,
+          "resource.iron_ore": 580,
+          "resource.coal": 321,
+          "resource.copper_ore": 108,
+          "resource.limestone": 18,
+          "resource.water": 24,
+          "resource.crude_oil": 36,
+          "resource.sulfur": 4,
+          "resource.silica": 12,
+          "resource.biomass": 6,
+          "resource.rare_earth_ore": 8
+        },
+        "built": {
+          "machine.workbench": 1,
+          "build.foundation": 2,
+          "build.wall": 2,
+          "build.opening": 1,
+          "build.storage": 1,
+          "machine.smelter": 1,
+          "machine.generator": 1,
+          "machine.extractor": 1,
+          "machine.assembler": 1,
+          "build.power_node": 2,
+          "build.conveyor": 4,
+          "machine.research_lab": 1,
+          "machine.press": 1,
+          "machine.lathe": 1,
+          "machine.sawmill": 1,
+          "build.bulk_storage": 1,
+          "build.belt_splitter": 1,
+          "build.belt_merger": 1,
+          "machine.alloy_furnace": 1,
+          "machine.survey_station": 1,
+          "machine.kiln": 1,
+          "machine.concrete_mixer": 1,
+          "machine.freight_depot": 2,
+          "vehicle.utility_cart": 1,
+          "vehicle.freight_truck": 1,
+          "build.road_segment": 4,
+          "machine.refinery": 1,
+          "machine.substation": 1,
+          "machine.battery": 1,
+          "machine.pump": 1,
+          "machine.pumpjack": 1,
+          "machine.tank": 1,
+          "machine.chemical_plant": 1,
+          "machine.precision_assembler": 1,
+          "machine.electric_furnace": 1,
+          "build.claim_marker": 1,
+          "build.alarm": 1,
+          "build.gate": 1
+        },
+        "tech": [
+          "technology.starter",
+          "technology.fabrication",
+          "technology.survey",
+          "technology.metallurgy",
+          "technology.grid",
+          "technology.freight",
+          "technology.fluids",
+          "technology.chemistry",
+          "technology.precision"
+        ],
+        "batches": {
+          "recipe.iron_ingot": 145,
+          "recipe.copper_ingot": 27,
+          "recipe.wire": 101,
+          "recipe.mechanical_parts": 87,
+          "recipe.conveyor_segment": 2,
+          "recipe.basic_circuit": 40,
+          "recipe.iron_plate": 71,
+          "recipe.machine_frame": 22,
+          "recipe.plank": 2,
+          "recipe.iron_rod": 19,
+          "recipe.steel_ingot": 37,
+          "recipe.gear": 15,
+          "recipe.motor": 15,
+          "recipe.cement": 4,
+          "recipe.concrete": 10,
+          "recipe.pipe": 8,
+          "recipe.glass": 3,
+          "recipe.plastic": 4,
+          "recipe.rubber": 2,
+          "recipe.rare_earth_concentrate": 2,
+          "recipe.advanced_circuit": 4
+        },
+        "gatherSeconds": 1642,
+        "processSeconds": 7489,
+        "researchSeconds": 420,
+        "poweredSeconds": 4156,
+        "energyKwh": 6.2033,
+        "generatorCoal": 70,
+        "vehicleCoal": 4,
+        "serialWorkSeconds": 9551
+      }
+    },
+    {
+      "id": "S6_civilization",
+      "raw_increment": {
+        "resource.stone": 42,
+        "resource.iron_ore": 716,
+        "resource.coal": 498,
+        "resource.copper_ore": 184,
+        "resource.limestone": 15,
+        "resource.water": 60,
+        "resource.crude_oil": 88,
+        "resource.silica": 45,
+        "resource.rare_earth_ore": 60,
+        "resource.bauxite": 44
+      },
+      "serial_work_seconds": 15348,
+      "generator_coal": 131,
+      "vehicle_coal": 0,
+      "cumulative": {
+        "stock": {
+          "resource.wood": 0,
+          "resource.stone": 0,
+          "resource.scrap": 1,
+          "resource.iron_ore": 0,
+          "resource.coal": 0,
+          "material.iron_ingot": 0,
+          "resource.copper_ore": 0,
+          "material.copper_ingot": 3,
+          "component.wire": 0,
+          "component.mechanical_parts": 0,
+          "component.conveyor_segment": 0,
+          "component.basic_circuit": 0,
+          "material.iron_plate": 0,
+          "component.machine_frame": 0,
+          "material.plank": 8,
+          "material.iron_rod": 0,
+          "material.steel_ingot": 0,
+          "component.gear": 0,
+          "component.motor": 0,
+          "resource.limestone": 1,
+          "material.cement": 0,
+          "resource.water": 2,
+          "material.concrete": 2,
+          "component.pipe": 2,
+          "resource.crude_oil": 0,
+          "resource.sulfur": 0,
+          "resource.silica": 1,
+          "material.glass": 3,
+          "material.plastic": 2,
+          "material.refinery_residue": 38,
+          "resource.biomass": 2,
+          "material.rubber": 4,
+          "resource.rare_earth_ore": 0,
+          "material.rare_earth_concentrate": 1,
+          "component.advanced_circuit": 0,
+          "resource.bauxite": 0,
+          "material.aluminum_ingot": 0,
+          "component.servo": 0,
+          "component.cable": 2,
+          "component.sensor": 0
+        },
+        "raw": {
+          "resource.wood": 48,
+          "resource.stone": 120,
+          "resource.scrap": 24,
+          "resource.iron_ore": 1296,
+          "resource.coal": 819,
+          "resource.copper_ore": 292,
+          "resource.limestone": 33,
+          "resource.water": 84,
+          "resource.crude_oil": 124,
+          "resource.sulfur": 4,
+          "resource.silica": 57,
+          "resource.biomass": 6,
+          "resource.rare_earth_ore": 68,
+          "resource.bauxite": 44
+        },
+        "built": {
+          "machine.workbench": 1,
+          "build.foundation": 2,
+          "build.wall": 2,
+          "build.opening": 1,
+          "build.storage": 1,
+          "machine.smelter": 1,
+          "machine.generator": 1,
+          "machine.extractor": 1,
+          "machine.assembler": 1,
+          "build.power_node": 2,
+          "build.conveyor": 4,
+          "machine.research_lab": 1,
+          "machine.press": 1,
+          "machine.lathe": 1,
+          "machine.sawmill": 1,
+          "build.bulk_storage": 1,
+          "build.belt_splitter": 1,
+          "build.belt_merger": 1,
+          "machine.alloy_furnace": 1,
+          "machine.survey_station": 1,
+          "machine.kiln": 1,
+          "machine.concrete_mixer": 1,
+          "machine.freight_depot": 2,
+          "vehicle.utility_cart": 1,
+          "vehicle.freight_truck": 1,
+          "build.road_segment": 4,
+          "machine.refinery": 1,
+          "machine.substation": 2,
+          "machine.battery": 2,
+          "machine.pump": 1,
+          "machine.pumpjack": 1,
+          "machine.tank": 1,
+          "machine.chemical_plant": 1,
+          "machine.precision_assembler": 1,
+          "machine.electric_furnace": 1,
+          "build.claim_marker": 1,
+          "build.alarm": 1,
+          "build.gate": 1,
+          "machine.controller": 1,
+          "machine.wind_generator": 2,
+          "machine.rail_station": 2,
+          "vehicle.locomotive": 1,
+          "vehicle.freight_wagon": 1,
+          "build.rail_segment": 10,
+          "build.rail_signal": 2
+        },
+        "tech": [
+          "technology.starter",
+          "technology.fabrication",
+          "technology.survey",
+          "technology.metallurgy",
+          "technology.grid",
+          "technology.freight",
+          "technology.fluids",
+          "technology.chemistry",
+          "technology.precision",
+          "technology.rail",
+          "technology.control",
+          "technology.civilization"
+        ],
+        "batches": {
+          "recipe.iron_ingot": 324,
+          "recipe.copper_ingot": 73,
+          "recipe.wire": 281,
+          "recipe.mechanical_parts": 157,
+          "recipe.conveyor_segment": 2,
+          "recipe.basic_circuit": 128,
+          "recipe.iron_plate": 167,
+          "recipe.machine_frame": 62,
+          "recipe.plank": 2,
+          "recipe.iron_rod": 52,
+          "recipe.steel_ingot": 103,
+          "recipe.gear": 48,
+          "recipe.motor": 48,
+          "recipe.cement": 8,
+          "recipe.concrete": 24,
+          "recipe.pipe": 8,
+          "recipe.glass": 14,
+          "recipe.plastic": 19,
+          "recipe.rubber": 2,
+          "recipe.rare_earth_concentrate": 17,
+          "recipe.advanced_circuit": 33,
+          "recipe.aluminum_ingot": 11,
+          "recipe.servo": 11,
+          "recipe.cable": 2,
+          "recipe.sensor": 2
+        },
+        "gatherSeconds": 4091,
+        "processSeconds": 20038,
+        "researchSeconds": 770,
+        "poweredSeconds": 12015,
+        "energyKwh": 19.9344,
+        "generatorCoal": 201,
+        "vehicleCoal": 4,
+        "serialWorkSeconds": 24899
+      }
+    }
+  ],
+  "final": {
+    "stock": {
+      "resource.wood": 0,
+      "resource.stone": 0,
+      "resource.scrap": 1,
+      "resource.iron_ore": 0,
+      "resource.coal": 0,
+      "material.iron_ingot": 0,
+      "resource.copper_ore": 0,
+      "material.copper_ingot": 3,
+      "component.wire": 0,
+      "component.mechanical_parts": 0,
+      "component.conveyor_segment": 0,
+      "component.basic_circuit": 0,
+      "material.iron_plate": 0,
+      "component.machine_frame": 0,
+      "material.plank": 8,
+      "material.iron_rod": 0,
+      "material.steel_ingot": 0,
+      "component.gear": 0,
+      "component.motor": 0,
+      "resource.limestone": 1,
+      "material.cement": 0,
+      "resource.water": 2,
+      "material.concrete": 2,
+      "component.pipe": 2,
+      "resource.crude_oil": 0,
+      "resource.sulfur": 0,
+      "resource.silica": 1,
+      "material.glass": 3,
+      "material.plastic": 2,
+      "material.refinery_residue": 38,
+      "resource.biomass": 2,
+      "material.rubber": 4,
+      "resource.rare_earth_ore": 0,
+      "material.rare_earth_concentrate": 1,
+      "component.advanced_circuit": 0,
+      "resource.bauxite": 0,
+      "material.aluminum_ingot": 0,
+      "component.servo": 0,
+      "component.cable": 2,
+      "component.sensor": 0
+    },
+    "raw": {
+      "resource.wood": 48,
+      "resource.stone": 120,
+      "resource.scrap": 24,
+      "resource.iron_ore": 1296,
+      "resource.coal": 819,
+      "resource.copper_ore": 292,
+      "resource.limestone": 33,
+      "resource.water": 84,
+      "resource.crude_oil": 124,
+      "resource.sulfur": 4,
+      "resource.silica": 57,
+      "resource.biomass": 6,
+      "resource.rare_earth_ore": 68,
+      "resource.bauxite": 44
+    },
+    "built": {
+      "machine.workbench": 1,
+      "build.foundation": 2,
+      "build.wall": 2,
+      "build.opening": 1,
+      "build.storage": 1,
+      "machine.smelter": 1,
+      "machine.generator": 1,
+      "machine.extractor": 1,
+      "machine.assembler": 1,
+      "build.power_node": 2,
+      "build.conveyor": 4,
+      "machine.research_lab": 1,
+      "machine.press": 1,
+      "machine.lathe": 1,
+      "machine.sawmill": 1,
+      "build.bulk_storage": 1,
+      "build.belt_splitter": 1,
+      "build.belt_merger": 1,
+      "machine.alloy_furnace": 1,
+      "machine.survey_station": 1,
+      "machine.kiln": 1,
+      "machine.concrete_mixer": 1,
+      "machine.freight_depot": 2,
+      "vehicle.utility_cart": 1,
+      "vehicle.freight_truck": 1,
+      "build.road_segment": 4,
+      "machine.refinery": 1,
+      "machine.substation": 2,
+      "machine.battery": 2,
+      "machine.pump": 1,
+      "machine.pumpjack": 1,
+      "machine.tank": 1,
+      "machine.chemical_plant": 1,
+      "machine.precision_assembler": 1,
+      "machine.electric_furnace": 1,
+      "build.claim_marker": 1,
+      "build.alarm": 1,
+      "build.gate": 1,
+      "machine.controller": 1,
+      "machine.wind_generator": 2,
+      "machine.rail_station": 2,
+      "vehicle.locomotive": 1,
+      "vehicle.freight_wagon": 1,
+      "build.rail_segment": 10,
+      "build.rail_signal": 2
+    },
+    "tech": [
+      "technology.starter",
+      "technology.fabrication",
+      "technology.survey",
+      "technology.metallurgy",
+      "technology.grid",
+      "technology.freight",
+      "technology.fluids",
+      "technology.chemistry",
+      "technology.precision",
+      "technology.rail",
+      "technology.control",
+      "technology.civilization"
+    ],
+    "batches": {
+      "recipe.iron_ingot": 324,
+      "recipe.copper_ingot": 73,
+      "recipe.wire": 281,
+      "recipe.mechanical_parts": 157,
+      "recipe.conveyor_segment": 2,
+      "recipe.basic_circuit": 128,
+      "recipe.iron_plate": 167,
+      "recipe.machine_frame": 62,
+      "recipe.plank": 2,
+      "recipe.iron_rod": 52,
+      "recipe.steel_ingot": 103,
+      "recipe.gear": 48,
+      "recipe.motor": 48,
+      "recipe.cement": 8,
+      "recipe.concrete": 24,
+      "recipe.pipe": 8,
+      "recipe.glass": 14,
+      "recipe.plastic": 19,
+      "recipe.rubber": 2,
+      "recipe.rare_earth_concentrate": 17,
+      "recipe.advanced_circuit": 33,
+      "recipe.aluminum_ingot": 11,
+      "recipe.servo": 11,
+      "recipe.cable": 2,
+      "recipe.sensor": 2
+    },
+    "gatherSeconds": 4091,
+    "processSeconds": 20038,
+    "researchSeconds": 770,
+    "poweredSeconds": 12015,
+    "energyKwh": 19.9344,
+    "generatorCoal": 201,
+    "vehicleCoal": 4,
+    "serialWorkSeconds": 24899
+  },
+  "events": [
+    {
+      "kind": "manual_source",
+      "id": "resource.wood",
+      "quantity": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.stone",
+      "quantity": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.scrap",
+      "quantity": 2
+    },
+    {
+      "kind": "build",
+      "id": "machine.workbench",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.wood",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.stone",
+      "quantity": 3
+    },
+    {
+      "kind": "build",
+      "id": "build.foundation",
+      "count": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.wood",
+      "quantity": 6
+    },
+    {
+      "kind": "build",
+      "id": "build.wall",
+      "count": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.wood",
+      "quantity": 4
+    },
+    {
+      "kind": "build",
+      "id": "build.opening",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.wood",
+      "quantity": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.scrap",
+      "quantity": 2
+    },
+    {
+      "kind": "build",
+      "id": "build.storage",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.stone",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.scrap",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.wood",
+      "quantity": 2
+    },
+    {
+      "kind": "build",
+      "id": "machine.smelter",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.scrap",
+      "quantity": 4
+    },
+    {
+      "kind": "build",
+      "id": "machine.generator",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.scrap",
+      "quantity": 4
+    },
+    {
+      "kind": "build",
+      "id": "machine.extractor",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.scrap",
+      "quantity": 4
+    },
+    {
+      "kind": "build",
+      "id": "machine.assembler",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.wood",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 1
+    },
+    {
+      "kind": "build",
+      "id": "build.power_node",
+      "count": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.conveyor_segment",
+      "batches": 2
+    },
+    {
+      "kind": "build",
+      "id": "build.conveyor",
+      "count": 4
+    },
+    {
+      "kind": "automatic_source",
+      "id": "resource.iron_ore",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.scrap",
+      "quantity": 4
+    },
+    {
+      "kind": "build",
+      "id": "machine.research_lab",
+      "count": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "research",
+      "id": "technology.fabrication"
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 1
+    },
+    {
+      "kind": "build",
+      "id": "machine.press",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 1
+    },
+    {
+      "kind": "build",
+      "id": "machine.lathe",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.wood",
+      "quantity": 8
+    },
+    {
+      "kind": "build",
+      "id": "machine.sawmill",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.machine_frame",
+      "batches": 1
+    },
+    {
+      "kind": "build",
+      "id": "build.bulk_storage",
+      "count": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 2
+    },
+    {
+      "kind": "build",
+      "id": "build.belt_splitter",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 2
+    },
+    {
+      "kind": "build",
+      "id": "build.belt_merger",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.wood",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.plank",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "research",
+      "id": "technology.survey"
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 2
+    },
+    {
+      "kind": "research",
+      "id": "technology.metallurgy"
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "build",
+      "id": "machine.alloy_furnace",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 4
+    },
+    {
+      "kind": "research",
+      "id": "technology.grid"
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.gear",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.motor",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.machine_frame",
+      "batches": 2
+    },
+    {
+      "kind": "research",
+      "id": "technology.freight"
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 2
+    },
+    {
+      "kind": "build",
+      "id": "machine.survey_station",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.stone",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 1
+    },
+    {
+      "kind": "build",
+      "id": "machine.kiln",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 1
+    },
+    {
+      "kind": "build",
+      "id": "machine.concrete_mixer",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.machine_frame",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.stone",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.limestone",
+      "quantity": 9
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.cement",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.water",
+      "quantity": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.concrete",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 4
+    },
+    {
+      "kind": "build",
+      "id": "machine.freight_depot",
+      "count": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.gear",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.motor",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.machine_frame",
+      "batches": 1
+    },
+    {
+      "kind": "build",
+      "id": "vehicle.utility_cart",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.gear",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.motor",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.machine_frame",
+      "batches": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 2
+    },
+    {
+      "kind": "build",
+      "id": "vehicle.freight_truck",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.stone",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.limestone",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.cement",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.water",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.concrete",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.stone",
+      "quantity": 15
+    },
+    {
+      "kind": "build",
+      "id": "build.road_segment",
+      "count": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.stone",
+      "quantity": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.limestone",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.cement",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.water",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.concrete",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.pipe",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.gear",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.motor",
+      "batches": 1
+    },
+    {
+      "kind": "research",
+      "id": "technology.fluids"
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.crude_oil",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.sulfur",
+      "quantity": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.silica",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.glass",
+      "batches": 1
+    },
+    {
+      "kind": "research",
+      "id": "technology.chemistry"
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.machine_frame",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.gear",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.motor",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.pipe",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 2
+    },
+    {
+      "kind": "build",
+      "id": "machine.refinery",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.crude_oil",
+      "quantity": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.plastic",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.silica",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.glass",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "research",
+      "id": "technology.precision"
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 2
+    },
+    {
+      "kind": "build",
+      "id": "machine.substation",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "build",
+      "id": "machine.battery",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.gear",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.motor",
+      "batches": 1
+    },
+    {
+      "kind": "build",
+      "id": "machine.pump",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.gear",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.motor",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.machine_frame",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.pipe",
+      "batches": 2
+    },
+    {
+      "kind": "build",
+      "id": "machine.pumpjack",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "build",
+      "id": "machine.tank",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.machine_frame",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.pipe",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 2
+    },
+    {
+      "kind": "build",
+      "id": "machine.chemical_plant",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.machine_frame",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.gear",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.motor",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.crude_oil",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.plastic",
+      "batches": 1
+    },
+    {
+      "kind": "build",
+      "id": "machine.precision_assembler",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 3
+    },
+    {
+      "kind": "build",
+      "id": "machine.electric_furnace",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.crude_oil",
+      "quantity": 12
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.plastic",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.crude_oil",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.sulfur",
+      "quantity": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.biomass",
+      "quantity": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.rubber",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.silica",
+      "quantity": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.glass",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.rare_earth_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.water",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.rare_earth_concentrate",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.advanced_circuit",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 1
+    },
+    {
+      "kind": "build",
+      "id": "build.claim_marker",
+      "count": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 1
+    },
+    {
+      "kind": "build",
+      "id": "build.alarm",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.gear",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.motor",
+      "batches": 1
+    },
+    {
+      "kind": "build",
+      "id": "build.gate",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 20
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 5
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 10
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.gear",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.motor",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 4
+    },
+    {
+      "kind": "research",
+      "id": "technology.rail"
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.gear",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.motor",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.bauxite",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.aluminum_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.crude_oil",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.plastic",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.rare_earth_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.water",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.rare_earth_concentrate",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.advanced_circuit",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.servo",
+      "batches": 2
+    },
+    {
+      "kind": "research",
+      "id": "technology.control"
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.silica",
+      "quantity": 9
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.glass",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.crude_oil",
+      "quantity": 24
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.plastic",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.rare_earth_ore",
+      "quantity": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.water",
+      "quantity": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.rare_earth_concentrate",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.advanced_circuit",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 32
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 9
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.machine_frame",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.gear",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.motor",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.bauxite",
+      "quantity": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.aluminum_ingot",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.silica",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.glass",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.crude_oil",
+      "quantity": 12
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.plastic",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.rare_earth_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.water",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.rare_earth_concentrate",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.advanced_circuit",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.servo",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "research",
+      "id": "technology.civilization"
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.silica",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.glass",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.crude_oil",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.plastic",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.rare_earth_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.rare_earth_concentrate",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.advanced_circuit",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.gear",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.motor",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.bauxite",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.aluminum_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.crude_oil",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.plastic",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.rare_earth_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.water",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.rare_earth_concentrate",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.advanced_circuit",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.servo",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.cable",
+      "batches": 1
+    },
+    {
+      "kind": "build",
+      "id": "machine.controller",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 2
+    },
+    {
+      "kind": "build",
+      "id": "machine.substation",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "build",
+      "id": "machine.battery",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 20
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 5
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 9
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 5
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.gear",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.motor",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.machine_frame",
+      "batches": 4
+    },
+    {
+      "kind": "build",
+      "id": "machine.wind_generator",
+      "count": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 24
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.machine_frame",
+      "batches": 4
+    },
+    {
+      "kind": "project_capital_only",
+      "id": "project.regional_grid"
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 32
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 9
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 15
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 32
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 9
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 32
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 16
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.machine_frame",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.gear",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.motor",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.stone",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.limestone",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.cement",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.water",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.concrete",
+      "batches": 4
+    },
+    {
+      "kind": "build",
+      "id": "machine.rail_station",
+      "count": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 24
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.gear",
+      "batches": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.motor",
+      "batches": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 20
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 5
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 10
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 20
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 5
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 10
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.machine_frame",
+      "batches": 5
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 4
+    },
+    {
+      "kind": "build",
+      "id": "vehicle.locomotive",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.machine_frame",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.stone",
+      "quantity": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.concrete",
+      "batches": 1
+    },
+    {
+      "kind": "build",
+      "id": "vehicle.freight_wagon",
+      "count": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 40
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 9
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 10
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 21
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 10
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.stone",
+      "quantity": 15
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.limestone",
+      "quantity": 9
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.cement",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.water",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.concrete",
+      "batches": 5
+    },
+    {
+      "kind": "build",
+      "id": "build.rail_segment",
+      "count": 10
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "build",
+      "id": "build.rail_signal",
+      "count": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 20
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 5
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 9
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 5
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.gear",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.motor",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.machine_frame",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.stone",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.limestone",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.cement",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.water",
+      "quantity": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.concrete",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 60
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 15
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 15
+    },
+    {
+      "kind": "project_capital_only",
+      "id": "project.freight_hub"
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.silica",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.glass",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.crude_oil",
+      "quantity": 20
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.plastic",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.rare_earth_ore",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.water",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.rare_earth_concentrate",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.advanced_circuit",
+      "batches": 6
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.steel_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_rod",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.gear",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.motor",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.bauxite",
+      "quantity": 16
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.aluminum_ingot",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.silica",
+      "quantity": 6
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.glass",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.crude_oil",
+      "quantity": 12
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.plastic",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.rare_earth_ore",
+      "quantity": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.water",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.rare_earth_concentrate",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.advanced_circuit",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.servo",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.basic_circuit",
+      "batches": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.crude_oil",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.plastic",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.rare_earth_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.water",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.rare_earth_concentrate",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.advanced_circuit",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.silica",
+      "quantity": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.glass",
+      "batches": 1
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.copper_ore",
+      "quantity": 4
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.copper_ingot",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.wire",
+      "batches": 2
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.cable",
+      "batches": 1
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.sensor",
+      "batches": 2
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.silica",
+      "quantity": 12
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.glass",
+      "batches": 3
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_plate",
+      "batches": 8
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.iron_ore",
+      "quantity": 12
+    },
+    {
+      "kind": "manual_source",
+      "id": "resource.coal",
+      "quantity": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.iron_ingot",
+      "batches": 3
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.mechanical_parts",
+      "batches": 8
+    },
+    {
+      "kind": "recipe",
+      "id": "recipe.machine_frame",
+      "batches": 4
+    },
+    {
+      "kind": "project_capital_only",
+      "id": "project.research_array"
+    }
+  ],
+  "minimum_deposit_instances": {
+    "resource.wood": 1,
+    "resource.stone": 1,
+    "resource.scrap": 1,
+    "resource.iron_ore": 3,
+    "resource.coal": 2,
+    "resource.copper_ore": 1,
+    "resource.limestone": 1,
+    "resource.water": 1,
+    "resource.crude_oil": 1,
+    "resource.sulfur": 1,
+    "resource.silica": 1,
+    "resource.biomass": 1,
+    "resource.rare_earth_ore": 1,
+    "resource.bauxite": 1
+  },
+  "exclusions": [
+    "No finite map, placement, travel time, storage/slot limits, concurrent machines, equipment or sustained economy.",
+    "Projects capital/contributions only; operational trials not executed.",
+    "Power serial load with carried fuel cycle remainder; no dispatch network/idle loss.",
+    "No actual construction time, salvage, network or runtime gameplay."
+  ],
+  "baseline": "436a8fa5e8d369947d0bd27a8c8d839c1b010a89",
+  "determinism": "two identical same-invocation runs, not independent review",
+  "negative_fixture": {
+    "removed": "iron-ingot recipes",
+    "result": "rejected",
+    "reason": "no recipe material.iron_ingot"
+  }
+}
