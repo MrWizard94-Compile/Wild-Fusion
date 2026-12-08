@@ -1,6 +1,6 @@
 # Wild Fusion
 
-**Current planning entry point (v0.18):** [Candidate baseline and open gates](docs/73_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.3.md) · [Pinned registry manifest](planning/current-baseline.v0.18.json). Not a production freeze.
+**Current planning entry point (v0.19):** [Candidate baseline and open gates](docs/75_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.4.md) · [Pinned registry manifest](planning/current-baseline.v0.19.json). Not a production freeze.
 
 
 
@@ -209,3 +209,8 @@ Candidate definitions only; no production lock or implementation evidence.
 - [73 Current candidate baseline](docs/73_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.3.md), [v0.18 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.18.md).
 
 - [Reference task packets v0.3](planning/task-packets.v0.3.json) — M6 QA template updated to 30 cases.
+
+## Planning increment v0.19
+
+- [74 Stage inventory and delivery contract](docs/74_STAGE_INVENTORY_AND_DELIVERY_CONTRACT_v0.1.md), [fixture](planning/stage-inventory-fixture.v0.1.json), [report](planning/stage-inventory-report.v0.1.json), [tool](planning/tools/stage-inventory-screen.mjs). 216 synthetic scenarios, 29 passes; no runtime evidence.
+- [75 Current candidate baseline](docs/75_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.4.md), [v0.19 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.19.md).
