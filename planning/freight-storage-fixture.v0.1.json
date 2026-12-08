@@ -1,0 +1,75 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_freight_storage_sensitivity",
+  "input_commit": "c06691ea29a5a33d15d80dfaf57d22c4b3556d94",
+  "inputs": [
+    {
+      "path": "planning/industrial-catalog.v0.1.json",
+      "blob": "feee02107e1abe095ffa35ad94b1cadc85e44b2c"
+    },
+    {
+      "path": "planning/integration-contracts.v0.1.json",
+      "blob": "167d679ac7c141bdd2ec637c91da5de0adaa93b4"
+    },
+    {
+      "path": "planning/staged-demand-fixture.v0.1.json",
+      "blob": "7261f3d7ce846fd7aa89924d7f1dc7387f9c1db4"
+    },
+    {
+      "path": "planning/staged-geography-results/sample-layouts.json",
+      "blob": "3de3f193707684ccbeb7360f149beb1fe22d7bb7"
+    },
+    {
+      "path": "planning/operating-cost-fixture.v0.1.json",
+      "blob": "375379dd5c09425cf7b137b8e93f7af724c52c8b"
+    }
+  ],
+  "first_day": 12,
+  "last_day": 60,
+  "windows": [
+    1,
+    7
+  ],
+  "hubs": [
+    "da",
+    "db"
+  ],
+  "vehicles": [
+    "vehicle.utility_cart",
+    "vehicle.freight_truck"
+  ],
+  "fluid_policies": [
+    "solid_only",
+    "sealed_canister_candidate"
+  ],
+  "storage_options": [
+    {
+      "id": "basic_8",
+      "build": "build.storage",
+      "slots": 8
+    },
+    {
+      "id": "basic_16",
+      "build": "build.storage",
+      "slots": 16
+    },
+    {
+      "id": "bulk_32",
+      "build": "build.bulk_storage",
+      "slots": 32
+    }
+  ],
+  "speed_factor": 0.5,
+  "handling_items_per_second": 4,
+  "fluid_liters_per_second": 1,
+  "reserve_percent": 20,
+  "workload_threshold_seconds": 1800,
+  "notes": [
+    "Seed 1 only, 24 resilient sample layouts; two hubs independently, not simultaneous settlements. No statistical or population inference.",
+    "Days 12–60 only, S3 freight assumed commissioned; pre-freight demand reported separately. Historical staged raw demand, not v0.23 useful-output workload. Subtract 120 coal from historical operating raw demand to approximate replacement of 30 daily 2km truck journeys; retain 3 rail allowance. Not a complete recost.",
+    "Dedicated trips to second-nearest site; nearest extraction lost, no corridor cut detour, unlimited source stock/throughput. One driver/carrier, full catalog candidate solid stacks; no weight or volume limits established. No multimodal or multistop routing.",
+    "Require roundtrip fuel plus 20% reserve within tank. Actual distance debit in milliunits; externally supplied home refill assumed, not free. No refueling time, initial reserve, fuel stock/haul recursion or actual topology modeled.",
+    "Daily versus seven-day demand staged together on first day of window, perfect forecast; no spreading. Candidate sealed nonstacking 10L canisters typed by fluid, empty outbound, filled inbound, reused; 1L/s fill/drain and four container handling events. Existing solid-only contract unchanged.",
+    "Warehouse slot requirement: simultaneous received solid stock plus dedicated purchased canisters (empty/full) plus separate peak window whole-coal supply rounded to stacks. Provisional 8/16 basic and 32 bulk slots; direct capital and bare area, not paid/raw-derived acquisition. No existing stock, machine outputs, actual buffers, support/aisles/clearances or maintenance. Blocked deliveries not retried."
+  ]
+}

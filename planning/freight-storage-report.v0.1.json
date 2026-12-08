@@ -1,0 +1,172 @@
+{
+  "schema_version": "0.1",
+  "status": "executed_synthetic_not_runtime",
+  "input_commit": "c06691ea29a5a33d15d80dfaf57d22c4b3556d94",
+  "layout_samples": 24,
+  "evaluations": 384,
+  "summary": [
+    {
+      "vehicle": "vehicle.utility_cart",
+      "window": 1,
+      "policy": "solid_only",
+      "total": 48,
+      "complete": 0,
+      "within_threshold": 0,
+      "tank_blocked": 24,
+      "fluid_blocked": 48,
+      "complete_max_slots": null,
+      "complete_max_peak_seconds": null,
+      "complete_max_total_fuel_milliunits": null
+    },
+    {
+      "vehicle": "vehicle.utility_cart",
+      "window": 1,
+      "policy": "sealed_canister_candidate",
+      "total": 48,
+      "complete": 24,
+      "within_threshold": 0,
+      "tank_blocked": 24,
+      "fluid_blocked": 0,
+      "complete_max_slots": 43,
+      "complete_max_peak_seconds": 7387.167,
+      "complete_max_total_fuel_milliunits": 390144
+    },
+    {
+      "vehicle": "vehicle.utility_cart",
+      "window": 7,
+      "policy": "solid_only",
+      "total": 48,
+      "complete": 0,
+      "within_threshold": 0,
+      "tank_blocked": 24,
+      "fluid_blocked": 48,
+      "complete_max_slots": null,
+      "complete_max_peak_seconds": null,
+      "complete_max_total_fuel_milliunits": null
+    },
+    {
+      "vehicle": "vehicle.utility_cart",
+      "window": 7,
+      "policy": "sealed_canister_candidate",
+      "total": 48,
+      "complete": 24,
+      "within_threshold": 0,
+      "tank_blocked": 24,
+      "fluid_blocked": 0,
+      "complete_max_slots": 116,
+      "complete_max_peak_seconds": 7579.5,
+      "complete_max_total_fuel_milliunits": 148992
+    },
+    {
+      "vehicle": "vehicle.freight_truck",
+      "window": 1,
+      "policy": "solid_only",
+      "total": 48,
+      "complete": 0,
+      "within_threshold": 0,
+      "tank_blocked": 24,
+      "fluid_blocked": 48,
+      "complete_max_slots": null,
+      "complete_max_peak_seconds": null,
+      "complete_max_total_fuel_milliunits": null
+    },
+    {
+      "vehicle": "vehicle.freight_truck",
+      "window": 1,
+      "policy": "sealed_canister_candidate",
+      "total": 48,
+      "complete": 24,
+      "within_threshold": 0,
+      "tank_blocked": 24,
+      "fluid_blocked": 0,
+      "complete_max_slots": 43,
+      "complete_max_peak_seconds": 4963.7,
+      "complete_max_total_fuel_milliunits": 780288
+    },
+    {
+      "vehicle": "vehicle.freight_truck",
+      "window": 7,
+      "policy": "solid_only",
+      "total": 48,
+      "complete": 0,
+      "within_threshold": 0,
+      "tank_blocked": 24,
+      "fluid_blocked": 48,
+      "complete_max_slots": null,
+      "complete_max_peak_seconds": null,
+      "complete_max_total_fuel_milliunits": null
+    },
+    {
+      "vehicle": "vehicle.freight_truck",
+      "window": 7,
+      "policy": "sealed_canister_candidate",
+      "total": 48,
+      "complete": 24,
+      "within_threshold": 0,
+      "tank_blocked": 24,
+      "fluid_blocked": 0,
+      "complete_max_slots": 116,
+      "complete_max_peak_seconds": 5629.5,
+      "complete_max_total_fuel_milliunits": 249856
+    }
+  ],
+  "paired_windows": {
+    "matched": 48,
+    "lessFuel": 48,
+    "moreSlots": 32,
+    "morePeakTime": 29
+  },
+  "controls": {
+    "tank_reject": true,
+    "solid_split": true,
+    "fluid_split": true,
+    "positive": true
+  },
+  "removed_historical_road_allowance_coal": 120,
+  "resource_vector_order": [
+    "resource.wood",
+    "resource.stone",
+    "resource.iron_ore",
+    "resource.copper_ore",
+    "resource.coal",
+    "resource.scrap",
+    "resource.water",
+    "resource.silica",
+    "resource.limestone",
+    "resource.sulfur",
+    "resource.crude_oil",
+    "resource.biomass",
+    "resource.bauxite",
+    "resource.rare_earth_ore"
+  ],
+  "trace_columns": [
+    "day",
+    "through_day",
+    "requested_vector",
+    "blocked_vector",
+    "blocked_reason_pairs",
+    "solid_slots",
+    "fuel_milliunits",
+    "trips",
+    "work_seconds"
+  ],
+  "reason_codes": {
+    "1": "solid_only",
+    "2": "tank_reserve"
+  },
+  "trace_note": "Delivered vector = requested minus blocked; no data discarded from per-window demand and dispatch totals.",
+  "row_shards": [
+    "planning/freight-storage-results/rows-1.json",
+    "planning/freight-storage-results/rows-2.json",
+    "planning/freight-storage-results/rows-3.json",
+    "planning/freight-storage-results/rows-4.json"
+  ],
+  "notes": [
+    "Seed 1 only, 24 resilient sample layouts; two hubs independently, not simultaneous settlements. No statistical or population inference.",
+    "Days 12–60 only, S3 freight assumed commissioned; pre-freight demand reported separately. Historical staged raw demand, not v0.23 useful-output workload. Subtract 120 coal from historical operating raw demand to approximate replacement of 30 daily 2km truck journeys; retain 3 rail allowance. Not a complete recost.",
+    "Dedicated trips to second-nearest site; nearest extraction lost, no corridor cut detour, unlimited source stock/throughput. One driver/carrier, full catalog candidate solid stacks; no weight or volume limits established. No multimodal or multistop routing.",
+    "Require roundtrip fuel plus 20% reserve within tank. Actual distance debit in milliunits; externally supplied home refill assumed, not free. No refueling time, initial reserve, fuel stock/haul recursion or actual topology modeled.",
+    "Daily versus seven-day demand staged together on first day of window, perfect forecast; no spreading. Candidate sealed nonstacking 10L canisters typed by fluid, empty outbound, filled inbound, reused; 1L/s fill/drain and four container handling events. Existing solid-only contract unchanged.",
+    "Warehouse slot requirement: simultaneous received solid stock plus dedicated purchased canisters (empty/full) plus separate peak window whole-coal supply rounded to stacks. Provisional 8/16 basic and 32 bulk slots; direct capital and bare area, not paid/raw-derived acquisition. No existing stock, machine outputs, actual buffers, support/aisles/clearances or maintenance. Blocked deliveries not retried."
+  ]
+}
