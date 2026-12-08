@@ -157,3 +157,7 @@ Candidate definitions only; no production lock or implementation evidence.
 
 - [52 Extended verification cases](docs/52_EXTENDED_VERIFICATION_CASE_REGISTRY_v0.1.md), [extended case registry](planning/extended-test-cases.v0.1.json), [bindings v0.2](planning/work-package-bindings.v0.2.json).
 - [Autonomy addendum v0.14](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.14.md). All draft; no implementation authorized.
+
+## Planning increment v0.15
+
+- [53 Game-design semantic reconciliation](docs/53_GAME_DESIGN_SEMANTIC_RECONCILIATION_v0.1.md), [requirements v0.5](planning/requirements.v0.5.json), [tests v0.4](planning/tests.v0.4.json), [bindings v0.3](planning/work-package-bindings.v0.3.json), [GDD reconciliation](planning/gdd-reconciliation.v0.1.json).

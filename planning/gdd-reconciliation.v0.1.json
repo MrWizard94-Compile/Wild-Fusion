@@ -1,0 +1,62 @@
+{
+  "baseline": "98b41dbf5fe7ce16452c95395dc83f2ce0aa4e65",
+  "status": "proposed",
+  "conflicts": [
+    {
+      "id": "GD-01",
+      "issue": "GDD 102–116 lists hydration/nutrition and survival automation; 36 proposes health/stamina only",
+      "decision": "D-14/D-36",
+      "proposed": "Health/stamina core; exposure in relevant M7 biomes; hydration/nutrition and survival-production chains conditional, not implicit required content. Test factory work without meter chores.",
+      "status": "unaccepted_candidate"
+    },
+    {
+      "id": "GD-02",
+      "issue": "GDD 347 names robotics; 29 defers drones and defines bounded controls",
+      "decision": "D-36",
+      "proposed": "Bounded controller and industrial mechanization candidate core; autonomous robotics not promised; classify explicitly.",
+      "status": "unaccepted_candidate"
+    },
+    {
+      "id": "GD-03",
+      "issue": "GDD 362/348 suggests community-scale and server-wide projects; 39 specifies solo-scale projects",
+      "decision": "D-13/D-36",
+      "proposed": "Solo-completable core projects, group scaling optional; global events/projects beyond defined three conditional.",
+      "status": "unaccepted_candidate"
+    },
+    {
+      "id": "GD-04",
+      "issue": "GDD 387 markets after volume; 29 defers global markets",
+      "decision": "D-36",
+      "proposed": "Direct trades and bilateral escrow candidate core; public auction/tax/reputation deferred.",
+      "status": "unaccepted_candidate"
+    },
+    {
+      "id": "GD-05",
+      "issue": "GDD 415–421 meaningful core siege experiment; 39 default protected core",
+      "decision": "D-23/D-36",
+      "proposed": "Core siege conditional separate alternative; exposed contests baseline candidate; test actual defender recovery, anti-harassment, shell groups.",
+      "status": "unaccepted_candidate"
+    },
+    {
+      "id": "GD-06",
+      "issue": "GDD 500 world events vs no individual event catalog",
+      "decision": "D-36",
+      "proposed": "Required local hazard/transport/contest/project events already specified; rare discoveries and facility activation need explicit event definition or defer.",
+      "status": "unaccepted_candidate"
+    },
+    {
+      "id": "GD-07",
+      "issue": "GDD 358 shared research and solo progress; no exact leave/transfer policy",
+      "decision": "D-13/D-20",
+      "proposed": "Personal baseline cannot be revoked; settlement unlocks scoped to owner and facility; leaving retains personal knowledge, not group assets. Need precise unlock/equipment-use rights and migration.",
+      "status": "unaccepted_candidate"
+    },
+    {
+      "id": "GD-08",
+      "issue": "GDD 333 targeted maintenance; some equipment/vehicle wear costs not exact",
+      "decision": "D-24/D-36",
+      "proposed": "Specify condition sinks, repair coefficients and bounded recovery before freeze; no universal upkeep tax.",
+      "status": "unaccepted_candidate"
+    }
+  ]
+}

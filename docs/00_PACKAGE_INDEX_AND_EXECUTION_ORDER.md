@@ -189,3 +189,7 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 [50 M6 reconciliation](50_FIRST_PLAYABLE_INTERFACE_AND_THROUGHPUT_RECONCILIATION_v0.1.md), [51 TDD audit tranche](51_TECHNICAL_REQUIREMENT_NORMALIZATION_TRANCHE_1_v0.1.md). No production authorization.
 
 [52 Extended verification cases](52_EXTENDED_VERIFICATION_CASE_REGISTRY_v0.1.md), [v0.14 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.14.md). No runtime testing.
+
+## AI-native planning increment v0.15
+
+[53 Game-design reconciliation](53_GAME_DESIGN_SEMANTIC_RECONCILIATION_v0.1.md); draft only.
