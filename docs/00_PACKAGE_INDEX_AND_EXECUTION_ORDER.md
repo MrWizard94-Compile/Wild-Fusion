@@ -1,6 +1,6 @@
 # WILD FUSION
 
-**Current candidate registry selection:** [81 baseline](81_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.7.md) and [manifest](../planning/current-baseline.v0.22.json). Prior sections historical; no freeze.
+**Current candidate registry selection:** [83 baseline](83_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.8.md) and [manifest](../planning/current-baseline.v0.23.json). Prior sections historical; no freeze.
 
 
 ## Detailed Systems Design Package — Read Me and Execution Order
@@ -253,3 +253,7 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 ## AI-native planning increment v0.22
 
 [80 Industrial conservation and residue](80_INDUSTRIAL_CONSERVATION_AND_RESIDUE_CONTRACT_v0.1.md), [81 current candidate baseline](81_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.7.md), [v0.22 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.22.md). Synthetic planning evidence only.
+
+## AI-native planning increment v0.23
+
+[82 Starter throughput corrected v0.2](82_STARTER_FACTORY_THROUGHPUT_AND_POWER_CONTRACT_v0.2.md), [83 current candidate baseline](83_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.8.md), [v0.23 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.23.md). Synthetic planning only; original v0.1 rejected.

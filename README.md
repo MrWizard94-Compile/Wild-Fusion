@@ -1,6 +1,6 @@
 # Wild Fusion
 
-**Current planning entry point (v0.22):** [Candidate baseline and open gates](docs/81_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.7.md) · [Pinned registry manifest](planning/current-baseline.v0.22.json). Not a production freeze.
+**Current planning entry point (v0.23):** [Candidate baseline and open gates](docs/83_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.8.md) · [Pinned registry manifest](planning/current-baseline.v0.23.json). Not a production freeze.
 
 
 
@@ -229,3 +229,8 @@ Candidate definitions only; no production lock or implementation evidence.
 
 - [80 Industrial conservation and residue contract](docs/80_INDUSTRIAL_CONSERVATION_AND_RESIDUE_CONTRACT_v0.1.md), [fixture](planning/industrial-flow-fixture.v0.1.json), [report and traces](planning/industrial-flow-report.v0.1.json), [tool](planning/tools/industrial-flow-screen.mjs).
 - [81 Current candidate baseline](docs/81_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.7.md), [v0.22 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.22.md).
+
+## Planning increment v0.23
+
+- [82 Starter factory throughput and power, corrected v0.2](docs/82_STARTER_FACTORY_THROUGHPUT_AND_POWER_CONTRACT_v0.2.md), [fixture](planning/starter-throughput-fixture.v0.2.json), [report and traces](planning/starter-throughput-report.v0.2.json), [bounds](planning/starter-throughput-bounds.v0.1.json), [tool](planning/tools/starter-throughput-screen-v0.2.mjs).
+- [83 Current candidate baseline](docs/83_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.8.md), [v0.23 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.23.md). Original starter throughput v0.1 results rejected; retained only for audit.
