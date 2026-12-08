@@ -1,0 +1,2838 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_semantic_output_mapping_not_acceptance",
+  "input_commit": "7f54fef6ab93d8917dde77540245fdcf91819a89",
+  "inputs": [
+    {
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2"
+    },
+    {
+      "path": "planning/architecture-task-packets.v0.2.json",
+      "blob": "f290be744efb1138182f4dcb64fd55850bbce843"
+    },
+    {
+      "path": "planning/obligation-parent-inventory.v0.1.json",
+      "blob": "cfed24646d5f2f4d05192ffd0af904a0f36a2029"
+    },
+    {
+      "path": "planning/obligation-packet-index.v0.1.json",
+      "blob": "ce6c13487f1e0e73c48c282bef7f4ea19adad4ba"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.7.json",
+      "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35"
+    },
+    {
+      "path": "planning/first-playable-test-cases.v0.1.json",
+      "blob": "2cd30b626b1ef8f740c8af6ca726c0ba914117b8"
+    },
+    {
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74"
+    }
+  ],
+  "scope": "M0–M5 foundation output obligations; selected legacy and later-owner case routes",
+  "outputs": [
+    {
+      "id": "WP-000/OUT-01",
+      "parent": "WP-000",
+      "ordinal": 1,
+      "statement": "Frozen charter, registries and acceptance evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/0/outputs/0"
+      },
+      "work_ids": [
+        "AP-000-01-A"
+      ],
+      "review_ids": [
+        "AP-000-01-B"
+      ],
+      "positive_oracle": "Freeze record matches actual explicit authority, scope and registry hashes; all PLAN gates accepted",
+      "negative_control": "missing approval, mismatched hash or unresolved gate",
+      "required_evidence": "signed or otherwise trusted freeze receipt, gate inventory and hash manifest",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-000/OUT-02",
+      "parent": "WP-000",
+      "ordinal": 2,
+      "statement": "approved resource allocations",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/0/outputs/1"
+      },
+      "work_ids": [
+        "AP-000-01-A",
+        "AP-000-02-A"
+      ],
+      "review_ids": [
+        "AP-000-01-B",
+        "AP-000-02-B"
+      ],
+      "positive_oracle": "Resource allocation has approved ceilings, owner, capability and actual lease bound to baseline",
+      "negative_control": "unknown ceiling, revoked lease or unauthorized spend",
+      "required_evidence": "allocation and lease receipts, capability inventory",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-000/OUT-03",
+      "parent": "WP-000",
+      "ordinal": 3,
+      "statement": "production authorization record",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/0/outputs/2"
+      },
+      "work_ids": [
+        "AP-000-01-A"
+      ],
+      "review_ids": [
+        "AP-000-01-B"
+      ],
+      "positive_oracle": "Activation once for exact approved commit; no game work before freeze",
+      "negative_control": "forged or repeated authorization, stale remote",
+      "required_evidence": "authorization record and remote ancestry receipt",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-101/OUT-01",
+      "parent": "WP-101",
+      "ordinal": 1,
+      "statement": "Locked compiler/dependency manifest",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/1/outputs/0"
+      },
+      "work_ids": [
+        "AP-101-01-A"
+      ],
+      "review_ids": [
+        "AP-101-01-B"
+      ],
+      "positive_oracle": "Compiler, dependency and OS versions, inputs and client/server commands pinned",
+      "negative_control": "unlocked dependency or local-only implicit input",
+      "required_evidence": "toolchain lock and environment manifest",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-101/OUT-02",
+      "parent": "WP-101",
+      "ordinal": 2,
+      "statement": "reproducible build probe",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/1/outputs/1"
+      },
+      "work_ids": [
+        "AP-101-01-A",
+        "AP-101-02-A"
+      ],
+      "review_ids": [
+        "AP-101-01-B",
+        "AP-101-02-B"
+      ],
+      "positive_oracle": "Two clean builds start/exit; headless independent of display and GPU; compare declared reproducibility policy",
+      "negative_control": "missing dependency, failed build or hidden local state",
+      "required_evidence": "build logs, exit receipts and artifact hashes",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-101/OUT-03",
+      "parent": "WP-101",
+      "ordinal": 3,
+      "statement": "workspace conventions",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/1/outputs/2"
+      },
+      "work_ids": [
+        "AP-101-02-A"
+      ],
+      "review_ids": [
+        "AP-101-02-B"
+      ],
+      "positive_oracle": "Clean runner exposes setup, format, tests, build, server smoke and capture entrypoints",
+      "negative_control": "missing tool or skipped mandatory case must be nonpass",
+      "required_evidence": "workspace policy and actual command/exit traces",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-102/OUT-01",
+      "parent": "WP-102",
+      "ordinal": 1,
+      "statement": "Comparable candidate scene and server/client process",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/2/outputs/0"
+      },
+      "work_ids": [
+        "AP-102-01-A",
+        "AP-102-02-A"
+      ],
+      "review_ids": [
+        "AP-102-01-B",
+        "AP-102-02-B"
+      ],
+      "positive_oracle": "Same terrain, movement, machine and interaction across feasible engine alternatives; actual client and headless process",
+      "negative_control": "failed collision, import, or renderer initialization in server",
+      "required_evidence": "scene hashes, screenshots, actual process and import logs",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-102/OUT-02",
+      "parent": "WP-102",
+      "ordinal": 2,
+      "statement": "actual capability and failure logs",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/2/outputs/1"
+      },
+      "work_ids": [
+        "AP-102-01-A",
+        "AP-102-02-A"
+      ],
+      "review_ids": [
+        "AP-102-01-B",
+        "AP-102-02-B"
+      ],
+      "positive_oracle": "Every evaluated option records measured hard-gate results, actual tooling limitations and rejected alternatives",
+      "negative_control": "concealed failing candidate or absent logs",
+      "required_evidence": "per-candidate capability/failure matrix",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-102/OUT-03",
+      "parent": "WP-102",
+      "ordinal": 3,
+      "statement": "engine evidence, not lock",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/2/outputs/2"
+      },
+      "work_ids": [
+        "AP-102-02-A"
+      ],
+      "review_ids": [
+        "AP-102-02-B"
+      ],
+      "positive_oracle": "Continuation recommendation only; no final D-01 selection before M5",
+      "negative_control": "final engine lock or scoring hard-gate failure",
+      "required_evidence": "provisional comparator report and rejected-option list",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-103/OUT-01",
+      "parent": "WP-103",
+      "ordinal": 1,
+      "statement": "Representative mesh/material/rig/animation/UI export and actual import capture",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/3/outputs/0"
+      },
+      "work_ids": [
+        "AP-103-01-A"
+      ],
+      "review_ids": [
+        "AP-103-01-B"
+      ],
+      "positive_oracle": "Actual editable mesh/material/rig/animation/UI sources and runtime exports/imports; audio where applicable",
+      "negative_control": "corrupt source, invalid socket, missing rights, concept-only output",
+      "required_evidence": "source/export/import hashes, rig/animation and UI runtime captures",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-103/OUT-02",
+      "parent": "WP-103",
+      "ordinal": 2,
+      "statement": "tool yield record",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/3/outputs/1"
+      },
+      "work_ids": [
+        "AP-103-02-A"
+      ],
+      "review_ids": [
+        "AP-103-02-B"
+      ],
+      "positive_oracle": "Accepted output yield counts all attempts, rework, elapsed resources and blocked families",
+      "negative_control": "invented sample, omitted failures or unsupported throughput estimate",
+      "required_evidence": "timed attempt ledger and independent sample review",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-104/OUT-01",
+      "parent": "WP-104",
+      "ordinal": 1,
+      "statement": "Seed runner and log/metric capture",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/4/outputs/0"
+      },
+      "work_ids": [
+        "AP-104-01-A"
+      ],
+      "review_ids": [
+        "AP-104-01-B"
+      ],
+      "positive_oracle": "Seed, case, environment, command, raw metrics and hashes bind scenario outcome",
+      "negative_control": "same seed with undeclared environment or missing raw output",
+      "required_evidence": "runner fixture, seed manifest and logs",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-104/OUT-02",
+      "parent": "WP-104",
+      "ordinal": 2,
+      "statement": "negative fixture",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/4/outputs/1"
+      },
+      "work_ids": [
+        "AP-104-01-A",
+        "AP-104-02-A"
+      ],
+      "review_ids": [
+        "AP-104-01-B",
+        "AP-104-02-B"
+      ],
+      "positive_oracle": "All existing stale hash, missing log, same-reviewer, skipped-mandatory and superseded-baseline controls reject",
+      "negative_control": "schema-valid but stale or fabricated record accepted",
+      "required_evidence": "five explicit negative results and one valid schema-only result",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-104/OUT-03",
+      "parent": "WP-104",
+      "ordinal": 3,
+      "statement": "evidence schema adapter",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/4/outputs/2"
+      },
+      "work_ids": [
+        "AP-104-02-A"
+      ],
+      "review_ids": [
+        "AP-104-02-B"
+      ],
+      "positive_oracle": "Evidence adapter distinguishes candidate, reviewed and integrated status, checks ancestry and matching artifacts",
+      "negative_control": "self-review, changed artifact or incompatible head",
+      "required_evidence": "schema adapter, distinct review and ancestry traces",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "G-M1/OUT-01",
+      "parent": "G-M1",
+      "ordinal": 1,
+      "statement": "M1 evidence and accepted next-stage candidate",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/5/outputs/0"
+      },
+      "work_ids": [
+        "AP-G-M1-01-A",
+        "AP-G-M1-02-A"
+      ],
+      "review_ids": [
+        "AP-G-M1-01-B",
+        "AP-G-M1-02-B"
+      ],
+      "positive_oracle": "Actual M1 predecessor receipts on compatible candidate; viable route only, no final engine lock",
+      "negative_control": "missing build, import or harness control; unknown mandatory capability",
+      "required_evidence": "gate matrix, predecessor receipts and provisional continuation record",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-201/OUT-01",
+      "parent": "WP-201",
+      "ordinal": 1,
+      "statement": "Headless server, 2–4 real clients, action validation, replay and impairment evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/6/outputs/0"
+      },
+      "work_ids": [
+        "AP-201-01-A",
+        "AP-201-02-A"
+      ],
+      "review_ids": [
+        "AP-201-01-B",
+        "AP-201-02-B"
+      ],
+      "positive_oracle": "Dedicated server and 2–4 independent real clients; replay, competing valuable commands, reconnect, actual impairment and measured queues",
+      "negative_control": "unauthorized mutation, duplicate receipt effect, stale state or unbounded queue",
+      "required_evidence": "process IDs, impairment setup, packet traces, ledger and latency distributions",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-202/OUT-01",
+      "parent": "WP-202",
+      "ordinal": 1,
+      "statement": "Stable identity/session intent and revision/transaction interfaces",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/7/outputs/0"
+      },
+      "work_ids": [
+        "AP-202-01-A",
+        "AP-202-02-A"
+      ],
+      "review_ids": [
+        "AP-202-01-B",
+        "AP-202-02-B"
+      ],
+      "positive_oracle": "Identity/session/request/revision schema and authoritative transaction interfaces with namespace and receipt dependency",
+      "negative_control": "client-side mutation, stale revision or revoked identity",
+      "required_evidence": "versioned schemas and atomic transaction traces",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-202/OUT-02",
+      "parent": "WP-202",
+      "ordinal": 2,
+      "statement": "deny/replay cases",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/7/outputs/1"
+      },
+      "work_ids": [
+        "AP-202-01-A",
+        "AP-202-02-A"
+      ],
+      "review_ids": [
+        "AP-202-01-B",
+        "AP-202-02-B"
+      ],
+      "positive_oracle": "Same payload/reused ID returns same receipt; changed payload denied; competing 7+7 stock 10 conserves stock",
+      "negative_control": "replayed effect, invalid range or negative inventory",
+      "required_evidence": "positive/deny/replay table and pre/post ledger",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "G-M2/OUT-01",
+      "parent": "G-M2",
+      "ordinal": 1,
+      "statement": "M2 evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/8/outputs/0"
+      },
+      "work_ids": [
+        "AP-G-M2-01-A"
+      ],
+      "review_ids": [
+        "AP-G-M2-01-B"
+      ],
+      "positive_oracle": "Actual M2 real-client and identity/protocol tests on same compatible build",
+      "negative_control": "mock-only or incompatible proof",
+      "required_evidence": "combined process, transaction and reconnect logs",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "G-M2/OUT-02",
+      "parent": "G-M2",
+      "ordinal": 2,
+      "statement": "accepted networking decision",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/8/outputs/1"
+      },
+      "work_ids": [
+        "AP-G-M2-02-A"
+      ],
+      "review_ids": [
+        "AP-G-M2-02-B"
+      ],
+      "positive_oracle": "D-02 candidate selection follows hard gates and compatible options; later D-01 dependence retained",
+      "negative_control": "score failed authority or convergence option",
+      "required_evidence": "decision record, scores, rejections and compatibility matrix",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-301/OUT-01",
+      "parent": "WP-301",
+      "ordinal": 1,
+      "statement": "Versioned definition schema, stable IDs, typed units and transaction reservations",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/9/outputs/0"
+      },
+      "work_ids": [
+        "AP-301-01-A",
+        "AP-301-02-A"
+      ],
+      "review_ids": [
+        "AP-301-01-B",
+        "AP-301-02-B"
+      ],
+      "positive_oracle": "Versioned definition schemas, stable canonical IDs, typed units and atomic reservations with explicit sources/sinks",
+      "negative_control": "alias collision, invalid unit, missing reference or non-atomic reservation",
+      "required_evidence": "schema files, canonical manifests and reservation ledger",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-301/OUT-02",
+      "parent": "WP-301",
+      "ordinal": 2,
+      "statement": "negative fixture",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/9/outputs/1"
+      },
+      "work_ids": [
+        "AP-301-01-A",
+        "AP-301-02-A"
+      ],
+      "review_ids": [
+        "AP-301-01-B",
+        "AP-301-02-B"
+      ],
+      "positive_oracle": "Invalid catalog and transfer fixtures reject while valid canonical input succeeds",
+      "negative_control": "duplicate ID, future-scope leak, overflow, cancel/retry loss",
+      "required_evidence": "fixture outputs, canonical hash and exact per-item ledger",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-302/OUT-01",
+      "parent": "WP-302",
+      "ordinal": 1,
+      "statement": "Deterministic extraction/smelting/assembly and transport representation",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/10/outputs/0"
+      },
+      "work_ids": [
+        "AP-302-01-A",
+        "AP-302-02-A"
+      ],
+      "review_ids": [
+        "AP-302-01-B",
+        "AP-302-02-B"
+      ],
+      "positive_oracle": "Deterministic nonzero extractor/smelter/assembler chain and compact transport state, stable operation IDs",
+      "negative_control": "duplicate completion, stale cancelled event, lost buffer on removal",
+      "required_evidence": "event, topology and item traces",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-302/OUT-02",
+      "parent": "WP-302",
+      "ordinal": 2,
+      "statement": "throughput and invariants",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/10/outputs/1"
+      },
+      "work_ids": [
+        "AP-302-01-A",
+        "AP-302-02-A"
+      ],
+      "review_ids": [
+        "AP-302-01-B",
+        "AP-302-02-B"
+      ],
+      "positive_oracle": "Conservation, backpressure and throughput measured on 100/500/1000 logical workload separately from correctness",
+      "negative_control": "negative inventory, unbounded queue or misleading performance claim",
+      "required_evidence": "invariant results, counters, workload and timing data",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-303/OUT-01",
+      "parent": "WP-303",
+      "ordinal": 1,
+      "statement": "Bounded graph allocation, generator fuel and power interruption",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/11/outputs/0"
+      },
+      "work_ids": [
+        "AP-303-01-A",
+        "AP-303-02-A"
+      ],
+      "review_ids": [
+        "AP-303-01-B",
+        "AP-303-02-B"
+      ],
+      "positive_oracle": "Bounded topology, stable priority, fuel and interruption semantics; rebuild on topology change",
+      "negative_control": "allocation above generation, disconnected load active or free energy",
+      "required_evidence": "allocation graph and per-job event traces",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-303/OUT-02",
+      "parent": "WP-303",
+      "ordinal": 2,
+      "statement": "fixed-point accounting",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/11/outputs/1"
+      },
+      "work_ids": [
+        "AP-303-02-A"
+      ],
+      "review_ids": [
+        "AP-303-02-B"
+      ],
+      "positive_oracle": "Fixed-point fuel cycle remainder and active progress conserve across restart",
+      "negative_control": "double debit, free restart cycle or overflow",
+      "required_evidence": "integer fuel ledger and interval receipts",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "G-M3/OUT-01",
+      "parent": "G-M3",
+      "ordinal": 1,
+      "statement": "M3 evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/12/outputs/0"
+      },
+      "work_ids": [
+        "AP-G-M3-01-A"
+      ],
+      "review_ids": [
+        "AP-G-M3-01-B"
+      ],
+      "positive_oracle": "Rendering-free integrated chain produces nonzero output; cut, overflow, cancel, removal and replay conserve items",
+      "negative_control": "parallel hidden budget or duplicate completion",
+      "required_evidence": "integrated build, journal and benchmark evidence",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "G-M3/OUT-02",
+      "parent": "G-M3",
+      "ordinal": 2,
+      "statement": "accepted item/schema/belt/power decisions",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/12/outputs/1"
+      },
+      "work_ids": [
+        "AP-G-M3-02-A"
+      ],
+      "review_ids": [
+        "AP-G-M3-02-B"
+      ],
+      "positive_oracle": "D-04/05/06/11/40 compatible candidate outcomes based on approved decision rules",
+      "negative_control": "missing hard gate or scope expansion",
+      "required_evidence": "decision receipts, schema/interface versions",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-401/OUT-01",
+      "parent": "WP-401",
+      "ordinal": 1,
+      "statement": "Deterministic generation, boundary samples and region activation",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/13/outputs/0"
+      },
+      "work_ids": [
+        "AP-401-01-A",
+        "AP-401-02-A"
+      ],
+      "review_ids": [
+        "AP-401-01-B",
+        "AP-401-02-B"
+      ],
+      "positive_oracle": "Same generator seed/config under alternate load orders yields stable IDs, baseline, seams and preserved deltas",
+      "negative_control": "rerolled failed seed, overlap or duplicated deposit",
+      "required_evidence": "100 preregistered seed results, maps, boundary/placement traces",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-401/OUT-02",
+      "parent": "WP-401",
+      "ordinal": 2,
+      "statement": "seed/config manifest",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/13/outputs/1"
+      },
+      "work_ids": [
+        "AP-401-01-A"
+      ],
+      "review_ids": [
+        "AP-401-01-B"
+      ],
+      "positive_oracle": "Exact seed/config/generator/content version and generation order captured",
+      "negative_control": "missing seed or mutable generator inputs",
+      "required_evidence": "seed and world configuration manifest",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-402/OUT-01",
+      "parent": "WP-402",
+      "ordinal": 1,
+      "statement": "Versioned snapshot/journal or proven alternative, atomic saves and crash/replay evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/14/outputs/0"
+      },
+      "work_ids": [
+        "AP-402-01-A",
+        "AP-402-02-A"
+      ],
+      "review_ids": [
+        "AP-402-01-B",
+        "AP-402-02-B"
+      ],
+      "positive_oracle": "Actual termination around all commit boundaries; acknowledged critical effects durable once; backup/restore/migrate preserves original on failure",
+      "negative_control": "partial impossible state, corrupt copy accepted, lost acknowledged transaction",
+      "required_evidence": "fault schedule, raw journal/snapshot, pre/post hashes and recovery trace",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-403/OUT-01",
+      "parent": "WP-403",
+      "ordinal": 1,
+      "statement": "Region authority lifecycle and bounded industry",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/15/outputs/0"
+      },
+      "work_ids": [
+        "AP-403-01-A",
+        "AP-403-02-A"
+      ],
+      "review_ids": [
+        "AP-403-01-B",
+        "AP-403-02-B"
+      ],
+      "positive_oracle": "Exactly one authoritative active owner/epoch, bounded activation and dormant policy; no invented inputs",
+      "negative_control": "dual authority, stale epoch or uncontrolled catch-up",
+      "required_evidence": "handoff receipts and bounded clock/resource traces",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-403/OUT-02",
+      "parent": "WP-403",
+      "ordinal": 2,
+      "statement": "recovery semantics and interface",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/15/outputs/1"
+      },
+      "work_ids": [
+        "AP-403-01-A",
+        "AP-403-02-A"
+      ],
+      "review_ids": [
+        "AP-403-01-B",
+        "AP-403-02-B"
+      ],
+      "positive_oracle": "Versioned recovery interface handles in-flight transfers, restart and invalid epoch; policy uses approved comparator",
+      "negative_control": "orphaned escrow or double settlement",
+      "required_evidence": "interface specification and state transition/recovery traces",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "G-M4/OUT-01",
+      "parent": "G-M4",
+      "ordinal": 1,
+      "statement": "M4 evidence and decision records",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/16/outputs/0"
+      },
+      "work_ids": [
+        "AP-G-M4-01-A",
+        "AP-G-M4-02-A"
+      ],
+      "review_ids": [
+        "AP-G-M4-01-B",
+        "AP-G-M4-02-B"
+      ],
+      "positive_oracle": "Cross-boundary integrated crash/restore/ownership proof plus compatible D-08/09/10 candidate records",
+      "negative_control": "invalid seam, duplicated owner, lost acknowledged state or unsupported world-size claim",
+      "required_evidence": "integrated crash/region traces, decision matrix and versioned contract",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-501/OUT-01",
+      "parent": "WP-501",
+      "ordinal": 1,
+      "statement": "Measured 100/500/1000 machine scenes, actual clients, reference hardware and tier data",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/17/outputs/0"
+      },
+      "work_ids": [
+        "AP-501-01-A",
+        "AP-501-02-A"
+      ],
+      "review_ids": [
+        "AP-501-01-B",
+        "AP-501-02-B"
+      ],
+      "positive_oracle": "Same 100/500/1000 workloads, hardware and impairment assumptions, real clients separate from synthetic; three 600s runs after 60s warmup per declared case",
+      "negative_control": "discarded bad runs, unknown hardware or extrapolated player tier",
+      "required_evidence": "raw profile, run manifests, worst p95/p99 and rejected tiers",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-502/OUT-01",
+      "parent": "WP-502",
+      "ordinal": 1,
+      "statement": "Selected architecture ADRs, stable interfaces, content and migration baseline, dependency lock",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/18/outputs/0"
+      },
+      "work_ids": [
+        "AP-502-01-A",
+        "AP-502-02-A"
+      ],
+      "review_ids": [
+        "AP-502-01-B",
+        "AP-502-02-B"
+      ],
+      "positive_oracle": "Accepted architecture ADRs and compatibility set from actual M1–M5 proof; versioned schema/migration, interfaces and dependency lock",
+      "negative_control": "missing headless/import/network/durability hard gate, cyclic module or stale dependent evidence",
+      "required_evidence": "ADR matrix, compatibility and invalidation map, locks and actual path manifest",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-503/OUT-01",
+      "parent": "WP-503",
+      "ordinal": 1,
+      "statement": "Original accepted style sample, representative workshop and environment, source/import/capture",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/19/outputs/0"
+      },
+      "work_ids": [
+        "AP-503-01-A",
+        "AP-503-02-A"
+      ],
+      "review_ids": [
+        "AP-503-01-B",
+        "AP-503-02-B"
+      ],
+      "positive_oracle": "Original playable reference workshop and environment meets selected treatment, runtime readability, technical asset budget, provenance and measured rework",
+      "negative_control": "concept-only proof, invalid collision/LOD/socket or missing rights",
+      "required_evidence": "editable sources, runtime imports and captures, scored review and yield ledger",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "WP-504/OUT-01",
+      "parent": "WP-504",
+      "ordinal": 1,
+      "statement": "Representative interaction, diagnostics, original audio and caption evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/20/outputs/0"
+      },
+      "work_ids": [
+        "AP-504-01-A",
+        "AP-504-02-A"
+      ],
+      "review_ids": [
+        "AP-504-01-B",
+        "AP-504-02-B"
+      ],
+      "positive_oracle": "Actual representative interaction and diagnostic states, accessible cues and original audio in runtime; correct authoritative feedback",
+      "negative_control": "false success, missing source rights, inaudible fault or inaccessible error",
+      "required_evidence": "runtime UI/audio capture, source/export, interaction trace and rubric",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    },
+    {
+      "id": "G-M5/OUT-01",
+      "parent": "G-M5",
+      "ordinal": 1,
+      "statement": "Accepted architecture, production schemas and reference quality baseline",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/21/outputs/0"
+      },
+      "work_ids": [
+        "AP-G-M5-01-A",
+        "AP-G-M5-02-A"
+      ],
+      "review_ids": [
+        "AP-G-M5-01-B",
+        "AP-G-M5-02-B"
+      ],
+      "positive_oracle": "Pinned integrated architecture, reference assets, stable interfaces, scope and capability baseline accepted with actual evidence; M6 entry requires current decisions and resources",
+      "negative_control": "missing artifact, incompatible dependency, unbound lease or later-scope leakage",
+      "required_evidence": "integrated build, reference slice, review and gate handoff receipt",
+      "artifact_role": "logical output; actual path and hash bound before acceptance",
+      "verdict": null,
+      "status": "candidate_semantic_mapping_not_accepted"
+    }
+  ],
+  "parents": [
+    {
+      "id": "WP-000",
+      "milestone": "M0",
+      "output_ids": [
+        "WP-000/OUT-01",
+        "WP-000/OUT-02",
+        "WP-000/OUT-03"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "planning gates must already be accepted; no implementation",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "WP-101",
+      "milestone": "M1",
+      "output_ids": [
+        "WP-101/OUT-01",
+        "WP-101/OUT-02",
+        "WP-101/OUT-03"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "WP-102",
+      "milestone": "M1",
+      "output_ids": [
+        "WP-102/OUT-01",
+        "WP-102/OUT-02",
+        "WP-102/OUT-03"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "WP-103",
+      "milestone": "M1",
+      "output_ids": [
+        "WP-103/OUT-01",
+        "WP-103/OUT-02"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "WP-104",
+      "milestone": "M1",
+      "output_ids": [
+        "WP-104/OUT-01",
+        "WP-104/OUT-02",
+        "WP-104/OUT-03"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "G-M1",
+      "milestone": "M1",
+      "output_ids": [
+        "G-M1/OUT-01"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "M1 applicable PoT cases only; final engine selection M5",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "WP-201",
+      "milestone": "M2",
+      "output_ids": [
+        "WP-201/OUT-01"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "WP-202",
+      "milestone": "M2",
+      "output_ids": [
+        "WP-202/OUT-01",
+        "WP-202/OUT-02"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "G-M2",
+      "milestone": "M2",
+      "output_ids": [
+        "G-M2/OUT-01",
+        "G-M2/OUT-02"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "WP-301",
+      "milestone": "M3",
+      "output_ids": [
+        "WP-301/OUT-01",
+        "WP-301/OUT-02"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "WP-302",
+      "milestone": "M3",
+      "output_ids": [
+        "WP-302/OUT-01",
+        "WP-302/OUT-02"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "WP-303",
+      "milestone": "M3",
+      "output_ids": [
+        "WP-303/OUT-01",
+        "WP-303/OUT-02"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "G-M3",
+      "milestone": "M3",
+      "output_ids": [
+        "G-M3/OUT-01",
+        "G-M3/OUT-02"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "WP-401",
+      "milestone": "M4",
+      "output_ids": [
+        "WP-401/OUT-01",
+        "WP-401/OUT-02"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "WP-402",
+      "milestone": "M4",
+      "output_ids": [
+        "WP-402/OUT-01"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "WP-403",
+      "milestone": "M4",
+      "output_ids": [
+        "WP-403/OUT-01",
+        "WP-403/OUT-02"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "G-M4",
+      "milestone": "M4",
+      "output_ids": [
+        "G-M4/OUT-01"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "WP-501",
+      "milestone": "M5",
+      "output_ids": [
+        "WP-501/OUT-01"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "WP-502",
+      "milestone": "M5",
+      "output_ids": [
+        "WP-502/OUT-01"
+      ],
+      "acceptance_source": {
+        "local": "No required architecture decision unresolved; all hard gates passed or package blocked; future runtime layout reconciled before enabling feature work.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "WP-503",
+      "milestone": "M5",
+      "output_ids": [
+        "WP-503/OUT-01"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "WP-504",
+      "milestone": "M5",
+      "output_ids": [
+        "WP-504/OUT-01"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    },
+    {
+      "id": "G-M5",
+      "milestone": "M5",
+      "output_ids": [
+        "G-M5/OUT-01"
+      ],
+      "acceptance_source": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "local_checks": [
+        {
+          "id": "C-01",
+          "rule": "All declared outputs produced; exact artifact hashes, not prose or counts",
+          "evidence": "output ID to artifact manifest"
+        },
+        {
+          "id": "C-02",
+          "rule": "Package-specific test applicability decided; mandatory positive and negative cases current",
+          "evidence": "case disposition, actual commands/raw results"
+        },
+        {
+          "id": "C-03",
+          "rule": "No unaccepted interface or hidden scope change",
+          "evidence": "versioned interface diff, scope check and review"
+        },
+        {
+          "id": "C-04",
+          "rule": "Independent review plus integration and publication; actual compatible commit",
+          "evidence": "distinct reviewer and integrated remote hash"
+        }
+      ],
+      "residual": "open_other_obligations_and_independent_semantic_acceptance"
+    }
+  ],
+  "case_routes": [
+    {
+      "id": "PLAN-CASE-02",
+      "registered_owner": "WP-000",
+      "registered_gate": "PLAN-010",
+      "phase": "PLAN-010",
+      "planning_work": [
+        "PF-10-A"
+      ],
+      "planning_review": [
+        "PF-10-B"
+      ],
+      "provider_work": [
+        "AP-000-01-A"
+      ],
+      "provider_review": [
+        "AP-000-01-B"
+      ],
+      "existing_explicit_reruns": [],
+      "registered_oracle": "No missing required trace or unresolved scope; no game work; actual freeze authority recorded; injected conflict blocks.",
+      "registered_evidence": "freeze audit and trusted authorization record",
+      "rule": "Prefreeze acceptance owned by PLAN-010 before WP-000; activation validates existing receipt, never generates its prerequisite. PF-10 may not self-authorize.",
+      "status": "candidate_phase_route_not_accepted"
+    },
+    {
+      "id": "PLAN-CASE-03",
+      "registered_owner": "WP-104",
+      "registered_gate": "ALL",
+      "phase": "PLAN-008/009 (planning subset), M1 (production adapter)",
+      "planning_work": [
+        "PF-08-A",
+        "PF-09-A"
+      ],
+      "planning_review": [
+        "PF-08-B",
+        "PF-09-B"
+      ],
+      "provider_work": [
+        "AP-104-01-A",
+        "AP-104-02-A"
+      ],
+      "provider_review": [
+        "AP-104-01-B",
+        "AP-104-02-B"
+      ],
+      "existing_explicit_reruns": [],
+      "registered_oracle": "All five rejected, distinct actual reviewer and raw evidence required.",
+      "registered_evidence": "validation outputs and artifact hashes",
+      "rule": "Planning-only evidence fixture must run before freeze without WP-104; production adapter reruns actual registered case under its assigned ownership, not a prefreeze dependency.",
+      "status": "candidate_phase_route_not_accepted"
+    },
+    {
+      "id": "PLAN-CASE-04",
+      "registered_owner": "WP-000",
+      "registered_gate": "ALL",
+      "phase": "PLAN-001/009 (planning subset), M0 and all production gates",
+      "planning_work": [
+        "PF-01-A",
+        "PF-09-A"
+      ],
+      "planning_review": [
+        "PF-01-B",
+        "PF-09-B"
+      ],
+      "provider_work": [
+        "AP-000-02-A"
+      ],
+      "provider_review": [
+        "AP-000-02-B"
+      ],
+      "existing_explicit_reruns": [],
+      "registered_oracle": "Stale lease rejects, no force overwrite; accepted commit remote verified, no open PR.",
+      "registered_evidence": "remote refs, compare-and-swap result and commit",
+      "rule": "Use isolated compare-and-swap fixture; actual production publication receipt only after authorized activation; never rewrite accepted history.",
+      "status": "candidate_phase_route_not_accepted"
+    },
+    {
+      "id": "POT-00",
+      "registered_owner": "WP-101",
+      "registered_gate": "M1",
+      "phase": "M1",
+      "planning_work": [],
+      "planning_review": [],
+      "provider_work": [
+        "AP-101-01-A",
+        "AP-101-02-A"
+      ],
+      "provider_review": [
+        "AP-101-01-B",
+        "AP-101-02-B"
+      ],
+      "existing_explicit_reruns": [],
+      "registered_oracle": "Both executable builds launch and exit cleanly; headless server has no graphics/GPU dependency; reproducibility evaluated under declared artifact policy.",
+      "registered_evidence": "compiler/build manifests, process logs, artifact hashes",
+      "rule": "Actual registered case; owner pair supplies complementary evidence, aggregate reviewer checks complete setup and oracle; no earlier gate requires later proof.",
+      "status": "candidate_phase_route_not_accepted"
+    },
+    {
+      "id": "POT-01",
+      "registered_owner": "WP-102",
+      "registered_gate": "M1",
+      "phase": "M1",
+      "planning_work": [],
+      "planning_review": [],
+      "provider_work": [
+        "AP-102-01-A",
+        "AP-102-02-A"
+      ],
+      "provider_review": [
+        "AP-102-01-B",
+        "AP-102-02-B"
+      ],
+      "existing_explicit_reruns": [],
+      "registered_oracle": "Valid runtime world and actual asset import, input and rendering; headless server launches independently; critical failure logged, no fake pass.",
+      "registered_evidence": "runtime captures and processes, import log, workload configuration",
+      "rule": "Actual registered case; owner pair supplies complementary evidence, aggregate reviewer checks complete setup and oracle; no earlier gate requires later proof.",
+      "status": "candidate_phase_route_not_accepted"
+    },
+    {
+      "id": "POT-02",
+      "registered_owner": "WP-201",
+      "registered_gate": "M2",
+      "phase": "M2",
+      "planning_work": [],
+      "planning_review": [],
+      "provider_work": [
+        "AP-201-01-A",
+        "AP-201-02-A"
+      ],
+      "provider_review": [
+        "AP-201-01-B",
+        "AP-201-02-B"
+      ],
+      "existing_explicit_reruns": [],
+      "registered_oracle": "No unauthorized or duplicate committed mutations; convergence after reconnect; candidate p95 acknowledgement <=350ms baseline; bounded request queue.",
+      "registered_evidence": "network trace, receipts, baseline hashes, latency distributions",
+      "rule": "Actual registered case; owner pair supplies complementary evidence, aggregate reviewer checks complete setup and oracle; no earlier gate requires later proof.",
+      "status": "candidate_phase_route_not_accepted"
+    },
+    {
+      "id": "POT-03",
+      "registered_owner": "WP-302",
+      "registered_gate": "M3",
+      "phase": "M3",
+      "planning_work": [],
+      "planning_review": [],
+      "provider_work": [
+        "AP-302-01-A",
+        "AP-302-02-A"
+      ],
+      "provider_review": [
+        "AP-302-01-B",
+        "AP-302-02-B"
+      ],
+      "existing_explicit_reruns": [],
+      "registered_oracle": "No negative stock, repeated output or lost reservations; deterministic ledger under fixed seed; cancelled/replaced scheduled events cannot fire.",
+      "registered_evidence": "seed, journal, invariant report and counters",
+      "rule": "Actual registered case; owner pair supplies complementary evidence, aggregate reviewer checks complete setup and oracle; no earlier gate requires later proof.",
+      "status": "candidate_phase_route_not_accepted"
+    },
+    {
+      "id": "POT-04",
+      "registered_owner": "WP-401",
+      "registered_gate": "M4",
+      "phase": "M4",
+      "planning_work": [],
+      "planning_review": [],
+      "provider_work": [
+        "AP-401-01-A",
+        "AP-401-02-A"
+      ],
+      "provider_review": [
+        "AP-401-01-B",
+        "AP-401-02-B"
+      ],
+      "existing_explicit_reruns": [],
+      "registered_oracle": "Stable IDs, matching baseline hashes and seams; no duplicated resource or changed ownership; rejected seeds explicit.",
+      "registered_evidence": "seed/config, region hashes, boundary state and maps",
+      "rule": "Actual registered case; owner pair supplies complementary evidence, aggregate reviewer checks complete setup and oracle; no earlier gate requires later proof.",
+      "status": "candidate_phase_route_not_accepted"
+    },
+    {
+      "id": "POT-05",
+      "registered_owner": "WP-402",
+      "registered_gate": "M4",
+      "phase": "M4",
+      "planning_work": [],
+      "planning_review": [],
+      "provider_work": [
+        "AP-402-01-A",
+        "AP-402-02-A"
+      ],
+      "provider_review": [
+        "AP-402-01-B",
+        "AP-402-02-B"
+      ],
+      "existing_explicit_reruns": [],
+      "registered_oracle": "Acknowledged critical transactions durable; valid pre/post recovery; corrupt copy rejected without altering original; explicit periodic loss envelope.",
+      "registered_evidence": "fault schedule, saved artifacts, receipts and recovery trace",
+      "rule": "Actual registered case; owner pair supplies complementary evidence, aggregate reviewer checks complete setup and oracle; no earlier gate requires later proof.",
+      "status": "candidate_phase_route_not_accepted"
+    },
+    {
+      "id": "POT-06",
+      "registered_owner": "WP-501",
+      "registered_gate": "M5",
+      "phase": "M5",
+      "planning_work": [],
+      "planning_review": [],
+      "provider_work": [
+        "AP-501-01-A",
+        "AP-501-02-A"
+      ],
+      "provider_review": [
+        "AP-501-01-B",
+        "AP-501-02-B"
+      ],
+      "existing_explicit_reruns": [],
+      "registered_oracle": "Report worst p95/p99 and workload; provisional <=16.67/33.33ms; no lost critical transactions; failing tier not advertised.",
+      "registered_evidence": "raw profiling, environment, load and replication metrics",
+      "rule": "Actual registered case; owner pair supplies complementary evidence, aggregate reviewer checks complete setup and oracle; no earlier gate requires later proof.",
+      "status": "candidate_phase_route_not_accepted"
+    },
+    {
+      "id": "POT-07",
+      "registered_owner": "WP-103",
+      "registered_gate": "M1",
+      "phase": "M1",
+      "planning_work": [],
+      "planning_review": [],
+      "provider_work": [
+        "AP-103-01-A",
+        "AP-103-02-A"
+      ],
+      "provider_review": [
+        "AP-103-01-B",
+        "AP-103-02-B"
+      ],
+      "existing_explicit_reruns": [],
+      "registered_oracle": "Actual import and inspection; reject missing rights and invalid sockets; record accepted output yield, repair time and resource use; no concept-only completion.",
+      "registered_evidence": "source/export hashes, runtime captures, rejection logs",
+      "rule": "Actual registered case; owner pair supplies complementary evidence, aggregate reviewer checks complete setup and oracle; no earlier gate requires later proof.",
+      "status": "candidate_phase_route_not_accepted"
+    },
+    {
+      "id": "M6-020",
+      "registered_owner": "WP-402",
+      "registered_gate": "M6",
+      "phase": "M6",
+      "planning_work": [],
+      "planning_review": [],
+      "provider_work": [
+        "AP-402-01-A",
+        "AP-402-02-A"
+      ],
+      "provider_review": [
+        "AP-402-01-B",
+        "AP-402-02-B"
+      ],
+      "existing_explicit_reruns": [
+        {
+          "id": "M6P-F-011-02-A",
+          "parent": "WP-F-011",
+          "kind": "implementation_slice"
+        },
+        {
+          "id": "M6P-F-011-02-B",
+          "parent": "WP-F-011",
+          "kind": "independent_verification_slice"
+        }
+      ],
+      "registered_oracle": "Explicit failure or approved migration; original backup hash intact; no silent overwrite",
+      "registered_evidence": "source/backup hashes and migration log",
+      "rule": "M4 provider delivers POT-05 durability proof; full M6-020 only at M6; use current owner review and integrated case binding, never require future M6 acceptance to unlock M4.",
+      "status": "candidate_phase_route_not_accepted"
+    },
+    {
+      "id": "M6-026",
+      "registered_owner": "WP-301",
+      "registered_gate": "M6",
+      "phase": "M6",
+      "planning_work": [],
+      "planning_review": [],
+      "provider_work": [
+        "AP-301-01-A",
+        "AP-301-02-A"
+      ],
+      "provider_review": [
+        "AP-301-01-B",
+        "AP-301-02-B"
+      ],
+      "existing_explicit_reruns": [
+        {
+          "id": "M6P-F-011-02-A",
+          "parent": "WP-F-011",
+          "kind": "implementation_slice"
+        },
+        {
+          "id": "M6P-F-011-02-B",
+          "parent": "WP-F-011",
+          "kind": "independent_verification_slice"
+        }
+      ],
+      "registered_oracle": "Zero unexplained imbalance, negative stock or duplicate ownership",
+      "registered_evidence": "seed, operations and invariant counterexamples",
+      "rule": "M3 provider delivers schema/reservation fixture; full M6-026 only at M6; content scope acceptance remains later.",
+      "status": "candidate_phase_route_not_accepted"
+    },
+    {
+      "id": "M7-019",
+      "registered_owner": "WP-F-002",
+      "registered_gate": "M7",
+      "phase": "M7; M8 additions rerun",
+      "planning_work": [],
+      "planning_review": [],
+      "provider_work": [
+        "M6P-F-002-01-A"
+      ],
+      "provider_review": [
+        "M6P-F-002-01-B"
+      ],
+      "existing_explicit_reruns": [
+        {
+          "id": "M7P-G-M7-034-A",
+          "parent": "G-M7",
+          "kind": "implementation_slice"
+        },
+        {
+          "id": "M7P-G-M7-034-B",
+          "parent": "G-M7",
+          "kind": "independent_verification_slice"
+        },
+        {
+          "id": "M7P-G-M7-035-A",
+          "parent": "G-M7",
+          "kind": "implementation_slice"
+        },
+        {
+          "id": "M7P-G-M7-035-B",
+          "parent": "G-M7",
+          "kind": "independent_verification_slice"
+        },
+        {
+          "id": "M7P-G-M7-036-A",
+          "parent": "G-M7",
+          "kind": "implementation_slice"
+        },
+        {
+          "id": "M7P-G-M7-036-B",
+          "parent": "G-M7",
+          "kind": "independent_verification_slice"
+        }
+      ],
+      "registered_oracle": "Every consumption and restoration exact, no free healing/overheal, charge distinct from condition; no repair of consumable; emergency hand recovery viable.",
+      "registered_evidence": "per-ID condition and resource journal, treatment ticks",
+      "rule": "M6 provider delivers health/condition interface only; later equipment-specific checks at M7, repeat M8 additions. Owner retained; no M7 evidence prerequisite to M6.",
+      "status": "candidate_phase_route_not_accepted"
+    },
+    {
+      "id": "M8-009",
+      "registered_owner": "WP-F-002",
+      "registered_gate": "M8",
+      "phase": "M8",
+      "planning_work": [],
+      "planning_review": [],
+      "provider_work": [
+        "M6P-F-002-02-A"
+      ],
+      "provider_review": [
+        "M6P-F-002-02-B"
+      ],
+      "existing_explicit_reruns": [
+        {
+          "id": "M8P-F-026-007-A",
+          "parent": "WP-F-026",
+          "kind": "implementation_slice"
+        },
+        {
+          "id": "M8P-F-026-007-B",
+          "parent": "WP-F-026",
+          "kind": "independent_verification_slice"
+        },
+        {
+          "id": "M8P-F-027-010-A",
+          "parent": "WP-F-027",
+          "kind": "implementation_slice"
+        },
+        {
+          "id": "M8P-F-027-010-B",
+          "parent": "WP-F-027",
+          "kind": "independent_verification_slice"
+        },
+        {
+          "id": "M8P-F-027-011-A",
+          "parent": "WP-F-027",
+          "kind": "implementation_slice"
+        },
+        {
+          "id": "M8P-F-027-011-B",
+          "parent": "WP-F-027",
+          "kind": "independent_verification_slice"
+        },
+        {
+          "id": "M8P-F-028-016-A",
+          "parent": "WP-F-028",
+          "kind": "implementation_slice"
+        },
+        {
+          "id": "M8P-F-028-016-B",
+          "parent": "WP-F-028",
+          "kind": "independent_verification_slice"
+        },
+        {
+          "id": "M8P-G-M8-021-A",
+          "parent": "G-M8",
+          "kind": "implementation_slice"
+        },
+        {
+          "id": "M8P-G-M8-021-B",
+          "parent": "G-M8",
+          "kind": "independent_verification_slice"
+        },
+        {
+          "id": "M8P-G-M8-022-A",
+          "parent": "G-M8",
+          "kind": "implementation_slice"
+        },
+        {
+          "id": "M8P-G-M8-022-B",
+          "parent": "G-M8",
+          "kind": "independent_verification_slice"
+        },
+        {
+          "id": "M11P-1101-008-A",
+          "parent": "WP-1101",
+          "kind": "implementation_slice"
+        },
+        {
+          "id": "M11P-1101-008-B",
+          "parent": "WP-1101",
+          "kind": "independent_verification_slice"
+        }
+      ],
+      "registered_oracle": "Exact partition, one container or escrow, no duplicated items, safe fallback, no offensive protection, no repeated tradeable recovery grant.",
+      "registered_evidence": "inventory and life epoch journal, spawn trace",
+      "rule": "M6 provider delivers bounded recovery contract; full profile/death inventory policy at M8 after relevant decisions. Owner retained; no M8 evidence prerequisite to M6.",
+      "status": "candidate_phase_route_not_accepted"
+    }
+  ],
+  "decision_role_candidates": [
+    {
+      "parent": "WP-000",
+      "decision": "D-36",
+      "registered_gate": "PLAN-004",
+      "role": "consume_prefreeze_disposition",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-000",
+      "decision": "D-42",
+      "registered_gate": "PLAN-006",
+      "role": "consume_prefreeze_disposition",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-000",
+      "decision": "D-43",
+      "registered_gate": "PLAN-004",
+      "role": "consume_prefreeze_disposition",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-000",
+      "decision": "D-44",
+      "registered_gate": "PLAN-008",
+      "role": "consume_prefreeze_disposition",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-101",
+      "decision": "D-01",
+      "registered_gate": "M5",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-101",
+      "decision": "D-37",
+      "registered_gate": "M5",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-102",
+      "decision": "D-01",
+      "registered_gate": "M5",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-102",
+      "decision": "D-37",
+      "registered_gate": "M5",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-102",
+      "decision": "D-41",
+      "registered_gate": "M5/M10",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": "Stage-specific outcome; later M9/M10 validation remains separate."
+    },
+    {
+      "parent": "WP-103",
+      "decision": "D-33",
+      "registered_gate": "M5/M9",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": "Stage-specific outcome; later M9/M10 validation remains separate."
+    },
+    {
+      "parent": "WP-103",
+      "decision": "D-35",
+      "registered_gate": "PLAN-003",
+      "role": "consume_prefreeze_disposition",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-103",
+      "decision": "D-42",
+      "registered_gate": "PLAN-006",
+      "role": "consume_prefreeze_disposition",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-104",
+      "decision": "D-44",
+      "registered_gate": "PLAN-008",
+      "role": "consume_prefreeze_disposition",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "G-M1",
+      "decision": "D-01",
+      "registered_gate": "M5",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "G-M1",
+      "decision": "D-42",
+      "registered_gate": "PLAN-006",
+      "role": "consume_prefreeze_disposition",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-201",
+      "decision": "D-02",
+      "registered_gate": "M2",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-201",
+      "decision": "D-21",
+      "registered_gate": "M8",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": "Early prototype contract only; later gameplay policy remains unresolved."
+    },
+    {
+      "parent": "WP-202",
+      "decision": "D-02",
+      "registered_gate": "M2",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-202",
+      "decision": "D-20",
+      "registered_gate": "M8",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": "Early prototype contract only; later gameplay policy remains unresolved."
+    },
+    {
+      "parent": "G-M2",
+      "decision": "D-02",
+      "registered_gate": "M2",
+      "role": "candidate_acceptance_checkpoint",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-301",
+      "decision": "D-05",
+      "registered_gate": "M3",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-301",
+      "decision": "D-06",
+      "registered_gate": "M3",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-301",
+      "decision": "D-40",
+      "registered_gate": "M3",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-302",
+      "decision": "D-04",
+      "registered_gate": "M3",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-302",
+      "decision": "D-05",
+      "registered_gate": "M3",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-303",
+      "decision": "D-11",
+      "registered_gate": "M3",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "G-M3",
+      "decision": "D-04",
+      "registered_gate": "M3",
+      "role": "candidate_acceptance_checkpoint",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "G-M3",
+      "decision": "D-05",
+      "registered_gate": "M3",
+      "role": "candidate_acceptance_checkpoint",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "G-M3",
+      "decision": "D-06",
+      "registered_gate": "M3",
+      "role": "candidate_acceptance_checkpoint",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "G-M3",
+      "decision": "D-11",
+      "registered_gate": "M3",
+      "role": "candidate_acceptance_checkpoint",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "G-M3",
+      "decision": "D-40",
+      "registered_gate": "M3",
+      "role": "candidate_acceptance_checkpoint",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-401",
+      "decision": "D-08",
+      "registered_gate": "M4",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-401",
+      "decision": "D-09",
+      "registered_gate": "M4",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-402",
+      "decision": "D-10",
+      "registered_gate": "M4",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-402",
+      "decision": "D-40",
+      "registered_gate": "M3",
+      "role": "consume_compatible_prior_or_reopen_with_authority",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-403",
+      "decision": "D-10",
+      "registered_gate": "M4",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-403",
+      "decision": "D-25",
+      "registered_gate": "M7",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": "Early prototype contract only; later gameplay policy remains unresolved."
+    },
+    {
+      "parent": "G-M4",
+      "decision": "D-08",
+      "registered_gate": "M4",
+      "role": "candidate_acceptance_checkpoint",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "G-M4",
+      "decision": "D-09",
+      "registered_gate": "M4",
+      "role": "candidate_acceptance_checkpoint",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "G-M4",
+      "decision": "D-10",
+      "registered_gate": "M4",
+      "role": "candidate_acceptance_checkpoint",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-501",
+      "decision": "D-01",
+      "registered_gate": "M5",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-501",
+      "decision": "D-15",
+      "registered_gate": "M10",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-501",
+      "decision": "D-33",
+      "registered_gate": "M5/M9",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": "Stage-specific outcome; later M9/M10 validation remains separate."
+    },
+    {
+      "parent": "WP-501",
+      "decision": "D-37",
+      "registered_gate": "M5",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-501",
+      "decision": "D-41",
+      "registered_gate": "M5/M10",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": "Stage-specific outcome; later M9/M10 validation remains separate."
+    },
+    {
+      "parent": "WP-502",
+      "decision": "D-01",
+      "registered_gate": "M5",
+      "role": "evaluate_m5_candidate_then_integrated_gate",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-502",
+      "decision": "D-17",
+      "registered_gate": "M5",
+      "role": "evaluate_m5_candidate_then_integrated_gate",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-502",
+      "decision": "D-33",
+      "registered_gate": "M5/M9",
+      "role": "evaluate_m5_candidate_then_integrated_gate",
+      "status": "candidate_role_requires_semantic_review",
+      "note": "Stage-specific outcome; later M9/M10 validation remains separate."
+    },
+    {
+      "parent": "WP-502",
+      "decision": "D-37",
+      "registered_gate": "M5",
+      "role": "evaluate_m5_candidate_then_integrated_gate",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-502",
+      "decision": "D-41",
+      "registered_gate": "M5/M10",
+      "role": "evaluate_m5_candidate_then_integrated_gate",
+      "status": "candidate_role_requires_semantic_review",
+      "note": "Stage-specific outcome; later M9/M10 validation remains separate."
+    },
+    {
+      "parent": "WP-503",
+      "decision": "D-33",
+      "registered_gate": "M5/M9",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": "Stage-specific outcome; later M9/M10 validation remains separate."
+    },
+    {
+      "parent": "WP-503",
+      "decision": "D-35",
+      "registered_gate": "PLAN-003",
+      "role": "consume_prefreeze_disposition",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-504",
+      "decision": "D-32",
+      "registered_gate": "M6+",
+      "role": "approved_comparator_or_interface_constraint_not_final_value",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "WP-504",
+      "decision": "D-35",
+      "registered_gate": "PLAN-003",
+      "role": "consume_prefreeze_disposition",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "G-M5",
+      "decision": "D-01",
+      "registered_gate": "M5",
+      "role": "candidate_acceptance_checkpoint",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "G-M5",
+      "decision": "D-17",
+      "registered_gate": "M5",
+      "role": "candidate_acceptance_checkpoint",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "G-M5",
+      "decision": "D-33",
+      "registered_gate": "M5/M9",
+      "role": "candidate_acceptance_checkpoint",
+      "status": "candidate_role_requires_semantic_review",
+      "note": "Stage-specific outcome; later M9/M10 validation remains separate."
+    },
+    {
+      "parent": "G-M5",
+      "decision": "D-37",
+      "registered_gate": "M5",
+      "role": "candidate_acceptance_checkpoint",
+      "status": "candidate_role_requires_semantic_review",
+      "note": null
+    },
+    {
+      "parent": "G-M5",
+      "decision": "D-41",
+      "registered_gate": "M5/M10",
+      "role": "candidate_acceptance_checkpoint",
+      "status": "candidate_role_requires_semantic_review",
+      "note": "Stage-specific outcome; later M9/M10 validation remains separate."
+    }
+  ],
+  "summary": {
+    "parents": 22,
+    "output_candidates": 39,
+    "total_declared_outputs": 211,
+    "other_outputs_unmapped": 172,
+    "case_routes": 15,
+    "decision_roles": 59,
+    "residuals_closed": 0,
+    "gates_accepted": 0,
+    "ready": 0
+  }
+}

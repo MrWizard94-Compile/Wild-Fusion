@@ -1,13 +1,13 @@
 # Wild Fusion
 
-**Current planning entry point (v0.35):** [Candidate baseline and open gates](docs/115_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.20.md) · [Pinned registry manifest](planning/current-baseline.v0.35.json). Not a production freeze.
+**Current planning entry point (v0.35):** [Candidate baseline and open gates](docs/115_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.20.md) · [Pinned registry manifest](planning/current-baseline.v0.35.json). Not a production freeze. Latest candidate supplement: [v0.37 foundation output dispositions](docs/119_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.22.md).
 
 
 
 **Project:** Wild Fusion  
 **Repository:** `MrWizard94-Compile/Wild-Fusion`  
 **Repository purpose:** Canonical product, game-design, technical, and production-planning documentation.  
-**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.36 and supporting specifications.  
+**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.37 and supporting specifications.  
 **Status:** Preproduction planning; no engine, networking stack, content scale, or production milestone is approved solely by these documents.
 
 ## Vision
@@ -304,3 +304,7 @@ Candidate definitions only; no production lock or implementation evidence.
 ## Planning increment v0.36 — Prefreeze execution and source anchor contracts
 
 - [116 Prefreeze execution and source anchor contract](docs/116_PREFREEZE_EXECUTION_AND_SOURCE_ANCHOR_CONTRACT_v0.1.md), [structured overlay](planning/preflight-closure-contracts.v0.1.json), [117 candidate supplement](docs/117_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.21.md), [v0.36 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.36.md). Candidate overlay on pinned v0.35; no gate accepted or production authorization.
+
+## Planning increment v0.37 — Foundation output and phase-aware case reconciliation
+
+- [118 Foundation output disposition](docs/118_FOUNDATION_OUTPUT_DISPOSITION_AND_PHASED_CASE_CONTRACT_v0.1.md), [registry](planning/foundation-output-dispositions.v0.1.json), [119 candidate supplement](docs/119_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.22.md), [v0.37 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.37.md). 39/211 outputs mapped as candidates; no residual accepted.
