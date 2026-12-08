@@ -161,3 +161,5 @@ Candidate definitions only; no production lock or implementation evidence.
 ## Planning increment v0.15
 
 - [53 Game-design semantic reconciliation](docs/53_GAME_DESIGN_SEMANTIC_RECONCILIATION_v0.1.md), [requirements v0.5](planning/requirements.v0.5.json), [tests v0.4](planning/tests.v0.4.json), [bindings v0.3](planning/work-package-bindings.v0.3.json), [GDD reconciliation](planning/gdd-reconciliation.v0.1.json).
+
+- [54 Release scope and catalog acceptance](docs/54_RELEASE_SCOPE_AND_CATALOG_ACCEPTANCE_v0.1.md), [release manifest](planning/release-scope.v0.1.json), [catalog assertions](planning/catalog-assertions.v0.1.json).
