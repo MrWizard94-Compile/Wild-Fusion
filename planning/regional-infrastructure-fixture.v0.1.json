@@ -1,0 +1,72 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_regional_infrastructure_screen",
+  "input_commit": "648f3827723a65f9b69980fa64127163cd6c4ad0",
+  "inputs": [
+    {
+      "path": "planning/industrial-catalog.v0.1.json",
+      "blob": "feee02107e1abe095ffa35ad94b1cadc85e44b2c"
+    },
+    {
+      "path": "planning/integration-contracts.v0.1.json",
+      "blob": "167d679ac7c141bdd2ec637c91da5de0adaa93b4"
+    },
+    {
+      "path": "planning/staged-demand-fixture.v0.1.json",
+      "blob": "7261f3d7ce846fd7aa89924d7f1dc7387f9c1db4"
+    },
+    {
+      "path": "planning/staged-geography-results/sample-layouts.json",
+      "blob": "3de3f193707684ccbeb7360f149beb1fe22d7bb7"
+    },
+    {
+      "path": "planning/freight-storage-fixture.v0.1.json",
+      "blob": "beb25249acfdb793abf1edf0200260a5d2605d7b"
+    },
+    {
+      "path": "planning/structural-transport-event-contracts.v0.1.json",
+      "blob": "421e0d1920f01d96cad3c318d914bf36f93e4d39"
+    },
+    {
+      "path": "planning/freight-storage-report.v0.1.json",
+      "blob": "d99b20646c7e4616bf0128302ea0a59aa3e41119"
+    }
+  ],
+  "cell_m": 256,
+  "policies": [
+    {
+      "id": "direct_rough",
+      "relay": false,
+      "surface": "rough"
+    },
+    {
+      "id": "direct_engineered",
+      "relay": false,
+      "surface": "engineered"
+    },
+    {
+      "id": "relay_rough",
+      "relay": true,
+      "surface": "rough"
+    },
+    {
+      "id": "relay_engineered",
+      "relay": true,
+      "surface": "engineered"
+    }
+  ],
+  "depot_slots": 8,
+  "refill_seconds_per_coal": 1,
+  "local_batch_counts": [
+    1,
+    25,
+    100
+  ],
+  "notes": [
+    "24 seed-1 resilient layouts, two independent hubs, 1/7 day windows, truck and unapproved sealed canisters only. Historical adjusted demand from v0.24, not v0.23 useful output. Existing machinery assumed commissioned; unlimited source stocks and home fuel external, no actual terrain or maintenance.",
+    "BFS fixed neighbor order; second-nearest source, nearest extraction unavailable, no additional corridor cut. One relay candidate chosen among unoccupied reachable cells by number of formerly range-ineligible resources reachable, summed route distance, hub distance, cell ID. Direct trips unchanged when eligible. Both hub/depot and depot/source round trips must fit tank plus 20% reserve.",
+    "Depot receives dedicated whole-coal shuttles before the window's relay journeys. One serial truck; 8 slots at 100 coal each; carry fractional stock. Home fuel external; pay shuttle drive and loading; relay refills after outbound leg and source loop. Refill 1s/coal hypothetical. No initial tank/remaining home stock, depot power or cost of acquiring coal modeled.",
+    "Engineered road price is union of used coarse edges converted to 4m catalog tiles. Full road speed 1 instead of rough 0.5; no fuel rate change. Bare area and direct costs only, not actually built. Depot+generator+storage priced but not charged; no running depot energy, network, actual grades, turning or permissions.",
+    "Local recipe input/output slot vectors count all inputs and byproducts; not proof of route savings. Pipe sensitivity prices length only, no pressure, flow, pumps, tanks or commissioning."
+  ]
+}

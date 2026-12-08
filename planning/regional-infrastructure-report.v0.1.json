@@ -1,0 +1,1682 @@
+{
+  "schema_version": "0.1",
+  "status": "executed_synthetic_not_runtime",
+  "input_commit": "648f3827723a65f9b69980fa64127163cd6c4ad0",
+  "summary": [
+    {
+      "policy": "direct_rough",
+      "total": 96,
+      "complete": 48,
+      "within_threshold": 0,
+      "relay_used": 0,
+      "maximum_road_segments": 0,
+      "max_complete_peak_seconds": 5649.98
+    },
+    {
+      "policy": "direct_engineered",
+      "total": 96,
+      "complete": 48,
+      "within_threshold": 0,
+      "relay_used": 0,
+      "maximum_road_segments": 3968,
+      "max_complete_peak_seconds": 5137.98
+    },
+    {
+      "policy": "relay_rough",
+      "total": 96,
+      "complete": 88,
+      "within_threshold": 0,
+      "relay_used": 48,
+      "maximum_road_segments": 0,
+      "max_complete_peak_seconds": 12493.712
+    },
+    {
+      "policy": "relay_engineered",
+      "total": 96,
+      "complete": 88,
+      "within_threshold": 0,
+      "relay_used": 48,
+      "maximum_road_segments": 5376,
+      "max_complete_peak_seconds": 7040.912
+    }
+  ],
+  "comparison": {
+    "relay_rescued": 40,
+    "relay_lost": 0,
+    "relay_complete_with_shuttles": 40,
+    "engineered_complete_peak_below_rough": 48
+  },
+  "geometry": [
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 1,
+      "alt": false,
+      "hub": "da",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 2048,
+          "segments": 1024
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 2048,
+          "segments": 1024
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 1,
+      "alt": false,
+      "hub": "db",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 1024,
+          "segments": 512
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 1792,
+          "segments": 896
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 1,
+      "alt": true,
+      "hub": "da",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 2048,
+          "segments": 1024
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 2048,
+          "segments": 1024
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 1,
+      "alt": true,
+      "hub": "db",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 1024,
+          "segments": 512
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 2048,
+          "segments": 1024
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 4,
+      "alt": false,
+      "hub": "da",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 2048,
+          "segments": 1024
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 2048,
+          "segments": 1024
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 4,
+      "alt": false,
+      "hub": "db",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 1024,
+          "segments": 512
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 1792,
+          "segments": 896
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 4,
+      "alt": true,
+      "hub": "da",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 2048,
+          "segments": 1024
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 2048,
+          "segments": 1024
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 4,
+      "alt": true,
+      "hub": "db",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 1024,
+          "segments": 512
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 2048,
+          "segments": 1024
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 8,
+      "alt": false,
+      "hub": "da",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 2048,
+          "segments": 1024
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 2048,
+          "segments": 1024
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 8,
+      "alt": false,
+      "hub": "db",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 1024,
+          "segments": 512
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 1792,
+          "segments": 896
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 8,
+      "alt": true,
+      "hub": "da",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 2048,
+          "segments": 1024
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 2048,
+          "segments": 1024
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 8,
+      "alt": true,
+      "hub": "db",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 1024,
+          "segments": 512
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 2048,
+          "segments": 1024
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 1,
+      "alt": false,
+      "hub": "da",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 2304,
+          "segments": 1152
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 2560,
+          "segments": 1280
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 1,
+      "alt": false,
+      "hub": "db",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 1024,
+          "segments": 512
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 1792,
+          "segments": 896
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 1,
+      "alt": true,
+      "hub": "da",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 2304,
+          "segments": 1152
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 2560,
+          "segments": 1280
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 1,
+      "alt": true,
+      "hub": "db",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 1024,
+          "segments": 512
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 2048,
+          "segments": 1024
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 4,
+      "alt": false,
+      "hub": "da",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 2304,
+          "segments": 1152
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 2560,
+          "segments": 1280
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 4,
+      "alt": false,
+      "hub": "db",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 1024,
+          "segments": 512
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 1792,
+          "segments": 896
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 4,
+      "alt": true,
+      "hub": "da",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 2304,
+          "segments": 1152
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 2560,
+          "segments": 1280
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 4,
+      "alt": true,
+      "hub": "db",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 1024,
+          "segments": 512
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 2048,
+          "segments": 1024
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 8,
+      "alt": false,
+      "hub": "da",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 2304,
+          "segments": 1152
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 2560,
+          "segments": 1280
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 8,
+      "alt": false,
+      "hub": "db",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 1024,
+          "segments": 512
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 1792,
+          "segments": 896
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 8,
+      "alt": true,
+      "hub": "da",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 2304,
+          "segments": 1152
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 2560,
+          "segments": 1280
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 8,
+      "alt": true,
+      "hub": "db",
+      "missing": [],
+      "relay_cell": null,
+      "relay_reachable": [],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 1024,
+          "segments": 512
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 2048,
+          "segments": 1024
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 1,
+      "alt": false,
+      "hub": "da",
+      "missing": [
+        "resource.sulfur",
+        "resource.bauxite"
+      ],
+      "relay_cell": 396,
+      "relay_reachable": [
+        "resource.sulfur",
+        "resource.bauxite"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 3584,
+          "segments": 1792
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 3584,
+          "segments": 1792
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 1,
+      "alt": false,
+      "hub": "db",
+      "missing": [
+        "resource.sulfur",
+        "resource.bauxite"
+      ],
+      "relay_cell": 619,
+      "relay_reachable": [
+        "resource.sulfur",
+        "resource.bauxite"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 1536,
+          "segments": 768
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 3328,
+          "segments": 1664
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 1,
+      "alt": true,
+      "hub": "da",
+      "missing": [
+        "resource.sulfur",
+        "resource.bauxite"
+      ],
+      "relay_cell": 396,
+      "relay_reachable": [
+        "resource.sulfur",
+        "resource.bauxite"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 3584,
+          "segments": 1792
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 3584,
+          "segments": 1792
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 1,
+      "alt": true,
+      "hub": "db",
+      "missing": [
+        "resource.sulfur",
+        "resource.bauxite"
+      ],
+      "relay_cell": 619,
+      "relay_reachable": [
+        "resource.sulfur",
+        "resource.bauxite"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 1536,
+          "segments": 768
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 3584,
+          "segments": 1792
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 4,
+      "alt": false,
+      "hub": "da",
+      "missing": [
+        "resource.sulfur"
+      ],
+      "relay_cell": 395,
+      "relay_reachable": [
+        "resource.sulfur"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 3584,
+          "segments": 1792
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 3584,
+          "segments": 1792
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 4,
+      "alt": false,
+      "hub": "db",
+      "missing": [
+        "resource.sulfur"
+      ],
+      "relay_cell": 619,
+      "relay_reachable": [
+        "resource.sulfur"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 1536,
+          "segments": 768
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 3328,
+          "segments": 1664
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 4,
+      "alt": true,
+      "hub": "da",
+      "missing": [
+        "resource.sulfur"
+      ],
+      "relay_cell": 395,
+      "relay_reachable": [
+        "resource.sulfur"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 3584,
+          "segments": 1792
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 3584,
+          "segments": 1792
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 4,
+      "alt": true,
+      "hub": "db",
+      "missing": [
+        "resource.sulfur"
+      ],
+      "relay_cell": 618,
+      "relay_reachable": [
+        "resource.sulfur"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 1536,
+          "segments": 768
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 3584,
+          "segments": 1792
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 8,
+      "alt": false,
+      "hub": "da",
+      "missing": [
+        "resource.sulfur",
+        "resource.bauxite"
+      ],
+      "relay_cell": 396,
+      "relay_reachable": [
+        "resource.sulfur",
+        "resource.bauxite"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 3584,
+          "segments": 1792
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 3584,
+          "segments": 1792
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 8,
+      "alt": false,
+      "hub": "db",
+      "missing": [
+        "resource.sulfur",
+        "resource.bauxite"
+      ],
+      "relay_cell": 619,
+      "relay_reachable": [
+        "resource.sulfur",
+        "resource.bauxite"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 1536,
+          "segments": 768
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 3328,
+          "segments": 1664
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 8,
+      "alt": true,
+      "hub": "da",
+      "missing": [
+        "resource.sulfur",
+        "resource.bauxite"
+      ],
+      "relay_cell": 396,
+      "relay_reachable": [
+        "resource.sulfur",
+        "resource.bauxite"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 3584,
+          "segments": 1792
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 3584,
+          "segments": 1792
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 8,
+      "alt": true,
+      "hub": "db",
+      "missing": [
+        "resource.sulfur",
+        "resource.bauxite"
+      ],
+      "relay_cell": 619,
+      "relay_reachable": [
+        "resource.sulfur",
+        "resource.bauxite"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 1536,
+          "segments": 768
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 3584,
+          "segments": 1792
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 1,
+      "alt": false,
+      "hub": "da",
+      "missing": [
+        "resource.wood",
+        "resource.water",
+        "resource.sulfur",
+        "resource.crude_oil",
+        "resource.biomass",
+        "resource.bauxite"
+      ],
+      "relay_cell": 396,
+      "relay_reachable": [
+        "resource.wood",
+        "resource.water",
+        "resource.sulfur",
+        "resource.crude_oil",
+        "resource.biomass",
+        "resource.bauxite"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 5888,
+          "segments": 2944
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 5888,
+          "segments": 2944
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 1,
+      "alt": false,
+      "hub": "db",
+      "missing": [
+        "resource.silica",
+        "resource.limestone",
+        "resource.sulfur",
+        "resource.bauxite",
+        "resource.rare_earth_ore"
+      ],
+      "relay_cell": 619,
+      "relay_reachable": [
+        "resource.limestone",
+        "resource.sulfur",
+        "resource.bauxite",
+        "resource.rare_earth_ore"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 3840,
+          "segments": 1920
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 3840,
+          "segments": 1920
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 1,
+      "alt": true,
+      "hub": "da",
+      "missing": [
+        "resource.wood",
+        "resource.water",
+        "resource.sulfur",
+        "resource.crude_oil",
+        "resource.biomass",
+        "resource.bauxite"
+      ],
+      "relay_cell": 396,
+      "relay_reachable": [
+        "resource.wood",
+        "resource.water",
+        "resource.sulfur",
+        "resource.crude_oil",
+        "resource.biomass",
+        "resource.bauxite"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 5888,
+          "segments": 2944
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 5888,
+          "segments": 2944
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 1,
+      "alt": true,
+      "hub": "db",
+      "missing": [
+        "resource.silica",
+        "resource.limestone",
+        "resource.sulfur",
+        "resource.bauxite",
+        "resource.rare_earth_ore"
+      ],
+      "relay_cell": 619,
+      "relay_reachable": [
+        "resource.limestone",
+        "resource.sulfur",
+        "resource.bauxite",
+        "resource.rare_earth_ore"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 3840,
+          "segments": 1920
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 3840,
+          "segments": 1920
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 4,
+      "alt": false,
+      "hub": "da",
+      "missing": [
+        "resource.wood",
+        "resource.water",
+        "resource.sulfur",
+        "resource.crude_oil"
+      ],
+      "relay_cell": 395,
+      "relay_reachable": [
+        "resource.wood",
+        "resource.water",
+        "resource.sulfur",
+        "resource.crude_oil"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 5888,
+          "segments": 2944
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 5888,
+          "segments": 2944
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 4,
+      "alt": false,
+      "hub": "db",
+      "missing": [
+        "resource.silica",
+        "resource.limestone",
+        "resource.sulfur",
+        "resource.bauxite",
+        "resource.rare_earth_ore"
+      ],
+      "relay_cell": 459,
+      "relay_reachable": [
+        "resource.silica",
+        "resource.limestone",
+        "resource.sulfur",
+        "resource.bauxite",
+        "resource.rare_earth_ore"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 3840,
+          "segments": 1920
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 3840,
+          "segments": 1920
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 4,
+      "alt": true,
+      "hub": "da",
+      "missing": [
+        "resource.wood",
+        "resource.water",
+        "resource.sulfur",
+        "resource.crude_oil"
+      ],
+      "relay_cell": 395,
+      "relay_reachable": [
+        "resource.wood",
+        "resource.water",
+        "resource.sulfur",
+        "resource.crude_oil"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 5888,
+          "segments": 2944
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 5888,
+          "segments": 2944
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 4,
+      "alt": true,
+      "hub": "db",
+      "missing": [
+        "resource.silica",
+        "resource.limestone",
+        "resource.sulfur",
+        "resource.bauxite",
+        "resource.rare_earth_ore"
+      ],
+      "relay_cell": 492,
+      "relay_reachable": [
+        "resource.silica",
+        "resource.limestone",
+        "resource.sulfur",
+        "resource.bauxite",
+        "resource.rare_earth_ore"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 3840,
+          "segments": 1920
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 3840,
+          "segments": 1920
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 8,
+      "alt": false,
+      "hub": "da",
+      "missing": [
+        "resource.wood",
+        "resource.water",
+        "resource.sulfur",
+        "resource.crude_oil",
+        "resource.bauxite"
+      ],
+      "relay_cell": 396,
+      "relay_reachable": [
+        "resource.wood",
+        "resource.water",
+        "resource.sulfur",
+        "resource.crude_oil",
+        "resource.bauxite"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 5888,
+          "segments": 2944
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 5888,
+          "segments": 2944
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 8,
+      "alt": false,
+      "hub": "db",
+      "missing": [
+        "resource.silica",
+        "resource.limestone",
+        "resource.sulfur",
+        "resource.bauxite",
+        "resource.rare_earth_ore"
+      ],
+      "relay_cell": 619,
+      "relay_reachable": [
+        "resource.limestone",
+        "resource.sulfur",
+        "resource.bauxite",
+        "resource.rare_earth_ore"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 3840,
+          "segments": 1920
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 3840,
+          "segments": 1920
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 8,
+      "alt": true,
+      "hub": "da",
+      "missing": [
+        "resource.wood",
+        "resource.water",
+        "resource.sulfur",
+        "resource.crude_oil",
+        "resource.bauxite"
+      ],
+      "relay_cell": 396,
+      "relay_reachable": [
+        "resource.wood",
+        "resource.water",
+        "resource.sulfur",
+        "resource.crude_oil",
+        "resource.bauxite"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 5888,
+          "segments": 2944
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 5888,
+          "segments": 2944
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 8,
+      "alt": true,
+      "hub": "db",
+      "missing": [
+        "resource.silica",
+        "resource.limestone",
+        "resource.sulfur",
+        "resource.bauxite",
+        "resource.rare_earth_ore"
+      ],
+      "relay_cell": 619,
+      "relay_reachable": [
+        "resource.limestone",
+        "resource.sulfur",
+        "resource.bauxite",
+        "resource.rare_earth_ore"
+      ],
+      "fluid_pipe_cost": [
+        {
+          "id": "resource.water",
+          "distance_m": 3840,
+          "segments": 1920
+        },
+        {
+          "id": "resource.crude_oil",
+          "distance_m": 3840,
+          "segments": 1920
+        }
+      ]
+    }
+  ],
+  "local_processing": [
+    {
+      "id": "recipe.iron_ingot",
+      "count": 1,
+      "input_slots": 2,
+      "output_slots": 1,
+      "inputs": {
+        "resource.iron_ore": 4,
+        "resource.coal": 1
+      },
+      "outputs": {
+        "material.iron_ingot": 4
+      },
+      "seconds": 20,
+      "energy_kw_seconds": 0,
+      "machine_cost": {
+        "resource.stone": 12,
+        "resource.scrap": 4,
+        "resource.wood": 2
+      }
+    },
+    {
+      "id": "recipe.iron_ingot",
+      "count": 25,
+      "input_slots": 2,
+      "output_slots": 1,
+      "inputs": {
+        "resource.iron_ore": 100,
+        "resource.coal": 25
+      },
+      "outputs": {
+        "material.iron_ingot": 100
+      },
+      "seconds": 500,
+      "energy_kw_seconds": 0,
+      "machine_cost": {
+        "resource.stone": 12,
+        "resource.scrap": 4,
+        "resource.wood": 2
+      }
+    },
+    {
+      "id": "recipe.iron_ingot",
+      "count": 100,
+      "input_slots": 5,
+      "output_slots": 4,
+      "inputs": {
+        "resource.iron_ore": 400,
+        "resource.coal": 100
+      },
+      "outputs": {
+        "material.iron_ingot": 400
+      },
+      "seconds": 2000,
+      "energy_kw_seconds": 0,
+      "machine_cost": {
+        "resource.stone": 12,
+        "resource.scrap": 4,
+        "resource.wood": 2
+      }
+    },
+    {
+      "id": "recipe.iron_ingot_electric",
+      "count": 1,
+      "input_slots": 1,
+      "output_slots": 1,
+      "inputs": {
+        "resource.iron_ore": 4
+      },
+      "outputs": {
+        "material.iron_ingot": 4
+      },
+      "seconds": 15,
+      "energy_kw_seconds": 90,
+      "machine_cost": {
+        "material.steel_ingot": 6,
+        "material.iron_plate": 4,
+        "component.wire": 4,
+        "component.mechanical_parts": 3
+      }
+    },
+    {
+      "id": "recipe.iron_ingot_electric",
+      "count": 25,
+      "input_slots": 1,
+      "output_slots": 1,
+      "inputs": {
+        "resource.iron_ore": 100
+      },
+      "outputs": {
+        "material.iron_ingot": 100
+      },
+      "seconds": 375,
+      "energy_kw_seconds": 2250,
+      "machine_cost": {
+        "material.steel_ingot": 6,
+        "material.iron_plate": 4,
+        "component.wire": 4,
+        "component.mechanical_parts": 3
+      }
+    },
+    {
+      "id": "recipe.iron_ingot_electric",
+      "count": 100,
+      "input_slots": 4,
+      "output_slots": 4,
+      "inputs": {
+        "resource.iron_ore": 400
+      },
+      "outputs": {
+        "material.iron_ingot": 400
+      },
+      "seconds": 1500,
+      "energy_kw_seconds": 9000,
+      "machine_cost": {
+        "material.steel_ingot": 6,
+        "material.iron_plate": 4,
+        "component.wire": 4,
+        "component.mechanical_parts": 3
+      }
+    },
+    {
+      "id": "recipe.plastic",
+      "count": 1,
+      "input_slots": 1,
+      "output_slots": 2,
+      "inputs": {
+        "resource.crude_oil": 6
+      },
+      "outputs": {
+        "material.plastic": 4,
+        "material.refinery_residue": 1
+      },
+      "seconds": 25,
+      "energy_kw_seconds": 250,
+      "machine_cost": {
+        "material.steel_ingot": 12,
+        "component.machine_frame": 4,
+        "component.motor": 2,
+        "component.pipe": 6,
+        "component.basic_circuit": 2
+      }
+    },
+    {
+      "id": "recipe.plastic",
+      "count": 25,
+      "input_slots": 15,
+      "output_slots": 2,
+      "inputs": {
+        "resource.crude_oil": 150
+      },
+      "outputs": {
+        "material.plastic": 100,
+        "material.refinery_residue": 25
+      },
+      "seconds": 625,
+      "energy_kw_seconds": 6250,
+      "machine_cost": {
+        "material.steel_ingot": 12,
+        "component.machine_frame": 4,
+        "component.motor": 2,
+        "component.pipe": 6,
+        "component.basic_circuit": 2
+      }
+    },
+    {
+      "id": "recipe.plastic",
+      "count": 100,
+      "input_slots": 60,
+      "output_slots": 5,
+      "inputs": {
+        "resource.crude_oil": 600
+      },
+      "outputs": {
+        "material.plastic": 400,
+        "material.refinery_residue": 100
+      },
+      "seconds": 2500,
+      "energy_kw_seconds": 25000,
+      "machine_cost": {
+        "material.steel_ingot": 12,
+        "component.machine_frame": 4,
+        "component.motor": 2,
+        "component.pipe": 6,
+        "component.basic_circuit": 2
+      }
+    },
+    {
+      "id": "recipe.rubber",
+      "count": 1,
+      "input_slots": 3,
+      "output_slots": 2,
+      "inputs": {
+        "resource.crude_oil": 3,
+        "resource.sulfur": 1,
+        "resource.biomass": 2
+      },
+      "outputs": {
+        "material.rubber": 3,
+        "material.refinery_residue": 1
+      },
+      "seconds": 25,
+      "energy_kw_seconds": 200,
+      "machine_cost": {
+        "material.steel_ingot": 8,
+        "component.machine_frame": 2,
+        "component.pipe": 4,
+        "component.basic_circuit": 2
+      }
+    },
+    {
+      "id": "recipe.rubber",
+      "count": 25,
+      "input_slots": 10,
+      "output_slots": 2,
+      "inputs": {
+        "resource.crude_oil": 75,
+        "resource.sulfur": 25,
+        "resource.biomass": 50
+      },
+      "outputs": {
+        "material.rubber": 75,
+        "material.refinery_residue": 25
+      },
+      "seconds": 625,
+      "energy_kw_seconds": 5000,
+      "machine_cost": {
+        "material.steel_ingot": 8,
+        "component.machine_frame": 2,
+        "component.pipe": 4,
+        "component.basic_circuit": 2
+      }
+    },
+    {
+      "id": "recipe.rubber",
+      "count": 100,
+      "input_slots": 33,
+      "output_slots": 4,
+      "inputs": {
+        "resource.crude_oil": 300,
+        "resource.sulfur": 100,
+        "resource.biomass": 200
+      },
+      "outputs": {
+        "material.rubber": 300,
+        "material.refinery_residue": 100
+      },
+      "seconds": 2500,
+      "energy_kw_seconds": 20000,
+      "machine_cost": {
+        "material.steel_ingot": 8,
+        "component.machine_frame": 2,
+        "component.pipe": 4,
+        "component.basic_circuit": 2
+      }
+    },
+    {
+      "id": "recipe.rare_earth_concentrate",
+      "count": 1,
+      "input_slots": 2,
+      "output_slots": 2,
+      "inputs": {
+        "resource.rare_earth_ore": 4,
+        "resource.water": 2
+      },
+      "outputs": {
+        "material.rare_earth_concentrate": 2,
+        "material.refinery_residue": 1
+      },
+      "seconds": 30,
+      "energy_kw_seconds": 240,
+      "machine_cost": {
+        "material.steel_ingot": 8,
+        "component.machine_frame": 2,
+        "component.pipe": 4,
+        "component.basic_circuit": 2
+      }
+    },
+    {
+      "id": "recipe.rare_earth_concentrate",
+      "count": 25,
+      "input_slots": 7,
+      "output_slots": 2,
+      "inputs": {
+        "resource.rare_earth_ore": 100,
+        "resource.water": 50
+      },
+      "outputs": {
+        "material.rare_earth_concentrate": 50,
+        "material.refinery_residue": 25
+      },
+      "seconds": 750,
+      "energy_kw_seconds": 6000,
+      "machine_cost": {
+        "material.steel_ingot": 8,
+        "component.machine_frame": 2,
+        "component.pipe": 4,
+        "component.basic_circuit": 2
+      }
+    },
+    {
+      "id": "recipe.rare_earth_concentrate",
+      "count": 100,
+      "input_slots": 28,
+      "output_slots": 5,
+      "inputs": {
+        "resource.rare_earth_ore": 400,
+        "resource.water": 200
+      },
+      "outputs": {
+        "material.rare_earth_concentrate": 200,
+        "material.refinery_residue": 100
+      },
+      "seconds": 3000,
+      "energy_kw_seconds": 24000,
+      "machine_cost": {
+        "material.steel_ingot": 8,
+        "component.machine_frame": 2,
+        "component.pipe": 4,
+        "component.basic_circuit": 2
+      }
+    }
+  ],
+  "controls": {
+    "direct_coverage": true,
+    "relay_positive": true,
+    "road_positive": true,
+    "tank_boundary": true
+  },
+  "resource_vector_order": [
+    "resource.wood",
+    "resource.stone",
+    "resource.iron_ore",
+    "resource.copper_ore",
+    "resource.coal",
+    "resource.scrap",
+    "resource.water",
+    "resource.silica",
+    "resource.limestone",
+    "resource.sulfur",
+    "resource.crude_oil",
+    "resource.biomass",
+    "resource.bauxite",
+    "resource.rare_earth_ore"
+  ],
+  "trace_columns": [
+    "day",
+    "requested",
+    "blocked",
+    "fuel_milliunits",
+    "work_seconds",
+    "relay_trips",
+    "shuttle_trips",
+    "whole_coal_delivered_to_depot",
+    "depot_remaining_milliunits"
+  ],
+  "trace_count": 10752,
+  "rows_path": "planning/regional-infrastructure-results/cases.json",
+  "trace_shards": [
+    "planning/regional-infrastructure-results/traces-1.json",
+    "planning/regional-infrastructure-results/traces-2.json",
+    "planning/regional-infrastructure-results/traces-3.json",
+    "planning/regional-infrastructure-results/traces-4.json"
+  ],
+  "notes": [
+    "24 seed-1 resilient layouts, two independent hubs, 1/7 day windows, truck and unapproved sealed canisters only. Historical adjusted demand from v0.24, not v0.23 useful output. Existing machinery assumed commissioned; unlimited source stocks and home fuel external, no actual terrain or maintenance.",
+    "BFS fixed neighbor order; second-nearest source, nearest extraction unavailable, no additional corridor cut. One relay candidate chosen among unoccupied reachable cells by number of formerly range-ineligible resources reachable, summed route distance, hub distance, cell ID. Direct trips unchanged when eligible. Both hub/depot and depot/source round trips must fit tank plus 20% reserve.",
+    "Depot receives dedicated whole-coal shuttles before the window's relay journeys. One serial truck; 8 slots at 100 coal each; carry fractional stock. Home fuel external; pay shuttle drive and loading; relay refills after outbound leg and source loop. Refill 1s/coal hypothetical. No initial tank/remaining home stock, depot power or cost of acquiring coal modeled.",
+    "Engineered road price is union of used coarse edges converted to 4m catalog tiles. Full road speed 1 instead of rough 0.5; no fuel rate change. Bare area and direct costs only, not actually built. Depot+generator+storage priced but not charged; no running depot energy, network, actual grades, turning or permissions.",
+    "Local recipe input/output slot vectors count all inputs and byproducts; not proof of route savings. Pipe sensitivity prices length only, no pressure, flow, pumps, tanks or commissioning."
+  ]
+}
