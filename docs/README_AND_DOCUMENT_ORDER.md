@@ -1,10 +1,10 @@
 # Wild Fusion — Document order
 
-**Start here:** [Current candidate baseline v0.34](113_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.19.md) and [registry manifest](../planning/current-baseline.v0.34.json). No freeze.
+**Start here:** [Current candidate baseline v0.35](115_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.20.md) and [registry manifest](../planning/current-baseline.v0.35.json). No freeze.
 
 
 
-Master Plan v0.5 + draft autonomy addenda v0.6–v0.34. See [package index](00_PACKAGE_INDEX_AND_EXECUTION_ORDER.md) and [root README](../README.md) for full links. Read 00–06 first, 07–20 domain specs, 21–27 autonomy and decisions, 28–31 source/scope, 32–34 industrial, 35–38 world/player/presentation and integration, 39–40 integration resolutions and economy arithmetic. [Latest addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.34.md). Historical versions preserved; proposed charter v0.2 effective only at final freeze. 02 controls M6 scope. No game implementation before PLAN-010.
+Master Plan v0.5 + draft autonomy addenda v0.6–v0.35. See [package index](00_PACKAGE_INDEX_AND_EXECUTION_ORDER.md) and [root README](../README.md) for full links. Read 00–06 first, 07–20 domain specs, 21–27 autonomy and decisions, 28–31 source/scope, 32–34 industrial, 35–38 world/player/presentation and integration, 39–40 integration resolutions and economy arithmetic. [Latest addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.35.md). Historical versions preserved; proposed charter v0.2 effective only at final freeze. 02 controls M6 scope. No game implementation before PLAN-010.
 
 See 42–43 for capability requirements and draft production DAG. No production authorization.
 
@@ -60,4 +60,9 @@ See 42–43 for capability requirements and draft production DAG. No production 
 
 ## v0.34 candidate extension
 
-[Current baseline](113_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.19.md) · [Final acceptance and operations](111_FINAL_ACCEPTANCE_PUBLICATION_LIVE_OPERATIONS_AND_DEFERRED_EXTENSIBILITY_v0.1.md) · [Full graph structural audit](112_FULL_GRAPH_STRUCTURAL_COVERAGE_AND_CLOSURE_BOUNDARY_v0.1.md). No freeze.
+[v0.34 baseline](113_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.19.md) · [Final acceptance and operations](111_FINAL_ACCEPTANCE_PUBLICATION_LIVE_OPERATIONS_AND_DEFERRED_EXTENSIBILITY_v0.1.md) · [Full graph structural audit](112_FULL_GRAPH_STRUCTURAL_COVERAGE_AND_CLOSURE_BOUNDARY_v0.1.md). No freeze.
+
+
+## v0.35 candidate extension
+
+[Current baseline](115_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.20.md) · [Obligation reference audit](114_OBLIGATION_REFERENCE_AUDIT_AND_RESIDUAL_CLOSURE_PROTOCOL_v0.1.md). No freeze.

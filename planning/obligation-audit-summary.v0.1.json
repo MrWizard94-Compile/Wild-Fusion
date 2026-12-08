@@ -1,0 +1,186 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_reference_audit_not_semantic_acceptance",
+  "input_commit": "315a4ed41c36370101033f769cdff42535d193ff",
+  "inputs": [
+    {
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.12.json",
+      "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e"
+    },
+    {
+      "path": "planning/requirements.v0.8.json",
+      "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49"
+    },
+    {
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74"
+    },
+    {
+      "path": "planning/capabilities.v0.1.json",
+      "blob": "062ee2484d28588abd566bf2b3e0fd19317045de"
+    },
+    {
+      "path": "planning/tests.v0.7.json",
+      "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04"
+    },
+    {
+      "path": "planning/first-playable-test-cases.v0.1.json",
+      "blob": "2cd30b626b1ef8f740c8af6ca726c0ba914117b8"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.7.json",
+      "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35"
+    },
+    {
+      "path": "planning/asset-ownership.v0.1.json",
+      "blob": "c10d399851af23a398e3e05aac79ac0d23d45802"
+    },
+    {
+      "path": "planning/deep-contract-bindings.v0.1.json",
+      "blob": "27371936868954b719ad13e2cf13d32bb7a10d3a"
+    },
+    {
+      "path": "planning/full-graph-coverage-audit.v0.1.json",
+      "blob": "599e71dc883c94a6292e24cbd53e2b39c58907da"
+    },
+    {
+      "path": "planning/obligation-packet-index.v0.1.json",
+      "blob": "ce6c13487f1e0e73c48c282bef7f4ea19adad4ba"
+    }
+  ],
+  "summary": {
+    "parents": 86,
+    "packets": 1086,
+    "work": 543,
+    "reviews": 543,
+    "requirements": 170,
+    "unanchored_requirements": 13,
+    "requirements_no_work_ref": [
+      "R-001",
+      "R-027",
+      "R-028",
+      "R-029",
+      "R-030",
+      "R-031",
+      "R-032",
+      "R-033",
+      "R-034",
+      "R-035",
+      "R-036",
+      "R-037",
+      "R-041",
+      "R-045",
+      "R-046",
+      "R-047",
+      "R-048"
+    ],
+    "requirements_no_review_ref": [
+      "R-001",
+      "R-027",
+      "R-028",
+      "R-029",
+      "R-030",
+      "R-031",
+      "R-032",
+      "R-033",
+      "R-034",
+      "R-035",
+      "R-036",
+      "R-037",
+      "R-041",
+      "R-045",
+      "R-046",
+      "R-047",
+      "R-048"
+    ],
+    "requirements_no_registered_case": [
+      "R-007",
+      "R-020",
+      "R-091",
+      "R-092",
+      "R-093",
+      "R-097",
+      "R-100",
+      "R-102",
+      "R-104",
+      "R-108",
+      "R-110",
+      "R-112",
+      "R-114",
+      "R-115",
+      "R-118",
+      "R-124",
+      "R-125",
+      "R-128",
+      "R-131",
+      "R-142",
+      "R-149",
+      "R-150",
+      "R-154",
+      "R-157",
+      "R-158",
+      "R-159",
+      "R-163",
+      "R-166",
+      "R-167"
+    ],
+    "direct_parent_requirement_obligations": 548,
+    "direct_parent_work_ref_gaps": 0,
+    "direct_parent_review_ref_gaps": 0,
+    "family_candidate_parent_links": 1838,
+    "family_candidate_work_ref_gaps": 1235,
+    "parent_decision_ref_gaps": 0,
+    "parent_capability_ref_gaps": 0,
+    "declared_outputs": 211,
+    "cases": 97,
+    "case_no_review_reference": [
+      "PLAN-CASE-01",
+      "PLAN-CASE-05",
+      "PLAN-CASE-06"
+    ],
+    "owned_cases_no_local_reference": [
+      "M8-009",
+      "M7-019"
+    ],
+    "owned_cases_legacy_only": [
+      "M6-020",
+      "M6-026",
+      "POT-00",
+      "POT-01",
+      "POT-02",
+      "POT-03",
+      "POT-04",
+      "POT-05",
+      "POT-06",
+      "POT-07",
+      "PLAN-CASE-02",
+      "PLAN-CASE-03",
+      "PLAN-CASE-04"
+    ],
+    "planning_owned_cases": [
+      "PLAN-CASE-01",
+      "PLAN-CASE-05",
+      "PLAN-CASE-06"
+    ],
+    "slots": 1292,
+    "slot_without_work_ref": [],
+    "slot_without_review_ref": [],
+    "reference_errors": 0,
+    "unbound_execution_fields": {
+      "execution_baseline": 1086,
+      "actual_write_lease": 1086,
+      "command_binding": 1086,
+      "allocation": 1086,
+      "reviewer": 1086,
+      "completion_evidence": 1086
+    },
+    "residual_closed": 0,
+    "ready": 0
+  },
+  "reference_errors": [],
+  "interpretation": "Reference counts only. Legacy refs not case-specific proof. Family-derived links are candidates, not automatic obligations. Outputs inventoried, not accepted. No residual closed."
+}

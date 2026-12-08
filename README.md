@@ -1,13 +1,13 @@
 # Wild Fusion
 
-**Current planning entry point (v0.34):** [Candidate baseline and open gates](docs/113_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.19.md) · [Pinned registry manifest](planning/current-baseline.v0.34.json). Not a production freeze.
+**Current planning entry point (v0.35):** [Candidate baseline and open gates](docs/115_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.20.md) · [Pinned registry manifest](planning/current-baseline.v0.35.json). Not a production freeze.
 
 
 
 **Project:** Wild Fusion  
 **Repository:** `MrWizard94-Compile/Wild-Fusion`  
 **Repository purpose:** Canonical product, game-design, technical, and production-planning documentation.  
-**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.34 and supporting specifications.  
+**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.35 and supporting specifications.  
 **Status:** Preproduction planning; no engine, networking stack, content scale, or production milestone is approved solely by these documents.
 
 ## Vision
@@ -295,3 +295,8 @@ Candidate definitions only; no production lock or implementation evidence.
 - [111 Final acceptance and operations](docs/111_FINAL_ACCEPTANCE_PUBLICATION_LIVE_OPERATIONS_AND_DEFERRED_EXTENSIBILITY_v0.1.md), [packets](planning/endgame-task-packets.v0.1.json), [coverage](planning/endgame-acceptance-coverage.v0.1.json).
 - [112 Full graph structural coverage](docs/112_FULL_GRAPH_STRUCTURAL_COVERAGE_AND_CLOSURE_BOUNDARY_v0.1.md), [graph overlay](planning/endgame-graph-overlay.v0.1.json), [coverage audit](planning/full-graph-coverage-audit.v0.1.json), [replay](planning/tools/endgame-graph-overlay.mjs).
 - [113 candidate baseline](docs/113_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.19.md), [v0.34 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.34.md). All 86 parents targeted, all residual barriers open. No production authorization.
+
+## Planning increment v0.35 — Obligation reference audit and closure protocol
+
+- [114 Obligation audit](docs/114_OBLIGATION_REFERENCE_AUDIT_AND_RESIDUAL_CLOSURE_PROTOCOL_v0.1.md), [summary](planning/obligation-audit-summary.v0.1.json), [parent inventory](planning/obligation-parent-inventory.v0.1.json), [packet index](planning/obligation-packet-index.v0.1.json), [catalog audit](planning/obligation-catalog-audit.v0.1.json), [triage](planning/obligation-closure-triage.v0.1.json).
+- [115 candidate baseline](docs/115_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.20.md), [v0.35 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.35.md). Reference audit only; no residual closed or production authorized.

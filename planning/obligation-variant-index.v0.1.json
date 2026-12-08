@@ -1,0 +1,554 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_reference_audit_not_semantic_acceptance",
+  "input_commit": "315a4ed41c36370101033f769cdff42535d193ff",
+  "inputs": [
+    {
+      "path": "planning/catalog-assertions.v0.2.json",
+      "blob": "7ee6b1155ce7232e804aad0d8b6a9013cb14e65d"
+    },
+    {
+      "path": "planning/milestone-acceptance-bindings.v0.4.json",
+      "blob": "0fc67e88661eb87953d855b4e585de73427f7096"
+    },
+    {
+      "path": "planning/m6-acceptance-coverage.v0.1.json",
+      "blob": "2f2e60df9ccb400c2b52dba6bf5ceeb489658d5b"
+    },
+    {
+      "path": "planning/m7-acceptance-coverage.v0.1.json",
+      "blob": "6335322ef94afff26be8bf500a9d1f1b0589ec33"
+    },
+    {
+      "path": "planning/m8-acceptance-coverage.v0.1.json",
+      "blob": "c4c987686eb638bf89f38ce64a25843b57cbe9e6"
+    },
+    {
+      "path": "planning/m9-acceptance-coverage.v0.1.json",
+      "blob": "08c28be12cd2e7629b69799a01a689abfb1f6409"
+    },
+    {
+      "path": "planning/m10-acceptance-coverage.v0.1.json",
+      "blob": "093c1979f5d8c2b5f6b454b94842f08cc703155b"
+    },
+    {
+      "path": "planning/obligation-packet-index.v0.1.json",
+      "blob": "ce6c13487f1e0e73c48c282bef7f4ea19adad4ba"
+    },
+    {
+      "path": "planning/obligation-audit-summary.v0.1.json",
+      "blob": "cb3a6917fea28b8dba537f67a41ce353cfbae704"
+    },
+    {
+      "path": "planning/requirements.v0.8.json",
+      "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49"
+    },
+    {
+      "path": "planning/obligation-case-index.v0.1.json",
+      "blob": "d03110134e7765fcbebf7465b139cef3d7a56653"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.7.json",
+      "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35"
+    }
+  ],
+  "variants": [
+    {
+      "id": "ui.machine.manual",
+      "scope": "M6",
+      "owner_wps": [
+        "WP-M6-UX"
+      ],
+      "expected": "For machine.workbench render Crafting recipe, ingredient inventory, queue, duration, outputs, cancel; exercise missing ingredients, full output, wrong station, pending, cancelled; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "coverage_links": [
+        {
+          "milestone": "M6",
+          "review_refs": [],
+          "case_ids": [
+            "M6-006"
+          ]
+        }
+      ],
+      "status": "semantic_and_harness_mapping_required"
+    },
+    {
+      "id": "ui.machine.batch",
+      "scope": "M6",
+      "owner_wps": [
+        "WP-M6-UX",
+        "WP-M7-UX"
+      ],
+      "expected": "For machine.smelter, machine.assembler, machine.press, machine.lathe, machine.sawmill, machine.alloy_furnace, machine.kiln, machine.concrete_mixer, machine.electric_furnace, machine.refinery, machine.chemical_plant, machine.precision_assembler render Recipe revision, reserved inputs/output capacity, job/progress, power and fuel, byproducts, cancel; exercise input_starved, output_blocked, power_starved, paused, faulted, pending_removal; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "coverage_links": [
+        {
+          "milestone": "M6",
+          "review_refs": [],
+          "case_ids": [
+            "M6-009",
+            "M6-011",
+            "M6-013",
+            "M7-003"
+          ]
+        }
+      ],
+      "status": "semantic_and_harness_mapping_required"
+    },
+    {
+      "id": "ui.machine.batch",
+      "scope": "M7",
+      "owner_wps": [
+        "WP-M6-UX",
+        "WP-M7-UX"
+      ],
+      "expected": "For machine.smelter, machine.assembler, machine.press, machine.lathe, machine.sawmill, machine.alloy_furnace, machine.kiln, machine.concrete_mixer, machine.electric_furnace, machine.refinery, machine.chemical_plant, machine.precision_assembler render Recipe revision, reserved inputs/output capacity, job/progress, power and fuel, byproducts, cancel; exercise input_starved, output_blocked, power_starved, paused, faulted, pending_removal; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "coverage_links": [
+        {
+          "milestone": "M7",
+          "review_refs": [
+            "M7P-M7-UX-173-B",
+            "M7P-M7-UX-174-B",
+            "M7P-M7-UX-175-B",
+            "M7P-M7-UX-176-B",
+            "M7P-M7-UX-177-B",
+            "M7P-M7-UX-178-B",
+            "M7P-G-M7-034-B",
+            "M7P-G-M7-035-B",
+            "M7P-G-M7-036-B"
+          ],
+          "case_ids": [
+            "M6-009",
+            "M6-011",
+            "M6-013",
+            "M7-003"
+          ]
+        }
+      ],
+      "status": "semantic_and_harness_mapping_required"
+    },
+    {
+      "id": "ui.machine.generator",
+      "scope": "M6",
+      "owner_wps": [
+        "WP-M6-UX",
+        "WP-M7-UX"
+      ],
+      "expected": "For machine.generator, machine.wind_generator render Fuel type and count, remaining active seconds, rated and allocated generation, network; exercise no_fuel, no_demand, disconnected, overload, disabled; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "coverage_links": [
+        {
+          "milestone": "M6",
+          "review_refs": [],
+          "case_ids": [
+            "M6-012",
+            "M7-005"
+          ]
+        }
+      ],
+      "status": "semantic_and_harness_mapping_required"
+    },
+    {
+      "id": "ui.machine.generator",
+      "scope": "M7",
+      "owner_wps": [
+        "WP-M6-UX",
+        "WP-M7-UX"
+      ],
+      "expected": "For machine.generator, machine.wind_generator render Fuel type and count, remaining active seconds, rated and allocated generation, network; exercise no_fuel, no_demand, disconnected, overload, disabled; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "coverage_links": [
+        {
+          "milestone": "M7",
+          "review_refs": [
+            "M7P-M7-UX-173-B",
+            "M7P-M7-UX-174-B",
+            "M7P-M7-UX-175-B",
+            "M7P-M7-UX-176-B",
+            "M7P-M7-UX-177-B",
+            "M7P-M7-UX-178-B",
+            "M7P-G-M7-034-B",
+            "M7P-G-M7-035-B",
+            "M7P-G-M7-036-B"
+          ],
+          "case_ids": [
+            "M6-012",
+            "M7-005"
+          ]
+        }
+      ],
+      "status": "semantic_and_harness_mapping_required"
+    },
+    {
+      "id": "ui.machine.source",
+      "scope": "M6",
+      "owner_wps": [
+        "WP-M6-UX",
+        "WP-M7-UX"
+      ],
+      "expected": "For machine.extractor, machine.quarry, machine.deep_drill render Deposit ID/type/remaining, rate, source reservation, output and power; exercise depleted, no_deposit, output_blocked, power_starved, denied; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "coverage_links": [
+        {
+          "milestone": "M6",
+          "review_refs": [],
+          "case_ids": [
+            "M6-008",
+            "M7-012"
+          ]
+        }
+      ],
+      "status": "semantic_and_harness_mapping_required"
+    },
+    {
+      "id": "ui.machine.source",
+      "scope": "M7",
+      "owner_wps": [
+        "WP-M6-UX",
+        "WP-M7-UX"
+      ],
+      "expected": "For machine.extractor, machine.quarry, machine.deep_drill render Deposit ID/type/remaining, rate, source reservation, output and power; exercise depleted, no_deposit, output_blocked, power_starved, denied; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "coverage_links": [
+        {
+          "milestone": "M7",
+          "review_refs": [
+            "M7P-M7-UX-173-B",
+            "M7P-M7-UX-174-B",
+            "M7P-M7-UX-175-B",
+            "M7P-M7-UX-176-B",
+            "M7P-M7-UX-177-B",
+            "M7P-M7-UX-178-B",
+            "M7P-G-M7-034-B",
+            "M7P-G-M7-035-B",
+            "M7P-G-M7-036-B"
+          ],
+          "case_ids": [
+            "M6-008",
+            "M7-012"
+          ]
+        }
+      ],
+      "status": "semantic_and_harness_mapping_required"
+    },
+    {
+      "id": "ui.machine.research",
+      "scope": "M7",
+      "owner_wps": [
+        "WP-M7-UX"
+      ],
+      "expected": "For machine.research_lab render Owner/ledger scope, prerequisite, cost, reserved inputs, progress, unlock result; exercise already_unlocked, unmet_prerequisite, denied, no_power, stale_owner; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "coverage_links": [
+        {
+          "milestone": "M7",
+          "review_refs": [
+            "M7P-M7-UX-173-B",
+            "M7P-M7-UX-174-B",
+            "M7P-M7-UX-175-B",
+            "M7P-M7-UX-176-B",
+            "M7P-M7-UX-177-B",
+            "M7P-M7-UX-178-B",
+            "M7P-G-M7-034-B",
+            "M7P-G-M7-035-B",
+            "M7P-G-M7-036-B"
+          ],
+          "case_ids": [
+            "M7-002",
+            "M8-006"
+          ]
+        }
+      ],
+      "status": "semantic_and_harness_mapping_required"
+    },
+    {
+      "id": "ui.machine.survey",
+      "scope": "M7",
+      "owner_wps": [
+        "WP-M7-UX"
+      ],
+      "expected": "For machine.survey_station render Authorized known records, location confidence, source and scan progress; exercise unknown, out_of_range, no_power, private_record, stale; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "coverage_links": [
+        {
+          "milestone": "M7",
+          "review_refs": [
+            "M7P-M7-UX-173-B",
+            "M7P-M7-UX-174-B",
+            "M7P-M7-UX-175-B",
+            "M7P-M7-UX-176-B",
+            "M7P-M7-UX-177-B",
+            "M7P-M7-UX-178-B",
+            "M7P-G-M7-034-B",
+            "M7P-G-M7-035-B",
+            "M7P-G-M7-036-B"
+          ],
+          "case_ids": [
+            "M7-008"
+          ]
+        }
+      ],
+      "status": "semantic_and_harness_mapping_required"
+    },
+    {
+      "id": "ui.machine.network",
+      "scope": "M7",
+      "owner_wps": [
+        "WP-M7-UX"
+      ],
+      "expected": "For machine.substation render Topology revision, supply/demand, rated edge capacity, isolation/priority; exercise isolated, overloaded, invalid_connection, stale; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "coverage_links": [
+        {
+          "milestone": "M7",
+          "review_refs": [
+            "M7P-M7-UX-173-B",
+            "M7P-M7-UX-174-B",
+            "M7P-M7-UX-175-B",
+            "M7P-M7-UX-176-B",
+            "M7P-M7-UX-177-B",
+            "M7P-M7-UX-178-B",
+            "M7P-G-M7-034-B",
+            "M7P-G-M7-035-B",
+            "M7P-G-M7-036-B"
+          ],
+          "case_ids": [
+            "M7-005"
+          ]
+        }
+      ],
+      "status": "semantic_and_harness_mapping_required"
+    },
+    {
+      "id": "ui.machine.energy_store",
+      "scope": "M7",
+      "owner_wps": [
+        "WP-M7-UX"
+      ],
+      "expected": "For machine.battery render Stored energy/capacity, charge/discharge mode and rate, losses, network revision; exercise empty, full, isolated, rate_limited, invalid_mode; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "coverage_links": [
+        {
+          "milestone": "M7",
+          "review_refs": [
+            "M7P-M7-UX-173-B",
+            "M7P-M7-UX-174-B",
+            "M7P-M7-UX-175-B",
+            "M7P-M7-UX-176-B",
+            "M7P-M7-UX-177-B",
+            "M7P-M7-UX-178-B",
+            "M7P-G-M7-034-B",
+            "M7P-G-M7-035-B",
+            "M7P-G-M7-036-B"
+          ],
+          "case_ids": [
+            "M7-005"
+          ]
+        }
+      ],
+      "status": "semantic_and_harness_mapping_required"
+    },
+    {
+      "id": "ui.machine.fluid_source_or_transfer",
+      "scope": "M7",
+      "owner_wps": [
+        "WP-M7-UX"
+      ],
+      "expected": "For machine.pump render Fluid type, volume/rate, intake/output, direction and power; exercise wrong_type, dry_input, full_output, disconnected, power_starved; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "coverage_links": [
+        {
+          "milestone": "M7",
+          "review_refs": [
+            "M7P-M7-UX-173-B",
+            "M7P-M7-UX-174-B",
+            "M7P-M7-UX-175-B",
+            "M7P-M7-UX-176-B",
+            "M7P-M7-UX-177-B",
+            "M7P-M7-UX-178-B",
+            "M7P-G-M7-034-B",
+            "M7P-G-M7-035-B",
+            "M7P-G-M7-036-B"
+          ],
+          "case_ids": [
+            "M7-006"
+          ]
+        }
+      ],
+      "status": "semantic_and_harness_mapping_required"
+    },
+    {
+      "id": "ui.machine.fluid_source",
+      "scope": "M7",
+      "owner_wps": [
+        "WP-M7-UX"
+      ],
+      "expected": "For machine.pumpjack render Deposit, remaining volume, fluid type, throughput and output; exercise depleted, wrong_type, full_output, invalid_source, no_power; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "coverage_links": [
+        {
+          "milestone": "M7",
+          "review_refs": [
+            "M7P-M7-UX-173-B",
+            "M7P-M7-UX-174-B",
+            "M7P-M7-UX-175-B",
+            "M7P-M7-UX-176-B",
+            "M7P-M7-UX-177-B",
+            "M7P-M7-UX-178-B",
+            "M7P-G-M7-034-B",
+            "M7P-G-M7-035-B",
+            "M7P-G-M7-036-B"
+          ],
+          "case_ids": [
+            "M7-006"
+          ]
+        }
+      ],
+      "status": "semantic_and_harness_mapping_required"
+    },
+    {
+      "id": "ui.machine.fluid_store",
+      "scope": "M7",
+      "owner_wps": [
+        "WP-M7-UX"
+      ],
+      "expected": "For machine.tank render Fluid type, current/max volume, reserved capacity, fill/drain permissions; exercise empty, full, wrong_type, reserved, denied; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "coverage_links": [
+        {
+          "milestone": "M7",
+          "review_refs": [
+            "M7P-M7-UX-173-B",
+            "M7P-M7-UX-174-B",
+            "M7P-M7-UX-175-B",
+            "M7P-M7-UX-176-B",
+            "M7P-M7-UX-177-B",
+            "M7P-M7-UX-178-B",
+            "M7P-G-M7-034-B",
+            "M7P-G-M7-035-B",
+            "M7P-G-M7-036-B"
+          ],
+          "case_ids": [
+            "M7-006"
+          ]
+        }
+      ],
+      "status": "semantic_and_harness_mapping_required"
+    },
+    {
+      "id": "ui.machine.fluid_network",
+      "scope": "M7",
+      "owner_wps": [
+        "WP-M7-UX"
+      ],
+      "expected": "For machine.valve render Connections, direction/valve state, capacity/rate, type and isolation; exercise incompatible_type, blocked, isolated, stale_topology, denied; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "coverage_links": [
+        {
+          "milestone": "M7",
+          "review_refs": [
+            "M7P-M7-UX-173-B",
+            "M7P-M7-UX-174-B",
+            "M7P-M7-UX-175-B",
+            "M7P-M7-UX-176-B",
+            "M7P-M7-UX-177-B",
+            "M7P-M7-UX-178-B",
+            "M7P-G-M7-034-B",
+            "M7P-G-M7-035-B",
+            "M7P-G-M7-036-B"
+          ],
+          "case_ids": [
+            "M7-006"
+          ]
+        }
+      ],
+      "status": "semantic_and_harness_mapping_required"
+    },
+    {
+      "id": "ui.machine.cargo",
+      "scope": "M7",
+      "owner_wps": [
+        "WP-M7-UX",
+        "WP-M9-UX"
+      ],
+      "expected": "For machine.freight_depot, machine.rail_station render Authorized cargo manifest and capacity, docked vehicle/station, load/unload, route; exercise not_docked, full, insufficient_cargo, denied, pending_handoff; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "coverage_links": [
+        {
+          "milestone": "M7",
+          "review_refs": [
+            "M7P-M7-UX-173-B",
+            "M7P-M7-UX-174-B",
+            "M7P-M7-UX-175-B",
+            "M7P-M7-UX-176-B",
+            "M7P-M7-UX-177-B",
+            "M7P-M7-UX-178-B",
+            "M7P-G-M7-034-B",
+            "M7P-G-M7-035-B",
+            "M7P-G-M7-036-B"
+          ],
+          "case_ids": [
+            "M7-011",
+            "M9-001",
+            "M9-002"
+          ]
+        }
+      ],
+      "status": "semantic_and_harness_mapping_required"
+    },
+    {
+      "id": "ui.machine.cargo",
+      "scope": "M9",
+      "owner_wps": [
+        "WP-M7-UX",
+        "WP-M9-UX"
+      ],
+      "expected": "For machine.freight_depot, machine.rail_station render Authorized cargo manifest and capacity, docked vehicle/station, load/unload, route; exercise not_docked, full, insufficient_cargo, denied, pending_handoff; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "coverage_links": [
+        {
+          "milestone": "M9",
+          "review_refs": [
+            "M9P-F-034-018-B",
+            "M9P-F-034-019-B",
+            "M9P-F-034-020-B",
+            "M9P-G-M9-021-B",
+            "M9P-G-M9-022-B",
+            "M9P-G-M9-023-B",
+            "M9P-G-M9-024-B",
+            "M9P-M9-UX-037-B",
+            "M9P-M9-UX-038-B",
+            "M9P-M9-UX-039-B",
+            "M9P-M9-UX-040-B",
+            "M9P-M9-UX-044-B",
+            "M9P-M9-UX-045-B",
+            "M9P-M9-UX-046-B"
+          ],
+          "case_ids": [
+            "M7-011",
+            "M9-001",
+            "M9-002"
+          ]
+        }
+      ],
+      "status": "semantic_and_harness_mapping_required"
+    },
+    {
+      "id": "ui.machine.control",
+      "scope": "M9",
+      "owner_wps": [
+        "WP-M9-UX"
+      ],
+      "expected": "For machine.controller render Typed sensor/input, rule revision, enable, output target, evaluation limit and fault; exercise invalid_type, cycle, denied_output, evaluation_limit, power_starved; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "coverage_links": [
+        {
+          "milestone": "M9",
+          "review_refs": [
+            "M9P-F-034-018-B",
+            "M9P-F-034-019-B",
+            "M9P-F-034-020-B",
+            "M9P-G-M9-021-B",
+            "M9P-G-M9-022-B",
+            "M9P-G-M9-023-B",
+            "M9P-G-M9-024-B",
+            "M9P-M9-UX-037-B",
+            "M9P-M9-UX-038-B",
+            "M9P-M9-UX-039-B",
+            "M9P-M9-UX-040-B",
+            "M9P-M9-UX-044-B",
+            "M9P-M9-UX-045-B",
+            "M9P-M9-UX-046-B"
+          ],
+          "case_ids": [
+            "M9-003"
+          ]
+        }
+      ],
+      "status": "semantic_and_harness_mapping_required"
+    }
+  ]
+}

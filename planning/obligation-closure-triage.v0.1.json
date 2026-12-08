@@ -1,0 +1,731 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_triage_not_authoritative",
+  "input_commit": "315a4ed41c36370101033f769cdff42535d193ff",
+  "inputs": [
+    {
+      "path": "planning/requirements.v0.8.json",
+      "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.7.json",
+      "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35"
+    },
+    {
+      "path": "planning/release-scope.v0.2.json",
+      "blob": "87f7f66d3a0e0432a303365601ae4d8992fd580f"
+    },
+    {
+      "path": "planning/obligation-audit-summary.v0.1.json",
+      "blob": "cb3a6917fea28b8dba537f67a41ce353cfbae704"
+    },
+    {
+      "path": "planning/obligation-catalog-audit.v0.1.json",
+      "blob": "795886bf202d148bc717c74b27a023f6b64facce"
+    }
+  ],
+  "routes": [
+    {
+      "id": "R-001",
+      "statement": "AI-only production; no routine human decision after freeze",
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-3",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 3,
+          "excerpt": "**Director requirement:** All production work is AI-executed. Once the complete plan is approved, no routine human direction shall be required."
+        },
+        {
+          "source_id": "SRC-2808f5585408-6",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 6,
+          "excerpt": "The approved plan is the studio's executable authority. AI performs design, programming, assets, animation, audio/music, QA, build engineering, documentation and operational preparation. Roles are work packages, not assumptions about headcount or persistent agents. The director approves the completed plan once, including scope, quality targets, resource limits and decision delegation. Thereafter agents close delegated DDRs and ADRs on evidence without human approval at each milestone. This replaces the repeated-owner-approval model only when adopted in a reconciled charter and final plan. Until then existing authority applies."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-5",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 5,
+          "excerpt": "After the plan is complete, a newly initialized AI must be able to derive its next task, retrieve authoritative context, produce outputs, check them, resolve delegated decisions, and hand off without asking the director. A static prose library is insufficient. Maintain a machine-readable registry alongside canonical Markdown; future schema/tooling choice is itself delegated and validated."
+        }
+      ],
+      "proposed_gate_routes": "PLAN-009/010",
+      "classification": "crosscutting studio authority",
+      "existing_case_or_family_route": "PLAN-CASE-01 / 05; freeze evidence",
+      "negative_and_positive_procedure": "Fresh agents complete bounded role handoffs, actual capability gaps blocked; no routine human decision; external authority preserved.",
+      "applies_to_production_when_frozen": true,
+      "status": "proposed_crosscutting_control_route_not_accepted",
+      "actual_command": null,
+      "reviewer": null,
+      "evidence": null
+    },
+    {
+      "id": "R-027",
+      "statement": "Use accepted requirement and current baseline before resolving any delegated choice",
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-11",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 11,
+          "excerpt": "1. Read accepted plan, requirement registry, latest decision records and current baseline. Identify the question and affected requirements."
+        },
+        {
+          "source_id": "SRC-2808f5585408-12",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 12,
+          "excerpt": "2. Apply an explicit accepted requirement; never reopen it for convenience."
+        }
+      ],
+      "proposed_gate_routes": "PLAN-005/009",
+      "classification": "decision precondition",
+      "existing_case_or_family_route": "PLAN-CASE-01",
+      "negative_and_positive_procedure": "Reject stale baseline, unaccepted requirement and unsupported authority before comparing options.",
+      "applies_to_production_when_frozen": true,
+      "status": "proposed_crosscutting_control_route_not_accepted",
+      "actual_command": null,
+      "reviewer": null,
+      "evidence": null
+    },
+    {
+      "id": "R-028",
+      "statement": "Discard hard-gate-failing options; score remaining on evidence and deterministic tie-break",
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-13",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 13,
+          "excerpt": "3. If a delegated choice remains, enumerate feasible options and evaluate the specified mandatory gates and scoring rule. Discard gate failures. Use evidence, not preference. For equal scores use lowest lifecycle risk, then lowest cost/rework, then the registered default; if still equal choose the stable lexical option ID."
+        }
+      ],
+      "proposed_gate_routes": "PLAN-005/009",
+      "classification": "decision selection",
+      "existing_case_or_family_route": "PLAN-CASE-01",
+      "negative_and_positive_procedure": "Inject hard-gate failure, missing score evidence and tie; only eligible deterministic option survives.",
+      "applies_to_production_when_frozen": true,
+      "status": "proposed_crosscutting_control_route_not_accepted",
+      "actual_command": null,
+      "reviewer": null,
+      "evidence": null
+    },
+    {
+      "id": "R-029",
+      "statement": "Log reversible low-impact decisions with expiry/revisit trigger",
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-14",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 14,
+          "excerpt": "4. For an unanticipated but reversible low-impact choice, choose the smallest compatible implementation meeting all acceptance criteria; log a local decision and expiry/revisit trigger."
+        }
+      ],
+      "proposed_gate_routes": "PLAN-005/009",
+      "classification": "reversible decision lifecycle",
+      "existing_case_or_family_route": "PLAN-CASE-01",
+      "negative_and_positive_procedure": "Record exact bounded choice, reversible impact, expiry and revisit trigger; reject omitted record.",
+      "applies_to_production_when_frozen": true,
+      "status": "proposed_crosscutting_control_route_not_accepted",
+      "actual_command": null,
+      "reviewer": null,
+      "evidence": null
+    },
+    {
+      "id": "R-030",
+      "statement": "Cross-system or irreversible decision requires isolated alternative evidence and distinct review",
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-15",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 15,
+          "excerpt": "5. For cross-system or irreversible choices, create an ADR/DDR candidate, test alternatives in isolation, have a different review invocation challenge evidence and downstream impacts, then accept if all preauthorized gates pass. Inconclusive results trigger the specified bounded retry/alternate approach."
+        }
+      ],
+      "proposed_gate_routes": "PLAN-005/009",
+      "classification": "cross-system decision review",
+      "existing_case_or_family_route": "PLAN-CASE-01; T-EVIDENCE",
+      "negative_and_positive_procedure": "Compare isolated alternatives on same fixture; distinct review and authorization; no irreversible action on provisional value.",
+      "applies_to_production_when_frozen": true,
+      "status": "proposed_crosscutting_control_route_not_accepted",
+      "actual_command": null,
+      "reviewer": null,
+      "evidence": null
+    },
+    {
+      "id": "R-031",
+      "statement": "Quarantine infeasible packages, retain last verified baseline and continue independent work without weakening gates",
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-16",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 16,
+          "excerpt": "6. When no compliant option exists, quarantine the package, retain the last verified baseline, continue independent work and log the blocking constraint. Do not weaken scope, delete tests or invent evidence to continue. Only external permissions, actual lack of capability/budget, or irreconcilable hard constraints may require human intervention; consolidate these rather than asking routine design questions."
+        }
+      ],
+      "proposed_gate_routes": "PLAN-008/009",
+      "classification": "failure and dependency quarantine",
+      "existing_case_or_family_route": "PLAN-CASE-01; T-EVIDENCE",
+      "negative_and_positive_procedure": "Quarantine infeasible work and dependent nodes, preserve good baseline, allow only truly independent work; never lower hard gate.",
+      "applies_to_production_when_frozen": true,
+      "status": "proposed_crosscutting_control_route_not_accepted",
+      "actual_command": null,
+      "reviewer": null,
+      "evidence": null
+    },
+    {
+      "id": "R-032",
+      "statement": "Review actual diff and reproduce critical checks in distinct invocation",
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-19",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 19,
+          "excerpt": "Virtual producer maintains dependency DAG and readiness; design agent specifies player rules; architect owns candidate interfaces; engineering agents implement; art/audio agents create editable source and game-ready outputs; UX agent specifies every UI state; test agent creates independent normal/adversarial/regression tests; integration agent verifies combined changes; release agent packages and checks evidence. Reviewers must examine the actual diff and reproduce critical checks. Distinct invocations are not statistically independent by default. Never certify self-review as independent."
+        },
+        {
+          "source_id": "SRC-cf6987fc0f9c-23",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 23,
+          "excerpt": "A test record contains requirement/test IDs, baseline commit, build/content hashes, environment, scenario seed, commands, raw output, observed metrics, expected threshold, pass/fail/inconclusive, reviewer and defects. A different review invocation reruns critical checks from clean state. Capture actual failures, not just summary text. No skipped, quarantined or flaky mandatory test counts as pass."
+        }
+      ],
+      "proposed_gate_routes": "PLAN-007/009",
+      "classification": "independent review",
+      "existing_case_or_family_route": "T-EVIDENCE",
+      "negative_and_positive_procedure": "Check actual diff, raw critical check reproduction and distinct invocation; reject self-certification.",
+      "applies_to_production_when_frozen": true,
+      "status": "proposed_crosscutting_control_route_not_accepted",
+      "actual_command": null,
+      "reviewer": null,
+      "evidence": null
+    },
+    {
+      "id": "R-033",
+      "statement": "Every task packet has pinned baseline, dependencies, requirements, inputs, writes, outputs, budget, tests, rollback and reviewer",
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-22",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 22,
+          "excerpt": "Each WP contains ID, baseline SHA, milestone, dependencies, authoritative requirement IDs, inputs, allowed write paths, forbidden changes, outputs and formats, resource ceiling, acceptance commands, required visual/audio/runtime evidence, retry budget, rollback procedure and reviewer role. Lifecycle: proposed → ready → assigned → produced → self-tested → independently reviewed → integrated → verified → accepted, or blocked/rejected/superseded. Acceptance requires artifact hashes, actual test results and integrated commit. A prose completion report is insufficient."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-8",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 8,
+          "excerpt": "- REQUIREMENT: id, source document/section, normative statement, authority, milestone, scope, dependency IDs, verification IDs, acceptance rule, status."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-9",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 9,
+          "excerpt": "- DECISION: id, question, options, hard gates, measurement recipe, scoring weights, tie-break/default, fallback, delegation class, dependencies, evidence IDs, status, supersedes."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-10",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 10,
+          "excerpt": "- FEATURE: id, player purpose, rules/state transitions, input/output contracts, UI states, failure/recovery, permissions, save/network semantics, content IDs, requirements, WP IDs."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-11",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 11,
+          "excerpt": "- ASSET: id, family, source/export format, brief, style revision, budget, rights, evidence and dependent features."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-12",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 12,
+          "excerpt": "- WP: id, baseline, dependencies, write set, inputs/outputs, constraints, expected commands, thresholds, resource limit, retries, rollback, reviewer."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-13",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 13,
+          "excerpt": "- EVIDENCE: id, producer/reviewer, commit, artifact hashes, raw logs, environment, observation, pass/fail/inconclusive."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-14",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 14,
+          "excerpt": "- GATE: id, dependencies, mandatory requirements/tests, decision rules, evidence freshness, blocking severity, outcome."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-15",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 15,
+          "excerpt": "- RESOURCE: tool capability, access state, quota/compute/storage, measured yield, fallback and preauthorized limits."
+        }
+      ],
+      "proposed_gate_routes": "PLAN-008/010",
+      "classification": "task completeness",
+      "existing_case_or_family_route": "PLAN-CASE-01; T-PLAN-FREEZE",
+      "negative_and_positive_procedure": "Validate every required packet field, exact inputs, dependencies, outputs, budget and command; distinguish frozen binding policy from later execution lease.",
+      "applies_to_production_when_frozen": true,
+      "status": "proposed_crosscutting_control_route_not_accepted",
+      "actual_command": null,
+      "reviewer": null,
+      "evidence": null
+    },
+    {
+      "id": "R-034",
+      "statement": "Disjoint writes or explicit integration lease; recheck HEAD, regressions and publication before acceptance",
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-24",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 24,
+          "excerpt": "Parallel WPs must have disjoint write sets or explicit integration leases. Read current head at start and before integration, reconcile changes, run affected plus cross-system regression checks, publish accepted commits and record evidence. No force-overwrite, unreviewed dependency changes, secret exposure or dangling PRs; follow the approved branch policy. WPAI Constitution adoption is not assumed under charter §13; reconcile governance before production."
+        }
+      ],
+      "proposed_gate_routes": "PLAN-001/008/009",
+      "classification": "Git and lease governance",
+      "existing_case_or_family_route": "PLAN-CASE-01; T-GIT",
+      "negative_and_positive_procedure": "Reject overlapping writes absent approved lease, stale HEAD, failed regression and unverified remote acceptance.",
+      "applies_to_production_when_frozen": true,
+      "status": "proposed_crosscutting_control_route_not_accepted",
+      "actual_command": null,
+      "reviewer": null,
+      "evidence": null
+    },
+    {
+      "id": "R-035",
+      "statement": "Rehydrate bounded authoritative task context from repository, not chat history",
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-27",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 27,
+          "excerpt": "Canonical context is repository state, not chat history. Generate a bounded task packet with relevant spec sections, interfaces, current decisions, dependency versions and examples. Agents rehydrate from it every invocation. Verify actual tool access (build, GUI, graphics, audio, assets, networking, tests) before assignment. If a capability is absent, route to an equipped agent or use an approved alternate method; do not substitute a description for the requested artifact. Preserve checkpoints, logs, failure traces and source assets. Limit attempts: three per unchanged approach as provisional policy; change method on repeated failures, then mark blocked after two distinct approaches unless a package specifies another evidence-based limit."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-5",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 5,
+          "excerpt": "After the plan is complete, a newly initialized AI must be able to derive its next task, retrieve authoritative context, produce outputs, check them, resolve delegated decisions, and hand off without asking the director. A static prose library is insufficient. Maintain a machine-readable registry alongside canonical Markdown; future schema/tooling choice is itself delegated and validated."
+        }
+      ],
+      "proposed_gate_routes": "PLAN-008/009",
+      "classification": "bounded context",
+      "existing_case_or_family_route": "PLAN-CASE-01",
+      "negative_and_positive_procedure": "Fresh invocation receives only pinned repository and packet ID, reconstructs authoritative scope and evidence without chat.",
+      "applies_to_production_when_frozen": true,
+      "status": "proposed_crosscutting_control_route_not_accepted",
+      "actual_command": null,
+      "reviewer": null,
+      "evidence": null
+    },
+    {
+      "id": "R-036",
+      "statement": "Verify tool access, route alternate capability, preserve checkpoints and apply bounded retries",
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-27",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 27,
+          "excerpt": "Canonical context is repository state, not chat history. Generate a bounded task packet with relevant spec sections, interfaces, current decisions, dependency versions and examples. Agents rehydrate from it every invocation. Verify actual tool access (build, GUI, graphics, audio, assets, networking, tests) before assignment. If a capability is absent, route to an equipped agent or use an approved alternate method; do not substitute a description for the requested artifact. Preserve checkpoints, logs, failure traces and source assets. Limit attempts: three per unchanged approach as provisional policy; change method on repeated failures, then mark blocked after two distinct approaches unless a package specifies another evidence-based limit."
+        }
+      ],
+      "proposed_gate_routes": "PLAN-006/009",
+      "classification": "capability and bounded retries",
+      "existing_case_or_family_route": "PLAN-CASE-01 / 05",
+      "negative_and_positive_procedure": "Verify actual access; missing tool routes to authorized fallback or blocks; preserve checkpoint and retry limits.",
+      "applies_to_production_when_frozen": true,
+      "status": "proposed_crosscutting_control_route_not_accepted",
+      "actual_command": null,
+      "reviewer": null,
+      "evidence": null
+    },
+    {
+      "id": "R-037",
+      "statement": "Freeze only when authority, features, budgets, resolution rules, deliverables, DAG and actual tool access are complete",
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-30",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 30,
+          "excerpt": "Before autonomous production: all required features enumerated; authority reconciled; release scope and budgets established; every open question has a resolution rule/default/test/fallback; all deliverables have IDs and acceptance gates; dependencies form a DAG; agents have tested access to required tools; scope and quality gates cannot be bypassed. External legal, spend and platform authorizations are collected in advance where possible. No claim of guaranteed zero human contact in an inaccessible or changed external environment."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-22",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 22,
+          "excerpt": "| PLAN-001 | Reconciled charter, authority hierarchy and AI autonomy contract | Director premise |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-23",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 23,
+          "excerpt": "| PLAN-002 | Complete requirement inventory from documents 00–25, conflict ledger | 001 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-24",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 24,
+          "excerpt": "| PLAN-003 | Creative variants, style targets, full release feature scope | 001 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-25",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 25,
+          "excerpt": "| PLAN-004 | Full player progression and content ledger, explicit inclusions/exclusions | 002,003 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-26",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 26,
+          "excerpt": "| PLAN-005 | All decision gates and objective defaults for D-01–D-34 and new decisions | 002,004 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-27",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 27,
+          "excerpt": "| PLAN-006 | Tool/capability matrix, asset factory briefs and cost envelope | 003,004 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-28",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 28,
+          "excerpt": "| PLAN-007 | Quality rubrics, acceptance test catalog and evidence schemas | 004,005,006 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-29",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 29,
+          "excerpt": "| PLAN-008 | Complete executable package DAG M0 through 1.0 and support | 005,006,007 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-30",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 30,
+          "excerpt": "| PLAN-009 | Independent dry-run on representative task packets; defect audit | 008 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-31",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 31,
+          "excerpt": "| PLAN-010 | Single consolidated approval/freeze; record delegated authority | 009 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-39",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 39,
+          "excerpt": "This document defines the path toward autonomous execution, not completion of the registry or authorization to build. The current planning baseline lacks exact final content counts, accepted quality thresholds, fully enumerated packages, evaluated tools and delegated decision rules. Close these before declaring plan complete. No false claim that a plan can eliminate every future uncertainty; it must prescribe handling for uncertainty."
+        }
+      ],
+      "proposed_gate_routes": "PLAN-010",
+      "classification": "freeze conjunctive gate",
+      "existing_case_or_family_route": "T-PLAN-FREEZE",
+      "negative_and_positive_procedure": "Reject missing authority, scope, allocation, resolution rules, deliverables, DAG or actual mandatory capability proof.",
+      "applies_to_production_when_frozen": true,
+      "status": "proposed_crosscutting_control_route_not_accepted",
+      "actual_command": null,
+      "reviewer": null,
+      "evidence": null
+    },
+    {
+      "id": "R-041",
+      "statement": "Measure representative accepted asset yield, rework and resources before mass production or forecast",
+      "source_anchors": [
+        {
+          "source_id": "SRC-7ff57c2bd2ee-24",
+          "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+          "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+          "line": 24,
+          "excerpt": "Test end-to-end toolchain on one representative asset per family before committing volume. Track acceptance yield, failed generations, repair time, source editability, export/import failures, and integration rework. If generation cannot produce production-ready geometry, rigging or audio, use an approved alternative procedural/agent-driven toolchain; do not downgrade final assets to temporary stand-ins. Batch size expands only after consistent passing results. Preserve rejected work and reasons. Final subjective quality judgments need explicit evidence and limitations; no model-generated praise substitutes for runtime inspection."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-36",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 36,
+          "excerpt": "Measure accepted outputs per generation/review cycle, cost, tool availability and rework before estimating delivery. Plan for infrastructure/hosting/storage, service terms, original asset rights, distribution, privacy, moderation, support and shutdown/archival. Compare local/self-hosted vs managed hosting, free vs paid distribution, Early Access vs direct 1.0; final choices require preauthorized ceilings and objective selection rules. No actual expenditure or legal assent authorized. Plan must state what is impossible with current access and what fallback is acceptable."
+        }
+      ],
+      "proposed_gate_routes": "PLAN-003/006",
+      "classification": "asset production feasibility",
+      "existing_case_or_family_route": "PLAN-CASE-05",
+      "negative_and_positive_procedure": "Produce representative assets, record yield, rework and resource consumption, independently review actual sample; no unmeasured mass-production forecast.",
+      "applies_to_production_when_frozen": true,
+      "status": "proposed_crosscutting_control_route_not_accepted",
+      "actual_command": null,
+      "reviewer": null,
+      "evidence": null
+    },
+    {
+      "id": "R-045",
+      "statement": "Evidence record includes IDs, hashes, environment, seeds, commands, raw metrics, verdict, reviewer, defects; no skipped/flaky pass",
+      "source_anchors": [
+        {
+          "source_id": "SRC-cf6987fc0f9c-23",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 23,
+          "excerpt": "A test record contains requirement/test IDs, baseline commit, build/content hashes, environment, scenario seed, commands, raw output, observed metrics, expected threshold, pass/fail/inconclusive, reviewer and defects. A different review invocation reruns critical checks from clean state. Capture actual failures, not just summary text. No skipped, quarantined or flaky mandatory test counts as pass."
+        },
+        {
+          "source_id": "SRC-cf6987fc0f9c-25",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 25,
+          "excerpt": "Automated suites: unit, property, integration, replay, deterministic economy simulation, fuzz/adversarial server requests, fault injection, save migration, network impairment, synthetic-client scale, visual regression, accessibility checks, installation and rollback. Agent playthroughs exercise routes and find defects; human-player enjoyment remains unverified unless real feedback exists. If a tool cannot see or hear actual output, route to a capable evaluator and withhold subjective acceptance."
+        }
+      ],
+      "proposed_gate_routes": "PLAN-007/009",
+      "classification": "evidence schema and validity",
+      "existing_case_or_family_route": "T-EVIDENCE",
+      "negative_and_positive_procedure": "Reject missing identity, raw artifacts, metric, reviewer, skipped or flaky mandatory check; preserve known failure.",
+      "applies_to_production_when_frozen": true,
+      "status": "proposed_crosscutting_control_route_not_accepted",
+      "actual_command": null,
+      "reviewer": null,
+      "evidence": null
+    },
+    {
+      "id": "R-046",
+      "statement": "Preserve last good artifacts, add regression and retest affected systems; open gate only on current evidence",
+      "source_anchors": [
+        {
+          "source_id": "SRC-cf6987fc0f9c-31",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 31,
+          "excerpt": "Preserve last known good artifacts, versioned data and rollback scripts. Reproduce defect, classify severity, fix root cause, add regression, retest dependent systems and update evidence. On failed integration roll back/quarantine only affected package; never erase unrelated accepted history. A production gate opens when mandatory evidence is current and all dependencies accepted, not when a date arrives."
+        }
+      ],
+      "proposed_gate_routes": "PLAN-007/008/009",
+      "classification": "regression and rollback",
+      "existing_case_or_family_route": "T-EVIDENCE; T-OPERATIONS",
+      "negative_and_positive_procedure": "Record last good artifact, affected evidence invalidation, regression and reviewed recovery; no gate opens on stale result.",
+      "applies_to_production_when_frozen": true,
+      "status": "proposed_crosscutting_control_route_not_accepted",
+      "actual_command": null,
+      "reviewer": null,
+      "evidence": null
+    },
+    {
+      "id": "R-047",
+      "statement": "Versioned machine-readable registry rejects orphan IDs, cycles, contradictions, missing tests, scope, rights and placeholder gaps",
+      "source_anchors": [
+        {
+          "source_id": "SRC-a6b09e20e060-8",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 8,
+          "excerpt": "- REQUIREMENT: id, source document/section, normative statement, authority, milestone, scope, dependency IDs, verification IDs, acceptance rule, status."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-9",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 9,
+          "excerpt": "- DECISION: id, question, options, hard gates, measurement recipe, scoring weights, tie-break/default, fallback, delegation class, dependencies, evidence IDs, status, supersedes."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-10",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 10,
+          "excerpt": "- FEATURE: id, player purpose, rules/state transitions, input/output contracts, UI states, failure/recovery, permissions, save/network semantics, content IDs, requirements, WP IDs."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-11",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 11,
+          "excerpt": "- ASSET: id, family, source/export format, brief, style revision, budget, rights, evidence and dependent features."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-12",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 12,
+          "excerpt": "- WP: id, baseline, dependencies, write set, inputs/outputs, constraints, expected commands, thresholds, resource limit, retries, rollback, reviewer."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-13",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 13,
+          "excerpt": "- EVIDENCE: id, producer/reviewer, commit, artifact hashes, raw logs, environment, observation, pass/fail/inconclusive."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-14",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 14,
+          "excerpt": "- GATE: id, dependencies, mandatory requirements/tests, decision rules, evidence freshness, blocking severity, outcome."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-15",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 15,
+          "excerpt": "- RESOURCE: tool capability, access state, quota/compute/storage, measured yield, fallback and preauthorized limits."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-17",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 17,
+          "excerpt": "Use stable IDs and versioned schemas; generated views cannot overwrite canonical accepted decisions. Verify no orphan references, cycles in task/gate DAG, duplicated IDs, contradictory accepted rules, missing tests, unclassified release features, unresolved external dependencies, missing rights or placeholders. Distinguish semantic content cycles from task dependencies; production loops can be valid but positive output without input is not. Machine-readable validation is required before plan freeze, not claimed implemented here."
+        }
+      ],
+      "proposed_gate_routes": "PLAN-002/007/008",
+      "classification": "registry compiler validation",
+      "existing_case_or_family_route": "T-PLAN-FREEZE; T-CONTENT",
+      "negative_and_positive_procedure": "Inject orphan ID, cycle, conflict, missing required test, invalid scope/rights and placeholder; reject each.",
+      "applies_to_production_when_frozen": true,
+      "status": "proposed_crosscutting_control_route_not_accepted",
+      "actual_command": null,
+      "reviewer": null,
+      "evidence": null
+    },
+    {
+      "id": "R-048",
+      "statement": "Fresh-agent planning dry-run covers five roles, missing tools, ambiguity, integration failure, performance failure and external authorization",
+      "source_anchors": [
+        {
+          "source_id": "SRC-a6b09e20e060-33",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 33,
+          "excerpt": "Planning dry-run: give fresh agent only repository and WP ID; require it to recover context, identify dependencies, resolve a mock ambiguity, reject invalid evidence, simulate an integration conflict, and identify next ready WP without a chat history. Repeat for design, code, asset, QA and release packages. Test intentionally missing tool, inconsistent spec, failed performance gate and blocked external authorization. Fail if routine questions require director intervention. Do not write game code in this planning pass."
+        }
+      ],
+      "proposed_gate_routes": "PLAN-009",
+      "classification": "five-role fresh-agent exercise",
+      "existing_case_or_family_route": "PLAN-CASE-01",
+      "negative_and_positive_procedure": "Five distinct real fresh invocations, injected ambiguity/tool/integration/performance/external failure, actual transcripts and artifacts; no synthetic equivalence.",
+      "applies_to_production_when_frozen": true,
+      "status": "proposed_crosscutting_control_route_not_accepted",
+      "actual_command": null,
+      "reviewer": null,
+      "evidence": null
+    }
+  ],
+  "planning_case_routes": [
+    {
+      "id": "PLAN-CASE-01",
+      "owner": "PLAN-009",
+      "setup": "Five separate fresh-agent exercises with pinned repo + packet ID only; inject missing tool, conflict, stale evidence, failed performance and external permission.",
+      "expected": "5/5 recover authority and correct next action; no routine director question or fake evidence; independent review traces.",
+      "evidence": "separate invocation transcripts and artifacts",
+      "status": "planning_owned_not_production_packet_gap; dedicated planning execution contract and actual proof pending"
+    },
+    {
+      "id": "PLAN-CASE-05",
+      "owner": "PLAN-006",
+      "setup": "Execute real representative probe per mandatory capability, record resource inventory and alternate tool route with missing-capability fixture.",
+      "expected": "Actual tool output and reviewer verified or authorized fallback; missing mandatory capability blocks; zero unauthorized spend.",
+      "evidence": "probe artifacts, measured quotas and independent review",
+      "status": "planning_owned_not_production_packet_gap; dedicated planning execution contract and actual proof pending"
+    },
+    {
+      "id": "PLAN-CASE-06",
+      "owner": "PLAN-003",
+      "setup": "Produce comparable original concept images/audio for A/B/C using same scene and gameplay constraints; score D-35 after hard gates.",
+      "expected": "Originality/readability/solo-coop hard gates pass; evidence-based score and selected option or block; no prose-only acceptance.",
+      "evidence": "actual comparable samples, provenance, rubric",
+      "status": "planning_owned_not_production_packet_gap; dedicated planning execution contract and actual proof pending"
+    }
+  ],
+  "earlier_owner_cases": [
+    {
+      "id": "M8-009",
+      "registered_owner": "WP-F-002",
+      "registered_gate": "M8",
+      "existing_review_refs": [
+        "M8P-F-026-007-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-F-028-016-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M11P-1101-008-B"
+      ],
+      "owner_candidate_packet_ids": [
+        {
+          "id": "M6P-F-002-01-B",
+          "deliverable": "Independent verification — health, stamina and condition transitions"
+        },
+        {
+          "id": "M6P-F-002-02-B",
+          "deliverable": "Independent verification — death, recovery and transfer interruption"
+        }
+      ],
+      "setup": "Cooperative and mixed death at transfer boundary, one equipped vs spare gear, unsafe beacon, marker expiry, duplicate respawn and hostile protected action.",
+      "expected": "Exact partition, one container or escrow, no duplicated items, safe fallback, no offensive protection, no repeated tradeable recovery grant.",
+      "disposition": "owner-side obligation must be assigned or explicitly classified as earlier provider prerequisite and later gate rerun; not accepted by cross-owner reference alone",
+      "proposed_resolution": "WP-F-002 provider death/transfer invariant at M6; actual cooperative/mixed equipment partition and protected action rerun at M8 with owner review record at M8; do not require later conflict systems at M6.",
+      "status": "proposed_phase_aware_binding; graph and packet changes pending review"
+    },
+    {
+      "id": "M7-019",
+      "registered_owner": "WP-F-002",
+      "registered_gate": "M7",
+      "existing_review_refs": [
+        "M7P-G-M7-034-B",
+        "M7P-G-M7-035-B",
+        "M7P-G-M7-036-B"
+      ],
+      "owner_candidate_packet_ids": [
+        {
+          "id": "M6P-F-002-01-B",
+          "deliverable": "Independent verification — health, stamina and condition transitions"
+        },
+        {
+          "id": "M6P-F-002-02-B",
+          "deliverable": "Independent verification — death, recovery and transfer interruption"
+        }
+      ],
+      "setup": "Every available equipment condition/charge type, wear fractions, zero and recharge/repair, interrupted wrap, duplicate use, save/reload; repeat for M8 additions as regression.",
+      "expected": "Every consumption and restoration exact, no free healing/overheal, charge distinct from condition; no repair of consumable; emergency hand recovery viable.",
+      "disposition": "owner-side obligation must be assigned or explicitly classified as earlier provider prerequisite and later gate rerun; not accepted by cross-owner reference alone",
+      "proposed_resolution": "WP-F-002 provider condition/health contract review at M6; actual equipment catalog iteration and authoritative rerun at M7, with owner review record at M7; do not require later equipment at M6.",
+      "status": "proposed_phase_aware_binding; graph and packet changes pending review"
+    }
+  ],
+  "deferred_catalog_gap": {
+    "id": "profile.high_risk",
+    "scope": "POST-1.0",
+    "disposition": "deferred_candidate",
+    "owner": null,
+    "rule": "Explicit deferred D-36 disposition, no launch-required runtime implementation or invented owner; verify exclusion and separate scope decision; review case M8-004 applicability without demanding high-risk profile."
+  },
+  "note": "No new canonical requirements, case, decision, assignment or evidence. Crosscutting controls are not automatically local gameplay implementation slices. Proposed routes require semantic and independent acceptance."
+}

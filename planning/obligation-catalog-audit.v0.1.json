@@ -1,0 +1,241 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_reference_audit_not_semantic_acceptance",
+  "input_commit": "315a4ed41c36370101033f769cdff42535d193ff",
+  "inputs": [
+    {
+      "path": "planning/catalog-assertions.v0.2.json",
+      "blob": "7ee6b1155ce7232e804aad0d8b6a9013cb14e65d"
+    },
+    {
+      "path": "planning/milestone-acceptance-bindings.v0.4.json",
+      "blob": "0fc67e88661eb87953d855b4e585de73427f7096"
+    },
+    {
+      "path": "planning/m6-acceptance-coverage.v0.1.json",
+      "blob": "2f2e60df9ccb400c2b52dba6bf5ceeb489658d5b"
+    },
+    {
+      "path": "planning/m7-acceptance-coverage.v0.1.json",
+      "blob": "6335322ef94afff26be8bf500a9d1f1b0589ec33"
+    },
+    {
+      "path": "planning/m8-acceptance-coverage.v0.1.json",
+      "blob": "c4c987686eb638bf89f38ce64a25843b57cbe9e6"
+    },
+    {
+      "path": "planning/m9-acceptance-coverage.v0.1.json",
+      "blob": "08c28be12cd2e7629b69799a01a689abfb1f6409"
+    },
+    {
+      "path": "planning/m10-acceptance-coverage.v0.1.json",
+      "blob": "093c1979f5d8c2b5f6b454b94842f08cc703155b"
+    },
+    {
+      "path": "planning/obligation-packet-index.v0.1.json",
+      "blob": "ce6c13487f1e0e73c48c282bef7f4ea19adad4ba"
+    },
+    {
+      "path": "planning/obligation-audit-summary.v0.1.json",
+      "blob": "cb3a6917fea28b8dba537f67a41ce353cfbae704"
+    },
+    {
+      "path": "planning/requirements.v0.8.json",
+      "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49"
+    },
+    {
+      "path": "planning/obligation-case-index.v0.1.json",
+      "blob": "d03110134e7765fcbebf7465b139cef3d7a56653"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.7.json",
+      "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35"
+    }
+  ],
+  "summary": {
+    "definitions": 292,
+    "definitions_without_milestone_link": [
+      "profile.high_risk"
+    ],
+    "assertions": 531,
+    "assertions_without_coverage_link": [
+      "profile.high_risk/policy"
+    ],
+    "assertions_only_case_links_no_review_id": 129,
+    "variant_scope_pairs": 18,
+    "variant_scope_without_coverage": [],
+    "variant_scope_only_case_links_no_review_id": 4,
+    "review_reference_errors": 0,
+    "milestoneChecks": [
+      {
+        "milestone": "M6",
+        "missing_definitions": [],
+        "missing_variants": []
+      },
+      {
+        "milestone": "M7",
+        "missing_definitions": [],
+        "missing_variants": []
+      },
+      {
+        "milestone": "M8",
+        "missing_definitions": [],
+        "missing_variants": []
+      },
+      {
+        "milestone": "M9",
+        "missing_definitions": [],
+        "missing_variants": []
+      },
+      {
+        "milestone": "M10",
+        "missing_definitions": [],
+        "missing_variants": []
+      }
+    ]
+  },
+  "missing_task_requirement_triage": [
+    {
+      "id": "R-001",
+      "statement": "AI-only production; no routine human decision after freeze",
+      "gate": "PLAN-010",
+      "acceptance": "A fresh agent completes each delegated dry-run without director guidance",
+      "source": "21 operating contract; charter 0.2 §13",
+      "disposition": "planning_or_crosscutting_applicability_review_required; do not force a production slice before gate classification"
+    },
+    {
+      "id": "R-027",
+      "statement": "Use accepted requirement and current baseline before resolving any delegated choice",
+      "disposition": "planning_or_crosscutting_applicability_review_required; do not force a production slice before gate classification"
+    },
+    {
+      "id": "R-028",
+      "statement": "Discard hard-gate-failing options; score remaining on evidence and deterministic tie-break",
+      "disposition": "planning_or_crosscutting_applicability_review_required; do not force a production slice before gate classification"
+    },
+    {
+      "id": "R-029",
+      "statement": "Log reversible low-impact decisions with expiry/revisit trigger",
+      "disposition": "planning_or_crosscutting_applicability_review_required; do not force a production slice before gate classification"
+    },
+    {
+      "id": "R-030",
+      "statement": "Cross-system or irreversible decision requires isolated alternative evidence and distinct review",
+      "disposition": "planning_or_crosscutting_applicability_review_required; do not force a production slice before gate classification"
+    },
+    {
+      "id": "R-031",
+      "statement": "Quarantine infeasible packages, retain last verified baseline and continue independent work without weakening gates",
+      "disposition": "planning_or_crosscutting_applicability_review_required; do not force a production slice before gate classification"
+    },
+    {
+      "id": "R-032",
+      "statement": "Review actual diff and reproduce critical checks in distinct invocation",
+      "disposition": "planning_or_crosscutting_applicability_review_required; do not force a production slice before gate classification"
+    },
+    {
+      "id": "R-033",
+      "statement": "Every task packet has pinned baseline, dependencies, requirements, inputs, writes, outputs, budget, tests, rollback and reviewer",
+      "disposition": "planning_or_crosscutting_applicability_review_required; do not force a production slice before gate classification"
+    },
+    {
+      "id": "R-034",
+      "statement": "Disjoint writes or explicit integration lease; recheck HEAD, regressions and publication before acceptance",
+      "disposition": "planning_or_crosscutting_applicability_review_required; do not force a production slice before gate classification"
+    },
+    {
+      "id": "R-035",
+      "statement": "Rehydrate bounded authoritative task context from repository, not chat history",
+      "disposition": "planning_or_crosscutting_applicability_review_required; do not force a production slice before gate classification"
+    },
+    {
+      "id": "R-036",
+      "statement": "Verify tool access, route alternate capability, preserve checkpoints and apply bounded retries",
+      "disposition": "planning_or_crosscutting_applicability_review_required; do not force a production slice before gate classification"
+    },
+    {
+      "id": "R-037",
+      "statement": "Freeze only when authority, features, budgets, resolution rules, deliverables, DAG and actual tool access are complete",
+      "disposition": "planning_or_crosscutting_applicability_review_required; do not force a production slice before gate classification"
+    },
+    {
+      "id": "R-041",
+      "statement": "Measure representative accepted asset yield, rework and resources before mass production or forecast",
+      "disposition": "planning_or_crosscutting_applicability_review_required; do not force a production slice before gate classification"
+    },
+    {
+      "id": "R-045",
+      "statement": "Evidence record includes IDs, hashes, environment, seeds, commands, raw metrics, verdict, reviewer, defects; no skipped/flaky pass",
+      "disposition": "planning_or_crosscutting_applicability_review_required; do not force a production slice before gate classification"
+    },
+    {
+      "id": "R-046",
+      "statement": "Preserve last good artifacts, add regression and retest affected systems; open gate only on current evidence",
+      "disposition": "planning_or_crosscutting_applicability_review_required; do not force a production slice before gate classification"
+    },
+    {
+      "id": "R-047",
+      "statement": "Versioned machine-readable registry rejects orphan IDs, cycles, contradictions, missing tests, scope, rights and placeholder gaps",
+      "disposition": "planning_or_crosscutting_applicability_review_required; do not force a production slice before gate classification"
+    },
+    {
+      "id": "R-048",
+      "statement": "Fresh-agent planning dry-run covers five roles, missing tools, ambiguity, integration failure, performance failure and external authorization",
+      "disposition": "planning_or_crosscutting_applicability_review_required; do not force a production slice before gate classification"
+    }
+  ],
+  "earlier_owner_case_gaps": [
+    {
+      "id": "M8-009",
+      "registered_owner": "WP-F-002",
+      "registered_gate": "M8",
+      "existing_review_refs": [
+        "M8P-F-026-007-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-F-028-016-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M11P-1101-008-B"
+      ],
+      "owner_candidate_packet_ids": [
+        {
+          "id": "M6P-F-002-01-B",
+          "deliverable": "Independent verification — health, stamina and condition transitions"
+        },
+        {
+          "id": "M6P-F-002-02-B",
+          "deliverable": "Independent verification — death, recovery and transfer interruption"
+        }
+      ],
+      "setup": "Cooperative and mixed death at transfer boundary, one equipped vs spare gear, unsafe beacon, marker expiry, duplicate respawn and hostile protected action.",
+      "expected": "Exact partition, one container or escrow, no duplicated items, safe fallback, no offensive protection, no repeated tradeable recovery grant.",
+      "disposition": "owner-side obligation must be assigned or explicitly classified as earlier provider prerequisite and later gate rerun; not accepted by cross-owner reference alone"
+    },
+    {
+      "id": "M7-019",
+      "registered_owner": "WP-F-002",
+      "registered_gate": "M7",
+      "existing_review_refs": [
+        "M7P-G-M7-034-B",
+        "M7P-G-M7-035-B",
+        "M7P-G-M7-036-B"
+      ],
+      "owner_candidate_packet_ids": [
+        {
+          "id": "M6P-F-002-01-B",
+          "deliverable": "Independent verification — health, stamina and condition transitions"
+        },
+        {
+          "id": "M6P-F-002-02-B",
+          "deliverable": "Independent verification — death, recovery and transfer interruption"
+        }
+      ],
+      "setup": "Every available equipment condition/charge type, wear fractions, zero and recharge/repair, interrupted wrap, duplicate use, save/reload; repeat for M8 additions as regression.",
+      "expected": "Every consumption and restoration exact, no free healing/overheal, charge distinct from condition; no repair of consumable; emergency hand recovery viable.",
+      "disposition": "owner-side obligation must be assigned or explicitly classified as earlier provider prerequisite and later gate rerun; not accepted by cross-owner reference alone"
+    }
+  ],
+  "review_reference_errors": [],
+  "note": "Coverage links and case IDs do not prove assertion-specific procedure. M6 mapping uses case IDs rather than per-assertion review IDs. Preserve original ownership and gate. No new assignments or accepted dispositions."
+}

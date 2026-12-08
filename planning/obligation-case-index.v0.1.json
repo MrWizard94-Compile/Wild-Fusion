@@ -1,0 +1,2310 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_reference_audit_not_semantic_acceptance",
+  "input_commit": "315a4ed41c36370101033f769cdff42535d193ff",
+  "inputs": [
+    {
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.12.json",
+      "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e"
+    },
+    {
+      "path": "planning/requirements.v0.8.json",
+      "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49"
+    },
+    {
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74"
+    },
+    {
+      "path": "planning/capabilities.v0.1.json",
+      "blob": "062ee2484d28588abd566bf2b3e0fd19317045de"
+    },
+    {
+      "path": "planning/tests.v0.7.json",
+      "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04"
+    },
+    {
+      "path": "planning/first-playable-test-cases.v0.1.json",
+      "blob": "2cd30b626b1ef8f740c8af6ca726c0ba914117b8"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.7.json",
+      "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35"
+    },
+    {
+      "path": "planning/asset-ownership.v0.1.json",
+      "blob": "c10d399851af23a398e3e05aac79ac0d23d45802"
+    },
+    {
+      "path": "planning/deep-contract-bindings.v0.1.json",
+      "blob": "27371936868954b719ad13e2cf13d32bb7a10d3a"
+    },
+    {
+      "path": "planning/full-graph-coverage-audit.v0.1.json",
+      "blob": "599e71dc883c94a6292e24cbd53e2b39c58907da"
+    },
+    {
+      "path": "planning/obligation-packet-index.v0.1.json",
+      "blob": "ce6c13487f1e0e73c48c282bef7f4ea19adad4ba"
+    }
+  ],
+  "caseRows": [
+    {
+      "id": "M6-001",
+      "owner_wp": "G-M6",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-010-02-B",
+        "M6P-G-M6-01-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M6P-G-M6-01-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-002",
+      "owner_wp": "WP-F-001",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-001-01-B",
+        "M6P-F-001-02-B",
+        "M6P-F-002-01-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M6P-F-001-01-B",
+        "M6P-F-001-02-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-003",
+      "owner_wp": "WP-F-010",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-003-02-B",
+        "M6P-F-010-01-B",
+        "M6P-F-010-02-B"
+      ],
+      "legacy_review_refs": [
+        "DP-GEO-01-B",
+        "DP-GEO-03-B"
+      ],
+      "owner_local_direct": [
+        "M6P-F-010-01-B",
+        "M6P-F-010-02-B"
+      ],
+      "owner_local_legacy": [
+        "DP-GEO-01-B"
+      ],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-004",
+      "owner_wp": "WP-F-003",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-003-01-B",
+        "M6P-F-003-02-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M6P-F-003-01-B",
+        "M6P-F-003-02-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-005",
+      "owner_wp": "WP-F-004",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-004-01-B"
+      ],
+      "legacy_review_refs": [
+        "DP-INV-01-B",
+        "DP-FLOW-02-B"
+      ],
+      "owner_local_direct": [
+        "M6P-F-004-01-B"
+      ],
+      "owner_local_legacy": [
+        "DP-INV-01-B",
+        "DP-FLOW-02-B"
+      ],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-006",
+      "owner_wp": "WP-F-004",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-004-01-B",
+        "M6P-F-004-02-B"
+      ],
+      "legacy_review_refs": [
+        "DP-FLOW-02-B"
+      ],
+      "owner_local_direct": [
+        "M6P-F-004-01-B",
+        "M6P-F-004-02-B"
+      ],
+      "owner_local_legacy": [
+        "DP-FLOW-02-B"
+      ],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-007",
+      "owner_wp": "WP-F-005",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-005-01-B",
+        "M6P-F-005-02-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M6P-F-005-01-B",
+        "M6P-F-005-02-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-008",
+      "owner_wp": "WP-F-006",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-006-01-B",
+        "M6P-F-006-02-B"
+      ],
+      "legacy_review_refs": [
+        "DP-FLOW-01-B",
+        "DP-THR-03-B"
+      ],
+      "owner_local_direct": [
+        "M6P-F-006-01-B",
+        "M6P-F-006-02-B"
+      ],
+      "owner_local_legacy": [
+        "DP-FLOW-01-B",
+        "DP-THR-03-B"
+      ],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-009",
+      "owner_wp": "WP-F-006",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-006-01-B",
+        "M6P-F-006-02-B"
+      ],
+      "legacy_review_refs": [
+        "DP-FLOW-01-B",
+        "DP-THR-03-B"
+      ],
+      "owner_local_direct": [
+        "M6P-F-006-01-B",
+        "M6P-F-006-02-B"
+      ],
+      "owner_local_legacy": [
+        "DP-FLOW-01-B",
+        "DP-THR-03-B"
+      ],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-010",
+      "owner_wp": "WP-F-007",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-007-01-B"
+      ],
+      "legacy_review_refs": [
+        "DP-THR-04-B"
+      ],
+      "owner_local_direct": [
+        "M6P-F-007-01-B"
+      ],
+      "owner_local_legacy": [
+        "DP-THR-04-B"
+      ],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-011",
+      "owner_wp": "WP-F-007",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-007-02-B"
+      ],
+      "legacy_review_refs": [
+        "DP-THR-04-B"
+      ],
+      "owner_local_direct": [
+        "M6P-F-007-02-B"
+      ],
+      "owner_local_legacy": [
+        "DP-THR-04-B"
+      ],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-012",
+      "owner_wp": "WP-F-008",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-008-01-B",
+        "M6P-F-008-02-B"
+      ],
+      "legacy_review_refs": [
+        "DP-THR-01-B",
+        "DP-THR-02-B"
+      ],
+      "owner_local_direct": [
+        "M6P-F-008-01-B",
+        "M6P-F-008-02-B"
+      ],
+      "owner_local_legacy": [
+        "DP-THR-01-B",
+        "DP-THR-02-B"
+      ],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-013",
+      "owner_wp": "WP-F-009",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-006-02-B",
+        "M6P-F-009-01-B",
+        "M6P-F-009-02-B"
+      ],
+      "legacy_review_refs": [
+        "DP-INV-05-B"
+      ],
+      "owner_local_direct": [
+        "M6P-F-009-01-B",
+        "M6P-F-009-02-B"
+      ],
+      "owner_local_legacy": [
+        "DP-INV-05-B"
+      ],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-014",
+      "owner_wp": "WP-F-012",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-012-01-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M6P-F-012-01-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-015",
+      "owner_wp": "WP-F-011",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-011-01-B"
+      ],
+      "legacy_review_refs": [
+        "DP-INV-01-B",
+        "DP-THR-02-B"
+      ],
+      "owner_local_direct": [
+        "M6P-F-011-01-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-016",
+      "owner_wp": "WP-F-011",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-011-01-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M6P-F-011-01-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-017",
+      "owner_wp": "WP-F-012",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-012-02-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M6P-F-012-02-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-018",
+      "owner_wp": "WP-F-002",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-002-02-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M6P-F-002-02-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-019",
+      "owner_wp": "WP-F-011",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-011-02-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M6P-F-011-02-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-020",
+      "owner_wp": "WP-402",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-011-02-B"
+      ],
+      "legacy_review_refs": [
+        "AP-402-01-B",
+        "AP-402-02-B"
+      ],
+      "owner_local_direct": [],
+      "owner_local_legacy": [
+        "AP-402-01-B",
+        "AP-402-02-B"
+      ],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-021",
+      "owner_wp": "WP-M6-UX",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-001-02-B",
+        "M6P-F-009-01-B",
+        "M6P-F-009-02-B",
+        "M6P-F-013-02-B",
+        "M6A-041-B",
+        "M6A-042-B",
+        "M6A-043-B",
+        "M6A-044-B",
+        "M6A-045-B",
+        "M6A-046-B",
+        "M6A-047-B",
+        "M6A-048-B",
+        "M6A-049-B",
+        "M6A-050-B",
+        "M6A-051-B",
+        "M6A-052-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M6A-041-B",
+        "M6A-042-B",
+        "M6A-043-B",
+        "M6A-044-B",
+        "M6A-045-B",
+        "M6A-046-B",
+        "M6A-047-B",
+        "M6A-048-B",
+        "M6A-049-B",
+        "M6A-050-B",
+        "M6A-051-B",
+        "M6A-052-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-022",
+      "owner_wp": "G-M6",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-G-M6-01-B",
+        "M6P-G-M6-02-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M6P-G-M6-01-B",
+        "M6P-G-M6-02-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-023",
+      "owner_wp": "G-M6",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-G-M6-01-B",
+        "M6P-G-M6-02-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M6P-G-M6-01-B",
+        "M6P-G-M6-02-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-024",
+      "owner_wp": "G-M6",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-004-02-B",
+        "M6P-F-007-02-B",
+        "M6P-G-M6-01-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M6P-G-M6-01-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-025",
+      "owner_wp": "G-M6",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-G-M6-01-B",
+        "M6P-G-M6-02-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M6P-G-M6-01-B",
+        "M6P-G-M6-02-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-026",
+      "owner_wp": "WP-301",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-011-02-B"
+      ],
+      "legacy_review_refs": [
+        "AP-301-01-B",
+        "AP-301-02-B"
+      ],
+      "owner_local_direct": [],
+      "owner_local_legacy": [
+        "AP-301-01-B",
+        "AP-301-02-B"
+      ],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-027",
+      "owner_wp": "WP-F-013",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-009-02-B",
+        "M6P-F-013-01-B",
+        "M6P-F-013-02-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M6P-F-013-01-B",
+        "M6P-F-013-02-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-028",
+      "owner_wp": "G-M6",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-010-02-B",
+        "M6P-F-012-02-B",
+        "M6P-G-M6-01-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M6P-G-M6-01-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_M5_adapter_and_test_harness",
+      "status": "unexecuted"
+    },
+    {
+      "id": "POT-00",
+      "owner_wp": "WP-101",
+      "planning_owner": null,
+      "gate": "M1",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [],
+      "legacy_review_refs": [
+        "AP-101-01-B",
+        "AP-101-02-B"
+      ],
+      "owner_local_direct": [],
+      "owner_local_legacy": [
+        "AP-101-01-B",
+        "AP-101-02-B"
+      ],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "POT-01",
+      "owner_wp": "WP-102",
+      "planning_owner": null,
+      "gate": "M1",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [],
+      "legacy_review_refs": [
+        "AP-102-01-B",
+        "AP-102-02-B"
+      ],
+      "owner_local_direct": [],
+      "owner_local_legacy": [
+        "AP-102-01-B",
+        "AP-102-02-B"
+      ],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "POT-02",
+      "owner_wp": "WP-201",
+      "planning_owner": null,
+      "gate": "M2",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [],
+      "legacy_review_refs": [
+        "AP-201-01-B",
+        "AP-201-02-B"
+      ],
+      "owner_local_direct": [],
+      "owner_local_legacy": [
+        "AP-201-01-B",
+        "AP-201-02-B"
+      ],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "POT-03",
+      "owner_wp": "WP-302",
+      "planning_owner": null,
+      "gate": "M3",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [],
+      "legacy_review_refs": [
+        "AP-302-01-B",
+        "AP-302-02-B"
+      ],
+      "owner_local_direct": [],
+      "owner_local_legacy": [
+        "AP-302-01-B",
+        "AP-302-02-B"
+      ],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "POT-04",
+      "owner_wp": "WP-401",
+      "planning_owner": null,
+      "gate": "M4",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [],
+      "legacy_review_refs": [
+        "AP-401-01-B",
+        "AP-401-02-B"
+      ],
+      "owner_local_direct": [],
+      "owner_local_legacy": [
+        "AP-401-01-B",
+        "AP-401-02-B"
+      ],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "POT-05",
+      "owner_wp": "WP-402",
+      "planning_owner": null,
+      "gate": "M4",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [],
+      "legacy_review_refs": [
+        "AP-402-01-B",
+        "AP-402-02-B"
+      ],
+      "owner_local_direct": [],
+      "owner_local_legacy": [
+        "AP-402-01-B",
+        "AP-402-02-B"
+      ],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "POT-06",
+      "owner_wp": "WP-501",
+      "planning_owner": null,
+      "gate": "M5",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [],
+      "legacy_review_refs": [
+        "AP-501-01-B",
+        "AP-501-02-B"
+      ],
+      "owner_local_direct": [],
+      "owner_local_legacy": [
+        "AP-501-01-B",
+        "AP-501-02-B"
+      ],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "POT-07",
+      "owner_wp": "WP-103",
+      "planning_owner": null,
+      "gate": "M1",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [],
+      "legacy_review_refs": [
+        "AP-103-01-B",
+        "AP-103-02-B"
+      ],
+      "owner_local_direct": [],
+      "owner_local_legacy": [
+        "AP-103-01-B",
+        "AP-103-02-B"
+      ],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-001",
+      "owner_wp": "WP-F-014",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-F-014-001-B",
+        "M7P-F-014-002-B",
+        "M7P-F-014-003-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M7P-F-014-001-B",
+        "M7P-F-014-002-B",
+        "M7P-F-014-003-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-002",
+      "owner_wp": "WP-F-015",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-F-015-004-B",
+        "M7P-F-015-005-B",
+        "M7P-F-015-006-B"
+      ],
+      "legacy_review_refs": [
+        "DP-FLOW-04-B"
+      ],
+      "owner_local_direct": [
+        "M7P-F-015-004-B",
+        "M7P-F-015-005-B",
+        "M7P-F-015-006-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-003",
+      "owner_wp": "WP-F-016",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-F-016-007-B",
+        "M7P-F-016-008-B",
+        "M7P-F-016-009-B"
+      ],
+      "legacy_review_refs": [
+        "DP-FLOW-01-B",
+        "DP-FLOW-04-B"
+      ],
+      "owner_local_direct": [
+        "M7P-F-016-007-B",
+        "M7P-F-016-008-B",
+        "M7P-F-016-009-B"
+      ],
+      "owner_local_legacy": [
+        "DP-FLOW-04-B"
+      ],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-004",
+      "owner_wp": "WP-F-017",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-F-017-010-B",
+        "M7P-F-017-011-B",
+        "M7P-F-017-012-B"
+      ],
+      "legacy_review_refs": [
+        "DP-INV-02-B",
+        "DP-INV-05-B",
+        "DP-LSC-04-B"
+      ],
+      "owner_local_direct": [
+        "M7P-F-017-010-B",
+        "M7P-F-017-011-B",
+        "M7P-F-017-012-B"
+      ],
+      "owner_local_legacy": [
+        "DP-INV-02-B",
+        "DP-LSC-04-B"
+      ],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-005",
+      "owner_wp": "WP-F-018",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-F-018-013-B",
+        "M7P-F-018-014-B",
+        "M7P-F-018-015-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M7P-F-018-013-B",
+        "M7P-F-018-014-B",
+        "M7P-F-018-015-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-006",
+      "owner_wp": "WP-F-019",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-F-019-016-B",
+        "M7P-F-019-017-B",
+        "M7P-F-019-018-B"
+      ],
+      "legacy_review_refs": [
+        "DP-FLOW-03-B",
+        "DP-LSC-03-B",
+        "DP-REG-04-B",
+        "DP-REG-05-B"
+      ],
+      "owner_local_direct": [
+        "M7P-F-019-016-B",
+        "M7P-F-019-017-B",
+        "M7P-F-019-018-B"
+      ],
+      "owner_local_legacy": [
+        "DP-FLOW-03-B",
+        "DP-LSC-03-B",
+        "DP-REG-05-B"
+      ],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-007",
+      "owner_wp": "WP-F-020",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-F-020-019-B",
+        "M7P-F-020-020-B",
+        "M7P-F-020-021-B"
+      ],
+      "legacy_review_refs": [
+        "DP-INV-04-B",
+        "DP-GEO-01-B",
+        "DP-GEO-02-B",
+        "DP-FAIR-01-B",
+        "DP-FAIR-03-B"
+      ],
+      "owner_local_direct": [
+        "M7P-F-020-019-B",
+        "M7P-F-020-020-B",
+        "M7P-F-020-021-B"
+      ],
+      "owner_local_legacy": [
+        "DP-INV-04-B",
+        "DP-GEO-02-B",
+        "DP-FAIR-01-B",
+        "DP-FAIR-03-B"
+      ],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-008",
+      "owner_wp": "WP-F-021",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-F-021-022-B",
+        "M7P-F-021-023-B",
+        "M7P-F-021-024-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M7P-F-021-022-B",
+        "M7P-F-021-023-B",
+        "M7P-F-021-024-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-009",
+      "owner_wp": "WP-F-022",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-F-022-025-B",
+        "M7P-F-022-026-B",
+        "M7P-F-022-027-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M7P-F-022-025-B",
+        "M7P-F-022-026-B",
+        "M7P-F-022-027-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-010",
+      "owner_wp": "WP-F-023",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-F-023-028-B",
+        "M7P-F-023-029-B",
+        "M7P-F-023-030-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M7P-F-023-028-B",
+        "M7P-F-023-029-B",
+        "M7P-F-023-030-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-011",
+      "owner_wp": "WP-F-024",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-F-024-031-B",
+        "M7P-F-024-032-B",
+        "M7P-F-024-033-B"
+      ],
+      "legacy_review_refs": [
+        "DP-INV-03-B",
+        "DP-GEO-04-B",
+        "DP-LSC-01-B",
+        "DP-LSC-02-B",
+        "DP-LSC-03-B",
+        "DP-LSC-06-B",
+        "DP-REG-01-B",
+        "DP-REG-02-B"
+      ],
+      "owner_local_direct": [
+        "M7P-F-024-031-B",
+        "M7P-F-024-032-B",
+        "M7P-F-024-033-B"
+      ],
+      "owner_local_legacy": [
+        "DP-INV-03-B",
+        "DP-GEO-04-B",
+        "DP-LSC-01-B",
+        "DP-LSC-02-B",
+        "DP-LSC-06-B",
+        "DP-REG-01-B",
+        "DP-REG-02-B"
+      ],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-012",
+      "owner_wp": "G-M7",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-G-M7-034-B",
+        "M7P-G-M7-035-B",
+        "M7P-G-M7-036-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M7P-G-M7-034-B",
+        "M7P-G-M7-035-B",
+        "M7P-G-M7-036-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M8-001",
+      "owner_wp": "WP-F-025",
+      "planning_owner": null,
+      "gate": "M8",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M8P-F-025-001-B",
+        "M8P-F-025-002-B",
+        "M8P-F-025-003-B",
+        "M8P-F-025-004-B",
+        "M8P-G-M8-020-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M8P-F-025-001-B",
+        "M8P-F-025-002-B",
+        "M8P-F-025-003-B",
+        "M8P-F-025-004-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M8-002",
+      "owner_wp": "WP-F-026",
+      "planning_owner": null,
+      "gate": "M8",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M8P-F-026-005-B",
+        "M8P-F-026-006-B",
+        "M8P-F-026-007-B",
+        "M8P-G-M8-020-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M8P-F-026-005-B",
+        "M8P-F-026-006-B",
+        "M8P-F-026-007-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M8-003",
+      "owner_wp": "WP-F-027",
+      "planning_owner": null,
+      "gate": "M8",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-021-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M8-004",
+      "owner_wp": "WP-F-028",
+      "planning_owner": null,
+      "gate": "M8",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-028-016-B",
+        "M8P-G-M8-021-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-028-016-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M8-005",
+      "owner_wp": "WP-F-029",
+      "planning_owner": null,
+      "gate": "M8",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M8P-F-029-017-B",
+        "M8P-F-029-018-B",
+        "M8P-F-029-019-B",
+        "M8P-G-M8-022-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M8P-F-029-017-B",
+        "M8P-F-029-018-B",
+        "M8P-F-029-019-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M9-001",
+      "owner_wp": "WP-F-030",
+      "planning_owner": null,
+      "gate": "M9",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M9-002",
+      "owner_wp": "WP-F-031",
+      "planning_owner": null,
+      "gate": "M9",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M9P-F-031-005-B",
+        "M9P-F-031-006-B",
+        "M9P-F-031-007-B",
+        "M9P-F-031-008-B",
+        "M9P-G-M9-021-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M9P-F-031-005-B",
+        "M9P-F-031-006-B",
+        "M9P-F-031-007-B",
+        "M9P-F-031-008-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M9-003",
+      "owner_wp": "WP-F-032",
+      "planning_owner": null,
+      "gate": "M9",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B",
+        "M9P-G-M9-022-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M9-004",
+      "owner_wp": "WP-F-033",
+      "planning_owner": null,
+      "gate": "M9",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-G-M9-021-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M9-005",
+      "owner_wp": "WP-F-033",
+      "planning_owner": null,
+      "gate": "M9",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M9P-F-030-004-B",
+        "M9P-F-033-013-B",
+        "M9P-F-033-015-B",
+        "M9P-G-M9-021-B",
+        "M11P-1101-008-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-015-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M9-006",
+      "owner_wp": "WP-F-033",
+      "planning_owner": null,
+      "gate": "M9",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-016-B",
+        "M9P-G-M9-021-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-016-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M9-007",
+      "owner_wp": "WP-F-034",
+      "planning_owner": null,
+      "gate": "M9",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M9P-F-034-018-B",
+        "M9P-F-034-019-B",
+        "M9P-F-034-020-B",
+        "M9P-G-M9-024-B",
+        "M11P-F-036-003-B",
+        "M11P-1101-010-B",
+        "M11P-1101-011-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M9P-F-034-018-B",
+        "M9P-F-034-019-B",
+        "M9P-F-034-020-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M9-008",
+      "owner_wp": "G-M9",
+      "planning_owner": null,
+      "gate": "M9",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M9P-F-034-020-B",
+        "M9P-G-M9-024-B",
+        "M11P-F-036-003-B",
+        "M11P-1101-009-B",
+        "M11P-1101-010-B",
+        "M11P-1101-012-B",
+        "M11P-1102-016-B",
+        "ENDP-G-1.0-005-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M9P-G-M9-024-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M9-009",
+      "owner_wp": "G-M9",
+      "planning_owner": null,
+      "gate": "M9",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M9P-F-033-017-B",
+        "M9P-G-M9-023-B",
+        "M11P-F-036-002-B",
+        "M11P-1101-007-B",
+        "M11P-G-M11-021-B",
+        "ENDP-G-1.0-003-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M9P-G-M9-023-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M10-001",
+      "owner_wp": "WP-1002",
+      "planning_owner": null,
+      "gate": "M10",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M10P-F-035-006-B",
+        "M10P-F-035-007-B",
+        "M10P-1002-011-B",
+        "M10P-1002-012-B",
+        "M10P-1002-013-B",
+        "M10P-1002-014-B",
+        "M10P-1002-015-B",
+        "M10P-G-M10-028-B",
+        "M10P-G-M10-030-B",
+        "M11P-F-036-005-B",
+        "M11P-1102-019-B",
+        "ENDP-G-1.0-005-B",
+        "ENDP-M12-014-B",
+        "ENDP-M12-017-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M10P-1002-011-B",
+        "M10P-1002-012-B",
+        "M10P-1002-013-B",
+        "M10P-1002-014-B",
+        "M10P-1002-015-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M10-002",
+      "owner_wp": "WP-1003",
+      "planning_owner": null,
+      "gate": "M10",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M10P-F-035-004-B",
+        "M10P-F-035-005-B",
+        "M10P-F-035-006-B",
+        "M10P-1003-016-B",
+        "M10P-1003-017-B",
+        "M10P-1003-018-B",
+        "M10P-1003-019-B",
+        "M10P-1003-020-B",
+        "M10P-1003-021-B",
+        "M10P-G-M10-029-B",
+        "M10P-G-M10-030-B",
+        "M11P-F-036-004-B",
+        "M11P-G-M11-021-B",
+        "ENDP-G-1.0-004-B",
+        "ENDP-M12-016-B",
+        "ENDP-M12-018-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M10P-1003-016-B",
+        "M10P-1003-017-B",
+        "M10P-1003-018-B",
+        "M10P-1003-019-B",
+        "M10P-1003-020-B",
+        "M10P-1003-021-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M10-003",
+      "owner_wp": "WP-1004",
+      "planning_owner": null,
+      "gate": "M10",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M10P-F-035-001-B",
+        "M10P-F-035-003-B",
+        "M10P-F-035-004-B",
+        "M10P-F-035-005-B",
+        "M10P-F-035-007-B",
+        "M10P-1004-022-B",
+        "M10P-1004-023-B",
+        "M10P-1004-024-B",
+        "M10P-1004-025-B",
+        "M10P-1004-026-B",
+        "M10P-G-M10-027-B",
+        "M10P-G-M10-030-B",
+        "M11P-F-036-005-B",
+        "M11P-1102-015-B",
+        "M11P-1102-017-B",
+        "M11P-1102-018-B",
+        "M11P-G-M11-021-B",
+        "ENDP-G-1.0-004-B",
+        "ENDP-M12-013-B",
+        "ENDP-M12-014-B",
+        "ENDP-M12-016-B",
+        "ENDP-M12-019-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M10P-1004-022-B",
+        "M10P-1004-023-B",
+        "M10P-1004-024-B",
+        "M10P-1004-025-B",
+        "M10P-1004-026-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M10-004",
+      "owner_wp": "G-M10",
+      "planning_owner": null,
+      "gate": "M10",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M10P-F-035-006-B",
+        "M10P-1003-016-B",
+        "M10P-1003-017-B",
+        "M10P-1003-018-B",
+        "M10P-1003-019-B",
+        "M10P-1003-021-B",
+        "M10P-G-M10-029-B",
+        "M10P-G-M10-030-B",
+        "M11P-F-036-004-B",
+        "ENDP-G-1.0-004-B",
+        "ENDP-M12-018-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M10P-G-M10-029-B",
+        "M10P-G-M10-030-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "REL-001",
+      "owner_wp": "G-1.0",
+      "planning_owner": null,
+      "gate": "1.0",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M11P-F-036-001-B",
+        "M11P-F-036-005-B",
+        "M11P-F-036-006-B",
+        "M11P-1101-014-B",
+        "M11P-1102-015-B",
+        "M11P-1102-016-B",
+        "M11P-1102-018-B",
+        "M11P-1102-019-B",
+        "M11P-G-M11-020-B",
+        "M11P-G-M11-022-B",
+        "ENDP-G-1.0-001-B",
+        "ENDP-G-1.0-002-B",
+        "ENDP-G-1.0-005-B",
+        "ENDP-G-1.0-006-B",
+        "ENDP-G-1.0-007-B",
+        "ENDP-PUBLISH-008-B",
+        "ENDP-PUBLISH-009-B",
+        "ENDP-PUBLISH-010-B",
+        "ENDP-PUBLISH-011-B",
+        "ENDP-PUBLISH-012-B",
+        "ENDP-M12-015-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "ENDP-G-1.0-001-B",
+        "ENDP-G-1.0-002-B",
+        "ENDP-G-1.0-005-B",
+        "ENDP-G-1.0-006-B",
+        "ENDP-G-1.0-007-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "REL-002",
+      "owner_wp": "WP-POST-MODS",
+      "planning_owner": null,
+      "gate": "POST-1.0",
+      "mandatory_if_frozen": false,
+      "direct_review_refs": [
+        "ENDP-POST-MODS-020-B",
+        "ENDP-POST-MODS-021-B",
+        "ENDP-POST-MODS-022-B",
+        "ENDP-POST-MODS-023-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "ENDP-POST-MODS-020-B",
+        "ENDP-POST-MODS-021-B",
+        "ENDP-POST-MODS-022-B",
+        "ENDP-POST-MODS-023-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "REL-003",
+      "owner_wp": "WP-1101",
+      "planning_owner": null,
+      "gate": "M11",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M11P-F-036-004-B",
+        "M11P-1101-013-B",
+        "M11P-G-M11-020-B",
+        "M11P-G-M11-021-B",
+        "M11P-G-M11-022-B",
+        "ENDP-G-1.0-002-B",
+        "ENDP-G-1.0-004-B",
+        "ENDP-G-1.0-007-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M11P-1101-013-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "PLAN-CASE-01",
+      "owner_wp": null,
+      "planning_owner": "PLAN-009",
+      "gate": "PLAN-009",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [],
+      "legacy_review_refs": [],
+      "owner_local_direct": [],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "PLAN-CASE-02",
+      "owner_wp": "WP-000",
+      "planning_owner": null,
+      "gate": "PLAN-010",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [],
+      "legacy_review_refs": [
+        "AP-000-01-B",
+        "AP-000-02-B"
+      ],
+      "owner_local_direct": [],
+      "owner_local_legacy": [
+        "AP-000-01-B",
+        "AP-000-02-B"
+      ],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "PLAN-CASE-03",
+      "owner_wp": "WP-104",
+      "planning_owner": null,
+      "gate": "ALL",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [],
+      "legacy_review_refs": [
+        "AP-104-01-B",
+        "AP-104-02-B"
+      ],
+      "owner_local_direct": [],
+      "owner_local_legacy": [
+        "AP-104-01-B",
+        "AP-104-02-B"
+      ],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "PLAN-CASE-04",
+      "owner_wp": "WP-000",
+      "planning_owner": null,
+      "gate": "ALL",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [],
+      "legacy_review_refs": [
+        "AP-000-01-B",
+        "AP-000-02-B"
+      ],
+      "owner_local_direct": [],
+      "owner_local_legacy": [
+        "AP-000-01-B",
+        "AP-000-02-B"
+      ],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "PLAN-CASE-05",
+      "owner_wp": null,
+      "planning_owner": "PLAN-006",
+      "gate": "PLAN-006",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [],
+      "legacy_review_refs": [],
+      "owner_local_direct": [],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "PLAN-CASE-06",
+      "owner_wp": null,
+      "planning_owner": "PLAN-003",
+      "gate": "PLAN-003",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [],
+      "legacy_review_refs": [],
+      "owner_local_direct": [],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter_or_planning_probe",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M8-006",
+      "owner_wp": "WP-F-025",
+      "planning_owner": null,
+      "gate": "M8",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M8P-F-025-002-B",
+        "M8P-F-025-004-B",
+        "M8P-F-029-019-B",
+        "M8P-G-M8-020-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M8P-F-025-002-B",
+        "M8P-F-025-004-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-013",
+      "owner_wp": "WP-F-014",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-F-014-001-B",
+        "M7P-F-014-002-B",
+        "M7P-F-014-003-B"
+      ],
+      "legacy_review_refs": [
+        "DP-FLOW-05-B"
+      ],
+      "owner_local_direct": [
+        "M7P-F-014-001-B",
+        "M7P-F-014-002-B",
+        "M7P-F-014-003-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-014",
+      "owner_wp": "WP-F-024",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-F-024-031-B",
+        "M7P-F-024-032-B",
+        "M7P-F-024-033-B"
+      ],
+      "legacy_review_refs": [
+        "DP-INV-03-B",
+        "DP-LSC-02-B",
+        "DP-REG-02-B"
+      ],
+      "owner_local_direct": [
+        "M7P-F-024-031-B",
+        "M7P-F-024-032-B",
+        "M7P-F-024-033-B"
+      ],
+      "owner_local_legacy": [
+        "DP-INV-03-B",
+        "DP-LSC-02-B",
+        "DP-REG-02-B"
+      ],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-029",
+      "owner_wp": "WP-F-002",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-002-01-B",
+        "M6P-F-003-01-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M6P-F-002-01-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M9-010",
+      "owner_wp": "G-M9",
+      "planning_owner": null,
+      "gate": "M9",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M9P-F-032-012-B",
+        "M9P-G-M9-022-B",
+        "M11P-1101-012-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M9P-G-M9-022-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M10-005",
+      "owner_wp": "WP-M10-UX",
+      "planning_owner": null,
+      "gate": "M10",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M10P-F-035-001-B",
+        "M10P-F-035-002-B",
+        "M10P-F-035-007-B",
+        "M10P-M10-UX-008-B",
+        "M10P-M10-UX-009-B",
+        "M10P-M10-UX-010-B",
+        "M10P-G-M10-027-B",
+        "M10P-G-M10-030-B",
+        "M11P-1101-011-B",
+        "ENDP-M12-017-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M10P-M10-UX-008-B",
+        "M10P-M10-UX-009-B",
+        "M10P-M10-UX-010-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-015",
+      "owner_wp": "WP-F-023",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-F-023-028-B",
+        "M7P-F-023-029-B",
+        "M7P-F-023-030-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M7P-F-023-028-B",
+        "M7P-F-023-029-B",
+        "M7P-F-023-030-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-016",
+      "owner_wp": "WP-F-014",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-F-014-001-B",
+        "M7P-F-014-002-B",
+        "M7P-F-014-003-B"
+      ],
+      "legacy_review_refs": [
+        "DP-LSC-04-B",
+        "DP-REG-01-B"
+      ],
+      "owner_local_direct": [
+        "M7P-F-014-001-B",
+        "M7P-F-014-002-B",
+        "M7P-F-014-003-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M9-011",
+      "owner_wp": "WP-F-031",
+      "planning_owner": null,
+      "gate": "M9",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M9P-F-031-005-B",
+        "M9P-F-031-006-B",
+        "M9P-F-031-007-B",
+        "M9P-F-031-008-B",
+        "M9P-G-M9-021-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M9P-F-031-005-B",
+        "M9P-F-031-006-B",
+        "M9P-F-031-007-B",
+        "M9P-F-031-008-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M9-012",
+      "owner_wp": "WP-F-030",
+      "planning_owner": null,
+      "gate": "M9",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-F-033-015-B",
+        "M9P-G-M9-021-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-017",
+      "owner_wp": "WP-F-022",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-F-022-025-B",
+        "M7P-F-022-026-B",
+        "M7P-F-022-027-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M7P-F-022-025-B",
+        "M7P-F-022-026-B",
+        "M7P-F-022-027-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-018",
+      "owner_wp": "G-M7",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-G-M7-034-B",
+        "M7P-G-M7-035-B",
+        "M7P-G-M7-036-B"
+      ],
+      "legacy_review_refs": [
+        "DP-INV-04-B",
+        "DP-INV-06-B",
+        "DP-FLOW-02-B",
+        "DP-FLOW-05-B",
+        "DP-FLOW-06-B",
+        "DP-THR-06-B",
+        "DP-LSC-05-B",
+        "DP-REG-03-B"
+      ],
+      "owner_local_direct": [
+        "M7P-G-M7-034-B",
+        "M7P-G-M7-035-B",
+        "M7P-G-M7-036-B"
+      ],
+      "owner_local_legacy": [
+        "DP-INV-06-B",
+        "DP-FLOW-05-B",
+        "DP-FLOW-06-B",
+        "DP-THR-06-B",
+        "DP-LSC-05-B",
+        "DP-REG-03-B"
+      ],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M8-007",
+      "owner_wp": "WP-F-027",
+      "planning_owner": null,
+      "gate": "M8",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-G-M8-021-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M8P-F-027-008-B",
+        "M8P-F-027-009-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M8-008",
+      "owner_wp": "WP-F-028",
+      "planning_owner": null,
+      "gate": "M8",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B",
+        "M8P-F-029-019-B",
+        "M8P-G-M8-021-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M8P-F-028-012-B",
+        "M8P-F-028-013-B",
+        "M8P-F-028-014-B",
+        "M8P-F-028-015-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M8-009",
+      "owner_wp": "WP-F-002",
+      "planning_owner": null,
+      "gate": "M8",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M8P-F-026-007-B",
+        "M8P-F-027-010-B",
+        "M8P-F-027-011-B",
+        "M8P-F-028-016-B",
+        "M8P-G-M8-021-B",
+        "M8P-G-M8-022-B",
+        "M11P-1101-008-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M8-010",
+      "owner_wp": "WP-F-025",
+      "planning_owner": null,
+      "gate": "M8",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M8P-F-025-001-B",
+        "M8P-F-025-002-B",
+        "M8P-F-025-003-B",
+        "M8P-F-029-018-B",
+        "M8P-F-029-019-B",
+        "M8P-G-M8-020-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M8P-F-025-001-B",
+        "M8P-F-025-002-B",
+        "M8P-F-025-003-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-019",
+      "owner_wp": "WP-F-002",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-G-M7-034-B",
+        "M7P-G-M7-035-B",
+        "M7P-G-M7-036-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-020",
+      "owner_wp": "WP-F-014",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-F-014-001-B",
+        "M7P-F-014-002-B",
+        "M7P-F-014-003-B"
+      ],
+      "legacy_review_refs": [
+        "DP-FLOW-05-B"
+      ],
+      "owner_local_direct": [
+        "M7P-F-014-001-B",
+        "M7P-F-014-002-B",
+        "M7P-F-014-003-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M6-030",
+      "owner_wp": "G-M6",
+      "planning_owner": null,
+      "gate": "M6",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M6P-F-013-01-B",
+        "M6P-G-M6-01-B",
+        "M6P-G-M6-02-B"
+      ],
+      "legacy_review_refs": [
+        "DP-THR-04-B",
+        "DP-THR-05-B"
+      ],
+      "owner_local_direct": [
+        "M6P-G-M6-01-B",
+        "M6P-G-M6-02-B"
+      ],
+      "owner_local_legacy": [
+        "DP-THR-05-B"
+      ],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-021",
+      "owner_wp": "WP-F-020",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-F-020-019-B",
+        "M7P-F-020-020-B",
+        "M7P-F-020-021-B"
+      ],
+      "legacy_review_refs": [
+        "DP-GEO-02-B",
+        "DP-GEO-03-B",
+        "DP-GEO-05-B",
+        "DP-FAIR-01-B",
+        "DP-FAIR-02-B",
+        "DP-FAIR-03-B",
+        "DP-FAIR-04-B",
+        "DP-FAIR-05-B",
+        "DP-LSC-06-B",
+        "DP-REG-01-B",
+        "DP-REG-06-B"
+      ],
+      "owner_local_direct": [
+        "M7P-F-020-019-B",
+        "M7P-F-020-020-B",
+        "M7P-F-020-021-B"
+      ],
+      "owner_local_legacy": [
+        "DP-GEO-02-B",
+        "DP-GEO-03-B",
+        "DP-FAIR-01-B",
+        "DP-FAIR-02-B",
+        "DP-FAIR-03-B",
+        "DP-FAIR-04-B"
+      ],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M7-022",
+      "owner_wp": "G-M7",
+      "planning_owner": null,
+      "gate": "M7",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M7P-G-M7-034-B",
+        "M7P-G-M7-035-B",
+        "M7P-G-M7-036-B"
+      ],
+      "legacy_review_refs": [
+        "DP-INV-02-B",
+        "DP-INV-06-B",
+        "DP-GEO-04-B",
+        "DP-GEO-05-B",
+        "DP-FAIR-02-B",
+        "DP-FAIR-05-B",
+        "DP-FLOW-03-B",
+        "DP-FLOW-06-B",
+        "DP-THR-06-B",
+        "DP-LSC-05-B",
+        "DP-REG-03-B",
+        "DP-REG-04-B",
+        "DP-REG-06-B"
+      ],
+      "owner_local_direct": [
+        "M7P-G-M7-034-B",
+        "M7P-G-M7-035-B",
+        "M7P-G-M7-036-B"
+      ],
+      "owner_local_legacy": [
+        "DP-INV-06-B",
+        "DP-GEO-05-B",
+        "DP-FAIR-05-B",
+        "DP-FLOW-06-B",
+        "DP-THR-06-B",
+        "DP-LSC-05-B",
+        "DP-REG-03-B",
+        "DP-REG-04-B",
+        "DP-REG-06-B"
+      ],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    },
+    {
+      "id": "M9-013",
+      "owner_wp": "G-M9",
+      "planning_owner": null,
+      "gate": "M9",
+      "mandatory_if_frozen": true,
+      "direct_review_refs": [
+        "M9P-F-033-017-B",
+        "M9P-G-M9-023-B",
+        "M11P-F-036-002-B",
+        "M11P-1101-007-B",
+        "M11P-1101-008-B",
+        "M11P-G-M11-021-B",
+        "ENDP-G-1.0-003-B"
+      ],
+      "legacy_review_refs": [],
+      "owner_local_direct": [
+        "M9P-G-M9-023-B"
+      ],
+      "owner_local_legacy": [],
+      "command_status": "pending_toolchain_adapter",
+      "status": "unexecuted"
+    }
+  ]
+}
