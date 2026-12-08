@@ -2,7 +2,7 @@
 ## End-to-End Game Development Master Plan
 
 **Document:** Master Design & Production Blueprint  
-**Version:** 0.1 — Initial planning baseline  
+**Version:** 0.4 — Consolidated planning baseline (includes v0.1–v0.4 updates)  
 **Date:** 8 December 2026  
 **Status:** Proposed / not yet implementation-approved  
 **Working description:** Persistent industrial survival sandbox  
