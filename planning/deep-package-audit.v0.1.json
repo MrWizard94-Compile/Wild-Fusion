@@ -1,0 +1,1912 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_package_graph_audit",
+  "input_commit": "a116975f315d4c9230495a1e7d343cd3fd0edb08",
+  "stats": {
+    "contracts": 40,
+    "proposed_cases": 40,
+    "draft_tasks": 80,
+    "parent_packages": 86,
+    "covered_parent_packages": 13,
+    "existing_regressions": 24,
+    "linked_requirements": 45,
+    "cross_package_dependency_review": 0,
+    "reverse_dependency": 0,
+    "unordered_logical_write_overlap": 0,
+    "ready": 0
+  },
+  "package_order": [
+    "WP-000",
+    "WP-101",
+    "WP-102",
+    "WP-103",
+    "WP-104",
+    "G-M1",
+    "WP-201",
+    "WP-202",
+    "G-M2",
+    "WP-301",
+    "WP-302",
+    "WP-303",
+    "G-M3",
+    "WP-401",
+    "WP-402",
+    "WP-403",
+    "G-M4",
+    "WP-501",
+    "WP-502",
+    "WP-503",
+    "WP-504",
+    "G-M5",
+    "WP-F-001",
+    "WP-M6-ART",
+    "WP-M6-AUDIO",
+    "WP-M6-UX",
+    "WP-F-002",
+    "WP-F-003",
+    "WP-F-004",
+    "WP-F-010",
+    "WP-F-005",
+    "WP-F-006",
+    "WP-F-008",
+    "WP-F-011",
+    "WP-F-007",
+    "WP-F-009",
+    "WP-F-012",
+    "WP-F-013",
+    "G-M6",
+    "WP-F-014",
+    "WP-F-015",
+    "WP-F-017",
+    "WP-F-020",
+    "WP-M7-ART",
+    "WP-M7-AUDIO",
+    "WP-M7-UX",
+    "WP-F-016",
+    "WP-F-021",
+    "WP-F-022",
+    "WP-F-018",
+    "WP-F-024",
+    "WP-F-019",
+    "WP-F-023",
+    "G-M7",
+    "WP-F-025",
+    "WP-F-027",
+    "WP-M8-ART",
+    "WP-M8-AUDIO",
+    "WP-M8-UX",
+    "WP-F-026",
+    "WP-F-028",
+    "WP-F-029",
+    "G-M8",
+    "WP-F-030",
+    "WP-F-031",
+    "WP-F-032",
+    "WP-M9-ART",
+    "WP-M9-AUDIO",
+    "WP-M9-UX",
+    "WP-F-033",
+    "WP-F-034",
+    "G-M9",
+    "WP-F-035",
+    "WP-M10-UX",
+    "WP-1002",
+    "WP-1003",
+    "WP-1004",
+    "G-M10",
+    "WP-1101",
+    "WP-F-036",
+    "WP-1102",
+    "G-M11",
+    "G-1.0",
+    "WP-POST-MODS",
+    "WP-PUBLISH",
+    "WP-M12"
+  ],
+  "packages": [
+    {
+      "wp": "WP-000",
+      "milestone": "M0",
+      "depends_on": [],
+      "owned_cases": [
+        "PLAN-CASE-02",
+        "PLAN-CASE-04"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/governance/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-101",
+      "milestone": "M1",
+      "depends_on": [
+        "WP-000"
+      ],
+      "owned_cases": [
+        "POT-00"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "toolchain/",
+        "build/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-102",
+      "milestone": "M1",
+      "depends_on": [
+        "WP-101"
+      ],
+      "owned_cases": [
+        "POT-01"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "prototypes/engine/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-103",
+      "milestone": "M1",
+      "depends_on": [
+        "WP-101"
+      ],
+      "owned_cases": [
+        "POT-07"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "prototypes/assets/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-104",
+      "milestone": "M1",
+      "depends_on": [
+        "WP-101"
+      ],
+      "owned_cases": [
+        "PLAN-CASE-03"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "prototypes/test-harness/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "G-M1",
+      "milestone": "M1",
+      "depends_on": [
+        "WP-102",
+        "WP-103",
+        "WP-104"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "evidence/gates/M1/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-201",
+      "milestone": "M2",
+      "depends_on": [
+        "G-M1"
+      ],
+      "owned_cases": [
+        "POT-02"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "prototypes/network/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-202",
+      "milestone": "M2",
+      "depends_on": [
+        "G-M1"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "prototypes/authority/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "G-M2",
+      "milestone": "M2",
+      "depends_on": [
+        "WP-201",
+        "WP-202"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "evidence/gates/M2/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-301",
+      "milestone": "M3",
+      "depends_on": [
+        "G-M2"
+      ],
+      "owned_cases": [
+        "M6-026"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "prototypes/content/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-302",
+      "milestone": "M3",
+      "depends_on": [
+        "WP-301"
+      ],
+      "owned_cases": [
+        "POT-03"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "prototypes/industry/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-303",
+      "milestone": "M3",
+      "depends_on": [
+        "WP-301"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "prototypes/power/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "G-M3",
+      "milestone": "M3",
+      "depends_on": [
+        "WP-302",
+        "WP-303"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "evidence/gates/M3/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-401",
+      "milestone": "M4",
+      "depends_on": [
+        "G-M3"
+      ],
+      "owned_cases": [
+        "POT-04"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "prototypes/world/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-402",
+      "milestone": "M4",
+      "depends_on": [
+        "G-M3"
+      ],
+      "owned_cases": [
+        "M6-020",
+        "POT-05"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "prototypes/persistence/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-403",
+      "milestone": "M4",
+      "depends_on": [
+        "WP-401",
+        "WP-402"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "prototypes/handoff/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "G-M4",
+      "milestone": "M4",
+      "depends_on": [
+        "WP-403"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "evidence/gates/M4/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-501",
+      "milestone": "M5",
+      "depends_on": [
+        "G-M4"
+      ],
+      "owned_cases": [
+        "POT-06"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "prototypes/benchmarks/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-502",
+      "milestone": "M5",
+      "depends_on": [
+        "WP-501"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "architecture/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-503",
+      "milestone": "M5",
+      "depends_on": [
+        "WP-502",
+        "WP-103"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "assets/reference/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-504",
+      "milestone": "M5",
+      "depends_on": [
+        "WP-502",
+        "WP-103"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "presentation/reference/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "G-M5",
+      "milestone": "M5",
+      "depends_on": [
+        "WP-503",
+        "WP-504"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "evidence/gates/M5/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-001",
+      "milestone": "M6",
+      "depends_on": [
+        "G-M5"
+      ],
+      "owned_cases": [
+        "M6-002"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-001/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-M6-ART",
+      "milestone": "M6",
+      "depends_on": [
+        "G-M5"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 222,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "assets/M6/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-M6-AUDIO",
+      "milestone": "M6",
+      "depends_on": [
+        "G-M5"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 65,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "audio/M6/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-M6-UX",
+      "milestone": "M6",
+      "depends_on": [
+        "G-M5"
+      ],
+      "owned_cases": [
+        "M6-021"
+      ],
+      "owned_asset_slot_count": 48,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "presentation/M6/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-002",
+      "milestone": "M6",
+      "depends_on": [
+        "G-M5",
+        "WP-F-001"
+      ],
+      "owned_cases": [
+        "M6-018",
+        "M6-029",
+        "M8-009",
+        "M7-019"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-002/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-003",
+      "milestone": "M6",
+      "depends_on": [
+        "G-M5",
+        "WP-F-001"
+      ],
+      "owned_cases": [
+        "M6-004"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-003/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-004",
+      "milestone": "M6",
+      "depends_on": [
+        "G-M5",
+        "WP-F-003"
+      ],
+      "owned_cases": [
+        "M6-005",
+        "M6-006"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [
+        "INV-01",
+        "FLOW-02"
+      ],
+      "deep_tasks": [
+        "DP-INV-01-A",
+        "DP-INV-01-B",
+        "DP-FLOW-02-A",
+        "DP-FLOW-02-B"
+      ],
+      "write_set": [
+        "production/features/F-004/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-010",
+      "milestone": "M6",
+      "depends_on": [
+        "G-M5",
+        "WP-F-003"
+      ],
+      "owned_cases": [
+        "M6-003"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [
+        "GEO-01"
+      ],
+      "deep_tasks": [
+        "DP-GEO-01-A",
+        "DP-GEO-01-B"
+      ],
+      "write_set": [
+        "production/features/F-010/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-005",
+      "milestone": "M6",
+      "depends_on": [
+        "G-M5",
+        "WP-F-004"
+      ],
+      "owned_cases": [
+        "M6-007"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-005/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-006",
+      "milestone": "M6",
+      "depends_on": [
+        "G-M5",
+        "WP-F-004",
+        "WP-F-005"
+      ],
+      "owned_cases": [
+        "M6-008",
+        "M6-009"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [
+        "FLOW-01",
+        "THR-03"
+      ],
+      "deep_tasks": [
+        "DP-FLOW-01-A",
+        "DP-FLOW-01-B",
+        "DP-THR-03-A",
+        "DP-THR-03-B"
+      ],
+      "write_set": [
+        "production/features/F-006/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-008",
+      "milestone": "M6",
+      "depends_on": [
+        "G-M5",
+        "WP-F-005"
+      ],
+      "owned_cases": [
+        "M6-012"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [
+        "THR-01",
+        "THR-02"
+      ],
+      "deep_tasks": [
+        "DP-THR-01-A",
+        "DP-THR-01-B",
+        "DP-THR-02-A",
+        "DP-THR-02-B"
+      ],
+      "write_set": [
+        "production/features/F-008/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-011",
+      "milestone": "M6",
+      "depends_on": [
+        "G-M5",
+        "WP-F-004",
+        "WP-F-005"
+      ],
+      "owned_cases": [
+        "M6-015",
+        "M6-016",
+        "M6-019"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-011/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-007",
+      "milestone": "M6",
+      "depends_on": [
+        "G-M5",
+        "WP-F-006",
+        "WP-F-008"
+      ],
+      "owned_cases": [
+        "M6-010",
+        "M6-011"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [
+        "THR-04"
+      ],
+      "deep_tasks": [
+        "DP-THR-04-A",
+        "DP-THR-04-B"
+      ],
+      "write_set": [
+        "production/features/F-007/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-009",
+      "milestone": "M6",
+      "depends_on": [
+        "G-M5",
+        "WP-F-006",
+        "WP-F-008"
+      ],
+      "owned_cases": [
+        "M6-013"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [
+        "INV-05"
+      ],
+      "deep_tasks": [
+        "DP-INV-05-A",
+        "DP-INV-05-B"
+      ],
+      "write_set": [
+        "production/features/F-009/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-012",
+      "milestone": "M6",
+      "depends_on": [
+        "G-M5",
+        "WP-F-011"
+      ],
+      "owned_cases": [
+        "M6-014",
+        "M6-017"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-012/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-013",
+      "milestone": "M6",
+      "depends_on": [
+        "G-M5",
+        "WP-F-001",
+        "WP-F-009"
+      ],
+      "owned_cases": [
+        "M6-027"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-013/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "G-M6",
+      "milestone": "M6",
+      "depends_on": [
+        "WP-F-001",
+        "WP-F-002",
+        "WP-F-003",
+        "WP-F-004",
+        "WP-F-005",
+        "WP-F-006",
+        "WP-F-007",
+        "WP-F-008",
+        "WP-F-009",
+        "WP-F-010",
+        "WP-F-011",
+        "WP-F-012",
+        "WP-F-013",
+        "WP-M6-ART",
+        "WP-M6-AUDIO",
+        "WP-M6-UX"
+      ],
+      "owned_cases": [
+        "M6-001",
+        "M6-022",
+        "M6-023",
+        "M6-024",
+        "M6-025",
+        "M6-028",
+        "M6-030"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [
+        "THR-05"
+      ],
+      "deep_tasks": [
+        "DP-THR-05-A",
+        "DP-THR-05-B"
+      ],
+      "write_set": [
+        "evidence/gates/M6/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-014",
+      "milestone": "M7",
+      "depends_on": [
+        "G-M6",
+        "WP-F-005",
+        "WP-F-011"
+      ],
+      "owned_cases": [
+        "M7-001",
+        "M7-013",
+        "M7-016",
+        "M7-020"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-014/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-015",
+      "milestone": "M7",
+      "depends_on": [
+        "G-M6",
+        "WP-F-007",
+        "WP-F-010"
+      ],
+      "owned_cases": [
+        "M7-002"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-015/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-017",
+      "milestone": "M7",
+      "depends_on": [
+        "G-M6",
+        "WP-F-007",
+        "WP-F-009"
+      ],
+      "owned_cases": [
+        "M7-004"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [
+        "INV-02",
+        "LSC-04"
+      ],
+      "deep_tasks": [
+        "DP-INV-02-A",
+        "DP-INV-02-B",
+        "DP-LSC-04-A",
+        "DP-LSC-04-B"
+      ],
+      "write_set": [
+        "production/features/F-017/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-020",
+      "milestone": "M7",
+      "depends_on": [
+        "G-M6",
+        "WP-F-010",
+        "WP-F-011"
+      ],
+      "owned_cases": [
+        "M7-007",
+        "M7-021"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [
+        "INV-04",
+        "GEO-02",
+        "GEO-03",
+        "FAIR-01",
+        "FAIR-02",
+        "FAIR-03",
+        "FAIR-04"
+      ],
+      "deep_tasks": [
+        "DP-INV-04-A",
+        "DP-INV-04-B",
+        "DP-GEO-02-A",
+        "DP-GEO-02-B",
+        "DP-GEO-03-A",
+        "DP-GEO-03-B",
+        "DP-FAIR-01-A",
+        "DP-FAIR-01-B",
+        "DP-FAIR-02-A",
+        "DP-FAIR-02-B",
+        "DP-FAIR-03-A",
+        "DP-FAIR-03-B",
+        "DP-FAIR-04-A",
+        "DP-FAIR-04-B"
+      ],
+      "write_set": [
+        "production/features/F-020/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-M7-ART",
+      "milestone": "M7",
+      "depends_on": [
+        "G-M6"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 652,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "assets/M7/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-M7-AUDIO",
+      "milestone": "M7",
+      "depends_on": [
+        "G-M6"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 84,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "audio/M7/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-M7-UX",
+      "milestone": "M7",
+      "depends_on": [
+        "G-M6"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 24,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "presentation/M7/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-016",
+      "milestone": "M7",
+      "depends_on": [
+        "G-M6",
+        "WP-F-007",
+        "WP-F-015"
+      ],
+      "owned_cases": [
+        "M7-003"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [
+        "FLOW-04"
+      ],
+      "deep_tasks": [
+        "DP-FLOW-04-A",
+        "DP-FLOW-04-B"
+      ],
+      "write_set": [
+        "production/features/F-016/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-021",
+      "milestone": "M7",
+      "depends_on": [
+        "G-M6",
+        "WP-F-015",
+        "WP-F-020"
+      ],
+      "owned_cases": [
+        "M7-008"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-021/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-022",
+      "milestone": "M7",
+      "depends_on": [
+        "G-M6",
+        "WP-F-020",
+        "WP-F-011"
+      ],
+      "owned_cases": [
+        "M7-009",
+        "M7-017"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-022/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-018",
+      "milestone": "M7",
+      "depends_on": [
+        "G-M6",
+        "WP-F-008",
+        "WP-F-016"
+      ],
+      "owned_cases": [
+        "M7-005"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-018/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-024",
+      "milestone": "M7",
+      "depends_on": [
+        "G-M6",
+        "WP-F-014",
+        "WP-F-016",
+        "WP-F-020"
+      ],
+      "owned_cases": [
+        "M7-011",
+        "M7-014"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [
+        "INV-03",
+        "GEO-04",
+        "LSC-01",
+        "LSC-02",
+        "LSC-06",
+        "REG-01",
+        "REG-02"
+      ],
+      "deep_tasks": [
+        "DP-INV-03-A",
+        "DP-INV-03-B",
+        "DP-GEO-04-A",
+        "DP-GEO-04-B",
+        "DP-LSC-01-A",
+        "DP-LSC-01-B",
+        "DP-LSC-02-A",
+        "DP-LSC-02-B",
+        "DP-LSC-06-A",
+        "DP-LSC-06-B",
+        "DP-REG-01-A",
+        "DP-REG-01-B",
+        "DP-REG-02-A",
+        "DP-REG-02-B"
+      ],
+      "write_set": [
+        "production/features/F-024/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-019",
+      "milestone": "M7",
+      "depends_on": [
+        "G-M6",
+        "WP-F-016",
+        "WP-F-018"
+      ],
+      "owned_cases": [
+        "M7-006"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [
+        "FLOW-03",
+        "LSC-03",
+        "REG-05"
+      ],
+      "deep_tasks": [
+        "DP-FLOW-03-A",
+        "DP-FLOW-03-B",
+        "DP-LSC-03-A",
+        "DP-LSC-03-B",
+        "DP-REG-05-A",
+        "DP-REG-05-B"
+      ],
+      "write_set": [
+        "production/features/F-019/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-023",
+      "milestone": "M7",
+      "depends_on": [
+        "G-M6",
+        "WP-F-019",
+        "WP-F-020",
+        "WP-F-022"
+      ],
+      "owned_cases": [
+        "M7-010",
+        "M7-015"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-023/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "G-M7",
+      "milestone": "M7",
+      "depends_on": [
+        "WP-F-014",
+        "WP-F-015",
+        "WP-F-016",
+        "WP-F-017",
+        "WP-F-018",
+        "WP-F-019",
+        "WP-F-020",
+        "WP-F-021",
+        "WP-F-022",
+        "WP-F-023",
+        "WP-F-024",
+        "WP-M7-ART",
+        "WP-M7-AUDIO",
+        "WP-M7-UX"
+      ],
+      "owned_cases": [
+        "M7-012",
+        "M7-018",
+        "M7-022"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [
+        "INV-06",
+        "GEO-05",
+        "FAIR-05",
+        "FLOW-05",
+        "FLOW-06",
+        "THR-06",
+        "LSC-05",
+        "REG-03",
+        "REG-04",
+        "REG-06"
+      ],
+      "deep_tasks": [
+        "DP-INV-06-A",
+        "DP-INV-06-B",
+        "DP-GEO-05-A",
+        "DP-GEO-05-B",
+        "DP-FAIR-05-A",
+        "DP-FAIR-05-B",
+        "DP-FLOW-05-A",
+        "DP-FLOW-05-B",
+        "DP-FLOW-06-A",
+        "DP-FLOW-06-B",
+        "DP-THR-06-A",
+        "DP-THR-06-B",
+        "DP-LSC-05-A",
+        "DP-LSC-05-B",
+        "DP-REG-03-A",
+        "DP-REG-03-B",
+        "DP-REG-04-A",
+        "DP-REG-04-B",
+        "DP-REG-06-A",
+        "DP-REG-06-B"
+      ],
+      "write_set": [
+        "evidence/gates/M7/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-025",
+      "milestone": "M8",
+      "depends_on": [
+        "G-M7",
+        "WP-F-011",
+        "WP-F-014"
+      ],
+      "owned_cases": [
+        "M8-001",
+        "M8-006",
+        "M8-010"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-025/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-027",
+      "milestone": "M8",
+      "depends_on": [
+        "G-M7",
+        "WP-F-012",
+        "WP-F-016",
+        "WP-F-022"
+      ],
+      "owned_cases": [
+        "M8-003",
+        "M8-007"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-027/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-M8-ART",
+      "milestone": "M8",
+      "depends_on": [
+        "G-M7"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 53,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "assets/M8/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-M8-AUDIO",
+      "milestone": "M8",
+      "depends_on": [
+        "G-M7"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 10,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "audio/M8/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-M8-UX",
+      "milestone": "M8",
+      "depends_on": [
+        "G-M7"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 24,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "presentation/M8/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-026",
+      "milestone": "M8",
+      "depends_on": [
+        "G-M7",
+        "WP-F-025",
+        "WP-F-024"
+      ],
+      "owned_cases": [
+        "M8-002"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-026/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-028",
+      "milestone": "M8",
+      "depends_on": [
+        "G-M7",
+        "WP-F-025",
+        "WP-F-027"
+      ],
+      "owned_cases": [
+        "M8-004",
+        "M8-008"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-028/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-029",
+      "milestone": "M8",
+      "depends_on": [
+        "G-M7",
+        "WP-F-025",
+        "WP-F-028"
+      ],
+      "owned_cases": [
+        "M8-005"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-029/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "G-M8",
+      "milestone": "M8",
+      "depends_on": [
+        "WP-F-025",
+        "WP-F-026",
+        "WP-F-027",
+        "WP-F-028",
+        "WP-F-029",
+        "WP-M8-ART",
+        "WP-M8-AUDIO",
+        "WP-M8-UX"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "evidence/gates/M8/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-030",
+      "milestone": "M9",
+      "depends_on": [
+        "G-M8",
+        "WP-F-024",
+        "WP-F-017",
+        "WP-F-025"
+      ],
+      "owned_cases": [
+        "M9-001",
+        "M9-012"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-030/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-031",
+      "milestone": "M9",
+      "depends_on": [
+        "G-M8",
+        "WP-F-024",
+        "WP-F-017"
+      ],
+      "owned_cases": [
+        "M9-002",
+        "M9-011"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-031/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-032",
+      "milestone": "M9",
+      "depends_on": [
+        "G-M8",
+        "WP-F-017",
+        "WP-F-018",
+        "WP-F-019"
+      ],
+      "owned_cases": [
+        "M9-003"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-032/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-M9-ART",
+      "milestone": "M9",
+      "depends_on": [
+        "G-M8"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 60,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "assets/M9/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-M9-AUDIO",
+      "milestone": "M9",
+      "depends_on": [
+        "G-M8"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 14,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "audio/M9/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-M9-UX",
+      "milestone": "M9",
+      "depends_on": [
+        "G-M8"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 28,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "presentation/M9/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-033",
+      "milestone": "M9",
+      "depends_on": [
+        "G-M8",
+        "WP-F-015",
+        "WP-F-018",
+        "WP-F-026",
+        "WP-F-030",
+        "WP-F-032",
+        "WP-F-031"
+      ],
+      "owned_cases": [
+        "M9-004",
+        "M9-005",
+        "M9-006"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-033/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-034",
+      "milestone": "M9",
+      "depends_on": [
+        "G-M8",
+        "WP-F-013",
+        "WP-F-033"
+      ],
+      "owned_cases": [
+        "M9-007"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-034/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "G-M9",
+      "milestone": "M9",
+      "depends_on": [
+        "WP-F-030",
+        "WP-F-031",
+        "WP-F-032",
+        "WP-F-033",
+        "WP-F-034",
+        "WP-M9-ART",
+        "WP-M9-AUDIO",
+        "WP-M9-UX"
+      ],
+      "owned_cases": [
+        "M9-008",
+        "M9-009",
+        "M9-010",
+        "M9-013"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "evidence/gates/M9/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-035",
+      "milestone": "M10",
+      "depends_on": [
+        "G-M9",
+        "WP-F-011",
+        "WP-F-029",
+        "WP-F-034"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-035/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-M10-UX",
+      "milestone": "M10",
+      "depends_on": [
+        "G-M9"
+      ],
+      "owned_cases": [
+        "M10-005"
+      ],
+      "owned_asset_slot_count": 8,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "presentation/M10/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-1002",
+      "milestone": "M10",
+      "depends_on": [
+        "WP-F-035"
+      ],
+      "owned_cases": [
+        "M10-001"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "operations/security/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-1003",
+      "milestone": "M10",
+      "depends_on": [
+        "WP-F-035"
+      ],
+      "owned_cases": [
+        "M10-002"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "evidence/performance/M10/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-1004",
+      "milestone": "M10",
+      "depends_on": [
+        "WP-F-035"
+      ],
+      "owned_cases": [
+        "M10-003"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "release/install/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "G-M10",
+      "milestone": "M10",
+      "depends_on": [
+        "WP-1002",
+        "WP-1003",
+        "WP-1004",
+        "WP-M10-UX"
+      ],
+      "owned_cases": [
+        "M10-004"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "evidence/gates/M10/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-1101",
+      "milestone": "M11",
+      "depends_on": [
+        "G-M10"
+      ],
+      "owned_cases": [
+        "REL-003"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "evidence/release-qa/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-F-036",
+      "milestone": "M11/1.0",
+      "depends_on": [
+        "G-M10",
+        "WP-F-033",
+        "WP-F-034",
+        "WP-F-035"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "production/features/F-036/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-1102",
+      "milestone": "M11",
+      "depends_on": [
+        "G-M10",
+        "WP-1101"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "release/candidate/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "G-M11",
+      "milestone": "M11",
+      "depends_on": [
+        "WP-1102",
+        "WP-F-036"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "evidence/gates/M11/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "G-1.0",
+      "milestone": "1.0",
+      "depends_on": [
+        "G-M11"
+      ],
+      "owned_cases": [
+        "REL-001"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "evidence/gates/1.0/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-POST-MODS",
+      "milestone": "POST-1.0",
+      "depends_on": [
+        "G-1.0"
+      ],
+      "owned_cases": [
+        "REL-002"
+      ],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "planning/post-release/modding/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-PUBLISH",
+      "milestone": "1.0",
+      "depends_on": [
+        "G-1.0"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "release/publication/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    },
+    {
+      "wp": "WP-M12",
+      "milestone": "M12",
+      "depends_on": [
+        "WP-PUBLISH"
+      ],
+      "owned_cases": [],
+      "owned_asset_slot_count": 0,
+      "deep_contracts": [],
+      "deep_tasks": [],
+      "write_set": [
+        "operations/live/"
+      ],
+      "readiness": "blocked",
+      "reason": "No accepted freeze, verified allocation, command binding or lease."
+    }
+  ],
+  "unordered_logical_write_overlaps": [],
+  "unresolved_cross_package_edges": [],
+  "note": "Only existing graph and logical write sets audited; no actual file paths or leases. Existing requirements/case ownership checked by ID, not full semantic sufficiency."
+}

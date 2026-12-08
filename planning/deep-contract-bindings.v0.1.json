@@ -1,0 +1,2115 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_semantic_overlay_not_canonical_or_frozen",
+  "input_commit": "a116975f315d4c9230495a1e7d343cd3fd0edb08",
+  "inputs": [
+    {
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.12.json",
+      "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e"
+    },
+    {
+      "path": "planning/requirements.v0.8.json",
+      "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49"
+    },
+    {
+      "path": "planning/tests.v0.7.json",
+      "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04"
+    },
+    {
+      "path": "planning/first-playable-test-cases.v0.1.json",
+      "blob": "2cd30b626b1ef8f740c8af6ca726c0ba914117b8"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.7.json",
+      "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35"
+    },
+    {
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74"
+    },
+    {
+      "path": "planning/milestone-acceptance-bindings.v0.4.json",
+      "blob": "0fc67e88661eb87953d855b4e585de73427f7096"
+    },
+    {
+      "path": "docs/74_STAGE_INVENTORY_AND_DELIVERY_CONTRACT_v0.1.md",
+      "blob": "a2942aa064d4e596e8b79330ced0116a0430640c"
+    },
+    {
+      "path": "docs/76_STAGED_GEOGRAPHY_AND_SHARED_HAUL_v0.1.md",
+      "blob": "e3c392908f66f301780118b5d48e946bf7650400"
+    },
+    {
+      "path": "docs/78_FAIR_RESOURCE_PLACEMENT_AND_SPAWN_CONTRACT_v0.1.md",
+      "blob": "1b73a1e76f2ba15623f9115a032d815a9777adff"
+    },
+    {
+      "path": "docs/80_INDUSTRIAL_CONSERVATION_AND_RESIDUE_CONTRACT_v0.1.md",
+      "blob": "121d5f88fc76e5c1de4b3286cd5cb963f1e0b0bd"
+    },
+    {
+      "path": "docs/82_STARTER_FACTORY_THROUGHPUT_AND_POWER_CONTRACT_v0.2.md",
+      "blob": "c0a61e925d19fe36ec8fd5cd24ca931bb0d29d3a"
+    },
+    {
+      "path": "docs/84_FREIGHT_STORAGE_AND_FLUID_CAPACITY_CONTRACT_v0.1.md",
+      "blob": "40ea89fda7b9588f00a63ef0373018bf51d886f2"
+    },
+    {
+      "path": "docs/86_REGIONAL_INFRASTRUCTURE_AND_DISTRIBUTED_PRODUCTION_CONTRACT_v0.1.md",
+      "blob": "8d2556993b56cfd2b35618f15238ca2dcfcc781e"
+    }
+  ],
+  "stats": {
+    "contracts": 40,
+    "proposed_cases": 40,
+    "draft_tasks": 80,
+    "parent_packages": 86,
+    "covered_parent_packages": 13,
+    "existing_regressions": 24,
+    "linked_requirements": 45,
+    "cross_package_dependency_review": 0,
+    "reverse_dependency": 0,
+    "unordered_logical_write_overlap": 0,
+    "ready": 0
+  },
+  "contracts": [
+    {
+      "id": "INV-01",
+      "source": {
+        "path": "docs/74_STAGE_INVENTORY_AND_DELIVERY_CONTRACT_v0.1.md",
+        "blob": "a2942aa064d4e596e8b79330ced0116a0430640c",
+        "line": 32,
+        "excerpt": "- INV-01: Each stock ledger carries stable location/container/resource ID, typed integer quantity, capacity and revision. Source withdrawal, transport load, reservation, receipt, cancellation, consumption, destruction and refund have unique transaction IDs. A transfer must debit one location and credit exactly one destination or explicit in-transit escrow. Duplicate, concurrent, retried or reordered requests cannot mint stock. Partial transfers explicit; reject incompatible types or over-capacity; no negative quantities."
+      },
+      "owner_wp": "WP-F-004",
+      "earliest_milestone": "M6",
+      "requirement_links": [
+        "R-006",
+        "R-068",
+        "R-074",
+        "R-094"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M6-005",
+          "owner": "WP-F-004"
+        },
+        {
+          "id": "M6-015",
+          "owner": "WP-F-011"
+        }
+      ],
+      "proposed_cases": [
+        "IV-01"
+      ],
+      "decision_dependencies": [
+        "D-05",
+        "D-40"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "INV-02",
+      "source": {
+        "path": "docs/74_STAGE_INVENTORY_AND_DELIVERY_CONTRACT_v0.1.md",
+        "blob": "a2942aa064d4e596e8b79330ced0116a0430640c",
+        "line": 33,
+        "excerpt": "- INV-02: Player/work order states: requested, reserved, in transit, received, consumed, blocked, cancelled. A stage completes only after authorized inputs and actual output/commission evidence, never on reservation or dispatch. Record age, requested/fulfilled quantity and blocker by resource; retain original request deadline and late status, even after recovery. No automatic resource grants."
+      },
+      "owner_wp": "WP-F-017",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-102",
+        "R-157",
+        "R-160",
+        "R-161"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-004",
+          "owner": "WP-F-017"
+        },
+        {
+          "id": "M7-022",
+          "owner": "G-M7"
+        }
+      ],
+      "proposed_cases": [
+        "IV-02"
+      ],
+      "decision_dependencies": [
+        "D-04",
+        "D-05",
+        "D-36"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "INV-03",
+      "source": {
+        "path": "docs/74_STAGE_INVENTORY_AND_DELIVERY_CONTRACT_v0.1.md",
+        "blob": "a2942aa064d4e596e8b79330ced0116a0430640c",
+        "line": 34,
+        "excerpt": "- INV-03: Warehouse and vehicle capacities are catalog volume/weight/slot or fluid constraints. Reserve stock and transit inventory separately; include actual build, land, labor, energy, maintenance and return trip costs in subsequent models. Independent per-resource delivery fractions are sensitivity inputs, not an accepted design or transport implementation. On loss, reconcile escrow and world container exactly once, including restart; no teleportation to destination."
+      },
+      "owner_wp": "WP-F-024",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-094",
+        "R-103",
+        "R-122",
+        "R-124"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-011",
+          "owner": "WP-F-024"
+        },
+        {
+          "id": "M7-014",
+          "owner": "WP-F-024"
+        }
+      ],
+      "proposed_cases": [
+        "IV-04"
+      ],
+      "decision_dependencies": [
+        "D-05",
+        "D-24",
+        "D-25"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "INV-04",
+      "source": {
+        "path": "docs/74_STAGE_INVENTORY_AND_DELIVERY_CONTRACT_v0.1.md",
+        "blob": "a2942aa064d4e596e8b79330ced0116a0430640c",
+        "line": 35,
+        "excerpt": "- INV-04: Use authoritative persisted active-world time for reserve eligibility, not local clock or per-player sessions. Full depletion schedules one candidate reserve reopening after its cooldown; no reopening before due time, no reset on restart/unload, no partial-depletion reset, no duplication under concurrent extraction. Revalidate site geometry, permission, corridor and capacity at reopen; invalid sites remain blocked with explicit reason. Ordinary finite deposits do not reopen. Never change clock to satisfy a backlog. Candidate D-07 authority still unresolved."
+      },
+      "owner_wp": "WP-F-020",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-098",
+        "R-164",
+        "R-170"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-007",
+          "owner": "WP-F-020"
+        },
+        {
+          "id": "M7-018",
+          "owner": "G-M7"
+        }
+      ],
+      "proposed_cases": [
+        "IV-03"
+      ],
+      "decision_dependencies": [
+        "D-07",
+        "D-10",
+        "D-36"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "INV-05",
+      "source": {
+        "path": "docs/74_STAGE_INVENTORY_AND_DELIVERY_CONTRACT_v0.1.md",
+        "blob": "a2942aa064d4e596e8b79330ced0116a0430640c",
+        "line": 36,
+        "excerpt": "- INV-05: Expose shortage cause separately: physical stock, inaccessible route, insufficient carrying capacity, missing fuel/power, permissions, reserved stock, warehouse full, research gate or cooldown. Provide observable quantities, estimated next actionable step when evidence permits, and accessible UI feedback. Unknown ETA remains unknown. No requirement for daily attendance; no secret offline loss or production progress."
+      },
+      "owner_wp": "WP-F-009",
+      "earliest_milestone": "M6",
+      "requirement_links": [
+        "R-067",
+        "R-102",
+        "R-157"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M6-013",
+          "owner": "WP-F-009"
+        },
+        {
+          "id": "M7-004",
+          "owner": "WP-F-017"
+        }
+      ],
+      "proposed_cases": [
+        "IV-02"
+      ],
+      "decision_dependencies": [
+        "D-32",
+        "D-36"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "INV-06",
+      "source": {
+        "path": "docs/74_STAGE_INVENTORY_AND_DELIVERY_CONTRACT_v0.1.md",
+        "blob": "a2942aa064d4e596e8b79330ced0116a0430640c",
+        "line": 37,
+        "excerpt": "- INV-06: Shared and independent settlement plans both need actual stage-aware input availability, prefetch authorization, real route independence and joint vehicle/worker budgets. Test earliest unlocked source path and storage build cost, compare reserve count, stock buffer and scheduled logistics as alternative choices. Report player labor and wall/active-world time separately. If no option passes mandatory recovery, affordability and access gates, quarantine D-07/D-08/D-10/D-26/D-36 affected packages; do not silently relax finite-resource identity."
+      },
+      "owner_wp": "G-M7",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-008",
+        "R-103",
+        "R-153",
+        "R-160",
+        "R-161"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-018",
+          "owner": "G-M7"
+        },
+        {
+          "id": "M7-022",
+          "owner": "G-M7"
+        }
+      ],
+      "proposed_cases": [
+        "IV-05",
+        "IV-06"
+      ],
+      "decision_dependencies": [
+        "D-07",
+        "D-08",
+        "D-10",
+        "D-26",
+        "D-36"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "GEO-01",
+      "source": {
+        "path": "docs/76_STAGED_GEOGRAPHY_AND_SHARED_HAUL_v0.1.md",
+        "blob": "e3c392908f66f301780118b5d48e946bf7650400",
+        "line": 31,
+        "excerpt": "- GEO-01: Persist seed, generator version, all attempts and failure reasons. Separate placement, terrain, navigation, ownership and evidence. Never silently discard failed predeclared seeds."
+      },
+      "owner_wp": "WP-F-010",
+      "earliest_milestone": "M6",
+      "requirement_links": [
+        "R-053",
+        "R-082",
+        "R-168",
+        "R-170"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M6-003",
+          "owner": "WP-F-010"
+        },
+        {
+          "id": "M7-007",
+          "owner": "WP-F-020"
+        }
+      ],
+      "proposed_cases": [
+        "GV-05"
+      ],
+      "decision_dependencies": [
+        "D-08",
+        "D-09",
+        "D-40"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "GEO-02",
+      "source": {
+        "path": "docs/76_STAGED_GEOGRAPHY_AND_SHARED_HAUL_v0.1.md",
+        "blob": "e3c392908f66f301780118b5d48e946bf7650400",
+        "line": 32,
+        "excerpt": "- GEO-02: Actual terrain must prove independently usable public routes to essential extraction sites from each authorized start, graph based on real clearance/grade. Reject claims or building that sever mandatory access; revalidate after changes. Separate corridor cut, extraction outage and correlated hazard scenarios."
+      },
+      "owner_wp": "WP-F-020",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-008",
+        "R-098",
+        "R-164",
+        "R-168"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-007",
+          "owner": "WP-F-020"
+        },
+        {
+          "id": "M7-021",
+          "owner": "WP-F-020"
+        }
+      ],
+      "proposed_cases": [
+        "GV-01",
+        "GV-02"
+      ],
+      "decision_dependencies": [
+        "D-07",
+        "D-08",
+        "D-09",
+        "D-20"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "GEO-03",
+      "source": {
+        "path": "docs/76_STAGED_GEOGRAPHY_AND_SHARED_HAUL_v0.1.md",
+        "blob": "e3c392908f66f301780118b5d48e946bf7650400",
+        "line": 33,
+        "excerpt": "- GEO-03: Track quantity, discovery/unlock, capacity and route distance by stage/profile. Verify M6 pad footprint and remote boundary separately; no M7 reserve renewal or truck/rail in M6."
+      },
+      "owner_wp": "WP-F-020",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-052",
+        "R-053",
+        "R-098",
+        "R-164",
+        "R-168"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M6-003",
+          "owner": "WP-F-010"
+        },
+        {
+          "id": "M7-021",
+          "owner": "WP-F-020"
+        }
+      ],
+      "proposed_cases": [
+        "GV-03"
+      ],
+      "decision_dependencies": [
+        "D-07",
+        "D-08",
+        "D-14",
+        "D-36"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "GEO-04",
+      "source": {
+        "path": "docs/76_STAGED_GEOGRAPHY_AND_SHARED_HAUL_v0.1.md",
+        "blob": "e3c392908f66f301780118b5d48e946bf7650400",
+        "line": 34,
+        "excerpt": "- GEO-04: Scheduler shares finite carrier and worker budgets across orders, typed payload, handling time, fuel escrow, refill path, return journeys and recovery. Compare stockpiling and just-in-time with integrated source and warehouse ledgers. Reject premature vehicle use; charge infrastructure, canister, maintenance and fuel production."
+      },
+      "owner_wp": "WP-F-024",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-103",
+        "R-121",
+        "R-122",
+        "R-160"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-011",
+          "owner": "WP-F-024"
+        },
+        {
+          "id": "M7-022",
+          "owner": "G-M7"
+        }
+      ],
+      "proposed_cases": [
+        "GV-04"
+      ],
+      "decision_dependencies": [
+        "D-24",
+        "D-25",
+        "D-26",
+        "D-36"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "GEO-05",
+      "source": {
+        "path": "docs/76_STAGED_GEOGRAPHY_AND_SHARED_HAUL_v0.1.md",
+        "blob": "e3c392908f66f301780118b5d48e946bf7650400",
+        "line": 35,
+        "excerpt": "- GEO-05: Fairness report normal and outage path distance, travel time, stock/throughput and earliest legal recovery per start/profile, p50/p95/worst and failures; compare independent and shared settlements, no human satisfaction inference."
+      },
+      "owner_wp": "G-M7",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-008",
+        "R-097",
+        "R-162",
+        "R-168",
+        "R-169"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-021",
+          "owner": "WP-F-020"
+        },
+        {
+          "id": "M7-022",
+          "owner": "G-M7"
+        }
+      ],
+      "proposed_cases": [
+        "GV-03"
+      ],
+      "decision_dependencies": [
+        "D-07",
+        "D-08",
+        "D-15"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "FAIR-01",
+      "source": {
+        "path": "docs/78_FAIR_RESOURCE_PLACEMENT_AND_SPAWN_CONTRACT_v0.1.md",
+        "blob": "1b73a1e76f2ba15623f9115a032d815a9777adff",
+        "line": 39,
+        "excerpt": "- FAIR-01: Hard feasibility: authorized buildable starts, legal resource counts/biomes, resilient public routes, stage legality and recovery. Never add resources or silently reroll to conceal failure."
+      },
+      "owner_wp": "WP-F-020",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-008",
+        "R-097",
+        "R-098",
+        "R-164"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-007",
+          "owner": "WP-F-020"
+        },
+        {
+          "id": "M7-021",
+          "owner": "WP-F-020"
+        }
+      ],
+      "proposed_cases": [
+        "FV-04"
+      ],
+      "decision_dependencies": [
+        "D-07",
+        "D-08",
+        "D-15"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "FAIR-02",
+      "source": {
+        "path": "docs/78_FAIR_RESOURCE_PLACEMENT_AND_SPAWN_CONTRACT_v0.1.md",
+        "blob": "1b73a1e76f2ba15623f9115a032d815a9777adff",
+        "line": 40,
+        "excerpt": "- FAIR-02: Multiobjective comparator: hard feasibility, per-resource normal and outage accessibility (quantity and real route), relative ratio, absolute travel time, total work, biome variety and deterministic tie. Approve absolute numerical ceilings before selection. Reject equal deprivation; preserve absolute and relative evidence per stage/start."
+      },
+      "owner_wp": "WP-F-020",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-008",
+        "R-162",
+        "R-168",
+        "R-169"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-021",
+          "owner": "WP-F-020"
+        },
+        {
+          "id": "M7-022",
+          "owner": "G-M7"
+        }
+      ],
+      "proposed_cases": [
+        "FV-01",
+        "FV-05"
+      ],
+      "decision_dependencies": [
+        "D-07",
+        "D-08",
+        "D-15"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "FAIR-03",
+      "source": {
+        "path": "docs/78_FAIR_RESOURCE_PLACEMENT_AND_SPAWN_CONTRACT_v0.1.md",
+        "blob": "1b73a1e76f2ba15623f9115a032d815a9777adff",
+        "line": 41,
+        "excerpt": "- FAIR-03: Bounded spawn search preserves original seed and every attempt/rejection; declare budget and ordering before evaluation. No silent terrain clearing or resource grants. Validate actual pads, claims and spawn security."
+      },
+      "owner_wp": "WP-F-020",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-053",
+        "R-082",
+        "R-168"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-007",
+          "owner": "WP-F-020"
+        },
+        {
+          "id": "M7-021",
+          "owner": "WP-F-020"
+        }
+      ],
+      "proposed_cases": [
+        "FV-03"
+      ],
+      "decision_dependencies": [
+        "D-08",
+        "D-09"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "FAIR-04",
+      "source": {
+        "path": "docs/78_FAIR_RESOURCE_PLACEMENT_AND_SPAWN_CONTRACT_v0.1.md",
+        "blob": "1b73a1e76f2ba15623f9115a032d815a9777adff",
+        "line": 42,
+        "excerpt": "- FAIR-04: Test same physical site outage across starts, simultaneous corridor cut plus extraction loss, common hazards, claim denial and technology unavailable. Compare accessible quantity, actual travel, necessary equipment and fuel. If no option passes, block dependent D-07/08/15 packages."
+      },
+      "owner_wp": "WP-F-020",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-008",
+        "R-098",
+        "R-164",
+        "R-169"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-021",
+          "owner": "WP-F-020"
+        }
+      ],
+      "proposed_cases": [
+        "FV-02"
+      ],
+      "decision_dependencies": [
+        "D-07",
+        "D-08",
+        "D-15",
+        "D-20"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "FAIR-05",
+      "source": {
+        "path": "docs/78_FAIR_RESOURCE_PLACEMENT_AND_SPAWN_CONTRACT_v0.1.md",
+        "blob": "1b73a1e76f2ba15623f9115a032d815a9777adff",
+        "line": 43,
+        "excerpt": "- FAIR-05: Separate development and untouched validation seeds; report failures. Actual terrain and graybox journeys require independent verification. Re-evaluate on changes to catalog, graph, generator, spawn profiles or counts."
+      },
+      "owner_wp": "G-M7",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-097",
+        "R-153",
+        "R-160",
+        "R-161",
+        "R-168"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-021",
+          "owner": "WP-F-020"
+        },
+        {
+          "id": "M7-022",
+          "owner": "G-M7"
+        }
+      ],
+      "proposed_cases": [
+        "FV-04",
+        "FV-05"
+      ],
+      "decision_dependencies": [
+        "D-07",
+        "D-08",
+        "D-15",
+        "D-36"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "FLOW-01",
+      "source": {
+        "path": "docs/80_INDUSTRIAL_CONSERVATION_AND_RESIDUE_CONTRACT_v0.1.md",
+        "blob": "121d5f88fc76e5c1de4b3286cd5cb963f1e0b0bd",
+        "line": 53,
+        "excerpt": "- FLOW-01: Each recipe revision specifies typed positive integer input/output vector, job duration, power, station, research and milestone. Reserve full input and all output capacity including byproduct before job; atomic completion moves escrow into output once. On cancellation/restart, release only unconsumed escrow, no duplicated output."
+      },
+      "owner_wp": "WP-F-006",
+      "earliest_milestone": "M6",
+      "requirement_links": [
+        "R-074",
+        "R-090",
+        "R-101",
+        "R-156"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M6-008",
+          "owner": "WP-F-006"
+        },
+        {
+          "id": "M6-009",
+          "owner": "WP-F-006"
+        },
+        {
+          "id": "M7-003",
+          "owner": "WP-F-016"
+        }
+      ],
+      "proposed_cases": [
+        "FLV-01",
+        "FLV-02"
+      ],
+      "decision_dependencies": [
+        "D-05",
+        "D-40"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "FLOW-02",
+      "source": {
+        "path": "docs/80_INDUSTRIAL_CONSERVATION_AND_RESIDUE_CONTRACT_v0.1.md",
+        "blob": "121d5f88fc76e5c1de4b3286cd5cb963f1e0b0bd",
+        "line": 54,
+        "excerpt": "- FLOW-02: Use explicit source and sink IDs with quantity, unit, reason, owner and transaction. Assert per-ID opening+external sources+recipe outputs−recipe inputs−external sinks=closing; compare committed batch and order ledgers. Recipe units are gameplay abstractions, not mass. Reject implicit rounding grants and cross-unit addition."
+      },
+      "owner_wp": "WP-F-004",
+      "earliest_milestone": "M6",
+      "requirement_links": [
+        "R-006",
+        "R-074",
+        "R-094",
+        "R-156"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M6-005",
+          "owner": "WP-F-004"
+        },
+        {
+          "id": "M6-006",
+          "owner": "WP-F-004"
+        },
+        {
+          "id": "M7-018",
+          "owner": "G-M7"
+        }
+      ],
+      "proposed_cases": [
+        "FLV-02"
+      ],
+      "decision_dependencies": [
+        "D-05",
+        "D-40"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "FLOW-03",
+      "source": {
+        "path": "docs/80_INDUSTRIAL_CONSERVATION_AND_RESIDUE_CONTRACT_v0.1.md",
+        "blob": "121d5f88fc76e5c1de4b3286cd5cb963f1e0b0bd",
+        "line": 55,
+        "excerpt": "- FLOW-03: Residue remains owned stock; if no legal buffer capacity, block recipe before consuming inputs, expose reason and actionable recovery. Reprocess only via declared recipe with biomass, time, power and destination reservation; no deletion, unlimited drain or free plastic. Include concurrent byproduct reservations, full warehouse, restart and blocked output tests."
+      },
+      "owner_wp": "WP-F-019",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-080",
+        "R-101",
+        "R-156",
+        "R-158",
+        "R-160"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-006",
+          "owner": "WP-F-019"
+        },
+        {
+          "id": "M7-022",
+          "owner": "G-M7"
+        }
+      ],
+      "proposed_cases": [
+        "FLV-03"
+      ],
+      "decision_dependencies": [
+        "D-05",
+        "D-11",
+        "D-40"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "FLOW-04",
+      "source": {
+        "path": "docs/80_INDUSTRIAL_CONSERVATION_AND_RESIDUE_CONTRACT_v0.1.md",
+        "blob": "121d5f88fc76e5c1de4b3286cd5cb963f1e0b0bd",
+        "line": 56,
+        "excerpt": "- FLOW-04: Recipe selection compares feasible known recipes, acquisition, station access, actual energy/fuel, throughput, byproduct costs and stock; deterministic tie. No assumed free energy or using advanced recipe before unlock. Persist selected recipe revision for in-flight jobs. Catalog stack candidates and fluid canister limits must be validated separately."
+      },
+      "owner_wp": "WP-F-016",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-090",
+        "R-101",
+        "R-106",
+        "R-156"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-002",
+          "owner": "WP-F-015"
+        },
+        {
+          "id": "M7-003",
+          "owner": "WP-F-016"
+        }
+      ],
+      "proposed_cases": [
+        "FLV-04"
+      ],
+      "decision_dependencies": [
+        "D-13",
+        "D-36",
+        "D-40"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "FLOW-05",
+      "source": {
+        "path": "docs/80_INDUSTRIAL_CONSERVATION_AND_RESIDUE_CONTRACT_v0.1.md",
+        "blob": "121d5f88fc76e5c1de4b3286cd5cb963f1e0b0bd",
+        "line": 57,
+        "excerpt": "- FLOW-05: Dependency checks include build, research, source access, power, storage, repair/recovery and scope. A DAG of item transformations alone cannot close positive-cycle gate. Audit all refund/salvage/trade/recycling/migration operations for same-state free gain, including ownership changes and retries. Quarantine cyclic or missing source dependencies, record explicit alternatives."
+      },
+      "owner_wp": "G-M7",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-006",
+        "R-090",
+        "R-105",
+        "R-156",
+        "R-160"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-013",
+          "owner": "WP-F-014"
+        },
+        {
+          "id": "M7-018",
+          "owner": "G-M7"
+        },
+        {
+          "id": "M7-020",
+          "owner": "WP-F-014"
+        }
+      ],
+      "proposed_cases": [
+        "FLV-05"
+      ],
+      "decision_dependencies": [
+        "D-07",
+        "D-36",
+        "D-40"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "FLOW-06",
+      "source": {
+        "path": "docs/80_INDUSTRIAL_CONSERVATION_AND_RESIDUE_CONTRACT_v0.1.md",
+        "blob": "121d5f88fc76e5c1de4b3286cd5cb963f1e0b0bd",
+        "line": 58,
+        "excerpt": "- FLOW-06: Integrated scheduling consumes finite shared carrier, machine, power and worker budgets; finite buffers and sources, actual fuel refill, storage costs, fluid transport and stage unlock. Preserve late/blocked orders, distinguish supplied inputs from produced outputs and avoid double charging shared fuel."
+      },
+      "owner_wp": "G-M7",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-103",
+        "R-153",
+        "R-156",
+        "R-160",
+        "R-161"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-018",
+          "owner": "G-M7"
+        },
+        {
+          "id": "M7-022",
+          "owner": "G-M7"
+        }
+      ],
+      "proposed_cases": [
+        "FLV-06"
+      ],
+      "decision_dependencies": [
+        "D-07",
+        "D-11",
+        "D-24",
+        "D-36",
+        "D-40"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "THR-01",
+      "source": {
+        "path": "docs/82_STARTER_FACTORY_THROUGHPUT_AND_POWER_CONTRACT_v0.2.md",
+        "blob": "c0a61e925d19fe36ec8fd5cd24ca931bb0d29d3a",
+        "line": 37,
+        "excerpt": "- THR-01: Distinguish worker time, machine time, active-world time, and elapsed session time. A machine job only progresses while authorized and supplied; reserve worker/station, inputs, output, energy and access. Parallel jobs share finite power and labor."
+      },
+      "owner_wp": "WP-F-008",
+      "earliest_milestone": "M6",
+      "requirement_links": [
+        "R-062",
+        "R-074",
+        "R-079",
+        "R-104"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M6-012",
+          "owner": "WP-F-008"
+        }
+      ],
+      "proposed_cases": [
+        "TV-01"
+      ],
+      "decision_dependencies": [
+        "D-11",
+        "D-36"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "THR-02",
+      "source": {
+        "path": "docs/82_STARTER_FACTORY_THROUGHPUT_AND_POWER_CONTRACT_v0.2.md",
+        "blob": "c0a61e925d19fe36ec8fd5cd24ca931bb0d29d3a",
+        "line": 38,
+        "excerpt": "- THR-02: Generator fuel is a persisted source/cycle ledger; overlapping jobs draw summed kW but only one elapsed fuel cycle per generator. Reject overload, no fuel, no power, or invalid network. Account idle burn only if approved; never assume unmetered energy."
+      },
+      "owner_wp": "WP-F-008",
+      "earliest_milestone": "M6",
+      "requirement_links": [
+        "R-062",
+        "R-068",
+        "R-079",
+        "R-104"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M6-012",
+          "owner": "WP-F-008"
+        },
+        {
+          "id": "M6-015",
+          "owner": "WP-F-011"
+        }
+      ],
+      "proposed_cases": [
+        "TV-02"
+      ],
+      "decision_dependencies": [
+        "D-10",
+        "D-11"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "THR-03",
+      "source": {
+        "path": "docs/82_STARTER_FACTORY_THROUGHPUT_AND_POWER_CONTRACT_v0.2.md",
+        "blob": "c0a61e925d19fe36ec8fd5cd24ca931bb0d29d3a",
+        "line": 39,
+        "excerpt": "- THR-03: Finite source extraction debits stable source identity exactly once; preserve depleted states. Pre-admission output capacity includes every concurrent reservation and stack type. No automatic material grant or discarded stock."
+      },
+      "owner_wp": "WP-F-006",
+      "earliest_milestone": "M6",
+      "requirement_links": [
+        "R-006",
+        "R-059",
+        "R-074",
+        "R-094"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M6-008",
+          "owner": "WP-F-006"
+        },
+        {
+          "id": "M6-009",
+          "owner": "WP-F-006"
+        }
+      ],
+      "proposed_cases": [
+        "TV-03"
+      ],
+      "decision_dependencies": [
+        "D-05",
+        "D-07",
+        "D-40"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "THR-04",
+      "source": {
+        "path": "docs/82_STARTER_FACTORY_THROUGHPUT_AND_POWER_CONTRACT_v0.2.md",
+        "blob": "c0a61e925d19fe36ec8fd5cd24ca931bb0d29d3a",
+        "line": 40,
+        "excerpt": "- THR-04: Order scheduler retains original due time, partial delivery and age; distinguish produced, reserved, consumed and delivered. Prioritize declared objective and stable tie, avoid starvation, expose resource/worker/power/slot blockers. No success on mere dispatch or partial order."
+      },
+      "owner_wp": "WP-F-007",
+      "earliest_milestone": "M6",
+      "requirement_links": [
+        "R-074",
+        "R-102",
+        "R-155",
+        "R-157"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M6-010",
+          "owner": "WP-F-007"
+        },
+        {
+          "id": "M6-011",
+          "owner": "WP-F-007"
+        },
+        {
+          "id": "M6-030",
+          "owner": "G-M6"
+        }
+      ],
+      "proposed_cases": [
+        "TV-04"
+      ],
+      "decision_dependencies": [
+        "D-04",
+        "D-05",
+        "D-36"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "THR-05",
+      "source": {
+        "path": "docs/82_STARTER_FACTORY_THROUGHPUT_AND_POWER_CONTRACT_v0.2.md",
+        "blob": "c0a61e925d19fe36ec8fd5cd24ca931bb0d29d3a",
+        "line": 41,
+        "excerpt": "- THR-05: Compare additional machines by complete paid capital, support/clearance, power, maintenance, transport and realized throughput, not rated output alone. Re-run on catalog or scope changes; no M7 technology leakage into M6."
+      },
+      "owner_wp": "G-M6",
+      "earliest_milestone": "M6",
+      "requirement_links": [
+        "R-051",
+        "R-058",
+        "R-104",
+        "R-155",
+        "R-161"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M6-030",
+          "owner": "G-M6"
+        }
+      ],
+      "proposed_cases": [
+        "TV-05"
+      ],
+      "decision_dependencies": [
+        "D-05",
+        "D-11",
+        "D-36"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "THR-06",
+      "source": {
+        "path": "docs/82_STARTER_FACTORY_THROUGHPUT_AND_POWER_CONTRACT_v0.2.md",
+        "blob": "c0a61e925d19fe36ec8fd5cd24ca931bb0d29d3a",
+        "line": 42,
+        "excerpt": "- THR-06: Integrate actual transport, worker movement, buffer transfers, stage unlock and recovery. No double-counting the prior input-only operating allowance. Preserve independent versus shared cases and record all failed attempts."
+      },
+      "owner_wp": "G-M7",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-103",
+        "R-153",
+        "R-155",
+        "R-160",
+        "R-161"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-018",
+          "owner": "G-M7"
+        },
+        {
+          "id": "M7-022",
+          "owner": "G-M7"
+        }
+      ],
+      "proposed_cases": [
+        "TV-06"
+      ],
+      "decision_dependencies": [
+        "D-07",
+        "D-11",
+        "D-24",
+        "D-36"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "LSC-01",
+      "source": {
+        "path": "docs/84_FREIGHT_STORAGE_AND_FLUID_CAPACITY_CONTRACT_v0.1.md",
+        "blob": "40ea89fda7b9588f00a63ef0373018bf51d886f2",
+        "line": 33,
+        "excerpt": "- LSC-01: Typed slot packing uses accepted item stack, weight/volume and container identity; reserve source, destination, transit and empty-container return separately. Reject mixed fluid and stack overflow; no hidden stock or teleport."
+      },
+      "owner_wp": "WP-F-024",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-094",
+        "R-103",
+        "R-122",
+        "R-125"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-011",
+          "owner": "WP-F-024"
+        }
+      ],
+      "proposed_cases": [
+        "LSV-01"
+      ],
+      "decision_dependencies": [
+        "D-05",
+        "D-25",
+        "D-40"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "LSC-02",
+      "source": {
+        "path": "docs/84_FREIGHT_STORAGE_AND_FLUID_CAPACITY_CONTRACT_v0.1.md",
+        "blob": "40ea89fda7b9588f00a63ef0373018bf51d886f2",
+        "line": 34,
+        "excerpt": "- LSC-02: Freight requires paid commissioning, technology, legal routes and fuel; reserve return and recovery margin, debit actual distance once, refill from authorized finite stock. No infinite depot."
+      },
+      "owner_wp": "WP-F-024",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-103",
+        "R-121",
+        "R-124"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-011",
+          "owner": "WP-F-024"
+        },
+        {
+          "id": "M7-014",
+          "owner": "WP-F-024"
+        }
+      ],
+      "proposed_cases": [
+        "LSV-02"
+      ],
+      "decision_dependencies": [
+        "D-24",
+        "D-25",
+        "D-36"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "LSC-03",
+      "source": {
+        "path": "docs/84_FREIGHT_STORAGE_AND_FLUID_CAPACITY_CONTRACT_v0.1.md",
+        "blob": "40ea89fda7b9588f00a63ef0373018bf51d886f2",
+        "line": 35,
+        "excerpt": "- LSC-03: If sealed-canister freight approved, specify port/manifest compatibility, fill/drain, persistent typed capacity, paid crafting, wear and return. Otherwise solid-only stays enforced; separate approved fluid path required."
+      },
+      "owner_wp": "WP-F-019",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-080",
+        "R-103",
+        "R-125",
+        "R-158"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-006",
+          "owner": "WP-F-019"
+        },
+        {
+          "id": "M7-011",
+          "owner": "WP-F-024"
+        }
+      ],
+      "proposed_cases": [
+        "LSV-03"
+      ],
+      "decision_dependencies": [
+        "D-24",
+        "D-25",
+        "D-36",
+        "D-40"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "LSC-04",
+      "source": {
+        "path": "docs/84_FREIGHT_STORAGE_AND_FLUID_CAPACITY_CONTRACT_v0.1.md",
+        "blob": "40ea89fda7b9588f00a63ef0373018bf51d886f2",
+        "line": 36,
+        "excerpt": "- LSC-04: Explicit capacity per structure; validate support, clearance, access, stack, existing stock, reservations and footprint. Pay construction/maintenance before capacity available; no free buffer expansion."
+      },
+      "owner_wp": "WP-F-017",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-094",
+        "R-102",
+        "R-117",
+        "R-157"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-004",
+          "owner": "WP-F-017"
+        },
+        {
+          "id": "M7-016",
+          "owner": "WP-F-014"
+        }
+      ],
+      "proposed_cases": [
+        "LSV-04"
+      ],
+      "decision_dependencies": [
+        "D-05",
+        "D-17",
+        "D-18",
+        "D-36"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "LSC-05",
+      "source": {
+        "path": "docs/84_FREIGHT_STORAGE_AND_FLUID_CAPACITY_CONTRACT_v0.1.md",
+        "blob": "40ea89fda7b9588f00a63ef0373018bf51d886f2",
+        "line": 37,
+        "excerpt": "- LSC-05: Compare consolidation, prefetch, JIT on same staged orders with fuel, labor, stock, deadlines, backlog and failures. No omniscient player UI; rederive integrated ledger without double charging historical fuel."
+      },
+      "owner_wp": "G-M7",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-103",
+        "R-121",
+        "R-153",
+        "R-160",
+        "R-161"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-018",
+          "owner": "G-M7"
+        },
+        {
+          "id": "M7-022",
+          "owner": "G-M7"
+        }
+      ],
+      "proposed_cases": [
+        "LSV-05"
+      ],
+      "decision_dependencies": [
+        "D-05",
+        "D-24",
+        "D-26",
+        "D-36"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "LSC-06",
+      "source": {
+        "path": "docs/84_FREIGHT_STORAGE_AND_FLUID_CAPACITY_CONTRACT_v0.1.md",
+        "blob": "40ea89fda7b9588f00a63ef0373018bf51d886f2",
+        "line": 38,
+        "excerpt": "- LSC-06: Distinguish route/fuel/cargo/permission/source/warehouse/technology blockers, persist cargo escrow and dispatch across restart, preserve failed seeds and independent-settlement evidence."
+      },
+      "owner_wp": "WP-F-024",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-102",
+        "R-122",
+        "R-124",
+        "R-170"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-011",
+          "owner": "WP-F-024"
+        },
+        {
+          "id": "M7-021",
+          "owner": "WP-F-020"
+        }
+      ],
+      "proposed_cases": [
+        "LSV-06"
+      ],
+      "decision_dependencies": [
+        "D-24",
+        "D-25",
+        "D-40"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "REG-01",
+      "source": {
+        "path": "docs/86_REGIONAL_INFRASTRUCTURE_AND_DISTRIBUTED_PRODUCTION_CONTRACT_v0.1.md",
+        "blob": "8d2556993b56cfd2b35618f15238ca2dcfcc781e",
+        "line": 41,
+        "excerpt": "- REG-01: Persist and validate real centerline, grade, width, support, turning, claims and stage access. Charge unique infrastructure segments; revalidate topology changes."
+      },
+      "owner_wp": "WP-F-024",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-081",
+        "R-103",
+        "R-121",
+        "R-123"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-011",
+          "owner": "WP-F-024"
+        },
+        {
+          "id": "M7-016",
+          "owner": "WP-F-014"
+        },
+        {
+          "id": "M7-021",
+          "owner": "WP-F-020"
+        }
+      ],
+      "proposed_cases": [
+        "RV-01"
+      ],
+      "decision_dependencies": [
+        "D-17",
+        "D-18",
+        "D-24",
+        "D-25"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "REG-02",
+      "source": {
+        "path": "docs/86_REGIONAL_INFRASTRUCTURE_AND_DISTRIBUTED_PRODUCTION_CONTRACT_v0.1.md",
+        "blob": "8d2556993b56cfd2b35618f15238ca2dcfcc781e",
+        "line": 42,
+        "excerpt": "- REG-02: Finite authorized depot fuel ledger; fuel supply orders pay their own fuel, travel and handling; reserve every leg/return; no free refueling or reserve duplication."
+      },
+      "owner_wp": "WP-F-024",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-103",
+        "R-122",
+        "R-124",
+        "R-128"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-011",
+          "owner": "WP-F-024"
+        },
+        {
+          "id": "M7-014",
+          "owner": "WP-F-024"
+        }
+      ],
+      "proposed_cases": [
+        "RV-02"
+      ],
+      "decision_dependencies": [
+        "D-24",
+        "D-25",
+        "D-36"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "REG-03",
+      "source": {
+        "path": "docs/86_REGIONAL_INFRASTRUCTURE_AND_DISTRIBUTED_PRODUCTION_CONTRACT_v0.1.md",
+        "blob": "8d2556993b56cfd2b35618f15238ca2dcfcc781e",
+        "line": 43,
+        "excerpt": "- REG-03: Matched complete throughput, workload, paid capital, recurring cost, recovery and player journeys govern topology selection. Never reward incomplete delivery."
+      },
+      "owner_wp": "G-M7",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-099",
+        "R-103",
+        "R-121",
+        "R-153",
+        "R-160"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-018",
+          "owner": "G-M7"
+        },
+        {
+          "id": "M7-022",
+          "owner": "G-M7"
+        }
+      ],
+      "proposed_cases": [
+        "RV-03"
+      ],
+      "decision_dependencies": [
+        "D-24",
+        "D-26",
+        "D-36"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "REG-04",
+      "source": {
+        "path": "docs/86_REGIONAL_INFRASTRUCTURE_AND_DISTRIBUTED_PRODUCTION_CONTRACT_v0.1.md",
+        "blob": "8d2556993b56cfd2b35618f15238ca2dcfcc781e",
+        "line": 44,
+        "excerpt": "- REG-04: Local production requires explicit source proximity, station, inputs, output/residue buffers, workers, energy, maintenance and unlock. Rederive demand, container returns, no silent raw credit."
+      },
+      "owner_wp": "G-M7",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-101",
+        "R-103",
+        "R-153",
+        "R-156",
+        "R-160"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-006",
+          "owner": "WP-F-019"
+        },
+        {
+          "id": "M7-022",
+          "owner": "G-M7"
+        }
+      ],
+      "proposed_cases": [
+        "RV-04"
+      ],
+      "decision_dependencies": [
+        "D-07",
+        "D-11",
+        "D-36",
+        "D-40"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "REG-05",
+      "source": {
+        "path": "docs/86_REGIONAL_INFRASTRUCTURE_AND_DISTRIBUTED_PRODUCTION_CONTRACT_v0.1.md",
+        "blob": "8d2556993b56cfd2b35618f15238ca2dcfcc781e",
+        "line": 45,
+        "excerpt": "- REG-05: Separately typed pipe network, finite flow, pump energy, tank capacity, isolation, recovery and commissioning; no fluid before accepted unlock."
+      },
+      "owner_wp": "WP-F-019",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-080",
+        "R-103",
+        "R-125",
+        "R-158"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-006",
+          "owner": "WP-F-019"
+        }
+      ],
+      "proposed_cases": [
+        "RV-05"
+      ],
+      "decision_dependencies": [
+        "D-11",
+        "D-36",
+        "D-40"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    },
+    {
+      "id": "REG-06",
+      "source": {
+        "path": "docs/86_REGIONAL_INFRASTRUCTURE_AND_DISTRIBUTED_PRODUCTION_CONTRACT_v0.1.md",
+        "blob": "8d2556993b56cfd2b35618f15238ca2dcfcc781e",
+        "line": 46,
+        "excerpt": "- REG-06: Preserve failed candidates, same-outage tests, positive controls, independent accounting and graybox evidence before adoption."
+      },
+      "owner_wp": "G-M7",
+      "earliest_milestone": "M7",
+      "requirement_links": [
+        "R-008",
+        "R-097",
+        "R-153",
+        "R-160",
+        "R-161",
+        "R-170"
+      ],
+      "existing_regressions": [
+        {
+          "id": "M7-021",
+          "owner": "WP-F-020"
+        },
+        {
+          "id": "M7-022",
+          "owner": "G-M7"
+        }
+      ],
+      "proposed_cases": [
+        "RV-06"
+      ],
+      "decision_dependencies": [
+        "D-07",
+        "D-08",
+        "D-15",
+        "D-24",
+        "D-36"
+      ],
+      "status": "candidate_semantic_binding_not_frozen",
+      "note": "Requirement links are coverage relationships, not replacements. Later-milestone regressions run only at their own gate; no scope expansion."
+    }
+  ],
+  "proposed_cases": [
+    {
+      "id": "IV-01",
+      "source": {
+        "path": "docs/74_STAGE_INVENTORY_AND_DELIVERY_CONTRACT_v0.1.md",
+        "blob": "a2942aa064d4e596e8b79330ced0116a0430640c",
+        "line": 40,
+        "excerpt": "- IV-01 conservation: concurrent withdrawal and duplicate retry across disconnect/restart; check total typed stock + explicit sinks/sources, no double credit."
+      },
+      "contract_ids": [
+        "INV-01"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "IV-02",
+      "source": {
+        "path": "docs/74_STAGE_INVENTORY_AND_DELIVERY_CONTRACT_v0.1.md",
+        "blob": "a2942aa064d4e596e8b79330ced0116a0430640c",
+        "line": 41,
+        "excerpt": "- IV-02 deadline and recovery: staged burst under bounded storage/delivery; preserve age, on-time miss, backlog, actual fulfilment and no fake stage completion."
+      },
+      "contract_ids": [
+        "INV-02",
+        "INV-05"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "IV-04",
+      "source": {
+        "path": "docs/74_STAGE_INVENTORY_AND_DELIVERY_CONTRACT_v0.1.md",
+        "blob": "a2942aa064d4e596e8b79330ced0116a0430640c",
+        "line": 43,
+        "excerpt": "- IV-04 transit failure: fuel depletion, collision or delivery cancellation with partial cargo, full destination, permissions changed; stock is either retained, returned, recoverable or explicitly lost, never duplicated."
+      },
+      "contract_ids": [
+        "INV-03"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "IV-03",
+      "source": {
+        "path": "docs/74_STAGE_INVENTORY_AND_DELIVERY_CONTRACT_v0.1.md",
+        "blob": "a2942aa064d4e596e8b79330ced0116a0430640c",
+        "line": 42,
+        "excerpt": "- IV-03 reserve clock: depletion just before save/unload; replay before/after boundary with altered client clock and invalid public corridor; exactly one eligible new ordinal or logged blocked state."
+      },
+      "contract_ids": [
+        "INV-04"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "IV-05",
+      "source": {
+        "path": "docs/74_STAGE_INVENTORY_AND_DELIVERY_CONTRACT_v0.1.md",
+        "blob": "a2942aa064d4e596e8b79330ced0116a0430640c",
+        "line": 44,
+        "excerpt": "- IV-05 shared bottleneck: simultaneous iron/coal/copper orders share actual carrier/route/worker constraints; compare solo/cooperative person-minutes, actual path and storage cost; no per-resource parallelism assumption."
+      },
+      "contract_ids": [
+        "INV-06"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "IV-06",
+      "source": {
+        "path": "docs/74_STAGE_INVENTORY_AND_DELIVERY_CONTRACT_v0.1.md",
+        "blob": "a2942aa064d4e596e8b79330ced0116a0430640c",
+        "line": 45,
+        "excerpt": "- IV-06 stage-aware forecasting: no prefetch before actual discovery/unlock or legal access; test equivalent known-demand and surprise-demand cases; no omniscient player UI."
+      },
+      "contract_ids": [
+        "INV-06"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "GV-05",
+      "source": {
+        "path": "docs/76_STAGED_GEOGRAPHY_AND_SHARED_HAUL_v0.1.md",
+        "blob": "e3c392908f66f301780118b5d48e946bf7650400",
+        "line": 38,
+        "excerpt": "GV-01 bridge/cycle/isolated spawn and actual claim-blocker; GV-02 remove one corridor and extraction site with protected endpoints, assert accessible quantity; GV-03 start fairness and stage unlock plus safe sulfur access; GV-04 shared carrier, typed slots/canisters, fuel and unlock constraints; GV-05 deterministic seed replay, topology edits and reduced-graph independent oracle. These IDs are not normalized requirements, registered cases or runtime evidence."
+      },
+      "contract_ids": [
+        "GEO-01"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "GV-01",
+      "source": {
+        "path": "docs/76_STAGED_GEOGRAPHY_AND_SHARED_HAUL_v0.1.md",
+        "blob": "e3c392908f66f301780118b5d48e946bf7650400",
+        "line": 38,
+        "excerpt": "GV-01 bridge/cycle/isolated spawn and actual claim-blocker; GV-02 remove one corridor and extraction site with protected endpoints, assert accessible quantity; GV-03 start fairness and stage unlock plus safe sulfur access; GV-04 shared carrier, typed slots/canisters, fuel and unlock constraints; GV-05 deterministic seed replay, topology edits and reduced-graph independent oracle. These IDs are not normalized requirements, registered cases or runtime evidence."
+      },
+      "contract_ids": [
+        "GEO-02"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "GV-02",
+      "source": {
+        "path": "docs/76_STAGED_GEOGRAPHY_AND_SHARED_HAUL_v0.1.md",
+        "blob": "e3c392908f66f301780118b5d48e946bf7650400",
+        "line": 38,
+        "excerpt": "GV-01 bridge/cycle/isolated spawn and actual claim-blocker; GV-02 remove one corridor and extraction site with protected endpoints, assert accessible quantity; GV-03 start fairness and stage unlock plus safe sulfur access; GV-04 shared carrier, typed slots/canisters, fuel and unlock constraints; GV-05 deterministic seed replay, topology edits and reduced-graph independent oracle. These IDs are not normalized requirements, registered cases or runtime evidence."
+      },
+      "contract_ids": [
+        "GEO-02"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "GV-03",
+      "source": {
+        "path": "docs/76_STAGED_GEOGRAPHY_AND_SHARED_HAUL_v0.1.md",
+        "blob": "e3c392908f66f301780118b5d48e946bf7650400",
+        "line": 38,
+        "excerpt": "GV-01 bridge/cycle/isolated spawn and actual claim-blocker; GV-02 remove one corridor and extraction site with protected endpoints, assert accessible quantity; GV-03 start fairness and stage unlock plus safe sulfur access; GV-04 shared carrier, typed slots/canisters, fuel and unlock constraints; GV-05 deterministic seed replay, topology edits and reduced-graph independent oracle. These IDs are not normalized requirements, registered cases or runtime evidence."
+      },
+      "contract_ids": [
+        "GEO-03",
+        "GEO-05"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "GV-04",
+      "source": {
+        "path": "docs/76_STAGED_GEOGRAPHY_AND_SHARED_HAUL_v0.1.md",
+        "blob": "e3c392908f66f301780118b5d48e946bf7650400",
+        "line": 38,
+        "excerpt": "GV-01 bridge/cycle/isolated spawn and actual claim-blocker; GV-02 remove one corridor and extraction site with protected endpoints, assert accessible quantity; GV-03 start fairness and stage unlock plus safe sulfur access; GV-04 shared carrier, typed slots/canisters, fuel and unlock constraints; GV-05 deterministic seed replay, topology edits and reduced-graph independent oracle. These IDs are not normalized requirements, registered cases or runtime evidence."
+      },
+      "contract_ids": [
+        "GEO-04"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "FV-04",
+      "source": {
+        "path": "docs/78_FAIR_RESOURCE_PLACEMENT_AND_SPAWN_CONTRACT_v0.1.md",
+        "blob": "1b73a1e76f2ba15623f9115a032d815a9777adff",
+        "line": 46,
+        "excerpt": "FV-01 equal-but-remote versus near-and-equitable, fail absolute limit breach. FV-02 same physical outage and accessible quantities. FV-03 bounded spawn attempts and deterministic replay. FV-04 actual pad, stage access and independent seed validation. FV-05 paired travel, stock, fuel and labor thresholds. No new accepted requirements/cases."
+      },
+      "contract_ids": [
+        "FAIR-01",
+        "FAIR-05"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "FV-01",
+      "source": {
+        "path": "docs/78_FAIR_RESOURCE_PLACEMENT_AND_SPAWN_CONTRACT_v0.1.md",
+        "blob": "1b73a1e76f2ba15623f9115a032d815a9777adff",
+        "line": 46,
+        "excerpt": "FV-01 equal-but-remote versus near-and-equitable, fail absolute limit breach. FV-02 same physical outage and accessible quantities. FV-03 bounded spawn attempts and deterministic replay. FV-04 actual pad, stage access and independent seed validation. FV-05 paired travel, stock, fuel and labor thresholds. No new accepted requirements/cases."
+      },
+      "contract_ids": [
+        "FAIR-02"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "FV-05",
+      "source": {
+        "path": "docs/78_FAIR_RESOURCE_PLACEMENT_AND_SPAWN_CONTRACT_v0.1.md",
+        "blob": "1b73a1e76f2ba15623f9115a032d815a9777adff",
+        "line": 46,
+        "excerpt": "FV-01 equal-but-remote versus near-and-equitable, fail absolute limit breach. FV-02 same physical outage and accessible quantities. FV-03 bounded spawn attempts and deterministic replay. FV-04 actual pad, stage access and independent seed validation. FV-05 paired travel, stock, fuel and labor thresholds. No new accepted requirements/cases."
+      },
+      "contract_ids": [
+        "FAIR-02",
+        "FAIR-05"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "FV-03",
+      "source": {
+        "path": "docs/78_FAIR_RESOURCE_PLACEMENT_AND_SPAWN_CONTRACT_v0.1.md",
+        "blob": "1b73a1e76f2ba15623f9115a032d815a9777adff",
+        "line": 46,
+        "excerpt": "FV-01 equal-but-remote versus near-and-equitable, fail absolute limit breach. FV-02 same physical outage and accessible quantities. FV-03 bounded spawn attempts and deterministic replay. FV-04 actual pad, stage access and independent seed validation. FV-05 paired travel, stock, fuel and labor thresholds. No new accepted requirements/cases."
+      },
+      "contract_ids": [
+        "FAIR-03"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "FV-02",
+      "source": {
+        "path": "docs/78_FAIR_RESOURCE_PLACEMENT_AND_SPAWN_CONTRACT_v0.1.md",
+        "blob": "1b73a1e76f2ba15623f9115a032d815a9777adff",
+        "line": 46,
+        "excerpt": "FV-01 equal-but-remote versus near-and-equitable, fail absolute limit breach. FV-02 same physical outage and accessible quantities. FV-03 bounded spawn attempts and deterministic replay. FV-04 actual pad, stage access and independent seed validation. FV-05 paired travel, stock, fuel and labor thresholds. No new accepted requirements/cases."
+      },
+      "contract_ids": [
+        "FAIR-04"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "FLV-01",
+      "source": {
+        "path": "docs/80_INDUSTRIAL_CONSERVATION_AND_RESIDUE_CONTRACT_v0.1.md",
+        "blob": "121d5f88fc76e5c1de4b3286cd5cb963f1e0b0bd",
+        "line": 61,
+        "excerpt": "FLV-01 malformed/cyclic recipe, late-scope dependency and missing port; FLV-02 concurrent reservation, cancel/restart and multioutput conservation; FLV-03 residue-full, recovery and reprocess with exact biomass/energy/output; FLV-04 alternative recipe unlock and deterministic choice, compare actual net output; FLV-05 no positive closed cycle across build/refund/repair/salvage/trade/migration; FLV-06 fuel/power and shared schedule stress with finite sources, actual storage and fluids. Not yet bound to existing case registry or executed runtime tests. EW-05/D-40 remain open."
+      },
+      "contract_ids": [
+        "FLOW-01"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "FLV-02",
+      "source": {
+        "path": "docs/80_INDUSTRIAL_CONSERVATION_AND_RESIDUE_CONTRACT_v0.1.md",
+        "blob": "121d5f88fc76e5c1de4b3286cd5cb963f1e0b0bd",
+        "line": 61,
+        "excerpt": "FLV-01 malformed/cyclic recipe, late-scope dependency and missing port; FLV-02 concurrent reservation, cancel/restart and multioutput conservation; FLV-03 residue-full, recovery and reprocess with exact biomass/energy/output; FLV-04 alternative recipe unlock and deterministic choice, compare actual net output; FLV-05 no positive closed cycle across build/refund/repair/salvage/trade/migration; FLV-06 fuel/power and shared schedule stress with finite sources, actual storage and fluids. Not yet bound to existing case registry or executed runtime tests. EW-05/D-40 remain open."
+      },
+      "contract_ids": [
+        "FLOW-01",
+        "FLOW-02"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "FLV-03",
+      "source": {
+        "path": "docs/80_INDUSTRIAL_CONSERVATION_AND_RESIDUE_CONTRACT_v0.1.md",
+        "blob": "121d5f88fc76e5c1de4b3286cd5cb963f1e0b0bd",
+        "line": 61,
+        "excerpt": "FLV-01 malformed/cyclic recipe, late-scope dependency and missing port; FLV-02 concurrent reservation, cancel/restart and multioutput conservation; FLV-03 residue-full, recovery and reprocess with exact biomass/energy/output; FLV-04 alternative recipe unlock and deterministic choice, compare actual net output; FLV-05 no positive closed cycle across build/refund/repair/salvage/trade/migration; FLV-06 fuel/power and shared schedule stress with finite sources, actual storage and fluids. Not yet bound to existing case registry or executed runtime tests. EW-05/D-40 remain open."
+      },
+      "contract_ids": [
+        "FLOW-03"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "FLV-04",
+      "source": {
+        "path": "docs/80_INDUSTRIAL_CONSERVATION_AND_RESIDUE_CONTRACT_v0.1.md",
+        "blob": "121d5f88fc76e5c1de4b3286cd5cb963f1e0b0bd",
+        "line": 61,
+        "excerpt": "FLV-01 malformed/cyclic recipe, late-scope dependency and missing port; FLV-02 concurrent reservation, cancel/restart and multioutput conservation; FLV-03 residue-full, recovery and reprocess with exact biomass/energy/output; FLV-04 alternative recipe unlock and deterministic choice, compare actual net output; FLV-05 no positive closed cycle across build/refund/repair/salvage/trade/migration; FLV-06 fuel/power and shared schedule stress with finite sources, actual storage and fluids. Not yet bound to existing case registry or executed runtime tests. EW-05/D-40 remain open."
+      },
+      "contract_ids": [
+        "FLOW-04"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "FLV-05",
+      "source": {
+        "path": "docs/80_INDUSTRIAL_CONSERVATION_AND_RESIDUE_CONTRACT_v0.1.md",
+        "blob": "121d5f88fc76e5c1de4b3286cd5cb963f1e0b0bd",
+        "line": 61,
+        "excerpt": "FLV-01 malformed/cyclic recipe, late-scope dependency and missing port; FLV-02 concurrent reservation, cancel/restart and multioutput conservation; FLV-03 residue-full, recovery and reprocess with exact biomass/energy/output; FLV-04 alternative recipe unlock and deterministic choice, compare actual net output; FLV-05 no positive closed cycle across build/refund/repair/salvage/trade/migration; FLV-06 fuel/power and shared schedule stress with finite sources, actual storage and fluids. Not yet bound to existing case registry or executed runtime tests. EW-05/D-40 remain open."
+      },
+      "contract_ids": [
+        "FLOW-05"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "FLV-06",
+      "source": {
+        "path": "docs/80_INDUSTRIAL_CONSERVATION_AND_RESIDUE_CONTRACT_v0.1.md",
+        "blob": "121d5f88fc76e5c1de4b3286cd5cb963f1e0b0bd",
+        "line": 61,
+        "excerpt": "FLV-01 malformed/cyclic recipe, late-scope dependency and missing port; FLV-02 concurrent reservation, cancel/restart and multioutput conservation; FLV-03 residue-full, recovery and reprocess with exact biomass/energy/output; FLV-04 alternative recipe unlock and deterministic choice, compare actual net output; FLV-05 no positive closed cycle across build/refund/repair/salvage/trade/migration; FLV-06 fuel/power and shared schedule stress with finite sources, actual storage and fluids. Not yet bound to existing case registry or executed runtime tests. EW-05/D-40 remain open."
+      },
+      "contract_ids": [
+        "FLOW-06"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "TV-01",
+      "source": {
+        "path": "docs/82_STARTER_FACTORY_THROUGHPUT_AND_POWER_CONTRACT_v0.2.md",
+        "blob": "c0a61e925d19fe36ec8fd5cd24ca931bb0d29d3a",
+        "line": 45,
+        "excerpt": "TV-01 concurrent 2+4+4 kW admission and >10 kW rejection; TV-02 generator cycle crossing with overlapping jobs, save/restart and zero idle debit per selected policy; TV-03 source exhaustion and output reservation contention; TV-04 partial/late FIFO order recovery and no extra output; TV-05 paid duplicate machine comparison under same labor and power; TV-06 actual stage-specific factory with finite conveyors, travel, fuel and warehouse. No formal requirement/case count changes."
+      },
+      "contract_ids": [
+        "THR-01"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "TV-02",
+      "source": {
+        "path": "docs/82_STARTER_FACTORY_THROUGHPUT_AND_POWER_CONTRACT_v0.2.md",
+        "blob": "c0a61e925d19fe36ec8fd5cd24ca931bb0d29d3a",
+        "line": 45,
+        "excerpt": "TV-01 concurrent 2+4+4 kW admission and >10 kW rejection; TV-02 generator cycle crossing with overlapping jobs, save/restart and zero idle debit per selected policy; TV-03 source exhaustion and output reservation contention; TV-04 partial/late FIFO order recovery and no extra output; TV-05 paid duplicate machine comparison under same labor and power; TV-06 actual stage-specific factory with finite conveyors, travel, fuel and warehouse. No formal requirement/case count changes."
+      },
+      "contract_ids": [
+        "THR-02"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "TV-03",
+      "source": {
+        "path": "docs/82_STARTER_FACTORY_THROUGHPUT_AND_POWER_CONTRACT_v0.2.md",
+        "blob": "c0a61e925d19fe36ec8fd5cd24ca931bb0d29d3a",
+        "line": 45,
+        "excerpt": "TV-01 concurrent 2+4+4 kW admission and >10 kW rejection; TV-02 generator cycle crossing with overlapping jobs, save/restart and zero idle debit per selected policy; TV-03 source exhaustion and output reservation contention; TV-04 partial/late FIFO order recovery and no extra output; TV-05 paid duplicate machine comparison under same labor and power; TV-06 actual stage-specific factory with finite conveyors, travel, fuel and warehouse. No formal requirement/case count changes."
+      },
+      "contract_ids": [
+        "THR-03"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "TV-04",
+      "source": {
+        "path": "docs/82_STARTER_FACTORY_THROUGHPUT_AND_POWER_CONTRACT_v0.2.md",
+        "blob": "c0a61e925d19fe36ec8fd5cd24ca931bb0d29d3a",
+        "line": 45,
+        "excerpt": "TV-01 concurrent 2+4+4 kW admission and >10 kW rejection; TV-02 generator cycle crossing with overlapping jobs, save/restart and zero idle debit per selected policy; TV-03 source exhaustion and output reservation contention; TV-04 partial/late FIFO order recovery and no extra output; TV-05 paid duplicate machine comparison under same labor and power; TV-06 actual stage-specific factory with finite conveyors, travel, fuel and warehouse. No formal requirement/case count changes."
+      },
+      "contract_ids": [
+        "THR-04"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "TV-05",
+      "source": {
+        "path": "docs/82_STARTER_FACTORY_THROUGHPUT_AND_POWER_CONTRACT_v0.2.md",
+        "blob": "c0a61e925d19fe36ec8fd5cd24ca931bb0d29d3a",
+        "line": 45,
+        "excerpt": "TV-01 concurrent 2+4+4 kW admission and >10 kW rejection; TV-02 generator cycle crossing with overlapping jobs, save/restart and zero idle debit per selected policy; TV-03 source exhaustion and output reservation contention; TV-04 partial/late FIFO order recovery and no extra output; TV-05 paid duplicate machine comparison under same labor and power; TV-06 actual stage-specific factory with finite conveyors, travel, fuel and warehouse. No formal requirement/case count changes."
+      },
+      "contract_ids": [
+        "THR-05"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "TV-06",
+      "source": {
+        "path": "docs/82_STARTER_FACTORY_THROUGHPUT_AND_POWER_CONTRACT_v0.2.md",
+        "blob": "c0a61e925d19fe36ec8fd5cd24ca931bb0d29d3a",
+        "line": 45,
+        "excerpt": "TV-01 concurrent 2+4+4 kW admission and >10 kW rejection; TV-02 generator cycle crossing with overlapping jobs, save/restart and zero idle debit per selected policy; TV-03 source exhaustion and output reservation contention; TV-04 partial/late FIFO order recovery and no extra output; TV-05 paid duplicate machine comparison under same labor and power; TV-06 actual stage-specific factory with finite conveyors, travel, fuel and warehouse. No formal requirement/case count changes."
+      },
+      "contract_ids": [
+        "THR-06"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "LSV-01",
+      "source": {
+        "path": "docs/84_FREIGHT_STORAGE_AND_FLUID_CAPACITY_CONTRACT_v0.1.md",
+        "blob": "40ea89fda7b9588f00a63ef0373018bf51d886f2",
+        "line": 41,
+        "excerpt": "LSV-01 typed stack/cargo reservation; LSV-02 tank reserve, actual debit and interrupted refill; LSV-03 solid-only rejection vs authorized canister delivery/return; LSV-04 paid capacity, support and concurrent reservation; LSV-05 paired JIT/consolidation with finite source/carrier/worker and deadlines; LSV-06 stage unlock, same corridor outage, restart and fuel failure. No registered count change. D-24/26/40 and all ten PLAN gates remain open."
+      },
+      "contract_ids": [
+        "LSC-01"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "LSV-02",
+      "source": {
+        "path": "docs/84_FREIGHT_STORAGE_AND_FLUID_CAPACITY_CONTRACT_v0.1.md",
+        "blob": "40ea89fda7b9588f00a63ef0373018bf51d886f2",
+        "line": 41,
+        "excerpt": "LSV-01 typed stack/cargo reservation; LSV-02 tank reserve, actual debit and interrupted refill; LSV-03 solid-only rejection vs authorized canister delivery/return; LSV-04 paid capacity, support and concurrent reservation; LSV-05 paired JIT/consolidation with finite source/carrier/worker and deadlines; LSV-06 stage unlock, same corridor outage, restart and fuel failure. No registered count change. D-24/26/40 and all ten PLAN gates remain open."
+      },
+      "contract_ids": [
+        "LSC-02"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "LSV-03",
+      "source": {
+        "path": "docs/84_FREIGHT_STORAGE_AND_FLUID_CAPACITY_CONTRACT_v0.1.md",
+        "blob": "40ea89fda7b9588f00a63ef0373018bf51d886f2",
+        "line": 41,
+        "excerpt": "LSV-01 typed stack/cargo reservation; LSV-02 tank reserve, actual debit and interrupted refill; LSV-03 solid-only rejection vs authorized canister delivery/return; LSV-04 paid capacity, support and concurrent reservation; LSV-05 paired JIT/consolidation with finite source/carrier/worker and deadlines; LSV-06 stage unlock, same corridor outage, restart and fuel failure. No registered count change. D-24/26/40 and all ten PLAN gates remain open."
+      },
+      "contract_ids": [
+        "LSC-03"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "LSV-04",
+      "source": {
+        "path": "docs/84_FREIGHT_STORAGE_AND_FLUID_CAPACITY_CONTRACT_v0.1.md",
+        "blob": "40ea89fda7b9588f00a63ef0373018bf51d886f2",
+        "line": 41,
+        "excerpt": "LSV-01 typed stack/cargo reservation; LSV-02 tank reserve, actual debit and interrupted refill; LSV-03 solid-only rejection vs authorized canister delivery/return; LSV-04 paid capacity, support and concurrent reservation; LSV-05 paired JIT/consolidation with finite source/carrier/worker and deadlines; LSV-06 stage unlock, same corridor outage, restart and fuel failure. No registered count change. D-24/26/40 and all ten PLAN gates remain open."
+      },
+      "contract_ids": [
+        "LSC-04"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "LSV-05",
+      "source": {
+        "path": "docs/84_FREIGHT_STORAGE_AND_FLUID_CAPACITY_CONTRACT_v0.1.md",
+        "blob": "40ea89fda7b9588f00a63ef0373018bf51d886f2",
+        "line": 41,
+        "excerpt": "LSV-01 typed stack/cargo reservation; LSV-02 tank reserve, actual debit and interrupted refill; LSV-03 solid-only rejection vs authorized canister delivery/return; LSV-04 paid capacity, support and concurrent reservation; LSV-05 paired JIT/consolidation with finite source/carrier/worker and deadlines; LSV-06 stage unlock, same corridor outage, restart and fuel failure. No registered count change. D-24/26/40 and all ten PLAN gates remain open."
+      },
+      "contract_ids": [
+        "LSC-05"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "LSV-06",
+      "source": {
+        "path": "docs/84_FREIGHT_STORAGE_AND_FLUID_CAPACITY_CONTRACT_v0.1.md",
+        "blob": "40ea89fda7b9588f00a63ef0373018bf51d886f2",
+        "line": 41,
+        "excerpt": "LSV-01 typed stack/cargo reservation; LSV-02 tank reserve, actual debit and interrupted refill; LSV-03 solid-only rejection vs authorized canister delivery/return; LSV-04 paid capacity, support and concurrent reservation; LSV-05 paired JIT/consolidation with finite source/carrier/worker and deadlines; LSV-06 stage unlock, same corridor outage, restart and fuel failure. No registered count change. D-24/26/40 and all ten PLAN gates remain open."
+      },
+      "contract_ids": [
+        "LSC-06"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "RV-01",
+      "source": {
+        "path": "docs/86_REGIONAL_INFRASTRUCTURE_AND_DISTRIBUTED_PRODUCTION_CONTRACT_v0.1.md",
+        "blob": "8d2556993b56cfd2b35618f15238ca2dcfcc781e",
+        "line": 48,
+        "excerpt": "Proposed RV-01 route uniqueness/actual grade and turn rejection; RV-02 finite depot supply and restart; RV-03 paid capital and matched throughput; RV-04 local material/residue ledger; RV-05 typed pipe isolation and failures; RV-06 stage-specific integrated regional trial. Not registered requirements/cases. Two identical executions, formula and positive controls; standalone Node/independent reviewer outstanding. All ten gates remain open. No production authorization."
+      },
+      "contract_ids": [
+        "REG-01"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "RV-02",
+      "source": {
+        "path": "docs/86_REGIONAL_INFRASTRUCTURE_AND_DISTRIBUTED_PRODUCTION_CONTRACT_v0.1.md",
+        "blob": "8d2556993b56cfd2b35618f15238ca2dcfcc781e",
+        "line": 48,
+        "excerpt": "Proposed RV-01 route uniqueness/actual grade and turn rejection; RV-02 finite depot supply and restart; RV-03 paid capital and matched throughput; RV-04 local material/residue ledger; RV-05 typed pipe isolation and failures; RV-06 stage-specific integrated regional trial. Not registered requirements/cases. Two identical executions, formula and positive controls; standalone Node/independent reviewer outstanding. All ten gates remain open. No production authorization."
+      },
+      "contract_ids": [
+        "REG-02"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "RV-03",
+      "source": {
+        "path": "docs/86_REGIONAL_INFRASTRUCTURE_AND_DISTRIBUTED_PRODUCTION_CONTRACT_v0.1.md",
+        "blob": "8d2556993b56cfd2b35618f15238ca2dcfcc781e",
+        "line": 48,
+        "excerpt": "Proposed RV-01 route uniqueness/actual grade and turn rejection; RV-02 finite depot supply and restart; RV-03 paid capital and matched throughput; RV-04 local material/residue ledger; RV-05 typed pipe isolation and failures; RV-06 stage-specific integrated regional trial. Not registered requirements/cases. Two identical executions, formula and positive controls; standalone Node/independent reviewer outstanding. All ten gates remain open. No production authorization."
+      },
+      "contract_ids": [
+        "REG-03"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "RV-04",
+      "source": {
+        "path": "docs/86_REGIONAL_INFRASTRUCTURE_AND_DISTRIBUTED_PRODUCTION_CONTRACT_v0.1.md",
+        "blob": "8d2556993b56cfd2b35618f15238ca2dcfcc781e",
+        "line": 48,
+        "excerpt": "Proposed RV-01 route uniqueness/actual grade and turn rejection; RV-02 finite depot supply and restart; RV-03 paid capital and matched throughput; RV-04 local material/residue ledger; RV-05 typed pipe isolation and failures; RV-06 stage-specific integrated regional trial. Not registered requirements/cases. Two identical executions, formula and positive controls; standalone Node/independent reviewer outstanding. All ten gates remain open. No production authorization."
+      },
+      "contract_ids": [
+        "REG-04"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "RV-05",
+      "source": {
+        "path": "docs/86_REGIONAL_INFRASTRUCTURE_AND_DISTRIBUTED_PRODUCTION_CONTRACT_v0.1.md",
+        "blob": "8d2556993b56cfd2b35618f15238ca2dcfcc781e",
+        "line": 48,
+        "excerpt": "Proposed RV-01 route uniqueness/actual grade and turn rejection; RV-02 finite depot supply and restart; RV-03 paid capital and matched throughput; RV-04 local material/residue ledger; RV-05 typed pipe isolation and failures; RV-06 stage-specific integrated regional trial. Not registered requirements/cases. Two identical executions, formula and positive controls; standalone Node/independent reviewer outstanding. All ten gates remain open. No production authorization."
+      },
+      "contract_ids": [
+        "REG-05"
+      ],
+      "status": "candidate_refinement_not_registered"
+    },
+    {
+      "id": "RV-06",
+      "source": {
+        "path": "docs/86_REGIONAL_INFRASTRUCTURE_AND_DISTRIBUTED_PRODUCTION_CONTRACT_v0.1.md",
+        "blob": "8d2556993b56cfd2b35618f15238ca2dcfcc781e",
+        "line": 48,
+        "excerpt": "Proposed RV-01 route uniqueness/actual grade and turn rejection; RV-02 finite depot supply and restart; RV-03 paid capital and matched throughput; RV-04 local material/residue ledger; RV-05 typed pipe isolation and failures; RV-06 stage-specific integrated regional trial. Not registered requirements/cases. Two identical executions, formula and positive controls; standalone Node/independent reviewer outstanding. All ten gates remain open. No production authorization."
+      },
+      "contract_ids": [
+        "REG-06"
+      ],
+      "status": "candidate_refinement_not_registered"
+    }
+  ],
+  "note": "No canonical registry overwrite. 40 source contracts and 40 existing proposal IDs now linked; scope, quantitative limits, ownership refinements and commands await acceptance. One proposal can cover several contracts; no implication each is a standalone runtime test."
+}
