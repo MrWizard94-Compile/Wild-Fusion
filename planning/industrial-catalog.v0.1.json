@@ -1,0 +1,7376 @@
+{
+  "schema_version": "0.1",
+  "baseline": "c242cfba5b099f0b54ba165a2934c9040cf6952c",
+  "status": "proposed_industrial_catalog_not_frozen",
+  "units": {
+    "grid_cell_m": 2,
+    "quantity_solid": "integer item",
+    "quantity_fluid": "integer L fixture, fixed-point implementation to be validated",
+    "time": "seconds",
+    "power": "kW",
+    "energy": "kWh derived as kW*seconds/3600",
+    "dimensions": "meters"
+  },
+  "items": [
+    {
+      "id": "resource.wood",
+      "name": "Timber",
+      "capacity": 100,
+      "source": "forest trees and salvage",
+      "scope": "M6",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "resource.wood.name",
+      "asset_id": "asset.icon.resource.wood",
+      "status": "proposed"
+    },
+    {
+      "id": "resource.stone",
+      "name": "Stone",
+      "capacity": 100,
+      "source": "surface outcrops",
+      "scope": "M6",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "resource.stone.name",
+      "asset_id": "asset.icon.resource.stone",
+      "status": "proposed"
+    },
+    {
+      "id": "resource.iron_ore",
+      "name": "Iron ore",
+      "capacity": 100,
+      "source": "distributed iron nodes",
+      "scope": "M6",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "resource.iron_ore.name",
+      "asset_id": "asset.icon.resource.iron_ore",
+      "status": "proposed"
+    },
+    {
+      "id": "resource.copper_ore",
+      "name": "Copper ore",
+      "capacity": 100,
+      "source": "distributed copper nodes",
+      "scope": "M6",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "resource.copper_ore.name",
+      "asset_id": "asset.icon.resource.copper_ore",
+      "status": "proposed"
+    },
+    {
+      "id": "resource.coal",
+      "name": "Coal",
+      "capacity": 100,
+      "source": "distributed seams",
+      "scope": "M6",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "resource.coal.name",
+      "asset_id": "asset.icon.resource.coal",
+      "status": "proposed"
+    },
+    {
+      "id": "resource.scrap",
+      "name": "Scrap",
+      "capacity": 50,
+      "source": "finite salvage with alternate sources",
+      "scope": "M6",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "resource.scrap.name",
+      "asset_id": "asset.icon.resource.scrap",
+      "status": "proposed"
+    },
+    {
+      "id": "resource.water",
+      "name": "Water",
+      "capacity": 100,
+      "source": "refill or pump; fluid quantity in L",
+      "scope": "M7",
+      "kind": "fluid",
+      "unit": "L",
+      "capacity_semantics": "sample_container_capacity_L_candidate",
+      "localization_key": "resource.water.name",
+      "asset_id": "asset.icon.resource.water",
+      "status": "proposed"
+    },
+    {
+      "id": "resource.silica",
+      "name": "Silica",
+      "capacity": 100,
+      "source": "sand/quartz outcrops",
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "resource.silica.name",
+      "asset_id": "asset.icon.resource.silica",
+      "status": "proposed"
+    },
+    {
+      "id": "resource.limestone",
+      "name": "Limestone",
+      "capacity": 100,
+      "source": "sedimentary deposits",
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "resource.limestone.name",
+      "asset_id": "asset.icon.resource.limestone",
+      "status": "proposed"
+    },
+    {
+      "id": "resource.sulfur",
+      "name": "Sulfur",
+      "capacity": 100,
+      "source": "geothermal or distributed mineral deposits",
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "resource.sulfur.name",
+      "asset_id": "asset.icon.resource.sulfur",
+      "status": "proposed"
+    },
+    {
+      "id": "resource.crude_oil",
+      "name": "Crude oil",
+      "capacity": 100,
+      "source": "surface seep sample or pumpjack; fluid quantity in L",
+      "scope": "M7",
+      "kind": "fluid",
+      "unit": "L",
+      "capacity_semantics": "sample_container_capacity_L_candidate",
+      "localization_key": "resource.crude_oil.name",
+      "asset_id": "asset.icon.resource.crude_oil",
+      "status": "proposed"
+    },
+    {
+      "id": "resource.biomass",
+      "name": "Biomass",
+      "capacity": 100,
+      "source": "renewable vegetation waste",
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "resource.biomass.name",
+      "asset_id": "asset.icon.resource.biomass",
+      "status": "proposed"
+    },
+    {
+      "id": "resource.bauxite",
+      "name": "Bauxite",
+      "capacity": 100,
+      "source": "weathered mineral deposits",
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "resource.bauxite.name",
+      "asset_id": "asset.icon.resource.bauxite",
+      "status": "proposed"
+    },
+    {
+      "id": "resource.rare_earth_ore",
+      "name": "Rare-earth ore",
+      "capacity": 50,
+      "source": "surveyed distributed deposits; no monopoly",
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "resource.rare_earth_ore.name",
+      "asset_id": "asset.icon.resource.rare_earth_ore",
+      "status": "proposed"
+    },
+    {
+      "id": "material.iron_ingot",
+      "name": "Iron ingot",
+      "capacity": 100,
+      "scope": "M6",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "material.iron_ingot.name",
+      "asset_id": "asset.icon.material.iron_ingot",
+      "status": "proposed"
+    },
+    {
+      "id": "material.copper_ingot",
+      "name": "Copper ingot",
+      "capacity": 100,
+      "scope": "M6",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "material.copper_ingot.name",
+      "asset_id": "asset.icon.material.copper_ingot",
+      "status": "proposed"
+    },
+    {
+      "id": "material.iron_plate",
+      "name": "Iron plate",
+      "capacity": 100,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "material.iron_plate.name",
+      "asset_id": "asset.icon.material.iron_plate",
+      "status": "proposed"
+    },
+    {
+      "id": "material.iron_rod",
+      "name": "Iron rod",
+      "capacity": 100,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "material.iron_rod.name",
+      "asset_id": "asset.icon.material.iron_rod",
+      "status": "proposed"
+    },
+    {
+      "id": "material.plank",
+      "name": "Plank",
+      "capacity": 100,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "material.plank.name",
+      "asset_id": "asset.icon.material.plank",
+      "status": "proposed"
+    },
+    {
+      "id": "material.steel_ingot",
+      "name": "Steel ingot",
+      "capacity": 100,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "material.steel_ingot.name",
+      "asset_id": "asset.icon.material.steel_ingot",
+      "status": "proposed"
+    },
+    {
+      "id": "material.glass",
+      "name": "Glass",
+      "capacity": 100,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "material.glass.name",
+      "asset_id": "asset.icon.material.glass",
+      "status": "proposed"
+    },
+    {
+      "id": "material.concrete",
+      "name": "Concrete",
+      "capacity": 100,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "material.concrete.name",
+      "asset_id": "asset.icon.material.concrete",
+      "status": "proposed"
+    },
+    {
+      "id": "material.rubber",
+      "name": "Rubber",
+      "capacity": 100,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "material.rubber.name",
+      "asset_id": "asset.icon.material.rubber",
+      "status": "proposed"
+    },
+    {
+      "id": "material.plastic",
+      "name": "Polymer",
+      "capacity": 100,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "material.plastic.name",
+      "asset_id": "asset.icon.material.plastic",
+      "status": "proposed"
+    },
+    {
+      "id": "material.aluminum_ingot",
+      "name": "Aluminum ingot",
+      "capacity": 100,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "material.aluminum_ingot.name",
+      "asset_id": "asset.icon.material.aluminum_ingot",
+      "status": "proposed"
+    },
+    {
+      "id": "material.rare_earth_concentrate",
+      "name": "Rare-earth concentrate",
+      "capacity": 50,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "material.rare_earth_concentrate.name",
+      "asset_id": "asset.icon.material.rare_earth_concentrate",
+      "status": "proposed"
+    },
+    {
+      "id": "material.cement",
+      "name": "Cement",
+      "capacity": 100,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "material.cement.name",
+      "asset_id": "asset.icon.material.cement",
+      "status": "proposed"
+    },
+    {
+      "id": "material.refinery_residue",
+      "name": "Refinery residue",
+      "capacity": 100,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "material.refinery_residue.name",
+      "asset_id": "asset.icon.material.refinery_residue",
+      "status": "proposed"
+    },
+    {
+      "id": "component.mechanical_parts",
+      "name": "Mechanical parts",
+      "capacity": 50,
+      "scope": "M6",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "component.mechanical_parts.name",
+      "asset_id": "asset.icon.component.mechanical_parts",
+      "status": "proposed"
+    },
+    {
+      "id": "component.wire",
+      "name": "Wire",
+      "capacity": 100,
+      "scope": "M6",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "component.wire.name",
+      "asset_id": "asset.icon.component.wire",
+      "status": "proposed"
+    },
+    {
+      "id": "component.basic_circuit",
+      "name": "Basic circuit",
+      "capacity": 50,
+      "scope": "M6",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "component.basic_circuit.name",
+      "asset_id": "asset.icon.component.basic_circuit",
+      "status": "proposed"
+    },
+    {
+      "id": "component.conveyor_segment",
+      "name": "Conveyor segment",
+      "capacity": 100,
+      "scope": "M6",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "component.conveyor_segment.name",
+      "asset_id": "asset.icon.component.conveyor_segment",
+      "status": "proposed"
+    },
+    {
+      "id": "component.gear",
+      "name": "Gear",
+      "capacity": 50,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "component.gear.name",
+      "asset_id": "asset.icon.component.gear",
+      "status": "proposed"
+    },
+    {
+      "id": "component.cable",
+      "name": "Insulated cable",
+      "capacity": 100,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "component.cable.name",
+      "asset_id": "asset.icon.component.cable",
+      "status": "proposed"
+    },
+    {
+      "id": "component.motor",
+      "name": "Motor",
+      "capacity": 25,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "component.motor.name",
+      "asset_id": "asset.icon.component.motor",
+      "status": "proposed"
+    },
+    {
+      "id": "component.machine_frame",
+      "name": "Machine frame",
+      "capacity": 25,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "component.machine_frame.name",
+      "asset_id": "asset.icon.component.machine_frame",
+      "status": "proposed"
+    },
+    {
+      "id": "component.pipe",
+      "name": "Pipe",
+      "capacity": 100,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "component.pipe.name",
+      "asset_id": "asset.icon.component.pipe",
+      "status": "proposed"
+    },
+    {
+      "id": "component.advanced_circuit",
+      "name": "Advanced circuit",
+      "capacity": 25,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "component.advanced_circuit.name",
+      "asset_id": "asset.icon.component.advanced_circuit",
+      "status": "proposed"
+    },
+    {
+      "id": "component.servo",
+      "name": "Servo",
+      "capacity": 25,
+      "scope": "M7",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "component.servo.name",
+      "asset_id": "asset.icon.component.servo",
+      "status": "proposed"
+    },
+    {
+      "id": "component.sensor",
+      "name": "Sensor",
+      "capacity": 25,
+      "scope": "M9",
+      "kind": "solid",
+      "unit": "item",
+      "capacity_semantics": "stack_limit_candidate",
+      "localization_key": "component.sensor.name",
+      "asset_id": "asset.icon.component.sensor",
+      "status": "proposed"
+    }
+  ],
+  "technology": [
+    {
+      "id": "technology.starter",
+      "tier": 0,
+      "prerequisites": [],
+      "cost": {},
+      "seconds": 0,
+      "station": null,
+      "purpose": "Initial M6 access; no research system required",
+      "scope": "M6",
+      "status": "proposed"
+    },
+    {
+      "id": "technology.fabrication",
+      "tier": 2,
+      "prerequisites": [
+        "technology.starter"
+      ],
+      "cost": {
+        "component.mechanical_parts": 6,
+        "component.basic_circuit": 2
+      },
+      "seconds": 30,
+      "station": "machine.research_lab",
+      "purpose": "Press, lathe, sawmill, basic structural and routing upgrades",
+      "scope": "M7",
+      "status": "proposed"
+    },
+    {
+      "id": "technology.survey",
+      "tier": 2,
+      "prerequisites": [
+        "technology.starter"
+      ],
+      "cost": {
+        "component.basic_circuit": 2,
+        "component.wire": 4
+      },
+      "seconds": 25,
+      "station": "machine.research_lab",
+      "purpose": "Survey station, mapping and deposit grades",
+      "scope": "M7",
+      "status": "proposed"
+    },
+    {
+      "id": "technology.metallurgy",
+      "tier": 2,
+      "prerequisites": [
+        "technology.fabrication"
+      ],
+      "cost": {
+        "material.iron_plate": 4,
+        "material.iron_rod": 4
+      },
+      "seconds": 45,
+      "station": "machine.research_lab",
+      "purpose": "Alloy furnace, kiln, concrete and glass",
+      "scope": "M7",
+      "status": "proposed"
+    },
+    {
+      "id": "technology.grid",
+      "tier": 3,
+      "prerequisites": [
+        "technology.metallurgy"
+      ],
+      "cost": {
+        "material.steel_ingot": 4,
+        "component.wire": 8
+      },
+      "seconds": 45,
+      "station": "machine.research_lab",
+      "purpose": "Cables, batteries, switches, substation",
+      "scope": "M7",
+      "status": "proposed"
+    },
+    {
+      "id": "technology.freight",
+      "tier": 3,
+      "prerequisites": [
+        "technology.metallurgy",
+        "technology.survey"
+      ],
+      "cost": {
+        "component.motor": 2,
+        "component.machine_frame": 2
+      },
+      "seconds": 60,
+      "station": "machine.research_lab",
+      "purpose": "Roads, utility cart, freight truck, depot",
+      "scope": "M7",
+      "status": "proposed"
+    },
+    {
+      "id": "technology.fluids",
+      "tier": 3,
+      "prerequisites": [
+        "technology.metallurgy",
+        "technology.grid"
+      ],
+      "cost": {
+        "component.pipe": 4,
+        "component.motor": 1
+      },
+      "seconds": 50,
+      "station": "machine.research_lab",
+      "purpose": "Pumps, tanks, valves, fluid transport",
+      "scope": "M7",
+      "status": "proposed"
+    },
+    {
+      "id": "technology.chemistry",
+      "tier": 4,
+      "prerequisites": [
+        "technology.fluids"
+      ],
+      "cost": {
+        "resource.crude_oil": 4,
+        "resource.sulfur": 2,
+        "material.glass": 2
+      },
+      "seconds": 75,
+      "station": "machine.research_lab",
+      "purpose": "Refinery, chemical plant, polymers, rubber, insulation",
+      "scope": "M7",
+      "status": "proposed"
+    },
+    {
+      "id": "technology.precision",
+      "tier": 4,
+      "prerequisites": [
+        "technology.chemistry",
+        "technology.grid"
+      ],
+      "cost": {
+        "component.basic_circuit": 4,
+        "material.plastic": 4,
+        "material.glass": 4
+      },
+      "seconds": 90,
+      "station": "machine.research_lab",
+      "purpose": "Advanced circuits, aluminum, servos, precision assembly",
+      "scope": "M7",
+      "status": "proposed"
+    },
+    {
+      "id": "technology.rail",
+      "tier": 5,
+      "prerequisites": [
+        "technology.freight",
+        "technology.grid"
+      ],
+      "cost": {
+        "material.steel_ingot": 12,
+        "component.motor": 4,
+        "component.basic_circuit": 4
+      },
+      "seconds": 100,
+      "station": "machine.research_lab",
+      "purpose": "Rail, block signal, locomotive and wagon",
+      "scope": "M9",
+      "status": "proposed"
+    },
+    {
+      "id": "technology.control",
+      "tier": 5,
+      "prerequisites": [
+        "technology.precision"
+      ],
+      "cost": {
+        "component.advanced_circuit": 4,
+        "component.servo": 2
+      },
+      "seconds": 100,
+      "station": "machine.research_lab",
+      "purpose": "Sensors, bounded declarative controller",
+      "scope": "M9",
+      "status": "proposed"
+    },
+    {
+      "id": "technology.civilization",
+      "tier": 6,
+      "prerequisites": [
+        "technology.rail",
+        "technology.control"
+      ],
+      "cost": {
+        "component.advanced_circuit": 8,
+        "component.machine_frame": 8,
+        "component.servo": 4
+      },
+      "seconds": 150,
+      "station": "machine.research_lab",
+      "purpose": "Regional grid, freight hub, research array",
+      "scope": "M9",
+      "status": "proposed"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe.iron_ingot",
+      "station": "machine.smelter",
+      "inputs": {
+        "resource.iron_ore": 4,
+        "resource.coal": 1
+      },
+      "outputs": {
+        "material.iron_ingot": 4
+      },
+      "seconds": 20,
+      "kw": 0,
+      "status": "proposed",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "test_id": "T-RECIPE-IRON_INGOT"
+    },
+    {
+      "id": "recipe.copper_ingot",
+      "station": "machine.smelter",
+      "inputs": {
+        "resource.copper_ore": 4,
+        "resource.coal": 1
+      },
+      "outputs": {
+        "material.copper_ingot": 4
+      },
+      "seconds": 20,
+      "kw": 0,
+      "status": "proposed",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "test_id": "T-RECIPE-COPPER_INGOT"
+    },
+    {
+      "id": "recipe.wire",
+      "station": "machine.workbench",
+      "inputs": {
+        "material.copper_ingot": 1
+      },
+      "outputs": {
+        "component.wire": 2
+      },
+      "seconds": 3,
+      "kw": 0,
+      "status": "proposed",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "test_id": "T-RECIPE-WIRE"
+    },
+    {
+      "id": "recipe.mechanical_parts_manual",
+      "station": "machine.workbench",
+      "inputs": {
+        "material.iron_ingot": 2,
+        "resource.scrap": 1
+      },
+      "outputs": {
+        "component.mechanical_parts": 1
+      },
+      "seconds": 12,
+      "kw": 0,
+      "status": "proposed",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "test_id": "T-RECIPE-MECHANICAL_PARTS_MANUAL"
+    },
+    {
+      "id": "recipe.mechanical_parts",
+      "station": "machine.assembler",
+      "inputs": {
+        "material.iron_ingot": 2
+      },
+      "outputs": {
+        "component.mechanical_parts": 1
+      },
+      "seconds": 6,
+      "kw": 4,
+      "status": "proposed",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "test_id": "T-RECIPE-MECHANICAL_PARTS"
+    },
+    {
+      "id": "recipe.basic_circuit",
+      "station": "machine.assembler",
+      "inputs": {
+        "material.iron_ingot": 1,
+        "component.wire": 2
+      },
+      "outputs": {
+        "component.basic_circuit": 1
+      },
+      "seconds": 8,
+      "kw": 4,
+      "status": "proposed",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "test_id": "T-RECIPE-BASIC_CIRCUIT"
+    },
+    {
+      "id": "recipe.conveyor_segment",
+      "station": "machine.workbench",
+      "inputs": {
+        "material.iron_ingot": 1,
+        "component.mechanical_parts": 1
+      },
+      "outputs": {
+        "component.conveyor_segment": 2
+      },
+      "seconds": 5,
+      "kw": 0,
+      "status": "proposed",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "test_id": "T-RECIPE-CONVEYOR_SEGMENT"
+    },
+    {
+      "id": "recipe.plank",
+      "station": "machine.sawmill",
+      "technology": "technology.fabrication",
+      "inputs": {
+        "resource.wood": 2
+      },
+      "outputs": {
+        "material.plank": 4
+      },
+      "seconds": 8,
+      "kw": 3,
+      "scope": "M7",
+      "test_id": "T-RECIPE-PLANK",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.iron_plate",
+      "station": "machine.press",
+      "technology": "technology.fabrication",
+      "inputs": {
+        "material.iron_ingot": 2
+      },
+      "outputs": {
+        "material.iron_plate": 2
+      },
+      "seconds": 6,
+      "kw": 5,
+      "scope": "M7",
+      "test_id": "T-RECIPE-IRON_PLATE",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.iron_rod",
+      "station": "machine.lathe",
+      "technology": "technology.fabrication",
+      "inputs": {
+        "material.iron_ingot": 1
+      },
+      "outputs": {
+        "material.iron_rod": 2
+      },
+      "seconds": 6,
+      "kw": 4,
+      "scope": "M7",
+      "test_id": "T-RECIPE-IRON_ROD",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.gear",
+      "station": "machine.lathe",
+      "technology": "technology.fabrication",
+      "inputs": {
+        "material.iron_rod": 2,
+        "material.iron_plate": 1
+      },
+      "outputs": {
+        "component.gear": 1
+      },
+      "seconds": 8,
+      "kw": 4,
+      "scope": "M7",
+      "test_id": "T-RECIPE-GEAR",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.mechanical_parts_advanced",
+      "station": "machine.assembler",
+      "technology": "technology.fabrication",
+      "inputs": {
+        "material.iron_plate": 1,
+        "material.iron_rod": 1
+      },
+      "outputs": {
+        "component.mechanical_parts": 2
+      },
+      "seconds": 8,
+      "kw": 4,
+      "scope": "M7",
+      "test_id": "T-RECIPE-MECHANICAL_PARTS_ADVANCED",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.machine_frame",
+      "station": "machine.assembler",
+      "technology": "technology.fabrication",
+      "inputs": {
+        "material.iron_plate": 4,
+        "component.mechanical_parts": 2
+      },
+      "outputs": {
+        "component.machine_frame": 1
+      },
+      "seconds": 10,
+      "kw": 4,
+      "scope": "M7",
+      "test_id": "T-RECIPE-MACHINE_FRAME",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.steel_ingot",
+      "station": "machine.alloy_furnace",
+      "technology": "technology.metallurgy",
+      "inputs": {
+        "material.iron_ingot": 4,
+        "resource.coal": 2
+      },
+      "outputs": {
+        "material.steel_ingot": 4
+      },
+      "seconds": 30,
+      "kw": 8,
+      "scope": "M7",
+      "test_id": "T-RECIPE-STEEL_INGOT",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.motor",
+      "station": "machine.assembler",
+      "technology": "technology.metallurgy",
+      "inputs": {
+        "material.steel_ingot": 2,
+        "component.wire": 4,
+        "component.gear": 1
+      },
+      "outputs": {
+        "component.motor": 1
+      },
+      "seconds": 12,
+      "kw": 4,
+      "scope": "M7",
+      "test_id": "T-RECIPE-MOTOR",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.pipe",
+      "station": "machine.press",
+      "technology": "technology.metallurgy",
+      "inputs": {
+        "material.steel_ingot": 2
+      },
+      "outputs": {
+        "component.pipe": 3
+      },
+      "seconds": 8,
+      "kw": 5,
+      "scope": "M7",
+      "test_id": "T-RECIPE-PIPE",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.glass",
+      "station": "machine.kiln",
+      "technology": "technology.metallurgy",
+      "inputs": {
+        "resource.silica": 4
+      },
+      "outputs": {
+        "material.glass": 4
+      },
+      "seconds": 24,
+      "kw": 6,
+      "scope": "M7",
+      "test_id": "T-RECIPE-GLASS",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.cement",
+      "station": "machine.kiln",
+      "technology": "technology.metallurgy",
+      "inputs": {
+        "resource.limestone": 4
+      },
+      "outputs": {
+        "material.cement": 3
+      },
+      "seconds": 24,
+      "kw": 6,
+      "scope": "M7",
+      "test_id": "T-RECIPE-CEMENT",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.concrete",
+      "station": "machine.concrete_mixer",
+      "technology": "technology.metallurgy",
+      "inputs": {
+        "resource.stone": 3,
+        "material.cement": 1,
+        "resource.water": 2
+      },
+      "outputs": {
+        "material.concrete": 4
+      },
+      "seconds": 15,
+      "kw": 3,
+      "scope": "M7",
+      "test_id": "T-RECIPE-CONCRETE",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.iron_ingot_electric",
+      "station": "machine.electric_furnace",
+      "technology": "technology.metallurgy",
+      "inputs": {
+        "resource.iron_ore": 4
+      },
+      "outputs": {
+        "material.iron_ingot": 4
+      },
+      "seconds": 15,
+      "kw": 6,
+      "scope": "M7",
+      "test_id": "T-RECIPE-IRON_INGOT_ELECTRIC",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.copper_ingot_electric",
+      "station": "machine.electric_furnace",
+      "technology": "technology.metallurgy",
+      "inputs": {
+        "resource.copper_ore": 4
+      },
+      "outputs": {
+        "material.copper_ingot": 4
+      },
+      "seconds": 15,
+      "kw": 6,
+      "scope": "M7",
+      "test_id": "T-RECIPE-COPPER_INGOT_ELECTRIC",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.plastic",
+      "station": "machine.refinery",
+      "technology": "technology.chemistry",
+      "inputs": {
+        "resource.crude_oil": 6
+      },
+      "outputs": {
+        "material.plastic": 4,
+        "material.refinery_residue": 1
+      },
+      "seconds": 25,
+      "kw": 10,
+      "scope": "M7",
+      "test_id": "T-RECIPE-PLASTIC",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.rubber",
+      "station": "machine.chemical_plant",
+      "technology": "technology.chemistry",
+      "inputs": {
+        "resource.crude_oil": 3,
+        "resource.sulfur": 1,
+        "resource.biomass": 2
+      },
+      "outputs": {
+        "material.rubber": 3,
+        "material.refinery_residue": 1
+      },
+      "seconds": 25,
+      "kw": 8,
+      "scope": "M7",
+      "test_id": "T-RECIPE-RUBBER",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.cable",
+      "station": "machine.assembler",
+      "technology": "technology.chemistry",
+      "inputs": {
+        "component.wire": 4,
+        "material.rubber": 1
+      },
+      "outputs": {
+        "component.cable": 4
+      },
+      "seconds": 8,
+      "kw": 4,
+      "scope": "M7",
+      "test_id": "T-RECIPE-CABLE",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.residue_reprocess",
+      "station": "machine.chemical_plant",
+      "technology": "technology.chemistry",
+      "inputs": {
+        "material.refinery_residue": 4,
+        "resource.biomass": 2
+      },
+      "outputs": {
+        "material.plastic": 1
+      },
+      "seconds": 30,
+      "kw": 8,
+      "scope": "M7",
+      "test_id": "T-RECIPE-RESIDUE_REPROCESS",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.aluminum_ingot",
+      "station": "machine.electric_furnace",
+      "technology": "technology.precision",
+      "inputs": {
+        "resource.bauxite": 4,
+        "resource.coal": 1
+      },
+      "outputs": {
+        "material.aluminum_ingot": 2
+      },
+      "seconds": 30,
+      "kw": 6,
+      "scope": "M7",
+      "test_id": "T-RECIPE-ALUMINUM_INGOT",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.rare_earth_concentrate",
+      "station": "machine.chemical_plant",
+      "technology": "technology.precision",
+      "inputs": {
+        "resource.rare_earth_ore": 4,
+        "resource.water": 2
+      },
+      "outputs": {
+        "material.rare_earth_concentrate": 2,
+        "material.refinery_residue": 1
+      },
+      "seconds": 30,
+      "kw": 8,
+      "scope": "M7",
+      "test_id": "T-RECIPE-RARE_EARTH_CONCENTRATE",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.advanced_circuit",
+      "station": "machine.precision_assembler",
+      "technology": "technology.precision",
+      "inputs": {
+        "component.basic_circuit": 2,
+        "material.glass": 1,
+        "material.plastic": 2,
+        "material.rare_earth_concentrate": 1
+      },
+      "outputs": {
+        "component.advanced_circuit": 1
+      },
+      "seconds": 20,
+      "kw": 10,
+      "scope": "M7",
+      "test_id": "T-RECIPE-ADVANCED_CIRCUIT",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.servo",
+      "station": "machine.precision_assembler",
+      "technology": "technology.precision",
+      "inputs": {
+        "component.motor": 1,
+        "material.aluminum_ingot": 2,
+        "component.advanced_circuit": 1
+      },
+      "outputs": {
+        "component.servo": 1
+      },
+      "seconds": 20,
+      "kw": 10,
+      "scope": "M7",
+      "test_id": "T-RECIPE-SERVO",
+      "status": "proposed"
+    },
+    {
+      "id": "recipe.sensor",
+      "station": "machine.precision_assembler",
+      "technology": "technology.control",
+      "inputs": {
+        "component.advanced_circuit": 1,
+        "material.glass": 1,
+        "component.cable": 2
+      },
+      "outputs": {
+        "component.sensor": 2
+      },
+      "seconds": 15,
+      "kw": 10,
+      "scope": "M9",
+      "test_id": "T-RECIPE-SENSOR",
+      "status": "proposed"
+    }
+  ],
+  "machines": [
+    {
+      "id": "machine.workbench",
+      "build_id": "build.workbench",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "feature": "F-004",
+      "cost": {
+        "resource.wood": 6,
+        "resource.stone": 4,
+        "resource.scrap": 2
+      },
+      "mode": "manual",
+      "footprint_cells": [
+        2,
+        1
+      ],
+      "dimensions_m": [
+        4,
+        1.2,
+        2
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            2,
+            0.65,
+            0
+          ]
+        }
+      ],
+      "max_demand_kw": 0,
+      "max_generation_kw": 0,
+      "input_slots": 8,
+      "output_slots": 4,
+      "brief": "Broad timber bench, vise and tool tray",
+      "asset_id": "asset.mesh.machine.workbench",
+      "ui": "ui.machine.manual",
+      "localization_key": "machine.workbench.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-WORKBENCH"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.smelter",
+      "build_id": "build.smelter",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "feature": "F-006",
+      "cost": {
+        "resource.stone": 12,
+        "resource.scrap": 4,
+        "resource.wood": 2
+      },
+      "mode": "batch",
+      "footprint_cells": [
+        2,
+        2
+      ],
+      "dimensions_m": [
+        4,
+        2.4,
+        4
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "fuel_in",
+          "type": "item",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            -0.5,
+            0.65,
+            2
+          ]
+        }
+      ],
+      "max_demand_kw": 0,
+      "max_generation_kw": 0,
+      "input_slots": 8,
+      "output_slots": 8,
+      "brief": "Insulated squat refractory furnace with visible feed and exhaust",
+      "asset_id": "asset.mesh.machine.smelter",
+      "ui": "ui.machine.batch",
+      "localization_key": "machine.smelter.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-SMELTER"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.generator",
+      "build_id": "build.generator",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "feature": "F-008",
+      "cost": {
+        "material.iron_ingot": 8,
+        "component.wire": 4,
+        "resource.scrap": 4
+      },
+      "mode": "generator",
+      "footprint_cells": [
+        2,
+        2
+      ],
+      "dimensions_m": [
+        4,
+        1.8,
+        4
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "fuel_in",
+          "type": "item",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            -0.5,
+            0.65,
+            2
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "out",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "max_demand_kw": 0,
+      "max_generation_kw": 10,
+      "input_slots": 0,
+      "output_slots": 0,
+      "brief": "Compact rugged fuel generator with flywheel guard and exhaust",
+      "asset_id": "asset.mesh.machine.generator",
+      "ui": "ui.machine.generator",
+      "localization_key": "machine.generator.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-GENERATOR"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.extractor",
+      "build_id": "build.extractor",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "feature": "F-006",
+      "cost": {
+        "material.iron_ingot": 6,
+        "component.wire": 2,
+        "resource.scrap": 3
+      },
+      "mode": "source",
+      "footprint_cells": [
+        2,
+        2
+      ],
+      "dimensions_m": [
+        4,
+        2.8,
+        4
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "max_demand_kw": 2,
+      "max_generation_kw": 0,
+      "input_slots": 0,
+      "output_slots": 4,
+      "brief": "Tripod drill head and rock-contact shaft",
+      "asset_id": "asset.mesh.machine.extractor",
+      "ui": "ui.machine.source",
+      "localization_key": "machine.extractor.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-EXTRACTOR"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.assembler",
+      "build_id": "build.assembler",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "feature": "F-007",
+      "cost": {
+        "material.iron_ingot": 8,
+        "component.wire": 4,
+        "resource.scrap": 4
+      },
+      "mode": "batch",
+      "footprint_cells": [
+        2,
+        2
+      ],
+      "dimensions_m": [
+        4,
+        2,
+        4
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "max_demand_kw": 4,
+      "max_generation_kw": 0,
+      "input_slots": 8,
+      "output_slots": 8,
+      "brief": "Enclosed reciprocating assembly head and product chute",
+      "asset_id": "asset.mesh.machine.assembler",
+      "ui": "ui.machine.batch",
+      "localization_key": "machine.assembler.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-ASSEMBLER"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.research_lab",
+      "build_id": "build.research_lab",
+      "technology": "technology.starter",
+      "scope": "M7",
+      "feature": "F-015",
+      "cost": {
+        "material.iron_ingot": 8,
+        "component.wire": 4,
+        "component.basic_circuit": 2,
+        "resource.scrap": 4
+      },
+      "mode": "research",
+      "footprint_cells": [
+        2,
+        2
+      ],
+      "dimensions_m": [
+        4,
+        2.2,
+        4
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "max_demand_kw": 2,
+      "max_generation_kw": 0,
+      "input_slots": 8,
+      "output_slots": 0,
+      "brief": "Sealed test bench, instrument panel and sample rack",
+      "asset_id": "asset.mesh.machine.research_lab",
+      "ui": "ui.machine.research",
+      "localization_key": "machine.research_lab.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-RESEARCH_LAB"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.press",
+      "build_id": "build.press",
+      "technology": "technology.fabrication",
+      "scope": "M7",
+      "feature": "F-016",
+      "cost": {
+        "material.iron_ingot": 8,
+        "component.mechanical_parts": 3,
+        "component.wire": 2
+      },
+      "mode": "batch",
+      "footprint_cells": [
+        2,
+        2
+      ],
+      "dimensions_m": [
+        4,
+        2.5,
+        4
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "max_demand_kw": 5,
+      "max_generation_kw": 0,
+      "input_slots": 8,
+      "output_slots": 8,
+      "brief": "Heavy C-frame and guarded ram",
+      "asset_id": "asset.mesh.machine.press",
+      "ui": "ui.machine.batch",
+      "localization_key": "machine.press.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-PRESS"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.lathe",
+      "build_id": "build.lathe",
+      "technology": "technology.fabrication",
+      "scope": "M7",
+      "feature": "F-016",
+      "cost": {
+        "material.iron_ingot": 8,
+        "component.mechanical_parts": 3,
+        "component.wire": 2
+      },
+      "mode": "batch",
+      "footprint_cells": [
+        2,
+        2
+      ],
+      "dimensions_m": [
+        4,
+        1.8,
+        4
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "max_demand_kw": 4,
+      "max_generation_kw": 0,
+      "input_slots": 8,
+      "output_slots": 8,
+      "brief": "Horizontal guarded spindle and tool carriage",
+      "asset_id": "asset.mesh.machine.lathe",
+      "ui": "ui.machine.batch",
+      "localization_key": "machine.lathe.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-LATHE"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.sawmill",
+      "build_id": "build.sawmill",
+      "technology": "technology.fabrication",
+      "scope": "M7",
+      "feature": "F-016",
+      "cost": {
+        "material.iron_ingot": 4,
+        "component.mechanical_parts": 2,
+        "resource.wood": 8
+      },
+      "mode": "batch",
+      "footprint_cells": [
+        3,
+        2
+      ],
+      "dimensions_m": [
+        6,
+        1.8,
+        4
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "max_demand_kw": 3,
+      "max_generation_kw": 0,
+      "input_slots": 8,
+      "output_slots": 8,
+      "brief": "Roller bed and enclosed saw housing",
+      "asset_id": "asset.mesh.machine.sawmill",
+      "ui": "ui.machine.batch",
+      "localization_key": "machine.sawmill.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-SAWMILL"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.survey_station",
+      "build_id": "build.survey_station",
+      "technology": "technology.survey",
+      "scope": "M7",
+      "feature": "F-021",
+      "cost": {
+        "material.iron_ingot": 4,
+        "component.wire": 4,
+        "component.basic_circuit": 2
+      },
+      "mode": "survey",
+      "footprint_cells": [
+        2,
+        1
+      ],
+      "dimensions_m": [
+        4,
+        2,
+        2
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            1
+          ]
+        }
+      ],
+      "max_demand_kw": 2,
+      "max_generation_kw": 0,
+      "input_slots": 0,
+      "output_slots": 0,
+      "brief": "Tripod sensor mast and field terminal",
+      "asset_id": "asset.mesh.machine.survey_station",
+      "ui": "ui.machine.survey",
+      "localization_key": "machine.survey_station.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-SURVEY_STATION"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.alloy_furnace",
+      "build_id": "build.alloy_furnace",
+      "technology": "technology.metallurgy",
+      "scope": "M7",
+      "feature": "F-016",
+      "cost": {
+        "material.iron_plate": 8,
+        "material.iron_rod": 4,
+        "component.mechanical_parts": 4,
+        "component.wire": 4
+      },
+      "mode": "batch",
+      "footprint_cells": [
+        3,
+        2
+      ],
+      "dimensions_m": [
+        6,
+        3.2,
+        4
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "max_demand_kw": 8,
+      "max_generation_kw": 0,
+      "input_slots": 8,
+      "output_slots": 8,
+      "brief": "Tall insulated crucible enclosure and pour channel",
+      "asset_id": "asset.mesh.machine.alloy_furnace",
+      "ui": "ui.machine.batch",
+      "localization_key": "machine.alloy_furnace.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-ALLOY_FURNACE"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.kiln",
+      "build_id": "build.kiln",
+      "technology": "technology.metallurgy",
+      "scope": "M7",
+      "feature": "F-016",
+      "cost": {
+        "material.iron_plate": 6,
+        "resource.stone": 12,
+        "component.mechanical_parts": 3,
+        "component.wire": 2
+      },
+      "mode": "batch",
+      "footprint_cells": [
+        3,
+        2
+      ],
+      "dimensions_m": [
+        6,
+        2.8,
+        4
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "max_demand_kw": 6,
+      "max_generation_kw": 0,
+      "input_slots": 8,
+      "output_slots": 8,
+      "brief": "Long insulated chamber and refractory doors",
+      "asset_id": "asset.mesh.machine.kiln",
+      "ui": "ui.machine.batch",
+      "localization_key": "machine.kiln.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-KILN"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.concrete_mixer",
+      "build_id": "build.concrete_mixer",
+      "technology": "technology.metallurgy",
+      "scope": "M7",
+      "feature": "F-016",
+      "cost": {
+        "material.iron_plate": 6,
+        "component.mechanical_parts": 3,
+        "component.wire": 2
+      },
+      "mode": "batch",
+      "footprint_cells": [
+        2,
+        2
+      ],
+      "dimensions_m": [
+        4,
+        2.3,
+        4
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        },
+        {
+          "id": "fluid_in",
+          "type": "fluid",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.4,
+            0.65
+          ]
+        }
+      ],
+      "max_demand_kw": 3,
+      "max_generation_kw": 0,
+      "input_slots": 8,
+      "output_slots": 8,
+      "brief": "Drum, stone hopper and water intake",
+      "asset_id": "asset.mesh.machine.concrete_mixer",
+      "ui": "ui.machine.batch",
+      "localization_key": "machine.concrete_mixer.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-CONCRETE_MIXER"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.electric_furnace",
+      "build_id": "build.electric_furnace",
+      "technology": "technology.metallurgy",
+      "scope": "M7",
+      "feature": "F-016",
+      "cost": {
+        "material.steel_ingot": 6,
+        "material.iron_plate": 4,
+        "component.wire": 4,
+        "component.mechanical_parts": 3
+      },
+      "mode": "batch",
+      "footprint_cells": [
+        2,
+        2
+      ],
+      "dimensions_m": [
+        4,
+        2.5,
+        4
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "max_demand_kw": 6,
+      "max_generation_kw": 0,
+      "input_slots": 8,
+      "output_slots": 8,
+      "brief": "Insulated electric chamber, bus terminals and vent",
+      "asset_id": "asset.mesh.machine.electric_furnace",
+      "ui": "ui.machine.batch",
+      "localization_key": "machine.electric_furnace.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-ELECTRIC_FURNACE"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.quarry",
+      "build_id": "build.quarry",
+      "technology": "technology.metallurgy",
+      "scope": "M7",
+      "feature": "F-016",
+      "cost": {
+        "material.steel_ingot": 8,
+        "component.machine_frame": 2,
+        "component.motor": 2,
+        "component.wire": 4
+      },
+      "mode": "source",
+      "footprint_cells": [
+        4,
+        4
+      ],
+      "dimensions_m": [
+        8,
+        4,
+        8
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            4,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            4
+          ]
+        }
+      ],
+      "max_demand_kw": 8,
+      "max_generation_kw": 0,
+      "input_slots": 0,
+      "output_slots": 4,
+      "brief": "Tracked stationary cutter gantry and rock chute",
+      "asset_id": "asset.mesh.machine.quarry",
+      "ui": "ui.machine.source",
+      "localization_key": "machine.quarry.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-QUARRY"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.deep_drill",
+      "build_id": "build.deep_drill",
+      "technology": "technology.metallurgy",
+      "scope": "M7",
+      "feature": "F-016",
+      "cost": {
+        "material.steel_ingot": 8,
+        "component.machine_frame": 2,
+        "component.motor": 2,
+        "component.wire": 4
+      },
+      "mode": "source",
+      "footprint_cells": [
+        3,
+        3
+      ],
+      "dimensions_m": [
+        6,
+        5,
+        6
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            3
+          ]
+        }
+      ],
+      "max_demand_kw": 8,
+      "max_generation_kw": 0,
+      "input_slots": 0,
+      "output_slots": 4,
+      "brief": "Tall drill tower and enclosed rotary drive",
+      "asset_id": "asset.mesh.machine.deep_drill",
+      "ui": "ui.machine.source",
+      "localization_key": "machine.deep_drill.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-DEEP_DRILL"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.substation",
+      "build_id": "build.substation",
+      "technology": "technology.grid",
+      "scope": "M7",
+      "feature": "F-018",
+      "cost": {
+        "material.steel_ingot": 4,
+        "component.wire": 8,
+        "component.basic_circuit": 2
+      },
+      "mode": "network",
+      "footprint_cells": [
+        2,
+        2
+      ],
+      "dimensions_m": [
+        4,
+        2.2,
+        4
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "bidirectional",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "max_demand_kw": 0,
+      "max_generation_kw": 0,
+      "input_slots": 0,
+      "output_slots": 0,
+      "brief": "Guarded busbars, breaker cabinet and insulators",
+      "asset_id": "asset.mesh.machine.substation",
+      "ui": "ui.machine.network",
+      "localization_key": "machine.substation.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-SUBSTATION"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.battery",
+      "build_id": "build.battery",
+      "technology": "technology.grid",
+      "scope": "M7",
+      "feature": "F-018",
+      "cost": {
+        "material.steel_ingot": 4,
+        "material.copper_ingot": 4,
+        "component.basic_circuit": 2,
+        "component.wire": 4
+      },
+      "mode": "energy_store",
+      "footprint_cells": [
+        2,
+        1
+      ],
+      "dimensions_m": [
+        4,
+        1.6,
+        2
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "bidirectional",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            1
+          ]
+        }
+      ],
+      "max_demand_kw": 0,
+      "max_generation_kw": 0,
+      "input_slots": 0,
+      "output_slots": 0,
+      "brief": "Sealed modular battery cabinet with charge display",
+      "asset_id": "asset.mesh.machine.battery",
+      "ui": "ui.machine.energy_store",
+      "localization_key": "machine.battery.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-BATTERY"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.wind_generator",
+      "build_id": "build.wind_generator",
+      "technology": "technology.grid",
+      "scope": "M7",
+      "feature": "F-018",
+      "cost": {
+        "material.steel_ingot": 10,
+        "component.motor": 2,
+        "component.wire": 6,
+        "component.machine_frame": 2
+      },
+      "mode": "generator",
+      "footprint_cells": [
+        3,
+        3
+      ],
+      "dimensions_m": [
+        6,
+        8,
+        6
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "out",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            3
+          ]
+        }
+      ],
+      "max_demand_kw": 0,
+      "max_generation_kw": 12,
+      "input_slots": 0,
+      "output_slots": 0,
+      "brief": "Lattice mast, three-blade rotor and service nacelle",
+      "asset_id": "asset.mesh.machine.wind_generator",
+      "ui": "ui.machine.generator",
+      "localization_key": "machine.wind_generator.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-WIND_GENERATOR"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.pump",
+      "build_id": "build.pump",
+      "technology": "technology.fluids",
+      "scope": "M7",
+      "feature": "F-019",
+      "cost": {
+        "material.steel_ingot": 2,
+        "component.motor": 1,
+        "component.pipe": 2
+      },
+      "mode": "fluid_source_or_transfer",
+      "footprint_cells": [
+        1,
+        1
+      ],
+      "dimensions_m": [
+        2,
+        1,
+        2
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            1
+          ]
+        },
+        {
+          "id": "fluid_in",
+          "type": "fluid",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -1,
+            0.4,
+            0
+          ]
+        },
+        {
+          "id": "fluid_out",
+          "type": "fluid",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            1,
+            0.4,
+            0
+          ]
+        }
+      ],
+      "max_demand_kw": 2,
+      "max_generation_kw": 0,
+      "input_slots": 0,
+      "output_slots": 0,
+      "brief": "Centrifugal pump casing and flange pair",
+      "asset_id": "asset.mesh.machine.pump",
+      "ui": "ui.machine.fluid_source_or_transfer",
+      "localization_key": "machine.pump.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-PUMP"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.pumpjack",
+      "build_id": "build.pumpjack",
+      "technology": "technology.fluids",
+      "scope": "M7",
+      "feature": "F-019",
+      "cost": {
+        "material.steel_ingot": 8,
+        "component.motor": 2,
+        "component.machine_frame": 2,
+        "component.pipe": 4
+      },
+      "mode": "fluid_source",
+      "footprint_cells": [
+        3,
+        3
+      ],
+      "dimensions_m": [
+        6,
+        4.5,
+        6
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "fluid_out",
+          "type": "fluid",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            3,
+            0.4,
+            0
+          ]
+        }
+      ],
+      "max_demand_kw": 5,
+      "max_generation_kw": 0,
+      "input_slots": 0,
+      "output_slots": 0,
+      "brief": "Counterweighted beam on guarded pedestal",
+      "asset_id": "asset.mesh.machine.pumpjack",
+      "ui": "ui.machine.fluid_source",
+      "localization_key": "machine.pumpjack.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-PUMPJACK"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.tank",
+      "build_id": "build.tank",
+      "technology": "technology.fluids",
+      "scope": "M7",
+      "feature": "F-019",
+      "cost": {
+        "material.steel_ingot": 6,
+        "component.pipe": 2
+      },
+      "mode": "fluid_store",
+      "footprint_cells": [
+        2,
+        2
+      ],
+      "dimensions_m": [
+        4,
+        3,
+        4
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "fluid_in",
+          "type": "fluid",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.4,
+            0
+          ]
+        },
+        {
+          "id": "fluid_out",
+          "type": "fluid",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            2,
+            0.4,
+            0
+          ]
+        }
+      ],
+      "max_demand_kw": 0,
+      "max_generation_kw": 0,
+      "input_slots": 0,
+      "output_slots": 0,
+      "brief": "Cylindrical bolted tank, level gauge and vent",
+      "asset_id": "asset.mesh.machine.tank",
+      "ui": "ui.machine.fluid_store",
+      "localization_key": "machine.tank.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-TANK"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.valve",
+      "build_id": "build.valve",
+      "technology": "technology.fluids",
+      "scope": "M7",
+      "feature": "F-019",
+      "cost": {
+        "material.steel_ingot": 2,
+        "component.pipe": 1
+      },
+      "mode": "fluid_network",
+      "footprint_cells": [
+        1,
+        1
+      ],
+      "dimensions_m": [
+        2,
+        0.8,
+        2
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "fluid_in",
+          "type": "fluid",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -1,
+            0.4,
+            0
+          ]
+        },
+        {
+          "id": "fluid_out",
+          "type": "fluid",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            1,
+            0.4,
+            0
+          ]
+        }
+      ],
+      "max_demand_kw": 0,
+      "max_generation_kw": 0,
+      "input_slots": 0,
+      "output_slots": 0,
+      "brief": "Flanged isolation valve and visible position handle",
+      "asset_id": "asset.mesh.machine.valve",
+      "ui": "ui.machine.fluid_network",
+      "localization_key": "machine.valve.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-VALVE"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.refinery",
+      "build_id": "build.refinery",
+      "technology": "technology.chemistry",
+      "scope": "M7",
+      "feature": "F-019",
+      "cost": {
+        "material.steel_ingot": 12,
+        "component.machine_frame": 4,
+        "component.motor": 2,
+        "component.pipe": 6,
+        "component.basic_circuit": 2
+      },
+      "mode": "batch",
+      "footprint_cells": [
+        4,
+        3
+      ],
+      "dimensions_m": [
+        8,
+        5,
+        6
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -4,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            4,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "fluid_in",
+          "type": "fluid",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -4,
+            0.4,
+            0.65
+          ]
+        }
+      ],
+      "max_demand_kw": 10,
+      "max_generation_kw": 0,
+      "input_slots": 8,
+      "output_slots": 8,
+      "brief": "Fractionating column, insulated manifold and residue bin",
+      "asset_id": "asset.mesh.machine.refinery",
+      "ui": "ui.machine.batch",
+      "localization_key": "machine.refinery.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-REFINERY"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.chemical_plant",
+      "build_id": "build.chemical_plant",
+      "technology": "technology.chemistry",
+      "scope": "M7",
+      "feature": "F-019",
+      "cost": {
+        "material.steel_ingot": 8,
+        "component.machine_frame": 2,
+        "component.pipe": 4,
+        "component.basic_circuit": 2
+      },
+      "mode": "batch",
+      "footprint_cells": [
+        3,
+        3
+      ],
+      "dimensions_m": [
+        6,
+        3.5,
+        6
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "fluid_in",
+          "type": "fluid",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -3,
+            0.4,
+            0.65
+          ]
+        }
+      ],
+      "max_demand_kw": 8,
+      "max_generation_kw": 0,
+      "input_slots": 8,
+      "output_slots": 8,
+      "brief": "Sealed process vessels, accessible gauges and containment tray",
+      "asset_id": "asset.mesh.machine.chemical_plant",
+      "ui": "ui.machine.batch",
+      "localization_key": "machine.chemical_plant.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-CHEMICAL_PLANT"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.precision_assembler",
+      "build_id": "build.precision_assembler",
+      "technology": "technology.precision",
+      "scope": "M7",
+      "feature": "F-016",
+      "cost": {
+        "material.steel_ingot": 8,
+        "component.machine_frame": 3,
+        "component.motor": 2,
+        "component.basic_circuit": 4,
+        "material.plastic": 4
+      },
+      "mode": "batch",
+      "footprint_cells": [
+        3,
+        2
+      ],
+      "dimensions_m": [
+        6,
+        2.5,
+        4
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "max_demand_kw": 10,
+      "max_generation_kw": 0,
+      "input_slots": 8,
+      "output_slots": 8,
+      "brief": "Enclosed multi-axis cell, inspection window and precision feeder",
+      "asset_id": "asset.mesh.machine.precision_assembler",
+      "ui": "ui.machine.batch",
+      "localization_key": "machine.precision_assembler.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-PRECISION_ASSEMBLER"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.freight_depot",
+      "build_id": "build.freight_depot",
+      "technology": "technology.freight",
+      "scope": "M7",
+      "feature": "F-024",
+      "cost": {
+        "material.steel_ingot": 8,
+        "component.machine_frame": 2,
+        "material.concrete": 8,
+        "component.basic_circuit": 2
+      },
+      "mode": "cargo",
+      "footprint_cells": [
+        4,
+        4
+      ],
+      "dimensions_m": [
+        8,
+        3.5,
+        8
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -4,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            4,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            4
+          ]
+        }
+      ],
+      "max_demand_kw": 3,
+      "max_generation_kw": 0,
+      "input_slots": 24,
+      "output_slots": 24,
+      "brief": "Loading bay canopy, dock bumpers and cargo console",
+      "asset_id": "asset.mesh.machine.freight_depot",
+      "ui": "ui.machine.cargo",
+      "localization_key": "machine.freight_depot.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-FREIGHT_DEPOT"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.rail_station",
+      "build_id": "build.rail_station",
+      "technology": "technology.rail",
+      "scope": "M9",
+      "feature": "F-030",
+      "cost": {
+        "material.steel_ingot": 16,
+        "component.machine_frame": 4,
+        "component.motor": 2,
+        "component.basic_circuit": 4,
+        "material.concrete": 12
+      },
+      "mode": "cargo",
+      "footprint_cells": [
+        6,
+        3
+      ],
+      "dimensions_m": [
+        12,
+        3.5,
+        6
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -6,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            6,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            3
+          ]
+        }
+      ],
+      "max_demand_kw": 5,
+      "max_generation_kw": 0,
+      "input_slots": 24,
+      "output_slots": 24,
+      "brief": "Long platform, guarded loader and signal cabinet",
+      "asset_id": "asset.mesh.machine.rail_station",
+      "ui": "ui.machine.cargo",
+      "localization_key": "machine.rail_station.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-RAIL_STATION"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "machine.controller",
+      "build_id": "build.controller",
+      "technology": "technology.control",
+      "scope": "M9",
+      "feature": "F-032",
+      "cost": {
+        "component.advanced_circuit": 2,
+        "component.servo": 1,
+        "component.cable": 2,
+        "material.steel_ingot": 2
+      },
+      "mode": "control",
+      "footprint_cells": [
+        1,
+        1
+      ],
+      "dimensions_m": [
+        2,
+        1.4,
+        2
+      ],
+      "clearance_m": 1,
+      "service_side": "front",
+      "ports": [
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            1
+          ]
+        },
+        {
+          "id": "control_in",
+          "type": "signal",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -1,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "control_out",
+          "type": "signal",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            1,
+            0.65,
+            0
+          ]
+        }
+      ],
+      "max_demand_kw": 1,
+      "max_generation_kw": 0,
+      "input_slots": 0,
+      "output_slots": 0,
+      "brief": "Sealed logic cabinet with labeled I/O status panel",
+      "asset_id": "asset.mesh.machine.controller",
+      "ui": "ui.machine.control",
+      "localization_key": "machine.controller.name",
+      "test_ids": [
+        "T-MACHINE-COMMON",
+        "T-MACHINE-CONTROLLER"
+      ],
+      "status": "proposed"
+    }
+  ],
+  "structures": [
+    {
+      "id": "build.foundation",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "feature": "F-005",
+      "kind": "foundation",
+      "dimensions_m": [
+        2,
+        0.3,
+        2
+      ],
+      "cost": {
+        "resource.wood": 4,
+        "resource.stone": 2
+      },
+      "asset_id": "asset.mesh.build.foundation",
+      "localization_key": "build.foundation.name",
+      "snap": "2m_grid",
+      "support_class": "heavy",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-FOUNDATION"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.wall",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "feature": "F-005",
+      "kind": "wall",
+      "dimensions_m": [
+        2,
+        2,
+        0.2
+      ],
+      "cost": {
+        "resource.wood": 3
+      },
+      "asset_id": "asset.mesh.build.wall",
+      "localization_key": "build.wall.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-WALL"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.opening",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "feature": "F-005",
+      "kind": "doorframe",
+      "dimensions_m": [
+        2,
+        2,
+        0.2
+      ],
+      "cost": {
+        "resource.wood": 4
+      },
+      "asset_id": "asset.mesh.build.opening",
+      "localization_key": "build.opening.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-OPENING"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.storage",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "feature": "F-004",
+      "kind": "container",
+      "dimensions_m": [
+        1,
+        1,
+        1
+      ],
+      "cost": {
+        "resource.wood": 6,
+        "resource.scrap": 2
+      },
+      "asset_id": "asset.mesh.build.storage",
+      "localization_key": "build.storage.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-STORAGE"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.power_node",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "feature": "F-008",
+      "kind": "power",
+      "dimensions_m": [
+        0.4,
+        2.5,
+        0.4
+      ],
+      "cost": {
+        "resource.wood": 2,
+        "component.wire": 1
+      },
+      "asset_id": "asset.mesh.build.power_node",
+      "localization_key": "build.power_node.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-POWER_NODE"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.conveyor",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "feature": "F-007",
+      "kind": "belt",
+      "dimensions_m": [
+        2,
+        0.65,
+        0.6
+      ],
+      "cost": {
+        "component.conveyor_segment": 1
+      },
+      "asset_id": "asset.mesh.build.conveyor",
+      "localization_key": "build.conveyor.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-CONVEYOR"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.obstacle",
+      "technology": "technology.starter",
+      "scope": "M6",
+      "feature": "F-012",
+      "kind": "barrier",
+      "dimensions_m": [
+        2,
+        1.1,
+        0.5
+      ],
+      "cost": {
+        "resource.wood": 4,
+        "resource.stone": 2
+      },
+      "asset_id": "asset.mesh.build.obstacle",
+      "localization_key": "build.obstacle.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-OBSTACLE"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.timber_roof",
+      "technology": "technology.fabrication",
+      "scope": "M7",
+      "feature": "F-014",
+      "kind": "roof",
+      "dimensions_m": [
+        2,
+        0.25,
+        2
+      ],
+      "cost": {
+        "material.plank": 4
+      },
+      "asset_id": "asset.mesh.build.timber_roof",
+      "localization_key": "build.timber_roof.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-TIMBER_ROOF"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.timber_stairs",
+      "technology": "technology.fabrication",
+      "scope": "M7",
+      "feature": "F-014",
+      "kind": "access",
+      "dimensions_m": [
+        2,
+        2,
+        2
+      ],
+      "cost": {
+        "material.plank": 5
+      },
+      "asset_id": "asset.mesh.build.timber_stairs",
+      "localization_key": "build.timber_stairs.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-TIMBER_STAIRS"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.stone_foundation",
+      "technology": "technology.fabrication",
+      "scope": "M7",
+      "feature": "F-014",
+      "kind": "foundation",
+      "dimensions_m": [
+        2,
+        0.4,
+        2
+      ],
+      "cost": {
+        "resource.stone": 8
+      },
+      "asset_id": "asset.mesh.build.stone_foundation",
+      "localization_key": "build.stone_foundation.name",
+      "snap": "2m_grid",
+      "support_class": "heavy",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-STONE_FOUNDATION"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.metal_floor",
+      "technology": "technology.metallurgy",
+      "scope": "M7",
+      "feature": "F-014",
+      "kind": "floor",
+      "dimensions_m": [
+        2,
+        0.2,
+        2
+      ],
+      "cost": {
+        "material.steel_ingot": 3,
+        "material.iron_plate": 2
+      },
+      "asset_id": "asset.mesh.build.metal_floor",
+      "localization_key": "build.metal_floor.name",
+      "snap": "2m_grid",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-METAL_FLOOR"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.metal_wall",
+      "technology": "technology.metallurgy",
+      "scope": "M7",
+      "feature": "F-014",
+      "kind": "wall",
+      "dimensions_m": [
+        2,
+        2,
+        0.2
+      ],
+      "cost": {
+        "material.steel_ingot": 3,
+        "material.iron_plate": 2
+      },
+      "asset_id": "asset.mesh.build.metal_wall",
+      "localization_key": "build.metal_wall.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-METAL_WALL"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.column",
+      "technology": "technology.metallurgy",
+      "scope": "M7",
+      "feature": "F-014",
+      "kind": "support",
+      "dimensions_m": [
+        0.35,
+        2,
+        0.35
+      ],
+      "cost": {
+        "material.steel_ingot": 2
+      },
+      "asset_id": "asset.mesh.build.column",
+      "localization_key": "build.column.name",
+      "snap": "compatible_socket",
+      "support_class": "heavy",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-COLUMN"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.beam",
+      "technology": "technology.metallurgy",
+      "scope": "M7",
+      "feature": "F-014",
+      "kind": "support",
+      "dimensions_m": [
+        2,
+        0.3,
+        0.3
+      ],
+      "cost": {
+        "material.steel_ingot": 2
+      },
+      "asset_id": "asset.mesh.build.beam",
+      "localization_key": "build.beam.name",
+      "snap": "compatible_socket",
+      "support_class": "heavy",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-BEAM"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.ramp",
+      "technology": "technology.metallurgy",
+      "scope": "M7",
+      "feature": "F-014",
+      "kind": "access",
+      "dimensions_m": [
+        2,
+        2,
+        4
+      ],
+      "cost": {
+        "material.steel_ingot": 4,
+        "material.iron_plate": 2
+      },
+      "asset_id": "asset.mesh.build.ramp",
+      "localization_key": "build.ramp.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-RAMP"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.catwalk",
+      "technology": "technology.metallurgy",
+      "scope": "M7",
+      "feature": "F-014",
+      "kind": "access",
+      "dimensions_m": [
+        2,
+        0.2,
+        1
+      ],
+      "cost": {
+        "material.steel_ingot": 2,
+        "material.iron_plate": 1
+      },
+      "asset_id": "asset.mesh.build.catwalk",
+      "localization_key": "build.catwalk.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-CATWALK"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.reinforced_foundation",
+      "technology": "technology.metallurgy",
+      "scope": "M7",
+      "feature": "F-014",
+      "kind": "foundation",
+      "dimensions_m": [
+        2,
+        0.5,
+        2
+      ],
+      "cost": {
+        "material.concrete": 6,
+        "material.steel_ingot": 2
+      },
+      "asset_id": "asset.mesh.build.reinforced_foundation",
+      "localization_key": "build.reinforced_foundation.name",
+      "snap": "2m_grid",
+      "support_class": "heavy",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-REINFORCED_FOUNDATION"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.gate",
+      "technology": "technology.metallurgy",
+      "scope": "M7",
+      "feature": "F-014",
+      "kind": "access",
+      "dimensions_m": [
+        4,
+        3,
+        0.3
+      ],
+      "cost": {
+        "material.steel_ingot": 6,
+        "component.motor": 1
+      },
+      "asset_id": "asset.mesh.build.gate",
+      "localization_key": "build.gate.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-GATE"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.window",
+      "technology": "technology.metallurgy",
+      "scope": "M7",
+      "feature": "F-014",
+      "kind": "wall",
+      "dimensions_m": [
+        2,
+        2,
+        0.2
+      ],
+      "cost": {
+        "material.steel_ingot": 2,
+        "material.glass": 2
+      },
+      "asset_id": "asset.mesh.build.window",
+      "localization_key": "build.window.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-WINDOW"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.bulk_storage",
+      "technology": "technology.fabrication",
+      "scope": "M7",
+      "feature": "F-017",
+      "kind": "container",
+      "dimensions_m": [
+        2,
+        2,
+        2
+      ],
+      "cost": {
+        "material.iron_plate": 6,
+        "component.machine_frame": 1
+      },
+      "asset_id": "asset.mesh.build.bulk_storage",
+      "localization_key": "build.bulk_storage.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-BULK_STORAGE"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.belt_splitter",
+      "technology": "technology.fabrication",
+      "scope": "M7",
+      "feature": "F-017",
+      "kind": "belt",
+      "dimensions_m": [
+        2,
+        0.65,
+        2
+      ],
+      "cost": {
+        "material.iron_plate": 2,
+        "component.mechanical_parts": 2
+      },
+      "asset_id": "asset.mesh.build.belt_splitter",
+      "localization_key": "build.belt_splitter.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-BELT_SPLITTER"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.belt_merger",
+      "technology": "technology.fabrication",
+      "scope": "M7",
+      "feature": "F-017",
+      "kind": "belt",
+      "dimensions_m": [
+        2,
+        0.65,
+        2
+      ],
+      "cost": {
+        "material.iron_plate": 2,
+        "component.mechanical_parts": 2
+      },
+      "asset_id": "asset.mesh.build.belt_merger",
+      "localization_key": "build.belt_merger.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-BELT_MERGER"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.belt_filter",
+      "technology": "technology.fabrication",
+      "scope": "M7",
+      "feature": "F-017",
+      "kind": "belt",
+      "dimensions_m": [
+        2,
+        0.65,
+        1
+      ],
+      "cost": {
+        "material.iron_plate": 2,
+        "component.mechanical_parts": 1,
+        "component.basic_circuit": 1
+      },
+      "asset_id": "asset.mesh.build.belt_filter",
+      "localization_key": "build.belt_filter.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-BELT_FILTER"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.belt_lift",
+      "technology": "technology.fabrication",
+      "scope": "M7",
+      "feature": "F-017",
+      "kind": "belt",
+      "dimensions_m": [
+        1,
+        2,
+        1
+      ],
+      "cost": {
+        "material.iron_plate": 4,
+        "component.mechanical_parts": 2
+      },
+      "asset_id": "asset.mesh.build.belt_lift",
+      "localization_key": "build.belt_lift.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-BELT_LIFT"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.belt_support",
+      "technology": "technology.fabrication",
+      "scope": "M7",
+      "feature": "F-017",
+      "kind": "support",
+      "dimensions_m": [
+        0.4,
+        1,
+        0.4
+      ],
+      "cost": {
+        "material.iron_rod": 2
+      },
+      "asset_id": "asset.mesh.build.belt_support",
+      "localization_key": "build.belt_support.name",
+      "snap": "compatible_socket",
+      "support_class": "heavy",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-BELT_SUPPORT"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.switch",
+      "technology": "technology.grid",
+      "scope": "M7",
+      "feature": "F-018",
+      "kind": "power",
+      "dimensions_m": [
+        0.5,
+        1,
+        0.5
+      ],
+      "cost": {
+        "material.steel_ingot": 1,
+        "component.wire": 2
+      },
+      "asset_id": "asset.mesh.build.switch",
+      "localization_key": "build.switch.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-SWITCH"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.pipe_segment",
+      "technology": "technology.fluids",
+      "scope": "M7",
+      "feature": "F-019",
+      "kind": "fluid",
+      "dimensions_m": [
+        2,
+        0.25,
+        0.25
+      ],
+      "cost": {
+        "component.pipe": 1
+      },
+      "asset_id": "asset.mesh.build.pipe_segment",
+      "localization_key": "build.pipe_segment.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-PIPE_SEGMENT"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.road_segment",
+      "technology": "technology.freight",
+      "scope": "M7",
+      "feature": "F-024",
+      "kind": "road",
+      "dimensions_m": [
+        4,
+        0.2,
+        4
+      ],
+      "cost": {
+        "material.concrete": 4,
+        "resource.stone": 4
+      },
+      "asset_id": "asset.mesh.build.road_segment",
+      "localization_key": "build.road_segment.name",
+      "snap": "path_anchor",
+      "support_class": "heavy",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-ROAD_SEGMENT"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.claim_marker",
+      "technology": "technology.metallurgy",
+      "scope": "M8",
+      "feature": "F-025",
+      "kind": "claim",
+      "dimensions_m": [
+        0.5,
+        1.5,
+        0.5
+      ],
+      "cost": {
+        "material.steel_ingot": 2,
+        "component.basic_circuit": 1
+      },
+      "asset_id": "asset.mesh.build.claim_marker",
+      "localization_key": "build.claim_marker.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-CLAIM_MARKER"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.alarm",
+      "technology": "technology.grid",
+      "scope": "M8",
+      "feature": "F-028",
+      "kind": "utility",
+      "dimensions_m": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "cost": {
+        "component.basic_circuit": 1,
+        "component.wire": 2
+      },
+      "asset_id": "asset.mesh.build.alarm",
+      "localization_key": "build.alarm.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-ALARM"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.light",
+      "technology": "technology.grid",
+      "scope": "M7",
+      "feature": "F-018",
+      "kind": "utility",
+      "dimensions_m": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "cost": {
+        "material.glass": 1,
+        "component.wire": 2
+      },
+      "asset_id": "asset.mesh.build.light",
+      "localization_key": "build.light.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-LIGHT"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.rail_segment",
+      "technology": "technology.rail",
+      "scope": "M9",
+      "feature": "F-030",
+      "kind": "rail",
+      "dimensions_m": [
+        4,
+        0.2,
+        2
+      ],
+      "cost": {
+        "material.steel_ingot": 4,
+        "material.concrete": 2
+      },
+      "asset_id": "asset.mesh.build.rail_segment",
+      "localization_key": "build.rail_segment.name",
+      "snap": "path_anchor",
+      "support_class": "heavy",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-RAIL_SEGMENT"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.rail_signal",
+      "technology": "technology.rail",
+      "scope": "M9",
+      "feature": "F-030",
+      "kind": "rail",
+      "dimensions_m": [
+        0.5,
+        2,
+        0.5
+      ],
+      "cost": {
+        "material.steel_ingot": 1,
+        "component.basic_circuit": 1,
+        "component.wire": 2
+      },
+      "asset_id": "asset.mesh.build.rail_signal",
+      "localization_key": "build.rail_signal.name",
+      "snap": "path_anchor",
+      "support_class": "heavy",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-RAIL_SIGNAL"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "build.sensor_block",
+      "technology": "technology.control",
+      "scope": "M9",
+      "feature": "F-032",
+      "kind": "control",
+      "dimensions_m": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "cost": {
+        "component.sensor": 1,
+        "component.cable": 1
+      },
+      "asset_id": "asset.mesh.build.sensor_block",
+      "localization_key": "build.sensor_block.name",
+      "snap": "compatible_socket",
+      "support_class": "standard",
+      "test_ids": [
+        "T-BUILD-COMMON",
+        "T-BUILD-SENSOR_BLOCK"
+      ],
+      "status": "proposed"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle.utility_cart",
+      "technology": "technology.freight",
+      "scope": "M7",
+      "cost": {
+        "material.steel_ingot": 4,
+        "component.motor": 1,
+        "component.machine_frame": 1
+      },
+      "dimensions_m": [
+        2.4,
+        1.8,
+        3.6
+      ],
+      "cargo_slots": 16,
+      "max_speed_mps": 12,
+      "feature": "F-024",
+      "asset_id": "asset.mesh.vehicle.utility_cart",
+      "localization_key": "vehicle.utility_cart.name",
+      "test_ids": [
+        "T-CARGO-COMMON",
+        "T-VEHICLE-UTILITY_CART"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "vehicle.freight_truck",
+      "technology": "technology.freight",
+      "scope": "M7",
+      "cost": {
+        "material.steel_ingot": 12,
+        "component.motor": 3,
+        "component.machine_frame": 3,
+        "component.basic_circuit": 2
+      },
+      "dimensions_m": [
+        3,
+        3,
+        7
+      ],
+      "cargo_slots": 48,
+      "max_speed_mps": 20,
+      "feature": "F-024",
+      "asset_id": "asset.mesh.vehicle.freight_truck",
+      "localization_key": "vehicle.freight_truck.name",
+      "test_ids": [
+        "T-CARGO-COMMON",
+        "T-VEHICLE-FREIGHT_TRUCK"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "vehicle.locomotive",
+      "technology": "technology.rail",
+      "scope": "M9",
+      "cost": {
+        "material.steel_ingot": 24,
+        "component.motor": 6,
+        "component.machine_frame": 5,
+        "component.basic_circuit": 4
+      },
+      "dimensions_m": [
+        3,
+        4,
+        12
+      ],
+      "cargo_slots": 8,
+      "max_speed_mps": 25,
+      "feature": "F-030",
+      "asset_id": "asset.mesh.vehicle.locomotive",
+      "localization_key": "vehicle.locomotive.name",
+      "test_ids": [
+        "T-CARGO-COMMON",
+        "T-VEHICLE-LOCOMOTIVE"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "vehicle.freight_wagon",
+      "technology": "technology.rail",
+      "scope": "M9",
+      "cost": {
+        "material.steel_ingot": 14,
+        "component.machine_frame": 3,
+        "material.concrete": 2
+      },
+      "dimensions_m": [
+        3,
+        3.4,
+        10
+      ],
+      "cargo_slots": 96,
+      "max_speed_mps": 0,
+      "feature": "F-030",
+      "asset_id": "asset.mesh.vehicle.freight_wagon",
+      "localization_key": "vehicle.freight_wagon.name",
+      "test_ids": [
+        "T-CARGO-COMMON",
+        "T-VEHICLE-FREIGHT_WAGON"
+      ],
+      "status": "proposed"
+    }
+  ],
+  "assets": [
+    {
+      "id": "asset.icon.resource.wood",
+      "for": "resource.wood",
+      "kind": "icon",
+      "brief": "Timber; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.resource.stone",
+      "for": "resource.stone",
+      "kind": "icon",
+      "brief": "Stone; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.resource.iron_ore",
+      "for": "resource.iron_ore",
+      "kind": "icon",
+      "brief": "Iron ore; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.resource.copper_ore",
+      "for": "resource.copper_ore",
+      "kind": "icon",
+      "brief": "Copper ore; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.resource.coal",
+      "for": "resource.coal",
+      "kind": "icon",
+      "brief": "Coal; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.resource.scrap",
+      "for": "resource.scrap",
+      "kind": "icon",
+      "brief": "Scrap; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.resource.water",
+      "for": "resource.water",
+      "kind": "icon",
+      "brief": "Water; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.resource.silica",
+      "for": "resource.silica",
+      "kind": "icon",
+      "brief": "Silica; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.resource.limestone",
+      "for": "resource.limestone",
+      "kind": "icon",
+      "brief": "Limestone; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.resource.sulfur",
+      "for": "resource.sulfur",
+      "kind": "icon",
+      "brief": "Sulfur; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.resource.crude_oil",
+      "for": "resource.crude_oil",
+      "kind": "icon",
+      "brief": "Crude oil; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.resource.biomass",
+      "for": "resource.biomass",
+      "kind": "icon",
+      "brief": "Biomass; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.resource.bauxite",
+      "for": "resource.bauxite",
+      "kind": "icon",
+      "brief": "Bauxite; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.resource.rare_earth_ore",
+      "for": "resource.rare_earth_ore",
+      "kind": "icon",
+      "brief": "Rare-earth ore; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.material.iron_ingot",
+      "for": "material.iron_ingot",
+      "kind": "icon",
+      "brief": "Iron ingot; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.material.copper_ingot",
+      "for": "material.copper_ingot",
+      "kind": "icon",
+      "brief": "Copper ingot; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.material.iron_plate",
+      "for": "material.iron_plate",
+      "kind": "icon",
+      "brief": "Iron plate; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.material.iron_rod",
+      "for": "material.iron_rod",
+      "kind": "icon",
+      "brief": "Iron rod; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.material.plank",
+      "for": "material.plank",
+      "kind": "icon",
+      "brief": "Plank; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.material.steel_ingot",
+      "for": "material.steel_ingot",
+      "kind": "icon",
+      "brief": "Steel ingot; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.material.glass",
+      "for": "material.glass",
+      "kind": "icon",
+      "brief": "Glass; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.material.concrete",
+      "for": "material.concrete",
+      "kind": "icon",
+      "brief": "Concrete; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.material.rubber",
+      "for": "material.rubber",
+      "kind": "icon",
+      "brief": "Rubber; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.material.plastic",
+      "for": "material.plastic",
+      "kind": "icon",
+      "brief": "Polymer; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.material.aluminum_ingot",
+      "for": "material.aluminum_ingot",
+      "kind": "icon",
+      "brief": "Aluminum ingot; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.material.rare_earth_concentrate",
+      "for": "material.rare_earth_concentrate",
+      "kind": "icon",
+      "brief": "Rare-earth concentrate; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.material.cement",
+      "for": "material.cement",
+      "kind": "icon",
+      "brief": "Cement; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.material.refinery_residue",
+      "for": "material.refinery_residue",
+      "kind": "icon",
+      "brief": "Refinery residue; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.component.mechanical_parts",
+      "for": "component.mechanical_parts",
+      "kind": "icon",
+      "brief": "Mechanical parts; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.component.wire",
+      "for": "component.wire",
+      "kind": "icon",
+      "brief": "Wire; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.component.basic_circuit",
+      "for": "component.basic_circuit",
+      "kind": "icon",
+      "brief": "Basic circuit; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.component.conveyor_segment",
+      "for": "component.conveyor_segment",
+      "kind": "icon",
+      "brief": "Conveyor segment; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.component.gear",
+      "for": "component.gear",
+      "kind": "icon",
+      "brief": "Gear; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.component.cable",
+      "for": "component.cable",
+      "kind": "icon",
+      "brief": "Insulated cable; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.component.motor",
+      "for": "component.motor",
+      "kind": "icon",
+      "brief": "Motor; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.component.machine_frame",
+      "for": "component.machine_frame",
+      "kind": "icon",
+      "brief": "Machine frame; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.component.pipe",
+      "for": "component.pipe",
+      "kind": "icon",
+      "brief": "Pipe; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.component.advanced_circuit",
+      "for": "component.advanced_circuit",
+      "kind": "icon",
+      "brief": "Advanced circuit; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.component.servo",
+      "for": "component.servo",
+      "kind": "icon",
+      "brief": "Servo; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.icon.component.sensor",
+      "for": "component.sensor",
+      "kind": "icon",
+      "brief": "Sensor; readable at 32 px; distinct silhouette; no text baked in",
+      "deliverables": [
+        "editable source",
+        "RGBA 256px master",
+        "64px and 32px runtime variants"
+      ],
+      "scope": "M9",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.workbench",
+      "for": "machine.workbench",
+      "kind": "machine_bundle",
+      "brief": "Broad timber bench, vise and tool tray",
+      "dimensions_m": [
+        4,
+        1.2,
+        2
+      ],
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            2,
+            0.65,
+            0
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.smelter",
+      "for": "machine.smelter",
+      "kind": "machine_bundle",
+      "brief": "Insulated squat refractory furnace with visible feed and exhaust",
+      "dimensions_m": [
+        4,
+        2.4,
+        4
+      ],
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "fuel_in",
+          "type": "item",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            -0.5,
+            0.65,
+            2
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.generator",
+      "for": "machine.generator",
+      "kind": "machine_bundle",
+      "brief": "Compact rugged fuel generator with flywheel guard and exhaust",
+      "dimensions_m": [
+        4,
+        1.8,
+        4
+      ],
+      "ports": [
+        {
+          "id": "fuel_in",
+          "type": "item",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            -0.5,
+            0.65,
+            2
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "out",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.extractor",
+      "for": "machine.extractor",
+      "kind": "machine_bundle",
+      "brief": "Tripod drill head and rock-contact shaft",
+      "dimensions_m": [
+        4,
+        2.8,
+        4
+      ],
+      "ports": [
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.assembler",
+      "for": "machine.assembler",
+      "kind": "machine_bundle",
+      "brief": "Enclosed reciprocating assembly head and product chute",
+      "dimensions_m": [
+        4,
+        2,
+        4
+      ],
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.research_lab",
+      "for": "machine.research_lab",
+      "kind": "machine_bundle",
+      "brief": "Sealed test bench, instrument panel and sample rack",
+      "dimensions_m": [
+        4,
+        2.2,
+        4
+      ],
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.press",
+      "for": "machine.press",
+      "kind": "machine_bundle",
+      "brief": "Heavy C-frame and guarded ram",
+      "dimensions_m": [
+        4,
+        2.5,
+        4
+      ],
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.lathe",
+      "for": "machine.lathe",
+      "kind": "machine_bundle",
+      "brief": "Horizontal guarded spindle and tool carriage",
+      "dimensions_m": [
+        4,
+        1.8,
+        4
+      ],
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.sawmill",
+      "for": "machine.sawmill",
+      "kind": "machine_bundle",
+      "brief": "Roller bed and enclosed saw housing",
+      "dimensions_m": [
+        6,
+        1.8,
+        4
+      ],
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.survey_station",
+      "for": "machine.survey_station",
+      "kind": "machine_bundle",
+      "brief": "Tripod sensor mast and field terminal",
+      "dimensions_m": [
+        4,
+        2,
+        2
+      ],
+      "ports": [
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            1
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.alloy_furnace",
+      "for": "machine.alloy_furnace",
+      "kind": "machine_bundle",
+      "brief": "Tall insulated crucible enclosure and pour channel",
+      "dimensions_m": [
+        6,
+        3.2,
+        4
+      ],
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.kiln",
+      "for": "machine.kiln",
+      "kind": "machine_bundle",
+      "brief": "Long insulated chamber and refractory doors",
+      "dimensions_m": [
+        6,
+        2.8,
+        4
+      ],
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.concrete_mixer",
+      "for": "machine.concrete_mixer",
+      "kind": "machine_bundle",
+      "brief": "Drum, stone hopper and water intake",
+      "dimensions_m": [
+        4,
+        2.3,
+        4
+      ],
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        },
+        {
+          "id": "fluid_in",
+          "type": "fluid",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.4,
+            0.65
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.electric_furnace",
+      "for": "machine.electric_furnace",
+      "kind": "machine_bundle",
+      "brief": "Insulated electric chamber, bus terminals and vent",
+      "dimensions_m": [
+        4,
+        2.5,
+        4
+      ],
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            2,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.quarry",
+      "for": "machine.quarry",
+      "kind": "machine_bundle",
+      "brief": "Tracked stationary cutter gantry and rock chute",
+      "dimensions_m": [
+        8,
+        4,
+        8
+      ],
+      "ports": [
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            4,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            4
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.deep_drill",
+      "for": "machine.deep_drill",
+      "kind": "machine_bundle",
+      "brief": "Tall drill tower and enclosed rotary drive",
+      "dimensions_m": [
+        6,
+        5,
+        6
+      ],
+      "ports": [
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            3
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.substation",
+      "for": "machine.substation",
+      "kind": "machine_bundle",
+      "brief": "Guarded busbars, breaker cabinet and insulators",
+      "dimensions_m": [
+        4,
+        2.2,
+        4
+      ],
+      "ports": [
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "bidirectional",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.battery",
+      "for": "machine.battery",
+      "kind": "machine_bundle",
+      "brief": "Sealed modular battery cabinet with charge display",
+      "dimensions_m": [
+        4,
+        1.6,
+        2
+      ],
+      "ports": [
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "bidirectional",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            1
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.wind_generator",
+      "for": "machine.wind_generator",
+      "kind": "machine_bundle",
+      "brief": "Lattice mast, three-blade rotor and service nacelle",
+      "dimensions_m": [
+        6,
+        8,
+        6
+      ],
+      "ports": [
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "out",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            3
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.pump",
+      "for": "machine.pump",
+      "kind": "machine_bundle",
+      "brief": "Centrifugal pump casing and flange pair",
+      "dimensions_m": [
+        2,
+        1,
+        2
+      ],
+      "ports": [
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            1
+          ]
+        },
+        {
+          "id": "fluid_in",
+          "type": "fluid",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -1,
+            0.4,
+            0
+          ]
+        },
+        {
+          "id": "fluid_out",
+          "type": "fluid",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            1,
+            0.4,
+            0
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.pumpjack",
+      "for": "machine.pumpjack",
+      "kind": "machine_bundle",
+      "brief": "Counterweighted beam on guarded pedestal",
+      "dimensions_m": [
+        6,
+        4.5,
+        6
+      ],
+      "ports": [
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "fluid_out",
+          "type": "fluid",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            3,
+            0.4,
+            0
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.tank",
+      "for": "machine.tank",
+      "kind": "machine_bundle",
+      "brief": "Cylindrical bolted tank, level gauge and vent",
+      "dimensions_m": [
+        4,
+        3,
+        4
+      ],
+      "ports": [
+        {
+          "id": "fluid_in",
+          "type": "fluid",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -2,
+            0.4,
+            0
+          ]
+        },
+        {
+          "id": "fluid_out",
+          "type": "fluid",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            2,
+            0.4,
+            0
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.valve",
+      "for": "machine.valve",
+      "kind": "machine_bundle",
+      "brief": "Flanged isolation valve and visible position handle",
+      "dimensions_m": [
+        2,
+        0.8,
+        2
+      ],
+      "ports": [
+        {
+          "id": "fluid_in",
+          "type": "fluid",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -1,
+            0.4,
+            0
+          ]
+        },
+        {
+          "id": "fluid_out",
+          "type": "fluid",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            1,
+            0.4,
+            0
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.refinery",
+      "for": "machine.refinery",
+      "kind": "machine_bundle",
+      "brief": "Fractionating column, insulated manifold and residue bin",
+      "dimensions_m": [
+        8,
+        5,
+        6
+      ],
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -4,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            4,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "fluid_in",
+          "type": "fluid",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -4,
+            0.4,
+            0.65
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.chemical_plant",
+      "for": "machine.chemical_plant",
+      "kind": "machine_bundle",
+      "brief": "Sealed process vessels, accessible gauges and containment tray",
+      "dimensions_m": [
+        6,
+        3.5,
+        6
+      ],
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "fluid_in",
+          "type": "fluid",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -3,
+            0.4,
+            0.65
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.precision_assembler",
+      "for": "machine.precision_assembler",
+      "kind": "machine_bundle",
+      "brief": "Enclosed multi-axis cell, inspection window and precision feeder",
+      "dimensions_m": [
+        6,
+        2.5,
+        4
+      ],
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            3,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            2
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.freight_depot",
+      "for": "machine.freight_depot",
+      "kind": "machine_bundle",
+      "brief": "Loading bay canopy, dock bumpers and cargo console",
+      "dimensions_m": [
+        8,
+        3.5,
+        8
+      ],
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -4,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            4,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            4
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.rail_station",
+      "for": "machine.rail_station",
+      "kind": "machine_bundle",
+      "brief": "Long platform, guarded loader and signal cabinet",
+      "dimensions_m": [
+        12,
+        3.5,
+        6
+      ],
+      "ports": [
+        {
+          "id": "item_in",
+          "type": "item",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -6,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "item_out",
+          "type": "item",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            6,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            3
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M9",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.machine.controller",
+      "for": "machine.controller",
+      "kind": "machine_bundle",
+      "brief": "Sealed logic cabinet with labeled I/O status panel",
+      "dimensions_m": [
+        2,
+        1.4,
+        2
+      ],
+      "ports": [
+        {
+          "id": "power",
+          "type": "power",
+          "direction": "in",
+          "side": "rear",
+          "position_m": [
+            0.5,
+            1,
+            1
+          ]
+        },
+        {
+          "id": "control_in",
+          "type": "signal",
+          "direction": "in",
+          "side": "left",
+          "position_m": [
+            -1,
+            0.65,
+            0
+          ]
+        },
+        {
+          "id": "control_out",
+          "type": "signal",
+          "direction": "out",
+          "side": "right",
+          "position_m": [
+            1,
+            0.65,
+            0
+          ]
+        }
+      ],
+      "deliverables": [
+        "editable mesh/material source",
+        "runtime mesh LOD0/1/2",
+        "simplified collision",
+        "socket metadata",
+        "UV/PBR textures",
+        "icon",
+        "state animation set",
+        "state audio set",
+        "VFX hooks",
+        "runtime inspection captures"
+      ],
+      "scope": "M9",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.foundation",
+      "for": "build.foundation",
+      "kind": "structure_bundle",
+      "brief": "foundation; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        0.3,
+        2
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.wall",
+      "for": "build.wall",
+      "kind": "structure_bundle",
+      "brief": "wall; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        2,
+        0.2
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.opening",
+      "for": "build.opening",
+      "kind": "structure_bundle",
+      "brief": "doorframe; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        2,
+        0.2
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.storage",
+      "for": "build.storage",
+      "kind": "structure_bundle",
+      "brief": "container; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        1,
+        1,
+        1
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.power_node",
+      "for": "build.power_node",
+      "kind": "structure_bundle",
+      "brief": "power; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        0.4,
+        2.5,
+        0.4
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.conveyor",
+      "for": "build.conveyor",
+      "kind": "structure_bundle",
+      "brief": "belt; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        0.65,
+        0.6
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.obstacle",
+      "for": "build.obstacle",
+      "kind": "structure_bundle",
+      "brief": "barrier; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        1.1,
+        0.5
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M6",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.timber_roof",
+      "for": "build.timber_roof",
+      "kind": "structure_bundle",
+      "brief": "roof; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        0.25,
+        2
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.timber_stairs",
+      "for": "build.timber_stairs",
+      "kind": "structure_bundle",
+      "brief": "access; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        2,
+        2
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.stone_foundation",
+      "for": "build.stone_foundation",
+      "kind": "structure_bundle",
+      "brief": "foundation; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        0.4,
+        2
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.metal_floor",
+      "for": "build.metal_floor",
+      "kind": "structure_bundle",
+      "brief": "floor; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        0.2,
+        2
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.metal_wall",
+      "for": "build.metal_wall",
+      "kind": "structure_bundle",
+      "brief": "wall; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        2,
+        0.2
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.column",
+      "for": "build.column",
+      "kind": "structure_bundle",
+      "brief": "support; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        0.35,
+        2,
+        0.35
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.beam",
+      "for": "build.beam",
+      "kind": "structure_bundle",
+      "brief": "support; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        0.3,
+        0.3
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.ramp",
+      "for": "build.ramp",
+      "kind": "structure_bundle",
+      "brief": "access; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        2,
+        4
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.catwalk",
+      "for": "build.catwalk",
+      "kind": "structure_bundle",
+      "brief": "access; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        0.2,
+        1
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.reinforced_foundation",
+      "for": "build.reinforced_foundation",
+      "kind": "structure_bundle",
+      "brief": "foundation; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        0.5,
+        2
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.gate",
+      "for": "build.gate",
+      "kind": "structure_bundle",
+      "brief": "access; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        4,
+        3,
+        0.3
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.window",
+      "for": "build.window",
+      "kind": "structure_bundle",
+      "brief": "wall; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        2,
+        0.2
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.bulk_storage",
+      "for": "build.bulk_storage",
+      "kind": "structure_bundle",
+      "brief": "container; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        2,
+        2
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.belt_splitter",
+      "for": "build.belt_splitter",
+      "kind": "structure_bundle",
+      "brief": "belt; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        0.65,
+        2
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.belt_merger",
+      "for": "build.belt_merger",
+      "kind": "structure_bundle",
+      "brief": "belt; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        0.65,
+        2
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.belt_filter",
+      "for": "build.belt_filter",
+      "kind": "structure_bundle",
+      "brief": "belt; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        0.65,
+        1
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.belt_lift",
+      "for": "build.belt_lift",
+      "kind": "structure_bundle",
+      "brief": "belt; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        1,
+        2,
+        1
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.belt_support",
+      "for": "build.belt_support",
+      "kind": "structure_bundle",
+      "brief": "support; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        0.4,
+        1,
+        0.4
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.switch",
+      "for": "build.switch",
+      "kind": "structure_bundle",
+      "brief": "power; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        0.5,
+        1,
+        0.5
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.pipe_segment",
+      "for": "build.pipe_segment",
+      "kind": "structure_bundle",
+      "brief": "fluid; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        2,
+        0.25,
+        0.25
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.road_segment",
+      "for": "build.road_segment",
+      "kind": "structure_bundle",
+      "brief": "road; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        4,
+        0.2,
+        4
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.claim_marker",
+      "for": "build.claim_marker",
+      "kind": "structure_bundle",
+      "brief": "claim; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        0.5,
+        1.5,
+        0.5
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M8",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.alarm",
+      "for": "build.alarm",
+      "kind": "structure_bundle",
+      "brief": "utility; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M8",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.light",
+      "for": "build.light",
+      "kind": "structure_bundle",
+      "brief": "utility; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.rail_segment",
+      "for": "build.rail_segment",
+      "kind": "structure_bundle",
+      "brief": "rail; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        4,
+        0.2,
+        2
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M9",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.rail_signal",
+      "for": "build.rail_signal",
+      "kind": "structure_bundle",
+      "brief": "rail; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        0.5,
+        2,
+        0.5
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M9",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.build.sensor_block",
+      "for": "build.sensor_block",
+      "kind": "structure_bundle",
+      "brief": "control; original modular industrial frontier design; compatible snap seams",
+      "dimensions_m": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "deliverables": [
+        "editable mesh/material",
+        "runtime mesh LOD0/1/2",
+        "collision/sockets",
+        "icon",
+        "placement preview",
+        "damage/repair variant",
+        "runtime inspection captures"
+      ],
+      "scope": "M9",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.vehicle.utility_cart",
+      "for": "vehicle.utility_cart",
+      "kind": "vehicle_bundle",
+      "brief": "utility cart; rugged industrial silhouette and legible cargo access",
+      "dimensions_m": [
+        2.4,
+        1.8,
+        3.6
+      ],
+      "deliverables": [
+        "editable rigged mesh and materials",
+        "LOD0/1/2",
+        "collision",
+        "wheel/door/cargo sockets",
+        "movement and interaction animations",
+        "engine and handling sounds",
+        "icon",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.vehicle.freight_truck",
+      "for": "vehicle.freight_truck",
+      "kind": "vehicle_bundle",
+      "brief": "freight truck; rugged industrial silhouette and legible cargo access",
+      "dimensions_m": [
+        3,
+        3,
+        7
+      ],
+      "deliverables": [
+        "editable rigged mesh and materials",
+        "LOD0/1/2",
+        "collision",
+        "wheel/door/cargo sockets",
+        "movement and interaction animations",
+        "engine and handling sounds",
+        "icon",
+        "runtime inspection captures"
+      ],
+      "scope": "M7",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.vehicle.locomotive",
+      "for": "vehicle.locomotive",
+      "kind": "vehicle_bundle",
+      "brief": "locomotive; rugged industrial silhouette and legible cargo access",
+      "dimensions_m": [
+        3,
+        4,
+        12
+      ],
+      "deliverables": [
+        "editable rigged mesh and materials",
+        "LOD0/1/2",
+        "collision",
+        "wheel/door/cargo sockets",
+        "movement and interaction animations",
+        "engine and handling sounds",
+        "icon",
+        "runtime inspection captures"
+      ],
+      "scope": "M9",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    },
+    {
+      "id": "asset.mesh.vehicle.freight_wagon",
+      "for": "vehicle.freight_wagon",
+      "kind": "vehicle_bundle",
+      "brief": "freight wagon; rugged industrial silhouette and legible cargo access",
+      "dimensions_m": [
+        3,
+        3.4,
+        10
+      ],
+      "deliverables": [
+        "editable rigged mesh and materials",
+        "LOD0/1/2",
+        "collision",
+        "wheel/door/cargo sockets",
+        "movement and interaction animations",
+        "engine and handling sounds",
+        "icon",
+        "runtime inspection captures"
+      ],
+      "scope": "M9",
+      "rights_status": "not_generated",
+      "status": "brief_only",
+      "quality_gate": "D-33/23/24; actual runtime evidence required"
+    }
+  ],
+  "validation": {
+    "method": "static reachability assuming all raw sources accessible in appropriate tiers; not a quantity, world placement or power simulation",
+    "rounds": [
+      [
+        "machine.workbench",
+        "machine.smelter",
+        "recipe.iron_ingot",
+        "recipe.copper_ingot",
+        "recipe.wire",
+        "recipe.mechanical_parts_manual",
+        "recipe.conveyor_segment"
+      ],
+      [
+        "machine.generator",
+        "machine.extractor",
+        "machine.assembler",
+        "recipe.mechanical_parts",
+        "recipe.basic_circuit"
+      ],
+      [
+        "machine.research_lab",
+        "technology.fabrication",
+        "technology.survey"
+      ],
+      [
+        "machine.press",
+        "machine.lathe",
+        "machine.sawmill",
+        "machine.survey_station",
+        "recipe.plank",
+        "recipe.iron_plate",
+        "recipe.iron_rod",
+        "recipe.gear",
+        "recipe.mechanical_parts_advanced",
+        "recipe.machine_frame",
+        "technology.metallurgy"
+      ],
+      [
+        "machine.alloy_furnace",
+        "machine.kiln",
+        "machine.concrete_mixer",
+        "recipe.steel_ingot",
+        "recipe.motor",
+        "recipe.pipe",
+        "recipe.glass",
+        "recipe.cement",
+        "recipe.concrete",
+        "technology.grid",
+        "technology.freight",
+        "technology.fluids",
+        "technology.chemistry",
+        "technology.rail"
+      ],
+      [
+        "machine.electric_furnace",
+        "machine.quarry",
+        "machine.deep_drill",
+        "machine.substation",
+        "machine.battery",
+        "machine.wind_generator",
+        "machine.pump",
+        "machine.pumpjack",
+        "machine.tank",
+        "machine.valve",
+        "machine.refinery",
+        "machine.chemical_plant",
+        "machine.freight_depot",
+        "machine.rail_station",
+        "recipe.iron_ingot_electric",
+        "recipe.copper_ingot_electric",
+        "recipe.plastic",
+        "recipe.rubber",
+        "recipe.cable",
+        "recipe.residue_reprocess",
+        "technology.precision"
+      ],
+      [
+        "machine.precision_assembler",
+        "recipe.aluminum_ingot",
+        "recipe.rare_earth_concentrate",
+        "recipe.advanced_circuit",
+        "recipe.servo",
+        "technology.control",
+        "technology.civilization"
+      ],
+      [
+        "machine.controller",
+        "recipe.sensor"
+      ]
+    ],
+    "reachable_items": 40,
+    "reachable_technologies": 12,
+    "reachable_machines": 29,
+    "reachable_recipes": 30
+  }
+}

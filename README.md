@@ -3,7 +3,7 @@
 **Project:** Wild Fusion  
 **Repository:** `MrWizard94-Compile/Wild-Fusion`  
 **Repository purpose:** Canonical product, game-design, technical, and production-planning documentation.  
-**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.8 and supporting specifications.  
+**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.9 and supporting specifications.  
 **Status:** Preproduction planning; no engine, networking stack, content scale, or production milestone is approved solely by these documents.
 
 ## Vision
@@ -99,3 +99,13 @@ These are proposed successors/extensions, not a planning freeze or proof of exec
 - [Source-index manifest](planning/source-index/manifest.v0.1.json), [requirement candidates](planning/requirements.v0.1.json), [feature candidates](planning/features.v0.1.json), [first-playable balance fixture](planning/first-playable-balance.v0.1.json).
 
 All are planning drafts, not approved mechanics or implementation evidence.
+
+## Planning increment v0.9
+
+- [Autonomy addendum v0.9](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.9.md)
+- [32 Industrial content and research catalog](docs/32_INDUSTRIAL_CONTENT_AND_RESEARCH_CATALOG_v0.1.md)
+- [33 Machine behavior and spatial contracts](docs/33_MACHINE_BEHAVIOR_AND_SPATIAL_CONTRACTS_v0.1.md)
+- [34 Construction, transport and asset briefs](docs/34_CONSTRUCTION_TRANSPORT_AND_ASSET_BRIEFS_v0.1.md)
+- [Structured industrial catalog](planning/industrial-catalog.v0.1.json)
+
+Candidate definitions only; no production lock or implementation evidence.

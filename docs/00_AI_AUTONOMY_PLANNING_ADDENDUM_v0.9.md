@@ -1,0 +1,6 @@
+# Wild Fusion — AI-native planning increment v0.9
+**Date:** 2026-12-08 | **Status:** Draft. No implementation or production authorization.
+
+[32 industrial content and research catalog](32_INDUSTRIAL_CONTENT_AND_RESEARCH_CATALOG_v0.1.md), [33 machine behavior and spatial contracts](33_MACHINE_BEHAVIOR_AND_SPATIAL_CONTRACTS_v0.1.md), [34 construction/transport/assets](34_CONSTRUCTION_TRANSPORT_AND_ASSET_BRIEFS_v0.1.md), [industrial catalog JSON](../planning/industrial-catalog.v0.1.json).
+
+Candidate numerical definitions: 40 items, 12 tech, 30 recipes, 29 machines, 34 non-machine builds, 4 vehicles, 107 asset briefs. Prior first-playable fixture unchanged; values not approved. Static reference, power-rating and station/tech/item reachability checks performed during authoring; no runtime validation, world feasibility, balance, asset or playtest evidence. Explicit M6 bootstrap and lab before research avoids circular unlocks; candidate raw samples assumed accessible. Remaining: full requirement disposition, exact world/POI/fauna/equipment/UX/UI/audio content, further economic and system contracts, visual concepts, budgets, executable tests and work-package registry. PLAN-004 advanced but not complete; PLAN-002 and other gates remain open. No game code before PLAN-010.

@@ -155,3 +155,7 @@ Read [v0.7 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.7.md), [proposed charte
 ## AI-native planning increment v0.8
 
 Read [v0.8 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.8.md), [28 source inventory](28_SOURCE_INVENTORY_AND_REQUIREMENT_NORMALIZATION_v0.1.md), [29 feature scope](29_FULL_RELEASE_FEATURE_SCOPE_AND_PLAYER_JOURNEY_v0.1.md), [30 balance fixture](30_FIRST_PLAYABLE_BOOTSTRAP_AND_BALANCE_FIXTURE_v0.1.md) and [31 content identity](31_CONTENT_INVENTORY_AND_WORLD_IDENTITY_v0.1.md). The structured source index and candidates in planning/ do not supersede canonical requirements; no freeze or implementation authorization.
+
+## AI-native planning increment v0.9
+
+Read [v0.9 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.9.md), [32 industrial content](32_INDUSTRIAL_CONTENT_AND_RESEARCH_CATALOG_v0.1.md), [33 machine contracts](33_MACHINE_BEHAVIOR_AND_SPATIAL_CONTRACTS_v0.1.md), [34 construction, transport and assets](34_CONSTRUCTION_TRANSPORT_AND_ASSET_BRIEFS_v0.1.md) and the [structured catalog](../planning/industrial-catalog.v0.1.json). M6 fixture remains unchanged; all additions are draft, not implementation authorization.
