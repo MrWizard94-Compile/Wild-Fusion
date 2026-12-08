@@ -215,3 +215,5 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 ## AI-native planning increment v0.17
 
 [63 Combat and society requirements](63_COMBAT_AND_SOCIETY_REQUIREMENT_NORMALIZATION_v0.1.md). Draft.
+
+[64 equipment/repair](64_DAMAGE_EQUIPMENT_AND_REPAIR_CONTRACT_v0.1.md), [65 claims/contest/recovery](65_CLAIM_CONTEST_AND_DEATH_RECOVERY_CONTRACT_v0.1.md). Proposed only.
