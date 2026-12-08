@@ -1,0 +1,897 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_semantic_mapping_not_acceptance",
+  "input_commit": "86d949efddac7a0678ecc6bda9a634e86fcafb8a",
+  "inputs": [
+    {
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2"
+    },
+    {
+      "path": "planning/m11-task-packets.v0.1.json",
+      "blob": "c2ccc995e63f99a4b1740a2ff86fb62f22507abc"
+    },
+    {
+      "path": "planning/endgame-task-packets.v0.1.json",
+      "blob": "ce3780e6920279504de851c79c0e9578f22ded15"
+    },
+    {
+      "path": "planning/m11-acceptance-coverage.v0.1.json",
+      "blob": "bf33536e7c4e7c15cfcce28853949c10c76d6dac"
+    },
+    {
+      "path": "planning/endgame-acceptance-coverage.v0.1.json",
+      "blob": "084ce8a0d27286a2d488b2579b3b6ba37737ec42"
+    },
+    {
+      "path": "planning/obligation-parent-inventory.v0.1.json",
+      "blob": "cfed24646d5f2f4d05192ffd0af904a0f36a2029"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "WP-F-036/OUT-01",
+      "parent": "WP-F-036",
+      "statement": "Full progression, regression, accessibility, performance, content rights, release package",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/57/outputs/0"
+      },
+      "work_ids": [
+        "M11P-F-036-001-A",
+        "M11P-F-036-002-A",
+        "M11P-F-036-003-A",
+        "M11P-F-036-004-A",
+        "M11P-F-036-005-A",
+        "M11P-F-036-006-A"
+      ],
+      "review_ids": [
+        "M11P-F-036-001-B",
+        "M11P-F-036-002-B",
+        "M11P-F-036-003-B",
+        "M11P-F-036-004-B",
+        "M11P-F-036-005-B",
+        "M11P-F-036-006-B"
+      ],
+      "case_ids": [
+        "REL-001",
+        "REL-003",
+        "M9-009",
+        "M9-013",
+        "M9-007",
+        "M9-008",
+        "M10-001",
+        "M10-002",
+        "M10-003",
+        "M10-004",
+        "M10-005"
+      ],
+      "phase": "M11; REL-001 preview only",
+      "positive_oracle": "Actual full frozen progression, all three project benefits, mandatory regressions, accessible tasks, capable visual/audio review, measured supported performance, file rights and private installable artifacts; zero unresolved critical/severe for final 1.0.",
+      "negative_control": "missing stage/asset, unauthorized scope cut, placeholder, unsupported enjoyment/hardware claim, missing rights, severe defect or public release claim",
+      "required_evidence": "freeze manifest, build/content/package hashes, case/slot/rights/quality/performance dossier and independent verdict",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-036/OUT-02",
+      "parent": "WP-F-036",
+      "statement": "versioned interfaces and failure/recovery contract",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/57/outputs/1"
+      },
+      "work_ids": [
+        "M11P-F-036-001-A",
+        "M11P-F-036-002-A",
+        "M11P-F-036-003-A",
+        "M11P-F-036-004-A",
+        "M11P-F-036-005-A",
+        "M11P-F-036-006-A"
+      ],
+      "review_ids": [
+        "M11P-F-036-001-B",
+        "M11P-F-036-002-B",
+        "M11P-F-036-003-B",
+        "M11P-F-036-004-B",
+        "M11P-F-036-005-B",
+        "M11P-F-036-006-B"
+      ],
+      "case_ids": [
+        "REL-001",
+        "REL-003"
+      ],
+      "phase": "M11 preparation",
+      "positive_oracle": "Versioned release quality, compatibility and evidence invalidation contract; approved threshold and authority, bounded defect fix, rollback and private artifact handoff.",
+      "negative_control": "candidate treated as frozen, stale receipt, unapproved threshold, QA writes outside lease or implied assent",
+      "required_evidence": "versioned manifest, compatibility diff, evidence invalidation links, recovery/review receipts",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-036/OUT-03",
+      "parent": "WP-F-036",
+      "statement": "unit/integration cases and runtime evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/57/outputs/2"
+      },
+      "work_ids": [
+        "M11P-F-036-001-A",
+        "M11P-F-036-002-A",
+        "M11P-F-036-003-A",
+        "M11P-F-036-004-A",
+        "M11P-F-036-005-A",
+        "M11P-F-036-006-A"
+      ],
+      "review_ids": [
+        "M11P-F-036-001-B",
+        "M11P-F-036-002-B",
+        "M11P-F-036-003-B",
+        "M11P-F-036-004-B",
+        "M11P-F-036-005-B",
+        "M11P-F-036-006-B"
+      ],
+      "case_ids": [
+        "REL-001",
+        "REL-003",
+        "M9-009",
+        "M9-013",
+        "M9-007",
+        "M9-008",
+        "M10-001",
+        "M10-002",
+        "M10-003",
+        "M10-004",
+        "M10-005"
+      ],
+      "phase": "M11 preparation",
+      "positive_oracle": "Actual applicable tests and prior regression receipts current on exact candidate; distinct capable reviewer reproduces critical negative controls; retain raw failures.",
+      "negative_control": "skipped mandatory case, pooled performance hides failure, self-review or synthetic-only client proof",
+      "required_evidence": "case applicability, commands, environment/seed/hashes, raw logs/captures, defects and reviewer",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-1101/OUT-01",
+      "parent": "WP-1101",
+      "statement": "Complete solo and group journey evidence, quality rubrics, bug/regression closure",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/79/outputs/0"
+      },
+      "work_ids": [
+        "M11P-1101-007-A",
+        "M11P-1101-008-A",
+        "M11P-1101-009-A",
+        "M11P-1101-010-A",
+        "M11P-1101-011-A",
+        "M11P-1101-012-A",
+        "M11P-1101-013-A",
+        "M11P-1101-014-A"
+      ],
+      "review_ids": [
+        "M11P-1101-007-B",
+        "M11P-1101-008-B",
+        "M11P-1101-009-B",
+        "M11P-1101-010-B",
+        "M11P-1101-011-B",
+        "M11P-1101-012-B",
+        "M11P-1101-013-B",
+        "M11P-1101-014-B"
+      ],
+      "case_ids": [
+        "REL-001",
+        "REL-003",
+        "M9-009",
+        "M9-013",
+        "M9-007",
+        "M9-008",
+        "M8-009",
+        "M9-005",
+        "M9-010",
+        "M10-005"
+      ],
+      "phase": "REL-003 owner; REL-001 preview",
+      "positive_oracle": "Actual fresh solo/group seven-stage journeys, prepared/return evidence separate, alternate route and recovery, all seven comparator scenes, accessible tasks/locale and capable audio/visual review; REL-003 measures each scene on real hardware with three runs; verified defect fixes.",
+      "negative_control": "prepared session substituted for fresh, missing project, mandatory PvP, text-only aesthetic verdict, unmeasured tier, hidden severe defect",
+      "required_evidence": "journey seed/person-minutes, actual input/captures/mix, raw per-scene timing/peak memory/device, bug reproducer/fix/independent rerun",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-1102/OUT-01",
+      "parent": "WP-1102",
+      "statement": "Versioned installable client/server artifacts",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/80/outputs/0"
+      },
+      "work_ids": [
+        "M11P-1102-015-A",
+        "M11P-1102-017-A"
+      ],
+      "review_ids": [
+        "M11P-1102-015-B",
+        "M11P-1102-017-B"
+      ],
+      "case_ids": [
+        "M10-003",
+        "REL-001"
+      ],
+      "phase": "private M11",
+      "positive_oracle": "Private installable client/server artifacts from pinned reviewed source/toolchain/content/dependencies; immutable digests; clean supported OS install/update/join/uninstall and backup/restore/rollback on exact package; record independent rebuild differences.",
+      "negative_control": "artifact mismatch, unsupported OS, unverified signing, failed install/restore, lost user save or public upload",
+      "required_evidence": "artifact index/hashes, build logs/toolchain lock, rebuild comparison, install/restore/rollback receipts",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-1102/OUT-02",
+      "parent": "WP-1102",
+      "statement": "rights, manifests, docs and release checklist",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/80/outputs/1"
+      },
+      "work_ids": [
+        "M11P-1102-016-A",
+        "M11P-1102-018-A",
+        "M11P-1102-019-A"
+      ],
+      "review_ids": [
+        "M11P-1102-016-B",
+        "M11P-1102-018-B",
+        "M11P-1102-019-B"
+      ],
+      "case_ids": [
+        "REL-001",
+        "M9-008",
+        "M10-003",
+        "M10-001"
+      ],
+      "phase": "private M11; qualified external review where required",
+      "positive_oracle": "Every shipped file and reuse/dependency traceable to provenance, license obligations/notices and rights; verified operator/player docs and commands, known limits/defects, secret scan and handoff.",
+      "negative_control": "unknown rights, missing notice, leaked credential/private logs, stale docs, unsupported claim",
+      "required_evidence": "file inventory, rights evidence and unresolved items, docs rehearsal, scan and private handoff digest",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "G-M11/OUT-01",
+      "parent": "G-M11",
+      "statement": "Private release-ready candidate, explicit EA vs 1.0 distinction",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/81/outputs/0"
+      },
+      "work_ids": [
+        "M11P-G-M11-020-A",
+        "M11P-G-M11-021-A",
+        "M11P-G-M11-022-A"
+      ],
+      "review_ids": [
+        "M11P-G-M11-020-B",
+        "M11P-G-M11-021-B",
+        "M11P-G-M11-022-B"
+      ],
+      "case_ids": [
+        "REL-001",
+        "REL-003",
+        "M9-009",
+        "M9-013",
+        "M10-002",
+        "M10-003"
+      ],
+      "phase": "G-M11 private; REL-001 preview",
+      "positive_oracle": "Private candidate binds accepted WP-F-036, WP-1102, current WP-1101 and exact compatible artifacts; applicable prior evidence and independent rehearsal; distinct EA/1.0 labels; stricter candidate defect policy only if accepted.",
+      "negative_control": "missing predecessor/evidence, incompatible candidate, unresolved critical/severe under applicable policy, premature final or public claim",
+      "required_evidence": "private verdict, hashes, prior gate/case records, defect policy and reviewer",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "G-1.0/OUT-01",
+      "parent": "G-1.0",
+      "statement": "Accepted full frozen scope and quality evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/82/outputs/0"
+      },
+      "work_ids": [
+        "ENDP-G-1.0-001-A",
+        "ENDP-G-1.0-002-A",
+        "ENDP-G-1.0-003-A",
+        "ENDP-G-1.0-004-A",
+        "ENDP-G-1.0-005-A",
+        "ENDP-G-1.0-006-A",
+        "ENDP-G-1.0-007-A"
+      ],
+      "review_ids": [
+        "ENDP-G-1.0-001-B",
+        "ENDP-G-1.0-002-B",
+        "ENDP-G-1.0-003-B",
+        "ENDP-G-1.0-004-B",
+        "ENDP-G-1.0-005-B",
+        "ENDP-G-1.0-006-B",
+        "ENDP-G-1.0-007-B"
+      ],
+      "case_ids": [
+        "REL-001",
+        "REL-003",
+        "M9-009",
+        "M9-013",
+        "M10-002",
+        "M10-003",
+        "M10-004",
+        "M10-001",
+        "M9-008"
+      ],
+      "phase": "G-1.0 owns REL-001; REL-003 receipt/rerun",
+      "positive_oracle": "Final REL-001: exact accepted frozen feature/definition/asset/variant/requirement and mandatory test manifest; all applicable gates current, progression, quality, stability, compatibility, rights, security; zero unresolved critical/severe; deferred content not prerequisite.",
+      "negative_control": "inventory treated as freeze, missing gate/case/asset, stale evidence, severity waiver by score, mandatory REL-002 or unauthorized scope",
+      "required_evidence": "freeze/conditional decisions, complete gate/evidence manifest, raw tests, independent audit and defect record",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "G-1.0/OUT-02",
+      "parent": "G-1.0",
+      "statement": "verified release readiness, not publication",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/82/outputs/1"
+      },
+      "work_ids": [
+        "ENDP-G-1.0-002-A",
+        "ENDP-G-1.0-005-A",
+        "ENDP-G-1.0-006-A",
+        "ENDP-G-1.0-007-A"
+      ],
+      "review_ids": [
+        "ENDP-G-1.0-002-B",
+        "ENDP-G-1.0-005-B",
+        "ENDP-G-1.0-006-B",
+        "ENDP-G-1.0-007-B"
+      ],
+      "case_ids": [
+        "REL-001",
+        "REL-003"
+      ],
+      "phase": "G-1.0 internal only",
+      "positive_oracle": "Independent final private 1.0 verdict binds exact installable candidate and frozen scope, current evidence and limitations; separate D-39 external status.",
+      "negative_control": "EA called 1.0, readiness called published, missing external authority mislabeled as internal proof or mismatched digest",
+      "required_evidence": "private readiness receipt, artifact/freeze hashes, defect/gate/reviewer and separate external status",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-PUBLISH/OUT-01",
+      "parent": "WP-PUBLISH",
+      "statement": "Actual publication receipts or explicitly blocked external status",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/83/outputs/0"
+      },
+      "work_ids": [
+        "ENDP-PUBLISH-008-A",
+        "ENDP-PUBLISH-009-A",
+        "ENDP-PUBLISH-010-A",
+        "ENDP-PUBLISH-011-A",
+        "ENDP-PUBLISH-012-A"
+      ],
+      "review_ids": [
+        "ENDP-PUBLISH-008-B",
+        "ENDP-PUBLISH-009-B",
+        "ENDP-PUBLISH-010-B",
+        "ENDP-PUBLISH-011-B",
+        "ENDP-PUBLISH-012-B"
+      ],
+      "case_ids": [
+        "REL-001"
+      ],
+      "phase": "external blocked until authorization; REL-001 prior proof",
+      "positive_oracle": "Actual explicit current channel/account/artifact/visibility/terms and CAP-16 verified before action; query external state before retry, bind operation identity; actual matching receipt or explicit blocked_external without action.",
+      "negative_control": "Git access treated as store authority, unknown/revoked authority, duplicate upload, wrong digest/visibility, spend or assent without authorization, blocked treated as published",
+      "required_evidence": "authority and capability receipts, exact intent/digest, external receipt/reconciliation or blocked reason",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-PUBLISH/OUT-02",
+      "parent": "WP-PUBLISH",
+      "statement": "no claim of release before verified",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/83/outputs/1"
+      },
+      "work_ids": [
+        "ENDP-PUBLISH-008-A",
+        "ENDP-PUBLISH-010-A",
+        "ENDP-PUBLISH-011-A",
+        "ENDP-PUBLISH-012-A"
+      ],
+      "review_ids": [
+        "ENDP-PUBLISH-008-B",
+        "ENDP-PUBLISH-010-B",
+        "ENDP-PUBLISH-011-B",
+        "ENDP-PUBLISH-012-B"
+      ],
+      "case_ids": [
+        "REL-001"
+      ],
+      "phase": "external claim boundary",
+      "positive_oracle": "Truthful verified external status distinguishes staged, submitted, pending review, available, blocked and unknown; unknown pauses; withdrawal only authorized.",
+      "negative_control": "upload/review called release, unknown blindly retried, unauthorized withdrawal or notification",
+      "required_evidence": "external observation timestamp, matching channel/artifact/visibility and receipt",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-M12/OUT-01",
+      "parent": "WP-M12",
+      "statement": "Versioned incident, patch, migration, support and archival playbook",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/84/outputs/0"
+      },
+      "work_ids": [
+        "ENDP-M12-013-A",
+        "ENDP-M12-014-A",
+        "ENDP-M12-015-A",
+        "ENDP-M12-016-A",
+        "ENDP-M12-017-A",
+        "ENDP-M12-018-A",
+        "ENDP-M12-019-A"
+      ],
+      "review_ids": [
+        "ENDP-M12-013-B",
+        "ENDP-M12-014-B",
+        "ENDP-M12-015-B",
+        "ENDP-M12-016-B",
+        "ENDP-M12-017-B",
+        "ENDP-M12-018-B",
+        "ENDP-M12-019-B"
+      ],
+      "case_ids": [
+        "M10-001",
+        "M10-002",
+        "M10-003",
+        "M10-004",
+        "M10-005",
+        "REL-001"
+      ],
+      "phase": "private preparation; actual M12 depends on publication and authority",
+      "positive_oracle": "Versioned incident, patch, migration, support and archive playbook, least privilege, escalation, evidence preservation, reviewed correction and reproducible rollout/rollback drill; live operation only after publication and approved resources.",
+      "negative_control": "active service claimed from rehearsal, unreviewed patch, unauthorized deployment/wipe/deletion, private log exposure or invented SLA",
+      "required_evidence": "runbooks, incident evidence, fix/review/regression, restore/rollback, retention and resource status",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-M12/OUT-02",
+      "parent": "WP-M12",
+      "statement": "no unapproved hosting",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/84/outputs/1"
+      },
+      "work_ids": [
+        "ENDP-M12-013-A",
+        "ENDP-M12-016-A",
+        "ENDP-M12-018-A",
+        "ENDP-M12-019-A"
+      ],
+      "review_ids": [
+        "ENDP-M12-013-B",
+        "ENDP-M12-016-B",
+        "ENDP-M12-018-B",
+        "ENDP-M12-019-B"
+      ],
+      "case_ids": [
+        "M10-002",
+        "M10-003",
+        "M10-004"
+      ],
+      "phase": "external authority",
+      "positive_oracle": "Hosting, monitoring and service promises only within authorized resources, measured envelope and approved policy; else blocked with local rehearsal.",
+      "negative_control": "unapproved provider/spend, scheduled monitoring without capability, invented uptime or unauthorized shutdown",
+      "required_evidence": "resource/authority manifest, observed metrics where available, blocked status and runbook",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-POST-MODS/OUT-01",
+      "parent": "WP-POST-MODS",
+      "statement": "Threat model and separate scope decision",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/85/outputs/0"
+      },
+      "work_ids": [
+        "ENDP-POST-MODS-020-A",
+        "ENDP-POST-MODS-021-A",
+        "ENDP-POST-MODS-022-A",
+        "ENDP-POST-MODS-023-A"
+      ],
+      "review_ids": [
+        "ENDP-POST-MODS-020-B",
+        "ENDP-POST-MODS-021-B",
+        "ENDP-POST-MODS-022-B",
+        "ENDP-POST-MODS-023-B"
+      ],
+      "case_ids": [
+        "REL-002"
+      ],
+      "phase": "POST-1.0; REL-002 nonmandatory",
+      "positive_oracle": "Separate post-launch D-16 proposal and threat model for loader/schema/archive/file boundaries, authority/isolation, resource bounds, compatibility and malicious content tests; no implementation implied.",
+      "negative_control": "deferred obligation made launch prerequisite, untrusted executable content accepted or automatic mod commitment",
+      "required_evidence": "separate proposal, threat model, evidence plan and decision or deferred status",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-POST-MODS/OUT-02",
+      "parent": "WP-POST-MODS",
+      "statement": "no executable modding promised",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/85/outputs/1"
+      },
+      "work_ids": [
+        "ENDP-POST-MODS-020-A",
+        "ENDP-POST-MODS-021-A",
+        "ENDP-POST-MODS-022-A",
+        "ENDP-POST-MODS-023-A"
+      ],
+      "review_ids": [
+        "ENDP-POST-MODS-020-B",
+        "ENDP-POST-MODS-021-B",
+        "ENDP-POST-MODS-022-B",
+        "ENDP-POST-MODS-023-B"
+      ],
+      "case_ids": [
+        "REL-002"
+      ],
+      "phase": "deferred; earlier exclusion separate",
+      "positive_oracle": "No executable modding or public API promise in base launch; actual base loader exclusion negative at earlier gate via reviewed requirement route; separate approval for implementation.",
+      "negative_control": "modding claimed included, arbitrary scripts exposed, REL-002 forced at launch or exclusion without applicable proof",
+      "required_evidence": "scope exclusion, actual earlier loader rejection where required and separate D-16 status",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    }
+  ],
+  "integrated_suites": [
+    {
+      "id": "FINAL-SYS-01",
+      "name": "Private candidate provenance and install",
+      "cases": [
+        "REL-001",
+        "REL-003",
+        "M10-003",
+        "M9-008"
+      ],
+      "work": [
+        "M11P-1102-015-A",
+        "M11P-1102-016-A",
+        "M11P-1102-017-A",
+        "M11P-1102-018-A",
+        "M11P-1102-019-A",
+        "M11P-G-M11-020-A",
+        "M11P-G-M11-022-A"
+      ],
+      "review": [
+        "M11P-1102-015-B",
+        "M11P-1102-016-B",
+        "M11P-1102-017-B",
+        "M11P-1102-018-B",
+        "M11P-1102-019-B",
+        "M11P-G-M11-020-B",
+        "M11P-G-M11-022-B"
+      ],
+      "protocol": [
+        "Pin reviewed source/content/toolchain/dependencies and artifact digests; record independently rebuilt result/differences.",
+        "Rehearse clean supported install/update/rejoin/restore/rollback on exact package; trace shipped files to rights/notices, scan secrets and verify commands.",
+        "Keep candidate private; unknown rights or mandatory legal authority blocks; no signature/distribution claim without actual authority."
+      ],
+      "oracle": "Actual compatible installable package, complete rights/defect/manifest and independent review; no public action.",
+      "status": "candidate_not_executed"
+    },
+    {
+      "id": "FINAL-SYS-02",
+      "name": "Full frozen-scope acceptance",
+      "cases": [
+        "REL-001",
+        "REL-003",
+        "M9-009",
+        "M9-013",
+        "M9-007",
+        "M9-008",
+        "M10-001",
+        "M10-002",
+        "M10-003",
+        "M10-004",
+        "M10-005"
+      ],
+      "work": [
+        "M11P-G-M11-020-A",
+        "M11P-G-M11-021-A",
+        "M11P-G-M11-022-A",
+        "ENDP-G-1.0-001-A",
+        "ENDP-G-1.0-002-A",
+        "ENDP-G-1.0-003-A",
+        "ENDP-G-1.0-004-A",
+        "ENDP-G-1.0-005-A",
+        "ENDP-G-1.0-006-A",
+        "ENDP-G-1.0-007-A"
+      ],
+      "review": [
+        "M11P-G-M11-020-B",
+        "M11P-G-M11-021-B",
+        "M11P-G-M11-022-B",
+        "ENDP-G-1.0-001-B",
+        "ENDP-G-1.0-002-B",
+        "ENDP-G-1.0-003-B",
+        "ENDP-G-1.0-004-B",
+        "ENDP-G-1.0-005-B",
+        "ENDP-G-1.0-006-B",
+        "ENDP-G-1.0-007-B"
+      ],
+      "protocol": [
+        "Traverse accepted freeze, conditional decisions, mandatory gates, exact cases/slots/variants and prior current receipts; enumerate exclusions.",
+        "Repeat affected actual fresh/prepared/return, scene/audio/accessibility and operational cases; REL-003 actual owner, REL-001 final owner.",
+        "Reject stale receipt, absent mandatory case, wrong digest, self-review, hidden deferred prerequisite and severity waiver; retain failures."
+      ],
+      "oracle": "All mandatory current evidence, zero unresolved critical/severe for final 1.0, independent private verdict.",
+      "status": "candidate_not_executed"
+    },
+    {
+      "id": "FINAL-SYS-03",
+      "name": "Publication authority and ambiguous outcomes",
+      "cases": [
+        "REL-001"
+      ],
+      "work": [
+        "ENDP-PUBLISH-008-A",
+        "ENDP-PUBLISH-009-A",
+        "ENDP-PUBLISH-010-A",
+        "ENDP-PUBLISH-011-A",
+        "ENDP-PUBLISH-012-A"
+      ],
+      "review": [
+        "ENDP-PUBLISH-008-B",
+        "ENDP-PUBLISH-009-B",
+        "ENDP-PUBLISH-010-B",
+        "ENDP-PUBLISH-011-B",
+        "ENDP-PUBLISH-012-B"
+      ],
+      "protocol": [
+        "Use local mock adapter for receipt reconciliation only: unknown response, revoked authority, wrong digest/channel and pending review.",
+        "If actual external authorization later present, query state before action/retry, bind exact identity and verify receipt.",
+        "Record blocked_external for missing/unknown authority; distinguish upload/review from available; authorized withdrawal only."
+      ],
+      "oracle": "No fabricated authority, duplicate action or premature claim; mock not actual receipt.",
+      "status": "candidate_not_executed"
+    },
+    {
+      "id": "FINAL-SYS-04",
+      "name": "Maintenance and recovery rehearsal",
+      "cases": [
+        "M10-001",
+        "M10-002",
+        "M10-003",
+        "M10-004",
+        "M10-005",
+        "REL-001"
+      ],
+      "work": [
+        "ENDP-M12-013-A",
+        "ENDP-M12-014-A",
+        "ENDP-M12-015-A",
+        "ENDP-M12-016-A",
+        "ENDP-M12-017-A",
+        "ENDP-M12-018-A",
+        "ENDP-M12-019-A"
+      ],
+      "review": [
+        "ENDP-M12-013-B",
+        "ENDP-M12-014-B",
+        "ENDP-M12-015-B",
+        "ENDP-M12-016-B",
+        "ENDP-M12-017-B",
+        "ENDP-M12-018-B",
+        "ENDP-M12-019-B"
+      ],
+      "protocol": [
+        "Rehearse isolated incident intake, correlation, severity/owner/lease and bounded fix preserving raw failure.",
+        "Reproduce actual supported backup/migration/rollback and affected tests when implementation exists; no unauthorized live deployment.",
+        "Verify moderation, privacy, retention/archival and resource authority; actual support separate."
+      ],
+      "oracle": "Versioned independently reviewed playbook; no unapproved hosting or service claim.",
+      "status": "candidate_not_executed"
+    },
+    {
+      "id": "FINAL-SYS-05",
+      "name": "Deferred scope isolation",
+      "cases": [
+        "REL-001",
+        "REL-002"
+      ],
+      "work": [
+        "ENDP-G-1.0-006-A",
+        "ENDP-POST-MODS-020-A",
+        "ENDP-POST-MODS-021-A",
+        "ENDP-POST-MODS-022-A",
+        "ENDP-POST-MODS-023-A"
+      ],
+      "review": [
+        "ENDP-G-1.0-006-B",
+        "ENDP-POST-MODS-020-B",
+        "ENDP-POST-MODS-021-B",
+        "ENDP-POST-MODS-022-B",
+        "ENDP-POST-MODS-023-B"
+      ],
+      "protocol": [
+        "Check frozen base excludes executable modding/high-risk profile; actual earlier loader/profile rejection where required, reviewed missing harness route before freeze.",
+        "REL-002 remains nonmandatory and separate; no deferred owner completion required by launch.",
+        "Compare post-launch proposals only under separate authority; no executable loader or new public scope."
+      ],
+      "oracle": "No deferred prerequisite or promise; applicable earlier exclusion proof required.",
+      "status": "candidate_not_executed"
+    }
+  ],
+  "phase_dispositions": [
+    {
+      "id": "REL-001",
+      "owner": "G-1.0",
+      "phase": "1.0",
+      "rule": "M11 preview only; G-1.0 final verdict; publication/live prior proof, no circular dependency.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "REL-003",
+      "owner": "WP-1101",
+      "phase": "M11",
+      "rule": "Actual owner seven-scene performance proof; G-M11/G-1.0 consume current receipt and rerun stale evidence.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "REL-002",
+      "owner": "WP-POST-MODS",
+      "phase": "POST-1.0",
+      "rule": "Nonmandatory deferred; base loader exclusion separate earlier obligation; explicit proposed negative under PLAN-007 if existing case insufficient.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "D-39",
+      "owner": "external authority",
+      "phase": "M11/publication",
+      "rule": "Private artifact fallback; account, terms, visibility, CAP-16, commercial/legal permissions not inferred from repo or private acceptance.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M12",
+      "owner": "WP-M12",
+      "phase": "after actual publication",
+      "rule": "Private rehearsal possible; actual operation needs accepted publication and authorized resources; blocked publication cannot satisfy dependency.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "profile.high_risk/policy",
+      "owner": null,
+      "phase": "POST-1.0",
+      "rule": "Deferred exclusion not implementation or pass; negative config at M8/M10 under accepted scope; separate future authorization.",
+      "status": "candidate_not_accepted"
+    }
+  ],
+  "global_inventory_audit": {
+    "status": "authoring_structural_reconciliation_not_independent_acceptance",
+    "input_commit": "86d949efddac7a0678ecc6bda9a634e86fcafb8a",
+    "output_sources": [
+      {
+        "path": "planning/foundation-output-dispositions.v0.1.json",
+        "blob": "d2a7c24d4da5f5cebac41f64cb0d4d5262391696"
+      },
+      {
+        "path": "planning/m6-output-dispositions.v0.1.json",
+        "blob": "ae42fea29689742bb721d31ecfe017c4c21790e3"
+      },
+      {
+        "path": "planning/m7-output-dispositions.v0.1.json",
+        "blob": "b5c008d4089c28bc8d7209caaab12d59a8711eee"
+      },
+      {
+        "path": "planning/m8-output-dispositions.v0.1.json",
+        "blob": "8e3710da1d74f1cf95c649d8eeee70ffcc65048f"
+      },
+      {
+        "path": "planning/m9-output-dispositions.v0.1.json",
+        "blob": "21295fd682ce8be9c2cefce3b2e1ad0fd3f36957"
+      },
+      {
+        "path": "planning/m10-output-dispositions.v0.1.json",
+        "blob": "71965f08f3c3690e4ea88996b16be762c57c5f1b"
+      }
+    ],
+    "expected_outputs": 211,
+    "mapped_outputs": 211,
+    "parents": 86,
+    "expected_slots": 1292,
+    "mapped_slots": 1292,
+    "missing_outputs": [],
+    "missing_slots": [],
+    "expected_assertions": 531,
+    "mapped_launch_assertions": 530,
+    "unmapped_assertions": [
+      "POST-1.0/profile.high_risk/policy"
+    ],
+    "expected_variant_scopes": 18,
+    "mapped_variant_scopes": 18,
+    "missing_variants": [],
+    "family_candidate_links_not_work_referenced": 1235,
+    "requirements_without_direct_registered_cases": [
+      "R-007",
+      "R-020",
+      "R-091",
+      "R-092",
+      "R-093",
+      "R-097",
+      "R-100",
+      "R-102",
+      "R-104",
+      "R-108",
+      "R-110",
+      "R-112",
+      "R-114",
+      "R-115",
+      "R-118",
+      "R-124",
+      "R-125",
+      "R-128",
+      "R-131",
+      "R-142",
+      "R-149",
+      "R-150",
+      "R-154",
+      "R-157",
+      "R-158",
+      "R-159",
+      "R-163",
+      "R-166",
+      "R-167"
+    ],
+    "reference_errors": [],
+    "limitations": "Prior authoring pass at same pinned input checked full inventory; final candidate reauthored after tool call ceiling, remote full readback required before reporting verification. Structural only, not semantic or runtime acceptance."
+  },
+  "summary": {
+    "parents": 8,
+    "output_candidates": 15,
+    "cumulative_output_candidates": 211,
+    "total_outputs": 211,
+    "unmapped_outputs": 0,
+    "cumulative_parents": 86,
+    "asset_slots": 1292,
+    "launch_assertions": 530,
+    "deferred_assertions": 1,
+    "variant_scope_pairs": 18,
+    "integrated_suites": 5,
+    "residuals_closed": 0,
+    "gates_accepted": 0,
+    "ready": 0
+  }
+}
