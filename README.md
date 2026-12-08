@@ -154,3 +154,6 @@ Candidate definitions only; no production lock or implementation evidence.
 
 - [50 First-playable interface and throughput reconciliation](docs/50_FIRST_PLAYABLE_INTERFACE_AND_THROUGHPUT_RECONCILIATION_v0.1.md), [reconciliation](planning/first-playable-reconciliation.v0.1.json).
 - [51 Technical requirement normalization](docs/51_TECHNICAL_REQUIREMENT_NORMALIZATION_TRANCHE_1_v0.1.md), [requirements v0.4](planning/requirements.v0.4.json), [tests v0.3](planning/tests.v0.3.json). Draft only.
+
+- [52 Extended verification cases](docs/52_EXTENDED_VERIFICATION_CASE_REGISTRY_v0.1.md), [extended case registry](planning/extended-test-cases.v0.1.json), [bindings v0.2](planning/work-package-bindings.v0.2.json).
+- [Autonomy addendum v0.14](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.14.md). All draft; no implementation authorized.

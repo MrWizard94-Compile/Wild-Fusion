@@ -1,0 +1,4 @@
+# Wild Fusion — AI-native planning increment v0.14
+**Status:** Draft; no production authorization.
+
+[50 M6 interface/throughput reconciliation](50_FIRST_PLAYABLE_INTERFACE_AND_THROUGHPUT_RECONCILIATION_v0.1.md), [51 TDD normalization](51_TECHNICAL_REQUIREMENT_NORMALIZATION_TRANCHE_1_v0.1.md), [52 extended verification](52_EXTENDED_VERIFICATION_CASE_REGISTRY_v0.1.md). 90 candidate requirements (77 exact anchored), TDD §§5–10.3 reviewed. Five embedded M6 UI surfaces, steady-state bottleneck 6 parts/min vs isolated assembler capacity 10/min. 47 additional cases, 75 total, 41/41 families with case coverage, reverse binding v0.2. No runtime cases executed. Full semantic audit, exact assertion and command binding, capability/creative proof, integration decisions and independent dry-run remain open. Earlier registries preserved; current candidate versions identified here. No freeze.
