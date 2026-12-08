@@ -1,0 +1,317 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_not_executed",
+  "input_commit": "47584e9584cd92138b3fa782c77752a8b6e7a5c4",
+  "inputs": [
+    {
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2"
+    },
+    {
+      "path": "planning/work-package-bindings.v0.12.json",
+      "blob": "c431c17f89bc9c2ed630c4a2bc3462b5fc47980e"
+    },
+    {
+      "path": "planning/milestone-acceptance-bindings.v0.4.json",
+      "blob": "0fc67e88661eb87953d855b4e585de73427f7096"
+    },
+    {
+      "path": "planning/extended-test-cases.v0.7.json",
+      "blob": "d09bb5dc8af44cad0b9221209649d9e8414a2d35"
+    },
+    {
+      "path": "planning/asset-ownership.v0.1.json",
+      "blob": "c10d399851af23a398e3e05aac79ac0d23d45802"
+    },
+    {
+      "path": "planning/catalog-assertions.v0.2.json",
+      "blob": "7ee6b1155ce7232e804aad0d8b6a9013cb14e65d"
+    },
+    {
+      "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+      "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a"
+    },
+    {
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678"
+    },
+    {
+      "path": "docs/41_QUALITY_GATES_AND_ACCEPTANCE_TEST_REGISTRY_v0.1.md",
+      "blob": "324fce73a10d27074720513258d9e6a75ce5d898"
+    },
+    {
+      "path": "planning/tests.v0.7.json",
+      "blob": "4172da405d0cedc3a51137a6eea40a436cab6c04"
+    },
+    {
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74"
+    },
+    {
+      "path": "docs/49_CREATIVE_TREATMENTS_AND_QUALITY_BENCHMARKS_v0.1.md",
+      "blob": "b47c1212bd7e5ab3e65a05c27b20042f7c39d0f0"
+    },
+    {
+      "path": "planning/architecture-interface-contracts.v0.1.json",
+      "blob": "a675ee0fe874102a7206c3aaaf7baa4060b5a873"
+    }
+  ],
+  "stats": {
+    "parents": 6,
+    "new_pairs": 32,
+    "new_slices": 64,
+    "feature_gate_pairs": 30,
+    "asset_pairs": 2,
+    "asset_bundles": 2,
+    "asset_slots": 8,
+    "cases": 5,
+    "definitions": 3,
+    "assertions": 3,
+    "variants": 0
+  },
+  "cases": [
+    {
+      "id": "M10-001",
+      "registered_owner": "WP-1002",
+      "review_slices": [
+        "M10P-F-035-006-B",
+        "M10P-F-035-007-B",
+        "M10P-1002-011-B",
+        "M10P-1002-012-B",
+        "M10P-1002-013-B",
+        "M10P-1002-014-B",
+        "M10P-1002-015-B",
+        "M10P-G-M10-028-B",
+        "M10P-G-M10-030-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Audit scope, admin role and recovery grant, unauthorized privilege, tampering, privacy/export/deletion and competitive grant attempts.",
+      "expected": "No unlogged privileged mutation or private leak; competitive grants denied; explicit incident/recovery evidence.",
+      "evidence": "audit chain, authorization results, privacy trace",
+      "status": "specified_candidate_not_executed",
+      "conditional_amendments": []
+    },
+    {
+      "id": "M10-002",
+      "registered_owner": "WP-1003",
+      "review_slices": [
+        "M10P-F-035-004-B",
+        "M10P-F-035-005-B",
+        "M10P-F-035-006-B",
+        "M10P-1003-016-B",
+        "M10P-1003-017-B",
+        "M10P-1003-018-B",
+        "M10P-1003-019-B",
+        "M10P-1003-020-B",
+        "M10P-1003-021-B",
+        "M10P-G-M10-029-B",
+        "M10P-G-M10-030-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "24h candidate soak, rotating load, 2–4 actual clients plus synthetic population sweep, periodic save/restart and minute telemetry.",
+      "expected": "Zero crash/data integrity defect; <=10% steady-state memory growth candidate; no unbounded queues; measured supported load.",
+      "evidence": "raw telemetry, crash and restart records",
+      "status": "specified_candidate_not_executed",
+      "conditional_amendments": []
+    },
+    {
+      "id": "M10-003",
+      "registered_owner": "WP-1004",
+      "review_slices": [
+        "M10P-F-035-001-B",
+        "M10P-F-035-003-B",
+        "M10P-F-035-004-B",
+        "M10P-F-035-005-B",
+        "M10P-F-035-007-B",
+        "M10P-1004-022-B",
+        "M10P-1004-023-B",
+        "M10P-1004-024-B",
+        "M10P-1004-025-B",
+        "M10P-1004-026-B",
+        "M10P-G-M10-027-B",
+        "M10P-G-M10-030-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Clean install/update/uninstall client and server on declared OS; full disk, bad permissions, failed migration, backup/restore and rollback.",
+      "expected": "All declared OS paths pass, original backup valid, no loss beyond declared envelope; supported installation documented.",
+      "evidence": "install logs, hashes, restore/rollback evidence",
+      "status": "specified_candidate_not_executed",
+      "conditional_amendments": []
+    },
+    {
+      "id": "M10-004",
+      "registered_owner": "G-M10",
+      "review_slices": [
+        "M10P-F-035-006-B",
+        "M10P-1003-016-B",
+        "M10P-1003-017-B",
+        "M10P-1003-018-B",
+        "M10P-1003-019-B",
+        "M10P-1003-021-B",
+        "M10P-G-M10-029-B",
+        "M10P-G-M10-030-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Repeat reference load sweep on final content build, 30Hz, 3 runs of 600s; include dormant/active mix, real clients and synthetic scaling.",
+      "expected": "Worst-run candidate p95/p99 bounds; publish maximum passing workload and headroom, no synthetic-only client acceptance.",
+      "evidence": "profiling and resource/load envelope",
+      "status": "specified_candidate_not_executed",
+      "conditional_amendments": []
+    },
+    {
+      "id": "M10-005",
+      "registered_owner": "WP-M10-UX",
+      "review_slices": [
+        "M10P-F-035-001-B",
+        "M10P-F-035-002-B",
+        "M10P-F-035-007-B",
+        "M10P-M10-UX-008-B",
+        "M10P-M10-UX-009-B",
+        "M10P-M10-UX-010-B",
+        "M10P-G-M10-027-B",
+        "M10P-G-M10-030-B"
+      ],
+      "integrated_gate_rerun": true,
+      "setup": "Actual server browser/setup UI on supported clients; discover/join/configure permitted server, incompatible version, full/password/denied states, failed startup, keyboard and scaled/pseudo-localized layout.",
+      "expected": "Each declared action and state is reachable, truthful and readable; no privileged setup control for unauthorized user; no stale server list treated as confirmed; all failures actionable.",
+      "evidence": "runtime state matrix, captures, request receipts and server logs",
+      "status": "specified_candidate_not_executed",
+      "conditional_amendments": []
+    }
+  ],
+  "definitions": [
+    {
+      "id": "profile.custom",
+      "registered_owner": "WP-F-035",
+      "case_ids": [
+        "M10-001"
+      ],
+      "assertions": [
+        {
+          "id": "policy",
+          "expected": "Only validated profile presets/configuration; death: Inherit selected profile; raid: No arbitrary combinations or silent changes; protected actions denied at commit, profile shown to users; no unvalidated config.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M10P-F-035-001-B",
+        "M10P-F-035-002-B",
+        "M10P-F-035-003-B",
+        "M10P-F-035-004-B",
+        "M10P-F-035-005-B",
+        "M10P-F-035-006-B",
+        "M10P-F-035-007-B",
+        "M10P-G-M10-027-B",
+        "M10P-G-M10-028-B",
+        "M10P-G-M10-029-B",
+        "M10P-G-M10-030-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "ui.server_browser",
+      "registered_owner": "WP-M10-UX",
+      "case_ids": [
+        "M9-007",
+        "M10-005"
+      ],
+      "assertions": [
+        {
+          "id": "states",
+          "expected": "Filter profile, latency, population, version; errors Stale, full, denied, password; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M10P-M10-UX-008-B",
+        "M10P-M10-UX-009-B",
+        "M10P-M10-UX-010-B",
+        "M10P-G-M10-027-B",
+        "M10P-G-M10-028-B",
+        "M10P-G-M10-029-B",
+        "M10P-G-M10-030-B",
+        "M10P-M10-UX-031-B",
+        "M10P-M10-UX-032-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    },
+    {
+      "id": "ui.server_setup",
+      "registered_owner": "WP-M10-UX",
+      "case_ids": [
+        "M9-007",
+        "M10-005"
+      ],
+      "assertions": [
+        {
+          "id": "states",
+          "expected": "Seed, profile, backup, start/stop; errors Port, disk, config, shutdown; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+          "status": "specified_not_executed"
+        }
+      ],
+      "review_slices": [
+        "M10P-M10-UX-008-B",
+        "M10P-M10-UX-009-B",
+        "M10P-M10-UX-010-B",
+        "M10P-G-M10-027-B",
+        "M10P-G-M10-028-B",
+        "M10P-G-M10-029-B",
+        "M10P-G-M10-030-B",
+        "M10P-M10-UX-031-B",
+        "M10P-M10-UX-032-B"
+      ],
+      "note": "Per-ID evidence required; retain owner; broad links not semantic proof."
+    }
+  ],
+  "variants": [],
+  "asset_slots": [
+    {
+      "id": "asset.ui.server_browser.deliverable.01",
+      "bundle": "asset.ui.server_browser",
+      "owner_wp": "WP-M10-UX",
+      "review_slice": "M10P-M10-UX-031-B"
+    },
+    {
+      "id": "asset.ui.server_browser.deliverable.02",
+      "bundle": "asset.ui.server_browser",
+      "owner_wp": "WP-M10-UX",
+      "review_slice": "M10P-M10-UX-031-B"
+    },
+    {
+      "id": "asset.ui.server_browser.deliverable.03",
+      "bundle": "asset.ui.server_browser",
+      "owner_wp": "WP-M10-UX",
+      "review_slice": "M10P-M10-UX-031-B"
+    },
+    {
+      "id": "asset.ui.server_browser.deliverable.04",
+      "bundle": "asset.ui.server_browser",
+      "owner_wp": "WP-M10-UX",
+      "review_slice": "M10P-M10-UX-031-B"
+    },
+    {
+      "id": "asset.ui.server_setup.deliverable.01",
+      "bundle": "asset.ui.server_setup",
+      "owner_wp": "WP-M10-UX",
+      "review_slice": "M10P-M10-UX-032-B"
+    },
+    {
+      "id": "asset.ui.server_setup.deliverable.02",
+      "bundle": "asset.ui.server_setup",
+      "owner_wp": "WP-M10-UX",
+      "review_slice": "M10P-M10-UX-032-B"
+    },
+    {
+      "id": "asset.ui.server_setup.deliverable.03",
+      "bundle": "asset.ui.server_setup",
+      "owner_wp": "WP-M10-UX",
+      "review_slice": "M10P-M10-UX-032-B"
+    },
+    {
+      "id": "asset.ui.server_setup.deliverable.04",
+      "bundle": "asset.ui.server_setup",
+      "owner_wp": "WP-M10-UX",
+      "review_slice": "M10P-M10-UX-032-B"
+    }
+  ]
+}

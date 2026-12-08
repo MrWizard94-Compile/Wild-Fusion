@@ -1,13 +1,13 @@
 # Wild Fusion
 
-**Current planning entry point (v0.31):** [Candidate baseline and open gates](docs/104_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.16.md) · [Pinned registry manifest](planning/current-baseline.v0.31.json). Not a production freeze.
+**Current planning entry point (v0.32):** [Candidate baseline and open gates](docs/107_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.17.md) · [Pinned registry manifest](planning/current-baseline.v0.32.json). Not a production freeze.
 
 
 
 **Project:** Wild Fusion  
 **Repository:** `MrWizard94-Compile/Wild-Fusion`  
 **Repository purpose:** Canonical product, game-design, technical, and production-planning documentation.  
-**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.31 and supporting specifications.  
+**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.32 and supporting specifications.  
 **Status:** Preproduction planning; no engine, networking stack, content scale, or production milestone is approved solely by these documents.
 
 ## Vision
@@ -277,3 +277,9 @@ Candidate definitions only; no production lock or implementation evidence.
 - [102 M9 deep planning](docs/102_M9_INFRASTRUCTURE_AUTOMATION_CIVILIZATION_DEEP_PLANNING_v0.1.md), [packets](planning/m9-task-packets.v0.1.json), [coverage](planning/m9-acceptance-coverage.v0.1.json), [graph overlay](planning/m9-graph-overlay.v0.1.json), [graph replay](planning/tools/m9-graph-overlay.mjs).
 - [103 Rail reservation and speed admission](docs/103_M9_RAIL_RESERVATION_AND_SPEED_ADMISSION_SCREEN_v0.1.md), [synthetic screen](planning/m9-rail-safety-screen.v0.1.json), [replay](planning/tools/m9-rail-safety-screen.mjs).
 - [104 candidate baseline](docs/104_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.16.md), [v0.31 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.31.md). No production authorization.
+
+## Planning increment v0.32 — Closed beta, operations, performance and polish
+
+- [105 M10 deep planning](docs/105_M10_CLOSED_BETA_OPERATIONS_PERFORMANCE_AND_POLISH_DEEP_PLANNING_v0.1.md), [packets](planning/m10-task-packets.v0.1.json), [coverage](planning/m10-acceptance-coverage.v0.1.json), [graph overlay](planning/m10-graph-overlay.v0.1.json), [graph replay](planning/tools/m10-graph-overlay.mjs).
+- [106 Measurement evidence and anti-shortcut protocol](docs/106_M10_MEASUREMENT_EVIDENCE_AND_ANTI_SHORTCUT_PROTOCOL_v0.1.md), [synthetic evaluator](planning/m10-evidence-evaluator-screen.v0.1.json), [replay](planning/tools/m10-evidence-evaluator-screen.mjs).
+- [107 candidate baseline](docs/107_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.17.md), [v0.32 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.32.md). No production authorization.

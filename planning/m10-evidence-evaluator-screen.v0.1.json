@@ -1,0 +1,660 @@
+{
+  "schema_version": "0.1",
+  "status": "synthetic_evidence_evaluator_screen_not_runtime",
+  "input_commit": "47584e9584cd92138b3fa782c77752a8b6e7a5c4",
+  "case_refs": [
+    "M10-002",
+    "M10-004"
+  ],
+  "sources": [
+    "planning/tests.v0.7.json#T-SERVER-PERF",
+    "planning/tests.v0.7.json#T-SOAK",
+    "docs/41_QUALITY_GATES_AND_ACCEPTANCE_TEST_REGISTRY_v0.1.md"
+  ],
+  "assumptions": [
+    "Synthetic labels and samples, not measured hardware, real client sessions, actual 600s run or 24h soak. A fixture pass means only that the evaluator returned the expected verdict.",
+    "Nearest rank integer microseconds; exact 18000 samples per run is synthetic fixture convention; actual instrumentation must reconcile elapsed ticks, overruns and missing data without assuming ideal cadence.",
+    "Soak settled endpoints and epoch checks are a proposed screen, not accepted warmup/steady-state policy. Queue analysis is supplied fixture flag, not algorithmic proof of boundedness. Real analysis must use actual queue traces, workload and drain/restart evidence.",
+    "Fail if known hard violation, inconclusive if missing required evidence otherwise; candidate thresholds not selected."
+  ],
+  "threshold": {
+    "p95_us": 16670,
+    "p99_us": 33330,
+    "frequency_hz": 30,
+    "run_seconds": 600,
+    "warmup_seconds": 60,
+    "runs": 3,
+    "minimum_actual_clients": 2,
+    "maximum_fixture_actual_clients": 4,
+    "soak_minutes": 1440,
+    "memory_growth_percent": 10
+  },
+  "results": [
+    {
+      "id": "all_valid",
+      "expected": "pass",
+      "verdict": "pass",
+      "fails": [],
+      "missing": [],
+      "metrics": [
+        {
+          "id": "run-1",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-2",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-3",
+          "p95_us": 10000,
+          "p99_us": 10000
+        }
+      ]
+    },
+    {
+      "id": "exact_thresholds",
+      "expected": "pass",
+      "verdict": "pass",
+      "fails": [],
+      "missing": [],
+      "metrics": [
+        {
+          "id": "run-1",
+          "p95_us": 16670,
+          "p99_us": 33330
+        },
+        {
+          "id": "run-2",
+          "p95_us": 16670,
+          "p99_us": 33330
+        },
+        {
+          "id": "run-3",
+          "p95_us": 16670,
+          "p99_us": 33330
+        }
+      ]
+    },
+    {
+      "id": "one_bad_p99_hidden_by_pooling",
+      "expected": "fail",
+      "verdict": "fail",
+      "fails": [
+        "run-2:timing_threshold"
+      ],
+      "missing": [],
+      "metrics": [
+        {
+          "id": "run-1",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-2",
+          "p95_us": 10000,
+          "p99_us": 34000
+        },
+        {
+          "id": "run-3",
+          "p95_us": 10000,
+          "p99_us": 10000
+        }
+      ]
+    },
+    {
+      "id": "one_bad_p95",
+      "expected": "fail",
+      "verdict": "fail",
+      "fails": [
+        "run-2:timing_threshold"
+      ],
+      "missing": [],
+      "metrics": [
+        {
+          "id": "run-1",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-2",
+          "p95_us": 18000,
+          "p99_us": 18000
+        },
+        {
+          "id": "run-3",
+          "p95_us": 10000,
+          "p99_us": 10000
+        }
+      ]
+    },
+    {
+      "id": "missing_run",
+      "expected": "inconclusive",
+      "verdict": "inconclusive",
+      "fails": [],
+      "missing": [
+        "three_distinct_runs_required"
+      ],
+      "metrics": [
+        {
+          "id": "run-1",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-2",
+          "p95_us": 10000,
+          "p99_us": 10000
+        }
+      ]
+    },
+    {
+      "id": "duplicated_run_id",
+      "expected": "inconclusive",
+      "verdict": "inconclusive",
+      "fails": [],
+      "missing": [
+        "three_distinct_runs_required"
+      ],
+      "metrics": [
+        {
+          "id": "run-1",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-2",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-2",
+          "p95_us": 10000,
+          "p99_us": 10000
+        }
+      ]
+    },
+    {
+      "id": "missing_sample",
+      "expected": "inconclusive",
+      "verdict": "inconclusive",
+      "fails": [],
+      "missing": [
+        "run-3:incomplete_trace"
+      ],
+      "metrics": [
+        {
+          "id": "run-1",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-2",
+          "p95_us": 10000,
+          "p99_us": 10000
+        }
+      ]
+    },
+    {
+      "id": "negative_sample",
+      "expected": "inconclusive",
+      "verdict": "inconclusive",
+      "fails": [],
+      "missing": [
+        "run-3:incomplete_trace"
+      ],
+      "metrics": [
+        {
+          "id": "run-1",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-2",
+          "p95_us": 10000,
+          "p99_us": 10000
+        }
+      ]
+    },
+    {
+      "id": "stale_build",
+      "expected": "inconclusive",
+      "verdict": "inconclusive",
+      "fails": [],
+      "missing": [
+        "run-2:identity_mismatch"
+      ],
+      "metrics": [
+        {
+          "id": "run-1",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-2",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-3",
+          "p95_us": 10000,
+          "p99_us": 10000
+        }
+      ]
+    },
+    {
+      "id": "synthetic_only",
+      "expected": "inconclusive",
+      "verdict": "inconclusive",
+      "fails": [],
+      "missing": [
+        "run-1:actual_client_evidence_missing"
+      ],
+      "metrics": [
+        {
+          "id": "run-1",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-2",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-3",
+          "p95_us": 10000,
+          "p99_us": 10000
+        }
+      ]
+    },
+    {
+      "id": "one_crash",
+      "expected": "fail",
+      "verdict": "fail",
+      "fails": [
+        "run-1:crashes"
+      ],
+      "missing": [],
+      "metrics": [
+        {
+          "id": "run-1",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-2",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-3",
+          "p95_us": 10000,
+          "p99_us": 10000
+        }
+      ]
+    },
+    {
+      "id": "dropped_transaction",
+      "expected": "fail",
+      "verdict": "fail",
+      "fails": [
+        "run-1:dropped_authoritative_transactions"
+      ],
+      "missing": [],
+      "metrics": [
+        {
+          "id": "run-1",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-2",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-3",
+          "p95_us": 10000,
+          "p99_us": 10000
+        }
+      ]
+    },
+    {
+      "id": "missing_integrity_counter",
+      "expected": "inconclusive",
+      "verdict": "inconclusive",
+      "fails": [],
+      "missing": [
+        "run-1:integrity_defects_missing"
+      ],
+      "metrics": [
+        {
+          "id": "run-1",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-2",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-3",
+          "p95_us": 10000,
+          "p99_us": 10000
+        }
+      ]
+    },
+    {
+      "id": "short_warmup",
+      "expected": "inconclusive",
+      "verdict": "inconclusive",
+      "fails": [],
+      "missing": [
+        "run-1:incomplete_trace"
+      ],
+      "metrics": [
+        {
+          "id": "run-2",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-3",
+          "p95_us": 10000,
+          "p99_us": 10000
+        }
+      ]
+    },
+    {
+      "id": "incomplete_trace_with_crash",
+      "expected": "fail",
+      "verdict": "fail",
+      "fails": [
+        "run-1:crashes"
+      ],
+      "missing": [
+        "run-1:incomplete_trace"
+      ],
+      "metrics": [
+        {
+          "id": "run-2",
+          "p95_us": 10000,
+          "p99_us": 10000
+        },
+        {
+          "id": "run-3",
+          "p95_us": 10000,
+          "p99_us": 10000
+        }
+      ]
+    }
+  ],
+  "mutants": [
+    {
+      "mode": "pool_runs",
+      "false_passes": [
+        "one_bad_p99_hidden_by_pooling",
+        "one_bad_p95"
+      ]
+    },
+    {
+      "mode": "ignore_identity",
+      "false_passes": [
+        "stale_build"
+      ]
+    },
+    {
+      "mode": "synthetic_as_real",
+      "false_passes": [
+        "synthetic_only"
+      ]
+    },
+    {
+      "mode": "ignore_integrity",
+      "false_passes": [
+        "one_crash",
+        "dropped_transaction"
+      ]
+    },
+    {
+      "mode": "ignore_missing",
+      "false_passes": [
+        "missing_run",
+        "duplicated_run_id",
+        "missing_sample",
+        "negative_sample",
+        "stale_build",
+        "synthetic_only",
+        "missing_integrity_counter",
+        "short_warmup"
+      ]
+    }
+  ],
+  "soakResults": [
+    {
+      "id": "complete_soak",
+      "expected": "pass",
+      "verdict": "pass",
+      "fails": [],
+      "missing": [],
+      "metrics": [
+        {
+          "epoch": 1,
+          "settled_minutes": 660,
+          "first": 1006000,
+          "last": 1071900,
+          "growth_percent": 6.550695825049702
+        },
+        {
+          "epoch": 2,
+          "settled_minutes": 660,
+          "first": 1006000,
+          "last": 1071900,
+          "growth_percent": 6.550695825049702
+        }
+      ]
+    },
+    {
+      "id": "growth_masked_by_restart",
+      "expected": "fail",
+      "verdict": "fail",
+      "fails": [
+        "epoch_1:growth_over_10_percent"
+      ],
+      "missing": [],
+      "metrics": [
+        {
+          "epoch": 1,
+          "settled_minutes": 660,
+          "first": 1006000,
+          "last": 1250000,
+          "growth_percent": 24.254473161033797
+        },
+        {
+          "epoch": 2,
+          "settled_minutes": 660,
+          "first": 1006000,
+          "last": 1071900,
+          "growth_percent": 6.550695825049702
+        }
+      ]
+    },
+    {
+      "id": "unexplained_restart",
+      "expected": "inconclusive",
+      "verdict": "inconclusive",
+      "fails": [],
+      "missing": [
+        "unexplained_epoch_change"
+      ],
+      "metrics": [
+        {
+          "epoch": 1,
+          "settled_minutes": 660,
+          "first": 1006000,
+          "last": 1071900,
+          "growth_percent": 6.550695825049702
+        },
+        {
+          "epoch": 2,
+          "settled_minutes": 660,
+          "first": 1006000,
+          "last": 1071900,
+          "growth_percent": 6.550695825049702
+        }
+      ]
+    },
+    {
+      "id": "missing_minute",
+      "expected": "inconclusive",
+      "verdict": "inconclusive",
+      "fails": [],
+      "missing": [
+        "missing_or_disordered_minute"
+      ],
+      "metrics": [
+        {
+          "epoch": 1,
+          "settled_minutes": 659,
+          "first": 1006000,
+          "last": 1071900,
+          "growth_percent": 6.550695825049702
+        },
+        {
+          "epoch": 2,
+          "settled_minutes": 660,
+          "first": 1006000,
+          "last": 1071900,
+          "growth_percent": 6.550695825049702
+        }
+      ]
+    },
+    {
+      "id": "unbounded_queue",
+      "expected": "fail",
+      "verdict": "fail",
+      "fails": [
+        "unbounded_queue"
+      ],
+      "missing": [],
+      "metrics": [
+        {
+          "epoch": 1,
+          "settled_minutes": 660,
+          "first": 1006000,
+          "last": 1071900,
+          "growth_percent": 6.550695825049702
+        },
+        {
+          "epoch": 2,
+          "settled_minutes": 660,
+          "first": 1006000,
+          "last": 1071900,
+          "growth_percent": 6.550695825049702
+        }
+      ]
+    },
+    {
+      "id": "no_queue_analysis",
+      "expected": "inconclusive",
+      "verdict": "inconclusive",
+      "fails": [],
+      "missing": [
+        "queue_analysis_missing"
+      ],
+      "metrics": [
+        {
+          "epoch": 1,
+          "settled_minutes": 660,
+          "first": 1006000,
+          "last": 1071900,
+          "growth_percent": 6.550695825049702
+        },
+        {
+          "epoch": 2,
+          "settled_minutes": 660,
+          "first": 1006000,
+          "last": 1071900,
+          "growth_percent": 6.550695825049702
+        }
+      ]
+    },
+    {
+      "id": "data_loss",
+      "expected": "fail",
+      "verdict": "fail",
+      "fails": [
+        "minute_20:integrity_defects"
+      ],
+      "missing": [],
+      "metrics": [
+        {
+          "epoch": 1,
+          "settled_minutes": 660,
+          "first": 1006000,
+          "last": 1071900,
+          "growth_percent": 6.550695825049702
+        },
+        {
+          "epoch": 2,
+          "settled_minutes": 660,
+          "first": 1006000,
+          "last": 1071900,
+          "growth_percent": 6.550695825049702
+        }
+      ]
+    },
+    {
+      "id": "no_settled_epoch",
+      "expected": "inconclusive",
+      "verdict": "inconclusive",
+      "fails": [],
+      "missing": [
+        "epoch_2:no_settled_comparison"
+      ],
+      "metrics": [
+        {
+          "epoch": 1,
+          "settled_minutes": 660,
+          "first": 1006000,
+          "last": 1071900,
+          "growth_percent": 6.550695825049702
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "performance_scenarios": 15,
+    "soak_scenarios": 8,
+    "expected_verdicts_matched": 23,
+    "mutants_detected": 5,
+    "false_passes_by_mutant": [
+      {
+        "mode": "pool_runs",
+        "count": 2
+      },
+      {
+        "mode": "ignore_identity",
+        "count": 1
+      },
+      {
+        "mode": "synthetic_as_real",
+        "count": 1
+      },
+      {
+        "mode": "ignore_integrity",
+        "count": 2
+      },
+      {
+        "mode": "ignore_missing",
+        "count": 8
+      }
+    ],
+    "synthetic_only": true
+  }
+}
