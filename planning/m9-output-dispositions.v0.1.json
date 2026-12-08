@@ -1,0 +1,4116 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_semantic_mapping_not_acceptance",
+  "input_commit": "4bc5350403547f681e3b87eb35b94a4719379592",
+  "inputs": [
+    {
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2"
+    },
+    {
+      "path": "planning/m9-task-packets.v0.1.json",
+      "blob": "02d39ef58dd50dab08e580a0ee988193ac4bc805"
+    },
+    {
+      "path": "planning/m9-acceptance-coverage.v0.1.json",
+      "blob": "08c28be12cd2e7629b69799a01a689abfb1f6409"
+    },
+    {
+      "path": "planning/obligation-parent-inventory.v0.1.json",
+      "blob": "cfed24646d5f2f4d05192ffd0af904a0f36a2029"
+    },
+    {
+      "path": "planning/obligation-assertion-index.v0.1.json",
+      "blob": "98a61b4816520ca6ee680ffd79e4980b8753595d"
+    },
+    {
+      "path": "planning/obligation-variant-index.v0.1.json",
+      "blob": "4b7cbd1bf89caa49afe1f226a2c33e21b8258b51"
+    },
+    {
+      "path": "planning/m8-output-dispositions.v0.1.json",
+      "blob": "8e3710da1d74f1cf95c649d8eeee70ffcc65048f"
+    },
+    {
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74"
+    },
+    {
+      "path": "docs/103_M9_RAIL_RESERVATION_AND_SPEED_ADMISSION_SCREEN_v0.1.md",
+      "blob": "067b94107ed76ca9d14b6c0593a5eb74949c929c"
+    },
+    {
+      "path": "docs/66_FREIGHT_CAPITAL_COST_RECONCILIATION_v0.1.md",
+      "blob": "6db6cbd5a6fb3ac6967e0bc80ba20df64efad4f6"
+    },
+    {
+      "path": "docs/29_FULL_RELEASE_FEATURE_SCOPE_AND_PLAYER_JOURNEY_v0.1.md",
+      "blob": "3bf6077f4066266dcde539d86b86fe20995768f5"
+    },
+    {
+      "path": "docs/39_INTEGRATION_RESOLUTIONS_AND_CIVILIZATION_PROJECTS_v0.1.md",
+      "blob": "fa51284a9a160f9c7a76494ebb1ed006953e3b8a"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "WP-F-030/OUT-01",
+      "parent": "WP-F-030",
+      "statement": "Locomotive, freight wagon, rail, station, loading, block signals",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/51/outputs/0"
+      },
+      "work_ids": [
+        "M9P-F-030-001-A",
+        "M9P-F-030-002-A",
+        "M9P-F-030-003-A",
+        "M9P-F-030-004-A"
+      ],
+      "review_ids": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B"
+      ],
+      "case_ids": [
+        "M9-001",
+        "M9-005",
+        "M9-012"
+      ],
+      "positive_oracle": "Actual paid rail, signals, station, locomotive and wagon geometry, valid coupling and usable clearance; approved D-26 reservation/speed admission, authoritative tail clearance, bounded deadlock recovery; exact distance/fuel/wear, cargo ownership and durable restart",
+      "negative_control": "competing block overlap, release occupied block, unreserved entry, unsafe clearance, illegal coupling, teleport, duplicate cargo or free movement; original 40m and conditional 128m fixtures not conflated",
+      "required_evidence": "actual graph/revision, station/consist measurement, reservation and stopping trace, tail occupancy and restart receipts, paid capital and cargo/fuel ledger",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-030/OUT-02",
+      "parent": "WP-F-030",
+      "statement": "versioned interfaces and failure/recovery contract",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/51/outputs/1"
+      },
+      "work_ids": [
+        "M9P-F-030-001-A",
+        "M9P-F-030-002-A",
+        "M9P-F-030-003-A",
+        "M9P-F-030-004-A"
+      ],
+      "review_ids": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B"
+      ],
+      "case_ids": [
+        "M9-001",
+        "M9-005",
+        "M9-012"
+      ],
+      "positive_oracle": "Versioned interface/failure-recovery contract for each declared feature, current authority/revision/owner and units, atomic reservation and safe cancellation/retry/restart; sibling provider fixture explicit and actual integrated proof separate",
+      "negative_control": "missing failure transition, unaccepted schema or ownership, unbounded retry, incompatible interface, reversed dependency or fixture certified as runtime",
+      "required_evidence": "versioned interface and compatibility manifest, state machine, boundary negative traces and integrated receipts",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-030/OUT-03",
+      "parent": "WP-F-030",
+      "statement": "unit/integration cases and runtime evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/51/outputs/2"
+      },
+      "work_ids": [
+        "M9P-F-030-001-A",
+        "M9P-F-030-002-A",
+        "M9P-F-030-003-A",
+        "M9P-F-030-004-A"
+      ],
+      "review_ids": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B"
+      ],
+      "case_ids": [
+        "M9-001",
+        "M9-005",
+        "M9-012"
+      ],
+      "positive_oracle": "All applicable registered and approved unit/integration cases, exact per-ID assertions and actual runtime evidence; independent critical negative reproduction; approved limits only",
+      "negative_control": "missing raw result, skipped mandatory test, stale or self-review, synthetic-only outcome or unapproved threshold",
+      "required_evidence": "case applicability matrix, commands, seeds, build/artifact hashes, raw traces/captures and distinct reviewer/integrated commit",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-031/OUT-01",
+      "parent": "WP-F-031",
+      "statement": "Saved stops, load policy, schedule, fuel estimate, blocked route recovery",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/52/outputs/0"
+      },
+      "work_ids": [
+        "M9P-F-031-005-A",
+        "M9P-F-031-006-A",
+        "M9P-F-031-007-A",
+        "M9P-F-031-008-A"
+      ],
+      "review_ids": [
+        "M9P-F-031-005-B",
+        "M9P-F-031-006-B",
+        "M9P-F-031-007-B",
+        "M9P-F-031-008-B"
+      ],
+      "case_ids": [
+        "M9-002",
+        "M9-005",
+        "M9-011"
+      ],
+      "positive_oracle": "Versioned stable stops, legal paths and load policy, authoritative dispatch ordinal and one active run; missed intervals coalesce; fuel estimate distinguished from actual debit; reserve source/destination, safe failure and bounded retry with cargo intact",
+      "negative_control": "stale route edit, duplicate dispatch, catch-up burst, unapproved stop, full destination, revoked access, false completed delivery or lost escrow",
+      "required_evidence": "route/stop revisions, active dispatch and timer trace, typed manifest, actual distance/fuel, reservation and recovery receipts",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-031/OUT-02",
+      "parent": "WP-F-031",
+      "statement": "versioned interfaces and failure/recovery contract",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/52/outputs/1"
+      },
+      "work_ids": [
+        "M9P-F-031-005-A",
+        "M9P-F-031-006-A",
+        "M9P-F-031-007-A",
+        "M9P-F-031-008-A"
+      ],
+      "review_ids": [
+        "M9P-F-031-005-B",
+        "M9P-F-031-006-B",
+        "M9P-F-031-007-B",
+        "M9P-F-031-008-B"
+      ],
+      "case_ids": [
+        "M9-002",
+        "M9-005",
+        "M9-011"
+      ],
+      "positive_oracle": "Versioned interface/failure-recovery contract for each declared feature, current authority/revision/owner and units, atomic reservation and safe cancellation/retry/restart; sibling provider fixture explicit and actual integrated proof separate",
+      "negative_control": "missing failure transition, unaccepted schema or ownership, unbounded retry, incompatible interface, reversed dependency or fixture certified as runtime",
+      "required_evidence": "versioned interface and compatibility manifest, state machine, boundary negative traces and integrated receipts",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-031/OUT-03",
+      "parent": "WP-F-031",
+      "statement": "unit/integration cases and runtime evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/52/outputs/2"
+      },
+      "work_ids": [
+        "M9P-F-031-005-A",
+        "M9P-F-031-006-A",
+        "M9P-F-031-007-A",
+        "M9P-F-031-008-A"
+      ],
+      "review_ids": [
+        "M9P-F-031-005-B",
+        "M9P-F-031-006-B",
+        "M9P-F-031-007-B",
+        "M9P-F-031-008-B"
+      ],
+      "case_ids": [
+        "M9-002",
+        "M9-005",
+        "M9-011"
+      ],
+      "positive_oracle": "All applicable registered and approved unit/integration cases, exact per-ID assertions and actual runtime evidence; independent critical negative reproduction; approved limits only",
+      "negative_control": "missing raw result, skipped mandatory test, stale or self-review, synthetic-only outcome or unapproved threshold",
+      "required_evidence": "case applicability matrix, commands, seeds, build/artifact hashes, raw traces/captures and distinct reviewer/integrated commit",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-032/OUT-01",
+      "parent": "WP-F-032",
+      "statement": "Sensors, filters, bounded declarative logic, precision assembly",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/53/outputs/0"
+      },
+      "work_ids": [
+        "M9P-F-032-009-A",
+        "M9P-F-032-010-A",
+        "M9P-F-032-011-A",
+        "M9P-F-032-012-A"
+      ],
+      "review_ids": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B"
+      ],
+      "case_ids": [
+        "M9-003",
+        "M9-010"
+      ],
+      "positive_oracle": "Scoped sensor and precision recipe paid prerequisites; finite typed declarative graph, deterministic snapshot evaluation under approved budgets, effects through current authority and power checks; actual logistics/grid/fluid recovery",
+      "negative_control": "early sensor unlock, invalid type/cycle/range, excess rules/evaluation, stale input, denied effect, free output or replay burst",
+      "required_evidence": "rule graph and revision, per-evaluation input/output/counts and authorized effect receipt, typed stock/power and scope trace",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-032/OUT-02",
+      "parent": "WP-F-032",
+      "statement": "no arbitrary scripting",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/53/outputs/1"
+      },
+      "work_ids": [
+        "M9P-F-032-009-A",
+        "M9P-F-032-010-A",
+        "M9P-F-032-011-A"
+      ],
+      "review_ids": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B"
+      ],
+      "case_ids": [
+        "M9-003",
+        "M9-010"
+      ],
+      "positive_oracle": "Only explicitly allowed finite declarative rule grammar and capabilities; no arbitrary user scripting, code execution, filesystem/network or unbounded evaluation path; invalid input safely rejected",
+      "negative_control": "unsupported operation/recursive rule, arbitrary executable payload, runaway evaluations, permission bypass or malformed config accepted",
+      "required_evidence": "allowlisted grammar/schema, rejection fixtures, bounded counters, server state before/after and audit",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-032/OUT-03",
+      "parent": "WP-F-032",
+      "statement": "versioned interfaces and failure/recovery contract",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/53/outputs/2"
+      },
+      "work_ids": [
+        "M9P-F-032-009-A",
+        "M9P-F-032-010-A",
+        "M9P-F-032-011-A",
+        "M9P-F-032-012-A"
+      ],
+      "review_ids": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B"
+      ],
+      "case_ids": [
+        "M9-003",
+        "M9-010"
+      ],
+      "positive_oracle": "Versioned interface/failure-recovery contract for each declared feature, current authority/revision/owner and units, atomic reservation and safe cancellation/retry/restart; sibling provider fixture explicit and actual integrated proof separate",
+      "negative_control": "missing failure transition, unaccepted schema or ownership, unbounded retry, incompatible interface, reversed dependency or fixture certified as runtime",
+      "required_evidence": "versioned interface and compatibility manifest, state machine, boundary negative traces and integrated receipts",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-032/OUT-04",
+      "parent": "WP-F-032",
+      "statement": "unit/integration cases and runtime evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/53/outputs/3"
+      },
+      "work_ids": [
+        "M9P-F-032-009-A",
+        "M9P-F-032-010-A",
+        "M9P-F-032-011-A",
+        "M9P-F-032-012-A"
+      ],
+      "review_ids": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B"
+      ],
+      "case_ids": [
+        "M9-003",
+        "M9-010"
+      ],
+      "positive_oracle": "All applicable registered and approved unit/integration cases, exact per-ID assertions and actual runtime evidence; independent critical negative reproduction; approved limits only",
+      "negative_control": "missing raw result, skipped mandatory test, stale or self-review, synthetic-only outcome or unapproved threshold",
+      "required_evidence": "case applicability matrix, commands, seeds, build/artifact hashes, raw traces/captures and distinct reviewer/integrated commit",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-033/OUT-01",
+      "parent": "WP-F-033",
+      "statement": "Regional grid, logistics hub, research array",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/54/outputs/0"
+      },
+      "work_ids": [
+        "M9P-F-033-013-A",
+        "M9P-F-033-014-A",
+        "M9P-F-033-015-A",
+        "M9P-F-033-016-A"
+      ],
+      "review_ids": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-F-033-015-B",
+        "M9P-F-033-016-B"
+      ],
+      "case_ids": [
+        "M9-004",
+        "M9-005",
+        "M9-006",
+        "M9-012"
+      ],
+      "positive_oracle": "Regional grid, freight hub and research array each use paid contributions and separately owned commissioned infrastructure; actual qualifying powered/transport/survey trial, exact escrow and durable completion, useful persistent authorized dashboard or reusable process capability",
+      "negative_control": "duplicated contribution/reward, unqualified trial progress, missing commissioned infrastructure, free energy/fuel/cargo, invisible refund or permission leak",
+      "required_evidence": "project/contribution IDs, paid cost and asset ownership, actual trial telemetry and durable completion/benefit receipts",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-033/OUT-02",
+      "parent": "WP-F-033",
+      "statement": "scalable solo goals and optional collective projects",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/54/outputs/1"
+      },
+      "work_ids": [
+        "M9P-F-033-013-A",
+        "M9P-F-033-017-A"
+      ],
+      "review_ids": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-017-B"
+      ],
+      "case_ids": [
+        "M9-009",
+        "M9-013"
+      ],
+      "positive_oracle": "Scalable solo goals and optional collective projects preserve viable core path, actual useful repeatable benefit and recovery on same saved state; no exclusive PvP reward or free offline progress; scaling and rubric approved before claims",
+      "negative_control": "compulsory collective participation/contest victory, hidden stat or resource grant, abandoned/unreachable core path, fabricated human enjoyment or automatic offline completion",
+      "required_evidence": "solo/group scope and approved scale, fresh/prepared/return journey traces, active and elapsed time, person-minutes, paid receipts and independent utility review",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-033/OUT-03",
+      "parent": "WP-F-033",
+      "statement": "versioned interfaces and failure/recovery contract",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/54/outputs/2"
+      },
+      "work_ids": [
+        "M9P-F-033-013-A",
+        "M9P-F-033-014-A",
+        "M9P-F-033-015-A",
+        "M9P-F-033-016-A",
+        "M9P-F-033-017-A"
+      ],
+      "review_ids": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-F-033-015-B",
+        "M9P-F-033-016-B",
+        "M9P-F-033-017-B"
+      ],
+      "case_ids": [
+        "M9-004",
+        "M9-005",
+        "M9-006",
+        "M9-012",
+        "M9-009",
+        "M9-013"
+      ],
+      "positive_oracle": "Versioned interface/failure-recovery contract for each declared feature, current authority/revision/owner and units, atomic reservation and safe cancellation/retry/restart; sibling provider fixture explicit and actual integrated proof separate",
+      "negative_control": "missing failure transition, unaccepted schema or ownership, unbounded retry, incompatible interface, reversed dependency or fixture certified as runtime",
+      "required_evidence": "versioned interface and compatibility manifest, state machine, boundary negative traces and integrated receipts",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-033/OUT-04",
+      "parent": "WP-F-033",
+      "statement": "unit/integration cases and runtime evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/54/outputs/3"
+      },
+      "work_ids": [
+        "M9P-F-033-013-A",
+        "M9P-F-033-014-A",
+        "M9P-F-033-015-A",
+        "M9P-F-033-016-A",
+        "M9P-F-033-017-A"
+      ],
+      "review_ids": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-F-033-015-B",
+        "M9P-F-033-016-B",
+        "M9P-F-033-017-B"
+      ],
+      "case_ids": [
+        "M9-004",
+        "M9-005",
+        "M9-006",
+        "M9-012",
+        "M9-009",
+        "M9-013"
+      ],
+      "positive_oracle": "All applicable registered and approved unit/integration cases, exact per-ID assertions and actual runtime evidence; independent critical negative reproduction; approved limits only",
+      "negative_control": "missing raw result, skipped mandatory test, stale or self-review, synthetic-only outcome or unapproved threshold",
+      "required_evidence": "case applicability matrix, commands, seeds, build/artifact hashes, raw traces/captures and distinct reviewer/integrated commit",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-034/OUT-01",
+      "parent": "WP-F-034",
+      "statement": "Settings, map, research, factory overlays, permissions, trade, vehicle and rail UI",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/55/outputs/0"
+      },
+      "work_ids": [
+        "M9P-F-034-018-A",
+        "M9P-F-034-019-A"
+      ],
+      "review_ids": [
+        "M9P-F-034-018-B",
+        "M9P-F-034-019-B"
+      ],
+      "case_ids": [
+        "M9-007",
+        "M9-009",
+        "M9-013"
+      ],
+      "positive_oracle": "Complete frozen settings, map, research, industrial overlays, permissions, trade, vehicle/rail, route/control/project states; actual current revision, visibility, denial and recovery, localization, remap/focus/scale/captions/reduced motion per approved matrices",
+      "negative_control": "unreachable mandatory control, private state disclosure, optimistic false success, omitted error, clipped critical control or out-of-scope entry",
+      "required_evidence": "screen/state/role/locale matrix, actual input and authority traces, build-pinned captures",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-034/OUT-02",
+      "parent": "WP-F-034",
+      "statement": "final assets/audio",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/55/outputs/1"
+      },
+      "work_ids": [
+        "M9P-F-034-020-A"
+      ],
+      "review_ids": [
+        "M9P-F-034-020-B"
+      ],
+      "case_ids": [
+        "M9-007",
+        "M9-008"
+      ],
+      "positive_oracle": "Final art/audio/VFX and UX assets integrated across all mandatory scenes and prior stages, exact scoped source/export/import or approved reuse, rights, style/readability, synchronization and actual measured budgets; independent quality review",
+      "negative_control": "placeholder or missing slot, unlicensed source, invalid collision/LOD or mix, silent quality downgrade, unsupported hardware claim",
+      "required_evidence": "complete slot and reuse manifest, seven scene captures, raw performance/mix data, rights and distinct rubric",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-034/OUT-03",
+      "parent": "WP-F-034",
+      "statement": "versioned interfaces and failure/recovery contract",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/55/outputs/2"
+      },
+      "work_ids": [
+        "M9P-F-034-018-A",
+        "M9P-F-034-019-A",
+        "M9P-F-034-020-A"
+      ],
+      "review_ids": [
+        "M9P-F-034-018-B",
+        "M9P-F-034-019-B",
+        "M9P-F-034-020-B"
+      ],
+      "case_ids": [
+        "M9-007",
+        "M9-009",
+        "M9-013",
+        "M9-008"
+      ],
+      "positive_oracle": "Versioned interface/failure-recovery contract for each declared feature, current authority/revision/owner and units, atomic reservation and safe cancellation/retry/restart; sibling provider fixture explicit and actual integrated proof separate",
+      "negative_control": "missing failure transition, unaccepted schema or ownership, unbounded retry, incompatible interface, reversed dependency or fixture certified as runtime",
+      "required_evidence": "versioned interface and compatibility manifest, state machine, boundary negative traces and integrated receipts",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-F-034/OUT-04",
+      "parent": "WP-F-034",
+      "statement": "unit/integration cases and runtime evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/55/outputs/3"
+      },
+      "work_ids": [
+        "M9P-F-034-018-A",
+        "M9P-F-034-019-A",
+        "M9P-F-034-020-A"
+      ],
+      "review_ids": [
+        "M9P-F-034-018-B",
+        "M9P-F-034-019-B",
+        "M9P-F-034-020-B"
+      ],
+      "case_ids": [
+        "M9-007",
+        "M9-009",
+        "M9-013",
+        "M9-008"
+      ],
+      "positive_oracle": "All applicable registered and approved unit/integration cases, exact per-ID assertions and actual runtime evidence; independent critical negative reproduction; approved limits only",
+      "negative_control": "missing raw result, skipped mandatory test, stale or self-review, synthetic-only outcome or unapproved threshold",
+      "required_evidence": "case applicability matrix, commands, seeds, build/artifact hashes, raw traces/captures and distinct reviewer/integrated commit",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-M9-ART/OUT-01",
+      "parent": "WP-M9-ART",
+      "statement": "All in-scope art/animation bundles assigned and generated with source, runtime exports, provenance and actual captures",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/70/outputs/0"
+      },
+      "work_ids": [
+        "M9P-M9-ART-025-A",
+        "M9P-M9-ART-026-A",
+        "M9P-M9-ART-028-A",
+        "M9P-M9-ART-030-A",
+        "M9P-M9-ART-031-A",
+        "M9P-M9-ART-032-A",
+        "M9P-M9-ART-033-A",
+        "M9P-M9-ART-035-A",
+        "M9P-M9-ART-043-A"
+      ],
+      "review_ids": [
+        "M9P-M9-ART-025-B",
+        "M9P-M9-ART-026-B",
+        "M9P-M9-ART-028-B",
+        "M9P-M9-ART-030-B",
+        "M9P-M9-ART-031-B",
+        "M9P-M9-ART-032-B",
+        "M9P-M9-ART-033-B",
+        "M9P-M9-ART-035-B",
+        "M9P-M9-ART-043-B"
+      ],
+      "case_ids": [
+        "M9-008"
+      ],
+      "positive_oracle": "All 60 exact scoped art slots produced or authorized compatible reuse with editable source, provenance, actual import/export and applicable geometry, LOD, collision, socket, animation and reduced-motion runtime checks",
+      "negative_control": "missing slot, provenance or source; invalid geometry, placeholder or unapproved reuse",
+      "required_evidence": "slot manifest, source/export/import hashes, actual captures and measurements",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-M9-ART/OUT-02",
+      "parent": "WP-M9-ART",
+      "statement": "technical art review",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/70/outputs/1"
+      },
+      "work_ids": [
+        "M9P-M9-ART-025-A",
+        "M9P-M9-ART-026-A",
+        "M9P-M9-ART-028-A",
+        "M9P-M9-ART-030-A",
+        "M9P-M9-ART-031-A",
+        "M9P-M9-ART-032-A",
+        "M9P-M9-ART-033-A",
+        "M9P-M9-ART-035-A",
+        "M9P-M9-ART-043-A"
+      ],
+      "review_ids": [
+        "M9P-M9-ART-025-B",
+        "M9P-M9-ART-026-B",
+        "M9P-M9-ART-028-B",
+        "M9P-M9-ART-030-B",
+        "M9P-M9-ART-031-B",
+        "M9P-M9-ART-032-B",
+        "M9P-M9-ART-033-B",
+        "M9P-M9-ART-035-B",
+        "M9P-M9-ART-043-B"
+      ],
+      "case_ids": [
+        "M9-008"
+      ],
+      "positive_oracle": "Independent technical and creative verdict for each bundle; representative scenes match approved style and budget, actual rail/control/vehicle appearance corresponds to authoritative state",
+      "negative_control": "concept-only pass, self-review, unsupported budget or misleading visual state",
+      "required_evidence": "bundle rubric, actual scene inspection, budget and rework records",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-M9-AUDIO/OUT-01",
+      "parent": "WP-M9-AUDIO",
+      "statement": "Original audio and music masters/stems, export, captions, spatial/priority settings and actual mix evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/71/outputs/0"
+      },
+      "work_ids": [
+        "M9P-M9-AUDIO-027-A",
+        "M9P-M9-AUDIO-029-A",
+        "M9P-M9-AUDIO-034-A",
+        "M9P-M9-AUDIO-036-A",
+        "M9P-M9-AUDIO-041-A",
+        "M9P-M9-AUDIO-042-A"
+      ],
+      "review_ids": [
+        "M9P-M9-AUDIO-027-B",
+        "M9P-M9-AUDIO-029-B",
+        "M9P-M9-AUDIO-034-B",
+        "M9P-M9-AUDIO-036-B",
+        "M9P-M9-AUDIO-041-B",
+        "M9P-M9-AUDIO-042-B"
+      ],
+      "case_ids": [
+        "M9-008"
+      ],
+      "positive_oracle": "All 14 scoped audio slots have original masters/stems or approved compatible reuse, exports, applicable captions/spatial/priority/loop settings and actual synchronized mix; critical cues redundant",
+      "negative_control": "missing source/rights, masked critical signal, clipping, loop defect or silent runtime asset",
+      "required_evidence": "exact slot hashes, runtime mix/listening record, cue/caption and priority trace",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-M9-UX/OUT-01",
+      "parent": "WP-M9-UX",
+      "statement": "All milestone screen states, localized text and input/accessibility flows",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/72/outputs/0"
+      },
+      "work_ids": [
+        "M9P-M9-UX-037-A",
+        "M9P-M9-UX-038-A",
+        "M9P-M9-UX-039-A",
+        "M9P-M9-UX-040-A",
+        "M9P-M9-UX-044-A",
+        "M9P-M9-UX-045-A",
+        "M9P-M9-UX-046-A"
+      ],
+      "review_ids": [
+        "M9P-M9-UX-037-B",
+        "M9P-M9-UX-038-B",
+        "M9P-M9-UX-039-B",
+        "M9P-M9-UX-040-B",
+        "M9P-M9-UX-044-B",
+        "M9P-M9-UX-045-B",
+        "M9P-M9-UX-046-B"
+      ],
+      "case_ids": [
+        "M9-007",
+        "M9-008"
+      ],
+      "positive_oracle": "All 28 exact UX slots including four screens and three project bundles, actual localized fields/states, accessibility and authoritative input, denial and recovery; inspector extension is separate explicit responsibility",
+      "negative_control": "mock-only, missing state, inaccessible action, private leak or inherited inspector omission",
+      "required_evidence": "exact slot hashes, state and locale matrix, actual input/state captures and project view receipt",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "WP-M9-UX/OUT-02",
+      "parent": "WP-M9-UX",
+      "statement": "runtime captures",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/72/outputs/1"
+      },
+      "work_ids": [
+        "M9P-M9-UX-037-A",
+        "M9P-M9-UX-038-A",
+        "M9P-M9-UX-039-A",
+        "M9P-M9-UX-040-A",
+        "M9P-M9-UX-044-A",
+        "M9P-M9-UX-045-A",
+        "M9P-M9-UX-046-A"
+      ],
+      "review_ids": [
+        "M9P-M9-UX-037-B",
+        "M9P-M9-UX-038-B",
+        "M9P-M9-UX-039-B",
+        "M9P-M9-UX-040-B",
+        "M9P-M9-UX-044-B",
+        "M9P-M9-UX-045-B",
+        "M9P-M9-UX-046-B"
+      ],
+      "case_ids": [
+        "M9-007",
+        "M9-008"
+      ],
+      "positive_oracle": "Capture all required screen and project states on actual build, including errors, accessibility settings and durable benefit views; independently inspect",
+      "negative_control": "selective success-only captures, wrong build/state or fabricated data",
+      "required_evidence": "capture manifest, build/state hash, action and review receipt",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "G-M9/OUT-01",
+      "parent": "G-M9",
+      "statement": "M9 integrated playable and full applicable regression evidence",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/73/outputs/0"
+      },
+      "work_ids": [
+        "M9P-G-M9-021-A",
+        "M9P-G-M9-022-A",
+        "M9P-G-M9-023-A",
+        "M9P-G-M9-024-A"
+      ],
+      "review_ids": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B"
+      ],
+      "case_ids": [
+        "M9-001",
+        "M9-002",
+        "M9-003",
+        "M9-004",
+        "M9-005",
+        "M9-006",
+        "M9-007",
+        "M9-008",
+        "M9-009",
+        "M9-010",
+        "M9-011",
+        "M9-012",
+        "M9-013"
+      ],
+      "positive_oracle": "Actual integrated M9 build meets all 13 registered cases, 39 M9 assertions, two variants, 102 new slots and all applicable prior regressions; approved D-26/D-36 scope, paid infrastructure, all project trials and solo/group seven-stage journey; actual accessibility and cross-scene quality",
+      "negative_control": "failed/skipped/inconclusive mandatory evidence, mixed rail fixture assumptions, fake project benefit, early content leak, arbitrary scripting or unsupported engagement/hardware claim",
+      "required_evidence": "integrated build, scope/slot/case manifest, actual rail/control/project telemetry and journey, scene and independent review evidence",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    },
+    {
+      "id": "G-M9/OUT-02",
+      "parent": "G-M9",
+      "statement": "accepted milestone record",
+      "source": {
+        "path": "planning/work-packages.v0.1.json",
+        "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2",
+        "pointer": "/packages/73/outputs/1"
+      },
+      "work_ids": [
+        "M9P-G-M9-021-A",
+        "M9P-G-M9-022-A",
+        "M9P-G-M9-023-A",
+        "M9P-G-M9-024-A"
+      ],
+      "review_ids": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B"
+      ],
+      "case_ids": [
+        "M9-001",
+        "M9-002",
+        "M9-003",
+        "M9-004",
+        "M9-005",
+        "M9-006",
+        "M9-007",
+        "M9-008",
+        "M9-009",
+        "M9-010",
+        "M9-011",
+        "M9-012",
+        "M9-013"
+      ],
+      "positive_oracle": "Milestone receipt only after all applicable predecessor outputs, exact evidence, decisions and mandatory residuals accepted on compatible integrated commit; document limitations and defects; no publication or unsupported performance tier",
+      "negative_control": "stale or incompatible receipt, unapproved scope/threshold, open required residual, missing authority or fabricated proof",
+      "required_evidence": "gate record, reviewed artifacts and decision receipts, defects, integrated remote ancestry",
+      "status": "candidate_not_accepted",
+      "verdict": null
+    }
+  ],
+  "assertions": [
+    {
+      "id": "component.sensor/quantity",
+      "definition": "component.sensor",
+      "assertion": "quantity",
+      "owner_wp": "WP-F-032",
+      "expected": "Unit item, solid, capacity 25 (stack_limit_candidate); reject invalid quantity/overflow; preserve authoritative ID on transfer, save and reload.",
+      "original_case_ids": [
+        "M7-003",
+        "M9-010"
+      ],
+      "original_review_refs": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-025-B"
+      ],
+      "m9_case_candidates": [
+        "M9-003",
+        "M9-010"
+      ],
+      "earlier_regression_cases": [
+        "M7-003"
+      ],
+      "provider_work": [
+        "M9P-F-032-012-A"
+      ],
+      "provider_review": [
+        "M9P-F-032-012-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-ART-025-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-ART-025-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-022-B"
+      ],
+      "procedure": "Transfer exact sensor ID at approved stack limits, reject invalid/overflow; save/reload typed ledger.",
+      "evidence": "exact ID/revision, typed ledger, unlock/job/control or placement state, raw negative trace and applicable capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "component.sensor/identity",
+      "definition": "component.sensor",
+      "assertion": "identity",
+      "owner_wp": "WP-F-032",
+      "expected": "Display Sensor, localization component.sensor.name; no ID alias or missing icon.",
+      "original_case_ids": [
+        "M7-003",
+        "M9-010"
+      ],
+      "original_review_refs": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-025-B"
+      ],
+      "m9_case_candidates": [
+        "M9-003",
+        "M9-010"
+      ],
+      "earlier_regression_cases": [
+        "M7-003"
+      ],
+      "provider_work": [
+        "M9P-F-032-012-A"
+      ],
+      "provider_review": [
+        "M9P-F-032-012-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-ART-025-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-ART-025-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-022-B"
+      ],
+      "procedure": "Resolve exact canonical ID, locale key and runtime icon, reject missing/alias/wrong icon.",
+      "evidence": "exact ID/revision, typed ledger, unlock/job/control or placement state, raw negative trace and applicable capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "technology.rail/unlock",
+      "definition": "technology.rail",
+      "assertion": "unlock",
+      "owner_wp": "WP-F-030",
+      "expected": "technology.rail: prerequisites technology.freight, technology.grid; pay 12 material.steel_ingot, 4 component.motor, 4 component.basic_circuit exactly once, 100s at machine.research_lab; reject earlier scope or unmet prerequisite.",
+      "original_case_ids": [
+        "M7-002",
+        "M9-010"
+      ],
+      "original_review_refs": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B"
+      ],
+      "m9_case_candidates": [
+        "M9-010"
+      ],
+      "earlier_regression_cases": [
+        "M7-002"
+      ],
+      "provider_work": [
+        "M9P-F-030-001-A"
+      ],
+      "provider_review": [
+        "M9P-F-030-001-B"
+      ],
+      "contributor_work": [],
+      "contributor_review": [],
+      "integration_review": [
+        "M9P-G-M9-021-B"
+      ],
+      "procedure": "Pay exact approved rail research cost and prerequisite once at authorized lab; test early/missing/replayed unlock.",
+      "evidence": "research ID, paid prerequisite/owner/revision and restart receipt",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "technology.rail/persistence",
+      "definition": "technology.rail",
+      "assertion": "persistence",
+      "owner_wp": "WP-F-030",
+      "expected": "Restart/retry preserves unlock and ownership, no duplicate payment or group-to-personal grant.",
+      "original_case_ids": [
+        "M7-002",
+        "M9-010"
+      ],
+      "original_review_refs": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B"
+      ],
+      "m9_case_candidates": [
+        "M9-010"
+      ],
+      "earlier_regression_cases": [
+        "M7-002"
+      ],
+      "provider_work": [
+        "M9P-F-030-001-A"
+      ],
+      "provider_review": [
+        "M9P-F-030-001-B"
+      ],
+      "contributor_work": [],
+      "contributor_review": [],
+      "integration_review": [
+        "M9P-G-M9-021-B"
+      ],
+      "procedure": "Save/restart exact rail technology ledger and owner; retry does not duplicate payment or copy group entitlement.",
+      "evidence": "research ID, paid prerequisite/owner/revision and restart receipt",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "technology.control/unlock",
+      "definition": "technology.control",
+      "assertion": "unlock",
+      "owner_wp": "WP-F-032",
+      "expected": "technology.control: prerequisites technology.precision; pay 4 component.advanced_circuit, 2 component.servo exactly once, 100s at machine.research_lab; reject earlier scope or unmet prerequisite.",
+      "original_case_ids": [
+        "M7-002",
+        "M9-010"
+      ],
+      "original_review_refs": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B"
+      ],
+      "m9_case_candidates": [
+        "M9-003",
+        "M9-010"
+      ],
+      "earlier_regression_cases": [
+        "M7-002"
+      ],
+      "provider_work": [
+        "M9P-F-032-012-A"
+      ],
+      "provider_review": [
+        "M9P-F-032-012-B"
+      ],
+      "contributor_work": [],
+      "contributor_review": [],
+      "integration_review": [
+        "M9P-G-M9-022-B"
+      ],
+      "procedure": "Pay exact approved control prerequisites and cost once; deny early and repeated unlock.",
+      "evidence": "exact ID/revision, typed ledger, unlock/job/control or placement state, raw negative trace and applicable capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "technology.control/persistence",
+      "definition": "technology.control",
+      "assertion": "persistence",
+      "owner_wp": "WP-F-032",
+      "expected": "Restart/retry preserves unlock and ownership, no duplicate payment or group-to-personal grant.",
+      "original_case_ids": [
+        "M7-002",
+        "M9-010"
+      ],
+      "original_review_refs": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B"
+      ],
+      "m9_case_candidates": [
+        "M9-003",
+        "M9-010"
+      ],
+      "earlier_regression_cases": [
+        "M7-002"
+      ],
+      "provider_work": [
+        "M9P-F-032-012-A"
+      ],
+      "provider_review": [
+        "M9P-F-032-012-B"
+      ],
+      "contributor_work": [],
+      "contributor_review": [],
+      "integration_review": [
+        "M9P-G-M9-022-B"
+      ],
+      "procedure": "Restart/retry preserves control unlock and correct owner, no duplicate payment or group-to-personal copy.",
+      "evidence": "exact ID/revision, typed ledger, unlock/job/control or placement state, raw negative trace and applicable capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "technology.civilization/unlock",
+      "definition": "technology.civilization",
+      "assertion": "unlock",
+      "owner_wp": "WP-F-033",
+      "expected": "technology.civilization: prerequisites technology.rail, technology.control; pay 8 component.advanced_circuit, 8 component.machine_frame, 4 component.servo exactly once, 150s at machine.research_lab; reject earlier scope or unmet prerequisite.",
+      "original_case_ids": [
+        "M7-002",
+        "M9-010"
+      ],
+      "original_review_refs": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-F-033-015-B",
+        "M9P-F-033-016-B",
+        "M9P-F-033-017-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B"
+      ],
+      "m9_case_candidates": [
+        "M9-010"
+      ],
+      "earlier_regression_cases": [
+        "M7-002"
+      ],
+      "provider_work": [
+        "M9P-F-033-013-A",
+        "M9P-F-033-017-A"
+      ],
+      "provider_review": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-017-B"
+      ],
+      "contributor_work": [],
+      "contributor_review": [],
+      "integration_review": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-023-B"
+      ],
+      "procedure": "Pay exact approved civilization prerequisites/cost once; reject earlier stage or unmet unlock.",
+      "evidence": "research ID, owner and paid receipt, restart trace",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "technology.civilization/persistence",
+      "definition": "technology.civilization",
+      "assertion": "persistence",
+      "owner_wp": "WP-F-033",
+      "expected": "Restart/retry preserves unlock and ownership, no duplicate payment or group-to-personal grant.",
+      "original_case_ids": [
+        "M7-002",
+        "M9-010"
+      ],
+      "original_review_refs": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-F-033-015-B",
+        "M9P-F-033-016-B",
+        "M9P-F-033-017-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B"
+      ],
+      "m9_case_candidates": [
+        "M9-010"
+      ],
+      "earlier_regression_cases": [
+        "M7-002"
+      ],
+      "provider_work": [
+        "M9P-F-033-013-A",
+        "M9P-F-033-017-A"
+      ],
+      "provider_review": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-017-B"
+      ],
+      "contributor_work": [],
+      "contributor_review": [],
+      "integration_review": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-023-B"
+      ],
+      "procedure": "Restart/retry preserves project technology ownership and no duplicate grant/payment.",
+      "evidence": "research ID, owner and paid receipt, restart trace",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "recipe.sensor/batch",
+      "definition": "recipe.sensor",
+      "assertion": "batch",
+      "owner_wp": "WP-F-032",
+      "expected": "At machine.precision_assembler, technology.control, reserve/debit 1 component.advanced_circuit, 1 material.glass, 2 component.cable; commit 2 component.sensor once after 15s at 10kW.",
+      "original_case_ids": [
+        "M7-003",
+        "M9-010"
+      ],
+      "original_review_refs": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B"
+      ],
+      "m9_case_candidates": [
+        "M9-003",
+        "M9-010"
+      ],
+      "earlier_regression_cases": [
+        "M7-003"
+      ],
+      "provider_work": [
+        "M9P-F-032-012-A"
+      ],
+      "provider_review": [
+        "M9P-F-032-012-B"
+      ],
+      "contributor_work": [],
+      "contributor_review": [],
+      "integration_review": [
+        "M9P-G-M9-022-B"
+      ],
+      "procedure": "Execute exact sensor recipe at approved precision station and technology, compare typed input/output, time and power.",
+      "evidence": "exact ID/revision, typed ledger, unlock/job/control or placement state, raw negative trace and applicable capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "recipe.sensor/negative",
+      "definition": "recipe.sensor",
+      "assertion": "negative",
+      "owner_wp": "WP-F-032",
+      "expected": "Insufficient input, wrong station, unavailable technology, full output, insufficient power and retries cannot generate free/duplicated output; all byproducts accounted.",
+      "original_case_ids": [
+        "M7-003",
+        "M9-010"
+      ],
+      "original_review_refs": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B"
+      ],
+      "m9_case_candidates": [
+        "M9-003",
+        "M9-010"
+      ],
+      "earlier_regression_cases": [
+        "M7-003"
+      ],
+      "provider_work": [
+        "M9P-F-032-012-A"
+      ],
+      "provider_review": [
+        "M9P-F-032-012-B"
+      ],
+      "contributor_work": [],
+      "contributor_review": [],
+      "integration_review": [
+        "M9P-G-M9-022-B"
+      ],
+      "procedure": "Wrong stage/station/technology, insufficient stock/power, full output, retry and cancellation cannot produce free or duplicate output.",
+      "evidence": "exact ID/revision, typed ledger, unlock/job/control or placement state, raw negative trace and applicable capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "machine.rail_station/placement",
+      "definition": "machine.rail_station",
+      "assertion": "placement",
+      "owner_wp": "WP-F-030",
+      "expected": "Dimensions 12×3.5×6m; footprint 6×3 cells; clearance 1m; debit 16 material.steel_ingot, 4 component.machine_frame, 2 component.motor, 4 component.basic_circuit, 12 material.concrete once; enforce scope/unlock/permission and collisions.",
+      "original_case_ids": [
+        "M9-001"
+      ],
+      "original_review_refs": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-026-B",
+        "M9P-M9-AUDIO-027-B"
+      ],
+      "m9_case_candidates": [
+        "M9-001",
+        "M9-012"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-030-001-A"
+      ],
+      "provider_review": [
+        "M9P-F-030-001-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-ART-026-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-ART-026-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-021-B"
+      ],
+      "procedure": "Place exact scoped station/rail/signal with approved cost, geometry and current permission; check actual clearance and denied overlap.",
+      "evidence": "definition ID, geometry/import/port and paid receipt as applicable, occupancy, motion/fuel/cargo and restart trace",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "machine.rail_station/ports",
+      "definition": "machine.rail_station",
+      "assertion": "ports",
+      "owner_wp": "WP-F-030",
+      "expected": "Each declared typed port matches authored runtime socket item_in:item/in@-6,0.65,0; item_out:item/out@6,0.65,0; power:power/in@0.5,1,3; reject incompatible connection.",
+      "original_case_ids": [
+        "M9-001"
+      ],
+      "original_review_refs": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-026-B",
+        "M9P-M9-AUDIO-027-B"
+      ],
+      "m9_case_candidates": [
+        "M9-001",
+        "M9-012"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-030-001-A",
+        "M9P-F-030-004-A"
+      ],
+      "provider_review": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-004-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-ART-026-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-ART-026-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-021-B"
+      ],
+      "procedure": "Compare each typed port to actual imported socket and legal connection; reject incompatible port.",
+      "evidence": "definition ID, geometry/import/port and paid receipt as applicable, occupancy, motion/fuel/cargo and restart trace",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "machine.rail_station/operation",
+      "definition": "machine.rail_station",
+      "assertion": "operation",
+      "owner_wp": "WP-F-030",
+      "expected": "Mode cargo, input 24 slots/output 24 slots; demand ≤5kW, generation ≤0kW; operational state and valid recipes/role; restart and removal conserve contents.",
+      "original_case_ids": [
+        "M9-001"
+      ],
+      "original_review_refs": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-026-B",
+        "M9P-M9-AUDIO-027-B"
+      ],
+      "m9_case_candidates": [
+        "M9-001",
+        "M9-012"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-030-001-A",
+        "M9P-F-030-004-A"
+      ],
+      "provider_review": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-004-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-ART-026-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-ART-026-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-021-B"
+      ],
+      "procedure": "Run actual station cargo and power states within approved capacities; load/unload, removal and restart reconcile.",
+      "evidence": "definition ID, geometry/import/port and paid receipt as applicable, occupancy, motion/fuel/cargo and restart trace",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "machine.controller/placement",
+      "definition": "machine.controller",
+      "assertion": "placement",
+      "owner_wp": "WP-F-032",
+      "expected": "Dimensions 2×1.4×2m; footprint 1×1 cells; clearance 1m; debit 2 component.advanced_circuit, 1 component.servo, 2 component.cable, 2 material.steel_ingot once; enforce scope/unlock/permission and collisions.",
+      "original_case_ids": [
+        "M9-003"
+      ],
+      "original_review_refs": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-028-B",
+        "M9P-M9-AUDIO-029-B"
+      ],
+      "m9_case_candidates": [
+        "M9-003"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-032-009-A",
+        "M9P-F-032-012-A"
+      ],
+      "provider_review": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-012-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-ART-028-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-ART-028-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-022-B"
+      ],
+      "procedure": "Place exact controller/sensor under approved geometry/cost/permission; invalid placement unchanged.",
+      "evidence": "exact ID/revision, typed ledger, unlock/job/control or placement state, raw negative trace and applicable capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "machine.controller/ports",
+      "definition": "machine.controller",
+      "assertion": "ports",
+      "owner_wp": "WP-F-032",
+      "expected": "Each declared typed port matches authored runtime socket power:power/in@0.5,1,1; control_in:signal/in@-1,0.65,0; control_out:signal/out@1,0.65,0; reject incompatible connection.",
+      "original_case_ids": [
+        "M9-003"
+      ],
+      "original_review_refs": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-028-B",
+        "M9P-M9-AUDIO-029-B"
+      ],
+      "m9_case_candidates": [
+        "M9-003"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-032-009-A",
+        "M9P-F-032-010-A"
+      ],
+      "provider_review": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-ART-028-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-ART-028-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-022-B"
+      ],
+      "procedure": "Compare declared typed ports with actual socket, valid signal/power and reject incompatible connection.",
+      "evidence": "exact ID/revision, typed ledger, unlock/job/control or placement state, raw negative trace and applicable capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "machine.controller/operation",
+      "definition": "machine.controller",
+      "assertion": "operation",
+      "owner_wp": "WP-F-032",
+      "expected": "Mode control, input 0 slots/output 0 slots; demand ≤1kW, generation ≤0kW; operational state and valid recipes/role; restart and removal conserve contents.",
+      "original_case_ids": [
+        "M9-003"
+      ],
+      "original_review_refs": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-028-B",
+        "M9P-M9-AUDIO-029-B"
+      ],
+      "m9_case_candidates": [
+        "M9-003"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-032-009-A",
+        "M9P-F-032-010-A",
+        "M9P-F-032-011-A"
+      ],
+      "provider_review": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-ART-028-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-ART-028-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-022-B"
+      ],
+      "procedure": "Execute actual controller state and authorized output through typed bounded graph, power and fault handling; restart and removal preserve state.",
+      "evidence": "exact ID/revision, typed ledger, unlock/job/control or placement state, raw negative trace and applicable capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "build.rail_segment/placement",
+      "definition": "build.rail_segment",
+      "assertion": "placement",
+      "owner_wp": "WP-F-030",
+      "expected": "4×0.2×2m; path_anchor, heavy; 4 material.steel_ingot, 2 material.concrete debit once; invalid placement unchanged.",
+      "original_case_ids": [
+        "M9-001"
+      ],
+      "original_review_refs": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-030-B"
+      ],
+      "m9_case_candidates": [
+        "M9-001",
+        "M9-012"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-030-001-A"
+      ],
+      "provider_review": [
+        "M9P-F-030-001-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-ART-030-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-ART-030-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-021-B"
+      ],
+      "procedure": "Place exact scoped station/rail/signal with approved cost, geometry and current permission; check actual clearance and denied overlap.",
+      "evidence": "definition ID, geometry/import/port and paid receipt as applicable, occupancy, motion/fuel/cargo and restart trace",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "build.rail_segment/remove",
+      "definition": "build.rail_segment",
+      "assertion": "remove",
+      "owner_wp": "WP-F-030",
+      "expected": "Apply documented support/refund and topology policy; no duplicate refund; compare before/after owner, connections and stored items.",
+      "original_case_ids": [
+        "M9-001"
+      ],
+      "original_review_refs": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-030-B"
+      ],
+      "m9_case_candidates": [
+        "M9-001",
+        "M9-012"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-030-001-A",
+        "M9P-F-030-003-A",
+        "M9P-F-030-004-A"
+      ],
+      "provider_review": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-ART-030-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-ART-030-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-021-B"
+      ],
+      "procedure": "Remove exact rail entity with approved paid-cost and topology policy; deny unsafe occupied/reserved removal, reconcile any contents and refund once.",
+      "evidence": "definition ID, geometry/import/port and paid receipt as applicable, occupancy, motion/fuel/cargo and restart trace",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "build.rail_signal/placement",
+      "definition": "build.rail_signal",
+      "assertion": "placement",
+      "owner_wp": "WP-F-030",
+      "expected": "0.5×2×0.5m; path_anchor, heavy; 1 material.steel_ingot, 1 component.basic_circuit, 2 component.wire debit once; invalid placement unchanged.",
+      "original_case_ids": [
+        "M9-001"
+      ],
+      "original_review_refs": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-031-B"
+      ],
+      "m9_case_candidates": [
+        "M9-001",
+        "M9-012"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-030-001-A"
+      ],
+      "provider_review": [
+        "M9P-F-030-001-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-ART-031-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-ART-031-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-021-B"
+      ],
+      "procedure": "Place exact scoped station/rail/signal with approved cost, geometry and current permission; check actual clearance and denied overlap.",
+      "evidence": "definition ID, geometry/import/port and paid receipt as applicable, occupancy, motion/fuel/cargo and restart trace",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "build.rail_signal/remove",
+      "definition": "build.rail_signal",
+      "assertion": "remove",
+      "owner_wp": "WP-F-030",
+      "expected": "Apply documented support/refund and topology policy; no duplicate refund; compare before/after owner, connections and stored items.",
+      "original_case_ids": [
+        "M9-001"
+      ],
+      "original_review_refs": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-031-B"
+      ],
+      "m9_case_candidates": [
+        "M9-001",
+        "M9-012"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-030-001-A",
+        "M9P-F-030-003-A",
+        "M9P-F-030-004-A"
+      ],
+      "provider_review": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-ART-031-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-ART-031-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-021-B"
+      ],
+      "procedure": "Remove exact rail entity with approved paid-cost and topology policy; deny unsafe occupied/reserved removal, reconcile any contents and refund once.",
+      "evidence": "definition ID, geometry/import/port and paid receipt as applicable, occupancy, motion/fuel/cargo and restart trace",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "build.sensor_block/placement",
+      "definition": "build.sensor_block",
+      "assertion": "placement",
+      "owner_wp": "WP-F-032",
+      "expected": "0.5×0.5×0.5m; compatible_socket, standard; 1 component.sensor, 1 component.cable debit once; invalid placement unchanged.",
+      "original_case_ids": [
+        "M9-003"
+      ],
+      "original_review_refs": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-032-B"
+      ],
+      "m9_case_candidates": [
+        "M9-003"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-032-009-A",
+        "M9P-F-032-012-A"
+      ],
+      "provider_review": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-012-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-ART-032-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-ART-032-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-022-B"
+      ],
+      "procedure": "Place exact controller/sensor under approved geometry/cost/permission; invalid placement unchanged.",
+      "evidence": "exact ID/revision, typed ledger, unlock/job/control or placement state, raw negative trace and applicable capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "build.sensor_block/remove",
+      "definition": "build.sensor_block",
+      "assertion": "remove",
+      "owner_wp": "WP-F-032",
+      "expected": "Apply documented support/refund and topology policy; no duplicate refund; compare before/after owner, connections and stored items.",
+      "original_case_ids": [
+        "M9-003"
+      ],
+      "original_review_refs": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-032-B"
+      ],
+      "m9_case_candidates": [
+        "M9-003"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-032-009-A",
+        "M9P-F-032-011-A"
+      ],
+      "provider_review": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-011-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-ART-032-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-ART-032-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-022-B"
+      ],
+      "procedure": "Remove exact sensor block under approved support/refund and graph policy; no duplicate refund or stale effect.",
+      "evidence": "exact ID/revision, typed ledger, unlock/job/control or placement state, raw negative trace and applicable capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "vehicle.locomotive/cargo",
+      "definition": "vehicle.locomotive",
+      "assertion": "cargo",
+      "owner_wp": "WP-F-030",
+      "expected": "8 slots, dimensions 3×4×12m, build 24 material.steel_ingot, 6 component.motor, 5 component.machine_frame, 4 component.basic_circuit; one cargo owner through load, move, unload and restart.",
+      "original_case_ids": [
+        "M9-001"
+      ],
+      "original_review_refs": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-033-B",
+        "M9P-M9-AUDIO-034-B"
+      ],
+      "m9_case_candidates": [
+        "M9-001",
+        "M9-012"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-030-004-A"
+      ],
+      "provider_review": [
+        "M9P-F-030-004-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-ART-033-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-ART-033-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-021-B"
+      ],
+      "procedure": "Exercise exact locomotive/wagon cargo capacity and separately paid build; load, move, full/denied/unload, boundary/restart preserve exactly one cargo owner.",
+      "evidence": "definition ID, geometry/import/port and paid receipt as applicable, occupancy, motion/fuel/cargo and restart trace",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "vehicle.locomotive/motion",
+      "definition": "vehicle.locomotive",
+      "assertion": "motion",
+      "owner_wp": "WP-F-030",
+      "expected": "Speed cap 25m/s; 40 fuel capacity, 3 units/km; wagon towed only; stop safely at fuel zero; no unauthorized movement.",
+      "original_case_ids": [
+        "M9-001"
+      ],
+      "original_review_refs": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-033-B",
+        "M9P-M9-AUDIO-034-B"
+      ],
+      "m9_case_candidates": [
+        "M9-001",
+        "M9-012"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-030-001-A",
+        "M9P-F-030-002-A",
+        "M9P-F-030-003-A",
+        "M9P-F-030-004-A"
+      ],
+      "provider_review": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-ART-033-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-ART-033-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-021-B"
+      ],
+      "procedure": "Measure actual legal motion, stopping and fuel by distance; locomotive obeys approved dynamic cap; wagon towed only, no self-propulsion; no unauthorized movement.",
+      "evidence": "definition ID, geometry/import/port and paid receipt as applicable, occupancy, motion/fuel/cargo and restart trace",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "vehicle.freight_wagon/cargo",
+      "definition": "vehicle.freight_wagon",
+      "assertion": "cargo",
+      "owner_wp": "WP-F-030",
+      "expected": "96 slots, dimensions 3×3.4×10m, build 14 material.steel_ingot, 3 component.machine_frame, 2 material.concrete; one cargo owner through load, move, unload and restart.",
+      "original_case_ids": [
+        "M9-001"
+      ],
+      "original_review_refs": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-035-B",
+        "M9P-M9-AUDIO-036-B"
+      ],
+      "m9_case_candidates": [
+        "M9-001",
+        "M9-012"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-030-004-A"
+      ],
+      "provider_review": [
+        "M9P-F-030-004-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-ART-035-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-ART-035-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-021-B"
+      ],
+      "procedure": "Exercise exact locomotive/wagon cargo capacity and separately paid build; load, move, full/denied/unload, boundary/restart preserve exactly one cargo owner.",
+      "evidence": "definition ID, geometry/import/port and paid receipt as applicable, occupancy, motion/fuel/cargo and restart trace",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "vehicle.freight_wagon/motion",
+      "definition": "vehicle.freight_wagon",
+      "assertion": "motion",
+      "owner_wp": "WP-F-030",
+      "expected": "Speed cap 0m/s; 0 fuel capacity, 0 units/km; wagon towed only; stop safely at fuel zero; no unauthorized movement.",
+      "original_case_ids": [
+        "M9-001"
+      ],
+      "original_review_refs": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-035-B",
+        "M9P-M9-AUDIO-036-B"
+      ],
+      "m9_case_candidates": [
+        "M9-001",
+        "M9-012"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-030-001-A",
+        "M9P-F-030-002-A",
+        "M9P-F-030-003-A",
+        "M9P-F-030-004-A"
+      ],
+      "provider_review": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-ART-035-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-ART-035-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-021-B"
+      ],
+      "procedure": "Measure actual legal motion, stopping and fuel by distance; locomotive obeys approved dynamic cap; wagon towed only, no self-propulsion; no unauthorized movement.",
+      "evidence": "definition ID, geometry/import/port and paid receipt as applicable, occupancy, motion/fuel/cargo and restart trace",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "ui.routes/states",
+      "definition": "ui.routes",
+      "assertion": "states",
+      "owner_wp": "WP-M9-UX",
+      "expected": "Stops, schedule, load policy, forecast; errors Unreachable, invalid route, fuel; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+      "original_case_ids": [
+        "M9-007"
+      ],
+      "original_review_refs": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-037-B",
+        "M9P-M9-UX-038-B",
+        "M9P-M9-UX-039-B",
+        "M9P-M9-UX-040-B",
+        "M9P-M9-UX-044-B",
+        "M9P-M9-UX-045-B",
+        "M9P-M9-UX-046-B"
+      ],
+      "m9_case_candidates": [
+        "M9-007"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-M9-UX-037-A"
+      ],
+      "provider_review": [
+        "M9P-M9-UX-037-B"
+      ],
+      "contributor_work": [
+        "M9P-F-031-005-A",
+        "M9P-F-031-006-A",
+        "M9P-F-031-007-A",
+        "M9P-F-031-008-A"
+      ],
+      "contributor_review": [
+        "M9P-F-031-005-B",
+        "M9P-F-031-006-B",
+        "M9P-F-031-007-B",
+        "M9P-F-031-008-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-024-B"
+      ],
+      "procedure": "Render exact screen and all registered states/errors in actual runtime; exercise authorized/pending/denied/retry actions, keyboard/focus, locale/scale, visibility and current revision; no mock-only result.",
+      "evidence": "screen/state/role matrix, input trace, actual build-pinned capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "ui.rail/states",
+      "definition": "ui.rail",
+      "assertion": "states",
+      "owner_wp": "WP-M9-UX",
+      "expected": "Blocks, occupancy, signals, stop/reset; errors Deadlock, coupling, reservation; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+      "original_case_ids": [
+        "M9-007"
+      ],
+      "original_review_refs": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-037-B",
+        "M9P-M9-UX-038-B",
+        "M9P-M9-UX-039-B",
+        "M9P-M9-UX-040-B",
+        "M9P-M9-UX-044-B",
+        "M9P-M9-UX-045-B",
+        "M9P-M9-UX-046-B"
+      ],
+      "m9_case_candidates": [
+        "M9-007"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-M9-UX-038-A"
+      ],
+      "provider_review": [
+        "M9P-M9-UX-038-B"
+      ],
+      "contributor_work": [
+        "M9P-F-030-001-A",
+        "M9P-F-030-002-A",
+        "M9P-F-030-003-A",
+        "M9P-F-030-004-A"
+      ],
+      "contributor_review": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-002-B",
+        "M9P-F-030-003-B",
+        "M9P-F-030-004-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-024-B"
+      ],
+      "procedure": "Render exact screen and all registered states/errors in actual runtime; exercise authorized/pending/denied/retry actions, keyboard/focus, locale/scale, visibility and current revision; no mock-only result.",
+      "evidence": "screen/state/role matrix, input trace, actual build-pinned capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "ui.controls/states",
+      "definition": "ui.controls",
+      "assertion": "states",
+      "owner_wp": "WP-M9-UX",
+      "expected": "Typed sensor/rule/output/diagnostics; errors Invalid type, cycle, limit; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+      "original_case_ids": [
+        "M9-007"
+      ],
+      "original_review_refs": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-037-B",
+        "M9P-M9-UX-038-B",
+        "M9P-M9-UX-039-B",
+        "M9P-M9-UX-040-B",
+        "M9P-M9-UX-044-B",
+        "M9P-M9-UX-045-B",
+        "M9P-M9-UX-046-B"
+      ],
+      "m9_case_candidates": [
+        "M9-007"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-M9-UX-039-A"
+      ],
+      "provider_review": [
+        "M9P-M9-UX-039-B"
+      ],
+      "contributor_work": [
+        "M9P-F-032-009-A",
+        "M9P-F-032-010-A",
+        "M9P-F-032-011-A",
+        "M9P-F-032-012-A"
+      ],
+      "contributor_review": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B",
+        "M9P-F-032-012-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-024-B"
+      ],
+      "procedure": "Render exact screen and all registered states/errors in actual runtime; exercise authorized/pending/denied/retry actions, keyboard/focus, locale/scale, visibility and current revision; no mock-only result.",
+      "evidence": "screen/state/role matrix, input trace, actual build-pinned capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "ui.projects/states",
+      "definition": "ui.projects",
+      "assertion": "states",
+      "owner_wp": "WP-M9-UX",
+      "expected": "Inputs, phases, contribution, payoff; errors Insufficient network, paused, duplicate; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+      "original_case_ids": [
+        "M9-007"
+      ],
+      "original_review_refs": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-037-B",
+        "M9P-M9-UX-038-B",
+        "M9P-M9-UX-039-B",
+        "M9P-M9-UX-040-B",
+        "M9P-M9-UX-044-B",
+        "M9P-M9-UX-045-B",
+        "M9P-M9-UX-046-B"
+      ],
+      "m9_case_candidates": [
+        "M9-007"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-M9-UX-040-A"
+      ],
+      "provider_review": [
+        "M9P-M9-UX-040-B"
+      ],
+      "contributor_work": [
+        "M9P-F-033-013-A",
+        "M9P-F-033-014-A",
+        "M9P-F-033-015-A",
+        "M9P-F-033-016-A",
+        "M9P-F-033-017-A"
+      ],
+      "contributor_review": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-F-033-015-B",
+        "M9P-F-033-016-B",
+        "M9P-F-033-017-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-024-B"
+      ],
+      "procedure": "Render exact screen and all registered states/errors in actual runtime; exercise authorized/pending/denied/retry actions, keyboard/focus, locale/scale, visibility and current revision; no mock-only result.",
+      "evidence": "screen/state/role matrix, input trace, actual build-pinned capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "audio.rail/mix",
+      "definition": "audio.rail",
+      "assertion": "mix",
+      "owner_wp": "WP-M9-AUDIO",
+      "expected": "transport: Approach, wheel loop, signal, brake; proposed voice cap 6; actual loop/variant/mix and mute test; no dedicated caption candidate; critical cue never audio-only.",
+      "original_case_ids": [
+        "M9-008"
+      ],
+      "original_review_refs": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-AUDIO-027-B",
+        "M9P-M9-AUDIO-029-B",
+        "M9P-M9-AUDIO-034-B",
+        "M9P-M9-AUDIO-036-B",
+        "M9P-M9-AUDIO-041-B",
+        "M9P-M9-AUDIO-042-B"
+      ],
+      "m9_case_candidates": [
+        "M9-008"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-M9-AUDIO-041-A"
+      ],
+      "provider_review": [
+        "M9P-M9-AUDIO-041-B"
+      ],
+      "contributor_work": [
+        "M9P-F-030-002-A",
+        "M9P-F-030-004-A"
+      ],
+      "contributor_review": [
+        "M9P-F-030-002-B",
+        "M9P-F-030-004-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-024-B"
+      ],
+      "procedure": "Trigger exact cue/music in actual runtime; inspect synchronized state, approved voice cap, loop/variant/mix and mute, captions where required; critical cues not audio-only.",
+      "evidence": "original source/export/import, mix/listening and state/mute capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "audio.music_civilization/mix",
+      "definition": "audio.music_civilization",
+      "assertion": "mix",
+      "owner_wp": "WP-M9-AUDIO",
+      "expected": "music: Original expansive resolution theme; proposed voice cap 1; actual loop/variant/mix and mute test; no dedicated caption candidate; critical cue never audio-only.",
+      "original_case_ids": [
+        "M9-008"
+      ],
+      "original_review_refs": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-AUDIO-027-B",
+        "M9P-M9-AUDIO-029-B",
+        "M9P-M9-AUDIO-034-B",
+        "M9P-M9-AUDIO-036-B",
+        "M9P-M9-AUDIO-041-B",
+        "M9P-M9-AUDIO-042-B"
+      ],
+      "m9_case_candidates": [
+        "M9-008"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-M9-AUDIO-042-A"
+      ],
+      "provider_review": [
+        "M9P-M9-AUDIO-042-B"
+      ],
+      "contributor_work": [
+        "M9P-F-033-017-A"
+      ],
+      "contributor_review": [
+        "M9P-F-033-017-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-024-B"
+      ],
+      "procedure": "Trigger exact cue/music in actual runtime; inspect synchronized state, approved voice cap, loop/variant/mix and mute, captions where required; critical cues not audio-only.",
+      "evidence": "original source/export/import, mix/listening and state/mute capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "vfx.rail/effect",
+      "definition": "vfx.rail",
+      "assertion": "effect",
+      "owner_wp": "WP-M9-ART",
+      "expected": "Signal and cargo feedback; match authoritative state, pool/cull and reduced-motion variant; no gameplay outcome controlled by visual.",
+      "original_case_ids": [
+        "M9-008"
+      ],
+      "original_review_refs": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-ART-025-B",
+        "M9P-M9-ART-026-B",
+        "M9P-M9-ART-028-B",
+        "M9P-M9-ART-030-B",
+        "M9P-M9-ART-031-B",
+        "M9P-M9-ART-032-B",
+        "M9P-M9-ART-033-B",
+        "M9P-M9-ART-035-B",
+        "M9P-M9-ART-043-B"
+      ],
+      "m9_case_candidates": [
+        "M9-008"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-M9-ART-043-A"
+      ],
+      "provider_review": [
+        "M9P-M9-ART-043-B"
+      ],
+      "contributor_work": [
+        "M9P-F-030-002-A",
+        "M9P-F-030-004-A"
+      ],
+      "contributor_review": [
+        "M9P-F-030-002-B",
+        "M9P-F-030-004-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-024-B"
+      ],
+      "procedure": "Trigger exact rail VFX with authoritative signal/cargo state, inspect reduced-motion, pooling/culling and approved performance; visuals never control state.",
+      "evidence": "effect hash, event ID, actual runtime capture and timing",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "project.regional_grid/contribution",
+      "definition": "project.regional_grid",
+      "assertion": "contribution",
+      "owner_wp": "WP-F-033",
+      "expected": "Pay 24 material.steel_ingot, 16 component.wire, 8 component.basic_circuit, 4 component.machine_frame exactly once; required 2 machine.substation, 2 machine.battery, 2 machine.wind_generator separately owned; verify {\"duration_seconds\":300,\"sites\":2,\"critical_load_kw\":4,\"interruption_seconds\":60,\"unserved_critical_seconds_max\":0} with actual telemetry.",
+      "original_case_ids": [
+        "M9-004"
+      ],
+      "original_review_refs": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-F-033-015-B",
+        "M9P-F-033-016-B",
+        "M9P-F-033-017-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-044-B"
+      ],
+      "m9_case_candidates": [
+        "M9-004",
+        "M9-013"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-033-013-A",
+        "M9P-F-033-014-A"
+      ],
+      "provider_review": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-UX-044-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-UX-044-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-023-B"
+      ],
+      "procedure": "Pay exact authorized project contribution once; verify separately owned commissioned infrastructure and actual qualifying trial under approved branch-specific thresholds; interruption, retry and cancellation preserve paid/escrow state.",
+      "evidence": "project/owner/revision, paid contribution and asset manifest, trial telemetry, durable completion and actual benefit/recovery capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "project.regional_grid/payoff",
+      "definition": "project.regional_grid",
+      "assertion": "payoff",
+      "owner_wp": "WP-F-033",
+      "expected": "Persistent grid reliability dashboard and authorized alerts; no free energy.; recovery: Release unconsumed escrow only; commissioned equipment remains owned; repeat after repair.; retry cannot duplicate contribution, output or refund.",
+      "original_case_ids": [
+        "M9-004"
+      ],
+      "original_review_refs": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-F-033-015-B",
+        "M9P-F-033-016-B",
+        "M9P-F-033-017-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-044-B"
+      ],
+      "m9_case_candidates": [
+        "M9-004",
+        "M9-013"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-033-013-A",
+        "M9P-F-033-014-A",
+        "M9P-F-033-017-A"
+      ],
+      "provider_review": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-F-033-017-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-UX-044-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-UX-044-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-023-B"
+      ],
+      "procedure": "Demonstrate actual persistent reusable authorized project view/capability after completion, repeat and recover without duplicate reward, refund, free production or hidden combat advantage.",
+      "evidence": "project/owner/revision, paid contribution and asset manifest, trial telemetry, durable completion and actual benefit/recovery capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "project.freight_hub/contribution",
+      "definition": "project.freight_hub",
+      "assertion": "contribution",
+      "owner_wp": "WP-F-033",
+      "expected": "Pay 20 material.steel_ingot, 4 component.motor, 4 component.machine_frame, 16 material.concrete exactly once; required 2 machine.rail_station, 1 vehicle.locomotive, 1 vehicle.freight_wagon, 10 build.rail_segment, 2 build.rail_signal separately owned; verify {\"deliveries\":3,\"units_per_delivery\":20,\"cargo\":\"material.iron_ingot\",\"min_route_m\":40,\"blocked_route_recoveries\":1} with actual telemetry.",
+      "original_case_ids": [
+        "M9-005"
+      ],
+      "original_review_refs": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-F-033-015-B",
+        "M9P-F-033-016-B",
+        "M9P-F-033-017-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-045-B"
+      ],
+      "m9_case_candidates": [
+        "M9-005",
+        "M9-013",
+        "M9-012"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-033-013-A",
+        "M9P-F-033-015-A"
+      ],
+      "provider_review": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-015-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-UX-045-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-UX-045-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-023-B"
+      ],
+      "procedure": "Pay exact authorized project contribution once; verify separately owned commissioned infrastructure and actual qualifying trial under approved branch-specific thresholds; interruption, retry and cancellation preserve paid/escrow state.",
+      "evidence": "project/owner/revision, paid contribution and asset manifest, trial telemetry, durable completion and actual benefit/recovery capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "project.freight_hub/payoff",
+      "definition": "project.freight_hub",
+      "assertion": "payoff",
+      "owner_wp": "WP-F-033",
+      "expected": "Reusable route schedule and reliability dashboard; no duplicated cargo or free fuel.; recovery: Return undelivered cargo to authorized storage, no duplicate payout or construction refund.; retry cannot duplicate contribution, output or refund.",
+      "original_case_ids": [
+        "M9-005"
+      ],
+      "original_review_refs": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-F-033-015-B",
+        "M9P-F-033-016-B",
+        "M9P-F-033-017-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-045-B"
+      ],
+      "m9_case_candidates": [
+        "M9-005",
+        "M9-013",
+        "M9-012"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-033-013-A",
+        "M9P-F-033-015-A",
+        "M9P-F-033-017-A"
+      ],
+      "provider_review": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-015-B",
+        "M9P-F-033-017-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-UX-045-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-UX-045-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-023-B"
+      ],
+      "procedure": "Demonstrate actual persistent reusable authorized project view/capability after completion, repeat and recover without duplicate reward, refund, free production or hidden combat advantage.",
+      "evidence": "project/owner/revision, paid contribution and asset manifest, trial telemetry, durable completion and actual benefit/recovery capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "project.research_array/contribution",
+      "definition": "project.research_array",
+      "assertion": "contribution",
+      "owner_wp": "WP-F-033",
+      "expected": "Pay 6 component.advanced_circuit, 4 component.servo, 4 component.sensor, 12 material.glass, 4 component.machine_frame exactly once; required 1 machine.research_lab, 1 machine.survey_station, 1 machine.controller separately owned; verify {\"distinct_survey_records\":3,\"analysis_seconds\":180,\"min_power_kw\":5,\"restart_tests\":1} with actual telemetry.",
+      "original_case_ids": [
+        "M9-006"
+      ],
+      "original_review_refs": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-F-033-015-B",
+        "M9P-F-033-016-B",
+        "M9P-F-033-017-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-046-B"
+      ],
+      "m9_case_candidates": [
+        "M9-006",
+        "M9-013"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-033-013-A",
+        "M9P-F-033-016-A"
+      ],
+      "provider_review": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-016-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-UX-046-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-UX-046-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-023-B"
+      ],
+      "procedure": "Pay exact authorized project contribution once; verify separately owned commissioned infrastructure and actual qualifying trial under approved branch-specific thresholds; interruption, retry and cancellation preserve paid/escrow state.",
+      "evidence": "project/owner/revision, paid contribution and asset manifest, trial telemetry, durable completion and actual benefit/recovery capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "project.research_array/payoff",
+      "definition": "project.research_array",
+      "assertion": "payoff",
+      "owner_wp": "WP-F-033",
+      "expected": "Reusable survey comparison and process analysis; no generated resources or hidden combat advantage.; recovery: Persist progress and committed inputs; release unconsumed reservations; repeat with new samples.; retry cannot duplicate contribution, output or refund.",
+      "original_case_ids": [
+        "M9-006"
+      ],
+      "original_review_refs": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-014-B",
+        "M9P-F-033-015-B",
+        "M9P-F-033-016-B",
+        "M9P-F-033-017-B",
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-022-B",
+        "M9P-G-M9-023-B",
+        "M9P-G-M9-024-B",
+        "M9P-M9-UX-046-B"
+      ],
+      "m9_case_candidates": [
+        "M9-006",
+        "M9-013"
+      ],
+      "earlier_regression_cases": [],
+      "provider_work": [
+        "M9P-F-033-013-A",
+        "M9P-F-033-016-A",
+        "M9P-F-033-017-A"
+      ],
+      "provider_review": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-016-B",
+        "M9P-F-033-017-B"
+      ],
+      "contributor_work": [
+        "M9P-M9-UX-046-A"
+      ],
+      "contributor_review": [
+        "M9P-M9-UX-046-B"
+      ],
+      "integration_review": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-023-B"
+      ],
+      "procedure": "Demonstrate actual persistent reusable authorized project view/capability after completion, repeat and recover without duplicate reward, refund, free production or hidden combat advantage.",
+      "evidence": "project/owner/revision, paid contribution and asset manifest, trial telemetry, durable completion and actual benefit/recovery capture",
+      "case_binding_status": "candidate per-ID procedure; exact registered oracle and approved decision prevail; not acceptance",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    }
+  ],
+  "variants": [
+    {
+      "id": "ui.machine.cargo",
+      "scope": "M9",
+      "expected": "For machine.freight_depot, machine.rail_station render Authorized cargo manifest and capacity, docked vehicle/station, load/unload, route; exercise not_docked, full, insufficient_cargo, denied, pending_handoff; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "m9_instances": [
+        "machine.rail_station"
+      ],
+      "earlier_instances": [
+        "machine.freight_depot"
+      ],
+      "registered_owner_wps": [
+        "WP-M7-UX",
+        "WP-M9-UX"
+      ],
+      "original_cases": [
+        "M7-011",
+        "M9-001",
+        "M9-002"
+      ],
+      "domain_work": [
+        "M9P-F-030-001-A",
+        "M9P-F-030-004-A",
+        "M9P-F-031-007-A",
+        "M9P-F-031-008-A"
+      ],
+      "domain_review": [
+        "M9P-F-030-001-B",
+        "M9P-F-030-004-B",
+        "M9P-F-031-007-B",
+        "M9P-F-031-008-B"
+      ],
+      "ux_contributor_work": [
+        "M9P-M9-UX-038-A"
+      ],
+      "ux_contributor_review": [
+        "M9P-M9-UX-038-B"
+      ],
+      "presentation_integration_work": [
+        "M9P-F-034-018-A",
+        "M9P-F-034-019-A"
+      ],
+      "presentation_integration_review": [
+        "M9P-F-034-018-B",
+        "M9P-F-034-019-B"
+      ],
+      "gate_review": [
+        "M9P-G-M9-024-B"
+      ],
+      "owner_gap": "Existing UI screen bundle and F-034 integration are contributors, not precise inherited inspector module ownership. Propose dedicated M9 inspector extension under logical WP-M9-UX, with accepted M7 extension prerequisite, actual lease and reviewed graph integration; no new full-screen or asset slot.",
+      "procedure": "For exact current and earlier regression instances render every applicable field and state from source, current revision, permitted/denied/stale action, keyboard/focus/locale/scale and actual server projection. Reject early rail/control access in M7/M8. Record approved nonapplicability per field.",
+      "evidence": "machine/variant/field/state matrix, actual rendered and raw authoritative state, scope and permission negatives",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "ui.machine.control",
+      "scope": "M9",
+      "expected": "For machine.controller render Typed sensor/input, rule revision, enable, output target, evaluation limit and fault; exercise invalid_type, cycle, denied_output, evaluation_limit, power_starved; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "m9_instances": [
+        "machine.controller"
+      ],
+      "earlier_instances": [],
+      "registered_owner_wps": [
+        "WP-M9-UX"
+      ],
+      "original_cases": [
+        "M9-003"
+      ],
+      "domain_work": [
+        "M9P-F-032-009-A",
+        "M9P-F-032-010-A",
+        "M9P-F-032-011-A"
+      ],
+      "domain_review": [
+        "M9P-F-032-009-B",
+        "M9P-F-032-010-B",
+        "M9P-F-032-011-B"
+      ],
+      "ux_contributor_work": [
+        "M9P-M9-UX-039-A"
+      ],
+      "ux_contributor_review": [
+        "M9P-M9-UX-039-B"
+      ],
+      "presentation_integration_work": [
+        "M9P-F-034-018-A",
+        "M9P-F-034-019-A"
+      ],
+      "presentation_integration_review": [
+        "M9P-F-034-018-B",
+        "M9P-F-034-019-B"
+      ],
+      "gate_review": [
+        "M9P-G-M9-024-B"
+      ],
+      "owner_gap": "Existing UI screen bundle and F-034 integration are contributors, not precise inherited inspector module ownership. Propose dedicated M9 inspector extension under logical WP-M9-UX, with accepted M7 extension prerequisite, actual lease and reviewed graph integration; no new full-screen or asset slot.",
+      "procedure": "For exact current and earlier regression instances render every applicable field and state from source, current revision, permitted/denied/stale action, keyboard/focus/locale/scale and actual server projection. Reject early rail/control access in M7/M8. Record approved nonapplicability per field.",
+      "evidence": "machine/variant/field/state matrix, actual rendered and raw authoritative state, scope and permission negatives",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    }
+  ],
+  "asset_slots": [
+    {
+      "id": "asset.icon.component.sensor.deliverable.01",
+      "bundle": "asset.icon.component.sensor",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-025-B",
+      "work_slice": "M9P-M9-ART-025-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.icon.component.sensor.deliverable.02",
+      "bundle": "asset.icon.component.sensor",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-025-B",
+      "work_slice": "M9P-M9-ART-025-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.icon.component.sensor.deliverable.03",
+      "bundle": "asset.icon.component.sensor",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-025-B",
+      "work_slice": "M9P-M9-ART-025-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.01",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-026-B",
+      "work_slice": "M9P-M9-ART-026-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.02",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-026-B",
+      "work_slice": "M9P-M9-ART-026-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.03",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-026-B",
+      "work_slice": "M9P-M9-ART-026-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.04",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-026-B",
+      "work_slice": "M9P-M9-ART-026-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.05",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-026-B",
+      "work_slice": "M9P-M9-ART-026-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.06",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-026-B",
+      "work_slice": "M9P-M9-ART-026-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.07",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-026-B",
+      "work_slice": "M9P-M9-ART-026-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.09",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-026-B",
+      "work_slice": "M9P-M9-ART-026-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.10",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-026-B",
+      "work_slice": "M9P-M9-ART-026-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.rail_station.deliverable.08",
+      "bundle": "asset.mesh.machine.rail_station",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-027-B",
+      "work_slice": "M9P-M9-AUDIO-027-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.01",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-028-B",
+      "work_slice": "M9P-M9-ART-028-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.02",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-028-B",
+      "work_slice": "M9P-M9-ART-028-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.03",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-028-B",
+      "work_slice": "M9P-M9-ART-028-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.04",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-028-B",
+      "work_slice": "M9P-M9-ART-028-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.05",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-028-B",
+      "work_slice": "M9P-M9-ART-028-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.06",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-028-B",
+      "work_slice": "M9P-M9-ART-028-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.07",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-028-B",
+      "work_slice": "M9P-M9-ART-028-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.09",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-028-B",
+      "work_slice": "M9P-M9-ART-028-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.10",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-028-B",
+      "work_slice": "M9P-M9-ART-028-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.machine.controller.deliverable.08",
+      "bundle": "asset.mesh.machine.controller",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-029-B",
+      "work_slice": "M9P-M9-AUDIO-029-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.rail_segment.deliverable.01",
+      "bundle": "asset.mesh.build.rail_segment",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-030-B",
+      "work_slice": "M9P-M9-ART-030-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.rail_segment.deliverable.02",
+      "bundle": "asset.mesh.build.rail_segment",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-030-B",
+      "work_slice": "M9P-M9-ART-030-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.rail_segment.deliverable.03",
+      "bundle": "asset.mesh.build.rail_segment",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-030-B",
+      "work_slice": "M9P-M9-ART-030-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.rail_segment.deliverable.04",
+      "bundle": "asset.mesh.build.rail_segment",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-030-B",
+      "work_slice": "M9P-M9-ART-030-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.rail_segment.deliverable.05",
+      "bundle": "asset.mesh.build.rail_segment",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-030-B",
+      "work_slice": "M9P-M9-ART-030-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.rail_segment.deliverable.06",
+      "bundle": "asset.mesh.build.rail_segment",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-030-B",
+      "work_slice": "M9P-M9-ART-030-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.rail_segment.deliverable.07",
+      "bundle": "asset.mesh.build.rail_segment",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-030-B",
+      "work_slice": "M9P-M9-ART-030-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.rail_signal.deliverable.01",
+      "bundle": "asset.mesh.build.rail_signal",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-031-B",
+      "work_slice": "M9P-M9-ART-031-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.rail_signal.deliverable.02",
+      "bundle": "asset.mesh.build.rail_signal",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-031-B",
+      "work_slice": "M9P-M9-ART-031-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.rail_signal.deliverable.03",
+      "bundle": "asset.mesh.build.rail_signal",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-031-B",
+      "work_slice": "M9P-M9-ART-031-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.rail_signal.deliverable.04",
+      "bundle": "asset.mesh.build.rail_signal",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-031-B",
+      "work_slice": "M9P-M9-ART-031-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.rail_signal.deliverable.05",
+      "bundle": "asset.mesh.build.rail_signal",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-031-B",
+      "work_slice": "M9P-M9-ART-031-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.rail_signal.deliverable.06",
+      "bundle": "asset.mesh.build.rail_signal",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-031-B",
+      "work_slice": "M9P-M9-ART-031-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.rail_signal.deliverable.07",
+      "bundle": "asset.mesh.build.rail_signal",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-031-B",
+      "work_slice": "M9P-M9-ART-031-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.sensor_block.deliverable.01",
+      "bundle": "asset.mesh.build.sensor_block",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-032-B",
+      "work_slice": "M9P-M9-ART-032-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.sensor_block.deliverable.02",
+      "bundle": "asset.mesh.build.sensor_block",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-032-B",
+      "work_slice": "M9P-M9-ART-032-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.sensor_block.deliverable.03",
+      "bundle": "asset.mesh.build.sensor_block",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-032-B",
+      "work_slice": "M9P-M9-ART-032-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.sensor_block.deliverable.04",
+      "bundle": "asset.mesh.build.sensor_block",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-032-B",
+      "work_slice": "M9P-M9-ART-032-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.sensor_block.deliverable.05",
+      "bundle": "asset.mesh.build.sensor_block",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-032-B",
+      "work_slice": "M9P-M9-ART-032-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.sensor_block.deliverable.06",
+      "bundle": "asset.mesh.build.sensor_block",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-032-B",
+      "work_slice": "M9P-M9-ART-032-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.build.sensor_block.deliverable.07",
+      "bundle": "asset.mesh.build.sensor_block",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-032-B",
+      "work_slice": "M9P-M9-ART-032-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.vehicle.locomotive.deliverable.01",
+      "bundle": "asset.mesh.vehicle.locomotive",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-033-B",
+      "work_slice": "M9P-M9-ART-033-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.vehicle.locomotive.deliverable.02",
+      "bundle": "asset.mesh.vehicle.locomotive",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-033-B",
+      "work_slice": "M9P-M9-ART-033-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.vehicle.locomotive.deliverable.03",
+      "bundle": "asset.mesh.vehicle.locomotive",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-033-B",
+      "work_slice": "M9P-M9-ART-033-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.vehicle.locomotive.deliverable.04",
+      "bundle": "asset.mesh.vehicle.locomotive",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-033-B",
+      "work_slice": "M9P-M9-ART-033-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.vehicle.locomotive.deliverable.05",
+      "bundle": "asset.mesh.vehicle.locomotive",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-033-B",
+      "work_slice": "M9P-M9-ART-033-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.vehicle.locomotive.deliverable.07",
+      "bundle": "asset.mesh.vehicle.locomotive",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-033-B",
+      "work_slice": "M9P-M9-ART-033-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.vehicle.locomotive.deliverable.08",
+      "bundle": "asset.mesh.vehicle.locomotive",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-033-B",
+      "work_slice": "M9P-M9-ART-033-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.vehicle.locomotive.deliverable.06",
+      "bundle": "asset.mesh.vehicle.locomotive",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-034-B",
+      "work_slice": "M9P-M9-AUDIO-034-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.vehicle.freight_wagon.deliverable.01",
+      "bundle": "asset.mesh.vehicle.freight_wagon",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-035-B",
+      "work_slice": "M9P-M9-ART-035-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.vehicle.freight_wagon.deliverable.02",
+      "bundle": "asset.mesh.vehicle.freight_wagon",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-035-B",
+      "work_slice": "M9P-M9-ART-035-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.vehicle.freight_wagon.deliverable.03",
+      "bundle": "asset.mesh.vehicle.freight_wagon",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-035-B",
+      "work_slice": "M9P-M9-ART-035-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.vehicle.freight_wagon.deliverable.04",
+      "bundle": "asset.mesh.vehicle.freight_wagon",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-035-B",
+      "work_slice": "M9P-M9-ART-035-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.vehicle.freight_wagon.deliverable.05",
+      "bundle": "asset.mesh.vehicle.freight_wagon",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-035-B",
+      "work_slice": "M9P-M9-ART-035-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.vehicle.freight_wagon.deliverable.07",
+      "bundle": "asset.mesh.vehicle.freight_wagon",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-035-B",
+      "work_slice": "M9P-M9-ART-035-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.vehicle.freight_wagon.deliverable.08",
+      "bundle": "asset.mesh.vehicle.freight_wagon",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-035-B",
+      "work_slice": "M9P-M9-ART-035-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.mesh.vehicle.freight_wagon.deliverable.06",
+      "bundle": "asset.mesh.vehicle.freight_wagon",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-036-B",
+      "work_slice": "M9P-M9-AUDIO-036-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.routes.deliverable.01",
+      "bundle": "asset.ui.routes",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-037-B",
+      "work_slice": "M9P-M9-UX-037-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.routes.deliverable.02",
+      "bundle": "asset.ui.routes",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-037-B",
+      "work_slice": "M9P-M9-UX-037-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.routes.deliverable.03",
+      "bundle": "asset.ui.routes",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-037-B",
+      "work_slice": "M9P-M9-UX-037-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.routes.deliverable.04",
+      "bundle": "asset.ui.routes",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-037-B",
+      "work_slice": "M9P-M9-UX-037-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.rail.deliverable.01",
+      "bundle": "asset.ui.rail",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-038-B",
+      "work_slice": "M9P-M9-UX-038-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.rail.deliverable.02",
+      "bundle": "asset.ui.rail",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-038-B",
+      "work_slice": "M9P-M9-UX-038-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.rail.deliverable.03",
+      "bundle": "asset.ui.rail",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-038-B",
+      "work_slice": "M9P-M9-UX-038-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.rail.deliverable.04",
+      "bundle": "asset.ui.rail",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-038-B",
+      "work_slice": "M9P-M9-UX-038-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.controls.deliverable.01",
+      "bundle": "asset.ui.controls",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-039-B",
+      "work_slice": "M9P-M9-UX-039-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.controls.deliverable.02",
+      "bundle": "asset.ui.controls",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-039-B",
+      "work_slice": "M9P-M9-UX-039-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.controls.deliverable.03",
+      "bundle": "asset.ui.controls",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-039-B",
+      "work_slice": "M9P-M9-UX-039-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.controls.deliverable.04",
+      "bundle": "asset.ui.controls",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-039-B",
+      "work_slice": "M9P-M9-UX-039-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.projects.deliverable.01",
+      "bundle": "asset.ui.projects",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-040-B",
+      "work_slice": "M9P-M9-UX-040-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.projects.deliverable.02",
+      "bundle": "asset.ui.projects",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-040-B",
+      "work_slice": "M9P-M9-UX-040-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.projects.deliverable.03",
+      "bundle": "asset.ui.projects",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-040-B",
+      "work_slice": "M9P-M9-UX-040-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.ui.projects.deliverable.04",
+      "bundle": "asset.ui.projects",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-040-B",
+      "work_slice": "M9P-M9-UX-040-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.rail.deliverable.01",
+      "bundle": "asset.audio.rail",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-041-B",
+      "work_slice": "M9P-M9-AUDIO-041-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.rail.deliverable.02",
+      "bundle": "asset.audio.rail",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-041-B",
+      "work_slice": "M9P-M9-AUDIO-041-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.rail.deliverable.03",
+      "bundle": "asset.audio.rail",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-041-B",
+      "work_slice": "M9P-M9-AUDIO-041-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.rail.deliverable.04",
+      "bundle": "asset.audio.rail",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-041-B",
+      "work_slice": "M9P-M9-AUDIO-041-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.rail.deliverable.05",
+      "bundle": "asset.audio.rail",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-041-B",
+      "work_slice": "M9P-M9-AUDIO-041-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.music_civilization.deliverable.01",
+      "bundle": "asset.audio.music_civilization",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-042-B",
+      "work_slice": "M9P-M9-AUDIO-042-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.music_civilization.deliverable.02",
+      "bundle": "asset.audio.music_civilization",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-042-B",
+      "work_slice": "M9P-M9-AUDIO-042-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.music_civilization.deliverable.03",
+      "bundle": "asset.audio.music_civilization",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-042-B",
+      "work_slice": "M9P-M9-AUDIO-042-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.music_civilization.deliverable.04",
+      "bundle": "asset.audio.music_civilization",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-042-B",
+      "work_slice": "M9P-M9-AUDIO-042-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.audio.music_civilization.deliverable.05",
+      "bundle": "asset.audio.music_civilization",
+      "owner_wp": "WP-M9-AUDIO",
+      "review_slice": "M9P-M9-AUDIO-042-B",
+      "work_slice": "M9P-M9-AUDIO-042-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.vfx.rail.deliverable.01",
+      "bundle": "asset.vfx.rail",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-043-B",
+      "work_slice": "M9P-M9-ART-043-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.vfx.rail.deliverable.02",
+      "bundle": "asset.vfx.rail",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-043-B",
+      "work_slice": "M9P-M9-ART-043-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.vfx.rail.deliverable.03",
+      "bundle": "asset.vfx.rail",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-043-B",
+      "work_slice": "M9P-M9-ART-043-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.vfx.rail.deliverable.04",
+      "bundle": "asset.vfx.rail",
+      "owner_wp": "WP-M9-ART",
+      "review_slice": "M9P-M9-ART-043-B",
+      "work_slice": "M9P-M9-ART-043-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.project.regional_grid.deliverable.01",
+      "bundle": "asset.project.regional_grid",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-044-B",
+      "work_slice": "M9P-M9-UX-044-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.project.regional_grid.deliverable.02",
+      "bundle": "asset.project.regional_grid",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-044-B",
+      "work_slice": "M9P-M9-UX-044-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.project.regional_grid.deliverable.03",
+      "bundle": "asset.project.regional_grid",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-044-B",
+      "work_slice": "M9P-M9-UX-044-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.project.regional_grid.deliverable.04",
+      "bundle": "asset.project.regional_grid",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-044-B",
+      "work_slice": "M9P-M9-UX-044-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.project.freight_hub.deliverable.01",
+      "bundle": "asset.project.freight_hub",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-045-B",
+      "work_slice": "M9P-M9-UX-045-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.project.freight_hub.deliverable.02",
+      "bundle": "asset.project.freight_hub",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-045-B",
+      "work_slice": "M9P-M9-UX-045-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.project.freight_hub.deliverable.03",
+      "bundle": "asset.project.freight_hub",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-045-B",
+      "work_slice": "M9P-M9-UX-045-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.project.freight_hub.deliverable.04",
+      "bundle": "asset.project.freight_hub",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-045-B",
+      "work_slice": "M9P-M9-UX-045-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.project.research_array.deliverable.01",
+      "bundle": "asset.project.research_array",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-046-B",
+      "work_slice": "M9P-M9-UX-046-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.project.research_array.deliverable.02",
+      "bundle": "asset.project.research_array",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-046-B",
+      "work_slice": "M9P-M9-UX-046-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.project.research_array.deliverable.03",
+      "bundle": "asset.project.research_array",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-046-B",
+      "work_slice": "M9P-M9-UX-046-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    },
+    {
+      "id": "asset.project.research_array.deliverable.04",
+      "bundle": "asset.project.research_array",
+      "owner_wp": "WP-M9-UX",
+      "review_slice": "M9P-M9-UX-046-B",
+      "work_slice": "M9P-M9-UX-046-A",
+      "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical evidence, distinct verdict",
+      "verdict": null
+    }
+  ],
+  "integrated_suites": [
+    {
+      "id": "M9-SYS-01",
+      "name": "Rail and scheduled logistics",
+      "cases": [
+        "M9-001",
+        "M9-002",
+        "M9-005",
+        "M9-011",
+        "M9-012"
+      ],
+      "work": [
+        "M9P-G-M9-021-A"
+      ],
+      "review": [
+        "M9P-G-M9-021-B"
+      ],
+      "protocol": [
+        "Preregister accepted route geometry and paid assets; separately compare original and amendment only under approved decision.",
+        "Run actual competing consists, block/tail/reservation, speed admission, route revision and dispatch ordinal; block destination, revoke access, miss intervals and restart.",
+        "Execute actual three paid deliveries; compare cargo, fuel, wear, stock, timing, retry and recovery; retain unsuccessful runs."
+      ],
+      "oracle": "No conflicting/occupied block release, unreserved movement, replay burst, free fuel or duplicate cargo; safe stop and bounded recovery do not themselves prove delivery success.",
+      "evidence": "actual geometry, block/dispatch IDs, speed/stop and distance/fuel, stock and restart receipts",
+      "status": "candidate_not_executed"
+    },
+    {
+      "id": "M9-SYS-02",
+      "name": "Bounded controls and progression",
+      "cases": [
+        "M9-003",
+        "M9-010"
+      ],
+      "work": [
+        "M9P-G-M9-022-A"
+      ],
+      "review": [
+        "M9P-G-M9-022-B"
+      ],
+      "protocol": [
+        "Reproduce early M7/M8 rejection for sensor, rail, control and civilization on actual earlier manifests; M9 only after accepted paid unlock.",
+        "Execute approved typed rule and sensor recipe using actual item, power, fluid and authority providers; inject stale snapshot, power loss, invalid type/cycle, denied output, limit and restart.",
+        "Compare deterministic result and bounded evaluation count, authoritative effect receipts, no arbitrary scripting or direct mutation."
+      ],
+      "oracle": "Every included unlock/cost/recipe exact, earlier requests no state mutation; rule effects bounded, legal and once-only; no free stock/energy or arbitrary executable payload.",
+      "evidence": "manifest by milestone, rule graph, evaluations/limits, effect and paid recipe receipts",
+      "status": "candidate_not_executed"
+    },
+    {
+      "id": "M9-SYS-03",
+      "name": "Project commissioning and operational value",
+      "cases": [
+        "M9-004",
+        "M9-005",
+        "M9-006",
+        "M9-012",
+        "M9-013"
+      ],
+      "work": [
+        "M9P-G-M9-021-A",
+        "M9P-G-M9-023-A"
+      ],
+      "review": [
+        "M9P-G-M9-021-B",
+        "M9P-G-M9-023-B"
+      ],
+      "protocol": [
+        "Record opening stock, separately owned paid capital, project contribution and approved scale for each project; no grants.",
+        "Run actual regional grid interruption, freight delivery/recovery and research analysis/restart with registered criteria and approved rail branch.",
+        "Compare actual useful grid alert, reusable schedule/reliability and survey/process view before/after; repeat task, cancel/retry and save/return; no invented payout."
+      ],
+      "oracle": "Each project achieves actual qualifying trial and authorized reusable benefit with exact resource/escrow ownership; unmet criterion fails; no offline/free progress or duplicate reward.",
+      "evidence": "project, owner, contribution and capital receipts, actual telemetry, before/after task and benefit captures",
+      "status": "candidate_not_executed"
+    },
+    {
+      "id": "M9-SYS-04",
+      "name": "Seven-stage solo and cooperative journey",
+      "cases": [
+        "M9-009",
+        "M9-013"
+      ],
+      "work": [
+        "M9P-G-M9-023-A"
+      ],
+      "review": [
+        "M9P-G-M9-023-B"
+      ],
+      "protocol": [
+        "Use fresh declared seeds and separately prepared J-04 120-minute project session plus J-05 return after recorded offline interval; no mixing proof categories.",
+        "Exercise full seven stages, interruption, alternate essential route, cooperative/mixed and solo/group path, no mandatory PvP victory.",
+        "Record actual active/elapsed and person-minutes, waiting, friction, checkpoint and progress/next objective; independent rubric with approved thresholds, human enjoyment unresolved."
+      ],
+      "oracle": "All mandatory capabilities reachable and actual project utility/recovery, no irreversible core lock or forced contest; retain failure and timing, no false human satisfaction.",
+      "evidence": "journey traces, seed, checkpoint/receipt and time, rubric and actual return capture",
+      "status": "candidate_not_executed"
+    },
+    {
+      "id": "M9-SYS-05",
+      "name": "Full presentation and scope acceptance",
+      "cases": [
+        "M9-007",
+        "M9-008",
+        "M9-009",
+        "M9-010"
+      ],
+      "work": [
+        "M9P-G-M9-024-A"
+      ],
+      "review": [
+        "M9P-G-M9-024-B"
+      ],
+      "protocol": [
+        "Build actual compatible release-scope candidate, verify all mandatory asset slots across stages, exact M9 assertions and variants, M8-local presentation regressions and actual inherited inspector extension.",
+        "Run all seven comparator scenes, frozen surface/state matrices, approved resolutions/scales, remap, captions, reduced motion, pseudo-localization and actual budget measurements.",
+        "Retain prior failed runs, validate rights/import/reuse and independent creative/technical rubric; distinguish tested configurations from future M10 envelope."
+      ],
+      "oracle": "No missing slot or rights, placeholder, critical inaccessible action or stage leak; all mandatory cases pass, no unsupported hardware or human quality claim.",
+      "evidence": "complete artifact/slot/capture manifest, scene profiling, input matrix and independent verdict",
+      "status": "candidate_not_executed"
+    }
+  ],
+  "rail_reconciliation": {
+    "id": "M9-RAIL-RECONCILE-01",
+    "status": "unresolved_decision_boundary",
+    "original": {
+      "case": "M9-005",
+      "min_route_m": 40,
+      "rail_segments": 10,
+      "source": "catalog project.freight_hub/contribution and registered M9-005"
+    },
+    "candidate": {
+      "case": "M9-012 and conditional M9-005 amendment",
+      "corridor_m": 128,
+      "rail_segments": 32,
+      "consist_m": 23,
+      "extra_steel": 88,
+      "extra_concrete": 44,
+      "extra_serial_work_seconds": 1616,
+      "extra_generator_coal": 15,
+      "extra_abstract_kwh": 1.7642,
+      "source": "docs/66 and docs/103, historical planning arithmetic not runtime"
+    },
+    "dependency": "D-26 actual geometry and safety comparator + D-36 frozen scope; preserve original until approved reviewed amendment; no hybrid mix",
+    "acceptance": [
+      "Preregister both feasible candidate layouts with actual station clearances, turns, support, adjacency and measured front/tail clear reserved distance, not total corridor length.",
+      "Run M9-001/012 actual competing consists, atomic ordered reservation, tail clearance, bounded deadlock retry and restart; safety not equivalent to liveness.",
+      "If 40m infeasible, block it; if 128m selected, reconcile project catalog cost, rail segments, case setup and economy/demand/fairness model together before accepting M9-005. No silent scope downgrade if rail frozen.",
+      "Run actual three paid deliveries with approved route and blocked recovery, including fuel/wear, construction and ongoing demand omitted by arithmetic model. Failed layout remains evidence; no manufactured successful delivery."
+    ],
+    "work": [
+      "M9P-F-030-001-A",
+      "M9P-F-030-002-A",
+      "M9P-F-030-003-A",
+      "M9P-F-030-004-A",
+      "M9P-F-033-013-A",
+      "M9P-F-033-015-A",
+      "M9P-G-M9-021-A"
+    ],
+    "review": [
+      "M9P-F-030-001-B",
+      "M9P-F-030-002-B",
+      "M9P-F-030-003-B",
+      "M9P-F-030-004-B",
+      "M9P-F-033-013-B",
+      "M9P-F-033-015-B",
+      "M9P-G-M9-021-B"
+    ]
+  },
+  "open_semantic_gaps": [
+    {
+      "id": "M9-SOLO-SCALE",
+      "issue": "Doc 29 promises smaller solo-scale and optional collective forms; project catalog supplies one trial fixture per project, not accepted distinct scale/benefit/threshold rows.",
+      "proposed_resolution": "Before freeze, enumerate per-project solo/collective scale, separately owned capital, paid contribution, trial thresholds, repeat and recovery; compare viable solo and person-minutes for group, test actual utility; no reduced-scale numbers invented.",
+      "owner": "WP-F-033",
+      "work": [
+        "M9P-F-033-013-A",
+        "M9P-F-033-017-A"
+      ],
+      "review": [
+        "M9P-F-033-013-B",
+        "M9P-F-033-017-B"
+      ],
+      "gate_review": [
+        "M9P-G-M9-023-B"
+      ],
+      "cases": [
+        "M9-009",
+        "M9-013"
+      ],
+      "status": "open_candidate"
+    },
+    {
+      "id": "M9-PAYOFF-SEMANTICS",
+      "issue": "Doc 29 mentions optional efficiency or new production choices; exact project payoff catalog specifies persistent reliability/schedule/survey-process views and no free resources or hidden combat advantage. Do not infer additional stat or recipe rewards.",
+      "proposed_resolution": "At scope/creative reconciliation classify each proposed benefit as accepted persistent operational capability, optional separately approved progression change, or rejected/deferred. Measure actual usefulness with comparative tasks before/after, no unapproved reward, exact once-only receipt and restart.",
+      "owner": "WP-F-033",
+      "work": [
+        "M9P-F-033-014-A",
+        "M9P-F-033-015-A",
+        "M9P-F-033-016-A",
+        "M9P-F-033-017-A"
+      ],
+      "review": [
+        "M9P-F-033-014-B",
+        "M9P-F-033-015-B",
+        "M9P-F-033-016-B",
+        "M9P-F-033-017-B"
+      ],
+      "gate_review": [
+        "M9P-G-M9-023-B"
+      ],
+      "cases": [
+        "M9-004",
+        "M9-005",
+        "M9-006",
+        "M9-009",
+        "M9-013"
+      ],
+      "status": "open_candidate"
+    },
+    {
+      "id": "M9-INSPECTOR-EXT",
+      "issue": "M7 inherited inspector remediation not integrated; M9 cargo/controller variant work still not exact owner path.",
+      "proposed_resolution": "Proposed M9-INSPECTOR-EXT-A/B under WP-M9-UX logical owner, consume accepted M7 inspector extension, coordinate F-034 and domain providers, define actual path lease and per-instance field/state matrix. Review graph acyclicity before adding; no new slot or earlier gate dependence.",
+      "owner": "WP-M9-UX",
+      "work": [
+        "M9P-F-034-018-A",
+        "M9P-F-034-019-A"
+      ],
+      "review": [
+        "M9P-F-034-018-B",
+        "M9P-F-034-019-B"
+      ],
+      "gate_review": [
+        "M9P-G-M9-024-B"
+      ],
+      "cases": [
+        "M9-001",
+        "M9-002",
+        "M9-003",
+        "M9-007"
+      ],
+      "status": "open_candidate"
+    }
+  ],
+  "decision_phase_candidates": [
+    {
+      "id": "D-25",
+      "role": "consume accepted M7 cargo handoff or reopen via authority; actual rail/road boundary proof",
+      "registered_gate": "M7",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "D-26",
+      "role": "evaluate rail comparator and designated M9 conditional acceptance, reconcile 40m/128m; no scope reduction if frozen",
+      "registered_gate": "M9 conditional",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "D-33",
+      "role": "M9 actual cross-scene asset budgets, preserve prior M5 basis and no silent downgrade",
+      "registered_gate": "M5/M9",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "D-36",
+      "role": "consume accepted prefreeze scope; solo scale and payoff decision require explicit reconciliation",
+      "registered_gate": "PLAN-004",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "D-40",
+      "role": "consume compatible accepted M3 schema, scope and migration; no early sensor/unlock",
+      "registered_gate": "M3",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "D-41",
+      "role": "consume accepted M5 hardware basis; M10 supported envelope remains separate; no unsupported tier",
+      "registered_gate": "M5/M10",
+      "status": "candidate_not_accepted"
+    }
+  ],
+  "summary": {
+    "parents": 9,
+    "output_candidates": 25,
+    "cumulative_output_candidates": 186,
+    "total_outputs": 211,
+    "unmapped_outputs": 25,
+    "assertions": 39,
+    "variants": 2,
+    "asset_slots": 102,
+    "asset_pairs": 22,
+    "bundles": 18,
+    "integrated_suites": 5,
+    "open_semantic_gaps": 4,
+    "residuals_closed": 0,
+    "gates_accepted": 0,
+    "ready": 0
+  }
+}
