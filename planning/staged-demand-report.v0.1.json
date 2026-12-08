@@ -1,0 +1,487 @@
+{
+  "baseline": "e3a7066581bc8d1e4bf607a9469f515fc10d22b1",
+  "status": "arithmetic_only",
+  "result": [
+    {
+      "players": 1,
+      "resources": [
+        {
+          "id": "resource.wood",
+          "unit": "item",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.stone",
+          "unit": "item",
+          "prior_sites": 3,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 3
+        },
+        {
+          "id": "resource.iron_ore",
+          "unit": "item",
+          "prior_sites": 5,
+          "shortfall": 524,
+          "first_shortfall_day": 25,
+          "shortfall_events": [
+            {
+              "day": 25,
+              "missing": 524
+            }
+          ],
+          "minimum_staged_sites": 11
+        },
+        {
+          "id": "resource.copper_ore",
+          "unit": "item",
+          "prior_sites": 3,
+          "shortfall": 64,
+          "first_shortfall_day": 25,
+          "shortfall_events": [
+            {
+              "day": 25,
+              "missing": 64
+            }
+          ],
+          "minimum_staged_sites": 4
+        },
+        {
+          "id": "resource.coal",
+          "unit": "item",
+          "prior_sites": 3,
+          "shortfall": 341,
+          "first_shortfall_day": 25,
+          "shortfall_events": [
+            {
+              "day": 25,
+              "missing": 333
+            },
+            {
+              "day": 54,
+              "missing": 8
+            }
+          ],
+          "minimum_staged_sites": 6
+        },
+        {
+          "id": "resource.scrap",
+          "unit": "item",
+          "prior_sites": 3,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 3
+        },
+        {
+          "id": "resource.water",
+          "unit": "L",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.silica",
+          "unit": "item",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.limestone",
+          "unit": "item",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.sulfur",
+          "unit": "item",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.crude_oil",
+          "unit": "L",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.biomass",
+          "unit": "item",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.bauxite",
+          "unit": "item",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.rare_earth_ore",
+          "unit": "item",
+          "prior_sites": 2,
+          "shortfall": 12,
+          "first_shortfall_day": 25,
+          "shortfall_events": [
+            {
+              "day": 25,
+              "missing": 12
+            }
+          ],
+          "minimum_staged_sites": 3
+        }
+      ],
+      "short_resources": [
+        "resource.iron_ore",
+        "resource.copper_ore",
+        "resource.coal",
+        "resource.rare_earth_ore"
+      ],
+      "prior_sites": 35,
+      "minimum_staged_sites": 46
+    },
+    {
+      "players": 4,
+      "resources": [
+        {
+          "id": "resource.wood",
+          "unit": "item",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.stone",
+          "unit": "item",
+          "prior_sites": 3,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 3
+        },
+        {
+          "id": "resource.iron_ore",
+          "unit": "item",
+          "prior_sites": 9,
+          "shortfall": 132,
+          "first_shortfall_day": 25,
+          "shortfall_events": [
+            {
+              "day": 25,
+              "missing": 132
+            }
+          ],
+          "minimum_staged_sites": 11
+        },
+        {
+          "id": "resource.copper_ore",
+          "unit": "item",
+          "prior_sites": 3,
+          "shortfall": 104,
+          "first_shortfall_day": 25,
+          "shortfall_events": [
+            {
+              "day": 25,
+              "missing": 104
+            }
+          ],
+          "minimum_staged_sites": 5
+        },
+        {
+          "id": "resource.coal",
+          "unit": "item",
+          "prior_sites": 5,
+          "shortfall": 123,
+          "first_shortfall_day": 25,
+          "shortfall_events": [
+            {
+              "day": 25,
+              "missing": 123
+            }
+          ],
+          "minimum_staged_sites": 6
+        },
+        {
+          "id": "resource.scrap",
+          "unit": "item",
+          "prior_sites": 3,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 3
+        },
+        {
+          "id": "resource.water",
+          "unit": "L",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.silica",
+          "unit": "item",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.limestone",
+          "unit": "item",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.sulfur",
+          "unit": "item",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.crude_oil",
+          "unit": "L",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.biomass",
+          "unit": "item",
+          "prior_sites": 3,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 3
+        },
+        {
+          "id": "resource.bauxite",
+          "unit": "item",
+          "prior_sites": 3,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 3
+        },
+        {
+          "id": "resource.rare_earth_ore",
+          "unit": "item",
+          "prior_sites": 3,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 3
+        }
+      ],
+      "short_resources": [
+        "resource.iron_ore",
+        "resource.copper_ore",
+        "resource.coal"
+      ],
+      "prior_sites": 44,
+      "minimum_staged_sites": 49
+    },
+    {
+      "players": 8,
+      "resources": [
+        {
+          "id": "resource.wood",
+          "unit": "item",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.stone",
+          "unit": "item",
+          "prior_sites": 3,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 3
+        },
+        {
+          "id": "resource.iron_ore",
+          "unit": "item",
+          "prior_sites": 13,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 12
+        },
+        {
+          "id": "resource.copper_ore",
+          "unit": "item",
+          "prior_sites": 2,
+          "shortfall": 240,
+          "first_shortfall_day": 12,
+          "shortfall_events": [
+            {
+              "day": 12,
+              "missing": 56
+            },
+            {
+              "day": 25,
+              "missing": 184
+            }
+          ],
+          "minimum_staged_sites": 5
+        },
+        {
+          "id": "resource.coal",
+          "unit": "item",
+          "prior_sites": 6,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 6
+        },
+        {
+          "id": "resource.scrap",
+          "unit": "item",
+          "prior_sites": 3,
+          "shortfall": 21,
+          "first_shortfall_day": 38,
+          "shortfall_events": [
+            {
+              "day": 38,
+              "missing": 5
+            },
+            {
+              "day": 47,
+              "missing": 8
+            },
+            {
+              "day": 56,
+              "missing": 8
+            }
+          ],
+          "minimum_staged_sites": 4
+        },
+        {
+          "id": "resource.water",
+          "unit": "L",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.silica",
+          "unit": "item",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.limestone",
+          "unit": "item",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.sulfur",
+          "unit": "item",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.crude_oil",
+          "unit": "L",
+          "prior_sites": 2,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.biomass",
+          "unit": "item",
+          "prior_sites": 4,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 4
+        },
+        {
+          "id": "resource.bauxite",
+          "unit": "item",
+          "prior_sites": 3,
+          "shortfall": 0,
+          "first_shortfall_day": null,
+          "shortfall_events": [],
+          "minimum_staged_sites": 2
+        },
+        {
+          "id": "resource.rare_earth_ore",
+          "unit": "item",
+          "prior_sites": 2,
+          "shortfall": 40,
+          "first_shortfall_day": 25,
+          "shortfall_events": [
+            {
+              "day": 25,
+              "missing": 40
+            }
+          ],
+          "minimum_staged_sites": 3
+        }
+      ],
+      "short_resources": [
+        "resource.copper_ore",
+        "resource.scrap",
+        "resource.rare_earth_ore"
+      ],
+      "prior_sites": 48,
+      "minimum_staged_sites": 51
+    }
+  ]
+}

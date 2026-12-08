@@ -1,0 +1,551 @@
+{
+  "schema_version": "0.1",
+  "baseline": "e3a7066581bc8d1e4bf607a9469f515fc10d22b1",
+  "status": "candidate_staged_demand_screen",
+  "days": 60,
+  "stage_days": [
+    1,
+    1,
+    3,
+    7,
+    12,
+    18,
+    25
+  ],
+  "operating_first_day": 31,
+  "operating_last_day": 60,
+  "resources": [
+    {
+      "id": "resource.wood",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.wetlands"
+      ],
+      "capacity": 80,
+      "renewal": "bounded_regrowth",
+      "regrowth": 8,
+      "unit": "item"
+    },
+    {
+      "id": "resource.stone",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.coal_basin",
+        "biome.geothermal_basin"
+      ],
+      "capacity": 120,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    },
+    {
+      "id": "resource.iron_ore",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.coal_basin"
+      ],
+      "capacity": 100,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    },
+    {
+      "id": "resource.copper_ore",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.coal_basin"
+      ],
+      "capacity": 80,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    },
+    {
+      "id": "resource.coal",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.coal_basin"
+      ],
+      "capacity": 150,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    },
+    {
+      "id": "resource.scrap",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.coal_basin",
+        "biome.wetlands",
+        "biome.geothermal_basin"
+      ],
+      "capacity": 40,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    },
+    {
+      "id": "resource.water",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.wetlands"
+      ],
+      "capacity": 1000,
+      "renewal": "bounded_replenishment",
+      "regrowth": 250,
+      "unit": "L"
+    },
+    {
+      "id": "resource.silica",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.rocky_uplands",
+        "biome.wetlands",
+        "biome.geothermal_basin"
+      ],
+      "capacity": 150,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    },
+    {
+      "id": "resource.limestone",
+      "biomes": [
+        "biome.rocky_uplands",
+        "biome.coal_basin",
+        "biome.geothermal_basin"
+      ],
+      "capacity": 150,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    },
+    {
+      "id": "resource.sulfur",
+      "biomes": [
+        "biome.geothermal_basin"
+      ],
+      "capacity": 60,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    },
+    {
+      "id": "resource.crude_oil",
+      "biomes": [
+        "biome.coal_basin",
+        "biome.wetlands"
+      ],
+      "capacity": 300,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "L"
+    },
+    {
+      "id": "resource.biomass",
+      "biomes": [
+        "biome.temperate_forest",
+        "biome.wetlands"
+      ],
+      "capacity": 80,
+      "renewal": "bounded_regrowth",
+      "regrowth": 8,
+      "unit": "item"
+    },
+    {
+      "id": "resource.bauxite",
+      "biomes": [
+        "biome.rocky_uplands",
+        "biome.geothermal_basin"
+      ],
+      "capacity": 80,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    },
+    {
+      "id": "resource.rare_earth_ore",
+      "biomes": [
+        "biome.rocky_uplands",
+        "biome.geothermal_basin"
+      ],
+      "capacity": 60,
+      "renewal": "finite",
+      "regrowth": 0,
+      "unit": "item"
+    }
+  ],
+  "scenarios": [
+    {
+      "players": 1,
+      "stages": [
+        {
+          "id": "S0_arrival",
+          "raw_increment": {
+            "resource.wood": 34,
+            "resource.stone": 12,
+            "resource.scrap": 8
+          },
+          "serial_work_seconds": 85
+        },
+        {
+          "id": "S1_workshop",
+          "raw_increment": {
+            "resource.wood": 6,
+            "resource.stone": 12,
+            "resource.scrap": 16,
+            "resource.iron_ore": 44,
+            "resource.coal": 15,
+            "resource.copper_ore": 8
+          },
+          "serial_work_seconds": 518
+        },
+        {
+          "id": "S2_settlement",
+          "raw_increment": {
+            "resource.wood": 12,
+            "resource.scrap": 4,
+            "resource.iron_ore": 72,
+            "resource.coal": 24,
+            "resource.copper_ore": 8
+          },
+          "serial_work_seconds": 786
+        },
+        {
+          "id": "S3_regional",
+          "raw_increment": {
+            "resource.stone": 57,
+            "resource.iron_ore": 200,
+            "resource.coal": 111,
+            "resource.copper_ore": 32,
+            "resource.limestone": 18,
+            "resource.water": 20
+          },
+          "serial_work_seconds": 3313
+        },
+        {
+          "id": "S4_specialization",
+          "raw_increment": {
+            "resource.wood": 2,
+            "resource.iron_ore": 236,
+            "resource.coal": 156,
+            "resource.copper_ore": 60,
+            "resource.water": 4,
+            "resource.crude_oil": 36,
+            "resource.sulfur": 4,
+            "resource.silica": 12,
+            "resource.biomass": 24,
+            "resource.rare_earth_ore": 8
+          },
+          "serial_work_seconds": 4637
+        },
+        {
+          "id": "S5_society",
+          "raw_increment": {
+            "resource.wood": 2,
+            "resource.iron_ore": 56,
+            "resource.coal": 39,
+            "resource.copper_ore": 8,
+            "resource.biomass": 6,
+            "resource.bauxite": 12
+          },
+          "serial_work_seconds": 1038
+        },
+        {
+          "id": "S6_civilization",
+          "raw_increment": {
+            "resource.stone": 75,
+            "resource.iron_ore": 816,
+            "resource.coal": 588,
+            "resource.copper_ore": 188,
+            "resource.limestone": 30,
+            "resource.water": 84,
+            "resource.crude_oil": 96,
+            "resource.silica": 48,
+            "resource.rare_earth_ore": 64,
+            "resource.bauxite": 44
+          },
+          "serial_work_seconds": 17292
+        },
+        {
+          "id": "S7_30day_operating_cost",
+          "raw_increment": {
+            "resource.scrap": 70,
+            "resource.iron_ore": 3600,
+            "resource.coal": 1323,
+            "resource.biomass": 63
+          },
+          "serial_work_seconds": 7368
+        }
+      ],
+      "smoothed_counts": {
+        "resource.wood": 2,
+        "resource.stone": 3,
+        "resource.iron_ore": 5,
+        "resource.copper_ore": 3,
+        "resource.coal": 3,
+        "resource.scrap": 3,
+        "resource.water": 2,
+        "resource.silica": 2,
+        "resource.limestone": 2,
+        "resource.sulfur": 2,
+        "resource.crude_oil": 2,
+        "resource.biomass": 2,
+        "resource.bauxite": 2,
+        "resource.rare_earth_ore": 2
+      }
+    },
+    {
+      "players": 4,
+      "stages": [
+        {
+          "id": "S0_arrival",
+          "raw_increment": {
+            "resource.wood": 46,
+            "resource.stone": 18,
+            "resource.scrap": 20
+          },
+          "serial_work_seconds": 161
+        },
+        {
+          "id": "S1_workshop",
+          "raw_increment": {
+            "resource.wood": 6,
+            "resource.stone": 12,
+            "resource.scrap": 16,
+            "resource.iron_ore": 44,
+            "resource.coal": 15,
+            "resource.copper_ore": 8
+          },
+          "serial_work_seconds": 518
+        },
+        {
+          "id": "S2_settlement",
+          "raw_increment": {
+            "resource.wood": 12,
+            "resource.scrap": 4,
+            "resource.iron_ore": 72,
+            "resource.coal": 24,
+            "resource.copper_ore": 8
+          },
+          "serial_work_seconds": 786
+        },
+        {
+          "id": "S3_regional",
+          "raw_increment": {
+            "resource.stone": 57,
+            "resource.iron_ore": 200,
+            "resource.coal": 111,
+            "resource.copper_ore": 32,
+            "resource.limestone": 18,
+            "resource.water": 20
+          },
+          "serial_work_seconds": 3313
+        },
+        {
+          "id": "S4_specialization",
+          "raw_increment": {
+            "resource.wood": 4,
+            "resource.iron_ore": 264,
+            "resource.coal": 174,
+            "resource.copper_ore": 72,
+            "resource.water": 4,
+            "resource.crude_oil": 36,
+            "resource.sulfur": 4,
+            "resource.silica": 21,
+            "resource.biomass": 84,
+            "resource.rare_earth_ore": 8
+          },
+          "serial_work_seconds": 5452
+        },
+        {
+          "id": "S5_society",
+          "raw_increment": {
+            "resource.wood": 8,
+            "resource.iron_ore": 124,
+            "resource.coal": 105,
+            "resource.copper_ore": 32,
+            "resource.water": 4,
+            "resource.crude_oil": 12,
+            "resource.silica": 3,
+            "resource.biomass": 18,
+            "resource.rare_earth_ore": 8,
+            "resource.bauxite": 40
+          },
+          "serial_work_seconds": 3103
+        },
+        {
+          "id": "S6_civilization",
+          "raw_increment": {
+            "resource.stone": 75,
+            "resource.iron_ore": 828,
+            "resource.coal": 594,
+            "resource.copper_ore": 192,
+            "resource.limestone": 30,
+            "resource.water": 84,
+            "resource.crude_oil": 100,
+            "resource.silica": 48,
+            "resource.rare_earth_ore": 68,
+            "resource.bauxite": 44
+          },
+          "serial_work_seconds": 17596
+        },
+        {
+          "id": "S7_30day_operating_cost",
+          "raw_increment": {
+            "resource.scrap": 280,
+            "resource.iron_ore": 14400,
+            "resource.coal": 4923,
+            "resource.biomass": 255
+          },
+          "serial_work_seconds": 29106
+        }
+      ],
+      "smoothed_counts": {
+        "resource.wood": 2,
+        "resource.stone": 3,
+        "resource.iron_ore": 9,
+        "resource.copper_ore": 3,
+        "resource.coal": 5,
+        "resource.scrap": 3,
+        "resource.water": 2,
+        "resource.silica": 2,
+        "resource.limestone": 2,
+        "resource.sulfur": 2,
+        "resource.crude_oil": 2,
+        "resource.biomass": 3,
+        "resource.bauxite": 3,
+        "resource.rare_earth_ore": 3
+      }
+    },
+    {
+      "players": 8,
+      "stages": [
+        {
+          "id": "S0_arrival",
+          "raw_increment": {
+            "resource.wood": 62,
+            "resource.stone": 24,
+            "resource.scrap": 36
+          },
+          "serial_work_seconds": 261
+        },
+        {
+          "id": "S1_workshop",
+          "raw_increment": {
+            "resource.wood": 6,
+            "resource.stone": 12,
+            "resource.scrap": 16,
+            "resource.iron_ore": 44,
+            "resource.coal": 15,
+            "resource.copper_ore": 8
+          },
+          "serial_work_seconds": 518
+        },
+        {
+          "id": "S2_settlement",
+          "raw_increment": {
+            "resource.wood": 12,
+            "resource.scrap": 4,
+            "resource.iron_ore": 72,
+            "resource.coal": 24,
+            "resource.copper_ore": 8
+          },
+          "serial_work_seconds": 786
+        },
+        {
+          "id": "S3_regional",
+          "raw_increment": {
+            "resource.stone": 60,
+            "resource.iron_ore": 200,
+            "resource.coal": 111,
+            "resource.copper_ore": 32,
+            "resource.limestone": 18,
+            "resource.water": 20
+          },
+          "serial_work_seconds": 3315
+        },
+        {
+          "id": "S4_specialization",
+          "raw_increment": {
+            "resource.wood": 12,
+            "resource.iron_ore": 296,
+            "resource.coal": 195,
+            "resource.copper_ore": 88,
+            "resource.water": 4,
+            "resource.crude_oil": 36,
+            "resource.sulfur": 4,
+            "resource.silica": 30,
+            "resource.biomass": 165,
+            "resource.rare_earth_ore": 8
+          },
+          "serial_work_seconds": 6489
+        },
+        {
+          "id": "S5_society",
+          "raw_increment": {
+            "resource.wood": 16,
+            "resource.iron_ore": 236,
+            "resource.coal": 204,
+            "resource.copper_ore": 72,
+            "resource.water": 12,
+            "resource.crude_oil": 36,
+            "resource.silica": 12,
+            "resource.biomass": 33,
+            "resource.rare_earth_ore": 24,
+            "resource.bauxite": 80
+          },
+          "serial_work_seconds": 6388
+        },
+        {
+          "id": "S6_civilization",
+          "raw_increment": {
+            "resource.stone": 75,
+            "resource.iron_ore": 832,
+            "resource.coal": 594,
+            "resource.copper_ore": 192,
+            "resource.limestone": 30,
+            "resource.water": 84,
+            "resource.crude_oil": 100,
+            "resource.silica": 48,
+            "resource.rare_earth_ore": 68,
+            "resource.bauxite": 44
+          },
+          "serial_work_seconds": 17634
+        },
+        {
+          "id": "S7_30day_operating_cost",
+          "raw_increment": {
+            "resource.scrap": 560,
+            "resource.iron_ore": 28800,
+            "resource.coal": 9723,
+            "resource.biomass": 510
+          },
+          "serial_work_seconds": 58089
+        }
+      ],
+      "smoothed_counts": {
+        "resource.wood": 2,
+        "resource.stone": 3,
+        "resource.iron_ore": 13,
+        "resource.copper_ore": 2,
+        "resource.coal": 6,
+        "resource.scrap": 3,
+        "resource.water": 2,
+        "resource.silica": 2,
+        "resource.limestone": 2,
+        "resource.sulfur": 2,
+        "resource.crude_oil": 2,
+        "resource.biomass": 4,
+        "resource.bauxite": 3,
+        "resource.rare_earth_ore": 2
+      }
+    }
+  ],
+  "notes": "Capital-stage quantities requested on hypothetical milestone days, not actual completion deadlines. Then operating inputs apportioned over 30 days; one unavailable site/resource. Shortfall recorded on demand day, no carry-forward or inventory prefetch; no simulated production. All finite slots modeled as reserves; actual 24 active-world-hour cooldown cannot be inferred from a player session."
+}

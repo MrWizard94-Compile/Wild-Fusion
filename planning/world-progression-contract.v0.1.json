@@ -1,0 +1,110 @@
+{
+  "schema_version": "0.1",
+  "baseline": "e3a7066581bc8d1e4bf607a9469f515fc10d22b1",
+  "status": "proposed_world_progression_contract",
+  "staged_result": "planning/staged-demand-report.v0.1.json",
+  "generation": {
+    "stages": [
+      "Versioned macro region/biome allocation with stable named seed streams",
+      "Terrain and collision, water/grade/placement masks",
+      "Reserve and ordinary deposit placement with stable site IDs and declared quantities",
+      "Public corridor and alternate access graph, spawn pads, POIs",
+      "Evaluate stage-specific access/capacity, settlement footprints, protected paths, slopes and hazards",
+      "Persist manifest/hash and validation result; at most 8 deterministic regeneration attempts per failed candidate per existing catalog; retain every failed attempt; do not silently select successful seeds only"
+    ],
+    "acceptance": "Pre-register 100 seeds and compare 4096/8192 extent and 128/256/512 simulation regions separately. For actual generated terrain test two independent routes to essential sources under one corridor obstruction, not merely two cell locations. Validate both start profiles: candidate nearest essential route distance ratio <=2 where distances positive, report absolute distance and p95/worst, no inaccessible required source; candidate threshold needs graybox. Safe path to sulfur without gear requiring sulfur. Test proposed coal alternative separately. Verify actual starter building pad can host all M6 footprint and clearance, local sources <=180m real path, actual remote deposit 250–450m, no M7 interactable source. Public corridors reject claims and blocking placement without requiring admin action. D-07/08/15 remain open."
+  },
+  "progression": {
+    "rules": "Seven stage milestones express player capabilities not daily obligations. Track active labor, unattended production, queue/idle time, travel and total elapsed separately. Check point-of-need acquisition and paid prerequisites, not just final aggregate reachability. No mandatory PvP; group progression not assumed in solo; preserve recoverable saves between sessions. Do not require daily login, escalating passive upkeep or artificial wait. Optional contest budgets separate. No fabricated player preference or human engagement result.",
+    "sessions": [
+      {
+        "id": "J-01",
+        "minutes": 15,
+        "mode": "fresh solo",
+        "scope": "M6",
+        "goal": "Find nearby starter resources, establish shelter/workbench or complete a measurable bootstrap step; identify next objective without external wiki.",
+        "metrics": [
+          "time to first meaningful committed action",
+          "number of rejected/unclear actions",
+          "path length and manual actions",
+          "safe resume checkpoint"
+        ],
+        "acceptance": "Candidate at least one durable useful improvement, actionable next goal and recoverable exit; not mandatory full automation in 15min.",
+        "status": "candidate_session_protocol",
+        "evidence": "Actual input/transaction traces, screenshots, raw timing and inventory before/after, save/restart, reviewer observations. Synthetic/agent playtests cannot establish human enjoyment."
+      },
+      {
+        "id": "J-02",
+        "minutes": 30,
+        "mode": "returning solo",
+        "scope": "M6",
+        "goal": "Resume saved workshop, diagnose missing input/power/output, produce one improvement to chain.",
+        "metrics": [
+          "resume-to-action time",
+          "diagnostic accuracy",
+          "net useful output",
+          "manual effort before/after"
+        ],
+        "acceptance": "Candidate identify true bottleneck from in-game feedback, fix or explain next action, preserve previous progress; measure timing without assuming success.",
+        "status": "candidate_session_protocol",
+        "evidence": "Actual input/transaction traces, screenshots, raw timing and inventory before/after, save/restart, reviewer observations. Synthetic/agent playtests cannot establish human enjoyment."
+      },
+      {
+        "id": "J-03",
+        "minutes": 60,
+        "mode": "fresh solo and cooperative group",
+        "scope": "M7",
+        "goal": "Using equivalent starting stock and known survey records, establish regional supply route or research/manufacturing improvement.",
+        "metrics": [
+          "active person-minutes",
+          "wall time",
+          "resource transport distance",
+          "waiting/blocked time",
+          "group contributions",
+          "permission failures"
+        ],
+        "acceptance": "Both solo and cooperative paths viable at frozen scope; group specialization optional, no mandatory role or external communication; report total person-minutes separately from elapsed group time.",
+        "status": "candidate_session_protocol",
+        "evidence": "Actual input/transaction traces, screenshots, raw timing and inventory before/after, save/restart, reviewer observations. Synthetic/agent playtests cannot establish human enjoyment."
+      },
+      {
+        "id": "J-04",
+        "minutes": 120,
+        "mode": "advanced solo and cooperative",
+        "scope": "M9",
+        "goal": "Commission one endgame project from declared prepared starting state, handle one interruption and observe functional payoff.",
+        "metrics": [
+          "capital inventory and prerequisite IDs",
+          "actual throughput and fuel",
+          "recovery time",
+          "payoff use",
+          "failure reason"
+        ],
+        "acceptance": "Actual project trial and reward work; no skip via admin grant or fake completion. If window insufficient retain valid checkpoint and report unmet target, never truncate trial.",
+        "status": "candidate_session_protocol",
+        "evidence": "Actual input/transaction traces, screenshots, raw timing and inventory before/after, save/restart, reviewer observations. Synthetic/agent playtests cannot establish human enjoyment."
+      },
+      {
+        "id": "J-05",
+        "minutes": 15,
+        "mode": "return after long offline interval",
+        "scope": "M8/M9",
+        "goal": "Read authorized re-entry summary, recover from blocked cargo or damaged exposed infrastructure, choose next goal.",
+        "metrics": [
+          "downtime and active server time separately",
+          "summary correctness",
+          "recovery action",
+          "retained and lost stock",
+          "private data visibility"
+        ],
+        "acceptance": "No attendance-required loss, no misleading successful delivery, no private group leak; viable emergency recovery without advanced factory.",
+        "status": "candidate_session_protocol",
+        "evidence": "Actual input/transaction traces, screenshots, raw timing and inventory before/after, save/restart, reviewer observations. Synthetic/agent playtests cannot establish human enjoyment."
+      }
+    ]
+  },
+  "findings": [
+    "Smoothed site sizing may miss capital demand peaks. Stage-day stress is synthetic and excludes storage prefetch; neither model represents actual timing.",
+    "A passing lattice does not establish geography; test actual path independence, pad clearance, source grade/depth and finite inventory. Earlier 100/100 starter remote check establishes only existence of reachable remote cell, not an actual deposit."
+  ]
+}

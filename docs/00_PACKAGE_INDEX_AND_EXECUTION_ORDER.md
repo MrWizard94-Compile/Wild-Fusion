@@ -232,3 +232,5 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 [70 Integrated capital and operating cost stress](70_INTEGRATED_CAPITAL_AND_OPERATING_COST_STRESS_v0.1.md); arithmetic only.
 
 [71 Coarse spatial resource access screen](71_COARSE_SPATIAL_RESOURCE_ACCESS_SCREEN_v0.1.md). Planning-only.
+
+[72 Stage demand and session progression](72_STAGE_DEMAND_AND_PLAYER_SESSION_PROGRESSION_v0.1.md). Candidate, no runtime.

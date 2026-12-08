@@ -202,3 +202,5 @@ Candidate definitions only; no production lock or implementation evidence.
 - [70 Integrated capital and operating costs](docs/70_INTEGRATED_CAPITAL_AND_OPERATING_COST_STRESS_v0.1.md), [fixture](planning/operating-cost-fixture.v0.1.json), [report](planning/operating-cost-report.v0.1.json), [tool](planning/tools/operating-cost-ledger.mjs).
 
 - [71 Coarse spatial resource access](docs/71_COARSE_SPATIAL_RESOURCE_ACCESS_SCREEN_v0.1.md), [fixture](planning/spatial-access-fixture.v0.1.json), [report](planning/spatial-access-report.v0.1.json), [tool](planning/tools/spatial-access-screen.mjs).
+
+- [72 Stage demand and player session progression](docs/72_STAGE_DEMAND_AND_PLAYER_SESSION_PROGRESSION_v0.1.md), [world progression contract](planning/world-progression-contract.v0.1.json), [staged fixture](planning/staged-demand-fixture.v0.1.json), [report](planning/staged-demand-report.v0.1.json), [tool](planning/tools/staged-demand-screen.mjs), [cases v0.7](planning/extended-test-cases.v0.7.json), [bindings v0.12](planning/work-package-bindings.v0.12.json), [milestone bindings v0.4](planning/milestone-acceptance-bindings.v0.4.json).
