@@ -19,7 +19,7 @@ This package translates the established game concept into detailed, testable des
 | `10_MULTIPLAYER_SOCIETY_AND_CONFLICT_RULES_v0.1.md` | Identity, groups, permissions, trade, territory, conflict, server profiles, abuse prevention | Game design, networking, moderation |
 | `11_PLAYER_EXPERIENCE_AND_UX_SPEC_v0.1.md` | Onboarding, interaction, building, machine UI, diagnostics, maps, accessibility | UX, client, design, QA |
 | `12_CONTENT_PIPELINE_AND_BALANCE_SPEC_v0.1.md` | Content schemas, art/audio pipeline, localization, balance workflow, data validation | Tools, content, engineering, QA |
-| `13_DESIGN_DECISIONS_AND_VALIDATION_MATRIX_v0.1.md` | Decision states, open questions, evidence gates, prototype experiments | Project owner, leads, implementation agents |
+| `13_DESIGN_DECISIONS_AND_VALIDATION_MATRIX_v0.2.md` | Decision states, open questions, evidence gates, prototype experiments | Project owner, leads, implementation agents |
 | `14_CONSTRUCTION_AND_STRUCTURAL_SYSTEMS_v0.1.md` | Placement, structural integrity, support, blueprints, repair, permissions | Building systems, engineering, multiplayer |
 | `15_COMBAT_DAMAGE_EQUIPMENT_AND_RAID_DESIGN_v0.1.md` | Damage, equipment, death/recovery, raids, counterplay | Combat design, networking, moderation |
 | `16_VEHICLES_TRANSPORT_AND_INFRASTRUCTURE_v0.1.md` | Cargo, roads, vehicles, routes, rail, pipes, power distribution | Logistics, vehicles, simulation, world |
