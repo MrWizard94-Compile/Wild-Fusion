@@ -179,3 +179,5 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 ## AI-native planning increment v0.13
 
 [46 First-playable requirements and test cases](46_FIRST_PLAYABLE_REQUIREMENTS_AND_TEST_CASES_v0.1.md), structured registries under planning/. No runtime testing or implementation.
+
+[47 Agent task packets and evidence](47_AGENT_TASK_PACKETS_AND_EVIDENCE_CONTRACT_v0.1.md). Five draft templates; no assigned work.

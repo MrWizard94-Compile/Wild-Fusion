@@ -143,3 +143,5 @@ Candidate definitions only; no production lock or implementation evidence.
 ## Planning increment v0.13
 
 - [46 First-playable requirement and case contracts](docs/46_FIRST_PLAYABLE_REQUIREMENTS_AND_TEST_CASES_v0.1.md), [requirements v0.3](planning/requirements.v0.3.json), [tests v0.2](planning/tests.v0.2.json), [M6 cases](planning/first-playable-test-cases.v0.1.json). Draft only.
+
+- [47 Agent task packets and evidence](docs/47_AGENT_TASK_PACKETS_AND_EVIDENCE_CONTRACT_v0.1.md), [task templates](planning/task-packets.v0.1.json), [reverse bindings](planning/work-package-bindings.v0.1.json), [evidence contract](planning/evidence-state-contract.v0.1.json).

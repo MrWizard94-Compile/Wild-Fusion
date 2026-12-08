@@ -1,0 +1,85 @@
+{
+  "schema_version": "0.1",
+  "status": "draft_evidence_and_state_contract",
+  "digest": "SHA-256 lowercase hex 64; Git SHA separately 40 hex",
+  "records": {
+    "authorization": {
+      "required": [
+        "freeze_id",
+        "baseline",
+        "registry_hash",
+        "authorized_by",
+        "record_uri",
+        "verified"
+      ],
+      "rules": "Verified director freeze, distinct from external permissions; no self-authorization."
+    },
+    "capability": {
+      "required": [
+        "id",
+        "verdict",
+        "verified_by",
+        "environment_hash",
+        "evidence_hash",
+        "expires_at"
+      ],
+      "rules": "Actual probe, reviewed, expiry on tool/environment change."
+    },
+    "allocation": {
+      "required": [
+        "wp",
+        "environment_hash",
+        "wall_seconds",
+        "compute_units",
+        "storage_bytes",
+        "external_spend_cents",
+        "approved_by"
+      ],
+      "rules": "Finite positive resource limits, zero external spend unless authorized."
+    },
+    "lease": {
+      "required": [
+        "wp",
+        "baseline",
+        "paths",
+        "owner",
+        "lease_id",
+        "expires_at"
+      ],
+      "rules": "Normalized repo-relative paths; disjoint or serialized; reject stale lease and unbound paths."
+    },
+    "test_result": {
+      "required": [
+        "case_id",
+        "verdict",
+        "baseline",
+        "build_hash",
+        "content_hash",
+        "environment_hash",
+        "protocol_hash",
+        "raw_artifact_hashes",
+        "producer",
+        "reviewer",
+        "observations",
+        "defects"
+      ],
+      "rules": "Actual raw evidence, distinct reviewer, all hashes current; mandatory pass only; no mock evidence."
+    },
+    "acceptance": {
+      "required": [
+        "wp",
+        "baseline",
+        "dependency_hashes",
+        "artifact_hashes",
+        "test_results",
+        "producer",
+        "reviewer",
+        "integrated_commit",
+        "remote_verified",
+        "verdict"
+      ],
+      "rules": "All required cases and artifacts verified; no stale dependency; distinct review and verified remote commit."
+    }
+  },
+  "note": "Proposed record contract, not cryptographic identity or permission validation; trusted integration role verifies actual tool evidence."
+}

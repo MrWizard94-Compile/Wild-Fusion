@@ -1,0 +1,444 @@
+{
+  "schema_version": "0.1",
+  "baseline": "f7ae8d04d7a87267c346580f6f0dcded00602baa",
+  "status": "draft_packet_templates",
+  "packets": [
+    {
+      "id": "PKT-01",
+      "wp": "WP-502",
+      "role": "architecture decision",
+      "status": "draft_reference_packet_not_assignment",
+      "source_baseline": "f7ae8d04d7a87267c346580f6f0dcded00602baa",
+      "sources": [
+        {
+          "path": "docs/03_TECHNICAL_PROOF_OF_TECHNOLOGY_v0.1.md",
+          "blob": "ee310be9fc01da57f023a6564b204610667b2f1c"
+        },
+        {
+          "path": "docs/05_TECHNICAL_DESIGN_DOCUMENT_v0.1.md",
+          "blob": "775cf6b6b6cdbac6916acb0f96a57b3aff302677"
+        },
+        {
+          "path": "docs/27_AUTONOMOUS_DECISION_CONTRACTS_v0.1.md",
+          "blob": "f2a6b3abf5faa28f5336fe51ecfbdeddbe97d30c"
+        },
+        {
+          "path": "docs/41_QUALITY_GATES_AND_ACCEPTANCE_TEST_REGISTRY_v0.1.md",
+          "blob": "324fce73a10d27074720513258d9e6a75ce5d898"
+        }
+      ],
+      "dependencies": [
+        "WP-501"
+      ],
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14"
+      ],
+      "decision_ids": [
+        "D-01",
+        "D-17",
+        "D-33",
+        "D-37",
+        "D-41"
+      ],
+      "explicit_requirements": [
+        "R-016",
+        "R-018",
+        "R-019"
+      ],
+      "case_ids": [],
+      "focus_ids": [],
+      "asset_slots": [],
+      "outputs": [
+        "Candidate ADR matrix and raw PoT evidence",
+        "Accepted interface/adapter map",
+        "Dependency lock and architecture-path map"
+      ],
+      "procedure": "Hard gates precede weighted scoring. If all fail, quarantine; do not substitute default for evidence.",
+      "acceptance": "Same workload/hardware; reject any hard-gate failure even with higher score. Distinct reviewer reproduces critical checks.",
+      "logical_write_set": [
+        "architecture/"
+      ],
+      "actual_write_lease": null,
+      "allocation": null,
+      "command_bindings": null,
+      "execution_baseline": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "blockers": [
+        "PLAN-010 not accepted",
+        "dependencies/capabilities/resources/commands unverified"
+      ],
+      "fallback": "quarantine rejected outputs; restore last accepted artifacts by reviewed revert or isolated workspace; no history rewrite"
+    },
+    {
+      "id": "PKT-02",
+      "wp": "WP-F-007",
+      "role": "engineering",
+      "status": "draft_reference_packet_not_assignment",
+      "source_baseline": "f7ae8d04d7a87267c346580f6f0dcded00602baa",
+      "sources": [
+        {
+          "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+          "blob": "c8f812c5224cc957b854d310731357dcf322f0fe"
+        },
+        {
+          "path": "docs/30_FIRST_PLAYABLE_BOOTSTRAP_AND_BALANCE_FIXTURE_v0.1.md",
+          "blob": "a95b6af695a978c5da581b2a5782405da8da4616"
+        },
+        {
+          "path": "docs/33_MACHINE_BEHAVIOR_AND_SPATIAL_CONTRACTS_v0.1.md",
+          "blob": "75fe27420a29b921c8af1195c185e5cd662451ab"
+        }
+      ],
+      "dependencies": [
+        "G-M5",
+        "WP-F-006",
+        "WP-F-008"
+      ],
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04"
+      ],
+      "decision_ids": [
+        "D-04",
+        "D-05",
+        "D-11"
+      ],
+      "explicit_requirements": [
+        "R-004",
+        "R-005",
+        "R-006",
+        "R-009",
+        "R-058",
+        "R-059",
+        "R-060",
+        "R-061",
+        "R-069"
+      ],
+      "case_ids": [
+        "M6-010",
+        "M6-011"
+      ],
+      "focus_ids": [
+        "machine.assembler",
+        "recipe.mechanical_parts",
+        "recipe.basic_circuit",
+        "build.conveyor"
+      ],
+      "asset_slots": [],
+      "outputs": [
+        "Versioned job and belt interfaces",
+        "Atomic reservations/idempotent completion",
+        "Backpressure/removal/restart diagnostics",
+        "Unit/property/runtime evidence"
+      ],
+      "procedure": "Only starter recipes and belt. Bind actual adapter/write lease after M5; reserve and commit exactly once.",
+      "acceptance": "2 ingots→1 part/6s at 4kW; circuit 1 ingot+2 wire→1 circuit/8s. No progress while blocked/unpowered; crash/retry no duplicate output. Use accepted D-04/05/11.",
+      "logical_write_set": [
+        "production/features/F-007/"
+      ],
+      "actual_write_lease": null,
+      "allocation": null,
+      "command_bindings": null,
+      "execution_baseline": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "blockers": [
+        "PLAN-010 not accepted",
+        "dependencies/capabilities/resources/commands unverified"
+      ],
+      "fallback": "quarantine rejected outputs; restore last accepted artifacts by reviewed revert or isolated workspace; no history rewrite"
+    },
+    {
+      "id": "PKT-03",
+      "wp": "WP-M6-ART",
+      "role": "technical art",
+      "status": "draft_reference_packet_not_assignment",
+      "source_baseline": "f7ae8d04d7a87267c346580f6f0dcded00602baa",
+      "sources": [
+        {
+          "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+          "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f"
+        },
+        {
+          "path": "docs/33_MACHINE_BEHAVIOR_AND_SPATIAL_CONTRACTS_v0.1.md",
+          "blob": "75fe27420a29b921c8af1195c185e5cd662451ab"
+        },
+        {
+          "path": "docs/34_CONSTRUCTION_TRANSPORT_AND_ASSET_BRIEFS_v0.1.md",
+          "blob": "54f01109dda42a2c59a17c76ce01898f33db3514"
+        },
+        {
+          "path": "docs/44_ASSET_OWNERSHIP_AND_DELIVERABLE_SLOTS_v0.1.md",
+          "blob": "b6c71fe87783a6e9258aba620de684e6ad0998b9"
+        }
+      ],
+      "dependencies": [
+        "G-M5"
+      ],
+      "capabilities": [
+        "CAP-02",
+        "CAP-04",
+        "CAP-05",
+        "CAP-06",
+        "CAP-07",
+        "CAP-13",
+        "CAP-14"
+      ],
+      "decision_ids": [
+        "D-33",
+        "D-35"
+      ],
+      "explicit_requirements": [
+        "R-016"
+      ],
+      "case_ids": [],
+      "focus_ids": [
+        "asset.mesh.machine.assembler"
+      ],
+      "asset_slots": [
+        "asset.mesh.machine.assembler.deliverable.01",
+        "asset.mesh.machine.assembler.deliverable.02",
+        "asset.mesh.machine.assembler.deliverable.03",
+        "asset.mesh.machine.assembler.deliverable.04",
+        "asset.mesh.machine.assembler.deliverable.05",
+        "asset.mesh.machine.assembler.deliverable.06",
+        "asset.mesh.machine.assembler.deliverable.07",
+        "asset.mesh.machine.assembler.deliverable.09",
+        "asset.mesh.machine.assembler.deliverable.10"
+      ],
+      "outputs": [
+        "Editable mesh/material source",
+        "LOD/collision/socket exports, UV/PBR, icon, state animation",
+        "Actual imported asset captures"
+      ],
+      "procedure": "Single representative subassignment, not milestone completion; audio separately owned. 4×2×4m assembler, exact sockets from catalog, original silhouette.",
+      "acceptance": "Reject concept image alone, missing editable source, provenance, incorrect socket/footprint or absent runtime capture.",
+      "logical_write_set": [
+        "assets/M6/"
+      ],
+      "actual_write_lease": null,
+      "allocation": null,
+      "command_bindings": null,
+      "execution_baseline": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "blockers": [
+        "PLAN-010 not accepted",
+        "dependencies/capabilities/resources/commands unverified"
+      ],
+      "fallback": "quarantine rejected outputs; restore last accepted artifacts by reviewed revert or isolated workspace; no history rewrite"
+    },
+    {
+      "id": "PKT-04",
+      "wp": "G-M6",
+      "role": "QA integration",
+      "status": "draft_reference_packet_not_assignment",
+      "source_baseline": "f7ae8d04d7a87267c346580f6f0dcded00602baa",
+      "sources": [
+        {
+          "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+          "blob": "c8f812c5224cc957b854d310731357dcf322f0fe"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678"
+        },
+        {
+          "path": "docs/41_QUALITY_GATES_AND_ACCEPTANCE_TEST_REGISTRY_v0.1.md",
+          "blob": "324fce73a10d27074720513258d9e6a75ce5d898"
+        },
+        {
+          "path": "docs/46_FIRST_PLAYABLE_REQUIREMENTS_AND_TEST_CASES_v0.1.md",
+          "blob": "d98577b32d2e25447175e4d9f9edfea8080fb2d1"
+        }
+      ],
+      "dependencies": [
+        "WP-F-001",
+        "WP-F-002",
+        "WP-F-003",
+        "WP-F-004",
+        "WP-F-005",
+        "WP-F-006",
+        "WP-F-007",
+        "WP-F-008",
+        "WP-F-009",
+        "WP-F-010",
+        "WP-F-011",
+        "WP-F-012",
+        "WP-F-013",
+        "WP-M6-ART",
+        "WP-M6-AUDIO",
+        "WP-M6-UX"
+      ],
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04",
+        "CAP-10"
+      ],
+      "decision_ids": [],
+      "explicit_requirements": [
+        "R-004",
+        "R-005",
+        "R-006",
+        "R-007",
+        "R-009",
+        "R-010",
+        "R-011",
+        "R-015",
+        "R-019",
+        "R-049",
+        "R-050",
+        "R-051",
+        "R-052",
+        "R-053",
+        "R-054",
+        "R-055",
+        "R-056",
+        "R-057",
+        "R-058",
+        "R-059",
+        "R-060",
+        "R-061",
+        "R-062",
+        "R-063",
+        "R-064",
+        "R-065",
+        "R-066",
+        "R-067",
+        "R-068",
+        "R-069",
+        "R-070",
+        "R-071",
+        "R-072"
+      ],
+      "case_ids": [
+        "M6-001",
+        "M6-002",
+        "M6-003",
+        "M6-004",
+        "M6-005",
+        "M6-006",
+        "M6-007",
+        "M6-008",
+        "M6-009",
+        "M6-010",
+        "M6-011",
+        "M6-012",
+        "M6-013",
+        "M6-014",
+        "M6-015",
+        "M6-016",
+        "M6-017",
+        "M6-018",
+        "M6-019",
+        "M6-020",
+        "M6-021",
+        "M6-022",
+        "M6-023",
+        "M6-024",
+        "M6-025",
+        "M6-026",
+        "M6-027",
+        "M6-028"
+      ],
+      "focus_ids": [],
+      "asset_slots": [],
+      "outputs": [
+        "Integrated clean build and all M6 cases plus earlier regressions",
+        "Actual client/server/restart/performance evidence",
+        "Player journey and accessibility captures",
+        "Independent gate record"
+      ],
+      "procedure": "Verify current dependencies; bind actual case commands. Failed/stale/skipped/inconclusive mandatory case blocks gate.",
+      "acceptance": "All 28 cases and prior regressions; 2–4 actual clients, crash/restart, clear next goal; no human enjoyment inference.",
+      "logical_write_set": [
+        "evidence/gates/M6/"
+      ],
+      "actual_write_lease": null,
+      "allocation": null,
+      "command_bindings": null,
+      "execution_baseline": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "blockers": [
+        "PLAN-010 not accepted",
+        "dependencies/capabilities/resources/commands unverified"
+      ],
+      "fallback": "quarantine rejected outputs; restore last accepted artifacts by reviewed revert or isolated workspace; no history rewrite"
+    },
+    {
+      "id": "PKT-05",
+      "wp": "WP-1102",
+      "role": "release",
+      "status": "draft_reference_packet_not_assignment",
+      "source_baseline": "f7ae8d04d7a87267c346580f6f0dcded00602baa",
+      "sources": [
+        {
+          "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+          "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a"
+        },
+        {
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678"
+        },
+        {
+          "path": "docs/41_QUALITY_GATES_AND_ACCEPTANCE_TEST_REGISTRY_v0.1.md",
+          "blob": "324fce73a10d27074720513258d9e6a75ce5d898"
+        }
+      ],
+      "dependencies": [
+        "G-M10",
+        "WP-1101"
+      ],
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14",
+        "CAP-13"
+      ],
+      "decision_ids": [
+        "D-39"
+      ],
+      "explicit_requirements": [
+        "R-017",
+        "R-020",
+        "R-021",
+        "R-023"
+      ],
+      "case_ids": [],
+      "focus_ids": [],
+      "asset_slots": [],
+      "outputs": [
+        "Private installable client/server artifacts and hashes",
+        "Rights/scope manifest, release notes, support and rollback docs",
+        "Clean install/rollback evidence"
+      ],
+      "procedure": "Private packaging only; external publishing separately blocked. Verify actual OS and frozen scope.",
+      "acceptance": "No missing artifacts, unknown rights, critical/severe defects or unsupported public-release claim; retain private candidate if authorization unavailable.",
+      "logical_write_set": [
+        "release/candidate/"
+      ],
+      "actual_write_lease": null,
+      "allocation": null,
+      "command_bindings": null,
+      "execution_baseline": null,
+      "reviewer": null,
+      "completion_evidence": null,
+      "blockers": [
+        "PLAN-010 not accepted",
+        "dependencies/capabilities/resources/commands unverified"
+      ],
+      "fallback": "quarantine rejected outputs; restore last accepted artifacts by reviewed revert or isolated workspace; no history rewrite"
+    }
+  ]
+}
