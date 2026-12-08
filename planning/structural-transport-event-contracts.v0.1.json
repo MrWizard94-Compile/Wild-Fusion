@@ -1,0 +1,547 @@
+{
+  "schema_version": "0.1",
+  "baseline": "535582af389c016ebb158c1b8f8616e67bfdb4d3",
+  "status": "proposed_domain_contracts_not_accepted",
+  "structural": {
+    "status": "candidate_D-17_D-18_D-19",
+    "geometry": {
+      "grid_m": 2,
+      "vertical_storey_m": 2,
+      "rotation_degrees": 90,
+      "socket_position_tolerance_m": 0.025,
+      "socket_angle_tolerance_degrees": 2,
+      "collision_tolerance_m": 0.01,
+      "foundation_max_slope_degrees": 15,
+      "road_max_slope_degrees": 12,
+      "rail_max_slope_degrees": 4,
+      "service_clearance_m": 1,
+      "notes": "All gameplay geometry in logical meters. Terrain sampled at footprint corners/center; slope is max pairwise rise/run on supported footprint; terrain/water rules and clearance use authoritative volume not mesh. Snap only to declared compatible socket; candidate offsets must be validated. Foundation surface and 2m storey datum distinct; adapters derive actual socket height from catalog dimensions."
+    },
+    "m6": "Direct valid terrain/foundation support only; machines on eligible pads, extractor requires eligible deposit. No advanced stress/collapse/blueprint sharing; reject invalid support removal unless affected contents and dependent builds resolved. This is not a new M6 catalog.",
+    "advanced": {
+      "load_units": {
+        "light": 1,
+        "standard": 2,
+        "heavy": 4,
+        "exceptional": 8
+      },
+      "capacity_units": {
+        "build.foundation": 12,
+        "build.stone_foundation": 20,
+        "build.reinforced_foundation": 32,
+        "build.column": 12,
+        "build.beam": 8,
+        "build.metal_floor": 8,
+        "build.timber_roof": 2,
+        "build.wall": 0,
+        "build.opening": 0,
+        "build.metal_wall": 0,
+        "build.belt_support": 2
+      },
+      "machine_load_units": {
+        "machine.workbench": 2,
+        "machine.smelter": 4,
+        "machine.generator": 4,
+        "machine.extractor": 4,
+        "machine.assembler": 4
+      },
+      "default_machine_load": "max(2, footprint area in cells); exceptional devices cap at 8 only if declared; no load discount for rendering",
+      "cargo_load": "Fixed declared maximum service load per container/vehicle loading pad, not actual fluctuating inventory; candidate 2 additional units for normal container, 4 bulk container. Moving players excluded from structural load in baseline.",
+      "max_horizontal_span_cells": 2,
+      "max_vertical_storeys": 4,
+      "max_affected_cluster_nodes": 256,
+      "stressed_fraction": 0.8,
+      "overloaded_fraction": 1,
+      "warning_seconds": 30,
+      "collapse_enabled_default": false,
+      "optional_collapse_max_nodes": 8,
+      "optional_debris_max": 16,
+      "optional_debris_lifetime_s": 60
+    },
+    "solver": "Directed load-support forest: roots are verified terrain foundations. Candidate support edges only declared sockets and valid bearing directions; derive shortest legal root path by ordered BFS, then choose stable parent ID from previous depth; prohibit cycles and span/storey violations. Non-bearing attachments have a support path but carry no children. Each footprint support pad on a multi-cell machine takes a deterministic share of integer load (quotient and lexical remainder); aggregate child loads bottom-up per support branch. If chosen path exceeds capacity, reject new placement; do not claim optimal load balancing. Cap cluster work before mutating; exceeding 256 blocks modification or requires deliberate cluster segmentation; never silently skip a load. Structural failure caused by committed damage/removal becomes stressed/overloaded/failing with persisted countdown; default disable function and retain recoverable structures, optional collapse only if D-19 accepted and damage cap/profiles tested. Support recomputation after restart derives same result from same topology/condition.",
+    "permission": "Candidate single evaluator D-20: server restrictions > claim restrictions > explicit per-object access > group role > owner baseline; any applicable hard deny wins; no UI-only override. Distinct place, repair, demolish, blueprint and transfer; reconcile source 14 precedence conflict before acceptance.",
+    "blueprint": {
+      "schema": [
+        "blueprint_id",
+        "version",
+        "definition_version",
+        "local_transform",
+        "connections",
+        "author",
+        "share_policy",
+        "hash"
+      ],
+      "max_entries": 256,
+      "max_commit_batch": 16,
+      "escrow_seconds": 10,
+      "rule": "Ghosts do not own inventory/power. Validate each batch at commit, assign independent idempotency keys, charge only successful pieces; cancel uncommitted reservations, report completed/blocked entries; migration explicit, never silently substitute removed definition. Rotation/mirror only when declared compatible sockets and transforms preserve geometry."
+    }
+  },
+  "transport": {
+    "status": "candidate_D-24_D-25_D-26",
+    "road": {
+      "surface_speed_factor": {
+        "rough": 0.5,
+        "path": 0.75,
+        "engineered": 1
+      },
+      "slope_limit_degrees": 12,
+      "clearance_each_side_m": 0.5,
+      "cart_turn_radius_m": 3,
+      "truck_turn_radius_m": 6,
+      "route_graph": "Nodes are validated centerline anchors, edges include surface, grade, width, occupancy, permission and revision. Route search cap 4096 expanded nodes; deterministic cost by travel time then stable edge ID; no arbitrary off-road autonomous drive. Manual road handling M7, saved/scheduled route M9 only."
+    },
+    "rail": {
+      "block_min_length_m": 32,
+      "station_usable_track_m": 32,
+      "coupling_gap_m": 1,
+      "vehicle_lengths_m": {
+        "locomotive": 12,
+        "freight_wagon": 10
+      },
+      "game_braking_decel_mps2": 3,
+      "braking_control_margin_s": 0.5,
+      "max_reserved_lookahead_blocks": 4,
+      "notes": "Candidate one locomotive+one wagon length 23m; block and station must fit consist plus stopping margin. Speed cap governed by available reserved clear distance d: v*0.5 + v²/(2*3) <= d; never claim physical train simulation. At 25m/s needs approximately 116.7m clear. Slow near unreserved block, junction or station; never enter without atomic reservation. Reserve current occupied blocks until entire tail clears; acquire next blocks as one ordered set if available; never release occupied block to break a deadlock. If no path or cyclic wait, hold, release only unused future reservations, choose deterministic replan by stable dispatch sequence; if unresolved after 3 retries mark blocked and require safe alternate route/authorized reversal, not teleport. Persist route, position, consist, reservations, cargo and handoff epoch; no duplicated authority.",
+      "freight_project": "Existing 40m trial minimum is insufficient to establish a usable two-station route at full speed. Candidate 128m total test corridor (32 rail segments), speed dynamically limited, two usable 32m station zones and protected clearance validated; old 10-segment project cost is retained historical and requires economy re-run if new fixture accepted."
+    },
+    "loading": {
+      "rate_items_per_s": 4,
+      "transfer_batch_max": 16,
+      "solid_only": true,
+      "rule": "Reserve destination capacity/source quantity, explicit matching manifest and owner; charge/commit only transferred integer items, no visual authority; partial load only if route policy explicitly allows, default exact load."
+    },
+    "scheduler": {
+      "max_stops": 8,
+      "minimum_dispatch_interval_s": 60,
+      "max_active_dispatches_per_route": 1,
+      "retry_delay_s": 15,
+      "max_automatic_retries": 3,
+      "states": [
+        "disabled",
+        "scheduled",
+        "reserving",
+        "loading",
+        "departing",
+        "en_route",
+        "blocked",
+        "unloading",
+        "complete",
+        "cancel_pending",
+        "recovering",
+        "faulted"
+      ],
+      "rule": "Stable route revision and dispatch ID derived from route+scheduled ordinal, one active dispatch; no duplicate after restart or missed-time catch-up. Missed intervals coalesce to one eligible future dispatch, not burst. Validate current graph/permissions/fuel/cargo and destination before load; reserve committed cargo and exact delivery receipt. If blocked, hold current safe state, retry on topology change or 15s up to 3 attempts; after limit expose actionable fault, no silent cargo deletion. Cancel before departure releases uncommitted reservations; in transit stop at safe authorized depot, retain cargo ownership, return or unload by policy. Revoke/ownership transfer pauses dispatch at safe point, no private map leak.",
+      "fuel": "Keep existing abstract fuel rates and capacity from 39. Accumulate distance in integer fixed-point, reserve fuel for actual planned route plus candidate 20% reserve; do not charge estimated fuel, debit actual committed distance; no free progress at zero fuel."
+    }
+  },
+  "ecology": {
+    "status": "candidate_D-27_D-28_D-29",
+    "events": [
+      {
+        "id": "event.weather_storm",
+        "hazard": "hazard.storm",
+        "scope": "M7",
+        "trigger": "eligible active region, weather substream",
+        "extent": "region-local weather zone",
+        "mitigation": "shelter or delay",
+        "damage_hp_per_second": 0,
+        "warning_s": 5,
+        "max_active_s": 120,
+        "cooldown_s": 300,
+        "state_sequence": [
+          "eligible",
+          "warning",
+          "active",
+          "contained",
+          "resolved",
+          "cooldown"
+        ],
+        "owner_wp": "WP-F-023",
+        "test_cases": [
+          "M7-010",
+          "M7-015"
+        ],
+        "asset_reuse": "asset.hazard.storm",
+        "status": "proposed"
+      },
+      {
+        "id": "event.flood_route",
+        "hazard": "hazard.flood",
+        "scope": "M7",
+        "trigger": "eligible marked wetland corridor, weather transition",
+        "extent": "validated low route, alternate must exist",
+        "mitigation": "elevated detour",
+        "damage_hp_per_second": 0,
+        "warning_s": 5,
+        "max_active_s": 120,
+        "cooldown_s": 300,
+        "state_sequence": [
+          "eligible",
+          "warning",
+          "active",
+          "contained",
+          "resolved",
+          "cooldown"
+        ],
+        "owner_wp": "WP-F-023",
+        "test_cases": [
+          "M7-010",
+          "M7-015"
+        ],
+        "asset_reuse": "asset.hazard.flood",
+        "status": "proposed"
+      },
+      {
+        "id": "event.exposure",
+        "hazard": "hazard.exposure",
+        "scope": "M7",
+        "trigger": "player exposed in marked eligible zone",
+        "extent": "per-player exposure; no global timer",
+        "mitigation": "shelter/weather gear",
+        "damage_hp_per_second": 2,
+        "warning_s": 5,
+        "max_active_s": 120,
+        "cooldown_s": 300,
+        "state_sequence": [
+          "eligible",
+          "warning",
+          "active",
+          "contained",
+          "resolved",
+          "cooldown"
+        ],
+        "owner_wp": "WP-F-023",
+        "test_cases": [
+          "M7-010",
+          "M7-015"
+        ],
+        "asset_reuse": "asset.hazard.exposure",
+        "status": "proposed"
+      },
+      {
+        "id": "event.dust",
+        "hazard": "hazard.dust",
+        "scope": "M7",
+        "trigger": "eligible disturbed coal-basin site",
+        "extent": "local marked volume",
+        "mitigation": "mask or detour",
+        "damage_hp_per_second": 0,
+        "warning_s": 5,
+        "max_active_s": 120,
+        "cooldown_s": 300,
+        "state_sequence": [
+          "eligible",
+          "warning",
+          "active",
+          "contained",
+          "resolved",
+          "cooldown"
+        ],
+        "owner_wp": "WP-F-023",
+        "test_cases": [
+          "M7-010",
+          "M7-015"
+        ],
+        "asset_reuse": "asset.hazard.dust",
+        "status": "proposed"
+      },
+      {
+        "id": "event.ground_warning",
+        "hazard": "hazard.unstable_ground",
+        "scope": "M7",
+        "trigger": "surveyed unstable terrain or wet-ground condition",
+        "extent": "placement exclusion; no unbounded terrain changes",
+        "mitigation": "reinforce or alternate pad",
+        "damage_hp_per_second": 0,
+        "warning_s": 5,
+        "max_active_s": 120,
+        "cooldown_s": 300,
+        "state_sequence": [
+          "eligible",
+          "warning",
+          "active",
+          "contained",
+          "resolved",
+          "cooldown"
+        ],
+        "owner_wp": "WP-F-023",
+        "test_cases": [
+          "M7-010",
+          "M7-015"
+        ],
+        "asset_reuse": "asset.hazard.unstable_ground",
+        "status": "proposed"
+      },
+      {
+        "id": "event.heat",
+        "hazard": "hazard.heat",
+        "scope": "M7",
+        "trigger": "eligible geothermal zone",
+        "extent": "per-player local exposure",
+        "mitigation": "heat gear/retreat",
+        "damage_hp_per_second": 3,
+        "warning_s": 5,
+        "max_active_s": 120,
+        "cooldown_s": 300,
+        "state_sequence": [
+          "eligible",
+          "warning",
+          "active",
+          "contained",
+          "resolved",
+          "cooldown"
+        ],
+        "owner_wp": "WP-F-023",
+        "test_cases": [
+          "M7-010",
+          "M7-015"
+        ],
+        "asset_reuse": "asset.hazard.heat",
+        "status": "proposed"
+      },
+      {
+        "id": "event.toxic",
+        "hazard": "hazard.toxic_pocket",
+        "scope": "M7",
+        "trigger": "marked vent or contained industrial hazard",
+        "extent": "local volume; no hidden damage",
+        "mitigation": "mask or safe corridor",
+        "damage_hp_per_second": 4,
+        "warning_s": 5,
+        "max_active_s": 120,
+        "cooldown_s": 300,
+        "state_sequence": [
+          "eligible",
+          "warning",
+          "active",
+          "contained",
+          "resolved",
+          "cooldown"
+        ],
+        "owner_wp": "WP-F-023",
+        "test_cases": [
+          "M7-010",
+          "M7-015"
+        ],
+        "asset_reuse": "asset.hazard.toxic_pocket",
+        "status": "proposed"
+      },
+      {
+        "id": "event.fire",
+        "hazard": "hazard.industrial_fire",
+        "scope": "M7",
+        "trigger": "explicit eligible damage/fault event, not random passive offline destruction",
+        "extent": "max 4 connected 2m cells, no recursion",
+        "mitigation": "isolate/suppress, repair",
+        "damage_hp_per_second": 4,
+        "warning_s": 5,
+        "max_active_s": 120,
+        "cooldown_s": 300,
+        "state_sequence": [
+          "eligible",
+          "warning",
+          "active",
+          "contained",
+          "resolved",
+          "cooldown"
+        ],
+        "owner_wp": "WP-F-023",
+        "test_cases": [
+          "M7-010",
+          "M7-015"
+        ],
+        "asset_reuse": "asset.hazard.industrial_fire",
+        "status": "proposed"
+      },
+      {
+        "id": "event.electrical_fault",
+        "hazard": "hazard.electrical_fault",
+        "scope": "M7",
+        "trigger": "committed network fault/damage",
+        "extent": "affected isolated node or edge only",
+        "mitigation": "isolate and repair",
+        "damage_hp_per_second": 3,
+        "warning_s": 5,
+        "max_active_s": 120,
+        "cooldown_s": 300,
+        "state_sequence": [
+          "eligible",
+          "warning",
+          "active",
+          "contained",
+          "resolved",
+          "cooldown"
+        ],
+        "owner_wp": "WP-F-023",
+        "test_cases": [
+          "M7-010",
+          "M7-015"
+        ],
+        "asset_reuse": "asset.hazard.electrical_fault",
+        "status": "proposed"
+      },
+      {
+        "id": "event.wet_ground",
+        "hazard": "hazard.wet_ground",
+        "scope": "M7",
+        "trigger": "eligible rain/terrain state",
+        "extent": "marked placement zone",
+        "mitigation": "elevated support/bypass",
+        "damage_hp_per_second": 0,
+        "warning_s": 5,
+        "max_active_s": 120,
+        "cooldown_s": 300,
+        "state_sequence": [
+          "eligible",
+          "warning",
+          "active",
+          "contained",
+          "resolved",
+          "cooldown"
+        ],
+        "owner_wp": "WP-F-023",
+        "test_cases": [
+          "M7-010",
+          "M7-015"
+        ],
+        "asset_reuse": "asset.hazard.wet_ground",
+        "status": "proposed"
+      }
+    ],
+    "event_policy": "Stable event ID from world/region/trigger ordinal; one active damaging incident per region candidate, plus per-player exposure memberships separately bounded. No damage before warning; active clock persists. Resolve on mitigation, eligibility end or max duration. Restart cannot replay damage/rewards. Permanent terrain zones remain present after incident, but an entering player gets warning; exposure timers persist per player/zone and reconnect cannot reset damage eligibility. Only declared damaging exposure applies; overlapping damage capped at max eligible rate candidate, not summed. No advancing player HP offline; dormant industrial damage paused by default unless tested D-10 policy. Use existing hazard assets and captions; no new event loot or required attendance. Optional rare discovery/relay activation events deferred until individually specified; no extra material source from events.",
+    "fauna": {
+      "recovery_per_habitat": 1,
+      "recovery_interval_active_s": 600,
+      "attack_cooldown_s": 2,
+      "territory_radius_m": 20,
+      "spawn_min_distance_m": 30,
+      "active_cap": "Use catalog per-species caps, max 30 combined per active region or sum of eligible caps whichever smaller; actual CPU gate D-27.",
+      "signal": "Candidate 2m logical cell, normalized 0..100 noise/light/heat/waste signals, radius <=32m, update 2Hz, decay 10 units/s after source removed; local max not global sum. No new pollution tax. State transitions use species thresholds; choose thresholds by graybox, never impose mandatory combat. Passive no attack, all hostile pursuit capped by catalog; retreat outside den/leash or after timer. No structural fauna damage baseline.",
+      "population": "Persist aggregate count and next recovery ordinal per habitat, no catch-up unbounded; dormant increment capped at remaining habitat capacity per 600 active-world seconds only if D-10 verifies, otherwise paused. Materialize stable IDs only in eligible habitat outside view/secured structure and min distance. Single owner migration, no repeat kill rewards. No mandatory wildlife loot."
+    }
+  },
+  "case_additions": [
+    {
+      "id": "M7-015",
+      "family": "T-HAZARD",
+      "owner_wp": "WP-F-023",
+      "gate": "M7",
+      "requirements": [
+        "R-130",
+        "R-134",
+        "R-136"
+      ],
+      "setup": "Each of ten hazard event contracts; warning/active/contain/cooldown, overlap two eligible exposures, boundary crossing and crash/reconnect.",
+      "expected": "No damage before warning, max active 120s, maximum eligible damage not sum, fire <=4 cells, no offline player damage or duplicate event; alternate path or shelter and accessible warning.",
+      "evidence": "event state/ordinal, timer and HP traces, cue captures",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M7-015"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-016",
+      "family": "T-BUILD",
+      "owner_wp": "WP-F-014",
+      "gate": "M7",
+      "requirements": [
+        "R-116",
+        "R-117",
+        "R-119",
+        "R-120"
+      ],
+      "setup": "Candidate support graph with rooted foundations, beam span, multi-cell machine load, stressed/overload, cycle attempt, 257-node cluster, blueprint 16-entry batches and cancellation.",
+      "expected": "Deterministic root/load, no cycle/unbounded recompute; reject invalid placement atomically; default failure disables not global collapse; cancel releases only uncommitted reservations; restart preserves topology.",
+      "evidence": "graph and load ledger, batch receipts, warning captures",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M7-016"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M9-011",
+      "family": "T-ROUTES",
+      "owner_wp": "WP-F-031",
+      "gate": "M9",
+      "requirements": [
+        "R-122",
+        "R-123",
+        "R-126",
+        "R-127"
+      ],
+      "setup": "Schedule 8-stop maximum, route edit while active, missed intervals, duplicate dispatch, fuel shortage, blocked path/retry, permission revoke and restart.",
+      "expected": "One dispatch per ordinal, one active route, no replay burst; bounded retries, safe stop and cargo preservation; no later route capability in M7.",
+      "evidence": "route state and dispatch IDs, cargo/fuel ledger, restart trace",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M9-011"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M9-012",
+      "family": "T-RAIL",
+      "owner_wp": "WP-F-030",
+      "gate": "M9",
+      "requirements": [
+        "R-122",
+        "R-126",
+        "R-127"
+      ],
+      "setup": "23m candidate consist in 128m test corridor, competing block request, insufficient lookahead at speed, blocked junction and deadlock, tail clearance/restart.",
+      "expected": "No occupied block release/overlap; stop inside reserved distance, dynamic speed cap, bounded replan; single-authority consist/cargo; verify actual geometry before project trial.",
+      "evidence": "block and consist snapshots, speed/stopping trace, receipts",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M9-012"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-017",
+      "family": "T-FAUNA",
+      "owner_wp": "WP-F-022",
+      "gate": "M7",
+      "requirements": [
+        "R-129",
+        "R-132",
+        "R-133",
+        "R-135",
+        "R-136"
+      ],
+      "setup": "All species, population cap, no spawn near visible/secure space, local signature decay, repeated habitat unload/migration and pursuit timeout.",
+      "expected": "Bounded regional count/recovery, no duplicated creature or harvest; passive never attacks, pursuit capped; local effects with readable avoidance, no forced combat.",
+      "evidence": "population/ID journal, signature field and AI state traces",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M7-017"
+      },
+      "mandatory_if_frozen": true
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "D-20-STRUCTURE",
+      "status": "unaccepted",
+      "resolution": "Candidate single evaluator D-20: server restrictions > claim restrictions > explicit per-object access > group role > owner baseline; any applicable hard deny wins; no UI-only override. Distinct place, repair, demolish, blueprint and transfer; reconcile source 14 precedence conflict before acceptance."
+    },
+    {
+      "id": "D-26-PROJECT-GEOMETRY",
+      "status": "unaccepted",
+      "resolution": "Existing 40m trial minimum is insufficient to establish a usable two-station route at full speed. Candidate 128m total test corridor (32 rail segments), speed dynamically limited, two usable 32m station zones and protected clearance validated; old 10-segment project cost is retained historical and requires economy re-run if new fixture accepted."
+    },
+    {
+      "id": "GD-06",
+      "status": "partially_specified",
+      "resolution": "Ten local incident contracts mapped to existing hazards; rare discoveries/facility activation remain conditional/deferred."
+    }
+  ]
+}

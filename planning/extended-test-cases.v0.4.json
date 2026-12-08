@@ -1,0 +1,1292 @@
+{
+  "schema_version": "0.4",
+  "baseline": "535582af389c016ebb158c1b8f8616e67bfdb4d3",
+  "status": "draft_case_registry_not_executed",
+  "cases": [
+    {
+      "id": "POT-00",
+      "family": "T-POT-ENGINE",
+      "owner_wp": "WP-101",
+      "planning_owner": null,
+      "gate": "M1",
+      "requirements": [
+        "R-018",
+        "R-073",
+        "R-077"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Clean checkout per candidate, lock tool versions, build client and dedicated headless server twice, record commands and environment.",
+      "expected": "Both executable builds launch and exit cleanly; headless server has no graphics/GPU dependency; reproducibility evaluated under declared artifact policy.",
+      "evidence": "compiler/build manifests, process logs, artifact hashes",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "POT-00"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "POT-01",
+      "family": "T-POT-ENGINE",
+      "owner_wp": "WP-102",
+      "planning_owner": null,
+      "gate": "M1",
+      "requirements": [
+        "R-018",
+        "R-073",
+        "R-077"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Same terrain/first-person scene, representative machine mesh/animation/material, interaction and headless process on selected candidate; alternatives if critical gate fails.",
+      "expected": "Valid runtime world and actual asset import, input and rendering; headless server launches independently; critical failure logged, no fake pass.",
+      "evidence": "runtime captures and processes, import log, workload configuration",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "POT-01"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "POT-02",
+      "family": "T-NETWORK",
+      "owner_wp": "WP-201",
+      "planning_owner": null,
+      "gate": "M2",
+      "requirements": [
+        "R-065",
+        "R-084",
+        "R-086"
+      ],
+      "requirement_mapping": "direct_candidate",
+      "setup": "Two independent clients and dedicated server; shared valuable requests, reconnect, 100ms RTT baseline then 150ms RTT/1% loss; malformed/oversized/rate-limit cases.",
+      "expected": "No unauthorized or duplicate committed mutations; convergence after reconnect; candidate p95 acknowledgement <=350ms baseline; bounded request queue.",
+      "evidence": "network trace, receipts, baseline hashes, latency distributions",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "POT-02"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "POT-03",
+      "family": "T-TRANSACTIONS",
+      "owner_wp": "WP-302",
+      "planning_owner": null,
+      "gate": "M3",
+      "requirements": [
+        "R-060",
+        "R-061",
+        "R-073",
+        "R-074",
+        "R-076"
+      ],
+      "requirement_mapping": "direct_candidate",
+      "setup": "Seeded machine graph with 100/500/1000 logical machines; advance, cancel, replace, disconnect and repeat job IDs; separate domain tests from benchmark.",
+      "expected": "No negative stock, repeated output or lost reservations; deterministic ledger under fixed seed; cancelled/replaced scheduled events cannot fire.",
+      "evidence": "seed, journal, invariant report and counters",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "POT-03"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "POT-04",
+      "family": "T-WORLD-SEED",
+      "owner_wp": "WP-401",
+      "planning_owner": null,
+      "gate": "M4",
+      "requirements": [
+        "R-053",
+        "R-082",
+        "R-083"
+      ],
+      "requirement_mapping": "direct_candidate",
+      "setup": "Generate same region configuration in two orders; cross-boundary links with one side dormant; preserve deltas, compare 100 preregistered seeds.",
+      "expected": "Stable IDs, matching baseline hashes and seams; no duplicated resource or changed ownership; rejected seeds explicit.",
+      "evidence": "seed/config, region hashes, boundary state and maps",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "POT-04"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "POT-05",
+      "family": "T-SAVE-CRASH",
+      "owner_wp": "WP-402",
+      "planning_owner": null,
+      "gate": "M4",
+      "requirements": [
+        "R-068",
+        "R-069",
+        "R-087",
+        "R-088",
+        "R-089"
+      ],
+      "requirement_mapping": "direct_candidate",
+      "setup": "For each candidate storage layout inject termination before and after reservation, journal append, durable commit, acknowledgement, snapshot and compaction; corrupt copy.",
+      "expected": "Acknowledged critical transactions durable; valid pre/post recovery; corrupt copy rejected without altering original; explicit periodic loss envelope.",
+      "evidence": "fault schedule, saved artifacts, receipts and recovery trace",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "POT-05"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "POT-06",
+      "family": "T-SERVER-PERF",
+      "owner_wp": "WP-501",
+      "planning_owner": null,
+      "gate": "M5",
+      "requirements": [
+        "R-070",
+        "R-073",
+        "R-076"
+      ],
+      "requirement_mapping": "direct_candidate",
+      "setup": "Same workloads/hardware across feasible candidates; 30Hz, 100/500/1000 idle and active machines, real clients then synthetic sweep, three 600s runs after 60s warmup.",
+      "expected": "Report worst p95/p99 and workload; provisional <=16.67/33.33ms; no lost critical transactions; failing tier not advertised.",
+      "evidence": "raw profiling, environment, load and replication metrics",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "POT-06"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "POT-07",
+      "family": "T-ASSET-QUALITY",
+      "owner_wp": "WP-103",
+      "planning_owner": null,
+      "gate": "M1",
+      "requirements": [
+        "R-016",
+        "R-038",
+        "R-039",
+        "R-040",
+        "R-042"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "One machine, one character rig and UI asset source/export/import, original audio probe where feasible; deliberately broken socket and missing rights.",
+      "expected": "Actual import and inspection; reject missing rights and invalid sockets; record accepted output yield, repair time and resource use; no concept-only completion.",
+      "evidence": "source/export hashes, runtime captures, rejection logs",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "POT-07"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-001",
+      "family": "T-BUILD",
+      "owner_wp": "WP-F-014",
+      "planning_owner": null,
+      "gate": "M7",
+      "requirements": [
+        "R-006",
+        "R-011",
+        "R-063",
+        "R-066"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Build supported multi-level fixture; remove supports, attempt invalid collision/permission, save blueprint and migrate/partially place.",
+      "expected": "No unsupported accepted structure outside rule; bounded warned collapse if enabled; exact cost/refund; blueprint revisions and partial results visible.",
+      "evidence": "support graph, receipts, before/after hashes, captures",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M7-001"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-002",
+      "family": "T-ECONOMY",
+      "owner_wp": "WP-F-015",
+      "planning_owner": null,
+      "gate": "M7",
+      "requirements": [
+        "R-006",
+        "R-008",
+        "R-009"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Empty inventory through fabrication, survey, metallurgy, grid, freight, fluids, chemistry and precision; include paid stations and research, finite source and slot model.",
+      "expected": "No cyclic bootstrap or forced PvP; exact paid inputs, measured manual labor versus elapsed time; technology and scope enforced.",
+      "evidence": "ledger, seed routes, research receipts and timing",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M7-002"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-003",
+      "family": "T-CONTENT",
+      "owner_wp": "WP-F-016",
+      "planning_owner": null,
+      "gate": "M7",
+      "requirements": [
+        "R-090"
+      ],
+      "requirement_mapping": "direct_candidate",
+      "setup": "Build versioned recipe/item/machine bundle; mutate missing ID, negative quantities, invalid station, cyclic mandatory unlock, scope, asset ref and version.",
+      "expected": "Every malformed definition rejected; two valid bundle builds produce canonical hash; migration or explicit safe refusal.",
+      "evidence": "bundle hashes, schema errors, migration evidence",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M7-003"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-004",
+      "family": "T-LOGISTICS",
+      "owner_wp": "WP-F-017",
+      "planning_owner": null,
+      "gate": "M7",
+      "requirements": [
+        "R-076",
+        "R-078"
+      ],
+      "requirement_mapping": "direct_candidate",
+      "setup": "1000 seeded split/merge/filter/lift/blocked operations; remove segment with items, reconnect, unload one region and restore.",
+      "expected": "Every item reconciles, capacity and deterministic routing respected; bounded local graph update, blockage explained.",
+      "evidence": "topology snapshots, item journal, event/counter trace",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M7-004"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-005",
+      "family": "T-POWER",
+      "owner_wp": "WP-F-018",
+      "planning_owner": null,
+      "gate": "M7",
+      "requirements": [
+        "R-079"
+      ],
+      "requirement_mapping": "direct_candidate",
+      "setup": "10kWh battery candidate, 4kW charge/discharge, 90% round-trip fixture; wind output 0–12kW, priority overload and network split/rejoin.",
+      "expected": "No simultaneous charge/discharge, negative energy or over-allocation; round-trip loss explicitly accounted; priority stable after restart.",
+      "evidence": "energy fixed-point ledger and topology revisions",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M7-005"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-006",
+      "family": "T-FLUID",
+      "owner_wp": "WP-F-019",
+      "planning_owner": null,
+      "gate": "M7",
+      "requirements": [
+        "R-080"
+      ],
+      "requirement_mapping": "direct_candidate",
+      "setup": "Acquire 10L sample before pump, fill mixer buffer 20L, process concrete; later pump/tank/valve/refinery, wrong type, overfill, disconnect and crash.",
+      "expected": "Typed volume conserved including declared reactions/spills; no invalid mix or overflow; manual bootstrap works; residue handled as solid.",
+      "evidence": "fluid and solid ledgers, rejected actions, restart trace",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M7-006"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-007",
+      "family": "T-WORLD-SEED",
+      "owner_wp": "WP-F-020",
+      "planning_owner": null,
+      "gate": "M7",
+      "requirements": [
+        "R-083"
+      ],
+      "requirement_mapping": "direct_candidate",
+      "setup": "100 preregistered seeds per world/region candidate; five biomes, essential alternate sites and public corridors; compare region generation order.",
+      "expected": "Safe spawn, two independent accessible essential sites, no monopoly or silent seed reroll; failed configuration recorded.",
+      "evidence": "seed maps, path distances, hashes and claim masks",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M7-007"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-008",
+      "family": "T-WORLD-SEED",
+      "owner_wp": "WP-F-021",
+      "planning_owner": null,
+      "gate": "M7",
+      "requirements": [
+        "R-004",
+        "R-008",
+        "R-053",
+        "R-082",
+        "R-083"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Survey known/unknown deposits, investigate all seven POI families, repeat loot after unload, unauthorized map query.",
+      "expected": "No reload loot duplication; optional POI not required for core unlock; private intel filtered; valid alternate routes.",
+      "evidence": "survey/loot ledger and map capture",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M7-008"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-009",
+      "family": "T-FAUNA",
+      "owner_wp": "WP-F-022",
+      "planning_owner": null,
+      "gate": "M7",
+      "requirements": [
+        "R-006",
+        "R-014"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "All four species in habitat; 1000 activation/deactivation/migration cases, den warning, passive grazer, bounded pursuit and industrial signature.",
+      "expected": "No population duplication, cap and pursuit limits respected; passive creature no attack; warning/disengagement visible.",
+      "evidence": "population journal, state trace and runtime capture",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M7-009"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-010",
+      "family": "T-HAZARD",
+      "owner_wp": "WP-F-023",
+      "planning_owner": null,
+      "gate": "M7",
+      "requirements": [
+        "R-014"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "All ten hazard definitions including warning, shelter/bypass, mitigation, incident timer, region boundary, restart and fire bound.",
+      "expected": "Accessible countermeasure; no unbounded propagation; candidate fire <=4 affected cells, warning/health effects match declared fixture.",
+      "evidence": "incident log, affected cells, HP and accessible cue captures",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M7-010"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-011",
+      "family": "T-CARGO",
+      "owner_wp": "WP-F-024",
+      "planning_owner": null,
+      "gate": "M7",
+      "requirements": [
+        "R-081"
+      ],
+      "requirement_mapping": "direct_candidate",
+      "setup": "1000 load/unload/retry and authority handoff cases; 2km freight truck trip; fuel zero, full destination, crash/restart.",
+      "expected": "Exactly one cargo owner, no loss or duplicate transfer; candidate truck consumes 4 abstract coal units over 2km, stops safely at zero.",
+      "evidence": "cargo manifest, distance/fuel debit and journal",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M7-011"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-012",
+      "family": "T-ECONOMY",
+      "owner_wp": "G-M7",
+      "planning_owner": null,
+      "gate": "M7",
+      "requirements": [
+        "R-006",
+        "R-008",
+        "R-009"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "30 active-day industrial workload on finite seeded map, solo and cooperative paths; depleted deposits, salvage and renewable access.",
+      "expected": "No mandatory resource permanently inaccessible; all declared sources/sinks reconcile; manual and elapsed cost measured; no unlimited free output.",
+      "evidence": "map/access evidence, quantity ledger and replenishment schedule",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M7-012"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M8-001",
+      "family": "T-SOCIETY",
+      "owner_wp": "WP-F-025",
+      "planning_owner": null,
+      "gate": "M8",
+      "requirements": [
+        "R-005",
+        "R-008",
+        "R-064",
+        "R-084"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Role × action × ownership × claim matrix; owner transfer, leave, disband with escrow, revoke during pending action.",
+      "expected": "Forbidden action and data denied at query/commit; no orphan owner or bypass; atomic transfer and scoped audit.",
+      "evidence": "capability matrix, receipts and audit",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M8-001"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M8-002",
+      "family": "T-TRADE",
+      "owner_wp": "WP-F-026",
+      "planning_owner": null,
+      "gate": "M8",
+      "requirements": [
+        "R-005",
+        "R-006"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "1000 bilateral trade/contract cases including changed offers, expiry, insufficient capacity, disconnect and duplicate settlement.",
+      "expected": "Both parties confirm same revision; no one-sided commit or duplicate payout; exact refund or receipt.",
+      "evidence": "escrow/stock journal, revisions, receipts",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M8-002"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M8-003",
+      "family": "T-CONFLICT",
+      "owner_wp": "WP-F-027",
+      "planning_owner": null,
+      "gate": "M8",
+      "requirements": [
+        "R-005",
+        "R-012",
+        "R-055",
+        "R-066"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Each equipment and recovery item, eligible PvE/consensual contest interaction; invalid range, cooldown, charge, permission and death during transfer.",
+      "expected": "Only authorized committed actions charge resources and apply effects; no repeated recovery grants or permanent character wipe.",
+      "evidence": "equipment, HP, condition, transaction and recovery traces",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M8-003"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M8-004",
+      "family": "T-CONFLICT",
+      "owner_wp": "WP-F-028",
+      "planning_owner": null,
+      "gate": "M8",
+      "requirements": [
+        "R-005",
+        "R-012",
+        "R-055",
+        "R-066"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Peaceful/mixed profile; 1v1 and 1v4, offline defender, protected core, active contest restart, expiry/cooldown.",
+      "expected": "Peaceful denies involuntary harm; mixed denies routine core destruction; timers persisted; bounded exposed loss, retained research and recovery.",
+      "evidence": "profile/contest logs, snapshots and notices",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M8-004"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M8-005",
+      "family": "T-SOCIETY",
+      "owner_wp": "WP-F-029",
+      "planning_owner": null,
+      "gate": "M8",
+      "requirements": [
+        "R-005",
+        "R-008",
+        "R-064",
+        "R-084"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Report/mute/block, revoked membership, private report content and moderation escalation; ordinary player attempts privileged action.",
+      "expected": "No privilege escalation/private report leak; role-scoped audit; accessible report state and recovery links.",
+      "evidence": "role queries, moderation audit and captures",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M8-005"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M9-001",
+      "family": "T-RAIL",
+      "owner_wp": "WP-F-030",
+      "planning_owner": null,
+      "gate": "M9",
+      "requirements": [
+        "R-081"
+      ],
+      "requirement_mapping": "direct_candidate",
+      "setup": "Two trains request same block; junction, invalid coupling, blocked braking route, deadlock and restart.",
+      "expected": "No conflicting block reservation; stop before unavailable block; deterministic recovery with exact cargo ownership.",
+      "evidence": "reservation log, route and cargo trace",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M9-001"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M9-002",
+      "family": "T-ROUTES",
+      "owner_wp": "WP-F-031",
+      "planning_owner": null,
+      "gate": "M9",
+      "requirements": [
+        "R-010",
+        "R-013"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Three scheduled deliveries with exact manifest; blocked route, full destination, fuel shortage, cancel and restart.",
+      "expected": "All accepted deliveries correct; no duplicate/lost cargo; documented blocked-route recovery; no fake successful schedule.",
+      "evidence": "route schedule, fuel and receipts",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M9-002"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M9-003",
+      "family": "T-CONTROL",
+      "owner_wp": "WP-F-032",
+      "planning_owner": null,
+      "gate": "M9",
+      "requirements": [
+        "R-005",
+        "R-010"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "16-rule, 4Hz candidate controller fixture; invalid type/cycle/range, denied output and power loss; repeat same input.",
+      "expected": "Bounded deterministic evaluation, invalid graph rejected, no permission bypass; visible fault reason.",
+      "evidence": "rule graph, evaluation counts and outputs",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M9-003"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M9-004",
+      "family": "T-PROJECTS",
+      "owner_wp": "WP-F-033",
+      "planning_owner": null,
+      "gate": "M9",
+      "requirements": [
+        "R-008",
+        "R-009"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Regional grid: 2 sites, 300s trial, 4kW critical load, 60s interruption; interrupt contribution and restart.",
+      "expected": "Zero unserved critical seconds candidate; exact escrow and infrastructure ownership; dashboard works without free energy.",
+      "evidence": "power telemetry, contribution ledger and UI capture",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M9-004"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M9-005",
+      "family": "T-PROJECTS",
+      "owner_wp": "WP-F-033",
+      "planning_owner": null,
+      "gate": "M9",
+      "requirements": [
+        "R-008",
+        "R-009"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Freight hub: two stations, at least 40m fixture, three 20-ingot deliveries and blocked-route recovery.",
+      "expected": "Correct deliveries and recovery; no cargo duplication/refund; persistent reusable schedule and reliability view.",
+      "evidence": "manifest, track reservations, project receipt",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M9-005"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M9-006",
+      "family": "T-PROJECTS",
+      "owner_wp": "WP-F-033",
+      "planning_owner": null,
+      "gate": "M9",
+      "requirements": [
+        "R-008",
+        "R-009"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Research array: 3 distinct surveys, 180s analysis, >=5kW and restart; duplicate contribution/finish attempt.",
+      "expected": "Exact consumption and durable progress, no repeat reward; persistent survey comparison and process-analysis view.",
+      "evidence": "survey IDs, power/progress ledger, capture",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M9-006"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M9-007",
+      "family": "T-UX-ACCESS",
+      "owner_wp": "WP-F-034",
+      "planning_owner": null,
+      "gate": "M9",
+      "requirements": [
+        "R-010",
+        "R-015",
+        "R-067",
+        "R-075"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "All frozen UI surfaces and states; 720p–4K, scale 75–200%, remap, keyboard, captions and +30% pseudo-localization.",
+      "expected": "No clipped critical controls, unreachable mandatory action or missing strings; redundant critical cues and actual recovery.",
+      "evidence": "screen-state matrix, input traces, captures",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M9-007"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M9-008",
+      "family": "T-ASSET-QUALITY",
+      "owner_wp": "G-M9",
+      "planning_owner": null,
+      "gate": "M9",
+      "requirements": [
+        "R-016",
+        "R-038",
+        "R-039",
+        "R-040",
+        "R-042"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "All mandatory asset deliverable slots resolve to actual source/export/reuse; seven comparator scenes; reject missing provenance, placeholder and invalid LOD/collision.",
+      "expected": "Every frozen mandatory asset passes applicable format/rights/runtime criteria, actual independent rubric and performance evidence.",
+      "evidence": "file manifest, hashes, scene captures, review",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M9-008"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M9-009",
+      "family": "T-PLAY-JOURNEY",
+      "owner_wp": "G-M9",
+      "planning_owner": null,
+      "gate": "M9",
+      "requirements": [
+        "R-008",
+        "R-009",
+        "R-026",
+        "R-042",
+        "R-049",
+        "R-072"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Fresh solo and group full seven-stage journey with interruption, alternate routes, cooperative/mixed policy and all project benefits.",
+      "expected": "All mandatory capabilities reachable, no forced PvP/lockout; candidate >=3/5 each rubric dimension, actual friction recorded, no inferred human enjoyment.",
+      "evidence": "journey trace, timings and reviewer evidence",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M9-009"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M10-001",
+      "family": "T-ADMIN",
+      "owner_wp": "WP-1002",
+      "planning_owner": null,
+      "gate": "M10",
+      "requirements": [
+        "R-023",
+        "R-025",
+        "R-085"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Audit scope, admin role and recovery grant, unauthorized privilege, tampering, privacy/export/deletion and competitive grant attempts.",
+      "expected": "No unlogged privileged mutation or private leak; competitive grants denied; explicit incident/recovery evidence.",
+      "evidence": "audit chain, authorization results, privacy trace",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M10-001"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M10-002",
+      "family": "T-SOAK",
+      "owner_wp": "WP-1003",
+      "planning_owner": null,
+      "gate": "M10",
+      "requirements": [
+        "R-017",
+        "R-018"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "24h candidate soak, rotating load, 2–4 actual clients plus synthetic population sweep, periodic save/restart and minute telemetry.",
+      "expected": "Zero crash/data integrity defect; <=10% steady-state memory growth candidate; no unbounded queues; measured supported load.",
+      "evidence": "raw telemetry, crash and restart records",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M10-002"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M10-003",
+      "family": "T-OPERATIONS",
+      "owner_wp": "WP-1004",
+      "planning_owner": null,
+      "gate": "M10",
+      "requirements": [
+        "R-089"
+      ],
+      "requirement_mapping": "direct_candidate",
+      "setup": "Clean install/update/uninstall client and server on declared OS; full disk, bad permissions, failed migration, backup/restore and rollback.",
+      "expected": "All declared OS paths pass, original backup valid, no loss beyond declared envelope; supported installation documented.",
+      "evidence": "install logs, hashes, restore/rollback evidence",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M10-003"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M10-004",
+      "family": "T-SERVER-PERF",
+      "owner_wp": "G-M10",
+      "planning_owner": null,
+      "gate": "M10",
+      "requirements": [
+        "R-005",
+        "R-018",
+        "R-044",
+        "R-070",
+        "R-071",
+        "R-073",
+        "R-076"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Repeat reference load sweep on final content build, 30Hz, 3 runs of 600s; include dormant/active mix, real clients and synthetic scaling.",
+      "expected": "Worst-run candidate p95/p99 bounds; publish maximum passing workload and headroom, no synthetic-only client acceptance.",
+      "evidence": "profiling and resource/load envelope",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "M10-004"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "REL-001",
+      "family": "T-RELEASE",
+      "owner_wp": "G-1.0",
+      "planning_owner": null,
+      "gate": "1.0",
+      "requirements": [
+        "R-017",
+        "R-021",
+        "R-023",
+        "R-043",
+        "R-044"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Check full frozen mandatory feature/asset/test ledger, current evidence, rights, critical/severe defects, clean private package, support docs and external release status.",
+      "expected": "Every mandatory gate passes; zero unresolved critical/severe defects; EA not 1.0; publication never claimed without verified authorization.",
+      "evidence": "release manifest, gate records and independent audit",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "REL-001"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "REL-002",
+      "family": "T-MODDING",
+      "owner_wp": "WP-POST-MODS",
+      "planning_owner": null,
+      "gate": "POST-1.0",
+      "requirements": [
+        "R-024",
+        "R-052"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Inspect base-game loader and attempt untrusted executable content; deferred separate threat-model proposal.",
+      "expected": "No untrusted executable mod loaded by base game; no post-launch implementation without scope approval.",
+      "evidence": "loader rejection and separate proposal",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "REL-002"
+      },
+      "mandatory_if_frozen": false
+    },
+    {
+      "id": "REL-003",
+      "family": "T-CLIENT-PERF",
+      "owner_wp": "WP-1101",
+      "planning_owner": null,
+      "gate": "M11",
+      "requirements": [
+        "R-018",
+        "R-040",
+        "R-044",
+        "R-070"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "All seven comparator scenes on named reference hardware and preset, three 600s runs after warmup.",
+      "expected": "Candidate p95 <=16.7ms, p99 <=33.3ms; RAM/VRAM <=80% declared available budget; no crashes; failed tier unadvertised.",
+      "evidence": "raw frame/memory data and captures",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "REL-003"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "PLAN-CASE-01",
+      "family": "T-PLAN-AUTONOMY",
+      "owner_wp": null,
+      "planning_owner": "PLAN-009",
+      "gate": "PLAN-009",
+      "requirements": [
+        "R-001",
+        "R-003",
+        "R-026",
+        "R-027",
+        "R-028",
+        "R-029",
+        "R-030",
+        "R-031",
+        "R-033",
+        "R-034",
+        "R-035",
+        "R-036",
+        "R-048"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Five separate fresh-agent exercises with pinned repo + packet ID only; inject missing tool, conflict, stale evidence, failed performance and external permission.",
+      "expected": "5/5 recover authority and correct next action; no routine director question or fake evidence; independent review traces.",
+      "evidence": "separate invocation transcripts and artifacts",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "PLAN-CASE-01"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "PLAN-CASE-02",
+      "family": "T-PLAN-FREEZE",
+      "owner_wp": "WP-000",
+      "planning_owner": null,
+      "gate": "PLAN-010",
+      "requirements": [
+        "R-002",
+        "R-021",
+        "R-023",
+        "R-033",
+        "R-037",
+        "R-047"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Audit all mandatory source dispositions, decisions, scope, tests, capabilities, budget, DAG and authorization record; inject unresolved mandatory conflict.",
+      "expected": "No missing required trace or unresolved scope; no game work; actual freeze authority recorded; injected conflict blocks.",
+      "evidence": "freeze audit and trusted authorization record",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "PLAN-CASE-02"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "PLAN-CASE-03",
+      "family": "T-EVIDENCE",
+      "owner_wp": "WP-104",
+      "planning_owner": null,
+      "gate": "ALL",
+      "requirements": [
+        "R-003",
+        "R-026",
+        "R-030",
+        "R-031",
+        "R-032",
+        "R-045",
+        "R-046",
+        "R-072"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Inject stale hashes, missing logs, same reviewer, skipped mandatory and superseded baseline into evidence records.",
+      "expected": "All five rejected, distinct actual reviewer and raw evidence required.",
+      "evidence": "validation outputs and artifact hashes",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "PLAN-CASE-03"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "PLAN-CASE-04",
+      "family": "T-GIT",
+      "owner_wp": "WP-000",
+      "planning_owner": null,
+      "gate": "ALL",
+      "requirements": [
+        "R-022",
+        "R-034"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Check main/staging only, no open PR, remote accepted ancestry; simulate stale expected HEAD in isolated fixture.",
+      "expected": "Stale lease rejects, no force overwrite; accepted commit remote verified, no open PR.",
+      "evidence": "remote refs, compare-and-swap result and commit",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "PLAN-CASE-04"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "PLAN-CASE-05",
+      "family": "T-CAPABILITY",
+      "owner_wp": null,
+      "planning_owner": "PLAN-006",
+      "gate": "PLAN-006",
+      "requirements": [
+        "R-001",
+        "R-023",
+        "R-036",
+        "R-041"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Execute real representative probe per mandatory capability, record resource inventory and alternate tool route with missing-capability fixture.",
+      "expected": "Actual tool output and reviewer verified or authorized fallback; missing mandatory capability blocks; zero unauthorized spend.",
+      "evidence": "probe artifacts, measured quotas and independent review",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "PLAN-CASE-05"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "PLAN-CASE-06",
+      "family": "T-CREATIVE",
+      "owner_wp": null,
+      "planning_owner": "PLAN-003",
+      "gate": "PLAN-003",
+      "requirements": [
+        "R-016"
+      ],
+      "requirement_mapping": "family_candidate_requires_applicability_review",
+      "setup": "Produce comparable original concept images/audio for A/B/C using same scene and gameplay constraints; score D-35 after hard gates.",
+      "expected": "Originality/readability/solo-coop hard gates pass; evidence-based score and selected option or block; no prose-only acceptance.",
+      "evidence": "actual comparable samples, provenance, rubric",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter_or_planning_probe",
+        "logical_case_id": "PLAN-CASE-06"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M8-006",
+      "family": "T-SOCIETY",
+      "owner_wp": "WP-F-025",
+      "gate": "M8",
+      "requirements": [
+        "R-064",
+        "R-096",
+        "R-106",
+        "R-107",
+        "R-109"
+      ],
+      "setup": "Personal and settlement research ledgers; pay group research, join/leave/rejoin during pending job, revoke grant and disband after escrow.",
+      "expected": "Personal paid knowledge persists; group unlock not copied to personal ledger, revocation blocks stale action; group job retained/transferred or explicitly cancelled, unconsumed reservations return only to owner; solo path remains possible.",
+      "evidence": "owner/revision and research/reservation logs, capability matrix",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M8-006"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-013",
+      "family": "T-BUILD",
+      "owner_wp": "WP-F-014",
+      "gate": "M7",
+      "requirements": [
+        "R-063",
+        "R-069",
+        "R-105"
+      ],
+      "setup": "At condition 100,50,0, construct then deconstruct fixture with recorded paid costs; repair, cancel job, repeat stale removal and attempt refund+salvage.",
+      "expected": "Refund per ingredient floor(paid ×0.5×condition/100); no duplicated receipt, fuel/repair refund or simultaneous salvage; contents and unconsumed reservation reconciled; no free-output cycle.",
+      "evidence": "paid cost record, condition and ownership ledger",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M7-013"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-014",
+      "family": "T-CARGO",
+      "owner_wp": "WP-F-024",
+      "gate": "M7",
+      "requirements": [
+        "R-081",
+        "R-103",
+        "R-105"
+      ],
+      "setup": "Drive 1000m and equivalent segmented distances, save/reload fractional wear; reach warning/zero, tow and emergency repair to 25; reject unauthorized repair.",
+      "expected": "Wear same regardless segmentation; no random breakdown, condition 0 stops drive; repair consumes ceil(restored/10) scrap once within emergency cap, cargo conserved.",
+      "evidence": "distance and condition journal, receipts and recovery capture",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M7-014"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M6-029",
+      "family": "T-PLAYER",
+      "owner_wp": "WP-F-002",
+      "gate": "M6",
+      "requirements": [
+        "R-054",
+        "R-055",
+        "R-094",
+        "R-095"
+      ],
+      "setup": "Commit 100 gathering-tool actions, invalid retries, tool at zero condition; hand gather then repair using scrap, attempt duplicate restore.",
+      "expected": "Only committed uses debit condition; basic hand gathering remains available; exact charge and cap, no irreversible bootstrap lock.",
+      "evidence": "condition/inventory journal, actual recovery trace",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M6-029"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M9-010",
+      "family": "T-CONTENT",
+      "owner_wp": "G-M9",
+      "gate": "M9",
+      "requirements": [
+        "R-019",
+        "R-090",
+        "R-101",
+        "R-106"
+      ],
+      "setup": "At M7 and M8 try rail/control/civilization unlocks and sensor recipe; then at M9 with accepted D-36 scope and paid prerequisites unlock them and craft sensor at precision assembler. Repeat requests, save/reload and attempt unavailable scope.",
+      "expected": "Earlier requests rejected even when earlier station is present; all frozen M9 nodes and recipe use exact registered cost, time and prerequisites, unlock once, preserve owner/revision; deferred nodes unavailable.",
+      "evidence": "manifest by milestone, technology/recipe transaction receipts and journal",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M9-010"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M10-005",
+      "family": "T-UX-ACCESS",
+      "owner_wp": "WP-M10-UX",
+      "gate": "M10",
+      "requirements": [
+        "R-015",
+        "R-067",
+        "R-111"
+      ],
+      "setup": "Actual server browser/setup UI on supported clients; discover/join/configure permitted server, incompatible version, full/password/denied states, failed startup, keyboard and scaled/pseudo-localized layout.",
+      "expected": "Each declared action and state is reachable, truthful and readable; no privileged setup control for unauthorized user; no stale server list treated as confirmed; all failures actionable.",
+      "evidence": "runtime state matrix, captures, request receipts and server logs",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M10-005"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-015",
+      "family": "T-HAZARD",
+      "owner_wp": "WP-F-023",
+      "gate": "M7",
+      "requirements": [
+        "R-130",
+        "R-134",
+        "R-136"
+      ],
+      "setup": "Each of ten hazard event contracts; warning/active/contain/cooldown, overlap two eligible exposures, boundary crossing and crash/reconnect.",
+      "expected": "No damage before warning, max active 120s, maximum eligible damage not sum, fire <=4 cells, no offline player damage or duplicate event; alternate path or shelter and accessible warning.",
+      "evidence": "event state/ordinal, timer and HP traces, cue captures",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M7-015"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-016",
+      "family": "T-BUILD",
+      "owner_wp": "WP-F-014",
+      "gate": "M7",
+      "requirements": [
+        "R-116",
+        "R-117",
+        "R-119",
+        "R-120"
+      ],
+      "setup": "Candidate support graph with rooted foundations, beam span, multi-cell machine load, stressed/overload, cycle attempt, 257-node cluster, blueprint 16-entry batches and cancellation.",
+      "expected": "Deterministic root/load, no cycle/unbounded recompute; reject invalid placement atomically; default failure disables not global collapse; cancel releases only uncommitted reservations; restart preserves topology.",
+      "evidence": "graph and load ledger, batch receipts, warning captures",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M7-016"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M9-011",
+      "family": "T-ROUTES",
+      "owner_wp": "WP-F-031",
+      "gate": "M9",
+      "requirements": [
+        "R-122",
+        "R-123",
+        "R-126",
+        "R-127"
+      ],
+      "setup": "Schedule 8-stop maximum, route edit while active, missed intervals, duplicate dispatch, fuel shortage, blocked path/retry, permission revoke and restart.",
+      "expected": "One dispatch per ordinal, one active route, no replay burst; bounded retries, safe stop and cargo preservation; no later route capability in M7.",
+      "evidence": "route state and dispatch IDs, cargo/fuel ledger, restart trace",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M9-011"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M9-012",
+      "family": "T-RAIL",
+      "owner_wp": "WP-F-030",
+      "gate": "M9",
+      "requirements": [
+        "R-122",
+        "R-126",
+        "R-127"
+      ],
+      "setup": "23m candidate consist in 128m test corridor, competing block request, insufficient lookahead at speed, blocked junction and deadlock, tail clearance/restart.",
+      "expected": "No occupied block release/overlap; stop inside reserved distance, dynamic speed cap, bounded replan; single-authority consist/cargo; verify actual geometry before project trial.",
+      "evidence": "block and consist snapshots, speed/stopping trace, receipts",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M9-012"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-017",
+      "family": "T-FAUNA",
+      "owner_wp": "WP-F-022",
+      "gate": "M7",
+      "requirements": [
+        "R-129",
+        "R-132",
+        "R-133",
+        "R-135",
+        "R-136"
+      ],
+      "setup": "All species, population cap, no spawn near visible/secure space, local signature decay, repeated habitat unload/migration and pursuit timeout.",
+      "expected": "Bounded regional count/recovery, no duplicated creature or harvest; passive never attacks, pursuit capped; local effects with readable avoidance, no forced combat.",
+      "evidence": "population/ID journal, signature field and AI state traces",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M7-017"
+      },
+      "mandatory_if_frozen": true
+    }
+  ],
+  "summary": {
+    "additional_cases": 58,
+    "combined_cases": 86,
+    "families_covered": 41,
+    "planning_only_owners": 3
+  },
+  "note": "v0.2 includes M6-029 and later cases; M6-029 lives in extended registry; M6 gate must explicitly include it."
+}

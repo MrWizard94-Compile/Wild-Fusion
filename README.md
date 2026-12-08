@@ -172,3 +172,5 @@ Candidate definitions only; no production lock or implementation evidence.
 ## Planning increment v0.16
 
 - [57 Construction, transport and ecology requirements](docs/57_CONSTRUCTION_TRANSPORT_ECOLOGY_REQUIREMENTS_v0.1.md), [requirements v0.6](planning/requirements.v0.6.json), [tests v0.5](planning/tests.v0.5.json), [bindings v0.6](planning/work-package-bindings.v0.6.json). Draft.
+
+- [58 Structural geometry and support](docs/58_STRUCTURAL_GEOMETRY_AND_SUPPORT_CONTRACT_v0.1.md), [59 Transport dispatch and rail](docs/59_TRANSPORT_DISPATCH_AND_RAIL_CONTRACT_v0.1.md), [60 Environmental incidents and ecology](docs/60_ENVIRONMENTAL_INCIDENT_AND_ECOLOGY_CONTRACT_v0.1.md), [structured contracts](planning/structural-transport-event-contracts.v0.1.json), [cases v0.4](planning/extended-test-cases.v0.4.json), [bindings v0.7](planning/work-package-bindings.v0.7.json).

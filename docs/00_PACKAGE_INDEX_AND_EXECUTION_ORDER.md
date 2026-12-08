@@ -203,3 +203,5 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 ## AI-native planning increment v0.16
 
 [57 Construction, transport and ecology requirements](57_CONSTRUCTION_TRANSPORT_ECOLOGY_REQUIREMENTS_v0.1.md). Draft.
+
+[58 structural geometry](58_STRUCTURAL_GEOMETRY_AND_SUPPORT_CONTRACT_v0.1.md), [59 dispatch/rail](59_TRANSPORT_DISPATCH_AND_RAIL_CONTRACT_v0.1.md), [60 ecology/events](60_ENVIRONMENTAL_INCIDENT_AND_ECOLOGY_CONTRACT_v0.1.md). Candidate, no implementation.
