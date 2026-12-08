@@ -187,3 +187,5 @@ Candidate definitions only; no production lock or implementation evidence.
 - [63 Combat and society requirements](docs/63_COMBAT_AND_SOCIETY_REQUIREMENT_NORMALIZATION_v0.1.md), [requirements v0.7](planning/requirements.v0.7.json), [tests v0.6](planning/tests.v0.6.json), [bindings v0.9](planning/work-package-bindings.v0.9.json). Draft only.
 
 - [64 Damage equipment and repair](docs/64_DAMAGE_EQUIPMENT_AND_REPAIR_CONTRACT_v0.1.md), [65 Claims contest and death recovery](docs/65_CLAIM_CONTEST_AND_DEATH_RECOVERY_CONTRACT_v0.1.md), [player conflict contracts](planning/player-conflict-contracts.v0.1.json), [cases v0.6](planning/extended-test-cases.v0.6.json), [bindings v0.10](planning/work-package-bindings.v0.10.json).
+
+- [66 Freight capital cost reconciliation](docs/66_FREIGHT_CAPITAL_COST_RECONCILIATION_v0.1.md), [revised economy fixture](planning/economy-fixture.v0.2.json), [report](planning/economy-report.v0.2.json), [reproduction tool](planning/tools/economy-ledger-v0.2.mjs), [player conflict contract v0.2](planning/player-conflict-contracts.v0.2.json).

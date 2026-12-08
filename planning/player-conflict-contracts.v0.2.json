@@ -1,0 +1,511 @@
+{
+  "schema_version": "0.2",
+  "baseline": "50635e8414633bb6fd725a7719f6b2271a501541",
+  "status": "proposed_player_conflict_contracts_not_accepted",
+  "damage": {
+    "status": "candidate_D-21",
+    "units": "Integer milli-HP and milli-condition, clamp 0..100000; effect calculation rounds down once at commit; presentation rounds independently.",
+    "categories": [
+      "kinetic",
+      "explosive",
+      "thermal",
+      "electrical",
+      "environmental",
+      "biological"
+    ],
+    "scope": "M6 only controlled test interaction and limited environmental loss; no advanced PvP or M7 fauna/hazard simulation. M7 exposure/fauna, M8 fictional equipment and eligible conflict. Explosive category reserved, no explosive equipment required.",
+    "resolution": "Stable action ID bound to actor/session sequence, current equipped item and target/scene revision. Validate current scope/profile/permission, actor alive, not spawn-protected, eligible target, resources, cooldown, distance and authoritative visibility; reject stale or impossible movement. Server-only current-state model is initial fallback. Compare bounded historical evaluation under D-21; never rewind permissions, ownership, protection, health, cargo or durable transaction history. Reject requests exceeding accepted age; candidate maximum 150ms history for comparison, not network guarantee. Deduplicate committed results; accepted legal misses still consume declared action charge and wear, rejected intent consumes neither. An otherwise eligible hostile intent while spawn protected commits only protection removal, no attack charge/wear/damage; retry requires fresh action ID. Rejected ineligible intent does not change protection. No critical-hit multipliers, stacking stun or compulsory injuries in baseline. Health and item condition separate; blocked/denied action provides filtered reason. Recovery and damage updates serialized per character; death committed once.",
+    "equipment_use": [
+      {
+        "id": "equipment.emergency_baton",
+        "category": "kinetic",
+        "target": "eligible actor/fauna only",
+        "range_m": 2,
+        "base_hp": 15,
+        "cooldown_s": 0.8,
+        "charge": 0
+      },
+      {
+        "id": "equipment.pulse_tool",
+        "category": "kinetic",
+        "target": "eligible actor/fauna only",
+        "range_m": 25,
+        "base_hp": 12,
+        "cooldown_s": 0.6,
+        "charge": 1
+      },
+      {
+        "id": "equipment.range_tool",
+        "category": "kinetic",
+        "target": "eligible actor/fauna only",
+        "range_m": 60,
+        "base_hp": 24,
+        "cooldown_s": 1.5,
+        "charge": 1
+      },
+      {
+        "id": "equipment.contest_tool",
+        "category": "objective",
+        "target": "declared exposed objective only",
+        "range_m": 3,
+        "objective_points": 10,
+        "cooldown_s": 3,
+        "charge": 0
+      }
+    ],
+    "protection": {
+      "rule": "Only one worn body item and one mask; choose largest applicable mitigation, never sum. Condition zero or charge zero disables that protection. Damage-category match required, no gear protects everything.",
+      "field_armor": {
+        "kinetic_fraction": 0.25
+      },
+      "weather_gear": {
+        "exposure_fraction": 0.5
+      },
+      "heat_gear": {
+        "heat_fraction": 0.6
+      },
+      "filter_mask": {
+        "toxin_fraction": 0.5,
+        "dust_stamina_fraction": 0.5
+      },
+      "workwear": "Visual baseline comfort; no implicit damage mitigation."
+    },
+    "injury": {
+      "status": "conditional_D-36",
+      "candidate": "One temporary injury flag, movement multiplier 0.9, duration 60 active-player seconds, only after surviving eligible damage >=25 HP; no reapplication extends duration during existing injury; no stacking. Stabilizer removes one flag after 3s uninterrupted; if injury rejected, classify stabilizer conditional/deferred rather than sell useless gear."
+    },
+    "medical": "Recovery wrap reserves one on start, consumes at first committed healing tick; 2HP per second up to 20HP/10s, no overheal, no ticks after interruption/death/logout; before first tick cancellation returns reservation, afterward no refund. Stabilizer consumes only on successful completion; interrupt before commit releases reservation. One active treatment at a time; candidate interruption by damage, explicit cancel, movement beyond action envelope or disconnect. All timers and applied ticks persisted; no healing offline."
+  },
+  "repair": {
+    "status": "candidate_D-22_D-24_D-36",
+    "rules": "All 17 original equipment definitions plus sample canister classified. Equipment-specific restoration governs normal repair. Starter tools use 1 scrap per 10 restored condition at hand, for all restoration; no tool requires itself to repair. Nonstarter items have listed workshop restoration; emergency hand restoration to 25 via 1 scrap per 10 condition, except filter charge uses biomass (1 per 10 charge), not scrap. No repair of consumable or destroyed entity. All costs candidate; persist distinct instance IDs, fractional wear, resource charges and item conditions. Normal restoration cannot bypass milestone or item ownership. Explicitly preview amount and cost; debit once at completion.",
+    "industrial": "For each constructed machine/structure/vehicle, candidate normal restoration per original paid ingredient = ceil(original_paid_quantity * restored_condition / 400), minimum one per present paid ingredient; 1s per 5 restored points rounded up. Emergency scrap route to 25 separate. Preserve original cost/version; no material refund based on repair cost, no destroyed-object repair. This may be expensive for inexpensive pieces; test economic balance and recovery.",
+    "equipment": [
+      {
+        "id": "equipment.gather_tool",
+        "scope": "M6",
+        "kind": "condition",
+        "maximum": 100,
+        "wear": "1 per successful gather",
+        "restoration": {
+          "material": "resource.scrap",
+          "quantity_per_increment": 1,
+          "increment": 10,
+          "station": "hand",
+          "seconds_per_increment": 5,
+          "rounding": "ceil(restored_points/increment); no overflow beyond 100; commit material and restoration once"
+        },
+        "status": "proposed"
+      },
+      {
+        "id": "equipment.repair_tool",
+        "scope": "M6",
+        "kind": "condition",
+        "maximum": 100,
+        "wear": "1 per committed repair",
+        "restoration": {
+          "material": "resource.scrap",
+          "quantity_per_increment": 1,
+          "increment": 10,
+          "station": "hand",
+          "seconds_per_increment": 5,
+          "rounding": "ceil(restored_points/increment); no overflow beyond 100; commit material and restoration once"
+        },
+        "status": "proposed"
+      },
+      {
+        "id": "equipment.survey_tool",
+        "scope": "M7",
+        "kind": "condition",
+        "maximum": 100,
+        "wear": "1 per completed new scan",
+        "restoration": {
+          "material": "component.wire",
+          "quantity_per_increment": 1,
+          "increment": 25,
+          "station": "machine.workbench",
+          "seconds_per_increment": 8,
+          "rounding": "ceil(restored_points/increment); no overflow beyond 100; commit material and restoration once"
+        },
+        "status": "proposed"
+      },
+      {
+        "id": "equipment.workwear",
+        "scope": "M7",
+        "kind": "condition",
+        "maximum": 100,
+        "wear": "1 per 20s eligible hazardous exposure",
+        "restoration": {
+          "material": "resource.biomass",
+          "quantity_per_increment": 1,
+          "increment": 25,
+          "station": "machine.workbench",
+          "seconds_per_increment": 8,
+          "rounding": "ceil(restored_points/increment); no overflow beyond 100; commit material and restoration once"
+        },
+        "status": "proposed"
+      },
+      {
+        "id": "equipment.weather_gear",
+        "scope": "M7",
+        "kind": "condition",
+        "maximum": 100,
+        "wear": "1 per 10s mitigating exposure",
+        "restoration": {
+          "material": "resource.biomass",
+          "quantity_per_increment": 1,
+          "increment": 25,
+          "station": "machine.workbench",
+          "seconds_per_increment": 8,
+          "rounding": "ceil(restored_points/increment); no overflow beyond 100; commit material and restoration once"
+        },
+        "status": "proposed"
+      },
+      {
+        "id": "equipment.heat_gear",
+        "scope": "M7",
+        "kind": "condition",
+        "maximum": 100,
+        "wear": "1 per 10s mitigating heat",
+        "restoration": {
+          "material": "material.glass",
+          "quantity_per_increment": 1,
+          "increment": 25,
+          "station": "machine.workbench",
+          "seconds_per_increment": 8,
+          "rounding": "ceil(restored_points/increment); no overflow beyond 100; commit material and restoration once"
+        },
+        "status": "proposed"
+      },
+      {
+        "id": "equipment.filter_mask",
+        "scope": "M7",
+        "kind": "charge",
+        "maximum": 100,
+        "wear": "1 per active protected second",
+        "restoration": {
+          "material": "resource.biomass",
+          "quantity_per_increment": 1,
+          "increment": 25,
+          "station": "machine.workbench",
+          "seconds_per_increment": 8,
+          "rounding": "ceil(restored_points/increment); no overflow beyond 100; commit material and restoration once"
+        },
+        "status": "proposed"
+      },
+      {
+        "id": "equipment.field_armor",
+        "scope": "M8",
+        "kind": "condition",
+        "maximum": 100,
+        "wear": "1 per 5HP prevented, accumulated",
+        "restoration": {
+          "material": "material.iron_plate",
+          "quantity_per_increment": 1,
+          "increment": 25,
+          "station": "machine.workbench",
+          "seconds_per_increment": 8,
+          "rounding": "ceil(restored_points/increment); no overflow beyond 100; commit material and restoration once"
+        },
+        "status": "proposed"
+      },
+      {
+        "id": "equipment.recovery_wrap",
+        "scope": "M7",
+        "kind": "consumable",
+        "maximum": null,
+        "wear": "one on first healing tick",
+        "restoration": null,
+        "status": "proposed"
+      },
+      {
+        "id": "equipment.stabilizer_kit",
+        "scope": "M8",
+        "kind": "consumable",
+        "maximum": null,
+        "wear": "one on successful removal",
+        "restoration": null,
+        "status": "proposed"
+      },
+      {
+        "id": "equipment.emergency_baton",
+        "scope": "M8",
+        "kind": "condition",
+        "maximum": 100,
+        "wear": "1 per committed action",
+        "restoration": {
+          "material": "material.iron_rod",
+          "quantity_per_increment": 1,
+          "increment": 25,
+          "station": "machine.workbench",
+          "seconds_per_increment": 8,
+          "rounding": "ceil(restored_points/increment); no overflow beyond 100; commit material and restoration once"
+        },
+        "status": "proposed"
+      },
+      {
+        "id": "equipment.pulse_tool",
+        "scope": "M8",
+        "kind": "condition",
+        "maximum": 100,
+        "wear": "1 per committed action",
+        "restoration": {
+          "material": "component.mechanical_parts",
+          "quantity_per_increment": 1,
+          "increment": 25,
+          "station": "machine.workbench",
+          "seconds_per_increment": 8,
+          "rounding": "ceil(restored_points/increment); no overflow beyond 100; commit material and restoration once"
+        },
+        "status": "proposed"
+      },
+      {
+        "id": "equipment.range_tool",
+        "scope": "M8",
+        "kind": "condition",
+        "maximum": 100,
+        "wear": "1 per committed action",
+        "restoration": {
+          "material": "component.servo",
+          "quantity_per_increment": 1,
+          "increment": 25,
+          "station": "machine.workbench",
+          "seconds_per_increment": 8,
+          "rounding": "ceil(restored_points/increment); no overflow beyond 100; commit material and restoration once"
+        },
+        "status": "proposed"
+      },
+      {
+        "id": "equipment.contest_tool",
+        "scope": "M8",
+        "kind": "condition",
+        "maximum": 100,
+        "wear": "1 per committed action",
+        "restoration": {
+          "material": "component.basic_circuit",
+          "quantity_per_increment": 1,
+          "increment": 25,
+          "station": "machine.workbench",
+          "seconds_per_increment": 8,
+          "rounding": "ceil(restored_points/increment); no overflow beyond 100; commit material and restoration once"
+        },
+        "status": "proposed"
+      },
+      {
+        "id": "equipment.energy_cell",
+        "scope": "M8",
+        "kind": "consumable",
+        "maximum": null,
+        "wear": "one per accepted ranged action",
+        "restoration": null,
+        "status": "proposed"
+      },
+      {
+        "id": "equipment.beacon",
+        "scope": "M7",
+        "kind": "condition",
+        "maximum": 100,
+        "wear": "only committed eligible damage; not passive use",
+        "restoration": {
+          "material": "component.wire",
+          "quantity_per_increment": 1,
+          "increment": 25,
+          "station": "machine.workbench",
+          "seconds_per_increment": 8,
+          "rounding": "ceil(restored_points/increment); no overflow beyond 100; commit material and restoration once"
+        },
+        "status": "proposed"
+      },
+      {
+        "id": "equipment.signal_marker",
+        "scope": "M7",
+        "kind": "reusable",
+        "maximum": null,
+        "wear": "no wear, remove/recover same instance",
+        "restoration": null,
+        "status": "proposed"
+      }
+    ],
+    "extended_equipment": [
+      {
+        "id": "equipment.sample_canister",
+        "scope": "M7",
+        "kind": "reusable_typed_container",
+        "wear": "No passive wear; no creation of fluid by repair/reload; type/quantity preserved when transferred.",
+        "restoration": null,
+        "status": "proposed"
+      }
+    ]
+  },
+  "claims": {
+    "status": "candidate_D-12_D-20_D-23",
+    "core": "32x32m, outpost 16x16m, one core and three outposts per owner/group from 36. Axes aligned to 2m grid; claim must have eligible terrain/marker and no overlap with another claim, public corridor, spawn safety zone, or essential public reserve. Boundary cells belong to exactly one policy. Server checks both placement volume and all traversable public-route masks. Core protection against player-caused damage is unconditional in candidate base profiles; major core siege separate conditional scope.",
+    "permission": "Explicit deny at server or claim cannot be bypassed; evaluate server restrictions, claim restrictions, object ACL, role grants, owner default. Any explicit deny applicable to action wins, owner may grant only within higher restrictions; default deny. Administrative recovery uses separate scoped audited capability, not implicit owner override. Check every mutation at commit against current identity/membership/claim/object revisions, private data filtered at query; no cached grant after revoke.",
+    "limits": "Count claims across personal and group registrations attributable to same owner identity and group membership; candidate max 1 core +3 outposts per controlling group and no extra personal claims while acting as its owner. Atomic registration and transfer; no claim protection reset or cooldown reset from transfer, relocation or disband; preserve target ancestry and participant IDs. No perfect shell-group detection claim; track overlapping control histories, quarantine suspicious transfers for moderation. No forced daily upkeep. Inactive claim reclamation is unapproved; server admin can remove invalid obstruction under audited policy."
+  },
+  "contest": {
+    "status": "candidate_D-23",
+    "scope": "M8 cooperative no involuntary conflict, explicit arena only with consent and no persistent loot. Mixed marked exposed registered outpost/cargo route only; core and public essential resource/route protected. No unrestricted PvP outside contest, no major siege baseline. High-risk deferred.",
+    "objective_types": [
+      {
+        "id": "objective.outpost_disruption",
+        "target": "one exposed registered outpost, declared device",
+        "goal_points": 100,
+        "result": "Temporary authorized disable of declared device for 120 active-server seconds; no ownership transfer, core damage, stored inventory deletion or permanent destruction."
+      },
+      {
+        "id": "objective.cargo_interception",
+        "target": "one exposed cargo manifest, declared route segment",
+        "goal_points": 100,
+        "result": "Transfer only predeclared contestable cargo, max min(20 items, floor(eligible quantity*0.25)) total across manifest; no protected equipment, core inventory or quest/research data; choose stable item order. No manufactured payout."
+      }
+    ],
+    "eligibility": "Declare target stable ID, objective type, bounded eligible asset and route zone, participating identity/control group. Defender explicitly opts into marked exposed asset policy at registration; active contest requires at least one eligible defender online at start or expires without activation; if all disconnect, pause damaging/score actions immediately, cancel after 60 active-server seconds; no extension or free window. Defender absence cannot create an attack opportunity. Max 4 eligible participants per side and at most defender count +1 active attackers, minimum 1. One active proposal/contest per target/control group; deny overlap and public/core targets. Attacker reserves 4 mechanical parts and 2 energy cells candidate declaration cost; debit only at activation; cancel preactivation returns escrow. Costs not paid to winner. No payment required for defender access to their own recovery. All values require balance proof.",
+    "lifecycle": "proposed -> preparing (600s) -> active (900s maximum) -> resolving -> cooldown (3600s); cancel or expire via durable terminal receipt; active-server time, downtime paused. Exact deadline immutable after activation; pause does not extend deadline. One eligible objective interaction every 3s per participant, 10 points per valid committed action, saturate 100; defenders may contest recovery with equivalent authorized objective-only action reducing score 10, floor zero. No score from player kills. On goal or deadline, atomic resolution verifies scope/ownership and applies only declared bounded result once. Defender win/no goal no payout. Persist revision and ordinal. Target/controller and participating actor cooldown persists even if group renamed/transfer; repeat-target window candidate max one activation per target ancestry per 3600s. No client-selected outcome.",
+    "recovery": "After resolution clear temporary effects at expiry, preserve owner and structural/inventory records, publish authorized loss report and repair path. Counterplay: visible eligibility, evacuation of unreserved cargo before activation, alternate route, alarms, locks, redundancy, defend objective, retreat; no guaranteed win by numerical superiority. Keep contestable cargo reservation separate from noncontestable stock; do not lock entire factory. Any invalid state or missing defender yields cancel/fault, no free payout."
+  },
+  "death": {
+    "status": "candidate_D-22",
+    "state": "Alive -> death committed -> respawn eligible -> respawned. One character-life epoch and death ID. Serialize against trade/transfer/repair/damage; commit exactly one inventory partition and marker, preserve research and identity; repeat requests return receipt. No new item on reconnect.",
+    "profiles": {
+      "cooperative": "Retain entire owned carried inventory except prior committed consumption; no loot container. Consensual arena exit restores pre-entry persistent state; arena items never leave.",
+      "mixed": "Retain one equipped starter gathering tool and worn protection items, plus character-bound recovery version if already present; all other carried inventory including spare gear and consumables goes into one recoverable container if permitted. Unsettled escrow stays original durable owner, not duplicated. No research/blueprint/account loss. If no legal container location, hold partition in server-owned recovery escrow and expose authorized safe pickup; never silently delete.",
+      "high_risk": "Deferred, no policy assumed.",
+      "custom": "Only tested presets, disclose before join."
+    },
+    "loot": "Container expiry 900 active-server seconds; first 120s only original player, then eligible contest winner or original player until expiry; ordinary environmental death never grants unrelated player access. One inventory owner per item, atomic capacity-checked pickup. On expiry, candidate unclaimed loose cargo becomes declared sink; retained items never expire. Protected recovery escrow uses same timer but pause until reachable pickup offered; no unlimited storage or public access.",
+    "respawn": "Choose authorized safe registered beacon or neutral fallback spawn; no enemy coordinates disclosed. Reject blocked/unsafe/beacon revoked; neutral fallback always reachable. 30s spawn protection ends on hostile intent or explicit contest entry; first hostile intent ends protection without damage, must retry normally. Cannot collect contested cargo or act on contest objectives while protected. Repeated death cannot mint tradeable equipment. If no starter gathering ability, enable intrinsic hand gathering and nontradeable account-bound recovery tool only once per missing entitlement; cannot drop/trade/deconstruct into materials, recover same instance or revoke old one atomically.",
+    "disconnect": "Candidate 15s active-server reconnect grace for eligible contested actor only; authoritative avatar remains in place and follows same vulnerability rules, no client control or offline actions, no new hostile action after grace. Core/profile restrictions still apply. Active contest defender-disconnect rule immediately pauses objective progress, avoiding offline abuse; test interaction with grace. Normal noncontest logout does not create vulnerable indefinite avatar. Persist life epoch and protection timers."
+  },
+  "case_additions": [
+    {
+      "id": "M8-007",
+      "family": "T-CONFLICT",
+      "owner_wp": "WP-F-027",
+      "gate": "M8",
+      "requirements": [
+        "R-138",
+        "R-139",
+        "R-148"
+      ],
+      "setup": "Every abstract equipment action, eligible and illegal targets, duplicate action, legal miss, charge/cooldown/condition, armor/category and latency variants.",
+      "expected": "One committed charge/wear per legal action; denied no mutation; mitigation category and condition exact; server owns outcomes, no rewind of permission or durable state; protected hostile intent does not deal damage.",
+      "evidence": "action and damage journal, rejected reasons, RTT trace",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M8-007"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M8-008",
+      "family": "T-CONFLICT",
+      "owner_wp": "WP-F-028",
+      "gate": "M8",
+      "requirements": [
+        "R-137",
+        "R-141",
+        "R-147",
+        "R-151",
+        "R-152"
+      ],
+      "setup": "Both contest types, 1v1 and 1v4 eligibility, absent defender, disconnect during active, group rename/transfer, duplicate completion, cooldown and restart.",
+      "expected": "No core or public-resource contest, no active absent defender, bounded score/result and cargo transfer, no duplicate payout or timer extension; persistent cooldown ancestry.",
+      "evidence": "contest record, escrow, cargo and timer receipts",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M8-008"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M8-009",
+      "family": "T-PLAYER",
+      "owner_wp": "WP-F-002",
+      "gate": "M8",
+      "requirements": [
+        "R-140",
+        "R-143",
+        "R-147"
+      ],
+      "setup": "Cooperative and mixed death at transfer boundary, one equipped vs spare gear, unsafe beacon, marker expiry, duplicate respawn and hostile protected action.",
+      "expected": "Exact partition, one container or escrow, no duplicated items, safe fallback, no offensive protection, no repeated tradeable recovery grant.",
+      "evidence": "inventory and life epoch journal, spawn trace",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M8-009"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M8-010",
+      "family": "T-SOCIETY",
+      "owner_wp": "WP-F-025",
+      "gate": "M8",
+      "requirements": [
+        "R-144",
+        "R-145",
+        "R-146",
+        "R-152"
+      ],
+      "setup": "Claim registration overlap/public reserve, owner transfer, stale grant, explicit deny vs role/owner, admin recovery, shell group/control-history fixtures.",
+      "expected": "No hard-deny bypass, no corridor blockage or duplicated claim, revoke effective at commit, no cooldown reset; suspected evasion logged for review, no perfect detection claim.",
+      "evidence": "policy matrix, spatial masks, revisions, audit log",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M8-010"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-019",
+      "family": "T-PLAYER",
+      "owner_wp": "WP-F-002",
+      "gate": "M7",
+      "requirements": [
+        "R-095",
+        "R-139",
+        "R-140"
+      ],
+      "setup": "Every available equipment condition/charge type, wear fractions, zero and recharge/repair, interrupted wrap, duplicate use, save/reload; repeat for M8 additions as regression.",
+      "expected": "Every consumption and restoration exact, no free healing/overheal, charge distinct from condition; no repair of consumable; emergency hand recovery viable.",
+      "evidence": "per-ID condition and resource journal, treatment ticks",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M7-019"
+      },
+      "mandatory_if_frozen": true
+    },
+    {
+      "id": "M7-020",
+      "family": "T-BUILD",
+      "owner_wp": "WP-F-014",
+      "gate": "M7",
+      "requirements": [
+        "R-120",
+        "R-139",
+        "R-147"
+      ],
+      "setup": "Original paid-cost fixture at multiple damage values, normal repair and emergency repair, destroyed target, duplicate and revised recipe, deconstruction following repair.",
+      "expected": "Exact declared repair formula and time; no retroactive refund increase, no repair of destroyed object; no free material cycle; test emergency route separately.",
+      "evidence": "paid cost revision, repair receipts, condition and refund ledger",
+      "status": "specified_candidate_not_executed",
+      "command": {
+        "status": "pending_toolchain_adapter",
+        "logical_case_id": "M7-020"
+      },
+      "mandatory_if_frozen": true
+    }
+  ],
+  "unresolved": [
+    "D-12/D-20/D-21/D-22/D-23/D-36 remain unaccepted; validate mixed participant/online rules and balance with actual players/agents.",
+    "Contest participant disconnect and neutral safe spawn require actual multiplayer evidence.",
+    "Industrial repair formula and gear wear may be too punitive; measure against full economy and session duration.",
+    "No actual new equipment, runtime, art or live moderation capability."
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "schema_version": "0.2",
+  "baseline": "50635e8414633bb6fd725a7719f6b2271a501541",
+  "status": "candidate_rail_corridor_arithmetic",
+  "assumptions": {
+    "generator_kw": 10,
+    "coal_cycle_seconds": 60,
+    "initial_inventory": {},
+    "serial_jobs": true,
+    "raw_access": "All raw sources manually obtainable; typed water/oil sample access assumed, not proven",
+    "excluded": "Spatial, travel except one fuel debit, slot limits, construction time, equipment, actual power topology and runtime project trials; operational freight trial fuel, station footprint/support and actual route clearance; equipment, repair and contest consumption excluded."
+  },
+  "vehicle_fuel": {
+    "utility_cart": {
+      "capacity": 10,
+      "units_per_km": 1
+    },
+    "freight_truck": {
+      "capacity": 20,
+      "units_per_km": 2
+    },
+    "locomotive": {
+      "capacity": 40,
+      "units_per_km": 3
+    },
+    "freight_wagon": {
+      "capacity": 0,
+      "units_per_km": 0
+    }
+  },
+  "scenarios": [
+    {
+      "id": "S0_arrival",
+      "build": {
+        "machine.workbench": 1,
+        "build.foundation": 2,
+        "build.wall": 2,
+        "build.opening": 1,
+        "build.storage": 1
+      },
+      "produce": {},
+      "research": []
+    },
+    {
+      "id": "S1_workshop",
+      "build": {
+        "machine.smelter": 1,
+        "machine.generator": 1,
+        "machine.extractor": 1,
+        "machine.assembler": 1,
+        "build.power_node": 2,
+        "build.conveyor": 4
+      },
+      "produce": {
+        "component.mechanical_parts": 6,
+        "component.basic_circuit": 2
+      },
+      "research": [],
+      "automated_ore": 12
+    },
+    {
+      "id": "S2_settlement",
+      "build": {
+        "machine.research_lab": 1,
+        "machine.press": 1,
+        "machine.lathe": 1,
+        "machine.sawmill": 1,
+        "build.bulk_storage": 1,
+        "build.belt_splitter": 1,
+        "build.belt_merger": 1
+      },
+      "produce": {
+        "material.plank": 8
+      },
+      "research": [
+        "technology.fabrication"
+      ]
+    },
+    {
+      "id": "S3_regional",
+      "build": {
+        "machine.survey_station": 1,
+        "machine.alloy_furnace": 1,
+        "machine.kiln": 1,
+        "machine.concrete_mixer": 1,
+        "machine.freight_depot": 2,
+        "vehicle.utility_cart": 1,
+        "vehicle.freight_truck": 1,
+        "build.road_segment": 4
+      },
+      "produce": {
+        "material.concrete": 8
+      },
+      "research": [
+        "technology.survey",
+        "technology.metallurgy",
+        "technology.grid",
+        "technology.freight"
+      ],
+      "trip": {
+        "vehicle": "freight_truck",
+        "distance_m": 2000
+      }
+    },
+    {
+      "id": "S4_specialization",
+      "build": {
+        "machine.substation": 1,
+        "machine.battery": 1,
+        "machine.pump": 1,
+        "machine.pumpjack": 1,
+        "machine.tank": 1,
+        "machine.refinery": 1,
+        "machine.chemical_plant": 1,
+        "machine.precision_assembler": 1,
+        "machine.electric_furnace": 1
+      },
+      "produce": {
+        "material.plastic": 8,
+        "material.rubber": 4,
+        "component.advanced_circuit": 4
+      },
+      "research": [
+        "technology.fluids",
+        "technology.chemistry",
+        "technology.precision"
+      ]
+    },
+    {
+      "id": "S5_society",
+      "build": {
+        "build.claim_marker": 1,
+        "build.alarm": 1,
+        "build.gate": 1
+      },
+      "produce": {
+        "component.mechanical_parts": 10
+      },
+      "research": []
+    },
+    {
+      "id": "S6_civilization",
+      "build": {
+        "machine.controller": 1
+      },
+      "produce": {},
+      "research": [
+        "technology.rail",
+        "technology.control",
+        "technology.civilization"
+      ],
+      "projects": [
+        "project.regional_grid",
+        "project.freight_hub",
+        "project.research_array"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project.regional_grid",
+      "technology": "technology.civilization",
+      "cost": {
+        "material.steel_ingot": 24,
+        "component.wire": 16,
+        "component.basic_circuit": 8,
+        "component.machine_frame": 4
+      },
+      "infrastructure": {
+        "machine.substation": 2,
+        "machine.battery": 2,
+        "machine.wind_generator": 2
+      },
+      "trial": {
+        "duration_seconds": 300,
+        "sites": 2,
+        "critical_load_kw": 4,
+        "interruption_seconds": 60,
+        "unserved_critical_seconds_max": 0
+      },
+      "payoff": "Persistent grid reliability dashboard and authorized alerts; no free energy.",
+      "recovery": "Release unconsumed escrow only; commissioned equipment remains owned; repeat after repair.",
+      "scope": "M9",
+      "feature": "F-033",
+      "status": "proposed",
+      "phases": [
+        "register and reserve contributions",
+        "commission infrastructure",
+        "run operational trial",
+        "commit verified completion"
+      ],
+      "asset_id": "asset.project.regional_grid",
+      "test_id": "T-PROJECT-REGIONAL_GRID"
+    },
+    {
+      "id": "project.freight_hub",
+      "technology": "technology.civilization",
+      "cost": {
+        "material.steel_ingot": 20,
+        "component.motor": 4,
+        "component.machine_frame": 4,
+        "material.concrete": 16
+      },
+      "infrastructure": {
+        "machine.rail_station": 2,
+        "vehicle.locomotive": 1,
+        "vehicle.freight_wagon": 1,
+        "build.rail_segment": 32,
+        "build.rail_signal": 2
+      },
+      "trial": {
+        "deliveries": 3,
+        "units_per_delivery": 20,
+        "cargo": "material.iron_ingot",
+        "min_route_m": 128,
+        "blocked_route_recoveries": 1
+      },
+      "payoff": "Reusable route schedule and reliability dashboard; no duplicated cargo or free fuel.",
+      "recovery": "Return undelivered cargo to authorized storage, no duplicate payout or construction refund.",
+      "scope": "M9",
+      "feature": "F-033",
+      "status": "proposed",
+      "phases": [
+        "register and reserve contributions",
+        "commission infrastructure",
+        "run operational trial",
+        "commit verified completion"
+      ],
+      "asset_id": "asset.project.freight_hub",
+      "test_id": "T-PROJECT-FREIGHT_HUB"
+    },
+    {
+      "id": "project.research_array",
+      "technology": "technology.civilization",
+      "cost": {
+        "component.advanced_circuit": 6,
+        "component.servo": 4,
+        "component.sensor": 4,
+        "material.glass": 12,
+        "component.machine_frame": 4
+      },
+      "infrastructure": {
+        "machine.research_lab": 1,
+        "machine.survey_station": 1,
+        "machine.controller": 1
+      },
+      "trial": {
+        "distinct_survey_records": 3,
+        "analysis_seconds": 180,
+        "min_power_kw": 5,
+        "restart_tests": 1
+      },
+      "payoff": "Reusable survey comparison and process analysis; no generated resources or hidden combat advantage.",
+      "recovery": "Persist progress and committed inputs; release unconsumed reservations; repeat with new samples.",
+      "scope": "M9",
+      "feature": "F-033",
+      "status": "proposed",
+      "phases": [
+        "register and reserve contributions",
+        "commission infrastructure",
+        "run operational trial",
+        "commit verified completion"
+      ],
+      "asset_id": "asset.project.research_array",
+      "test_id": "T-PROJECT-RESEARCH_ARRAY"
+    }
+  ]
+}
