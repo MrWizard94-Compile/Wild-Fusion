@@ -183,3 +183,7 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 [47 Agent task packets and evidence](47_AGENT_TASK_PACKETS_AND_EVIDENCE_CONTRACT_v0.1.md). Five draft templates; no assigned work.
 
 [48 readiness simulation](48_READINESS_AND_DECISION_SIMULATION_v0.1.md), [49 creative benchmarks](49_CREATIVE_TREATMENTS_AND_QUALITY_BENCHMARKS_v0.1.md), [v0.13 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.13.md). No production freeze.
+
+## AI-native planning increment v0.14
+
+[50 M6 reconciliation](50_FIRST_PLAYABLE_INTERFACE_AND_THROUGHPUT_RECONCILIATION_v0.1.md), [51 TDD audit tranche](51_TECHNICAL_REQUIREMENT_NORMALIZATION_TRANCHE_1_v0.1.md). No production authorization.

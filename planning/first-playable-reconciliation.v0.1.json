@@ -1,0 +1,164 @@
+{
+  "schema_version": "0.1",
+  "baseline": "6ec06519db76151799123ab03fa89f5d2a913b1f",
+  "status": "proposed_reconciliation_not_frozen",
+  "numerical": {
+    "status": "proposed_derived_from_existing_fixture",
+    "extractor_ore_per_min": 20,
+    "smelter_ingots_per_min": 12,
+    "assembler_parts_per_min": 10,
+    "steady_state_chain_parts_per_min": 6,
+    "belt_items_per_min": 120,
+    "nominal_kw": 6,
+    "generator_kw": 10,
+    "smelter_coal_per_min": 3,
+    "generator_coal_per_min_at_continuous_demand": 1,
+    "conditions": "One extractor→one smelter→one assembler; only iron/parts recipes; sufficient fuel, buffers, topology and power; no competing circuit recipe; steady state, not elapsed fresh-start rate. Actual finite-window reference event trace required; batch-boundary tolerance applies to reference model, not a rounded constant."
+  },
+  "surfaces": [
+    {
+      "id": "ui.inventory.storage",
+      "parent_ui": "ui.inventory",
+      "feature": "F-004",
+      "scope": "M6",
+      "owner_wp": "WP-M6-UX",
+      "asset_owner": "asset.ui.inventory",
+      "actions": "Authorized storage owner, contents, capacity, stack/reservation and revision; take/deposit/split",
+      "states": [
+        "full",
+        "stale",
+        "denied",
+        "pending",
+        "disconnected"
+      ],
+      "case_ids": [
+        "M6-005",
+        "M6-021"
+      ],
+      "localization_prefix": "ui.inventory.storage",
+      "status": "proposed_embedded_surface_no_new_full_screen",
+      "acceptance": "Render actual states, keyboard/focus and redundant cues; test server filtering and authoritative pending/confirmed result; no expanded M8 authority."
+    },
+    {
+      "id": "ui.machine_inspector.permissions",
+      "parent_ui": "ui.machine_inspector",
+      "feature": "F-012",
+      "scope": "M6",
+      "owner_wp": "WP-M6-UX",
+      "asset_owner": "asset.ui.machine_inspector",
+      "actions": "Show owner, group/visitor access and allowlist; authorized grant/revoke; no M8 role editor",
+      "states": [
+        "denied",
+        "invalid target",
+        "stale revision",
+        "grant revoked",
+        "pending"
+      ],
+      "case_ids": [
+        "M6-014",
+        "M6-021"
+      ],
+      "localization_prefix": "ui.machine_inspector.permissions",
+      "status": "proposed_embedded_surface_no_new_full_screen",
+      "acceptance": "Render actual states, keyboard/focus and redundant cues; test server filtering and authoritative pending/confirmed result; no expanded M8 authority."
+    },
+    {
+      "id": "ui.machine_inspector.belt_status",
+      "parent_ui": "ui.machine_inspector",
+      "feature": "F-009",
+      "scope": "M6",
+      "owner_wp": "WP-M6-UX",
+      "asset_owner": "asset.ui.machine_inspector",
+      "actions": "Direction, active/blocked/disconnected, upstream/downstream reason and permitted recovery hint",
+      "states": [
+        "blocked destination",
+        "invalid topology",
+        "removed",
+        "stale",
+        "denied"
+      ],
+      "case_ids": [
+        "M6-010",
+        "M6-013",
+        "M6-021"
+      ],
+      "localization_prefix": "ui.machine_inspector.belt_status",
+      "status": "proposed_embedded_surface_no_new_full_screen",
+      "acceptance": "Render actual states, keyboard/focus and redundant cues; test server filtering and authoritative pending/confirmed result; no expanded M8 authority."
+    },
+    {
+      "id": "ui.hud.connection_status",
+      "parent_ui": "ui.hud",
+      "feature": "F-011",
+      "scope": "M6",
+      "owner_wp": "WP-M6-UX",
+      "asset_owner": "asset.ui.hud",
+      "actions": "Connected/reconnecting/disconnected, pending intent status, retry/cancel and confirmed resync",
+      "states": [
+        "timeout",
+        "mismatch",
+        "denied",
+        "stale state",
+        "disconnected"
+      ],
+      "case_ids": [
+        "M6-015",
+        "M6-016",
+        "M6-021"
+      ],
+      "localization_prefix": "ui.hud.connection_status",
+      "status": "proposed_embedded_surface_no_new_full_screen",
+      "acceptance": "Render actual states, keyboard/focus and redundant cues; test server filtering and authoritative pending/confirmed result; no expanded M8 authority."
+    },
+    {
+      "id": "ui.join.save_status",
+      "parent_ui": "ui.join",
+      "feature": "F-011",
+      "scope": "M6",
+      "owner_wp": "WP-M6-UX",
+      "asset_owner": "asset.ui.join",
+      "actions": "Developer/admin-only save revision, last confirmed save outcome, restart progress and failure; no privileged mutation granted by panel",
+      "states": [
+        "saving",
+        "committed",
+        "failed",
+        "restarting",
+        "unauthorized",
+        "disconnected"
+      ],
+      "case_ids": [
+        "M6-019",
+        "M6-020",
+        "M6-021"
+      ],
+      "localization_prefix": "ui.join.save_status",
+      "status": "proposed_embedded_surface_no_new_full_screen",
+      "acceptance": "Render actual states, keyboard/focus and redundant cues; test server filtering and authoritative pending/confirmed result; no expanded M8 authority."
+    }
+  ],
+  "case_amendments": [
+    {
+      "case_id": "M6-021",
+      "add_surface_ids": [
+        "ui.inventory.storage",
+        "ui.machine_inspector.permissions",
+        "ui.machine_inspector.belt_status",
+        "ui.hud.connection_status",
+        "ui.join.save_status"
+      ],
+      "rule": "Each embedded state verified, including permission denial and private status filtering."
+    },
+    {
+      "case_id": "M6-024",
+      "rule": "Use actual fresh-start event trace and steady-state numerical reference separately; do not require 6/min from time zero."
+    },
+    {
+      "case_id": "M6-011",
+      "rule": "Isolated assembler capacity 10 parts/min; integrated chain 6/min under declared conditions."
+    }
+  ],
+  "remaining": [
+    "Actual render, runtime case commands, precise asset file paths and D-04/11 evidence pending.",
+    "Original catalogs and cases preserved; overlay must be reconciled into canonical freeze."
+  ]
+}

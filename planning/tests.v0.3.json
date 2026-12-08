@@ -1,0 +1,1298 @@
+{
+  "schema_version": "0.3",
+  "baseline": "6ec06519db76151799123ab03fa89f5d2a913b1f",
+  "status": "draft_test_family_contracts_not_executed",
+  "coverage": {
+    "requirements": 90,
+    "features": 36,
+    "decisions": 44
+  },
+  "missing": {
+    "requirements": [],
+    "features": [],
+    "decisions": []
+  },
+  "tests": [
+    {
+      "id": "T-PLAN-AUTONOMY",
+      "gate": "PLAN-009",
+      "workload": "fresh agent given repo and WP ID only; design, code, asset, QA and release dry-runs; inject missing tool and conflict",
+      "threshold": "5/5 task packets retrieve authority, select allowed action, preserve evidence and next work; 0 routine director questions",
+      "requirements": [
+        "R-001",
+        "R-003",
+        "R-026",
+        "R-027",
+        "R-028",
+        "R-029",
+        "R-030",
+        "R-031",
+        "R-033",
+        "R-034",
+        "R-035",
+        "R-036",
+        "R-048"
+      ],
+      "features": [],
+      "decisions": [
+        "D-42",
+        "D-44"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-PLAN-FREEZE",
+      "gate": "PLAN-010",
+      "workload": "audit all planning registries, dependencies, authority, unresolved external permissions, release scope and acceptance criteria",
+      "threshold": "0 missing mandatory trace, 0 unresolved scope choice without resolution contract, 0 unauthorized game work; recorded authorization",
+      "requirements": [
+        "R-002",
+        "R-021",
+        "R-023",
+        "R-033",
+        "R-037",
+        "R-047"
+      ],
+      "features": [],
+      "decisions": [
+        "D-36",
+        "D-39",
+        "D-44"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-EVIDENCE",
+      "gate": "ALL",
+      "workload": "inject stale hash, missing logs, fake reviewer, skipped mandatory case and superseded baseline",
+      "threshold": "all five rejected; independent review identity and actual tool outputs recorded",
+      "requirements": [
+        "R-003",
+        "R-026",
+        "R-030",
+        "R-031",
+        "R-032",
+        "R-045",
+        "R-046",
+        "R-072"
+      ],
+      "features": [],
+      "decisions": [],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-GIT",
+      "gate": "ALL",
+      "workload": "inspect remote HEAD, ancestry, branches, PR status and concurrent lease failure",
+      "threshold": "main/staging only; accepted commit published; no open PR or destructive overwrite; stale lease rejects",
+      "requirements": [
+        "R-022",
+        "R-034"
+      ],
+      "features": [],
+      "decisions": [],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-POT-ENGINE",
+      "gate": "M5",
+      "workload": "same POT-00–07 fixture on feasible engine candidates: headless server, world scene, asset import, actual clients, build and benchmark",
+      "threshold": "all mandatory PoT gates pass; no missing capability; record same hardware/config and comparative scores",
+      "requirements": [
+        "R-018",
+        "R-073",
+        "R-077"
+      ],
+      "features": [
+        "F-011"
+      ],
+      "decisions": [
+        "D-01",
+        "D-37"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-NETWORK",
+      "gate": "M2",
+      "workload": "2–4 real clients; baseline 100ms RTT and stress 150ms RTT/1% loss; replay, reconnect, concurrent intent, invalid movement",
+      "threshold": "0 unauthorized committed mutations, 0 duplicate transactions; valid commands converge after reconnect; provisional p95 action acknowledgement <=350ms at baseline",
+      "requirements": [
+        "R-005",
+        "R-006",
+        "R-050",
+        "R-056",
+        "R-064",
+        "R-065",
+        "R-069",
+        "R-071",
+        "R-084",
+        "R-085",
+        "R-086"
+      ],
+      "features": [
+        "F-001",
+        "F-011"
+      ],
+      "decisions": [
+        "D-02",
+        "D-21"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-TRANSACTIONS",
+      "gate": "M3",
+      "workload": "10000 seeded operations including transfer, crafting, reservation, blocked output, retry, split and concurrent commit",
+      "threshold": "0 negative quantity, duplicate ownership, lost committed output or invalid capacity; every declared source/sink reconciles",
+      "requirements": [
+        "R-005",
+        "R-006",
+        "R-056",
+        "R-060",
+        "R-061",
+        "R-063",
+        "R-065",
+        "R-069",
+        "R-071",
+        "R-073",
+        "R-074",
+        "R-075",
+        "R-076",
+        "R-077",
+        "R-086",
+        "R-088"
+      ],
+      "features": [
+        "F-003",
+        "F-004",
+        "F-006",
+        "F-007"
+      ],
+      "decisions": [
+        "D-04",
+        "D-05"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-SAVE-CRASH",
+      "gate": "M4",
+      "workload": "inject crashes before/after each durable transaction boundary; snapshot/journal replay; region unload; migrate previous version",
+      "threshold": "0 unreconciled committed state, duplicates or invalid references; recovery within declared durability envelope; failed migration leaves source intact",
+      "requirements": [
+        "R-007",
+        "R-019",
+        "R-065",
+        "R-068",
+        "R-069",
+        "R-071",
+        "R-074",
+        "R-078",
+        "R-082",
+        "R-087",
+        "R-088",
+        "R-089"
+      ],
+      "features": [
+        "F-011"
+      ],
+      "decisions": [
+        "D-10",
+        "D-40"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-STARTER-SCOPE",
+      "gate": "M6",
+      "workload": "load M6 manifest and try to spawn all excluded IDs, including M7 hazards, fauna and fluids",
+      "threshold": "one compact biome, 2–4 real clients, only approved M6 content; all excluded load attempts rejected",
+      "requirements": [
+        "R-004",
+        "R-050",
+        "R-051",
+        "R-052",
+        "R-057",
+        "R-058"
+      ],
+      "features": [
+        "F-010",
+        "F-011"
+      ],
+      "decisions": [
+        "D-06",
+        "D-14",
+        "D-40"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-PLAYER",
+      "gate": "M6",
+      "workload": "walk/sprint/jump, stamina exhaustion, gather, focus, remap, death, reconnect and inaccessible target",
+      "threshold": "all mandatory actions reachable; 0 illegal movement or range commits; exactly one recovery outcome; no permanent wipe",
+      "requirements": [
+        "R-005",
+        "R-015",
+        "R-054",
+        "R-055",
+        "R-071"
+      ],
+      "features": [
+        "F-001",
+        "F-002"
+      ],
+      "decisions": [
+        "D-03",
+        "D-14",
+        "D-22"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-FIRST-LOOP",
+      "gate": "M6",
+      "workload": "fresh character, one biome, no developer assistance; gather/build/extract/smelt/assemble/power/belt and expand using parts",
+      "threshold": "complete three-stage chain; 6 parts/min ideal fixture with sufficient fuel; observed rates match declared deterministic model within one batch boundary; first output actual runtime capture",
+      "requirements": [
+        "R-004",
+        "R-009",
+        "R-049",
+        "R-051",
+        "R-058",
+        "R-059",
+        "R-060",
+        "R-072"
+      ],
+      "features": [
+        "F-003",
+        "F-004",
+        "F-005",
+        "F-006",
+        "F-007",
+        "F-008",
+        "F-009",
+        "F-010",
+        "F-013"
+      ],
+      "decisions": [
+        "D-04",
+        "D-11"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-DIAGNOSTICS",
+      "gate": "M6",
+      "workload": "seed power shortage, blocked output, empty input, stale placement and invalid permission",
+      "threshold": "5/5 distinct reasons visible with actionable countermeasure, no color/audio-only dependency; corrected state confirmed",
+      "requirements": [
+        "R-010",
+        "R-015",
+        "R-059",
+        "R-061",
+        "R-067"
+      ],
+      "features": [
+        "F-009",
+        "F-013"
+      ],
+      "decisions": [
+        "D-32"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-BUILD",
+      "gate": "M5/M7",
+      "workload": "preview/snap/rotate, collision, slope, simultaneous placement, support removal, blueprint cancellation and reload",
+      "threshold": "0 duplicate cost/entity, unauthorized placement or invalid support state; bounded damage and warning; no change on rejected placement",
+      "requirements": [
+        "R-006",
+        "R-011",
+        "R-063",
+        "R-066"
+      ],
+      "features": [
+        "F-005",
+        "F-014"
+      ],
+      "decisions": [
+        "D-17",
+        "D-18",
+        "D-19"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-POWER",
+      "gate": "M3/M7",
+      "workload": "power graph with 10 kW starter and demand 2+4; add overload, reconnect, isolate, battery and priority",
+      "threshold": "energy debit/credit reconciles within fixed-point unit; 0 over-allocation or negative storage; priority stable after restart",
+      "requirements": [
+        "R-006",
+        "R-009",
+        "R-062",
+        "R-079"
+      ],
+      "features": [
+        "F-008",
+        "F-018"
+      ],
+      "decisions": [
+        "D-11"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-ECONOMY",
+      "gate": "M7/M9",
+      "workload": "seven-stage quantitative fixture, finite world source and slot-aware model, solo and group paths, 30 active-day industrial scenario",
+      "threshold": "all mandatory core unlocks reachable without PvP or indispensable rival deposit; no negative stock/unbounded free-output loops; measured labor/elapsed time and renewable paths",
+      "requirements": [
+        "R-006",
+        "R-008",
+        "R-009"
+      ],
+      "features": [
+        "F-003",
+        "F-015",
+        "F-016",
+        "F-019",
+        "F-033"
+      ],
+      "decisions": [
+        "D-07",
+        "D-13",
+        "D-36"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-WORLD-SEED",
+      "gate": "M4/M7",
+      "workload": "100 preregistered seeds per candidate configuration; all M6 resources within 180m route fixture, remote 250–450m, boundaries and essential alternatives",
+      "threshold": "100/100 accepted seeds or explicit rejected generator build; 0 duplicate generated IDs or overlap with safe spawn; at least 2 independent accessible essential sites in release configuration",
+      "requirements": [
+        "R-004",
+        "R-008",
+        "R-053",
+        "R-082",
+        "R-083"
+      ],
+      "features": [
+        "F-010",
+        "F-020",
+        "F-021"
+      ],
+      "decisions": [
+        "D-07",
+        "D-08",
+        "D-09"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-LOGISTICS",
+      "gate": "M7",
+      "workload": "1000 transfer actions on split/merge/filter/lift, blocked outputs, removal, restart and blueprint topology",
+      "threshold": "0 item loss/duplication; deterministic routing and stated throughput; blocked route diagnosed",
+      "requirements": [
+        "R-006",
+        "R-010",
+        "R-060",
+        "R-076",
+        "R-078"
+      ],
+      "features": [
+        "F-017"
+      ],
+      "decisions": [
+        "D-04"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-FLUID",
+      "gate": "M7",
+      "workload": "typed manual water sample before pump; fill/drain/reject wrong type, pump/tank/valve, refinery/residue, crash",
+      "threshold": "0 silent fluid loss, overflow or cross-type mixing; integer/fixed-point volume accounted; no bootstrap lock",
+      "requirements": [
+        "R-006",
+        "R-008",
+        "R-080"
+      ],
+      "features": [
+        "F-019"
+      ],
+      "decisions": [
+        "D-40"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-FAUNA",
+      "gate": "M7",
+      "workload": "1000 active/dormant transitions and migration, hunted habitat, pursuit/retreat, industrial signatures",
+      "threshold": "0 reload duplication; population cap respected; pursuit <= species fixture; warning/disengagement visible",
+      "requirements": [
+        "R-006",
+        "R-014"
+      ],
+      "features": [
+        "F-022",
+        "F-023"
+      ],
+      "decisions": [
+        "D-27",
+        "D-28"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-HAZARD",
+      "gate": "M7",
+      "workload": "each hazard warning, exposure, mitigation, repair, region boundary and restart; bounded fire",
+      "threshold": "all defined hazard IDs have accessible mitigation/alternate route; no unbounded propagation; default fire <=4 cells fixture",
+      "requirements": [
+        "R-014"
+      ],
+      "features": [
+        "F-023"
+      ],
+      "decisions": [
+        "D-29"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-CARGO",
+      "gate": "M7",
+      "workload": "1000 load/unload/handoff/retry and crash cases; fuel exhaustion and restart; invalid destination",
+      "threshold": "0 duplicate/lost committed cargo; exactly one authoritative owner; stop safely at fuel zero",
+      "requirements": [
+        "R-006",
+        "R-013",
+        "R-081",
+        "R-082"
+      ],
+      "features": [
+        "F-024"
+      ],
+      "decisions": [
+        "D-24",
+        "D-25"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-SOCIETY",
+      "gate": "M8",
+      "workload": "capability matrix for roles/ownership/claim/policy; revoke during action, leave, transfer, disband, map query",
+      "threshold": "all forbidden actions/data denied; no orphan group owner; no private data leak; explicit audited grants",
+      "requirements": [
+        "R-005",
+        "R-008",
+        "R-064",
+        "R-084"
+      ],
+      "features": [
+        "F-012",
+        "F-025",
+        "F-029"
+      ],
+      "decisions": [
+        "D-20",
+        "D-13"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-TRADE",
+      "gate": "M8",
+      "workload": "1000 bilateral trade/contract cases: changed offer, both confirm, expiry, disconnect, insufficient capacity and escrow",
+      "threshold": "0 one-sided commit or duplicate payout; no stale revision acceptance; exactly one receipt or deterministic refund",
+      "requirements": [
+        "R-005",
+        "R-006"
+      ],
+      "features": [
+        "F-026"
+      ],
+      "decisions": [
+        "D-20"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-CONFLICT",
+      "gate": "M8",
+      "workload": "peaceful and mixed profile, 1v1/1v4, offline defender, active downtime, death/recovery, controlled damage/repair",
+      "threshold": "0 unauthorized harm or unattended routine core destruction in default; no indefinite lockout; retained knowledge and recovery available; rule visibility verified",
+      "requirements": [
+        "R-005",
+        "R-012",
+        "R-055",
+        "R-066"
+      ],
+      "features": [
+        "F-012",
+        "F-027",
+        "F-028"
+      ],
+      "decisions": [
+        "D-12",
+        "D-21",
+        "D-22",
+        "D-23"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-ADMIN",
+      "gate": "M10",
+      "workload": "roles, moderation, recovery grant, audit tampering, privacy/export/deletion policy and permission tests",
+      "threshold": "0 unlogged privileged mutation, unauthorized grant or private telemetry leak; competitive grants disabled",
+      "requirements": [
+        "R-023",
+        "R-025",
+        "R-085"
+      ],
+      "features": [
+        "F-029",
+        "F-035"
+      ],
+      "decisions": [
+        "D-30",
+        "D-31",
+        "D-34"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-RAIL",
+      "gate": "M9",
+      "workload": "two trains and conflicting block requests, junction, braking, deadlock, coupling and crash",
+      "threshold": "0 simultaneous conflicting reservations; stop before unavailable block; recover without cargo duplication",
+      "requirements": [
+        "R-006",
+        "R-013",
+        "R-081"
+      ],
+      "features": [
+        "F-030"
+      ],
+      "decisions": [
+        "D-26"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-ROUTES",
+      "gate": "M9",
+      "workload": "scheduled dispatch, blocked path, fuel and full destination, restart, cancel",
+      "threshold": "three complete deliveries with correct cargo; no lost/duplicate transfer; recover blocked route without manual reconfiguration unless declared",
+      "requirements": [
+        "R-010",
+        "R-013"
+      ],
+      "features": [
+        "F-031"
+      ],
+      "decisions": [
+        "D-25",
+        "D-26"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-CONTROL",
+      "gate": "M9",
+      "workload": "16-rule declarative fixture, 4 Hz evaluation; invalid type, cycles, unauthorized output, power loss",
+      "threshold": "deterministic output, invalid graph rejected; 0 permission bypass; bounded evaluations per device",
+      "requirements": [
+        "R-005",
+        "R-010"
+      ],
+      "features": [
+        "F-032"
+      ],
+      "decisions": [
+        "D-40"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-PROJECTS",
+      "gate": "M9",
+      "workload": "each of three project trials from integration contracts, solo and group, interrupted/restarted contribution and telemetry",
+      "threshold": "3/3 functional projects; all specified trial metrics pass; no duplicate contribution/refund/reward; meaningful persistent payoff reviewed",
+      "requirements": [
+        "R-008",
+        "R-009"
+      ],
+      "features": [
+        "F-033"
+      ],
+      "decisions": [
+        "D-36"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-UX-ACCESS",
+      "gate": "M6+/1.0",
+      "workload": "all 30 applicable UI screens, 1280x720 to 4K fixture, 75–200% scaling, remapping, captions, keyboard, pseudo-localization +30%",
+      "threshold": "0 clipped critical controls, unreachable mandatory action, missing strings or color/audio-only critical signal; all mandatory tasks complete",
+      "requirements": [
+        "R-010",
+        "R-015",
+        "R-067",
+        "R-075"
+      ],
+      "features": [
+        "F-013",
+        "F-034"
+      ],
+      "decisions": [
+        "D-32",
+        "D-43"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-ASSET-QUALITY",
+      "gate": "M5/M9",
+      "workload": "237 prior and extension bundles: source/export provenance, runtime scene capture, LOD/collision/sockets, audio/animation, independent reviewer",
+      "threshold": "100% frozen mandatory asset manifests accepted; 0 placeholders, missing provenance or invisible mandatory assets; per-scene visual rubric pass",
+      "requirements": [
+        "R-016",
+        "R-038",
+        "R-039",
+        "R-040",
+        "R-042"
+      ],
+      "features": [
+        "F-034"
+      ],
+      "decisions": [
+        "D-33",
+        "D-35"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-CLIENT-PERF",
+      "gate": "M5/M9",
+      "workload": "1080p agreed preset on named reference hardware; wilderness, dense factory, night/weather, freight and combat; 3 runs, warmup 60s then 600s",
+      "threshold": "candidate p95 <=16.7ms, p99 <=33.3ms; no crash; peak RAM/VRAM within 80% measured available budget; failed tier not advertised",
+      "requirements": [
+        "R-018",
+        "R-040",
+        "R-044",
+        "R-070"
+      ],
+      "features": [
+        "F-034",
+        "F-036"
+      ],
+      "decisions": [
+        "D-33",
+        "D-41"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-SERVER-PERF",
+      "gate": "M5/M10",
+      "workload": "30Hz, 100/500/1000 logical machines, active/idle/dormant; real 2–4 clients plus synthetic population sweep; 3x600s after 60s warmup",
+      "threshold": "candidate p95 <=16.67ms, p99 <=33.33ms; no dropped authoritative transactions; publish max passing load with headroom",
+      "requirements": [
+        "R-005",
+        "R-018",
+        "R-044",
+        "R-070",
+        "R-071",
+        "R-073",
+        "R-076"
+      ],
+      "features": [
+        "F-011",
+        "F-036"
+      ],
+      "decisions": [
+        "D-15",
+        "D-41"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-SOAK",
+      "gate": "M10/1.0",
+      "workload": "24h candidate server soak with rotating scenarios and reconnect, repeated save/restart, metrics every minute",
+      "threshold": "0 crash/data integrity defect; memory growth <=10% after steady-state warmup, no monotonically unbounded queue; record resource limits",
+      "requirements": [
+        "R-017",
+        "R-018"
+      ],
+      "features": [
+        "F-035",
+        "F-036"
+      ],
+      "decisions": [
+        "D-15",
+        "D-41"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-CONTENT",
+      "gate": "M3/M9",
+      "workload": "validate IDs, quantities, recipe graph, scope, migration, asset/loc refs and deterministic bundle; inject malformed/removed references",
+      "threshold": "all invalid fixtures rejected; canonical bundle repeat hash; 0 orphan required refs; old save migrates or safe explicit refusal",
+      "requirements": [
+        "R-016",
+        "R-019",
+        "R-039",
+        "R-043",
+        "R-047",
+        "R-057",
+        "R-068",
+        "R-083",
+        "R-090"
+      ],
+      "features": [
+        "F-016",
+        "F-034"
+      ],
+      "decisions": [
+        "D-06",
+        "D-40",
+        "D-43"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-OPERATIONS",
+      "gate": "M10",
+      "workload": "clean client/server install, join, backup/restore, update/rollback and uninstall on each declared OS; disk full and permission failure",
+      "threshold": "all declared OS paths pass; 0 lost committed data outside published envelope; rollback verified; recovery instructions reproduce",
+      "requirements": [
+        "R-017",
+        "R-020",
+        "R-043",
+        "R-046",
+        "R-087",
+        "R-089"
+      ],
+      "features": [
+        "F-035"
+      ],
+      "decisions": [
+        "D-38"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-RELEASE",
+      "gate": "1.0",
+      "workload": "audit frozen feature/content, rights, security, quality evidence, defects, package, support docs, publication permission",
+      "threshold": "100% mandatory gates pass and current; 0 critical/severe unresolved defects; no public release without actual authorization; EA distinct",
+      "requirements": [
+        "R-017",
+        "R-021",
+        "R-023",
+        "R-043",
+        "R-044"
+      ],
+      "features": [
+        "F-036"
+      ],
+      "decisions": [
+        "D-36",
+        "D-39"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-MODDING",
+      "gate": "POST-1.0",
+      "workload": "verify no unsupported executable mod API in base game; if later proposed, threat model and hostile-content isolation",
+      "threshold": "no untrusted executable content in base game; post-launch separate gate and no claims until tested",
+      "requirements": [
+        "R-024",
+        "R-052"
+      ],
+      "features": [],
+      "decisions": [
+        "D-16"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-CAPABILITY",
+      "gate": "PLAN-006",
+      "workload": "per role execute representative tool sample with source/export, logs, resource yield and review; test missing tool route",
+      "threshold": "all mandatory roles have verified capability or authorized fallback; no unsupported purchase/access; blocked dependent work quarantined",
+      "requirements": [
+        "R-001",
+        "R-023",
+        "R-036",
+        "R-041"
+      ],
+      "features": [],
+      "decisions": [
+        "D-42"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-CREATIVE",
+      "gate": "PLAN-003",
+      "workload": "three comparable original treatments, same environment/machine/player/POI/audio briefs, independent rubric",
+      "threshold": "all hard originality/readability constraints pass; choose D-35 weighted score; record real visual/audio evidence not prose alone",
+      "requirements": [
+        "R-016"
+      ],
+      "features": [],
+      "decisions": [
+        "D-35"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    },
+    {
+      "id": "T-PLAY-JOURNEY",
+      "gate": "M9/1.0",
+      "workload": "fresh solo and group journeys through all seven stages; assess bottlenecks, exploration, recovery, alternate strategy and project payoff",
+      "threshold": "all mandatory capabilities reached; no forced PvP or irrecoverable lock; reviewer rubric >=3/5 each dimension candidate; no claim human enjoyment without real evidence",
+      "requirements": [
+        "R-008",
+        "R-009",
+        "R-026",
+        "R-042",
+        "R-049",
+        "R-072"
+      ],
+      "features": [
+        "F-033",
+        "F-036"
+      ],
+      "decisions": [
+        "D-36"
+      ],
+      "status": "specified_candidate_not_executed",
+      "evidence": [],
+      "severity": "mandatory_if_in_frozen_scope",
+      "evidence_required": [
+        "commit and content hashes",
+        "environment and scenario seed",
+        "actual command or task protocol",
+        "raw logs/captures and metric values",
+        "pass/fail/inconclusive",
+        "reviewer and defect refs"
+      ]
+    }
+  ],
+  "note": "Reverse maps v0.4 candidates; family definitions unchanged except separate throughput reconciliation overlay."
+}

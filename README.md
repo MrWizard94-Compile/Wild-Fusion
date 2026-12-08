@@ -149,3 +149,8 @@ Candidate definitions only; no production lock or implementation evidence.
 - [48 Readiness and decision simulation](docs/48_READINESS_AND_DECISION_SIMULATION_v0.1.md), [simulation report](planning/readiness-simulation-report.v0.1.json), [planning tool](planning/tools/simulate-readiness.mjs).
 - [49 Creative treatments and quality benchmarks](docs/49_CREATIVE_TREATMENTS_AND_QUALITY_BENCHMARKS_v0.1.md), [structured briefs](planning/creative-benchmarks.v0.1.json).
 - [Autonomy addendum v0.13](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.13.md). All draft, no implementation authorized.
+
+## Planning increment v0.14
+
+- [50 First-playable interface and throughput reconciliation](docs/50_FIRST_PLAYABLE_INTERFACE_AND_THROUGHPUT_RECONCILIATION_v0.1.md), [reconciliation](planning/first-playable-reconciliation.v0.1.json).
+- [51 Technical requirement normalization](docs/51_TECHNICAL_REQUIREMENT_NORMALIZATION_TRANCHE_1_v0.1.md), [requirements v0.4](planning/requirements.v0.4.json), [tests v0.3](planning/tests.v0.3.json). Draft only.
