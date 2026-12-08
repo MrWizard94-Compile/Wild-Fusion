@@ -1,10 +1,10 @@
 # WILD FUSION
 ## Detailed Systems Design Package — Read Me and Execution Order
 
-**Package version:** 0.1  
+**Package version:** 0.2  
 **Date:** 8 December 2026  
 **Status:** Draft for design review; not production-locked  
-**Parent baseline:** Master Plan v0.3, Project Charter v0.1, GDD v0.1, TDD v0.1, First Playable Specification v0.1, Production Roadmap v0.1.
+**Parent baseline:** Master Plan v0.5, Project Charter v0.1, GDD v0.1, TDD v0.1, First Playable Specification v0.1, Production Roadmap v0.1.
 
 ## Purpose
 
@@ -20,6 +20,13 @@ This package translates the established game concept into detailed, testable des
 | `11_PLAYER_EXPERIENCE_AND_UX_SPEC_v0.1.md` | Onboarding, interaction, building, machine UI, diagnostics, maps, accessibility | UX, client, design, QA |
 | `12_CONTENT_PIPELINE_AND_BALANCE_SPEC_v0.1.md` | Content schemas, art/audio pipeline, localization, balance workflow, data validation | Tools, content, engineering, QA |
 | `13_DESIGN_DECISIONS_AND_VALIDATION_MATRIX_v0.1.md` | Decision states, open questions, evidence gates, prototype experiments | Project owner, leads, implementation agents |
+| `14_CONSTRUCTION_AND_STRUCTURAL_SYSTEMS_v0.1.md` | Placement, structural integrity, support, blueprints, repair, permissions | Building systems, engineering, multiplayer |
+| `15_COMBAT_DAMAGE_EQUIPMENT_AND_RAID_DESIGN_v0.1.md` | Damage, equipment, death/recovery, raids, counterplay | Combat design, networking, moderation |
+| `16_VEHICLES_TRANSPORT_AND_INFRASTRUCTURE_v0.1.md` | Cargo, roads, vehicles, routes, rail, pipes, power distribution | Logistics, vehicles, simulation, world |
+| `17_ECOLOGY_FAUNA_AND_WORLD_THREATS_v0.1.md` | Habitat, fauna, environmental hazards, industrial signatures | World design, AI, survival, simulation |
+| `18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md` | Server lifecycle, security, telemetry, backups, moderation, admin | Backend, security, operations, support |
+| `19_AUDIOVISUAL_FEEDBACK_ACCESSIBILITY_AND_PRESENTATION_v0.1.md` | Visual identity, machine feedback, audio, accessibility, localization | Art, audio, UX, client, QA |
+| `20_SYSTEMS_INTEGRATION_AND_IMPLEMENTATION_SEQUENCING_v0.1.md` | Cross-system dependencies, invariants, vertical slices, readiness gates | All disciplines, production, technical leadership |
 
 ## Authority and conflict resolution
 
@@ -104,3 +111,30 @@ This is a logical recommendation, not a required directory layout until the repo
 - Provisional numbers are identified as tunable, not facts.
 - Major exploits, edge cases, and failure states are recorded.
 - Open decisions have an owner, evidence requirement, and decision gate.
+
+## Additional execution order — systems package v0.2
+
+### Gate 8 — Construction and utility consistency
+Review document 14 alongside the first-playable construction flow and utility definitions. Approve stable placement, ownership, permission, transaction, and structural-support models before mature building content is authored.
+
+### Gate 9 — Conflict rules before combat implementation
+Review document 15 with document 10. Select server profiles and define what can be attacked, what is protected, what is recoverable, and how offline players are treated before tuning equipment or damage.
+
+### Gate 10 — Transport and cargo invariants
+Review document 16 with resource economy and technical architecture. Prove atomic cargo transfer and region handoff before vehicles, autonomous routes, or rail are implemented.
+
+### Gate 11 — Ecology and environmental boundaries
+Review document 17 with world generation. Choose a small threat set and hazard set; prove warning, countermeasure, persistence, and dormant-region behavior before expanding fauna content.
+
+### Gate 12 — Live operations and trust model
+Review document 18 before public server work. Define server roles, backup/restore objectives, audit access, privacy, update compatibility, and moderation processes.
+
+### Gate 13 — Presentation and accessibility
+Review document 19 with UX and asset pipeline. Validate machine-state readability and diagnostic overlays before producing large quantities of final assets.
+
+### Gate 14 — Cross-system integration review
+Use document 20 as the integration checklist. No system is implementation-ready solely because its standalone happy path works; persistence, region boundaries, permissions, retry, and abuse cases must be specified.
+
+## Package version 0.2 scope note
+
+Documents 14–20 extend the long-term game design and production architecture. They do not expand the approved first-playable scope. The first playable remains controlled by document 02 and the Project Charter.

@@ -3,7 +3,7 @@
 **Project:** Wild Fusion  
 **Repository:** `MrWizard94-Compile/Wild-Fusion`  
 **Repository purpose:** Canonical product, game-design, technical, and production-planning documentation.  
-**Planning baseline:** Master Plan v0.4 and supporting specifications v0.1.  
+**Planning baseline:** Master Plan v0.5 and supporting specifications v0.1–v0.2.  
 **Status:** Preproduction planning; no engine, networking stack, content scale, or production milestone is approved solely by these documents.
 
 ## Vision
@@ -14,7 +14,7 @@ The design combines deep factory automation, first-person 3D construction and ex
 
 ## Start here
 
-1. [Master Plan v0.4](docs/00_MASTER_PLAN_v0.4.md) — end-to-end product vision, design principles, system map, technical direction, production sequence, and governance.
+1. [Master Plan v0.5](docs/00_MASTER_PLAN_v0.5.md) — end-to-end product vision, design principles, system map, technical direction, production sequence, and governance.
 2. [Project Charter](docs/01_PROJECT_CHARTER_v0.1.md) — product identity, scope boundaries, non-goals, and decision governance.
 3. [First Playable Specification](docs/02_FIRST_PLAYABLE_SPEC_v0.1.md) — the bounded first complete gameplay loop and its acceptance criteria.
 4. [Technical Proof-of-Technology Plan](docs/03_TECHNICAL_PROOF_OF_TECHNOLOGY_v0.1.md) — experiments required before engine and architecture decisions are locked.
@@ -39,9 +39,16 @@ The design combines deep factory automation, first-person 3D construction and ex
 | [10 — Multiplayer Society and Conflict](docs/10_MULTIPLAYER_SOCIETY_AND_CONFLICT_RULES_v0.1.md) | Groups, permissions, trade, territory, conflict |
 | [11 — Player Experience and UX](docs/11_PLAYER_EXPERIENCE_AND_UX_SPEC_v0.1.md) | Onboarding, interfaces, construction, diagnostics |
 | [12 — Content Pipeline and Balance](docs/12_CONTENT_PIPELINE_AND_BALANCE_SPEC_v0.1.md) | Content schemas, assets, validation, balancing |
-| [13 — Design Decisions and Validation Matrix](docs/13_DESIGN_DECISIONS_AND_VALIDATION_MATRIX_v0.1.md) | Decision states and evidence gates |
+| [13 — Design Decisions and Validation Matrix](docs/13_DESIGN_DECISIONS_AND_VALIDATION_MATRIX_v0.2.md) | Decision states and evidence gates |
+| [14 — Construction and Structural Systems](docs/14_CONSTRUCTION_AND_STRUCTURAL_SYSTEMS_v0.1.md) | Placement, supports, blueprints, repair |
+| [15 — Combat, Damage, Equipment and Raids](docs/15_COMBAT_DAMAGE_EQUIPMENT_AND_RAID_DESIGN_v0.1.md) | Combat, recovery, conflict and counterplay |
+| [16 — Vehicles, Transport and Infrastructure](docs/16_VEHICLES_TRANSPORT_AND_INFRASTRUCTURE_v0.1.md) | Cargo, roads, vehicles, rail and utilities |
+| [17 — Ecology, Fauna and World Threats](docs/17_ECOLOGY_FAUNA_AND_WORLD_THREATS_v0.1.md) | Fauna, environmental hazards and industrial signatures |
+| [18 — Live Operations, Security and Administration](docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md) | Dedicated servers, backups, security and moderation |
+| [19 — Audio-Visual Feedback and Accessibility](docs/19_AUDIOVISUAL_FEEDBACK_ACCESSIBILITY_AND_PRESENTATION_v0.1.md) | Presentation, diagnostics, accessibility and localization |
+| [20 — Systems Integration and Sequencing](docs/20_SYSTEMS_INTEGRATION_AND_IMPLEMENTATION_SEQUENCING_v0.1.md) | Dependencies, invariants and vertical slices |
 
-## Authority and status
+## Current planning baseline\n\nThe current consolidated baseline is [Master Plan v0.5](docs/00_MASTER_PLAN_v0.5.md). Documents 14–20 expand long-term design and production requirements but do not enlarge the first playable. The decision register v0.2 identifies unresolved choices and required evidence.\n\n## Authority and status
 
 These files are planning specifications, not evidence that proposed systems have been implemented or technically validated. The Project Charter governs product identity and scope governance. The First Playable Specification governs first-playable scope. The Technical Proof-of-Technology results and approved architecture decisions must govern final technology selection. Provisional values remain tunable until validated.
 
