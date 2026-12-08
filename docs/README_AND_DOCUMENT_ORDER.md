@@ -1,10 +1,10 @@
 # Wild Fusion — Document order
 
-**Start here:** [Current candidate baseline v0.26](90_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.11.md) and [registry manifest](../planning/current-baseline.v0.26.json). No freeze.
+**Start here:** [Current candidate baseline v0.27](93_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.12.md) and [registry manifest](../planning/current-baseline.v0.27.json). No freeze.
 
 
 
-Master Plan v0.5 + draft autonomy addenda v0.6–v0.26. See [package index](00_PACKAGE_INDEX_AND_EXECUTION_ORDER.md) and [root README](../README.md) for full links. Read 00–06 first, 07–20 domain specs, 21–27 autonomy and decisions, 28–31 source/scope, 32–34 industrial, 35–38 world/player/presentation and integration, 39–40 integration resolutions and economy arithmetic. [Latest addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.11.md). Historical versions preserved; proposed charter v0.2 effective only at final freeze. 02 controls M6 scope. No game implementation before PLAN-010.
+Master Plan v0.5 + draft autonomy addenda v0.6–v0.27. See [package index](00_PACKAGE_INDEX_AND_EXECUTION_ORDER.md) and [root README](../README.md) for full links. Read 00–06 first, 07–20 domain specs, 21–27 autonomy and decisions, 28–31 source/scope, 32–34 industrial, 35–38 world/player/presentation and integration, 39–40 integration resolutions and economy arithmetic. [Latest addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.11.md). Historical versions preserved; proposed charter v0.2 effective only at final freeze. 02 controls M6 scope. No game implementation before PLAN-010.
 
 See 42–43 for capability requirements and draft production DAG. No production authorization.
 
@@ -22,4 +22,8 @@ See 42–43 for capability requirements and draft production DAG. No production 
 
 ## Deep planning v0.26
 
-[88 Contract bindings](88_DEEP_PRODUCTION_PLANNING_AND_CONTRACT_BINDINGS_v0.1.md) → [89 combined graph](89_COMBINED_EXECUTION_GRAPH_AND_FAIL_CLOSED_READINESS_v0.1.md) → [90 candidate baseline](90_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.11.md).
+[88 Contract bindings](88_DEEP_PRODUCTION_PLANNING_AND_CONTRACT_BINDINGS_v0.1.md) → [89 combined graph](89_COMBINED_EXECUTION_GRAPH_AND_FAIL_CLOSED_READINESS_v0.1.md) → [90 candidate baseline](93_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.12.md).
+
+## Deep planning v0.27
+
+[91 Foundation decomposition](91_ARCHITECTURE_PROOF_AND_FOUNDATION_TASK_DECOMPOSITION_v0.1.md) · [92 Evidence lifecycle](92_EVIDENCE_LIFECYCLE_AND_PHASED_DECISION_READINESS_v0.1.md) · [93 Candidate baseline](93_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.12.md). Graph v0.2 replaces v0.1 readiness; no freeze.
