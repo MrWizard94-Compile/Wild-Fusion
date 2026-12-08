@@ -249,12 +249,12 @@ Candidate definitions only; no production lock or implementation evidence.
 
 - [88 Deep production planning and contract bindings](docs/88_DEEP_PRODUCTION_PLANNING_AND_CONTRACT_BINDINGS_v0.1.md), [contract overlay](planning/deep-contract-bindings.v0.1.json), [task slices](planning/deep-task-packets.v0.1.json), [package audit](planning/deep-package-audit.v0.1.json).
 - [89 Combined execution graph and fail-closed readiness](docs/89_COMBINED_EXECUTION_GRAPH_AND_FAIL_CLOSED_READINESS_v0.1.md), [graph](planning/deep-execution-graph.v0.1.json), [replay](planning/tools/deep-execution-graph.mjs).
-- [90 Current candidate baseline](docs/96_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.13.md), [v0.26 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.26.md). No production authorization.
+- [90 Current candidate baseline](docs/90_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.11.md), [v0.26 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.26.md). No production authorization.
 
 ## Planning increment v0.27 — Foundation architecture
 
 - [91 Foundation decomposition](docs/91_ARCHITECTURE_PROOF_AND_FOUNDATION_TASK_DECOMPOSITION_v0.1.md), [architecture task registry v0.2](planning/architecture-task-packets.v0.2.json), [logical interfaces](planning/architecture-interface-contracts.v0.1.json).
-- [92 Evidence lifecycle](docs/92_EVIDENCE_LIFECYCLE_AND_PHASED_DECISION_READINESS_v0.1.md), [combined graph v0.2](planning/deep-execution-graph.v0.2.json), [replay](planning/tools/deep-execution-graph-v0.2.mjs), [93 candidate baseline](docs/96_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.13.md).
+- [92 Evidence lifecycle](docs/92_EVIDENCE_LIFECYCLE_AND_PHASED_DECISION_READINESS_v0.1.md), [combined graph v0.2](planning/deep-execution-graph.v0.2.json), [replay](planning/tools/deep-execution-graph-v0.2.mjs), [93 candidate baseline](docs/93_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.12.md).
 
 ## Planning increment v0.28 — First playable
 
