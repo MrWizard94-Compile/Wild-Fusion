@@ -1,13 +1,13 @@
 # Wild Fusion
 
-**Current planning entry point (v0.35):** [Candidate baseline and open gates](docs/115_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.20.md) · [Pinned registry manifest](planning/current-baseline.v0.35.json). Not a production freeze. Latest candidate supplement: [v0.38 M6 output and catalog dispositions](docs/121_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.23.md).
+**Current planning entry point (v0.35):** [Candidate baseline and open gates](docs/115_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.20.md) · [Pinned registry manifest](planning/current-baseline.v0.35.json). Not a production freeze. Latest candidate supplement: [v0.39 M7 regional evidence](docs/123_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.24.md).
 
 
 
 **Project:** Wild Fusion  
 **Repository:** `MrWizard94-Compile/Wild-Fusion`  
 **Repository purpose:** Canonical product, game-design, technical, and production-planning documentation.  
-**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.38 and supporting specifications.  
+**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.39 and supporting specifications.  
 **Status:** Preproduction planning; no engine, networking stack, content scale, or production milestone is approved solely by these documents.
 
 ## Vision
@@ -312,3 +312,7 @@ Candidate definitions only; no production lock or implementation evidence.
 ## Planning increment v0.38 — M6 output and catalog evidence reconciliation
 
 - [120 M6 output and catalog evidence](docs/120_M6_OUTPUT_DISPOSITION_AND_CATALOG_EVIDENCE_CONTRACT_v0.1.md), [registry](planning/m6-output-dispositions.v0.1.json), [121 candidate supplement](docs/121_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.23.md), [v0.38 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.38.md). 94/211 cumulative candidate output mappings; no residual accepted.
+
+## Planning increment v0.39 — M7 regional production and catalog evidence
+
+- [122 M7 regional evidence](docs/122_M7_OUTPUT_DISPOSITION_AND_REGIONAL_EVIDENCE_CONTRACT_v0.1.md), [registry](planning/m7-output-dispositions.v0.1.json), [123 candidate supplement](docs/123_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.24.md), [v0.39 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.39.md). 137/211 cumulative output mapping candidates; no residual accepted.
