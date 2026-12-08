@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_synthetic",
+  "input_commit": "1c1b02b6979e7bc80f6b3a611e0e7defa09cdbcc",
+  "inputs": [
+    {
+      "path": "planning/spatial-access-fixture.v0.1.json",
+      "blob": "a1fd589c8b9f045924495298386482048162bbf1"
+    },
+    {
+      "path": "planning/staged-demand-report.v0.1.json",
+      "blob": "d627164320d3777e7b90a386a53479d45b469abe"
+    },
+    {
+      "path": "planning/staged-demand-fixture.v0.1.json",
+      "blob": "7261f3d7ce846fd7aa89924d7f1dc7387f9c1db4"
+    },
+    {
+      "path": "planning/industrial-catalog.v0.1.json",
+      "blob": "feee02107e1abe095ffa35ad94b1cadc85e44b2c"
+    },
+    {
+      "path": "planning/integration-contracts.v0.1.json",
+      "blob": "167d679ac7c141bdd2ec637c91da5de0adaa93b4"
+    }
+  ],
+  "masks": [
+    "historical_protected",
+    "unprotected"
+  ],
+  "policies": [
+    "nearest",
+    "resilient"
+  ],
+  "items_per_slot": [
+    1,
+    16
+  ],
+  "speed_factor": 0.5,
+  "handling_items_per_second": 4,
+  "vehicle_ids": [
+    "vehicle.utility_cart",
+    "vehicle.freight_truck"
+  ]
+}

@@ -1,0 +1,2188 @@
+{
+  "schema_version": "0.1",
+  "status": "executed_synthetic_not_runtime",
+  "input_commit": "1c1b02b6979e7bc80f6b3a611e0e7defa09cdbcc",
+  "oraclePairs": 1566,
+  "layout_evaluations": 4800,
+  "totals": [
+    {
+      "mask": "historical_protected",
+      "policy": "nearest",
+      "n": 1200,
+      "packed": 1200,
+      "resilient": 908,
+      "fairness": 0
+    },
+    {
+      "mask": "historical_protected",
+      "policy": "resilient",
+      "n": 1200,
+      "packed": 1200,
+      "resilient": 1200,
+      "fairness": 0
+    },
+    {
+      "mask": "unprotected",
+      "policy": "nearest",
+      "n": 1200,
+      "packed": 1194,
+      "resilient": 654,
+      "fairness": 4
+    },
+    {
+      "mask": "unprotected",
+      "policy": "resilient",
+      "n": 1200,
+      "packed": 1164,
+      "resilient": 1164,
+      "fairness": 8
+    }
+  ],
+  "summary": [
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 1,
+      "alt_sulfur": false,
+      "policy": "nearest",
+      "required_sites": 46,
+      "total": 100,
+      "packed": 100,
+      "resilient": 79,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 4096,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 33353,
+          "worst_peak_day_seconds": 33695,
+          "worst_peak_day_fuel": 196.608
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 6388,
+          "worst_peak_day_seconds": 6388,
+          "worst_peak_day_fuel": 32.768
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 7941,
+          "worst_peak_day_seconds": 7992,
+          "worst_peak_day_fuel": 141.312
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 3896,
+          "worst_peak_day_seconds": 3896,
+          "worst_peak_day_fuel": 59.392
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 1,
+      "alt_sulfur": false,
+      "policy": "resilient",
+      "required_sites": 46,
+      "total": 100,
+      "packed": 100,
+      "resilient": 100,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 4096,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 33524,
+          "worst_peak_day_seconds": 39497,
+          "worst_peak_day_fuel": 231.424
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 6388,
+          "worst_peak_day_seconds": 6985,
+          "worst_peak_day_fuel": 36.352
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 7941,
+          "worst_peak_day_seconds": 9375,
+          "worst_peak_day_fuel": 168.96
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 3845,
+          "worst_peak_day_seconds": 3896,
+          "worst_peak_day_fuel": 59.392
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 1,
+      "alt_sulfur": true,
+      "policy": "nearest",
+      "required_sites": 46,
+      "total": 100,
+      "packed": 100,
+      "resilient": 79,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 3840,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 33353,
+          "worst_peak_day_seconds": 34121,
+          "worst_peak_day_fuel": 199.168
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 6303,
+          "worst_peak_day_seconds": 6303,
+          "worst_peak_day_fuel": 32.256
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 7941,
+          "worst_peak_day_seconds": 8043,
+          "worst_peak_day_fuel": 142.336
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 3845,
+          "worst_peak_day_seconds": 3845,
+          "worst_peak_day_fuel": 58.368
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 1,
+      "alt_sulfur": true,
+      "policy": "resilient",
+      "required_sites": 46,
+      "total": 100,
+      "packed": 100,
+      "resilient": 100,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 3840,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 33353,
+          "worst_peak_day_seconds": 39241,
+          "worst_peak_day_fuel": 229.888
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 6303,
+          "worst_peak_day_seconds": 6900,
+          "worst_peak_day_fuel": 35.84
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 7941,
+          "worst_peak_day_seconds": 9323,
+          "worst_peak_day_fuel": 167.936
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 3845,
+          "worst_peak_day_seconds": 3845,
+          "worst_peak_day_fuel": 58.368
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 4,
+      "alt_sulfur": false,
+      "policy": "nearest",
+      "required_sites": 49,
+      "total": 100,
+      "packed": 100,
+      "resilient": 78,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 4096,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 33366,
+          "worst_peak_day_seconds": 38742,
+          "worst_peak_day_fuel": 226.816
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 5718,
+          "worst_peak_day_seconds": 6401,
+          "worst_peak_day_fuel": 32.768
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 7800,
+          "worst_peak_day_seconds": 9029,
+          "worst_peak_day_fuel": 161.792
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 3500,
+          "worst_peak_day_seconds": 3500,
+          "worst_peak_day_fuel": 51.2
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 4,
+      "alt_sulfur": false,
+      "policy": "resilient",
+      "required_sites": 49,
+      "total": 100,
+      "packed": 100,
+      "resilient": 100,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 4096,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 35926,
+          "worst_peak_day_seconds": 39169,
+          "worst_peak_day_fuel": 229.376
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 6230,
+          "worst_peak_day_seconds": 6486,
+          "worst_peak_day_fuel": 33.28
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 8466,
+          "worst_peak_day_seconds": 9132,
+          "worst_peak_day_fuel": 163.84
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 3500,
+          "worst_peak_day_seconds": 3602,
+          "worst_peak_day_fuel": 53.248
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 4,
+      "alt_sulfur": true,
+      "policy": "nearest",
+      "required_sites": 49,
+      "total": 100,
+      "packed": 100,
+      "resilient": 78,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 3840,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 32854,
+          "worst_peak_day_seconds": 39169,
+          "worst_peak_day_fuel": 229.376
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 5718,
+          "worst_peak_day_seconds": 6486,
+          "worst_peak_day_fuel": 33.28
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 7749,
+          "worst_peak_day_seconds": 9132,
+          "worst_peak_day_fuel": 163.84
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 3500,
+          "worst_peak_day_seconds": 3551,
+          "worst_peak_day_fuel": 52.224
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 4,
+      "alt_sulfur": true,
+      "policy": "resilient",
+      "required_sites": 49,
+      "total": 100,
+      "packed": 100,
+      "resilient": 100,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 3840,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 37889,
+          "worst_peak_day_seconds": 39169,
+          "worst_peak_day_fuel": 229.376
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 6230,
+          "worst_peak_day_seconds": 6486,
+          "worst_peak_day_fuel": 33.28
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 8824,
+          "worst_peak_day_seconds": 9132,
+          "worst_peak_day_fuel": 163.84
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 3551,
+          "worst_peak_day_seconds": 3551,
+          "worst_peak_day_fuel": 52.224
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 8,
+      "alt_sulfur": false,
+      "policy": "nearest",
+      "required_sites": 51,
+      "total": 100,
+      "packed": 100,
+      "resilient": 77,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 4096,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 40792,
+          "worst_peak_day_seconds": 40963,
+          "worst_peak_day_fuel": 240.128
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7000,
+          "worst_peak_day_seconds": 7086,
+          "worst_peak_day_fuel": 36.864
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 9441,
+          "worst_peak_day_seconds": 9492,
+          "worst_peak_day_fuel": 171.008
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 3860,
+          "worst_peak_day_seconds": 3911,
+          "worst_peak_day_fuel": 59.392
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 8,
+      "alt_sulfur": false,
+      "policy": "resilient",
+      "required_sites": 51,
+      "total": 100,
+      "packed": 100,
+      "resilient": 100,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 4096,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 40792,
+          "worst_peak_day_seconds": 45230,
+          "worst_peak_day_fuel": 265.728
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7000,
+          "worst_peak_day_seconds": 7342,
+          "worst_peak_day_fuel": 38.4
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 9441,
+          "worst_peak_day_seconds": 10362,
+          "worst_peak_day_fuel": 188.416
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 3860,
+          "worst_peak_day_seconds": 3962,
+          "worst_peak_day_fuel": 60.416
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 8,
+      "alt_sulfur": true,
+      "policy": "nearest",
+      "required_sites": 51,
+      "total": 100,
+      "packed": 100,
+      "resilient": 77,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 3840,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 40536,
+          "worst_peak_day_seconds": 40792,
+          "worst_peak_day_fuel": 239.104
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 6915,
+          "worst_peak_day_seconds": 7000,
+          "worst_peak_day_fuel": 36.352
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 9390,
+          "worst_peak_day_seconds": 9441,
+          "worst_peak_day_fuel": 169.984
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 3860,
+          "worst_peak_day_seconds": 3860,
+          "worst_peak_day_fuel": 58.368
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "historical_protected",
+      "players": 8,
+      "alt_sulfur": true,
+      "policy": "resilient",
+      "required_sites": 51,
+      "total": 100,
+      "packed": 100,
+      "resilient": 100,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 3840,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 40707,
+          "worst_peak_day_seconds": 44974,
+          "worst_peak_day_fuel": 264.192
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7000,
+          "worst_peak_day_seconds": 7256,
+          "worst_peak_day_fuel": 37.888
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 9441,
+          "worst_peak_day_seconds": 10311,
+          "worst_peak_day_fuel": 187.392
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 3860,
+          "worst_peak_day_seconds": 3911,
+          "worst_peak_day_fuel": 59.392
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 1,
+      "alt_sulfur": false,
+      "policy": "nearest",
+      "required_sites": 46,
+      "total": 100,
+      "packed": 99,
+      "resilient": 59,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 4608,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 42569,
+          "worst_peak_day_seconds": 48372,
+          "worst_peak_day_fuel": 284.672
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7412,
+          "worst_peak_day_seconds": 7753,
+          "worst_peak_day_fuel": 40.96
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 10040,
+          "worst_peak_day_seconds": 11269,
+          "worst_peak_day_fuel": 206.848
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 4101,
+          "worst_peak_day_seconds": 4152,
+          "worst_peak_day_fuel": 64.512
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 1,
+      "alt_sulfur": false,
+      "policy": "resilient",
+      "required_sites": 46,
+      "total": 100,
+      "packed": 95,
+      "resilient": 95,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 4608,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 46751,
+          "worst_peak_day_seconds": 54516,
+          "worst_peak_day_fuel": 321.536
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7668,
+          "worst_peak_day_seconds": 8521,
+          "worst_peak_day_fuel": 45.568
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 10808,
+          "worst_peak_day_seconds": 12549,
+          "worst_peak_day_fuel": 232.448
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 4203,
+          "worst_peak_day_seconds": 4613,
+          "worst_peak_day_fuel": 73.728
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 1,
+      "alt_sulfur": true,
+      "policy": "nearest",
+      "required_sites": 46,
+      "total": 100,
+      "packed": 99,
+      "resilient": 58,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 4352,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 48713,
+          "worst_peak_day_seconds": 48884,
+          "worst_peak_day_fuel": 287.744
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7838,
+          "worst_peak_day_seconds": 7924,
+          "worst_peak_day_fuel": 41.984
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 11371,
+          "worst_peak_day_seconds": 11371,
+          "worst_peak_day_fuel": 208.896
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 4152,
+          "worst_peak_day_seconds": 4203,
+          "worst_peak_day_fuel": 65.536
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 1,
+      "alt_sulfur": true,
+      "policy": "resilient",
+      "required_sites": 46,
+      "total": 100,
+      "packed": 95,
+      "resilient": 95,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 4352,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 47519,
+          "worst_peak_day_seconds": 55028,
+          "worst_peak_day_fuel": 324.608
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7838,
+          "worst_peak_day_seconds": 8692,
+          "worst_peak_day_fuel": 46.592
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 11013,
+          "worst_peak_day_seconds": 12651,
+          "worst_peak_day_fuel": 234.496
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 4306,
+          "worst_peak_day_seconds": 4664,
+          "worst_peak_day_fuel": 74.752
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 4,
+      "alt_sulfur": false,
+      "policy": "nearest",
+      "required_sites": 49,
+      "total": 100,
+      "packed": 99,
+      "resilient": 52,
+      "fairness_candidate_pass": 1,
+      "worst_path_m": 4608,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 43350,
+          "worst_peak_day_seconds": 47702,
+          "worst_peak_day_fuel": 280.576
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7169,
+          "worst_peak_day_seconds": 7510,
+          "worst_peak_day_fuel": 39.424
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 10053,
+          "worst_peak_day_seconds": 10975,
+          "worst_peak_day_fuel": 200.704
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 4012,
+          "worst_peak_day_seconds": 4114,
+          "worst_peak_day_fuel": 63.488
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 4,
+      "alt_sulfur": false,
+      "policy": "resilient",
+      "required_sites": 49,
+      "total": 100,
+      "packed": 95,
+      "resilient": 95,
+      "fairness_candidate_pass": 2,
+      "worst_path_m": 4608,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 44289,
+          "worst_peak_day_seconds": 47702,
+          "worst_peak_day_fuel": 280.576
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7254,
+          "worst_peak_day_seconds": 7596,
+          "worst_peak_day_fuel": 39.936
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 10156,
+          "worst_peak_day_seconds": 10975,
+          "worst_peak_day_fuel": 200.704
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 4114,
+          "worst_peak_day_seconds": 4319,
+          "worst_peak_day_fuel": 67.584
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 4,
+      "alt_sulfur": true,
+      "policy": "nearest",
+      "required_sites": 49,
+      "total": 100,
+      "packed": 99,
+      "resilient": 52,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 4352,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 44460,
+          "worst_peak_day_seconds": 46508,
+          "worst_peak_day_fuel": 273.408
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7254,
+          "worst_peak_day_seconds": 7681,
+          "worst_peak_day_fuel": 40.448
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 10309,
+          "worst_peak_day_seconds": 10719,
+          "worst_peak_day_fuel": 195.584
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 3909,
+          "worst_peak_day_seconds": 4165,
+          "worst_peak_day_fuel": 64.512
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 4,
+      "alt_sulfur": true,
+      "policy": "resilient",
+      "required_sites": 49,
+      "total": 100,
+      "packed": 95,
+      "resilient": 95,
+      "fairness_candidate_pass": 1,
+      "worst_path_m": 4352,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 44460,
+          "worst_peak_day_seconds": 46508,
+          "worst_peak_day_fuel": 273.408
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7254,
+          "worst_peak_day_seconds": 7681,
+          "worst_peak_day_fuel": 40.448
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 10309,
+          "worst_peak_day_seconds": 10719,
+          "worst_peak_day_fuel": 195.584
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 4165,
+          "worst_peak_day_seconds": 4319,
+          "worst_peak_day_fuel": 67.584
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 8,
+      "alt_sulfur": false,
+      "policy": "nearest",
+      "required_sites": 51,
+      "total": 100,
+      "packed": 99,
+      "resilient": 56,
+      "fairness_candidate_pass": 1,
+      "worst_path_m": 4608,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 45998,
+          "worst_peak_day_seconds": 48302,
+          "worst_peak_day_fuel": 284.16
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7427,
+          "worst_peak_day_seconds": 7598,
+          "worst_peak_day_fuel": 39.936
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 10516,
+          "worst_peak_day_seconds": 10926,
+          "worst_peak_day_fuel": 199.68
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 4116,
+          "worst_peak_day_seconds": 4372,
+          "worst_peak_day_fuel": 68.608
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 8,
+      "alt_sulfur": false,
+      "policy": "resilient",
+      "required_sites": 51,
+      "total": 100,
+      "packed": 95,
+      "resilient": 95,
+      "fairness_candidate_pass": 1,
+      "worst_path_m": 4608,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 45998,
+          "worst_peak_day_seconds": 50093,
+          "worst_peak_day_fuel": 294.912
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7512,
+          "worst_peak_day_seconds": 8280,
+          "worst_peak_day_fuel": 44.032
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 10516,
+          "worst_peak_day_seconds": 11438,
+          "worst_peak_day_fuel": 209.92
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 4270,
+          "worst_peak_day_seconds": 4526,
+          "worst_peak_day_fuel": 71.68
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 8,
+      "alt_sulfur": true,
+      "policy": "nearest",
+      "required_sites": 51,
+      "total": 100,
+      "packed": 99,
+      "resilient": 55,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 4352,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 47022,
+          "worst_peak_day_seconds": 47704,
+          "worst_peak_day_fuel": 280.576
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7512,
+          "worst_peak_day_seconds": 7683,
+          "worst_peak_day_fuel": 40.448
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 10721,
+          "worst_peak_day_seconds": 10874,
+          "worst_peak_day_fuel": 198.656
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 4167,
+          "worst_peak_day_seconds": 4270,
+          "worst_peak_day_fuel": 66.56
+        }
+      ]
+    },
+    {
+      "extent": 4096,
+      "mask": "unprotected",
+      "players": 8,
+      "alt_sulfur": true,
+      "policy": "resilient",
+      "required_sites": 51,
+      "total": 100,
+      "packed": 95,
+      "resilient": 95,
+      "fairness_candidate_pass": 1,
+      "worst_path_m": 4352,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 47278,
+          "worst_peak_day_seconds": 48984,
+          "worst_peak_day_fuel": 288.256
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7683,
+          "worst_peak_day_seconds": 8109,
+          "worst_peak_day_fuel": 43.008
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 10772,
+          "worst_peak_day_seconds": 11130,
+          "worst_peak_day_fuel": 203.776
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 4270,
+          "worst_peak_day_seconds": 4628,
+          "worst_peak_day_fuel": 73.728
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 1,
+      "alt_sulfur": false,
+      "policy": "nearest",
+      "required_sites": 46,
+      "total": 100,
+      "packed": 100,
+      "resilient": 75,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 7680,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 60745,
+          "worst_peak_day_seconds": 64073,
+          "worst_peak_day_fuel": 378.88
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 10655,
+          "worst_peak_day_seconds": 10740,
+          "worst_peak_day_fuel": 58.88
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 13983,
+          "worst_peak_day_seconds": 14648,
+          "worst_peak_day_fuel": 274.432
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 5893,
+          "worst_peak_day_seconds": 5944,
+          "worst_peak_day_fuel": 100.352
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 1,
+      "alt_sulfur": false,
+      "policy": "resilient",
+      "required_sites": 46,
+      "total": 100,
+      "packed": 100,
+      "resilient": 100,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 7680,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 60745,
+          "worst_peak_day_seconds": 66633,
+          "worst_peak_day_fuel": 394.24
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 10740,
+          "worst_peak_day_seconds": 11166,
+          "worst_peak_day_fuel": 61.44
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 13983,
+          "worst_peak_day_seconds": 15211,
+          "worst_peak_day_fuel": 285.696
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 5893,
+          "worst_peak_day_seconds": 6047,
+          "worst_peak_day_fuel": 102.4
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 1,
+      "alt_sulfur": true,
+      "policy": "nearest",
+      "required_sites": 46,
+      "total": 100,
+      "packed": 100,
+      "resilient": 75,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 7424,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 60660,
+          "worst_peak_day_seconds": 63476,
+          "worst_peak_day_fuel": 375.296
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 10655,
+          "worst_peak_day_seconds": 10740,
+          "worst_peak_day_fuel": 58.88
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 13983,
+          "worst_peak_day_seconds": 14546,
+          "worst_peak_day_fuel": 272.384
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 5842,
+          "worst_peak_day_seconds": 5944,
+          "worst_peak_day_fuel": 100.352
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 1,
+      "alt_sulfur": true,
+      "policy": "resilient",
+      "required_sites": 46,
+      "total": 100,
+      "packed": 100,
+      "resilient": 100,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 7424,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 60660,
+          "worst_peak_day_seconds": 67145,
+          "worst_peak_day_fuel": 397.312
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 10654,
+          "worst_peak_day_seconds": 11252,
+          "worst_peak_day_fuel": 61.952
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 13983,
+          "worst_peak_day_seconds": 15314,
+          "worst_peak_day_fuel": 287.744
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 5893,
+          "worst_peak_day_seconds": 5995,
+          "worst_peak_day_fuel": 101.376
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 4,
+      "alt_sulfur": false,
+      "policy": "nearest",
+      "required_sites": 49,
+      "total": 100,
+      "packed": 100,
+      "resilient": 74,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 7680,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 56406,
+          "worst_peak_day_seconds": 60502,
+          "worst_peak_day_fuel": 357.376
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 9388,
+          "worst_peak_day_seconds": 9558,
+          "worst_peak_day_fuel": 51.712
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 12869,
+          "worst_peak_day_seconds": 13740,
+          "worst_peak_day_fuel": 256
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 5292,
+          "worst_peak_day_seconds": 5343,
+          "worst_peak_day_fuel": 88.064
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 4,
+      "alt_sulfur": false,
+      "policy": "resilient",
+      "required_sites": 49,
+      "total": 100,
+      "packed": 100,
+      "resilient": 100,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 7680,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 56833,
+          "worst_peak_day_seconds": 63233,
+          "worst_peak_day_fuel": 373.76
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 9473,
+          "worst_peak_day_seconds": 9899,
+          "worst_peak_day_fuel": 53.76
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 12972,
+          "worst_peak_day_seconds": 14251,
+          "worst_peak_day_fuel": 266.24
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 5292,
+          "worst_peak_day_seconds": 5394,
+          "worst_peak_day_fuel": 89.088
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 4,
+      "alt_sulfur": true,
+      "policy": "nearest",
+      "required_sites": 49,
+      "total": 100,
+      "packed": 100,
+      "resilient": 72,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 7424,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 56236,
+          "worst_peak_day_seconds": 60502,
+          "worst_peak_day_fuel": 357.376
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 9302,
+          "worst_peak_day_seconds": 9473,
+          "worst_peak_day_fuel": 51.2
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 12818,
+          "worst_peak_day_seconds": 13740,
+          "worst_peak_day_fuel": 256
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 5189,
+          "worst_peak_day_seconds": 5343,
+          "worst_peak_day_fuel": 88.064
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 4,
+      "alt_sulfur": true,
+      "policy": "resilient",
+      "required_sites": 49,
+      "total": 100,
+      "packed": 100,
+      "resilient": 100,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 7424,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 56236,
+          "worst_peak_day_seconds": 63233,
+          "worst_peak_day_fuel": 373.76
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 9388,
+          "worst_peak_day_seconds": 9899,
+          "worst_peak_day_fuel": 53.76
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 12818,
+          "worst_peak_day_seconds": 14251,
+          "worst_peak_day_fuel": 266.24
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 5189,
+          "worst_peak_day_seconds": 5343,
+          "worst_peak_day_fuel": 88.064
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 8,
+      "alt_sulfur": false,
+      "policy": "nearest",
+      "required_sites": 51,
+      "total": 100,
+      "packed": 100,
+      "resilient": 72,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 7680,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 60419,
+          "worst_peak_day_seconds": 67672,
+          "worst_peak_day_fuel": 400.384
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 10584,
+          "worst_peak_day_seconds": 11267,
+          "worst_peak_day_fuel": 61.952
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 13537,
+          "worst_peak_day_seconds": 15175,
+          "worst_peak_day_fuel": 284.672
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 6010,
+          "worst_peak_day_seconds": 6010,
+          "worst_peak_day_fuel": 101.376
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 8,
+      "alt_sulfur": false,
+      "policy": "resilient",
+      "required_sites": 51,
+      "total": 100,
+      "packed": 100,
+      "resilient": 100,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 7680,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 62296,
+          "worst_peak_day_seconds": 67672,
+          "worst_peak_day_fuel": 400.384
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 10584,
+          "worst_peak_day_seconds": 11267,
+          "worst_peak_day_fuel": 61.952
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 14049,
+          "worst_peak_day_seconds": 15175,
+          "worst_peak_day_fuel": 284.672
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 5959,
+          "worst_peak_day_seconds": 6010,
+          "worst_peak_day_fuel": 101.376
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 8,
+      "alt_sulfur": true,
+      "policy": "nearest",
+      "required_sites": 51,
+      "total": 100,
+      "packed": 100,
+      "resilient": 72,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 7424,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 60419,
+          "worst_peak_day_seconds": 65966,
+          "worst_peak_day_fuel": 390.144
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 10499,
+          "worst_peak_day_seconds": 10670,
+          "worst_peak_day_fuel": 58.368
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 13588,
+          "worst_peak_day_seconds": 14817,
+          "worst_peak_day_fuel": 277.504
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 5959,
+          "worst_peak_day_seconds": 6010,
+          "worst_peak_day_fuel": 101.376
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "historical_protected",
+      "players": 8,
+      "alt_sulfur": true,
+      "policy": "resilient",
+      "required_sites": 51,
+      "total": 100,
+      "packed": 100,
+      "resilient": 100,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 7424,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 62126,
+          "worst_peak_day_seconds": 66904,
+          "worst_peak_day_fuel": 395.776
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 10584,
+          "worst_peak_day_seconds": 11011,
+          "worst_peak_day_fuel": 60.416
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 13946,
+          "worst_peak_day_seconds": 15022,
+          "worst_peak_day_fuel": 281.6
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 5959,
+          "worst_peak_day_seconds": 6010,
+          "worst_peak_day_fuel": 101.376
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 1,
+      "alt_sulfur": false,
+      "policy": "nearest",
+      "required_sites": 46,
+      "total": 100,
+      "packed": 100,
+      "resilient": 55,
+      "fairness_candidate_pass": 1,
+      "worst_path_m": 8448,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 91892,
+          "worst_peak_day_seconds": 133876,
+          "worst_peak_day_fuel": 797.696
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 14153,
+          "worst_peak_day_seconds": 18505,
+          "worst_peak_day_fuel": 105.472
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 20639,
+          "worst_peak_day_seconds": 29394,
+          "worst_peak_day_fuel": 569.344
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7429,
+          "worst_peak_day_seconds": 8914,
+          "worst_peak_day_fuel": 159.744
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 1,
+      "alt_sulfur": false,
+      "policy": "resilient",
+      "required_sites": 46,
+      "total": 100,
+      "packed": 99,
+      "resilient": 99,
+      "fairness_candidate_pass": 1,
+      "worst_path_m": 8448,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 91892,
+          "worst_peak_day_seconds": 133876,
+          "worst_peak_day_fuel": 797.696
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 14068,
+          "worst_peak_day_seconds": 18505,
+          "worst_peak_day_fuel": 105.472
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 20639,
+          "worst_peak_day_seconds": 29394,
+          "worst_peak_day_fuel": 569.344
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7173,
+          "worst_peak_day_seconds": 8914,
+          "worst_peak_day_fuel": 159.744
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 1,
+      "alt_sulfur": true,
+      "policy": "nearest",
+      "required_sites": 46,
+      "total": 100,
+      "packed": 100,
+      "resilient": 54,
+      "fairness_candidate_pass": 1,
+      "worst_path_m": 8448,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 92404,
+          "worst_peak_day_seconds": 133876,
+          "worst_peak_day_fuel": 797.696
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 14324,
+          "worst_peak_day_seconds": 18505,
+          "worst_peak_day_fuel": 105.472
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 20741,
+          "worst_peak_day_seconds": 29394,
+          "worst_peak_day_fuel": 569.344
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7531,
+          "worst_peak_day_seconds": 8914,
+          "worst_peak_day_fuel": 159.744
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 1,
+      "alt_sulfur": true,
+      "policy": "resilient",
+      "required_sites": 46,
+      "total": 100,
+      "packed": 99,
+      "resilient": 99,
+      "fairness_candidate_pass": 1,
+      "worst_path_m": 8448,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 92319,
+          "worst_peak_day_seconds": 133876,
+          "worst_peak_day_fuel": 797.696
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 13983,
+          "worst_peak_day_seconds": 18505,
+          "worst_peak_day_fuel": 105.472
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 20690,
+          "worst_peak_day_seconds": 29394,
+          "worst_peak_day_fuel": 569.344
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7122,
+          "worst_peak_day_seconds": 8914,
+          "worst_peak_day_fuel": 159.744
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 4,
+      "alt_sulfur": false,
+      "policy": "nearest",
+      "required_sites": 49,
+      "total": 100,
+      "packed": 100,
+      "resilient": 53,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 8448,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 88492,
+          "worst_peak_day_seconds": 136022,
+          "worst_peak_day_fuel": 810.496
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 12716,
+          "worst_peak_day_seconds": 17921,
+          "worst_peak_day_fuel": 101.888
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 19423,
+          "worst_peak_day_seconds": 29509,
+          "worst_peak_day_fuel": 571.392
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 6776,
+          "worst_peak_day_seconds": 8671,
+          "worst_peak_day_fuel": 154.624
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 4,
+      "alt_sulfur": false,
+      "policy": "resilient",
+      "required_sites": 49,
+      "total": 100,
+      "packed": 99,
+      "resilient": 99,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 8448,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 86443,
+          "worst_peak_day_seconds": 136022,
+          "worst_peak_day_fuel": 810.496
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 12716,
+          "worst_peak_day_seconds": 17921,
+          "worst_peak_day_fuel": 101.888
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 19218,
+          "worst_peak_day_seconds": 29509,
+          "worst_peak_day_fuel": 571.392
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 6776,
+          "worst_peak_day_seconds": 8671,
+          "worst_peak_day_fuel": 154.624
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 4,
+      "alt_sulfur": true,
+      "policy": "nearest",
+      "required_sites": 49,
+      "total": 100,
+      "packed": 100,
+      "resilient": 53,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 8448,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 88321,
+          "worst_peak_day_seconds": 133633,
+          "worst_peak_day_fuel": 796.16
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 12716,
+          "worst_peak_day_seconds": 17921,
+          "worst_peak_day_fuel": 101.888
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 19372,
+          "worst_peak_day_seconds": 29099,
+          "worst_peak_day_fuel": 563.2
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 6776,
+          "worst_peak_day_seconds": 8671,
+          "worst_peak_day_fuel": 154.624
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 4,
+      "alt_sulfur": true,
+      "policy": "resilient",
+      "required_sites": 49,
+      "total": 100,
+      "packed": 99,
+      "resilient": 99,
+      "fairness_candidate_pass": 1,
+      "worst_path_m": 8448,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 86443,
+          "worst_peak_day_seconds": 133633,
+          "worst_peak_day_fuel": 796.16
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 12716,
+          "worst_peak_day_seconds": 17921,
+          "worst_peak_day_fuel": 101.888
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 19218,
+          "worst_peak_day_seconds": 29099,
+          "worst_peak_day_fuel": 563.2
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 6776,
+          "worst_peak_day_seconds": 8671,
+          "worst_peak_day_fuel": 154.624
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 8,
+      "alt_sulfur": false,
+      "policy": "nearest",
+      "required_sites": 51,
+      "total": 100,
+      "packed": 100,
+      "resilient": 54,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 8448,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 90115,
+          "worst_peak_day_seconds": 123907,
+          "worst_peak_day_fuel": 737.792
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 13315,
+          "worst_peak_day_seconds": 17240,
+          "worst_peak_day_fuel": 97.792
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 19988,
+          "worst_peak_day_seconds": 27002,
+          "worst_peak_day_fuel": 521.216
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7034,
+          "worst_peak_day_seconds": 8673,
+          "worst_peak_day_fuel": 154.624
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 8,
+      "alt_sulfur": false,
+      "policy": "resilient",
+      "required_sites": 51,
+      "total": 100,
+      "packed": 99,
+      "resilient": 99,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 8448,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 87214,
+          "worst_peak_day_seconds": 123907,
+          "worst_peak_day_fuel": 737.792
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 13315,
+          "worst_peak_day_seconds": 17240,
+          "worst_peak_day_fuel": 97.792
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 19425,
+          "worst_peak_day_seconds": 27002,
+          "worst_peak_day_fuel": 521.216
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7034,
+          "worst_peak_day_seconds": 8673,
+          "worst_peak_day_fuel": 154.624
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 8,
+      "alt_sulfur": true,
+      "policy": "nearest",
+      "required_sites": 51,
+      "total": 100,
+      "packed": 100,
+      "resilient": 53,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 8448,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 90627,
+          "worst_peak_day_seconds": 130221,
+          "worst_peak_day_fuel": 775.68
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 13486,
+          "worst_peak_day_seconds": 17667,
+          "worst_peak_day_fuel": 100.352
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 20090,
+          "worst_peak_day_seconds": 28334,
+          "worst_peak_day_fuel": 547.84
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7137,
+          "worst_peak_day_seconds": 8929,
+          "worst_peak_day_fuel": 159.744
+        }
+      ]
+    },
+    {
+      "extent": 8192,
+      "mask": "unprotected",
+      "players": 8,
+      "alt_sulfur": true,
+      "policy": "resilient",
+      "required_sites": 51,
+      "total": 100,
+      "packed": 99,
+      "resilient": 99,
+      "fairness_candidate_pass": 0,
+      "worst_path_m": 8448,
+      "haul": [
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 86958,
+          "worst_peak_day_seconds": 130221,
+          "worst_peak_day_fuel": 775.68
+        },
+        {
+          "vehicle": "vehicle.utility_cart",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 13486,
+          "worst_peak_day_seconds": 17667,
+          "worst_peak_day_fuel": 100.352
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 1,
+          "peak_day_p95_seconds": 19322,
+          "worst_peak_day_seconds": 28334,
+          "worst_peak_day_fuel": 547.84
+        },
+        {
+          "vehicle": "vehicle.freight_truck",
+          "items_per_slot": 16,
+          "peak_day_p95_seconds": 7137,
+          "worst_peak_day_seconds": 8929,
+          "worst_peak_day_fuel": 159.744
+        }
+      ]
+    }
+  ],
+  "fluid_demand": [
+    {
+      "players": 1,
+      "resources": [
+        {
+          "id": "resource.water",
+          "total_L": 108,
+          "peak_day_L": 84
+        },
+        {
+          "id": "resource.crude_oil",
+          "total_L": 132,
+          "peak_day_L": 96
+        }
+      ]
+    },
+    {
+      "players": 4,
+      "resources": [
+        {
+          "id": "resource.water",
+          "total_L": 112,
+          "peak_day_L": 84
+        },
+        {
+          "id": "resource.crude_oil",
+          "total_L": 148,
+          "peak_day_L": 100
+        }
+      ]
+    },
+    {
+      "players": 8,
+      "resources": [
+        {
+          "id": "resource.water",
+          "total_L": 120,
+          "peak_day_L": 84
+        },
+        {
+          "id": "resource.crude_oil",
+          "total_L": 172,
+          "peak_day_L": 100
+        }
+      ]
+    }
+  ],
+  "row_columns": [
+    "extent",
+    "mask",
+    "seed",
+    "players",
+    "alt_sulfur",
+    "policy",
+    "required_sites",
+    "placed",
+    "packed",
+    "resilient",
+    "fragile_resources",
+    "issues",
+    "worst_path_m",
+    "nearest_gap_m",
+    "nearest_ratio",
+    "haul"
+  ],
+  "haul_columns": [
+    "vehicle_id",
+    "items_per_slot",
+    "peak_day_seconds",
+    "peak_day",
+    "peak_hub",
+    "max_day_fuel_units",
+    "worst_hub_total_seconds"
+  ],
+  "row_shards": [
+    "planning/staged-geography-results/rows-1.json",
+    "planning/staged-geography-results/rows-2.json",
+    "planning/staged-geography-results/rows-3.json",
+    "planning/staged-geography-results/rows-4.json"
+  ],
+  "sample_layouts_path": "planning/staged-geography-results/sample-layouts.json"
+}
