@@ -1,0 +1,77 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_starter_throughput",
+  "input_commit": "d2470a6683f73e8cd5c1d5e633009706ecb30858",
+  "inputs": [
+    {
+      "path": "planning/industrial-catalog.v0.1.json",
+      "blob": "feee02107e1abe095ffa35ad94b1cadc85e44b2c"
+    },
+    {
+      "path": "planning/world-catalog.v0.1.json",
+      "blob": "7bb2563e97108ca3d94f242209f7027e1b49ce8a"
+    },
+    {
+      "path": "planning/first-playable-balance.v0.1.json",
+      "blob": "4cdf9100375a842e3168f34876fa1bf1561fb846"
+    },
+    {
+      "path": "planning/operating-cost-fixture.v0.1.json",
+      "blob": "375379dd5c09425cf7b137b8e93f7af724c52c8b"
+    }
+  ],
+  "days": 30,
+  "cohorts": [
+    1,
+    4,
+    8
+  ],
+  "session_seconds": [
+    900,
+    1800
+  ],
+  "coal_per_player_day": [
+    40,
+    60
+  ],
+  "layouts": [
+    {
+      "id": "single_serial",
+      "smelters": 1,
+      "assemblers": 1,
+      "extractors": 1,
+      "workbenches": 1,
+      "parallel": false
+    },
+    {
+      "id": "single_parallel",
+      "smelters": 1,
+      "assemblers": 1,
+      "extractors": 1,
+      "workbenches": 1,
+      "parallel": true
+    },
+    {
+      "id": "double_parallel",
+      "smelters": 2,
+      "assemblers": 2,
+      "extractors": 2,
+      "workbenches": 2,
+      "parallel": true
+    }
+  ],
+  "warehouse_slots": 12,
+  "targets_per_player_day": {
+    "component.mechanical_parts": 30,
+    "component.basic_circuit": 30,
+    "material.iron_ingot": 30
+  },
+  "notes": [
+    "30 days of post-capital operation using M6 recipes only; not the bounded M6 map or a claim of supported population. All machinery already built, no research or construction in this run. Extra machine direct cost and footprint reported, not debited from opening source. No offline progress.",
+    "Targets consume 120 iron ore/player/day before rounding; copper 30/player/day before rounding, previously unpriced operating input. Prior 40 coal/player/day is tested as finite initial campaign source cap, alongside 60. Not additive to prior input-only ledger.",
+    "Finite initial aggregate deposits iron=120*players*days, copper=32*players*days, coal=policy*players*days. No replenishment. These are abstract pools, not proved accessible map sites. Exact action yields, allow final partial source action explicitly. Manual coal/copper gathering, automated iron extraction only. No transport/repair/worker travel.",
+    "12 hypothetical shared warehouse slots, typed catalog stack limits; reserve output space including concurrent jobs before input debit, accounting for freed input slots; no machine buffer modeled. Opening warehouse empty, no free startup coal. One manual worker per player, manual gathers and wire crafting compete; machine processing autonomous. All machine jobs must fit remaining session; no boundary carry of jobs.",
+    "Event-based deterministic scheduler, priority coal then copper then extraction then smelter iron/copper then wire then parts/circuits; output delivered at completion oldest order first. Reserve generator coal cycle from stock before powered job starts if existing remainder is zero; decrement one shared cycle per elapsed second with any powered demand; cap 10kW and no idle fuel charge. If cycle expires mid-job, fuel must be available or stop progress; scheduler conservatively reserves enough coal for maximum remaining powered-job duration at admission, including active jobs. No free power or double charge. No optimality guarantee.",
+    "No belt/transfer delay, depot geometry, player skill, extraction access, ownership or actual hardware. Opening source budgets and session lengths are experimental choices; generator policy not accepted."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": "0.1",
+  "status": "executed_synthetic_not_runtime",
+  "input_commit": "d2470a6683f73e8cd5c1d5e633009706ecb30858",
+  "summary": [
+    {
+      "layout": "single_serial",
+      "total": 12,
+      "pass": 0,
+      "finished": 0,
+      "max_kw": 0,
+      "max_slots": 12
+    },
+    {
+      "layout": "single_parallel",
+      "total": 12,
+      "pass": 0,
+      "finished": 0,
+      "max_kw": 0,
+      "max_slots": 12
+    },
+    {
+      "layout": "double_parallel",
+      "total": 12,
+      "pass": 0,
+      "finished": 0,
+      "max_kw": 0,
+      "max_slots": 12
+    }
+  ],
+  "capital": [
+    {
+      "layout": "single_serial",
+      "counts": {
+        "machine.smelter": 1,
+        "machine.extractor": 1,
+        "machine.assembler": 1,
+        "machine.workbench": 1,
+        "machine.generator": 1
+      },
+      "direct_construction_cost": {
+        "resource.stone": 16,
+        "resource.scrap": 17,
+        "resource.wood": 8,
+        "material.iron_ingot": 22,
+        "component.wire": 10
+      },
+      "bare_machine_footprint_m2": 72
+    },
+    {
+      "layout": "single_parallel",
+      "counts": {
+        "machine.smelter": 1,
+        "machine.extractor": 1,
+        "machine.assembler": 1,
+        "machine.workbench": 1,
+        "machine.generator": 1
+      },
+      "direct_construction_cost": {
+        "resource.stone": 16,
+        "resource.scrap": 17,
+        "resource.wood": 8,
+        "material.iron_ingot": 22,
+        "component.wire": 10
+      },
+      "bare_machine_footprint_m2": 72
+    },
+    {
+      "layout": "double_parallel",
+      "counts": {
+        "machine.smelter": 2,
+        "machine.extractor": 2,
+        "machine.assembler": 2,
+        "machine.workbench": 2,
+        "machine.generator": 1
+      },
+      "direct_construction_cost": {
+        "resource.stone": 32,
+        "resource.scrap": 30,
+        "resource.wood": 16,
+        "material.iron_ingot": 36,
+        "component.wire": 16
+      },
+      "bare_machine_footprint_m2": 128
+    }
+  ],
+  "notes": [
+    "30 days of post-capital operation using M6 recipes only; not the bounded M6 map or a claim of supported population. All machinery already built, no research or construction in this run. Extra machine direct cost and footprint reported, not debited from opening source. No offline progress.",
+    "Targets consume 120 iron ore/player/day before rounding; copper 30/player/day before rounding, previously unpriced operating input. Prior 40 coal/player/day is tested as finite initial campaign source cap, alongside 60. Not additive to prior input-only ledger.",
+    "Finite initial aggregate deposits iron=120*players*days, copper=32*players*days, coal=policy*players*days. No replenishment. These are abstract pools, not proved accessible map sites. Exact action yields, allow final partial source action explicitly. Manual coal/copper gathering, automated iron extraction only. No transport/repair/worker travel.",
+    "12 hypothetical shared warehouse slots, typed catalog stack limits; reserve output space including concurrent jobs before input debit, accounting for freed input slots; no machine buffer modeled. Opening warehouse empty, no free startup coal. One manual worker per player, manual gathers and wire crafting compete; machine processing autonomous. All machine jobs must fit remaining session; no boundary carry of jobs.",
+    "Event-based deterministic scheduler, priority coal then copper then extraction then smelter iron/copper then wire then parts/circuits; output delivered at completion oldest order first. Reserve generator coal cycle from stock before powered job starts if existing remainder is zero; decrement one shared cycle per elapsed second with any powered demand; cap 10kW and no idle fuel charge. If cycle expires mid-job, fuel must be available or stop progress; scheduler conservatively reserves enough coal for maximum remaining powered-job duration at admission, including active jobs. No free power or double charge. No optimality guarantee.",
+    "No belt/transfer delay, depot geometry, player skill, extraction access, ownership or actual hardware. Opening source budgets and session lengths are experimental choices; generator policy not accepted."
+  ],
+  "row_shards": [
+    "planning/starter-throughput-results/rows-1.json",
+    "planning/starter-throughput-results/rows-2.json",
+    "planning/starter-throughput-results/rows-3.json"
+  ]
+}
