@@ -133,3 +133,7 @@ Candidate definitions only; no production lock or implementation evidence.
 - [42 AI production capabilities and resources](docs/42_AI_PRODUCTION_CAPABILITY_AND_RESOURCE_CONTRACT_v0.1.md), [capability registry](planning/capabilities.v0.1.json).
 - [43 Production work-package graph](docs/43_PRODUCTION_WORK_PACKAGE_DEPENDENCY_GRAPH_v0.1.md), [work-package registry](planning/work-packages.v0.1.json).
 - [Incremental source index](planning/source-index/increment-v0.11-manifest.json). Draft only; no production authorized.
+
+- [44 Asset ownership and deliverable slots](docs/44_ASSET_OWNERSHIP_AND_DELIVERABLE_SLOTS_v0.1.md), [asset ownership registry](planning/asset-ownership.v0.1.json).
+- [45 Requirements normalization pilot](docs/45_REQUIREMENTS_NORMALIZATION_PILOT_v0.1.md), [requirement register v0.2](planning/requirements.v0.2.json).
+- [Autonomy addendum v0.12](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.12.md).

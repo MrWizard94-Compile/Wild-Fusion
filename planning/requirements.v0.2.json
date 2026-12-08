@@ -1,0 +1,2372 @@
+{
+  "schema_version": "0.2",
+  "baseline": "aa09c088e8ac7d8a374cd2216796ace921654a75",
+  "status": "partial_semantic_review_not_accepted",
+  "requirements": [
+    {
+      "id": "R-001",
+      "statement": "AI-only production; no routine human decision after freeze",
+      "source": "21 operating contract; charter 0.2 §13",
+      "gate": "PLAN-010",
+      "acceptance": "A fresh agent completes each delegated dry-run without director guidance",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-PLAN-AUTONOMY",
+        "T-CAPABILITY"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-3",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 3,
+          "excerpt": "**Director requirement:** All production work is AI-executed. Once the complete plan is approved, no routine human direction shall be required."
+        },
+        {
+          "source_id": "SRC-2808f5585408-6",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 6,
+          "excerpt": "The approved plan is the studio's executable authority. AI performs design, programming, assets, animation, audio/music, QA, build engineering, documentation and operational preparation. Roles are work packages, not assumptions about headcount or persistent agents. The director approves the completed plan once, including scope, quality targets, resource limits and decision delegation. Thereafter agents close delegated DDRs and ADRs on evidence without human approval at each milestone. This replaces the repeated-owner-approval model only when adopted in a reconciled charter and final plan. Until then existing authority applies."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-5",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 5,
+          "excerpt": "After the plan is complete, a newly initialized AI must be able to derive its next task, retrieve authoritative context, produce outputs, check them, resolve delegated decisions, and hand off without asking the director. A static prose library is insufficient. Maintain a machine-readable registry alongside canonical Markdown; future schema/tooling choice is itself delegated and validated."
+        }
+      ],
+      "trace_status": "partial_exact_anchors"
+    },
+    {
+      "id": "R-002",
+      "statement": "Plan and scope freeze before game code",
+      "source": "charter 0.2 §16; 25",
+      "gate": "PLAN-010",
+      "acceptance": "Gate verifies all prerequisites and no implementation authorization before freeze",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-PLAN-FREEZE"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-6",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 6,
+          "excerpt": "The approved plan is the studio's executable authority. AI performs design, programming, assets, animation, audio/music, QA, build engineering, documentation and operational preparation. Roles are work packages, not assumptions about headcount or persistent agents. The director approves the completed plan once, including scope, quality targets, resource limits and decision delegation. Thereafter agents close delegated DDRs and ADRs on evidence without human approval at each milestone. This replaces the repeated-owner-approval model only when adopted in a reconciled charter and final plan. Until then existing authority applies."
+        },
+        {
+          "source_id": "SRC-2808f5585408-30",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 30,
+          "excerpt": "Before autonomous production: all required features enumerated; authority reconciled; release scope and budgets established; every open question has a resolution rule/default/test/fallback; all deliverables have IDs and acceptance gates; dependencies form a DAG; agents have tested access to required tools; scope and quality gates cannot be bypassed. External legal, spend and platform authorizations are collected in advance where possible. No claim of guaranteed zero human contact in an inaccessible or changed external environment."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-31",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 31,
+          "excerpt": "| PLAN-010 | Single consolidated approval/freeze; record delegated authority | 009 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-33",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 33,
+          "excerpt": "Planning dry-run: give fresh agent only repository and WP ID; require it to recover context, identify dependencies, resolve a mock ambiguity, reject invalid evidence, simulate an integration conflict, and identify next ready WP without a chat history. Repeat for design, code, asset, QA and release packages. Test intentionally missing tool, inconsistent spec, failed performance gate and blocked external authorization. Fail if routine questions require director intervention. Do not write game code in this planning pass."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-39",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 39,
+          "excerpt": "This document defines the path toward autonomous execution, not completion of the registry or authorization to build. The current planning baseline lacks exact final content counts, accepted quality thresholds, fully enumerated packages, evaluated tools and delegated decision rules. Close these before declaring plan complete. No false claim that a plan can eliminate every future uncertainty; it must prescribe handling for uncertainty."
+        }
+      ],
+      "trace_status": "partial_exact_anchors"
+    },
+    {
+      "id": "R-003",
+      "statement": "No fabricated evidence or self-review represented as independent",
+      "source": "21; 24",
+      "gate": "ALL",
+      "acceptance": "Evidence records link raw outputs, actor/reviewer and hashes; negative fixture rejected",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-PLAN-AUTONOMY",
+        "T-EVIDENCE"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-8",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 8,
+          "excerpt": "Human playtesters are optional external evidence, not production labor. If unavailable, record the limitation; synthetic sessions cannot establish real audience satisfaction. No agent may represent unavailable perception, tooling, test results, purchases, credentials or permissions as available. No paid services or public distribution are authorized here. Approval of a plan does not override account permissions, law, safety, or platform requirements."
+        },
+        {
+          "source_id": "SRC-2808f5585408-15",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 15,
+          "excerpt": "5. For cross-system or irreversible choices, create an ADR/DDR candidate, test alternatives in isolation, have a different review invocation challenge evidence and downstream impacts, then accept if all preauthorized gates pass. Inconclusive results trigger the specified bounded retry/alternate approach."
+        },
+        {
+          "source_id": "SRC-2808f5585408-19",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 19,
+          "excerpt": "Virtual producer maintains dependency DAG and readiness; design agent specifies player rules; architect owns candidate interfaces; engineering agents implement; art/audio agents create editable source and game-ready outputs; UX agent specifies every UI state; test agent creates independent normal/adversarial/regression tests; integration agent verifies combined changes; release agent packages and checks evidence. Reviewers must examine the actual diff and reproduce critical checks. Distinct invocations are not statistically independent by default. Never certify self-review as independent."
+        },
+        {
+          "source_id": "SRC-cf6987fc0f9c-23",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 23,
+          "excerpt": "A test record contains requirement/test IDs, baseline commit, build/content hashes, environment, scenario seed, commands, raw output, observed metrics, expected threshold, pass/fail/inconclusive, reviewer and defects. A different review invocation reruns critical checks from clean state. Capture actual failures, not just summary text. No skipped, quarantined or flaky mandatory test counts as pass."
+        }
+      ],
+      "trace_status": "partial_exact_anchors"
+    },
+    {
+      "id": "R-004",
+      "statement": "First playable remains one biome, compact region and bounded catalog",
+      "source": "02 §3,6",
+      "gate": "M6",
+      "acceptance": "Content manifest rejects all excluded families; 2–4 real network clients verified",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-STARTER-SCOPE",
+        "T-FIRST-LOOP",
+        "T-WORLD-SEED"
+      ],
+      "source_anchors": [],
+      "trace_status": "prior_section_reference_only"
+    },
+    {
+      "id": "R-005",
+      "statement": "Server authoritative valuable transactions",
+      "source": "05 §5,8; 20 §3",
+      "gate": "M2",
+      "acceptance": "Invalid client request, replay and concurrent mutations cannot invent state",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-NETWORK",
+        "T-TRANSACTIONS",
+        "T-PLAYER",
+        "T-SOCIETY",
+        "T-TRADE",
+        "T-CONFLICT",
+        "T-CONTROL",
+        "T-SERVER-PERF"
+      ],
+      "source_anchors": [],
+      "trace_status": "prior_section_reference_only"
+    },
+    {
+      "id": "R-006",
+      "statement": "Unique ownership and no resource loss/duplication in normal operations",
+      "source": "05 §5; 20 §3",
+      "gate": "M3",
+      "acceptance": "Property tests for transfer, production, retry, blockage and removal",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-NETWORK",
+        "T-TRANSACTIONS",
+        "T-BUILD",
+        "T-POWER",
+        "T-ECONOMY",
+        "T-LOGISTICS",
+        "T-FLUID",
+        "T-FAUNA",
+        "T-CARGO",
+        "T-TRADE",
+        "T-RAIL"
+      ],
+      "source_anchors": [],
+      "trace_status": "prior_section_reference_only"
+    },
+    {
+      "id": "R-007",
+      "statement": "Durable snapshot/journal or proven equivalent",
+      "source": "05 §9; 03 POT-05",
+      "gate": "M4",
+      "acceptance": "Crash at every declared commit boundary, restore valid committed state",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-SAVE-CRASH"
+      ],
+      "source_anchors": [],
+      "trace_status": "prior_section_reference_only"
+    },
+    {
+      "id": "R-008",
+      "statement": "Core progression not dependent on rival monopoly or PvP",
+      "source": "01 §10; 09 §5; 10 §9",
+      "gate": "M7",
+      "acceptance": "Seeded alternate source paths and solo journey through core tiers",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-ECONOMY",
+        "T-WORLD-SEED",
+        "T-FLUID",
+        "T-SOCIETY",
+        "T-PROJECTS",
+        "T-PLAY-JOURNEY"
+      ],
+      "source_anchors": [],
+      "trace_status": "prior_section_reference_only"
+    },
+    {
+      "id": "R-009",
+      "statement": "Industrial automation central; useful payoff",
+      "source": "01 G1; 02 §7; 04 §4",
+      "gate": "M6",
+      "acceptance": "New player automates part output and expands factory",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-FIRST-LOOP",
+        "T-POWER",
+        "T-ECONOMY",
+        "T-PROJECTS",
+        "T-PLAY-JOURNEY"
+      ],
+      "source_anchors": [],
+      "trace_status": "prior_section_reference_only"
+    },
+    {
+      "id": "R-010",
+      "statement": "Status feedback explains blockers and actions",
+      "source": "11 §7–8; 19 §4",
+      "gate": "M6",
+      "acceptance": "Seed input/power/output faults; resolve through UI",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-DIAGNOSTICS",
+        "T-LOGISTICS",
+        "T-ROUTES",
+        "T-CONTROL",
+        "T-UX-ACCESS"
+      ],
+      "source_anchors": [],
+      "trace_status": "prior_section_reference_only"
+    },
+    {
+      "id": "R-011",
+      "statement": "Placement atomic, permissions server-side",
+      "source": "14 §4; 02 §9",
+      "gate": "M6",
+      "acceptance": "Concurrent overlap/retry/disconnect leaves one valid build and cost",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-BUILD"
+      ],
+      "source_anchors": [],
+      "trace_status": "prior_section_reference_only"
+    },
+    {
+      "id": "R-012",
+      "statement": "No routine total wipe/default profile indefinite lockout",
+      "source": "10 §8; 15 §8–9",
+      "gate": "M8",
+      "acceptance": "Offline defender, new player, group-size and recovery tests",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-CONFLICT"
+      ],
+      "source_anchors": [],
+      "trace_status": "prior_section_reference_only"
+    },
+    {
+      "id": "R-013",
+      "statement": "Region handoff preserves single owner",
+      "source": "16 §12; 20 §3",
+      "gate": "M7",
+      "acceptance": "Crash and duplicate request at each handoff stage",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-CARGO",
+        "T-RAIL",
+        "T-ROUTES"
+      ],
+      "source_anchors": [],
+      "trace_status": "prior_section_reference_only"
+    },
+    {
+      "id": "R-014",
+      "statement": "Hazards telegraph and provide mitigation",
+      "source": "17 §7; 19 §7",
+      "gate": "M7",
+      "acceptance": "Warning, countermeasure and recovery tested; propagation bounded",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-FAUNA",
+        "T-HAZARD"
+      ],
+      "source_anchors": [],
+      "trace_status": "prior_section_reference_only"
+    },
+    {
+      "id": "R-015",
+      "statement": "Accessibility baseline is mandatory",
+      "source": "19 §9; 11 §13",
+      "gate": "M6+",
+      "acceptance": "Remap, scale, captions, non-color-only cues, reduced motion persist",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-PLAYER",
+        "T-DIAGNOSTICS",
+        "T-UX-ACCESS"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-cf6987fc0f9c-16",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 16,
+          "excerpt": "| Accessibility | Task completion with remapping, scaling, reduced motion, non-color/audio-only cues and supported resolution/input modes |"
+        }
+      ],
+      "trace_status": "partial_exact_anchors"
+    },
+    {
+      "id": "R-016",
+      "statement": "All launch assets real, usable, original/rights-cleared",
+      "source": "12 §9; 23; 24",
+      "gate": "M9",
+      "acceptance": "Source/export manifests, runtime capture, rights and quality review",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-ASSET-QUALITY",
+        "T-CONTENT",
+        "T-CREATIVE"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-7ff57c2bd2ee-5",
+          "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+          "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+          "line": 5,
+          "excerpt": "Brief → controlled generation → editable source → technical validation → import → runtime capture → independent art/audio review → revision → accepted manifest. Generate assets in coherent batches using approved style bible and shared materials/scale conventions. A concept image is not a usable mesh. A synthetic image is not proof of runtime rendering. Never inflate asset counts with empty placeholders or near-identical variants."
+        },
+        {
+          "source_id": "SRC-7ff57c2bd2ee-18",
+          "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+          "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+          "line": 18,
+          "excerpt": "Every asset manifest records ID, owner WP, generator/tool/version when available, input/reference rights, source and output hashes, dimensions, unit scale, LOD/collision/rig/material specs, runtime budget, screenshot/audio evidence, revisions, allowed use, license/attribution and dependencies. Uncertain rights block release; do not copy existing game content or imply exclusivity unsupported by applicable terms."
+        },
+        {
+          "source_id": "SRC-cf6987fc0f9c-10",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 10,
+          "excerpt": "| Visual coherence | Actual runtime captures for all reference scenes; no missing/temporary assets; consistent lighting/materials/animation |"
+        },
+        {
+          "source_id": "SRC-cf6987fc0f9c-18",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 18,
+          "excerpt": "| Content | All mandatory ledger IDs accepted, localization complete for declared languages, rights verified, no unreachable progression |"
+        }
+      ],
+      "trace_status": "partial_exact_anchors"
+    },
+    {
+      "id": "R-017",
+      "statement": "No critical data-loss/security/progression blocker at release",
+      "source": "06 M11; 24",
+      "gate": "1.0",
+      "acceptance": "All mandatory fault, security and progression suites pass",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-SOAK",
+        "T-OPERATIONS",
+        "T-RELEASE"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-cf6987fc0f9c-14",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 14,
+          "excerpt": "| Persistence | Crash injection, transaction invariants, migration and restore drills; no known unresolved critical loss/duplication |"
+        },
+        {
+          "source_id": "SRC-cf6987fc0f9c-28",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 28,
+          "excerpt": "M6 first playable; M7/M8 alpha system expansion; M9 feature/content complete with all required ledgers; M10 closed beta with stability/security/usability and recovery evidence; M11 release candidate; explicit 1.0 gate separate from Early Access. Release candidate may be produced autonomously under delegated authority; actual publishing requires pre-authorized account access, legal/commercial and operational policies. No public release claim while a required external condition is missing. Zero known critical defects; severe defects block unless their preauthorized classification and remediation rule explicitly permits a non-release milestone."
+        }
+      ],
+      "trace_status": "partial_exact_anchors"
+    },
+    {
+      "id": "R-018",
+      "statement": "Performance measured, no untested claims",
+      "source": "03 §7; 05 §16",
+      "gate": "M5+",
+      "acceptance": "Hardware, scene, settings, workload, p95/p99, raw results",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-POT-ENGINE",
+        "T-CLIENT-PERF",
+        "T-SERVER-PERF",
+        "T-SOAK"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-cf6987fc0f9c-13",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 13,
+          "excerpt": "| Performance | Measured frame-time distributions, memory, load time, server cadence, bandwidth, hardware/settings/workload and soak tests |"
+        },
+        {
+          "source_id": "SRC-cf6987fc0f9c-20",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 20,
+          "excerpt": "Set numerical targets for frame time, latency, memory, server load, crash/soak duration, usability and asset quality during planning/PoT, with exact workload and measurement protocol. Existing 02/03 targets remain provisional. Record mandatory minima, stretch goals, and evaluation rules. A failed mandatory gate cannot be waived by averaging another score. Distinguish evidence from expectation."
+        }
+      ],
+      "trace_status": "partial_exact_anchors"
+    },
+    {
+      "id": "R-019",
+      "statement": "Stable IDs, versioned content and migration",
+      "source": "12 §3,8; 05 §10",
+      "gate": "M3",
+      "acceptance": "Invalid IDs fail build; old saves migrate or fail safely",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-SAVE-CRASH",
+        "T-CONTENT"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-a6b09e20e060-17",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 17,
+          "excerpt": "Use stable IDs and versioned schemas; generated views cannot overwrite canonical accepted decisions. Verify no orphan references, cycles in task/gate DAG, duplicated IDs, contradictory accepted rules, missing tests, unclassified release features, unresolved external dependencies, missing rights or placeholders. Distinguish semantic content cycles from task dependencies; production loops can be valid but positive output without input is not. Machine-readable validation is required before plan freeze, not claimed implemented here."
+        }
+      ],
+      "trace_status": "partial_exact_anchors"
+    },
+    {
+      "id": "R-020",
+      "statement": "Operational backup, restore and rollback",
+      "source": "18 §7–8; 24",
+      "gate": "M10",
+      "acceptance": "Independent restore and update/rollback drill",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-OPERATIONS"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-cf6987fc0f9c-17",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 17,
+          "excerpt": "| Release operations | Clean install/update/uninstall, server package, version compatibility, backup rollback, support/admin docs and incident rehearsal |"
+        },
+        {
+          "source_id": "SRC-cf6987fc0f9c-31",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 31,
+          "excerpt": "Preserve last known good artifacts, versioned data and rollback scripts. Reproduce defect, classify severity, fix root cause, add regression, retest dependent systems and update evidence. On failed integration roll back/quarantine only affected package; never erase unrelated accepted history. A production gate opens when mandatory evidence is current and all dependencies accepted, not when a date arrives."
+        }
+      ],
+      "trace_status": "partial_exact_anchors"
+    },
+    {
+      "id": "R-021",
+      "statement": "Separate 1.0 completion from Early Access",
+      "source": "24; charter 0.2 §17",
+      "gate": "1.0",
+      "acceptance": "All frozen feature/content/asset gates passed; no missing advertised content",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-PLAN-FREEZE",
+        "T-RELEASE"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-cf6987fc0f9c-28",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 28,
+          "excerpt": "M6 first playable; M7/M8 alpha system expansion; M9 feature/content complete with all required ledgers; M10 closed beta with stability/security/usability and recovery evidence; M11 release candidate; explicit 1.0 gate separate from Early Access. Release candidate may be produced autonomously under delegated authority; actual publishing requires pre-authorized account access, legal/commercial and operational policies. No public release claim while a required external condition is missing. Zero known critical defects; severe defects block unless their preauthorized classification and remediation rule explicitly permits a non-release milestone."
+        }
+      ],
+      "trace_status": "partial_exact_anchors"
+    },
+    {
+      "id": "R-022",
+      "statement": "Git history preserved and published",
+      "source": "charter 0.2 §13; 21",
+      "gate": "ALL",
+      "acceptance": "Verified remote main/staging only; no dangling PR or destructive rewrite",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-GIT"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-24",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 24,
+          "excerpt": "Parallel WPs must have disjoint write sets or explicit integration leases. Read current head at start and before integration, reconcile changes, run affected plus cross-system regression checks, publish accepted commits and record evidence. No force-overwrite, unreviewed dependency changes, secret exposure or dangling PRs; follow the approved branch policy. WPAI Constitution adoption is not assumed under charter §13; reconcile governance before production."
+        }
+      ],
+      "trace_status": "partial_exact_anchors"
+    },
+    {
+      "id": "R-023",
+      "statement": "No unauthorized spending/publication",
+      "source": "21; charter 0.2 §13",
+      "gate": "ALL",
+      "acceptance": "Capability and authorization check; produce private release-ready fallback",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-PLAN-FREEZE",
+        "T-ADMIN",
+        "T-RELEASE",
+        "T-CAPABILITY"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-8",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 8,
+          "excerpt": "Human playtesters are optional external evidence, not production labor. If unavailable, record the limitation; synthetic sessions cannot establish real audience satisfaction. No agent may represent unavailable perception, tooling, test results, purchases, credentials or permissions as available. No paid services or public distribution are authorized here. Approval of a plan does not override account permissions, law, safety, or platform requirements."
+        },
+        {
+          "source_id": "SRC-2808f5585408-16",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 16,
+          "excerpt": "6. When no compliant option exists, quarantine the package, retain the last verified baseline, continue independent work and log the blocking constraint. Do not weaken scope, delete tests or invent evidence to continue. Only external permissions, actual lack of capability/budget, or irreconcilable hard constraints may require human intervention; consolidate these rather than asking routine design questions."
+        },
+        {
+          "source_id": "SRC-cf6987fc0f9c-28",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 28,
+          "excerpt": "M6 first playable; M7/M8 alpha system expansion; M9 feature/content complete with all required ledgers; M10 closed beta with stability/security/usability and recovery evidence; M11 release candidate; explicit 1.0 gate separate from Early Access. Release candidate may be produced autonomously under delegated authority; actual publishing requires pre-authorized account access, legal/commercial and operational policies. No public release claim while a required external condition is missing. Zero known critical defects; severe defects block unless their preauthorized classification and remediation rule explicitly permits a non-release milestone."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-36",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 36,
+          "excerpt": "Measure accepted outputs per generation/review cycle, cost, tool availability and rework before estimating delivery. Plan for infrastructure/hosting/storage, service terms, original asset rights, distribution, privacy, moderation, support and shutdown/archival. Compare local/self-hosted vs managed hosting, free vs paid distribution, Early Access vs direct 1.0; final choices require preauthorized ceilings and objective selection rules. No actual expenditure or legal assent authorized. Plan must state what is impossible with current access and what fallback is acceptable."
+        }
+      ],
+      "trace_status": "partial_exact_anchors"
+    },
+    {
+      "id": "R-024",
+      "statement": "No arbitrary executable modding without proven sandbox",
+      "source": "12 §15; D-16",
+      "gate": "POST-1.0",
+      "acceptance": "Threat-model/security tests and explicit scope acceptance",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-MODDING"
+      ],
+      "source_anchors": [],
+      "trace_status": "prior_section_reference_only"
+    },
+    {
+      "id": "R-025",
+      "statement": "No irreversible unlogged admin grants",
+      "source": "18 §6; D-34",
+      "gate": "M10",
+      "acceptance": "All mutation audit records; unauthorized grant rejected",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-ADMIN"
+      ],
+      "source_anchors": [],
+      "trace_status": "prior_section_reference_only"
+    },
+    {
+      "id": "R-026",
+      "statement": "No unsupported subjective human satisfaction claims",
+      "source": "21; 24",
+      "gate": "ALL",
+      "acceptance": "Distinguish agent task evidence from actual external playtest feedback",
+      "status": "candidate_normalized",
+      "verification": "unassigned",
+      "test_families": [
+        "T-PLAN-AUTONOMY",
+        "T-EVIDENCE",
+        "T-PLAY-JOURNEY"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-8",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 8,
+          "excerpt": "Human playtesters are optional external evidence, not production labor. If unavailable, record the limitation; synthetic sessions cannot establish real audience satisfaction. No agent may represent unavailable perception, tooling, test results, purchases, credentials or permissions as available. No paid services or public distribution are authorized here. Approval of a plan does not override account permissions, law, safety, or platform requirements."
+        },
+        {
+          "source_id": "SRC-7ff57c2bd2ee-24",
+          "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+          "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+          "line": 24,
+          "excerpt": "Test end-to-end toolchain on one representative asset per family before committing volume. Track acceptance yield, failed generations, repair time, source editability, export/import failures, and integration rework. If generation cannot produce production-ready geometry, rigging or audio, use an approved alternative procedural/agent-driven toolchain; do not downgrade final assets to temporary stand-ins. Batch size expands only after consistent passing results. Preserve rejected work and reasons. Final subjective quality judgments need explicit evidence and limitations; no model-generated praise substitutes for runtime inspection."
+        },
+        {
+          "source_id": "SRC-cf6987fc0f9c-25",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 25,
+          "excerpt": "Automated suites: unit, property, integration, replay, deterministic economy simulation, fuzz/adversarial server requests, fault injection, save migration, network impairment, synthetic-client scale, visual regression, accessibility checks, installation and rollback. Agent playthroughs exercise routes and find defects; human-player enjoyment remains unverified unless real feedback exists. If a tool cannot see or hear actual output, route to a capable evaluator and withhold subjective acceptance."
+        }
+      ],
+      "trace_status": "partial_exact_anchors"
+    },
+    {
+      "id": "R-027",
+      "statement": "Use accepted requirement and current baseline before resolving any delegated choice",
+      "test_families": [
+        "T-PLAN-AUTONOMY"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-11",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 11,
+          "excerpt": "1. Read accepted plan, requirement registry, latest decision records and current baseline. Identify the question and affected requirements."
+        },
+        {
+          "source_id": "SRC-2808f5585408-12",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 12,
+          "excerpt": "2. Apply an explicit accepted requirement; never reopen it for convenience."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-028",
+      "statement": "Discard hard-gate-failing options; score remaining on evidence and deterministic tie-break",
+      "test_families": [
+        "T-PLAN-AUTONOMY"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-13",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 13,
+          "excerpt": "3. If a delegated choice remains, enumerate feasible options and evaluate the specified mandatory gates and scoring rule. Discard gate failures. Use evidence, not preference. For equal scores use lowest lifecycle risk, then lowest cost/rework, then the registered default; if still equal choose the stable lexical option ID."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-029",
+      "statement": "Log reversible low-impact decisions with expiry/revisit trigger",
+      "test_families": [
+        "T-PLAN-AUTONOMY"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-14",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 14,
+          "excerpt": "4. For an unanticipated but reversible low-impact choice, choose the smallest compatible implementation meeting all acceptance criteria; log a local decision and expiry/revisit trigger."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-030",
+      "statement": "Cross-system or irreversible decision requires isolated alternative evidence and distinct review",
+      "test_families": [
+        "T-PLAN-AUTONOMY",
+        "T-EVIDENCE"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-15",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 15,
+          "excerpt": "5. For cross-system or irreversible choices, create an ADR/DDR candidate, test alternatives in isolation, have a different review invocation challenge evidence and downstream impacts, then accept if all preauthorized gates pass. Inconclusive results trigger the specified bounded retry/alternate approach."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-031",
+      "statement": "Quarantine infeasible packages, retain last verified baseline and continue independent work without weakening gates",
+      "test_families": [
+        "T-PLAN-AUTONOMY",
+        "T-EVIDENCE"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-16",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 16,
+          "excerpt": "6. When no compliant option exists, quarantine the package, retain the last verified baseline, continue independent work and log the blocking constraint. Do not weaken scope, delete tests or invent evidence to continue. Only external permissions, actual lack of capability/budget, or irreconcilable hard constraints may require human intervention; consolidate these rather than asking routine design questions."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-032",
+      "statement": "Review actual diff and reproduce critical checks in distinct invocation",
+      "test_families": [
+        "T-EVIDENCE"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-19",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 19,
+          "excerpt": "Virtual producer maintains dependency DAG and readiness; design agent specifies player rules; architect owns candidate interfaces; engineering agents implement; art/audio agents create editable source and game-ready outputs; UX agent specifies every UI state; test agent creates independent normal/adversarial/regression tests; integration agent verifies combined changes; release agent packages and checks evidence. Reviewers must examine the actual diff and reproduce critical checks. Distinct invocations are not statistically independent by default. Never certify self-review as independent."
+        },
+        {
+          "source_id": "SRC-cf6987fc0f9c-23",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 23,
+          "excerpt": "A test record contains requirement/test IDs, baseline commit, build/content hashes, environment, scenario seed, commands, raw output, observed metrics, expected threshold, pass/fail/inconclusive, reviewer and defects. A different review invocation reruns critical checks from clean state. Capture actual failures, not just summary text. No skipped, quarantined or flaky mandatory test counts as pass."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-033",
+      "statement": "Every task packet has pinned baseline, dependencies, requirements, inputs, writes, outputs, budget, tests, rollback and reviewer",
+      "test_families": [
+        "T-PLAN-AUTONOMY",
+        "T-PLAN-FREEZE"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-22",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 22,
+          "excerpt": "Each WP contains ID, baseline SHA, milestone, dependencies, authoritative requirement IDs, inputs, allowed write paths, forbidden changes, outputs and formats, resource ceiling, acceptance commands, required visual/audio/runtime evidence, retry budget, rollback procedure and reviewer role. Lifecycle: proposed → ready → assigned → produced → self-tested → independently reviewed → integrated → verified → accepted, or blocked/rejected/superseded. Acceptance requires artifact hashes, actual test results and integrated commit. A prose completion report is insufficient."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-8",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 8,
+          "excerpt": "- REQUIREMENT: id, source document/section, normative statement, authority, milestone, scope, dependency IDs, verification IDs, acceptance rule, status."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-9",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 9,
+          "excerpt": "- DECISION: id, question, options, hard gates, measurement recipe, scoring weights, tie-break/default, fallback, delegation class, dependencies, evidence IDs, status, supersedes."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-10",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 10,
+          "excerpt": "- FEATURE: id, player purpose, rules/state transitions, input/output contracts, UI states, failure/recovery, permissions, save/network semantics, content IDs, requirements, WP IDs."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-11",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 11,
+          "excerpt": "- ASSET: id, family, source/export format, brief, style revision, budget, rights, evidence and dependent features."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-12",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 12,
+          "excerpt": "- WP: id, baseline, dependencies, write set, inputs/outputs, constraints, expected commands, thresholds, resource limit, retries, rollback, reviewer."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-13",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 13,
+          "excerpt": "- EVIDENCE: id, producer/reviewer, commit, artifact hashes, raw logs, environment, observation, pass/fail/inconclusive."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-14",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 14,
+          "excerpt": "- GATE: id, dependencies, mandatory requirements/tests, decision rules, evidence freshness, blocking severity, outcome."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-15",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 15,
+          "excerpt": "- RESOURCE: tool capability, access state, quota/compute/storage, measured yield, fallback and preauthorized limits."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-034",
+      "statement": "Disjoint writes or explicit integration lease; recheck HEAD, regressions and publication before acceptance",
+      "test_families": [
+        "T-GIT",
+        "T-PLAN-AUTONOMY"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-24",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 24,
+          "excerpt": "Parallel WPs must have disjoint write sets or explicit integration leases. Read current head at start and before integration, reconcile changes, run affected plus cross-system regression checks, publish accepted commits and record evidence. No force-overwrite, unreviewed dependency changes, secret exposure or dangling PRs; follow the approved branch policy. WPAI Constitution adoption is not assumed under charter §13; reconcile governance before production."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-035",
+      "statement": "Rehydrate bounded authoritative task context from repository, not chat history",
+      "test_families": [
+        "T-PLAN-AUTONOMY"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-27",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 27,
+          "excerpt": "Canonical context is repository state, not chat history. Generate a bounded task packet with relevant spec sections, interfaces, current decisions, dependency versions and examples. Agents rehydrate from it every invocation. Verify actual tool access (build, GUI, graphics, audio, assets, networking, tests) before assignment. If a capability is absent, route to an equipped agent or use an approved alternate method; do not substitute a description for the requested artifact. Preserve checkpoints, logs, failure traces and source assets. Limit attempts: three per unchanged approach as provisional policy; change method on repeated failures, then mark blocked after two distinct approaches unless a package specifies another evidence-based limit."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-5",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 5,
+          "excerpt": "After the plan is complete, a newly initialized AI must be able to derive its next task, retrieve authoritative context, produce outputs, check them, resolve delegated decisions, and hand off without asking the director. A static prose library is insufficient. Maintain a machine-readable registry alongside canonical Markdown; future schema/tooling choice is itself delegated and validated."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-036",
+      "statement": "Verify tool access, route alternate capability, preserve checkpoints and apply bounded retries",
+      "test_families": [
+        "T-CAPABILITY",
+        "T-PLAN-AUTONOMY"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-27",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 27,
+          "excerpt": "Canonical context is repository state, not chat history. Generate a bounded task packet with relevant spec sections, interfaces, current decisions, dependency versions and examples. Agents rehydrate from it every invocation. Verify actual tool access (build, GUI, graphics, audio, assets, networking, tests) before assignment. If a capability is absent, route to an equipped agent or use an approved alternate method; do not substitute a description for the requested artifact. Preserve checkpoints, logs, failure traces and source assets. Limit attempts: three per unchanged approach as provisional policy; change method on repeated failures, then mark blocked after two distinct approaches unless a package specifies another evidence-based limit."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-037",
+      "statement": "Freeze only when authority, features, budgets, resolution rules, deliverables, DAG and actual tool access are complete",
+      "test_families": [
+        "T-PLAN-FREEZE"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-2808f5585408-30",
+          "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+          "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+          "line": 30,
+          "excerpt": "Before autonomous production: all required features enumerated; authority reconciled; release scope and budgets established; every open question has a resolution rule/default/test/fallback; all deliverables have IDs and acceptance gates; dependencies form a DAG; agents have tested access to required tools; scope and quality gates cannot be bypassed. External legal, spend and platform authorizations are collected in advance where possible. No claim of guaranteed zero human contact in an inaccessible or changed external environment."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-22",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 22,
+          "excerpt": "| PLAN-001 | Reconciled charter, authority hierarchy and AI autonomy contract | Director premise |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-23",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 23,
+          "excerpt": "| PLAN-002 | Complete requirement inventory from documents 00–25, conflict ledger | 001 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-24",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 24,
+          "excerpt": "| PLAN-003 | Creative variants, style targets, full release feature scope | 001 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-25",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 25,
+          "excerpt": "| PLAN-004 | Full player progression and content ledger, explicit inclusions/exclusions | 002,003 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-26",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 26,
+          "excerpt": "| PLAN-005 | All decision gates and objective defaults for D-01–D-34 and new decisions | 002,004 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-27",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 27,
+          "excerpt": "| PLAN-006 | Tool/capability matrix, asset factory briefs and cost envelope | 003,004 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-28",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 28,
+          "excerpt": "| PLAN-007 | Quality rubrics, acceptance test catalog and evidence schemas | 004,005,006 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-29",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 29,
+          "excerpt": "| PLAN-008 | Complete executable package DAG M0 through 1.0 and support | 005,006,007 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-30",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 30,
+          "excerpt": "| PLAN-009 | Independent dry-run on representative task packets; defect audit | 008 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-31",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 31,
+          "excerpt": "| PLAN-010 | Single consolidated approval/freeze; record delegated authority | 009 |"
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-39",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 39,
+          "excerpt": "This document defines the path toward autonomous execution, not completion of the registry or authorization to build. The current planning baseline lacks exact final content counts, accepted quality thresholds, fully enumerated packages, evaluated tools and delegated decision rules. Close these before declaring plan complete. No false claim that a plan can eliminate every future uncertainty; it must prescribe handling for uncertainty."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-038",
+      "statement": "Asset pipeline requires editable source, technical validation, import, runtime inspection and independent review by family",
+      "test_families": [
+        "T-ASSET-QUALITY"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-7ff57c2bd2ee-5",
+          "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+          "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+          "line": 5,
+          "excerpt": "Brief → controlled generation → editable source → technical validation → import → runtime capture → independent art/audio review → revision → accepted manifest. Generate assets in coherent batches using approved style bible and shared materials/scale conventions. A concept image is not a usable mesh. A synthetic image is not proof of runtime rendering. Never inflate asset counts with empty placeholders or near-identical variants."
+        },
+        {
+          "source_id": "SRC-7ff57c2bd2ee-9",
+          "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+          "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+          "line": 9,
+          "excerpt": "| Environment kits | Editable mesh/material source, terrain/vegetation sets, runtime LODs/collision | Seams, scale, density, streaming, representative biome scenes |"
+        },
+        {
+          "source_id": "SRC-7ff57c2bd2ee-10",
+          "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+          "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+          "line": 10,
+          "excerpt": "| Industrial machinery | Meshes, materials, sockets, state animations, collision and interaction markers | Readable operating/starved/blocked/fault states, valid anchors, performance |"
+        },
+        {
+          "source_id": "SRC-7ff57c2bd2ee-11",
+          "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+          "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+          "line": 11,
+          "excerpt": "| Structures | Modular kit, supports, damage/repair variants, thumbnails | Snap compatibility, gaps, structural readability, construction ghost |"
+        },
+        {
+          "source_id": "SRC-7ff57c2bd2ee-12",
+          "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+          "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+          "line": 12,
+          "excerpt": "| Characters/fauna | Rigged source, mesh, materials, animation clips | Skin weights, contacts, silhouette, transitions, first-person/third-person consistency |"
+        },
+        {
+          "source_id": "SRC-7ff57c2bd2ee-13",
+          "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+          "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+          "line": 13,
+          "excerpt": "| Equipment/vehicles | Rigged/animated model, attachment points, audio/VFX hooks | Handling feedback, clipping, cargo visibility, LOD and network relevance |"
+        },
+        {
+          "source_id": "SRC-7ff57c2bd2ee-14",
+          "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+          "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+          "line": 14,
+          "excerpt": "| UI/branding | Editable vectors/layout tokens, icons, font rights, launcher/store art | Contrast, scaling, localization, consistent state semantics, runtime capture |"
+        },
+        {
+          "source_id": "SRC-7ff57c2bd2ee-15",
+          "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+          "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+          "line": 15,
+          "excerpt": "| Audio/music | Editable project/stems where feasible, lossless masters, runtime imports/metadata | Loop seams, clipping, spatial priority, loudness consistency, dense factory mix |"
+        },
+        {
+          "source_id": "SRC-7ff57c2bd2ee-16",
+          "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+          "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+          "line": 16,
+          "excerpt": "| VFX | Editable source, runtime variants, reduced-effects mode | Readability, effect budgets, accessibility, safe flashing |"
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-039",
+      "statement": "Asset manifest includes canonical ownership, source/output hashes, dimensions/budget, provenance, permitted use and revision",
+      "test_families": [
+        "T-ASSET-QUALITY",
+        "T-CONTENT"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-7ff57c2bd2ee-18",
+          "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+          "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+          "line": 18,
+          "excerpt": "Every asset manifest records ID, owner WP, generator/tool/version when available, input/reference rights, source and output hashes, dimensions, unit scale, LOD/collision/rig/material specs, runtime budget, screenshot/audio evidence, revisions, allowed use, license/attribution and dependencies. Uncertain rights block release; do not copy existing game content or imply exclusivity unsupported by applicable terms."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-040",
+      "statement": "Capture and profile all representative scenes; use accepted scenes as regression baselines",
+      "test_families": [
+        "T-ASSET-QUALITY",
+        "T-CLIENT-PERF"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-7ff57c2bd2ee-21",
+          "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+          "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+          "line": 21,
+          "excerpt": "Starter camp at day/night; operating workshop close and distant; dense mature factory under load; wet or hazardous biome; regional freight movement; multiplayer construction/conflict and recovery. Produce captured scene, frame-time profile, UI readability review, lighting/material check, animation/audio review and accessibility variants. Establish representative hardware and measured budgets before mass generation; use accepted scenes as regression baselines."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-041",
+      "statement": "Measure representative accepted asset yield, rework and resources before mass production or forecast",
+      "test_families": [
+        "T-CAPABILITY"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-7ff57c2bd2ee-24",
+          "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+          "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+          "line": 24,
+          "excerpt": "Test end-to-end toolchain on one representative asset per family before committing volume. Track acceptance yield, failed generations, repair time, source editability, export/import failures, and integration rework. If generation cannot produce production-ready geometry, rigging or audio, use an approved alternative procedural/agent-driven toolchain; do not downgrade final assets to temporary stand-ins. Batch size expands only after consistent passing results. Preserve rejected work and reasons. Final subjective quality judgments need explicit evidence and limitations; no model-generated praise substitutes for runtime inspection."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-36",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 36,
+          "excerpt": "Measure accepted outputs per generation/review cycle, cost, tool availability and rework before estimating delivery. Plan for infrastructure/hosting/storage, service terms, original asset rights, distribution, privacy, moderation, support and shutdown/archival. Compare local/self-hosted vs managed hosting, free vs paid distribution, Early Access vs direct 1.0; final choices require preauthorized ceilings and objective selection rules. No actual expenditure or legal assent authorized. Plan must state what is impossible with current access and what fallback is acceptable."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-042",
+      "statement": "Evaluate polish across multiple quality dimensions, not only technical correctness",
+      "test_families": [
+        "T-PLAY-JOURNEY",
+        "T-ASSET-QUALITY"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-cf6987fc0f9c-5",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 5,
+          "excerpt": "AAA is a quality ambition, not a measurable certification, team size, budget or guarantee. Judge the shipped experience against explicit quality attributes and approved comparator scenes/flows. Technical correctness alone cannot establish polish. All disciplines advance in parallel after dependency gates."
+        },
+        {
+          "source_id": "SRC-cf6987fc0f9c-9",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 9,
+          "excerpt": "| Core fun and depth | Complete progression playthroughs, meaningful bottlenecks, alternate strategies, documented evaluator limitations |"
+        },
+        {
+          "source_id": "SRC-cf6987fc0f9c-10",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 10,
+          "excerpt": "| Visual coherence | Actual runtime captures for all reference scenes; no missing/temporary assets; consistent lighting/materials/animation |"
+        },
+        {
+          "source_id": "SRC-cf6987fc0f9c-11",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 11,
+          "excerpt": "| Interaction feel | Tested movement, building, inventory, combat, vehicle and diagnostics responsiveness, readable feedback and failure states |"
+        },
+        {
+          "source_id": "SRC-cf6987fc0f9c-12",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 12,
+          "excerpt": "| Audio | Actual in-game capture for all key actions, ambience and dense-factory mix; category controls, captions |"
+        },
+        {
+          "source_id": "SRC-cf6987fc0f9c-15",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 15,
+          "excerpt": "| Multiplayer | Concurrent conflict, permissions, network impairment, reconnect, abuse testing and profile-rule comprehension |"
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-043",
+      "statement": "Require complete mandatory content/locale/rights and operations evidence",
+      "test_families": [
+        "T-CONTENT",
+        "T-OPERATIONS",
+        "T-RELEASE"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-cf6987fc0f9c-17",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 17,
+          "excerpt": "| Release operations | Clean install/update/uninstall, server package, version compatibility, backup rollback, support/admin docs and incident rehearsal |"
+        },
+        {
+          "source_id": "SRC-cf6987fc0f9c-18",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 18,
+          "excerpt": "| Content | All mandatory ledger IDs accepted, localization complete for declared languages, rights verified, no unreachable progression |"
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-044",
+      "statement": "Preregister workload, measured thresholds and conjunctive mandatory acceptance; no averaging failed gates",
+      "test_families": [
+        "T-CLIENT-PERF",
+        "T-SERVER-PERF",
+        "T-RELEASE"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-cf6987fc0f9c-20",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 20,
+          "excerpt": "Set numerical targets for frame time, latency, memory, server load, crash/soak duration, usability and asset quality during planning/PoT, with exact workload and measurement protocol. Existing 02/03 targets remain provisional. Record mandatory minima, stretch goals, and evaluation rules. A failed mandatory gate cannot be waived by averaging another score. Distinguish evidence from expectation."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-045",
+      "statement": "Evidence record includes IDs, hashes, environment, seeds, commands, raw metrics, verdict, reviewer, defects; no skipped/flaky pass",
+      "test_families": [
+        "T-EVIDENCE"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-cf6987fc0f9c-23",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 23,
+          "excerpt": "A test record contains requirement/test IDs, baseline commit, build/content hashes, environment, scenario seed, commands, raw output, observed metrics, expected threshold, pass/fail/inconclusive, reviewer and defects. A different review invocation reruns critical checks from clean state. Capture actual failures, not just summary text. No skipped, quarantined or flaky mandatory test counts as pass."
+        },
+        {
+          "source_id": "SRC-cf6987fc0f9c-25",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 25,
+          "excerpt": "Automated suites: unit, property, integration, replay, deterministic economy simulation, fuzz/adversarial server requests, fault injection, save migration, network impairment, synthetic-client scale, visual regression, accessibility checks, installation and rollback. Agent playthroughs exercise routes and find defects; human-player enjoyment remains unverified unless real feedback exists. If a tool cannot see or hear actual output, route to a capable evaluator and withhold subjective acceptance."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-046",
+      "statement": "Preserve last good artifacts, add regression and retest affected systems; open gate only on current evidence",
+      "test_families": [
+        "T-EVIDENCE",
+        "T-OPERATIONS"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-cf6987fc0f9c-31",
+          "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+          "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+          "line": 31,
+          "excerpt": "Preserve last known good artifacts, versioned data and rollback scripts. Reproduce defect, classify severity, fix root cause, add regression, retest dependent systems and update evidence. On failed integration roll back/quarantine only affected package; never erase unrelated accepted history. A production gate opens when mandatory evidence is current and all dependencies accepted, not when a date arrives."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-047",
+      "statement": "Versioned machine-readable registry rejects orphan IDs, cycles, contradictions, missing tests, scope, rights and placeholder gaps",
+      "test_families": [
+        "T-PLAN-FREEZE",
+        "T-CONTENT"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-a6b09e20e060-8",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 8,
+          "excerpt": "- REQUIREMENT: id, source document/section, normative statement, authority, milestone, scope, dependency IDs, verification IDs, acceptance rule, status."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-9",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 9,
+          "excerpt": "- DECISION: id, question, options, hard gates, measurement recipe, scoring weights, tie-break/default, fallback, delegation class, dependencies, evidence IDs, status, supersedes."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-10",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 10,
+          "excerpt": "- FEATURE: id, player purpose, rules/state transitions, input/output contracts, UI states, failure/recovery, permissions, save/network semantics, content IDs, requirements, WP IDs."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-11",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 11,
+          "excerpt": "- ASSET: id, family, source/export format, brief, style revision, budget, rights, evidence and dependent features."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-12",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 12,
+          "excerpt": "- WP: id, baseline, dependencies, write set, inputs/outputs, constraints, expected commands, thresholds, resource limit, retries, rollback, reviewer."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-13",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 13,
+          "excerpt": "- EVIDENCE: id, producer/reviewer, commit, artifact hashes, raw logs, environment, observation, pass/fail/inconclusive."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-14",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 14,
+          "excerpt": "- GATE: id, dependencies, mandatory requirements/tests, decision rules, evidence freshness, blocking severity, outcome."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-15",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 15,
+          "excerpt": "- RESOURCE: tool capability, access state, quota/compute/storage, measured yield, fallback and preauthorized limits."
+        },
+        {
+          "source_id": "SRC-a6b09e20e060-17",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 17,
+          "excerpt": "Use stable IDs and versioned schemas; generated views cannot overwrite canonical accepted decisions. Verify no orphan references, cycles in task/gate DAG, duplicated IDs, contradictory accepted rules, missing tests, unclassified release features, unresolved external dependencies, missing rights or placeholders. Distinguish semantic content cycles from task dependencies; production loops can be valid but positive output without input is not. Machine-readable validation is required before plan freeze, not claimed implemented here."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    },
+    {
+      "id": "R-048",
+      "statement": "Fresh-agent planning dry-run covers five roles, missing tools, ambiguity, integration failure, performance failure and external authorization",
+      "test_families": [
+        "T-PLAN-AUTONOMY"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-a6b09e20e060-33",
+          "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+          "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+          "line": 33,
+          "excerpt": "Planning dry-run: give fresh agent only repository and WP ID; require it to recover context, identify dependencies, resolve a mock ambiguity, reject invalid evidence, simulate an integration conflict, and identify next ready WP without a chat history. Repeat for design, code, asset, QA and release packages. Test intentionally missing tool, inconsistent spec, failed performance gate and blocked external authorization. Fail if routine questions require director intervention. Do not write game code in this planning pass."
+        }
+      ],
+      "authority": "draft_candidate_pending_freeze",
+      "status": "candidate_normalized"
+    }
+  ],
+  "reviewed_documents": [
+    {
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3"
+    },
+    {
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f"
+    },
+    {
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678"
+    },
+    {
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4"
+    }
+  ],
+  "dispositions": [
+    {
+      "source_id": "SRC-2808f5585408-1",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 1,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-2808f5585408-2",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 2,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-2808f5585408-3",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 3,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-001"
+      ]
+    },
+    {
+      "source_id": "SRC-2808f5585408-5",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 5,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-2808f5585408-6",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 6,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-001",
+        "R-002"
+      ]
+    },
+    {
+      "source_id": "SRC-2808f5585408-8",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 8,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-003",
+        "R-023",
+        "R-026"
+      ]
+    },
+    {
+      "source_id": "SRC-2808f5585408-10",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 10,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-2808f5585408-11",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 11,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-027"
+      ]
+    },
+    {
+      "source_id": "SRC-2808f5585408-12",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 12,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-027"
+      ]
+    },
+    {
+      "source_id": "SRC-2808f5585408-13",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 13,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-028"
+      ]
+    },
+    {
+      "source_id": "SRC-2808f5585408-14",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 14,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-029"
+      ]
+    },
+    {
+      "source_id": "SRC-2808f5585408-15",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 15,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-003",
+        "R-030"
+      ]
+    },
+    {
+      "source_id": "SRC-2808f5585408-16",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 16,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-023",
+        "R-031"
+      ]
+    },
+    {
+      "source_id": "SRC-2808f5585408-18",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 18,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-2808f5585408-19",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 19,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-003",
+        "R-032"
+      ]
+    },
+    {
+      "source_id": "SRC-2808f5585408-21",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 21,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-2808f5585408-22",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 22,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-033"
+      ]
+    },
+    {
+      "source_id": "SRC-2808f5585408-24",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 24,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-022",
+        "R-034"
+      ]
+    },
+    {
+      "source_id": "SRC-2808f5585408-26",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 26,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-2808f5585408-27",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 27,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-035",
+        "R-036"
+      ]
+    },
+    {
+      "source_id": "SRC-2808f5585408-29",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 29,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-2808f5585408-30",
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "line": 30,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-002",
+        "R-037"
+      ]
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-1",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 1,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-2",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 2,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-4",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 4,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-5",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 5,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-016",
+        "R-038"
+      ]
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-7",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 7,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-8",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 8,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-9",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 9,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-038"
+      ]
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-10",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 10,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-038"
+      ]
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-11",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 11,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-038"
+      ]
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-12",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 12,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-038"
+      ]
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-13",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 13,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-038"
+      ]
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-14",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 14,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-038"
+      ]
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-15",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 15,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-038"
+      ]
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-16",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 16,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-038"
+      ]
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-18",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 18,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-016",
+        "R-039"
+      ]
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-20",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 20,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-21",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 21,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-040"
+      ]
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-23",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 23,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-7ff57c2bd2ee-24",
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "line": 24,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-026",
+        "R-041"
+      ]
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-1",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 1,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-2",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 2,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-4",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 4,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-5",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 5,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-042"
+      ]
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-7",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 7,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-8",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 8,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-9",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 9,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-042"
+      ]
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-10",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 10,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-016",
+        "R-042"
+      ]
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-11",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 11,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-042"
+      ]
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-12",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 12,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-042"
+      ]
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-13",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 13,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-018"
+      ]
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-14",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 14,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-017"
+      ]
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-15",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 15,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-042"
+      ]
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-16",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 16,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-015"
+      ]
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-17",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 17,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-020",
+        "R-043"
+      ]
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-18",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 18,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-016",
+        "R-043"
+      ]
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-20",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 20,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-018",
+        "R-044"
+      ]
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-22",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 22,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-23",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 23,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-003",
+        "R-032",
+        "R-045"
+      ]
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-25",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 25,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-026",
+        "R-045"
+      ]
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-27",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 27,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-28",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 28,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-017",
+        "R-021",
+        "R-023"
+      ]
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-30",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 30,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-cf6987fc0f9c-31",
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "line": 31,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-020",
+        "R-046"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-1",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 1,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-2",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 2,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-4",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 4,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-5",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 5,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-001",
+        "R-035"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-7",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 7,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-8",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 8,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-033",
+        "R-047"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-9",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 9,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-033",
+        "R-047"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-10",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 10,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-033",
+        "R-047"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-11",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 11,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-033",
+        "R-047"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-12",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 12,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-033",
+        "R-047"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-13",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 13,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-033",
+        "R-047"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-14",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 14,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-033",
+        "R-047"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-15",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 15,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-033",
+        "R-047"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-17",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 17,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-019",
+        "R-047"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-19",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 19,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-20",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 20,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-21",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 21,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-22",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 22,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-037"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-23",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 23,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-037"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-24",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 24,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-037"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-25",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 25,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-037"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-26",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 26,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-037"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-27",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 27,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-037"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-28",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 28,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-037"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-29",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 29,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-037"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-30",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 30,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-037"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-31",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 31,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-002",
+        "R-037"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-33",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 33,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-002",
+        "R-048"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-35",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 35,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-36",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 36,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-023",
+        "R-041"
+      ]
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-38",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 38,
+      "classification": "structural",
+      "requirements": []
+    },
+    {
+      "source_id": "SRC-a6b09e20e060-39",
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "line": 39,
+      "classification": "mapped_candidate",
+      "requirements": [
+        "R-002",
+        "R-037"
+      ]
+    }
+  ],
+  "summary": {
+    "requirements": 48,
+    "new_requirements": 22,
+    "exactly_anchored": 35,
+    "lines": 97,
+    "mapped": 65,
+    "structural": 32,
+    "unresolved": 0
+  },
+  "note": "v0.1 preserved; v0.2 adds candidate requirements and a forward test-family mapping; reverse test and WP registries still need reconciliation; exact line anchors are not complete semantic coverage."
+}
