@@ -1,0 +1,53 @@
+{
+  "schema_version": "0.1",
+  "baseline": "f033aa69e1d38f85683e7d35f04068f4951d9fa8",
+  "status": "planning_operating_cost_fixture",
+  "params": {
+    "days": 30,
+    "cohorts": [
+      1,
+      4,
+      8
+    ],
+    "core_daily_iron_ore": 120,
+    "core_daily_chain_coal": 40,
+    "core_daily_scrap": 2,
+    "daily_truck_roundtrip_m": 2000,
+    "rail_roundtrips": 3,
+    "rail_one_way_m": 128,
+    "per_player_wraps": 30,
+    "per_player_mask_charge_restored": 100,
+    "per_player_starter_tool_condition_restored": 100,
+    "optional_contest_count_per_group": 3,
+    "optional_contest_ranged_actions_per_participant": 6
+  },
+  "stage_equipment": {
+    "S0_arrival": [
+      "gather_tool",
+      "repair_tool"
+    ],
+    "S4_specialization": [
+      "survey_tool",
+      "workwear",
+      "weather_gear",
+      "heat_gear",
+      "filter_mask",
+      "beacon",
+      "signal_marker"
+    ],
+    "S5_society": [
+      "field_armor",
+      "emergency_baton",
+      "pulse_tool",
+      "range_tool",
+      "contest_tool"
+    ]
+  },
+  "base_fixture": "planning/economy-fixture.v0.2.json",
+  "notes": [
+    "Shared group purchases one industrial capital set and one group research ledger; each player pays separate equipment and operating inputs. Independent comparison multiplies one solo ledger without cross-player sharing. Not all equipment mandatory for peaceful progress.",
+    "30-day operating-input stress is added after capital progression, not a forecast that progression fits 30 days. Iron/coal inputs represent a declared independent full starter-chain workload, not a produced output or simulated machine cycle. No invented output credit; serial work excludes those operating cycles, actual travel and construction.",
+    "Repair and treatment quantities are hypothetical budgets; no exact actual wear or damage simulation. Industrial repair cost not yet included; scrap allowance only. Optional contests budget declaration and fictional equipment charges; no outcome or cargo credit.",
+    "Original ledger chooses manual acquisition and serial recipes, does not enforce real map, per-stage content loading, actual station geometry, or player session constraints. Injury/stabilizer and sample canister excluded (typed sample assumed)."
+  ]
+}

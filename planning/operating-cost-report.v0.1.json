@@ -1,0 +1,3635 @@
+{
+  "schema_version": "0.1",
+  "baseline": "f033aa69e1d38f85683e7d35f04068f4951d9fa8",
+  "status": "arithmetic_comparison_only",
+  "original_reproduced": true,
+  "summary": [
+    {
+      "players": 1,
+      "shared_raw": {
+        "resource.wood": 56,
+        "resource.stone": 156,
+        "resource.scrap": 98,
+        "resource.iron_ore": 5024,
+        "resource.coal": 2256,
+        "resource.copper_ore": 304,
+        "resource.limestone": 48,
+        "resource.water": 108,
+        "resource.crude_oil": 132,
+        "resource.sulfur": 4,
+        "resource.silica": 60,
+        "resource.biomass": 93,
+        "resource.rare_earth_ore": 72,
+        "resource.bauxite": 56
+      },
+      "independent_raw": {
+        "resource.wood": 56,
+        "resource.stone": 156,
+        "resource.scrap": 98,
+        "resource.iron_ore": 5024,
+        "resource.coal": 2256,
+        "resource.copper_ore": 304,
+        "resource.limestone": 48,
+        "resource.water": 108,
+        "resource.crude_oil": 132,
+        "resource.sulfur": 4,
+        "resource.silica": 60,
+        "resource.biomass": 93,
+        "resource.rare_earth_ore": 72,
+        "resource.bauxite": 56
+      },
+      "optional_contest_delta": {
+        "resource.iron_ore": 24,
+        "resource.coal": 12,
+        "resource.copper_ore": 24
+      },
+      "shared_gather_seconds": 11487,
+      "independent_gather_seconds": 11487,
+      "shared_accounted_serial_seconds": 35037,
+      "independent_accounted_serial_seconds": 35037,
+      "shared_vehicle_coal": 127,
+      "independent_vehicle_coal": 127
+    },
+    {
+      "players": 4,
+      "shared_raw": {
+        "resource.wood": 76,
+        "resource.stone": 162,
+        "resource.scrap": 320,
+        "resource.iron_ore": 15932,
+        "resource.coal": 5946,
+        "resource.copper_ore": 344,
+        "resource.limestone": 48,
+        "resource.water": 112,
+        "resource.crude_oil": 148,
+        "resource.sulfur": 4,
+        "resource.silica": 72,
+        "resource.biomass": 357,
+        "resource.rare_earth_ore": 84,
+        "resource.bauxite": 84
+      },
+      "independent_raw": {
+        "resource.wood": 224,
+        "resource.stone": 624,
+        "resource.scrap": 392,
+        "resource.iron_ore": 20096,
+        "resource.coal": 9024,
+        "resource.copper_ore": 1216,
+        "resource.limestone": 192,
+        "resource.water": 432,
+        "resource.crude_oil": 528,
+        "resource.sulfur": 16,
+        "resource.silica": 240,
+        "resource.biomass": 372,
+        "resource.rare_earth_ore": 288,
+        "resource.bauxite": 224
+      },
+      "optional_contest_delta": {
+        "resource.iron_ore": 24,
+        "resource.coal": 21,
+        "resource.copper_ore": 60
+      },
+      "shared_gather_seconds": 32490,
+      "independent_gather_seconds": 45948,
+      "shared_accounted_serial_seconds": 60035,
+      "independent_accounted_serial_seconds": 140148,
+      "shared_vehicle_coal": 127,
+      "independent_vehicle_coal": 508
+    },
+    {
+      "players": 8,
+      "shared_raw": {
+        "resource.wood": 108,
+        "resource.stone": 171,
+        "resource.scrap": 616,
+        "resource.iron_ore": 30480,
+        "resource.coal": 10866,
+        "resource.copper_ore": 400,
+        "resource.limestone": 48,
+        "resource.water": 120,
+        "resource.crude_oil": 172,
+        "resource.sulfur": 4,
+        "resource.silica": 90,
+        "resource.biomass": 708,
+        "resource.rare_earth_ore": 100,
+        "resource.bauxite": 124
+      },
+      "independent_raw": {
+        "resource.wood": 448,
+        "resource.stone": 1248,
+        "resource.scrap": 784,
+        "resource.iron_ore": 40192,
+        "resource.coal": 18048,
+        "resource.copper_ore": 2432,
+        "resource.limestone": 384,
+        "resource.water": 864,
+        "resource.crude_oil": 1056,
+        "resource.sulfur": 32,
+        "resource.silica": 480,
+        "resource.biomass": 744,
+        "resource.rare_earth_ore": 576,
+        "resource.bauxite": 448
+      },
+      "optional_contest_delta": {
+        "resource.iron_ore": 24,
+        "resource.coal": 36,
+        "resource.copper_ore": 108
+      },
+      "shared_gather_seconds": 60523,
+      "independent_gather_seconds": 91896,
+      "shared_accounted_serial_seconds": 93480,
+      "independent_accounted_serial_seconds": 280296,
+      "shared_vehicle_coal": 127,
+      "independent_vehicle_coal": 1016
+    }
+  ],
+  "scenarios": [
+    {
+      "players": 1,
+      "mode": "shared_capital_and_research",
+      "contests": false,
+      "final": {
+        "stock": {
+          "resource.wood": 1,
+          "resource.stone": 1,
+          "resource.scrap": 1,
+          "resource.iron_ore": 0,
+          "resource.coal": 1,
+          "material.iron_ingot": 1,
+          "resource.copper_ore": 0,
+          "material.copper_ingot": 1,
+          "component.wire": 1,
+          "component.mechanical_parts": 0,
+          "component.conveyor_segment": 0,
+          "component.basic_circuit": 0,
+          "material.iron_plate": 1,
+          "component.machine_frame": 0,
+          "material.plank": 6,
+          "material.iron_rod": 0,
+          "material.steel_ingot": 1,
+          "component.gear": 0,
+          "component.motor": 0,
+          "resource.limestone": 0,
+          "material.cement": 1,
+          "resource.water": 2,
+          "material.concrete": 2,
+          "component.pipe": 2,
+          "resource.crude_oil": 2,
+          "resource.sulfur": 0,
+          "resource.silica": 0,
+          "material.glass": 3,
+          "material.plastic": 2,
+          "material.refinery_residue": 40,
+          "resource.biomass": 1,
+          "material.rubber": 4,
+          "resource.rare_earth_ore": 0,
+          "material.rare_earth_concentrate": 1,
+          "component.advanced_circuit": 0,
+          "resource.bauxite": 0,
+          "material.aluminum_ingot": 1,
+          "component.servo": 0,
+          "component.cable": 2,
+          "component.sensor": 0
+        },
+        "raw": {
+          "resource.wood": 56,
+          "resource.stone": 156,
+          "resource.scrap": 98,
+          "resource.iron_ore": 5024,
+          "resource.coal": 2256,
+          "resource.copper_ore": 304,
+          "resource.limestone": 48,
+          "resource.water": 108,
+          "resource.crude_oil": 132,
+          "resource.sulfur": 4,
+          "resource.silica": 60,
+          "resource.biomass": 93,
+          "resource.rare_earth_ore": 72,
+          "resource.bauxite": 56
+        },
+        "built": {
+          "machine.workbench": 1,
+          "build.foundation": 2,
+          "build.wall": 2,
+          "build.opening": 1,
+          "build.storage": 1,
+          "machine.smelter": 1,
+          "machine.generator": 1,
+          "machine.extractor": 1,
+          "machine.assembler": 1,
+          "build.power_node": 2,
+          "build.conveyor": 4,
+          "machine.research_lab": 1,
+          "machine.press": 1,
+          "machine.lathe": 1,
+          "machine.sawmill": 1,
+          "build.bulk_storage": 1,
+          "build.belt_splitter": 1,
+          "build.belt_merger": 1,
+          "machine.alloy_furnace": 1,
+          "machine.survey_station": 1,
+          "machine.kiln": 1,
+          "machine.concrete_mixer": 1,
+          "machine.freight_depot": 2,
+          "vehicle.utility_cart": 1,
+          "vehicle.freight_truck": 1,
+          "build.road_segment": 4,
+          "machine.refinery": 1,
+          "machine.substation": 2,
+          "machine.battery": 2,
+          "machine.pump": 1,
+          "machine.pumpjack": 1,
+          "machine.tank": 1,
+          "machine.chemical_plant": 1,
+          "machine.precision_assembler": 1,
+          "machine.electric_furnace": 1,
+          "build.claim_marker": 1,
+          "build.alarm": 1,
+          "build.gate": 1,
+          "machine.controller": 1,
+          "machine.wind_generator": 2,
+          "machine.rail_station": 2,
+          "vehicle.locomotive": 1,
+          "vehicle.freight_wagon": 1,
+          "build.rail_segment": 32,
+          "build.rail_signal": 2
+        },
+        "tech": [
+          "technology.starter",
+          "technology.fabrication",
+          "technology.survey",
+          "technology.metallurgy",
+          "technology.grid",
+          "technology.freight",
+          "technology.fluids",
+          "technology.chemistry",
+          "technology.precision",
+          "technology.rail",
+          "technology.control",
+          "technology.civilization"
+        ],
+        "batches": {
+          "recipe.iron_ingot": 356,
+          "recipe.copper_ingot": 76,
+          "recipe.wire": 295,
+          "recipe.mechanical_parts": 159,
+          "recipe.conveyor_segment": 2,
+          "recipe.basic_circuit": 137,
+          "recipe.iron_plate": 170,
+          "recipe.machine_frame": 62,
+          "recipe.plank": 2,
+          "recipe.iron_rod": 54,
+          "recipe.steel_ingot": 129,
+          "recipe.gear": 49,
+          "recipe.motor": 49,
+          "recipe.cement": 12,
+          "recipe.concrete": 35,
+          "recipe.pipe": 8,
+          "recipe.glass": 15,
+          "recipe.plastic": 20,
+          "recipe.rubber": 2,
+          "recipe.rare_earth_concentrate": 18,
+          "recipe.advanced_circuit": 35,
+          "recipe.aluminum_ingot": 14,
+          "recipe.servo": 12,
+          "recipe.cable": 2,
+          "recipe.sensor": 2
+        },
+        "gatherSeconds": 11487,
+        "processSeconds": 22780,
+        "researchSeconds": 770,
+        "poweredSeconds": 13419,
+        "energyKwh": 22.6119,
+        "generatorCoal": 224,
+        "vehicleCoal": 127,
+        "serialWorkSeconds": 35037
+      },
+      "stage_raw": [
+        {
+          "id": "S0_arrival",
+          "raw_increment": {
+            "resource.wood": 34,
+            "resource.stone": 12,
+            "resource.scrap": 8
+          },
+          "serial_work_seconds": 85
+        },
+        {
+          "id": "S1_workshop",
+          "raw_increment": {
+            "resource.wood": 6,
+            "resource.stone": 12,
+            "resource.scrap": 16,
+            "resource.iron_ore": 44,
+            "resource.coal": 15,
+            "resource.copper_ore": 8
+          },
+          "serial_work_seconds": 518
+        },
+        {
+          "id": "S2_settlement",
+          "raw_increment": {
+            "resource.wood": 12,
+            "resource.scrap": 4,
+            "resource.iron_ore": 72,
+            "resource.coal": 24,
+            "resource.copper_ore": 8
+          },
+          "serial_work_seconds": 786
+        },
+        {
+          "id": "S3_regional",
+          "raw_increment": {
+            "resource.stone": 57,
+            "resource.iron_ore": 200,
+            "resource.coal": 111,
+            "resource.copper_ore": 32,
+            "resource.limestone": 18,
+            "resource.water": 20
+          },
+          "serial_work_seconds": 3313
+        },
+        {
+          "id": "S4_specialization",
+          "raw_increment": {
+            "resource.wood": 2,
+            "resource.iron_ore": 236,
+            "resource.coal": 156,
+            "resource.copper_ore": 60,
+            "resource.water": 4,
+            "resource.crude_oil": 36,
+            "resource.sulfur": 4,
+            "resource.silica": 12,
+            "resource.biomass": 24,
+            "resource.rare_earth_ore": 8
+          },
+          "serial_work_seconds": 4637
+        },
+        {
+          "id": "S5_society",
+          "raw_increment": {
+            "resource.wood": 2,
+            "resource.iron_ore": 56,
+            "resource.coal": 39,
+            "resource.copper_ore": 8,
+            "resource.biomass": 6,
+            "resource.bauxite": 12
+          },
+          "serial_work_seconds": 1038
+        },
+        {
+          "id": "S6_civilization",
+          "raw_increment": {
+            "resource.stone": 75,
+            "resource.iron_ore": 816,
+            "resource.coal": 588,
+            "resource.copper_ore": 188,
+            "resource.limestone": 30,
+            "resource.water": 84,
+            "resource.crude_oil": 96,
+            "resource.silica": 48,
+            "resource.rare_earth_ore": 64,
+            "resource.bauxite": 44
+          },
+          "serial_work_seconds": 17292
+        },
+        {
+          "id": "S7_30day_operating_cost",
+          "raw_increment": {
+            "resource.scrap": 70,
+            "resource.iron_ore": 3600,
+            "resource.coal": 1323,
+            "resource.biomass": 63
+          },
+          "serial_work_seconds": 7368
+        }
+      ],
+      "fixture": {
+        "schema_version": "0.3",
+        "baseline": "50635e8414633bb6fd725a7719f6b2271a501541",
+        "status": "candidate_operating_cost_stress",
+        "assumptions": {
+          "generator_kw": 10,
+          "coal_cycle_seconds": 60,
+          "initial_inventory": {},
+          "serial_jobs": true,
+          "raw_access": "All raw sources manually obtainable; typed water/oil sample access assumed, not proven",
+          "excluded": "Spatial, travel except one fuel debit, slot limits, construction time, equipment, actual power topology and runtime project trials; operational freight trial fuel, station footprint/support and actual route clearance; equipment, repair and contest consumption excluded.; this extension prices goods and hypothetical inputs only, not actual wear/condition, treatment, placement or combat simulation."
+        },
+        "vehicle_fuel": {
+          "utility_cart": {
+            "capacity": 10,
+            "units_per_km": 1
+          },
+          "freight_truck": {
+            "capacity": 20,
+            "units_per_km": 2
+          },
+          "locomotive": {
+            "capacity": 40,
+            "units_per_km": 3
+          },
+          "freight_wagon": {
+            "capacity": 0,
+            "units_per_km": 0
+          }
+        },
+        "scenarios": [
+          {
+            "id": "S0_arrival",
+            "build": {
+              "machine.workbench": 1,
+              "build.foundation": 2,
+              "build.wall": 2,
+              "build.opening": 1,
+              "build.storage": 1
+            },
+            "produce": {},
+            "research": [],
+            "equipment": {
+              "equipment.gather_tool": 1,
+              "equipment.repair_tool": 1
+            }
+          },
+          {
+            "id": "S1_workshop",
+            "build": {
+              "machine.smelter": 1,
+              "machine.generator": 1,
+              "machine.extractor": 1,
+              "machine.assembler": 1,
+              "build.power_node": 2,
+              "build.conveyor": 4
+            },
+            "produce": {
+              "component.mechanical_parts": 6,
+              "component.basic_circuit": 2
+            },
+            "research": [],
+            "automated_ore": 12
+          },
+          {
+            "id": "S2_settlement",
+            "build": {
+              "machine.research_lab": 1,
+              "machine.press": 1,
+              "machine.lathe": 1,
+              "machine.sawmill": 1,
+              "build.bulk_storage": 1,
+              "build.belt_splitter": 1,
+              "build.belt_merger": 1
+            },
+            "produce": {
+              "material.plank": 8
+            },
+            "research": [
+              "technology.fabrication"
+            ]
+          },
+          {
+            "id": "S3_regional",
+            "build": {
+              "machine.survey_station": 1,
+              "machine.alloy_furnace": 1,
+              "machine.kiln": 1,
+              "machine.concrete_mixer": 1,
+              "machine.freight_depot": 2,
+              "vehicle.utility_cart": 1,
+              "vehicle.freight_truck": 1,
+              "build.road_segment": 4
+            },
+            "produce": {
+              "material.concrete": 8
+            },
+            "research": [
+              "technology.survey",
+              "technology.metallurgy",
+              "technology.grid",
+              "technology.freight"
+            ],
+            "trip": {
+              "vehicle": "freight_truck",
+              "distance_m": 2000
+            }
+          },
+          {
+            "id": "S4_specialization",
+            "build": {
+              "machine.substation": 1,
+              "machine.battery": 1,
+              "machine.pump": 1,
+              "machine.pumpjack": 1,
+              "machine.tank": 1,
+              "machine.refinery": 1,
+              "machine.chemical_plant": 1,
+              "machine.precision_assembler": 1,
+              "machine.electric_furnace": 1
+            },
+            "produce": {
+              "material.plastic": 8,
+              "material.rubber": 4,
+              "component.advanced_circuit": 4
+            },
+            "research": [
+              "technology.fluids",
+              "technology.chemistry",
+              "technology.precision"
+            ],
+            "equipment": {
+              "equipment.survey_tool": 1,
+              "equipment.workwear": 1,
+              "equipment.weather_gear": 1,
+              "equipment.heat_gear": 1,
+              "equipment.filter_mask": 1,
+              "equipment.beacon": 1,
+              "equipment.signal_marker": 1
+            }
+          },
+          {
+            "id": "S5_society",
+            "build": {
+              "build.claim_marker": 1,
+              "build.alarm": 1,
+              "build.gate": 1
+            },
+            "produce": {
+              "component.mechanical_parts": 10
+            },
+            "research": [],
+            "equipment": {
+              "equipment.field_armor": 1,
+              "equipment.emergency_baton": 1,
+              "equipment.pulse_tool": 1,
+              "equipment.range_tool": 1,
+              "equipment.contest_tool": 1
+            }
+          },
+          {
+            "id": "S6_civilization",
+            "build": {
+              "machine.controller": 1
+            },
+            "produce": {},
+            "research": [
+              "technology.rail",
+              "technology.control",
+              "technology.civilization"
+            ],
+            "projects": [
+              "project.regional_grid",
+              "project.freight_hub",
+              "project.research_array"
+            ]
+          },
+          {
+            "id": "S7_30day_operating_cost",
+            "build": {},
+            "produce": {},
+            "research": [],
+            "equipment": {
+              "equipment.recovery_wrap": 30
+            },
+            "operating_inputs": {
+              "resource.iron_ore": 3600,
+              "resource.coal": 1200,
+              "resource.scrap": 70,
+              "resource.biomass": 4
+            },
+            "additional_travel_fuel": 123,
+            "additional_recipe_seconds": 82
+          }
+        ],
+        "projects": [
+          {
+            "id": "project.regional_grid",
+            "technology": "technology.civilization",
+            "cost": {
+              "material.steel_ingot": 24,
+              "component.wire": 16,
+              "component.basic_circuit": 8,
+              "component.machine_frame": 4
+            },
+            "infrastructure": {
+              "machine.substation": 2,
+              "machine.battery": 2,
+              "machine.wind_generator": 2
+            },
+            "trial": {
+              "duration_seconds": 300,
+              "sites": 2,
+              "critical_load_kw": 4,
+              "interruption_seconds": 60,
+              "unserved_critical_seconds_max": 0
+            },
+            "payoff": "Persistent grid reliability dashboard and authorized alerts; no free energy.",
+            "recovery": "Release unconsumed escrow only; commissioned equipment remains owned; repeat after repair.",
+            "scope": "M9",
+            "feature": "F-033",
+            "status": "proposed",
+            "phases": [
+              "register and reserve contributions",
+              "commission infrastructure",
+              "run operational trial",
+              "commit verified completion"
+            ],
+            "asset_id": "asset.project.regional_grid",
+            "test_id": "T-PROJECT-REGIONAL_GRID"
+          },
+          {
+            "id": "project.freight_hub",
+            "technology": "technology.civilization",
+            "cost": {
+              "material.steel_ingot": 20,
+              "component.motor": 4,
+              "component.machine_frame": 4,
+              "material.concrete": 16
+            },
+            "infrastructure": {
+              "machine.rail_station": 2,
+              "vehicle.locomotive": 1,
+              "vehicle.freight_wagon": 1,
+              "build.rail_segment": 32,
+              "build.rail_signal": 2
+            },
+            "trial": {
+              "deliveries": 3,
+              "units_per_delivery": 20,
+              "cargo": "material.iron_ingot",
+              "min_route_m": 128,
+              "blocked_route_recoveries": 1
+            },
+            "payoff": "Reusable route schedule and reliability dashboard; no duplicated cargo or free fuel.",
+            "recovery": "Return undelivered cargo to authorized storage, no duplicate payout or construction refund.",
+            "scope": "M9",
+            "feature": "F-033",
+            "status": "proposed",
+            "phases": [
+              "register and reserve contributions",
+              "commission infrastructure",
+              "run operational trial",
+              "commit verified completion"
+            ],
+            "asset_id": "asset.project.freight_hub",
+            "test_id": "T-PROJECT-FREIGHT_HUB"
+          },
+          {
+            "id": "project.research_array",
+            "technology": "technology.civilization",
+            "cost": {
+              "component.advanced_circuit": 6,
+              "component.servo": 4,
+              "component.sensor": 4,
+              "material.glass": 12,
+              "component.machine_frame": 4
+            },
+            "infrastructure": {
+              "machine.research_lab": 1,
+              "machine.survey_station": 1,
+              "machine.controller": 1
+            },
+            "trial": {
+              "distinct_survey_records": 3,
+              "analysis_seconds": 180,
+              "min_power_kw": 5,
+              "restart_tests": 1
+            },
+            "payoff": "Reusable survey comparison and process analysis; no generated resources or hidden combat advantage.",
+            "recovery": "Persist progress and committed inputs; release unconsumed reservations; repeat with new samples.",
+            "scope": "M9",
+            "feature": "F-033",
+            "status": "proposed",
+            "phases": [
+              "register and reserve contributions",
+              "commission infrastructure",
+              "run operational trial",
+              "commit verified completion"
+            ],
+            "asset_id": "asset.project.research_array",
+            "test_id": "T-PROJECT-RESEARCH_ARRAY"
+          }
+        ]
+      }
+    },
+    {
+      "players": 1,
+      "mode": "shared_capital_and_research",
+      "contests": true,
+      "final": {
+        "stock": {
+          "resource.wood": 1,
+          "resource.stone": 1,
+          "resource.scrap": 1,
+          "resource.iron_ore": 0,
+          "resource.coal": 0,
+          "material.iron_ingot": 1,
+          "resource.copper_ore": 0,
+          "material.copper_ingot": 1,
+          "component.wire": 1,
+          "component.mechanical_parts": 0,
+          "component.conveyor_segment": 0,
+          "component.basic_circuit": 0,
+          "material.iron_plate": 1,
+          "component.machine_frame": 0,
+          "material.plank": 6,
+          "material.iron_rod": 0,
+          "material.steel_ingot": 1,
+          "component.gear": 0,
+          "component.motor": 0,
+          "resource.limestone": 0,
+          "material.cement": 1,
+          "resource.water": 2,
+          "material.concrete": 2,
+          "component.pipe": 2,
+          "resource.crude_oil": 2,
+          "resource.sulfur": 0,
+          "resource.silica": 0,
+          "material.glass": 3,
+          "material.plastic": 2,
+          "material.refinery_residue": 40,
+          "resource.biomass": 1,
+          "material.rubber": 4,
+          "resource.rare_earth_ore": 0,
+          "material.rare_earth_concentrate": 1,
+          "component.advanced_circuit": 0,
+          "resource.bauxite": 0,
+          "material.aluminum_ingot": 1,
+          "component.servo": 0,
+          "component.cable": 2,
+          "component.sensor": 0
+        },
+        "raw": {
+          "resource.wood": 56,
+          "resource.stone": 156,
+          "resource.scrap": 98,
+          "resource.iron_ore": 5048,
+          "resource.coal": 2268,
+          "resource.copper_ore": 328,
+          "resource.limestone": 48,
+          "resource.water": 108,
+          "resource.crude_oil": 132,
+          "resource.sulfur": 4,
+          "resource.silica": 60,
+          "resource.biomass": 93,
+          "resource.rare_earth_ore": 72,
+          "resource.bauxite": 56
+        },
+        "built": {
+          "machine.workbench": 1,
+          "build.foundation": 2,
+          "build.wall": 2,
+          "build.opening": 1,
+          "build.storage": 1,
+          "machine.smelter": 1,
+          "machine.generator": 1,
+          "machine.extractor": 1,
+          "machine.assembler": 1,
+          "build.power_node": 2,
+          "build.conveyor": 4,
+          "machine.research_lab": 1,
+          "machine.press": 1,
+          "machine.lathe": 1,
+          "machine.sawmill": 1,
+          "build.bulk_storage": 1,
+          "build.belt_splitter": 1,
+          "build.belt_merger": 1,
+          "machine.alloy_furnace": 1,
+          "machine.survey_station": 1,
+          "machine.kiln": 1,
+          "machine.concrete_mixer": 1,
+          "machine.freight_depot": 2,
+          "vehicle.utility_cart": 1,
+          "vehicle.freight_truck": 1,
+          "build.road_segment": 4,
+          "machine.refinery": 1,
+          "machine.substation": 2,
+          "machine.battery": 2,
+          "machine.pump": 1,
+          "machine.pumpjack": 1,
+          "machine.tank": 1,
+          "machine.chemical_plant": 1,
+          "machine.precision_assembler": 1,
+          "machine.electric_furnace": 1,
+          "build.claim_marker": 1,
+          "build.alarm": 1,
+          "build.gate": 1,
+          "machine.controller": 1,
+          "machine.wind_generator": 2,
+          "machine.rail_station": 2,
+          "vehicle.locomotive": 1,
+          "vehicle.freight_wagon": 1,
+          "build.rail_segment": 32,
+          "build.rail_signal": 2
+        },
+        "tech": [
+          "technology.starter",
+          "technology.fabrication",
+          "technology.survey",
+          "technology.metallurgy",
+          "technology.grid",
+          "technology.freight",
+          "technology.fluids",
+          "technology.chemistry",
+          "technology.precision",
+          "technology.rail",
+          "technology.control",
+          "technology.civilization"
+        ],
+        "batches": {
+          "recipe.iron_ingot": 362,
+          "recipe.copper_ingot": 82,
+          "recipe.wire": 307,
+          "recipe.mechanical_parts": 171,
+          "recipe.conveyor_segment": 2,
+          "recipe.basic_circuit": 137,
+          "recipe.iron_plate": 170,
+          "recipe.machine_frame": 62,
+          "recipe.plank": 2,
+          "recipe.iron_rod": 54,
+          "recipe.steel_ingot": 129,
+          "recipe.gear": 49,
+          "recipe.motor": 49,
+          "recipe.cement": 12,
+          "recipe.concrete": 35,
+          "recipe.pipe": 8,
+          "recipe.glass": 15,
+          "recipe.plastic": 20,
+          "recipe.rubber": 2,
+          "recipe.rare_earth_concentrate": 18,
+          "recipe.advanced_circuit": 35,
+          "recipe.aluminum_ingot": 14,
+          "recipe.servo": 12,
+          "recipe.cable": 2,
+          "recipe.sensor": 2
+        },
+        "gatherSeconds": 11571,
+        "processSeconds": 23272,
+        "researchSeconds": 770,
+        "poweredSeconds": 13491,
+        "energyKwh": 22.6919,
+        "generatorCoal": 225,
+        "vehicleCoal": 127,
+        "serialWorkSeconds": 35613
+      },
+      "stage_raw": [
+        {
+          "id": "S0_arrival",
+          "raw_increment": {
+            "resource.wood": 34,
+            "resource.stone": 12,
+            "resource.scrap": 8
+          },
+          "serial_work_seconds": 85
+        },
+        {
+          "id": "S1_workshop",
+          "raw_increment": {
+            "resource.wood": 6,
+            "resource.stone": 12,
+            "resource.scrap": 16,
+            "resource.iron_ore": 44,
+            "resource.coal": 15,
+            "resource.copper_ore": 8
+          },
+          "serial_work_seconds": 518
+        },
+        {
+          "id": "S2_settlement",
+          "raw_increment": {
+            "resource.wood": 12,
+            "resource.scrap": 4,
+            "resource.iron_ore": 72,
+            "resource.coal": 24,
+            "resource.copper_ore": 8
+          },
+          "serial_work_seconds": 786
+        },
+        {
+          "id": "S3_regional",
+          "raw_increment": {
+            "resource.stone": 57,
+            "resource.iron_ore": 200,
+            "resource.coal": 111,
+            "resource.copper_ore": 32,
+            "resource.limestone": 18,
+            "resource.water": 20
+          },
+          "serial_work_seconds": 3313
+        },
+        {
+          "id": "S4_specialization",
+          "raw_increment": {
+            "resource.wood": 2,
+            "resource.iron_ore": 236,
+            "resource.coal": 156,
+            "resource.copper_ore": 60,
+            "resource.water": 4,
+            "resource.crude_oil": 36,
+            "resource.sulfur": 4,
+            "resource.silica": 12,
+            "resource.biomass": 24,
+            "resource.rare_earth_ore": 8
+          },
+          "serial_work_seconds": 4637
+        },
+        {
+          "id": "S5_society",
+          "raw_increment": {
+            "resource.wood": 2,
+            "resource.iron_ore": 56,
+            "resource.coal": 39,
+            "resource.copper_ore": 8,
+            "resource.biomass": 6,
+            "resource.bauxite": 12
+          },
+          "serial_work_seconds": 1038
+        },
+        {
+          "id": "S6_civilization",
+          "raw_increment": {
+            "resource.stone": 75,
+            "resource.iron_ore": 816,
+            "resource.coal": 588,
+            "resource.copper_ore": 188,
+            "resource.limestone": 30,
+            "resource.water": 84,
+            "resource.crude_oil": 96,
+            "resource.silica": 48,
+            "resource.rare_earth_ore": 64,
+            "resource.bauxite": 44
+          },
+          "serial_work_seconds": 17292
+        },
+        {
+          "id": "S7_30day_operating_cost",
+          "raw_increment": {
+            "resource.scrap": 70,
+            "resource.iron_ore": 3600,
+            "resource.coal": 1323,
+            "resource.biomass": 63
+          },
+          "serial_work_seconds": 7368
+        },
+        {
+          "id": "S8_optional_contest_cost",
+          "raw_increment": {
+            "resource.iron_ore": 24,
+            "resource.coal": 12,
+            "resource.copper_ore": 24
+          },
+          "serial_work_seconds": 576
+        }
+      ],
+      "fixture": {
+        "schema_version": "0.3",
+        "baseline": "50635e8414633bb6fd725a7719f6b2271a501541",
+        "status": "candidate_operating_cost_stress",
+        "assumptions": {
+          "generator_kw": 10,
+          "coal_cycle_seconds": 60,
+          "initial_inventory": {},
+          "serial_jobs": true,
+          "raw_access": "All raw sources manually obtainable; typed water/oil sample access assumed, not proven",
+          "excluded": "Spatial, travel except one fuel debit, slot limits, construction time, equipment, actual power topology and runtime project trials; operational freight trial fuel, station footprint/support and actual route clearance; equipment, repair and contest consumption excluded.; this extension prices goods and hypothetical inputs only, not actual wear/condition, treatment, placement or combat simulation."
+        },
+        "vehicle_fuel": {
+          "utility_cart": {
+            "capacity": 10,
+            "units_per_km": 1
+          },
+          "freight_truck": {
+            "capacity": 20,
+            "units_per_km": 2
+          },
+          "locomotive": {
+            "capacity": 40,
+            "units_per_km": 3
+          },
+          "freight_wagon": {
+            "capacity": 0,
+            "units_per_km": 0
+          }
+        },
+        "scenarios": [
+          {
+            "id": "S0_arrival",
+            "build": {
+              "machine.workbench": 1,
+              "build.foundation": 2,
+              "build.wall": 2,
+              "build.opening": 1,
+              "build.storage": 1
+            },
+            "produce": {},
+            "research": [],
+            "equipment": {
+              "equipment.gather_tool": 1,
+              "equipment.repair_tool": 1
+            }
+          },
+          {
+            "id": "S1_workshop",
+            "build": {
+              "machine.smelter": 1,
+              "machine.generator": 1,
+              "machine.extractor": 1,
+              "machine.assembler": 1,
+              "build.power_node": 2,
+              "build.conveyor": 4
+            },
+            "produce": {
+              "component.mechanical_parts": 6,
+              "component.basic_circuit": 2
+            },
+            "research": [],
+            "automated_ore": 12
+          },
+          {
+            "id": "S2_settlement",
+            "build": {
+              "machine.research_lab": 1,
+              "machine.press": 1,
+              "machine.lathe": 1,
+              "machine.sawmill": 1,
+              "build.bulk_storage": 1,
+              "build.belt_splitter": 1,
+              "build.belt_merger": 1
+            },
+            "produce": {
+              "material.plank": 8
+            },
+            "research": [
+              "technology.fabrication"
+            ]
+          },
+          {
+            "id": "S3_regional",
+            "build": {
+              "machine.survey_station": 1,
+              "machine.alloy_furnace": 1,
+              "machine.kiln": 1,
+              "machine.concrete_mixer": 1,
+              "machine.freight_depot": 2,
+              "vehicle.utility_cart": 1,
+              "vehicle.freight_truck": 1,
+              "build.road_segment": 4
+            },
+            "produce": {
+              "material.concrete": 8
+            },
+            "research": [
+              "technology.survey",
+              "technology.metallurgy",
+              "technology.grid",
+              "technology.freight"
+            ],
+            "trip": {
+              "vehicle": "freight_truck",
+              "distance_m": 2000
+            }
+          },
+          {
+            "id": "S4_specialization",
+            "build": {
+              "machine.substation": 1,
+              "machine.battery": 1,
+              "machine.pump": 1,
+              "machine.pumpjack": 1,
+              "machine.tank": 1,
+              "machine.refinery": 1,
+              "machine.chemical_plant": 1,
+              "machine.precision_assembler": 1,
+              "machine.electric_furnace": 1
+            },
+            "produce": {
+              "material.plastic": 8,
+              "material.rubber": 4,
+              "component.advanced_circuit": 4
+            },
+            "research": [
+              "technology.fluids",
+              "technology.chemistry",
+              "technology.precision"
+            ],
+            "equipment": {
+              "equipment.survey_tool": 1,
+              "equipment.workwear": 1,
+              "equipment.weather_gear": 1,
+              "equipment.heat_gear": 1,
+              "equipment.filter_mask": 1,
+              "equipment.beacon": 1,
+              "equipment.signal_marker": 1
+            }
+          },
+          {
+            "id": "S5_society",
+            "build": {
+              "build.claim_marker": 1,
+              "build.alarm": 1,
+              "build.gate": 1
+            },
+            "produce": {
+              "component.mechanical_parts": 10
+            },
+            "research": [],
+            "equipment": {
+              "equipment.field_armor": 1,
+              "equipment.emergency_baton": 1,
+              "equipment.pulse_tool": 1,
+              "equipment.range_tool": 1,
+              "equipment.contest_tool": 1
+            }
+          },
+          {
+            "id": "S6_civilization",
+            "build": {
+              "machine.controller": 1
+            },
+            "produce": {},
+            "research": [
+              "technology.rail",
+              "technology.control",
+              "technology.civilization"
+            ],
+            "projects": [
+              "project.regional_grid",
+              "project.freight_hub",
+              "project.research_array"
+            ]
+          },
+          {
+            "id": "S7_30day_operating_cost",
+            "build": {},
+            "produce": {},
+            "research": [],
+            "equipment": {
+              "equipment.recovery_wrap": 30
+            },
+            "operating_inputs": {
+              "resource.iron_ore": 3600,
+              "resource.coal": 1200,
+              "resource.scrap": 70,
+              "resource.biomass": 4
+            },
+            "additional_travel_fuel": 123,
+            "additional_recipe_seconds": 82
+          },
+          {
+            "id": "S8_optional_contest_cost",
+            "build": {},
+            "produce": {},
+            "research": [],
+            "equipment": {
+              "equipment.energy_cell": 12
+            },
+            "operating_inputs": {
+              "component.mechanical_parts": 12
+            },
+            "additional_travel_fuel": 0,
+            "additional_recipe_seconds": 0
+          }
+        ],
+        "projects": [
+          {
+            "id": "project.regional_grid",
+            "technology": "technology.civilization",
+            "cost": {
+              "material.steel_ingot": 24,
+              "component.wire": 16,
+              "component.basic_circuit": 8,
+              "component.machine_frame": 4
+            },
+            "infrastructure": {
+              "machine.substation": 2,
+              "machine.battery": 2,
+              "machine.wind_generator": 2
+            },
+            "trial": {
+              "duration_seconds": 300,
+              "sites": 2,
+              "critical_load_kw": 4,
+              "interruption_seconds": 60,
+              "unserved_critical_seconds_max": 0
+            },
+            "payoff": "Persistent grid reliability dashboard and authorized alerts; no free energy.",
+            "recovery": "Release unconsumed escrow only; commissioned equipment remains owned; repeat after repair.",
+            "scope": "M9",
+            "feature": "F-033",
+            "status": "proposed",
+            "phases": [
+              "register and reserve contributions",
+              "commission infrastructure",
+              "run operational trial",
+              "commit verified completion"
+            ],
+            "asset_id": "asset.project.regional_grid",
+            "test_id": "T-PROJECT-REGIONAL_GRID"
+          },
+          {
+            "id": "project.freight_hub",
+            "technology": "technology.civilization",
+            "cost": {
+              "material.steel_ingot": 20,
+              "component.motor": 4,
+              "component.machine_frame": 4,
+              "material.concrete": 16
+            },
+            "infrastructure": {
+              "machine.rail_station": 2,
+              "vehicle.locomotive": 1,
+              "vehicle.freight_wagon": 1,
+              "build.rail_segment": 32,
+              "build.rail_signal": 2
+            },
+            "trial": {
+              "deliveries": 3,
+              "units_per_delivery": 20,
+              "cargo": "material.iron_ingot",
+              "min_route_m": 128,
+              "blocked_route_recoveries": 1
+            },
+            "payoff": "Reusable route schedule and reliability dashboard; no duplicated cargo or free fuel.",
+            "recovery": "Return undelivered cargo to authorized storage, no duplicate payout or construction refund.",
+            "scope": "M9",
+            "feature": "F-033",
+            "status": "proposed",
+            "phases": [
+              "register and reserve contributions",
+              "commission infrastructure",
+              "run operational trial",
+              "commit verified completion"
+            ],
+            "asset_id": "asset.project.freight_hub",
+            "test_id": "T-PROJECT-FREIGHT_HUB"
+          },
+          {
+            "id": "project.research_array",
+            "technology": "technology.civilization",
+            "cost": {
+              "component.advanced_circuit": 6,
+              "component.servo": 4,
+              "component.sensor": 4,
+              "material.glass": 12,
+              "component.machine_frame": 4
+            },
+            "infrastructure": {
+              "machine.research_lab": 1,
+              "machine.survey_station": 1,
+              "machine.controller": 1
+            },
+            "trial": {
+              "distinct_survey_records": 3,
+              "analysis_seconds": 180,
+              "min_power_kw": 5,
+              "restart_tests": 1
+            },
+            "payoff": "Reusable survey comparison and process analysis; no generated resources or hidden combat advantage.",
+            "recovery": "Persist progress and committed inputs; release unconsumed reservations; repeat with new samples.",
+            "scope": "M9",
+            "feature": "F-033",
+            "status": "proposed",
+            "phases": [
+              "register and reserve contributions",
+              "commission infrastructure",
+              "run operational trial",
+              "commit verified completion"
+            ],
+            "asset_id": "asset.project.research_array",
+            "test_id": "T-PROJECT-RESEARCH_ARRAY"
+          }
+        ]
+      }
+    },
+    {
+      "players": 4,
+      "mode": "shared_capital_and_research",
+      "contests": false,
+      "final": {
+        "stock": {
+          "resource.wood": 0,
+          "resource.stone": 1,
+          "resource.scrap": 1,
+          "resource.iron_ore": 0,
+          "resource.coal": 2,
+          "material.iron_ingot": 0,
+          "resource.copper_ore": 0,
+          "material.copper_ingot": 1,
+          "component.wire": 0,
+          "component.mechanical_parts": 0,
+          "component.conveyor_segment": 0,
+          "component.basic_circuit": 0,
+          "material.iron_plate": 0,
+          "component.machine_frame": 0,
+          "material.plank": 0,
+          "material.iron_rod": 0,
+          "material.steel_ingot": 0,
+          "component.gear": 0,
+          "component.motor": 0,
+          "resource.limestone": 0,
+          "material.cement": 1,
+          "resource.water": 0,
+          "material.concrete": 2,
+          "component.pipe": 2,
+          "resource.crude_oil": 0,
+          "resource.sulfur": 0,
+          "resource.silica": 0,
+          "material.glass": 3,
+          "material.plastic": 2,
+          "material.refinery_residue": 46,
+          "resource.biomass": 1,
+          "material.rubber": 4,
+          "resource.rare_earth_ore": 0,
+          "material.rare_earth_concentrate": 1,
+          "component.advanced_circuit": 0,
+          "resource.bauxite": 0,
+          "material.aluminum_ingot": 0,
+          "component.servo": 0,
+          "component.cable": 2,
+          "component.sensor": 0
+        },
+        "raw": {
+          "resource.wood": 76,
+          "resource.stone": 162,
+          "resource.scrap": 320,
+          "resource.iron_ore": 15932,
+          "resource.coal": 5946,
+          "resource.copper_ore": 344,
+          "resource.limestone": 48,
+          "resource.water": 112,
+          "resource.crude_oil": 148,
+          "resource.sulfur": 4,
+          "resource.silica": 72,
+          "resource.biomass": 357,
+          "resource.rare_earth_ore": 84,
+          "resource.bauxite": 84
+        },
+        "built": {
+          "machine.workbench": 1,
+          "build.foundation": 2,
+          "build.wall": 2,
+          "build.opening": 1,
+          "build.storage": 1,
+          "machine.smelter": 1,
+          "machine.generator": 1,
+          "machine.extractor": 1,
+          "machine.assembler": 1,
+          "build.power_node": 2,
+          "build.conveyor": 4,
+          "machine.research_lab": 1,
+          "machine.press": 1,
+          "machine.lathe": 1,
+          "machine.sawmill": 1,
+          "build.bulk_storage": 1,
+          "build.belt_splitter": 1,
+          "build.belt_merger": 1,
+          "machine.alloy_furnace": 1,
+          "machine.survey_station": 1,
+          "machine.kiln": 1,
+          "machine.concrete_mixer": 1,
+          "machine.freight_depot": 2,
+          "vehicle.utility_cart": 1,
+          "vehicle.freight_truck": 1,
+          "build.road_segment": 4,
+          "machine.refinery": 1,
+          "machine.substation": 2,
+          "machine.battery": 2,
+          "machine.pump": 1,
+          "machine.pumpjack": 1,
+          "machine.tank": 1,
+          "machine.chemical_plant": 1,
+          "machine.precision_assembler": 1,
+          "machine.electric_furnace": 1,
+          "build.claim_marker": 1,
+          "build.alarm": 1,
+          "build.gate": 1,
+          "machine.controller": 1,
+          "machine.wind_generator": 2,
+          "machine.rail_station": 2,
+          "vehicle.locomotive": 1,
+          "vehicle.freight_wagon": 1,
+          "build.rail_segment": 32,
+          "build.rail_signal": 2
+        },
+        "tech": [
+          "technology.starter",
+          "technology.fabrication",
+          "technology.survey",
+          "technology.metallurgy",
+          "technology.grid",
+          "technology.freight",
+          "technology.fluids",
+          "technology.chemistry",
+          "technology.precision",
+          "technology.rail",
+          "technology.control",
+          "technology.civilization"
+        ],
+        "batches": {
+          "recipe.iron_ingot": 383,
+          "recipe.copper_ingot": 86,
+          "recipe.wire": 335,
+          "recipe.mechanical_parts": 165,
+          "recipe.conveyor_segment": 2,
+          "recipe.basic_circuit": 164,
+          "recipe.iron_plate": 177,
+          "recipe.machine_frame": 62,
+          "recipe.plank": 2,
+          "recipe.iron_rod": 60,
+          "recipe.steel_ingot": 140,
+          "recipe.gear": 52,
+          "recipe.motor": 52,
+          "recipe.cement": 12,
+          "recipe.concrete": 35,
+          "recipe.pipe": 8,
+          "recipe.glass": 18,
+          "recipe.plastic": 23,
+          "recipe.rubber": 2,
+          "recipe.rare_earth_concentrate": 21,
+          "recipe.advanced_circuit": 41,
+          "recipe.aluminum_ingot": 21,
+          "recipe.servo": 15,
+          "recipe.cable": 2,
+          "recipe.sensor": 2
+        },
+        "gatherSeconds": 32490,
+        "processSeconds": 26775,
+        "researchSeconds": 770,
+        "poweredSeconds": 14766,
+        "energyKwh": 25.1686,
+        "generatorCoal": 247,
+        "vehicleCoal": 127,
+        "serialWorkSeconds": 60035
+      },
+      "stage_raw": [
+        {
+          "id": "S0_arrival",
+          "raw_increment": {
+            "resource.wood": 46,
+            "resource.stone": 18,
+            "resource.scrap": 20
+          },
+          "serial_work_seconds": 161
+        },
+        {
+          "id": "S1_workshop",
+          "raw_increment": {
+            "resource.wood": 6,
+            "resource.stone": 12,
+            "resource.scrap": 16,
+            "resource.iron_ore": 44,
+            "resource.coal": 15,
+            "resource.copper_ore": 8
+          },
+          "serial_work_seconds": 518
+        },
+        {
+          "id": "S2_settlement",
+          "raw_increment": {
+            "resource.wood": 12,
+            "resource.scrap": 4,
+            "resource.iron_ore": 72,
+            "resource.coal": 24,
+            "resource.copper_ore": 8
+          },
+          "serial_work_seconds": 786
+        },
+        {
+          "id": "S3_regional",
+          "raw_increment": {
+            "resource.stone": 57,
+            "resource.iron_ore": 200,
+            "resource.coal": 111,
+            "resource.copper_ore": 32,
+            "resource.limestone": 18,
+            "resource.water": 20
+          },
+          "serial_work_seconds": 3313
+        },
+        {
+          "id": "S4_specialization",
+          "raw_increment": {
+            "resource.wood": 4,
+            "resource.iron_ore": 264,
+            "resource.coal": 174,
+            "resource.copper_ore": 72,
+            "resource.water": 4,
+            "resource.crude_oil": 36,
+            "resource.sulfur": 4,
+            "resource.silica": 21,
+            "resource.biomass": 84,
+            "resource.rare_earth_ore": 8
+          },
+          "serial_work_seconds": 5452
+        },
+        {
+          "id": "S5_society",
+          "raw_increment": {
+            "resource.wood": 8,
+            "resource.iron_ore": 124,
+            "resource.coal": 105,
+            "resource.copper_ore": 32,
+            "resource.water": 4,
+            "resource.crude_oil": 12,
+            "resource.silica": 3,
+            "resource.biomass": 18,
+            "resource.rare_earth_ore": 8,
+            "resource.bauxite": 40
+          },
+          "serial_work_seconds": 3103
+        },
+        {
+          "id": "S6_civilization",
+          "raw_increment": {
+            "resource.stone": 75,
+            "resource.iron_ore": 828,
+            "resource.coal": 594,
+            "resource.copper_ore": 192,
+            "resource.limestone": 30,
+            "resource.water": 84,
+            "resource.crude_oil": 100,
+            "resource.silica": 48,
+            "resource.rare_earth_ore": 68,
+            "resource.bauxite": 44
+          },
+          "serial_work_seconds": 17596
+        },
+        {
+          "id": "S7_30day_operating_cost",
+          "raw_increment": {
+            "resource.scrap": 280,
+            "resource.iron_ore": 14400,
+            "resource.coal": 4923,
+            "resource.biomass": 255
+          },
+          "serial_work_seconds": 29106
+        }
+      ],
+      "fixture": {
+        "schema_version": "0.3",
+        "baseline": "50635e8414633bb6fd725a7719f6b2271a501541",
+        "status": "candidate_operating_cost_stress",
+        "assumptions": {
+          "generator_kw": 10,
+          "coal_cycle_seconds": 60,
+          "initial_inventory": {},
+          "serial_jobs": true,
+          "raw_access": "All raw sources manually obtainable; typed water/oil sample access assumed, not proven",
+          "excluded": "Spatial, travel except one fuel debit, slot limits, construction time, equipment, actual power topology and runtime project trials; operational freight trial fuel, station footprint/support and actual route clearance; equipment, repair and contest consumption excluded.; this extension prices goods and hypothetical inputs only, not actual wear/condition, treatment, placement or combat simulation."
+        },
+        "vehicle_fuel": {
+          "utility_cart": {
+            "capacity": 10,
+            "units_per_km": 1
+          },
+          "freight_truck": {
+            "capacity": 20,
+            "units_per_km": 2
+          },
+          "locomotive": {
+            "capacity": 40,
+            "units_per_km": 3
+          },
+          "freight_wagon": {
+            "capacity": 0,
+            "units_per_km": 0
+          }
+        },
+        "scenarios": [
+          {
+            "id": "S0_arrival",
+            "build": {
+              "machine.workbench": 1,
+              "build.foundation": 2,
+              "build.wall": 2,
+              "build.opening": 1,
+              "build.storage": 1
+            },
+            "produce": {},
+            "research": [],
+            "equipment": {
+              "equipment.gather_tool": 4,
+              "equipment.repair_tool": 4
+            }
+          },
+          {
+            "id": "S1_workshop",
+            "build": {
+              "machine.smelter": 1,
+              "machine.generator": 1,
+              "machine.extractor": 1,
+              "machine.assembler": 1,
+              "build.power_node": 2,
+              "build.conveyor": 4
+            },
+            "produce": {
+              "component.mechanical_parts": 6,
+              "component.basic_circuit": 2
+            },
+            "research": [],
+            "automated_ore": 12
+          },
+          {
+            "id": "S2_settlement",
+            "build": {
+              "machine.research_lab": 1,
+              "machine.press": 1,
+              "machine.lathe": 1,
+              "machine.sawmill": 1,
+              "build.bulk_storage": 1,
+              "build.belt_splitter": 1,
+              "build.belt_merger": 1
+            },
+            "produce": {
+              "material.plank": 8
+            },
+            "research": [
+              "technology.fabrication"
+            ]
+          },
+          {
+            "id": "S3_regional",
+            "build": {
+              "machine.survey_station": 1,
+              "machine.alloy_furnace": 1,
+              "machine.kiln": 1,
+              "machine.concrete_mixer": 1,
+              "machine.freight_depot": 2,
+              "vehicle.utility_cart": 1,
+              "vehicle.freight_truck": 1,
+              "build.road_segment": 4
+            },
+            "produce": {
+              "material.concrete": 8
+            },
+            "research": [
+              "technology.survey",
+              "technology.metallurgy",
+              "technology.grid",
+              "technology.freight"
+            ],
+            "trip": {
+              "vehicle": "freight_truck",
+              "distance_m": 2000
+            }
+          },
+          {
+            "id": "S4_specialization",
+            "build": {
+              "machine.substation": 1,
+              "machine.battery": 1,
+              "machine.pump": 1,
+              "machine.pumpjack": 1,
+              "machine.tank": 1,
+              "machine.refinery": 1,
+              "machine.chemical_plant": 1,
+              "machine.precision_assembler": 1,
+              "machine.electric_furnace": 1
+            },
+            "produce": {
+              "material.plastic": 8,
+              "material.rubber": 4,
+              "component.advanced_circuit": 4
+            },
+            "research": [
+              "technology.fluids",
+              "technology.chemistry",
+              "technology.precision"
+            ],
+            "equipment": {
+              "equipment.survey_tool": 4,
+              "equipment.workwear": 4,
+              "equipment.weather_gear": 4,
+              "equipment.heat_gear": 4,
+              "equipment.filter_mask": 4,
+              "equipment.beacon": 4,
+              "equipment.signal_marker": 4
+            }
+          },
+          {
+            "id": "S5_society",
+            "build": {
+              "build.claim_marker": 1,
+              "build.alarm": 1,
+              "build.gate": 1
+            },
+            "produce": {
+              "component.mechanical_parts": 10
+            },
+            "research": [],
+            "equipment": {
+              "equipment.field_armor": 4,
+              "equipment.emergency_baton": 4,
+              "equipment.pulse_tool": 4,
+              "equipment.range_tool": 4,
+              "equipment.contest_tool": 4
+            }
+          },
+          {
+            "id": "S6_civilization",
+            "build": {
+              "machine.controller": 1
+            },
+            "produce": {},
+            "research": [
+              "technology.rail",
+              "technology.control",
+              "technology.civilization"
+            ],
+            "projects": [
+              "project.regional_grid",
+              "project.freight_hub",
+              "project.research_array"
+            ]
+          },
+          {
+            "id": "S7_30day_operating_cost",
+            "build": {},
+            "produce": {},
+            "research": [],
+            "equipment": {
+              "equipment.recovery_wrap": 120
+            },
+            "operating_inputs": {
+              "resource.iron_ore": 14400,
+              "resource.coal": 4800,
+              "resource.scrap": 280,
+              "resource.biomass": 16
+            },
+            "additional_travel_fuel": 123,
+            "additional_recipe_seconds": 328
+          }
+        ],
+        "projects": [
+          {
+            "id": "project.regional_grid",
+            "technology": "technology.civilization",
+            "cost": {
+              "material.steel_ingot": 24,
+              "component.wire": 16,
+              "component.basic_circuit": 8,
+              "component.machine_frame": 4
+            },
+            "infrastructure": {
+              "machine.substation": 2,
+              "machine.battery": 2,
+              "machine.wind_generator": 2
+            },
+            "trial": {
+              "duration_seconds": 300,
+              "sites": 2,
+              "critical_load_kw": 4,
+              "interruption_seconds": 60,
+              "unserved_critical_seconds_max": 0
+            },
+            "payoff": "Persistent grid reliability dashboard and authorized alerts; no free energy.",
+            "recovery": "Release unconsumed escrow only; commissioned equipment remains owned; repeat after repair.",
+            "scope": "M9",
+            "feature": "F-033",
+            "status": "proposed",
+            "phases": [
+              "register and reserve contributions",
+              "commission infrastructure",
+              "run operational trial",
+              "commit verified completion"
+            ],
+            "asset_id": "asset.project.regional_grid",
+            "test_id": "T-PROJECT-REGIONAL_GRID"
+          },
+          {
+            "id": "project.freight_hub",
+            "technology": "technology.civilization",
+            "cost": {
+              "material.steel_ingot": 20,
+              "component.motor": 4,
+              "component.machine_frame": 4,
+              "material.concrete": 16
+            },
+            "infrastructure": {
+              "machine.rail_station": 2,
+              "vehicle.locomotive": 1,
+              "vehicle.freight_wagon": 1,
+              "build.rail_segment": 32,
+              "build.rail_signal": 2
+            },
+            "trial": {
+              "deliveries": 3,
+              "units_per_delivery": 20,
+              "cargo": "material.iron_ingot",
+              "min_route_m": 128,
+              "blocked_route_recoveries": 1
+            },
+            "payoff": "Reusable route schedule and reliability dashboard; no duplicated cargo or free fuel.",
+            "recovery": "Return undelivered cargo to authorized storage, no duplicate payout or construction refund.",
+            "scope": "M9",
+            "feature": "F-033",
+            "status": "proposed",
+            "phases": [
+              "register and reserve contributions",
+              "commission infrastructure",
+              "run operational trial",
+              "commit verified completion"
+            ],
+            "asset_id": "asset.project.freight_hub",
+            "test_id": "T-PROJECT-FREIGHT_HUB"
+          },
+          {
+            "id": "project.research_array",
+            "technology": "technology.civilization",
+            "cost": {
+              "component.advanced_circuit": 6,
+              "component.servo": 4,
+              "component.sensor": 4,
+              "material.glass": 12,
+              "component.machine_frame": 4
+            },
+            "infrastructure": {
+              "machine.research_lab": 1,
+              "machine.survey_station": 1,
+              "machine.controller": 1
+            },
+            "trial": {
+              "distinct_survey_records": 3,
+              "analysis_seconds": 180,
+              "min_power_kw": 5,
+              "restart_tests": 1
+            },
+            "payoff": "Reusable survey comparison and process analysis; no generated resources or hidden combat advantage.",
+            "recovery": "Persist progress and committed inputs; release unconsumed reservations; repeat with new samples.",
+            "scope": "M9",
+            "feature": "F-033",
+            "status": "proposed",
+            "phases": [
+              "register and reserve contributions",
+              "commission infrastructure",
+              "run operational trial",
+              "commit verified completion"
+            ],
+            "asset_id": "asset.project.research_array",
+            "test_id": "T-PROJECT-RESEARCH_ARRAY"
+          }
+        ]
+      }
+    },
+    {
+      "players": 4,
+      "mode": "shared_capital_and_research",
+      "contests": true,
+      "final": {
+        "stock": {
+          "resource.wood": 0,
+          "resource.stone": 1,
+          "resource.scrap": 1,
+          "resource.iron_ore": 0,
+          "resource.coal": 1,
+          "material.iron_ingot": 0,
+          "resource.copper_ore": 0,
+          "material.copper_ingot": 1,
+          "component.wire": 0,
+          "component.mechanical_parts": 0,
+          "component.conveyor_segment": 0,
+          "component.basic_circuit": 0,
+          "material.iron_plate": 0,
+          "component.machine_frame": 0,
+          "material.plank": 0,
+          "material.iron_rod": 0,
+          "material.steel_ingot": 0,
+          "component.gear": 0,
+          "component.motor": 0,
+          "resource.limestone": 0,
+          "material.cement": 1,
+          "resource.water": 0,
+          "material.concrete": 2,
+          "component.pipe": 2,
+          "resource.crude_oil": 0,
+          "resource.sulfur": 0,
+          "resource.silica": 0,
+          "material.glass": 3,
+          "material.plastic": 2,
+          "material.refinery_residue": 46,
+          "resource.biomass": 1,
+          "material.rubber": 4,
+          "resource.rare_earth_ore": 0,
+          "material.rare_earth_concentrate": 1,
+          "component.advanced_circuit": 0,
+          "resource.bauxite": 0,
+          "material.aluminum_ingot": 0,
+          "component.servo": 0,
+          "component.cable": 2,
+          "component.sensor": 0
+        },
+        "raw": {
+          "resource.wood": 76,
+          "resource.stone": 162,
+          "resource.scrap": 320,
+          "resource.iron_ore": 15956,
+          "resource.coal": 5967,
+          "resource.copper_ore": 404,
+          "resource.limestone": 48,
+          "resource.water": 112,
+          "resource.crude_oil": 148,
+          "resource.sulfur": 4,
+          "resource.silica": 72,
+          "resource.biomass": 357,
+          "resource.rare_earth_ore": 84,
+          "resource.bauxite": 84
+        },
+        "built": {
+          "machine.workbench": 1,
+          "build.foundation": 2,
+          "build.wall": 2,
+          "build.opening": 1,
+          "build.storage": 1,
+          "machine.smelter": 1,
+          "machine.generator": 1,
+          "machine.extractor": 1,
+          "machine.assembler": 1,
+          "build.power_node": 2,
+          "build.conveyor": 4,
+          "machine.research_lab": 1,
+          "machine.press": 1,
+          "machine.lathe": 1,
+          "machine.sawmill": 1,
+          "build.bulk_storage": 1,
+          "build.belt_splitter": 1,
+          "build.belt_merger": 1,
+          "machine.alloy_furnace": 1,
+          "machine.survey_station": 1,
+          "machine.kiln": 1,
+          "machine.concrete_mixer": 1,
+          "machine.freight_depot": 2,
+          "vehicle.utility_cart": 1,
+          "vehicle.freight_truck": 1,
+          "build.road_segment": 4,
+          "machine.refinery": 1,
+          "machine.substation": 2,
+          "machine.battery": 2,
+          "machine.pump": 1,
+          "machine.pumpjack": 1,
+          "machine.tank": 1,
+          "machine.chemical_plant": 1,
+          "machine.precision_assembler": 1,
+          "machine.electric_furnace": 1,
+          "build.claim_marker": 1,
+          "build.alarm": 1,
+          "build.gate": 1,
+          "machine.controller": 1,
+          "machine.wind_generator": 2,
+          "machine.rail_station": 2,
+          "vehicle.locomotive": 1,
+          "vehicle.freight_wagon": 1,
+          "build.rail_segment": 32,
+          "build.rail_signal": 2
+        },
+        "tech": [
+          "technology.starter",
+          "technology.fabrication",
+          "technology.survey",
+          "technology.metallurgy",
+          "technology.grid",
+          "technology.freight",
+          "technology.fluids",
+          "technology.chemistry",
+          "technology.precision",
+          "technology.rail",
+          "technology.control",
+          "technology.civilization"
+        ],
+        "batches": {
+          "recipe.iron_ingot": 389,
+          "recipe.copper_ingot": 101,
+          "recipe.wire": 365,
+          "recipe.mechanical_parts": 177,
+          "recipe.conveyor_segment": 2,
+          "recipe.basic_circuit": 164,
+          "recipe.iron_plate": 177,
+          "recipe.machine_frame": 62,
+          "recipe.plank": 2,
+          "recipe.iron_rod": 60,
+          "recipe.steel_ingot": 140,
+          "recipe.gear": 52,
+          "recipe.motor": 52,
+          "recipe.cement": 12,
+          "recipe.concrete": 35,
+          "recipe.pipe": 8,
+          "recipe.glass": 18,
+          "recipe.plastic": 23,
+          "recipe.rubber": 2,
+          "recipe.rare_earth_concentrate": 21,
+          "recipe.advanced_circuit": 41,
+          "recipe.aluminum_ingot": 21,
+          "recipe.servo": 15,
+          "recipe.cable": 2,
+          "recipe.sensor": 2
+        },
+        "gatherSeconds": 32637,
+        "processSeconds": 27717,
+        "researchSeconds": 770,
+        "poweredSeconds": 14838,
+        "energyKwh": 25.2486,
+        "generatorCoal": 248,
+        "vehicleCoal": 127,
+        "serialWorkSeconds": 61124
+      },
+      "stage_raw": [
+        {
+          "id": "S0_arrival",
+          "raw_increment": {
+            "resource.wood": 46,
+            "resource.stone": 18,
+            "resource.scrap": 20
+          },
+          "serial_work_seconds": 161
+        },
+        {
+          "id": "S1_workshop",
+          "raw_increment": {
+            "resource.wood": 6,
+            "resource.stone": 12,
+            "resource.scrap": 16,
+            "resource.iron_ore": 44,
+            "resource.coal": 15,
+            "resource.copper_ore": 8
+          },
+          "serial_work_seconds": 518
+        },
+        {
+          "id": "S2_settlement",
+          "raw_increment": {
+            "resource.wood": 12,
+            "resource.scrap": 4,
+            "resource.iron_ore": 72,
+            "resource.coal": 24,
+            "resource.copper_ore": 8
+          },
+          "serial_work_seconds": 786
+        },
+        {
+          "id": "S3_regional",
+          "raw_increment": {
+            "resource.stone": 57,
+            "resource.iron_ore": 200,
+            "resource.coal": 111,
+            "resource.copper_ore": 32,
+            "resource.limestone": 18,
+            "resource.water": 20
+          },
+          "serial_work_seconds": 3313
+        },
+        {
+          "id": "S4_specialization",
+          "raw_increment": {
+            "resource.wood": 4,
+            "resource.iron_ore": 264,
+            "resource.coal": 174,
+            "resource.copper_ore": 72,
+            "resource.water": 4,
+            "resource.crude_oil": 36,
+            "resource.sulfur": 4,
+            "resource.silica": 21,
+            "resource.biomass": 84,
+            "resource.rare_earth_ore": 8
+          },
+          "serial_work_seconds": 5452
+        },
+        {
+          "id": "S5_society",
+          "raw_increment": {
+            "resource.wood": 8,
+            "resource.iron_ore": 124,
+            "resource.coal": 105,
+            "resource.copper_ore": 32,
+            "resource.water": 4,
+            "resource.crude_oil": 12,
+            "resource.silica": 3,
+            "resource.biomass": 18,
+            "resource.rare_earth_ore": 8,
+            "resource.bauxite": 40
+          },
+          "serial_work_seconds": 3103
+        },
+        {
+          "id": "S6_civilization",
+          "raw_increment": {
+            "resource.stone": 75,
+            "resource.iron_ore": 828,
+            "resource.coal": 594,
+            "resource.copper_ore": 192,
+            "resource.limestone": 30,
+            "resource.water": 84,
+            "resource.crude_oil": 100,
+            "resource.silica": 48,
+            "resource.rare_earth_ore": 68,
+            "resource.bauxite": 44
+          },
+          "serial_work_seconds": 17596
+        },
+        {
+          "id": "S7_30day_operating_cost",
+          "raw_increment": {
+            "resource.scrap": 280,
+            "resource.iron_ore": 14400,
+            "resource.coal": 4923,
+            "resource.biomass": 255
+          },
+          "serial_work_seconds": 29106
+        },
+        {
+          "id": "S8_optional_contest_cost",
+          "raw_increment": {
+            "resource.iron_ore": 24,
+            "resource.coal": 21,
+            "resource.copper_ore": 60
+          },
+          "serial_work_seconds": 1089
+        }
+      ],
+      "fixture": {
+        "schema_version": "0.3",
+        "baseline": "50635e8414633bb6fd725a7719f6b2271a501541",
+        "status": "candidate_operating_cost_stress",
+        "assumptions": {
+          "generator_kw": 10,
+          "coal_cycle_seconds": 60,
+          "initial_inventory": {},
+          "serial_jobs": true,
+          "raw_access": "All raw sources manually obtainable; typed water/oil sample access assumed, not proven",
+          "excluded": "Spatial, travel except one fuel debit, slot limits, construction time, equipment, actual power topology and runtime project trials; operational freight trial fuel, station footprint/support and actual route clearance; equipment, repair and contest consumption excluded.; this extension prices goods and hypothetical inputs only, not actual wear/condition, treatment, placement or combat simulation."
+        },
+        "vehicle_fuel": {
+          "utility_cart": {
+            "capacity": 10,
+            "units_per_km": 1
+          },
+          "freight_truck": {
+            "capacity": 20,
+            "units_per_km": 2
+          },
+          "locomotive": {
+            "capacity": 40,
+            "units_per_km": 3
+          },
+          "freight_wagon": {
+            "capacity": 0,
+            "units_per_km": 0
+          }
+        },
+        "scenarios": [
+          {
+            "id": "S0_arrival",
+            "build": {
+              "machine.workbench": 1,
+              "build.foundation": 2,
+              "build.wall": 2,
+              "build.opening": 1,
+              "build.storage": 1
+            },
+            "produce": {},
+            "research": [],
+            "equipment": {
+              "equipment.gather_tool": 4,
+              "equipment.repair_tool": 4
+            }
+          },
+          {
+            "id": "S1_workshop",
+            "build": {
+              "machine.smelter": 1,
+              "machine.generator": 1,
+              "machine.extractor": 1,
+              "machine.assembler": 1,
+              "build.power_node": 2,
+              "build.conveyor": 4
+            },
+            "produce": {
+              "component.mechanical_parts": 6,
+              "component.basic_circuit": 2
+            },
+            "research": [],
+            "automated_ore": 12
+          },
+          {
+            "id": "S2_settlement",
+            "build": {
+              "machine.research_lab": 1,
+              "machine.press": 1,
+              "machine.lathe": 1,
+              "machine.sawmill": 1,
+              "build.bulk_storage": 1,
+              "build.belt_splitter": 1,
+              "build.belt_merger": 1
+            },
+            "produce": {
+              "material.plank": 8
+            },
+            "research": [
+              "technology.fabrication"
+            ]
+          },
+          {
+            "id": "S3_regional",
+            "build": {
+              "machine.survey_station": 1,
+              "machine.alloy_furnace": 1,
+              "machine.kiln": 1,
+              "machine.concrete_mixer": 1,
+              "machine.freight_depot": 2,
+              "vehicle.utility_cart": 1,
+              "vehicle.freight_truck": 1,
+              "build.road_segment": 4
+            },
+            "produce": {
+              "material.concrete": 8
+            },
+            "research": [
+              "technology.survey",
+              "technology.metallurgy",
+              "technology.grid",
+              "technology.freight"
+            ],
+            "trip": {
+              "vehicle": "freight_truck",
+              "distance_m": 2000
+            }
+          },
+          {
+            "id": "S4_specialization",
+            "build": {
+              "machine.substation": 1,
+              "machine.battery": 1,
+              "machine.pump": 1,
+              "machine.pumpjack": 1,
+              "machine.tank": 1,
+              "machine.refinery": 1,
+              "machine.chemical_plant": 1,
+              "machine.precision_assembler": 1,
+              "machine.electric_furnace": 1
+            },
+            "produce": {
+              "material.plastic": 8,
+              "material.rubber": 4,
+              "component.advanced_circuit": 4
+            },
+            "research": [
+              "technology.fluids",
+              "technology.chemistry",
+              "technology.precision"
+            ],
+            "equipment": {
+              "equipment.survey_tool": 4,
+              "equipment.workwear": 4,
+              "equipment.weather_gear": 4,
+              "equipment.heat_gear": 4,
+              "equipment.filter_mask": 4,
+              "equipment.beacon": 4,
+              "equipment.signal_marker": 4
+            }
+          },
+          {
+            "id": "S5_society",
+            "build": {
+              "build.claim_marker": 1,
+              "build.alarm": 1,
+              "build.gate": 1
+            },
+            "produce": {
+              "component.mechanical_parts": 10
+            },
+            "research": [],
+            "equipment": {
+              "equipment.field_armor": 4,
+              "equipment.emergency_baton": 4,
+              "equipment.pulse_tool": 4,
+              "equipment.range_tool": 4,
+              "equipment.contest_tool": 4
+            }
+          },
+          {
+            "id": "S6_civilization",
+            "build": {
+              "machine.controller": 1
+            },
+            "produce": {},
+            "research": [
+              "technology.rail",
+              "technology.control",
+              "technology.civilization"
+            ],
+            "projects": [
+              "project.regional_grid",
+              "project.freight_hub",
+              "project.research_array"
+            ]
+          },
+          {
+            "id": "S7_30day_operating_cost",
+            "build": {},
+            "produce": {},
+            "research": [],
+            "equipment": {
+              "equipment.recovery_wrap": 120
+            },
+            "operating_inputs": {
+              "resource.iron_ore": 14400,
+              "resource.coal": 4800,
+              "resource.scrap": 280,
+              "resource.biomass": 16
+            },
+            "additional_travel_fuel": 123,
+            "additional_recipe_seconds": 328
+          },
+          {
+            "id": "S8_optional_contest_cost",
+            "build": {},
+            "produce": {},
+            "research": [],
+            "equipment": {
+              "equipment.energy_cell": 30
+            },
+            "operating_inputs": {
+              "component.mechanical_parts": 12
+            },
+            "additional_travel_fuel": 0,
+            "additional_recipe_seconds": 0
+          }
+        ],
+        "projects": [
+          {
+            "id": "project.regional_grid",
+            "technology": "technology.civilization",
+            "cost": {
+              "material.steel_ingot": 24,
+              "component.wire": 16,
+              "component.basic_circuit": 8,
+              "component.machine_frame": 4
+            },
+            "infrastructure": {
+              "machine.substation": 2,
+              "machine.battery": 2,
+              "machine.wind_generator": 2
+            },
+            "trial": {
+              "duration_seconds": 300,
+              "sites": 2,
+              "critical_load_kw": 4,
+              "interruption_seconds": 60,
+              "unserved_critical_seconds_max": 0
+            },
+            "payoff": "Persistent grid reliability dashboard and authorized alerts; no free energy.",
+            "recovery": "Release unconsumed escrow only; commissioned equipment remains owned; repeat after repair.",
+            "scope": "M9",
+            "feature": "F-033",
+            "status": "proposed",
+            "phases": [
+              "register and reserve contributions",
+              "commission infrastructure",
+              "run operational trial",
+              "commit verified completion"
+            ],
+            "asset_id": "asset.project.regional_grid",
+            "test_id": "T-PROJECT-REGIONAL_GRID"
+          },
+          {
+            "id": "project.freight_hub",
+            "technology": "technology.civilization",
+            "cost": {
+              "material.steel_ingot": 20,
+              "component.motor": 4,
+              "component.machine_frame": 4,
+              "material.concrete": 16
+            },
+            "infrastructure": {
+              "machine.rail_station": 2,
+              "vehicle.locomotive": 1,
+              "vehicle.freight_wagon": 1,
+              "build.rail_segment": 32,
+              "build.rail_signal": 2
+            },
+            "trial": {
+              "deliveries": 3,
+              "units_per_delivery": 20,
+              "cargo": "material.iron_ingot",
+              "min_route_m": 128,
+              "blocked_route_recoveries": 1
+            },
+            "payoff": "Reusable route schedule and reliability dashboard; no duplicated cargo or free fuel.",
+            "recovery": "Return undelivered cargo to authorized storage, no duplicate payout or construction refund.",
+            "scope": "M9",
+            "feature": "F-033",
+            "status": "proposed",
+            "phases": [
+              "register and reserve contributions",
+              "commission infrastructure",
+              "run operational trial",
+              "commit verified completion"
+            ],
+            "asset_id": "asset.project.freight_hub",
+            "test_id": "T-PROJECT-FREIGHT_HUB"
+          },
+          {
+            "id": "project.research_array",
+            "technology": "technology.civilization",
+            "cost": {
+              "component.advanced_circuit": 6,
+              "component.servo": 4,
+              "component.sensor": 4,
+              "material.glass": 12,
+              "component.machine_frame": 4
+            },
+            "infrastructure": {
+              "machine.research_lab": 1,
+              "machine.survey_station": 1,
+              "machine.controller": 1
+            },
+            "trial": {
+              "distinct_survey_records": 3,
+              "analysis_seconds": 180,
+              "min_power_kw": 5,
+              "restart_tests": 1
+            },
+            "payoff": "Reusable survey comparison and process analysis; no generated resources or hidden combat advantage.",
+            "recovery": "Persist progress and committed inputs; release unconsumed reservations; repeat with new samples.",
+            "scope": "M9",
+            "feature": "F-033",
+            "status": "proposed",
+            "phases": [
+              "register and reserve contributions",
+              "commission infrastructure",
+              "run operational trial",
+              "commit verified completion"
+            ],
+            "asset_id": "asset.project.research_array",
+            "test_id": "T-PROJECT-RESEARCH_ARRAY"
+          }
+        ]
+      }
+    },
+    {
+      "players": 8,
+      "mode": "shared_capital_and_research",
+      "contests": false,
+      "final": {
+        "stock": {
+          "resource.wood": 0,
+          "resource.stone": 2,
+          "resource.scrap": 1,
+          "resource.iron_ore": 0,
+          "resource.coal": 1,
+          "material.iron_ingot": 0,
+          "resource.copper_ore": 0,
+          "material.copper_ingot": 3,
+          "component.wire": 0,
+          "component.mechanical_parts": 0,
+          "component.conveyor_segment": 0,
+          "component.basic_circuit": 0,
+          "material.iron_plate": 0,
+          "component.machine_frame": 0,
+          "material.plank": 0,
+          "material.iron_rod": 0,
+          "material.steel_ingot": 0,
+          "component.gear": 0,
+          "component.motor": 0,
+          "resource.limestone": 0,
+          "material.cement": 1,
+          "resource.water": 0,
+          "material.concrete": 2,
+          "component.pipe": 2,
+          "resource.crude_oil": 0,
+          "resource.sulfur": 0,
+          "resource.silica": 2,
+          "material.glass": 3,
+          "material.plastic": 2,
+          "material.refinery_residue": 54,
+          "resource.biomass": 0,
+          "material.rubber": 4,
+          "resource.rare_earth_ore": 0,
+          "material.rare_earth_concentrate": 1,
+          "component.advanced_circuit": 0,
+          "resource.bauxite": 0,
+          "material.aluminum_ingot": 0,
+          "component.servo": 0,
+          "component.cable": 2,
+          "component.sensor": 0
+        },
+        "raw": {
+          "resource.wood": 108,
+          "resource.stone": 171,
+          "resource.scrap": 616,
+          "resource.iron_ore": 30480,
+          "resource.coal": 10866,
+          "resource.copper_ore": 400,
+          "resource.limestone": 48,
+          "resource.water": 120,
+          "resource.crude_oil": 172,
+          "resource.sulfur": 4,
+          "resource.silica": 90,
+          "resource.biomass": 708,
+          "resource.rare_earth_ore": 100,
+          "resource.bauxite": 124
+        },
+        "built": {
+          "machine.workbench": 1,
+          "build.foundation": 2,
+          "build.wall": 2,
+          "build.opening": 1,
+          "build.storage": 1,
+          "machine.smelter": 1,
+          "machine.generator": 1,
+          "machine.extractor": 1,
+          "machine.assembler": 1,
+          "build.power_node": 2,
+          "build.conveyor": 4,
+          "machine.research_lab": 1,
+          "machine.press": 1,
+          "machine.lathe": 1,
+          "machine.sawmill": 1,
+          "build.bulk_storage": 1,
+          "build.belt_splitter": 1,
+          "build.belt_merger": 1,
+          "machine.alloy_furnace": 1,
+          "machine.survey_station": 1,
+          "machine.kiln": 1,
+          "machine.concrete_mixer": 1,
+          "machine.freight_depot": 2,
+          "vehicle.utility_cart": 1,
+          "vehicle.freight_truck": 1,
+          "build.road_segment": 4,
+          "machine.refinery": 1,
+          "machine.substation": 2,
+          "machine.battery": 2,
+          "machine.pump": 1,
+          "machine.pumpjack": 1,
+          "machine.tank": 1,
+          "machine.chemical_plant": 1,
+          "machine.precision_assembler": 1,
+          "machine.electric_furnace": 1,
+          "build.claim_marker": 1,
+          "build.alarm": 1,
+          "build.gate": 1,
+          "machine.controller": 1,
+          "machine.wind_generator": 2,
+          "machine.rail_station": 2,
+          "vehicle.locomotive": 1,
+          "vehicle.freight_wagon": 1,
+          "build.rail_segment": 32,
+          "build.rail_signal": 2
+        },
+        "tech": [
+          "technology.starter",
+          "technology.fabrication",
+          "technology.survey",
+          "technology.metallurgy",
+          "technology.grid",
+          "technology.freight",
+          "technology.fluids",
+          "technology.chemistry",
+          "technology.precision",
+          "technology.rail",
+          "technology.control",
+          "technology.civilization"
+        ],
+        "batches": {
+          "recipe.iron_ingot": 420,
+          "recipe.copper_ingot": 100,
+          "recipe.wire": 389,
+          "recipe.mechanical_parts": 173,
+          "recipe.conveyor_segment": 2,
+          "recipe.basic_circuit": 200,
+          "recipe.iron_plate": 187,
+          "recipe.machine_frame": 62,
+          "recipe.plank": 4,
+          "recipe.iron_rod": 68,
+          "recipe.steel_ingot": 155,
+          "recipe.gear": 56,
+          "recipe.motor": 56,
+          "recipe.cement": 12,
+          "recipe.concrete": 35,
+          "recipe.pipe": 8,
+          "recipe.glass": 22,
+          "recipe.plastic": 27,
+          "recipe.rubber": 2,
+          "recipe.rare_earth_concentrate": 25,
+          "recipe.advanced_circuit": 49,
+          "recipe.aluminum_ingot": 31,
+          "recipe.servo": 19,
+          "recipe.cable": 2,
+          "recipe.sensor": 2
+        },
+        "gatherSeconds": 60523,
+        "processSeconds": 32187,
+        "researchSeconds": 770,
+        "poweredSeconds": 16612,
+        "energyKwh": 28.6519,
+        "generatorCoal": 277,
+        "vehicleCoal": 127,
+        "serialWorkSeconds": 93480
+      },
+      "stage_raw": [
+        {
+          "id": "S0_arrival",
+          "raw_increment": {
+            "resource.wood": 62,
+            "resource.stone": 24,
+            "resource.scrap": 36
+          },
+          "serial_work_seconds": 261
+        },
+        {
+          "id": "S1_workshop",
+          "raw_increment": {
+            "resource.wood": 6,
+            "resource.stone": 12,
+            "resource.scrap": 16,
+            "resource.iron_ore": 44,
+            "resource.coal": 15,
+            "resource.copper_ore": 8
+          },
+          "serial_work_seconds": 518
+        },
+        {
+          "id": "S2_settlement",
+          "raw_increment": {
+            "resource.wood": 12,
+            "resource.scrap": 4,
+            "resource.iron_ore": 72,
+            "resource.coal": 24,
+            "resource.copper_ore": 8
+          },
+          "serial_work_seconds": 786
+        },
+        {
+          "id": "S3_regional",
+          "raw_increment": {
+            "resource.stone": 60,
+            "resource.iron_ore": 200,
+            "resource.coal": 111,
+            "resource.copper_ore": 32,
+            "resource.limestone": 18,
+            "resource.water": 20
+          },
+          "serial_work_seconds": 3315
+        },
+        {
+          "id": "S4_specialization",
+          "raw_increment": {
+            "resource.wood": 12,
+            "resource.iron_ore": 296,
+            "resource.coal": 195,
+            "resource.copper_ore": 88,
+            "resource.water": 4,
+            "resource.crude_oil": 36,
+            "resource.sulfur": 4,
+            "resource.silica": 30,
+            "resource.biomass": 165,
+            "resource.rare_earth_ore": 8
+          },
+          "serial_work_seconds": 6489
+        },
+        {
+          "id": "S5_society",
+          "raw_increment": {
+            "resource.wood": 16,
+            "resource.iron_ore": 236,
+            "resource.coal": 204,
+            "resource.copper_ore": 72,
+            "resource.water": 12,
+            "resource.crude_oil": 36,
+            "resource.silica": 12,
+            "resource.biomass": 33,
+            "resource.rare_earth_ore": 24,
+            "resource.bauxite": 80
+          },
+          "serial_work_seconds": 6388
+        },
+        {
+          "id": "S6_civilization",
+          "raw_increment": {
+            "resource.stone": 75,
+            "resource.iron_ore": 832,
+            "resource.coal": 594,
+            "resource.copper_ore": 192,
+            "resource.limestone": 30,
+            "resource.water": 84,
+            "resource.crude_oil": 100,
+            "resource.silica": 48,
+            "resource.rare_earth_ore": 68,
+            "resource.bauxite": 44
+          },
+          "serial_work_seconds": 17634
+        },
+        {
+          "id": "S7_30day_operating_cost",
+          "raw_increment": {
+            "resource.scrap": 560,
+            "resource.iron_ore": 28800,
+            "resource.coal": 9723,
+            "resource.biomass": 510
+          },
+          "serial_work_seconds": 58089
+        }
+      ],
+      "fixture": {
+        "schema_version": "0.3",
+        "baseline": "50635e8414633bb6fd725a7719f6b2271a501541",
+        "status": "candidate_operating_cost_stress",
+        "assumptions": {
+          "generator_kw": 10,
+          "coal_cycle_seconds": 60,
+          "initial_inventory": {},
+          "serial_jobs": true,
+          "raw_access": "All raw sources manually obtainable; typed water/oil sample access assumed, not proven",
+          "excluded": "Spatial, travel except one fuel debit, slot limits, construction time, equipment, actual power topology and runtime project trials; operational freight trial fuel, station footprint/support and actual route clearance; equipment, repair and contest consumption excluded.; this extension prices goods and hypothetical inputs only, not actual wear/condition, treatment, placement or combat simulation."
+        },
+        "vehicle_fuel": {
+          "utility_cart": {
+            "capacity": 10,
+            "units_per_km": 1
+          },
+          "freight_truck": {
+            "capacity": 20,
+            "units_per_km": 2
+          },
+          "locomotive": {
+            "capacity": 40,
+            "units_per_km": 3
+          },
+          "freight_wagon": {
+            "capacity": 0,
+            "units_per_km": 0
+          }
+        },
+        "scenarios": [
+          {
+            "id": "S0_arrival",
+            "build": {
+              "machine.workbench": 1,
+              "build.foundation": 2,
+              "build.wall": 2,
+              "build.opening": 1,
+              "build.storage": 1
+            },
+            "produce": {},
+            "research": [],
+            "equipment": {
+              "equipment.gather_tool": 8,
+              "equipment.repair_tool": 8
+            }
+          },
+          {
+            "id": "S1_workshop",
+            "build": {
+              "machine.smelter": 1,
+              "machine.generator": 1,
+              "machine.extractor": 1,
+              "machine.assembler": 1,
+              "build.power_node": 2,
+              "build.conveyor": 4
+            },
+            "produce": {
+              "component.mechanical_parts": 6,
+              "component.basic_circuit": 2
+            },
+            "research": [],
+            "automated_ore": 12
+          },
+          {
+            "id": "S2_settlement",
+            "build": {
+              "machine.research_lab": 1,
+              "machine.press": 1,
+              "machine.lathe": 1,
+              "machine.sawmill": 1,
+              "build.bulk_storage": 1,
+              "build.belt_splitter": 1,
+              "build.belt_merger": 1
+            },
+            "produce": {
+              "material.plank": 8
+            },
+            "research": [
+              "technology.fabrication"
+            ]
+          },
+          {
+            "id": "S3_regional",
+            "build": {
+              "machine.survey_station": 1,
+              "machine.alloy_furnace": 1,
+              "machine.kiln": 1,
+              "machine.concrete_mixer": 1,
+              "machine.freight_depot": 2,
+              "vehicle.utility_cart": 1,
+              "vehicle.freight_truck": 1,
+              "build.road_segment": 4
+            },
+            "produce": {
+              "material.concrete": 8
+            },
+            "research": [
+              "technology.survey",
+              "technology.metallurgy",
+              "technology.grid",
+              "technology.freight"
+            ],
+            "trip": {
+              "vehicle": "freight_truck",
+              "distance_m": 2000
+            }
+          },
+          {
+            "id": "S4_specialization",
+            "build": {
+              "machine.substation": 1,
+              "machine.battery": 1,
+              "machine.pump": 1,
+              "machine.pumpjack": 1,
+              "machine.tank": 1,
+              "machine.refinery": 1,
+              "machine.chemical_plant": 1,
+              "machine.precision_assembler": 1,
+              "machine.electric_furnace": 1
+            },
+            "produce": {
+              "material.plastic": 8,
+              "material.rubber": 4,
+              "component.advanced_circuit": 4
+            },
+            "research": [
+              "technology.fluids",
+              "technology.chemistry",
+              "technology.precision"
+            ],
+            "equipment": {
+              "equipment.survey_tool": 8,
+              "equipment.workwear": 8,
+              "equipment.weather_gear": 8,
+              "equipment.heat_gear": 8,
+              "equipment.filter_mask": 8,
+              "equipment.beacon": 8,
+              "equipment.signal_marker": 8
+            }
+          },
+          {
+            "id": "S5_society",
+            "build": {
+              "build.claim_marker": 1,
+              "build.alarm": 1,
+              "build.gate": 1
+            },
+            "produce": {
+              "component.mechanical_parts": 10
+            },
+            "research": [],
+            "equipment": {
+              "equipment.field_armor": 8,
+              "equipment.emergency_baton": 8,
+              "equipment.pulse_tool": 8,
+              "equipment.range_tool": 8,
+              "equipment.contest_tool": 8
+            }
+          },
+          {
+            "id": "S6_civilization",
+            "build": {
+              "machine.controller": 1
+            },
+            "produce": {},
+            "research": [
+              "technology.rail",
+              "technology.control",
+              "technology.civilization"
+            ],
+            "projects": [
+              "project.regional_grid",
+              "project.freight_hub",
+              "project.research_array"
+            ]
+          },
+          {
+            "id": "S7_30day_operating_cost",
+            "build": {},
+            "produce": {},
+            "research": [],
+            "equipment": {
+              "equipment.recovery_wrap": 240
+            },
+            "operating_inputs": {
+              "resource.iron_ore": 28800,
+              "resource.coal": 9600,
+              "resource.scrap": 560,
+              "resource.biomass": 32
+            },
+            "additional_travel_fuel": 123,
+            "additional_recipe_seconds": 656
+          }
+        ],
+        "projects": [
+          {
+            "id": "project.regional_grid",
+            "technology": "technology.civilization",
+            "cost": {
+              "material.steel_ingot": 24,
+              "component.wire": 16,
+              "component.basic_circuit": 8,
+              "component.machine_frame": 4
+            },
+            "infrastructure": {
+              "machine.substation": 2,
+              "machine.battery": 2,
+              "machine.wind_generator": 2
+            },
+            "trial": {
+              "duration_seconds": 300,
+              "sites": 2,
+              "critical_load_kw": 4,
+              "interruption_seconds": 60,
+              "unserved_critical_seconds_max": 0
+            },
+            "payoff": "Persistent grid reliability dashboard and authorized alerts; no free energy.",
+            "recovery": "Release unconsumed escrow only; commissioned equipment remains owned; repeat after repair.",
+            "scope": "M9",
+            "feature": "F-033",
+            "status": "proposed",
+            "phases": [
+              "register and reserve contributions",
+              "commission infrastructure",
+              "run operational trial",
+              "commit verified completion"
+            ],
+            "asset_id": "asset.project.regional_grid",
+            "test_id": "T-PROJECT-REGIONAL_GRID"
+          },
+          {
+            "id": "project.freight_hub",
+            "technology": "technology.civilization",
+            "cost": {
+              "material.steel_ingot": 20,
+              "component.motor": 4,
+              "component.machine_frame": 4,
+              "material.concrete": 16
+            },
+            "infrastructure": {
+              "machine.rail_station": 2,
+              "vehicle.locomotive": 1,
+              "vehicle.freight_wagon": 1,
+              "build.rail_segment": 32,
+              "build.rail_signal": 2
+            },
+            "trial": {
+              "deliveries": 3,
+              "units_per_delivery": 20,
+              "cargo": "material.iron_ingot",
+              "min_route_m": 128,
+              "blocked_route_recoveries": 1
+            },
+            "payoff": "Reusable route schedule and reliability dashboard; no duplicated cargo or free fuel.",
+            "recovery": "Return undelivered cargo to authorized storage, no duplicate payout or construction refund.",
+            "scope": "M9",
+            "feature": "F-033",
+            "status": "proposed",
+            "phases": [
+              "register and reserve contributions",
+              "commission infrastructure",
+              "run operational trial",
+              "commit verified completion"
+            ],
+            "asset_id": "asset.project.freight_hub",
+            "test_id": "T-PROJECT-FREIGHT_HUB"
+          },
+          {
+            "id": "project.research_array",
+            "technology": "technology.civilization",
+            "cost": {
+              "component.advanced_circuit": 6,
+              "component.servo": 4,
+              "component.sensor": 4,
+              "material.glass": 12,
+              "component.machine_frame": 4
+            },
+            "infrastructure": {
+              "machine.research_lab": 1,
+              "machine.survey_station": 1,
+              "machine.controller": 1
+            },
+            "trial": {
+              "distinct_survey_records": 3,
+              "analysis_seconds": 180,
+              "min_power_kw": 5,
+              "restart_tests": 1
+            },
+            "payoff": "Reusable survey comparison and process analysis; no generated resources or hidden combat advantage.",
+            "recovery": "Persist progress and committed inputs; release unconsumed reservations; repeat with new samples.",
+            "scope": "M9",
+            "feature": "F-033",
+            "status": "proposed",
+            "phases": [
+              "register and reserve contributions",
+              "commission infrastructure",
+              "run operational trial",
+              "commit verified completion"
+            ],
+            "asset_id": "asset.project.research_array",
+            "test_id": "T-PROJECT-RESEARCH_ARRAY"
+          }
+        ]
+      }
+    },
+    {
+      "players": 8,
+      "mode": "shared_capital_and_research",
+      "contests": true,
+      "final": {
+        "stock": {
+          "resource.wood": 0,
+          "resource.stone": 2,
+          "resource.scrap": 1,
+          "resource.iron_ore": 0,
+          "resource.coal": 2,
+          "material.iron_ingot": 0,
+          "resource.copper_ore": 0,
+          "material.copper_ingot": 3,
+          "component.wire": 0,
+          "component.mechanical_parts": 0,
+          "component.conveyor_segment": 0,
+          "component.basic_circuit": 0,
+          "material.iron_plate": 0,
+          "component.machine_frame": 0,
+          "material.plank": 0,
+          "material.iron_rod": 0,
+          "material.steel_ingot": 0,
+          "component.gear": 0,
+          "component.motor": 0,
+          "resource.limestone": 0,
+          "material.cement": 1,
+          "resource.water": 0,
+          "material.concrete": 2,
+          "component.pipe": 2,
+          "resource.crude_oil": 0,
+          "resource.sulfur": 0,
+          "resource.silica": 2,
+          "material.glass": 3,
+          "material.plastic": 2,
+          "material.refinery_residue": 54,
+          "resource.biomass": 0,
+          "material.rubber": 4,
+          "resource.rare_earth_ore": 0,
+          "material.rare_earth_concentrate": 1,
+          "component.advanced_circuit": 0,
+          "resource.bauxite": 0,
+          "material.aluminum_ingot": 0,
+          "component.servo": 0,
+          "component.cable": 2,
+          "component.sensor": 0
+        },
+        "raw": {
+          "resource.wood": 108,
+          "resource.stone": 171,
+          "resource.scrap": 616,
+          "resource.iron_ore": 30504,
+          "resource.coal": 10902,
+          "resource.copper_ore": 508,
+          "resource.limestone": 48,
+          "resource.water": 120,
+          "resource.crude_oil": 172,
+          "resource.sulfur": 4,
+          "resource.silica": 90,
+          "resource.biomass": 708,
+          "resource.rare_earth_ore": 100,
+          "resource.bauxite": 124
+        },
+        "built": {
+          "machine.workbench": 1,
+          "build.foundation": 2,
+          "build.wall": 2,
+          "build.opening": 1,
+          "build.storage": 1,
+          "machine.smelter": 1,
+          "machine.generator": 1,
+          "machine.extractor": 1,
+          "machine.assembler": 1,
+          "build.power_node": 2,
+          "build.conveyor": 4,
+          "machine.research_lab": 1,
+          "machine.press": 1,
+          "machine.lathe": 1,
+          "machine.sawmill": 1,
+          "build.bulk_storage": 1,
+          "build.belt_splitter": 1,
+          "build.belt_merger": 1,
+          "machine.alloy_furnace": 1,
+          "machine.survey_station": 1,
+          "machine.kiln": 1,
+          "machine.concrete_mixer": 1,
+          "machine.freight_depot": 2,
+          "vehicle.utility_cart": 1,
+          "vehicle.freight_truck": 1,
+          "build.road_segment": 4,
+          "machine.refinery": 1,
+          "machine.substation": 2,
+          "machine.battery": 2,
+          "machine.pump": 1,
+          "machine.pumpjack": 1,
+          "machine.tank": 1,
+          "machine.chemical_plant": 1,
+          "machine.precision_assembler": 1,
+          "machine.electric_furnace": 1,
+          "build.claim_marker": 1,
+          "build.alarm": 1,
+          "build.gate": 1,
+          "machine.controller": 1,
+          "machine.wind_generator": 2,
+          "machine.rail_station": 2,
+          "vehicle.locomotive": 1,
+          "vehicle.freight_wagon": 1,
+          "build.rail_segment": 32,
+          "build.rail_signal": 2
+        },
+        "tech": [
+          "technology.starter",
+          "technology.fabrication",
+          "technology.survey",
+          "technology.metallurgy",
+          "technology.grid",
+          "technology.freight",
+          "technology.fluids",
+          "technology.chemistry",
+          "technology.precision",
+          "technology.rail",
+          "technology.control",
+          "technology.civilization"
+        ],
+        "batches": {
+          "recipe.iron_ingot": 426,
+          "recipe.copper_ingot": 127,
+          "recipe.wire": 443,
+          "recipe.mechanical_parts": 185,
+          "recipe.conveyor_segment": 2,
+          "recipe.basic_circuit": 200,
+          "recipe.iron_plate": 187,
+          "recipe.machine_frame": 62,
+          "recipe.plank": 4,
+          "recipe.iron_rod": 68,
+          "recipe.steel_ingot": 155,
+          "recipe.gear": 56,
+          "recipe.motor": 56,
+          "recipe.cement": 12,
+          "recipe.concrete": 35,
+          "recipe.pipe": 8,
+          "recipe.glass": 22,
+          "recipe.plastic": 27,
+          "recipe.rubber": 2,
+          "recipe.rare_earth_concentrate": 25,
+          "recipe.advanced_circuit": 49,
+          "recipe.aluminum_ingot": 31,
+          "recipe.servo": 19,
+          "recipe.cable": 2,
+          "recipe.sensor": 2
+        },
+        "gatherSeconds": 60757,
+        "processSeconds": 33729,
+        "researchSeconds": 770,
+        "poweredSeconds": 16684,
+        "energyKwh": 28.7319,
+        "generatorCoal": 279,
+        "vehicleCoal": 127,
+        "serialWorkSeconds": 95256
+      },
+      "stage_raw": [
+        {
+          "id": "S0_arrival",
+          "raw_increment": {
+            "resource.wood": 62,
+            "resource.stone": 24,
+            "resource.scrap": 36
+          },
+          "serial_work_seconds": 261
+        },
+        {
+          "id": "S1_workshop",
+          "raw_increment": {
+            "resource.wood": 6,
+            "resource.stone": 12,
+            "resource.scrap": 16,
+            "resource.iron_ore": 44,
+            "resource.coal": 15,
+            "resource.copper_ore": 8
+          },
+          "serial_work_seconds": 518
+        },
+        {
+          "id": "S2_settlement",
+          "raw_increment": {
+            "resource.wood": 12,
+            "resource.scrap": 4,
+            "resource.iron_ore": 72,
+            "resource.coal": 24,
+            "resource.copper_ore": 8
+          },
+          "serial_work_seconds": 786
+        },
+        {
+          "id": "S3_regional",
+          "raw_increment": {
+            "resource.stone": 60,
+            "resource.iron_ore": 200,
+            "resource.coal": 111,
+            "resource.copper_ore": 32,
+            "resource.limestone": 18,
+            "resource.water": 20
+          },
+          "serial_work_seconds": 3315
+        },
+        {
+          "id": "S4_specialization",
+          "raw_increment": {
+            "resource.wood": 12,
+            "resource.iron_ore": 296,
+            "resource.coal": 195,
+            "resource.copper_ore": 88,
+            "resource.water": 4,
+            "resource.crude_oil": 36,
+            "resource.sulfur": 4,
+            "resource.silica": 30,
+            "resource.biomass": 165,
+            "resource.rare_earth_ore": 8
+          },
+          "serial_work_seconds": 6489
+        },
+        {
+          "id": "S5_society",
+          "raw_increment": {
+            "resource.wood": 16,
+            "resource.iron_ore": 236,
+            "resource.coal": 204,
+            "resource.copper_ore": 72,
+            "resource.water": 12,
+            "resource.crude_oil": 36,
+            "resource.silica": 12,
+            "resource.biomass": 33,
+            "resource.rare_earth_ore": 24,
+            "resource.bauxite": 80
+          },
+          "serial_work_seconds": 6388
+        },
+        {
+          "id": "S6_civilization",
+          "raw_increment": {
+            "resource.stone": 75,
+            "resource.iron_ore": 832,
+            "resource.coal": 594,
+            "resource.copper_ore": 192,
+            "resource.limestone": 30,
+            "resource.water": 84,
+            "resource.crude_oil": 100,
+            "resource.silica": 48,
+            "resource.rare_earth_ore": 68,
+            "resource.bauxite": 44
+          },
+          "serial_work_seconds": 17634
+        },
+        {
+          "id": "S7_30day_operating_cost",
+          "raw_increment": {
+            "resource.scrap": 560,
+            "resource.iron_ore": 28800,
+            "resource.coal": 9723,
+            "resource.biomass": 510
+          },
+          "serial_work_seconds": 58089
+        },
+        {
+          "id": "S8_optional_contest_cost",
+          "raw_increment": {
+            "resource.iron_ore": 24,
+            "resource.coal": 36,
+            "resource.copper_ore": 108
+          },
+          "serial_work_seconds": 1776
+        }
+      ],
+      "fixture": {
+        "schema_version": "0.3",
+        "baseline": "50635e8414633bb6fd725a7719f6b2271a501541",
+        "status": "candidate_operating_cost_stress",
+        "assumptions": {
+          "generator_kw": 10,
+          "coal_cycle_seconds": 60,
+          "initial_inventory": {},
+          "serial_jobs": true,
+          "raw_access": "All raw sources manually obtainable; typed water/oil sample access assumed, not proven",
+          "excluded": "Spatial, travel except one fuel debit, slot limits, construction time, equipment, actual power topology and runtime project trials; operational freight trial fuel, station footprint/support and actual route clearance; equipment, repair and contest consumption excluded.; this extension prices goods and hypothetical inputs only, not actual wear/condition, treatment, placement or combat simulation."
+        },
+        "vehicle_fuel": {
+          "utility_cart": {
+            "capacity": 10,
+            "units_per_km": 1
+          },
+          "freight_truck": {
+            "capacity": 20,
+            "units_per_km": 2
+          },
+          "locomotive": {
+            "capacity": 40,
+            "units_per_km": 3
+          },
+          "freight_wagon": {
+            "capacity": 0,
+            "units_per_km": 0
+          }
+        },
+        "scenarios": [
+          {
+            "id": "S0_arrival",
+            "build": {
+              "machine.workbench": 1,
+              "build.foundation": 2,
+              "build.wall": 2,
+              "build.opening": 1,
+              "build.storage": 1
+            },
+            "produce": {},
+            "research": [],
+            "equipment": {
+              "equipment.gather_tool": 8,
+              "equipment.repair_tool": 8
+            }
+          },
+          {
+            "id": "S1_workshop",
+            "build": {
+              "machine.smelter": 1,
+              "machine.generator": 1,
+              "machine.extractor": 1,
+              "machine.assembler": 1,
+              "build.power_node": 2,
+              "build.conveyor": 4
+            },
+            "produce": {
+              "component.mechanical_parts": 6,
+              "component.basic_circuit": 2
+            },
+            "research": [],
+            "automated_ore": 12
+          },
+          {
+            "id": "S2_settlement",
+            "build": {
+              "machine.research_lab": 1,
+              "machine.press": 1,
+              "machine.lathe": 1,
+              "machine.sawmill": 1,
+              "build.bulk_storage": 1,
+              "build.belt_splitter": 1,
+              "build.belt_merger": 1
+            },
+            "produce": {
+              "material.plank": 8
+            },
+            "research": [
+              "technology.fabrication"
+            ]
+          },
+          {
+            "id": "S3_regional",
+            "build": {
+              "machine.survey_station": 1,
+              "machine.alloy_furnace": 1,
+              "machine.kiln": 1,
+              "machine.concrete_mixer": 1,
+              "machine.freight_depot": 2,
+              "vehicle.utility_cart": 1,
+              "vehicle.freight_truck": 1,
+              "build.road_segment": 4
+            },
+            "produce": {
+              "material.concrete": 8
+            },
+            "research": [
+              "technology.survey",
+              "technology.metallurgy",
+              "technology.grid",
+              "technology.freight"
+            ],
+            "trip": {
+              "vehicle": "freight_truck",
+              "distance_m": 2000
+            }
+          },
+          {
+            "id": "S4_specialization",
+            "build": {
+              "machine.substation": 1,
+              "machine.battery": 1,
+              "machine.pump": 1,
+              "machine.pumpjack": 1,
+              "machine.tank": 1,
+              "machine.refinery": 1,
+              "machine.chemical_plant": 1,
+              "machine.precision_assembler": 1,
+              "machine.electric_furnace": 1
+            },
+            "produce": {
+              "material.plastic": 8,
+              "material.rubber": 4,
+              "component.advanced_circuit": 4
+            },
+            "research": [
+              "technology.fluids",
+              "technology.chemistry",
+              "technology.precision"
+            ],
+            "equipment": {
+              "equipment.survey_tool": 8,
+              "equipment.workwear": 8,
+              "equipment.weather_gear": 8,
+              "equipment.heat_gear": 8,
+              "equipment.filter_mask": 8,
+              "equipment.beacon": 8,
+              "equipment.signal_marker": 8
+            }
+          },
+          {
+            "id": "S5_society",
+            "build": {
+              "build.claim_marker": 1,
+              "build.alarm": 1,
+              "build.gate": 1
+            },
+            "produce": {
+              "component.mechanical_parts": 10
+            },
+            "research": [],
+            "equipment": {
+              "equipment.field_armor": 8,
+              "equipment.emergency_baton": 8,
+              "equipment.pulse_tool": 8,
+              "equipment.range_tool": 8,
+              "equipment.contest_tool": 8
+            }
+          },
+          {
+            "id": "S6_civilization",
+            "build": {
+              "machine.controller": 1
+            },
+            "produce": {},
+            "research": [
+              "technology.rail",
+              "technology.control",
+              "technology.civilization"
+            ],
+            "projects": [
+              "project.regional_grid",
+              "project.freight_hub",
+              "project.research_array"
+            ]
+          },
+          {
+            "id": "S7_30day_operating_cost",
+            "build": {},
+            "produce": {},
+            "research": [],
+            "equipment": {
+              "equipment.recovery_wrap": 240
+            },
+            "operating_inputs": {
+              "resource.iron_ore": 28800,
+              "resource.coal": 9600,
+              "resource.scrap": 560,
+              "resource.biomass": 32
+            },
+            "additional_travel_fuel": 123,
+            "additional_recipe_seconds": 656
+          },
+          {
+            "id": "S8_optional_contest_cost",
+            "build": {},
+            "produce": {},
+            "research": [],
+            "equipment": {
+              "equipment.energy_cell": 54
+            },
+            "operating_inputs": {
+              "component.mechanical_parts": 12
+            },
+            "additional_travel_fuel": 0,
+            "additional_recipe_seconds": 0
+          }
+        ],
+        "projects": [
+          {
+            "id": "project.regional_grid",
+            "technology": "technology.civilization",
+            "cost": {
+              "material.steel_ingot": 24,
+              "component.wire": 16,
+              "component.basic_circuit": 8,
+              "component.machine_frame": 4
+            },
+            "infrastructure": {
+              "machine.substation": 2,
+              "machine.battery": 2,
+              "machine.wind_generator": 2
+            },
+            "trial": {
+              "duration_seconds": 300,
+              "sites": 2,
+              "critical_load_kw": 4,
+              "interruption_seconds": 60,
+              "unserved_critical_seconds_max": 0
+            },
+            "payoff": "Persistent grid reliability dashboard and authorized alerts; no free energy.",
+            "recovery": "Release unconsumed escrow only; commissioned equipment remains owned; repeat after repair.",
+            "scope": "M9",
+            "feature": "F-033",
+            "status": "proposed",
+            "phases": [
+              "register and reserve contributions",
+              "commission infrastructure",
+              "run operational trial",
+              "commit verified completion"
+            ],
+            "asset_id": "asset.project.regional_grid",
+            "test_id": "T-PROJECT-REGIONAL_GRID"
+          },
+          {
+            "id": "project.freight_hub",
+            "technology": "technology.civilization",
+            "cost": {
+              "material.steel_ingot": 20,
+              "component.motor": 4,
+              "component.machine_frame": 4,
+              "material.concrete": 16
+            },
+            "infrastructure": {
+              "machine.rail_station": 2,
+              "vehicle.locomotive": 1,
+              "vehicle.freight_wagon": 1,
+              "build.rail_segment": 32,
+              "build.rail_signal": 2
+            },
+            "trial": {
+              "deliveries": 3,
+              "units_per_delivery": 20,
+              "cargo": "material.iron_ingot",
+              "min_route_m": 128,
+              "blocked_route_recoveries": 1
+            },
+            "payoff": "Reusable route schedule and reliability dashboard; no duplicated cargo or free fuel.",
+            "recovery": "Return undelivered cargo to authorized storage, no duplicate payout or construction refund.",
+            "scope": "M9",
+            "feature": "F-033",
+            "status": "proposed",
+            "phases": [
+              "register and reserve contributions",
+              "commission infrastructure",
+              "run operational trial",
+              "commit verified completion"
+            ],
+            "asset_id": "asset.project.freight_hub",
+            "test_id": "T-PROJECT-FREIGHT_HUB"
+          },
+          {
+            "id": "project.research_array",
+            "technology": "technology.civilization",
+            "cost": {
+              "component.advanced_circuit": 6,
+              "component.servo": 4,
+              "component.sensor": 4,
+              "material.glass": 12,
+              "component.machine_frame": 4
+            },
+            "infrastructure": {
+              "machine.research_lab": 1,
+              "machine.survey_station": 1,
+              "machine.controller": 1
+            },
+            "trial": {
+              "distinct_survey_records": 3,
+              "analysis_seconds": 180,
+              "min_power_kw": 5,
+              "restart_tests": 1
+            },
+            "payoff": "Reusable survey comparison and process analysis; no generated resources or hidden combat advantage.",
+            "recovery": "Persist progress and committed inputs; release unconsumed reservations; repeat with new samples.",
+            "scope": "M9",
+            "feature": "F-033",
+            "status": "proposed",
+            "phases": [
+              "register and reserve contributions",
+              "commission infrastructure",
+              "run operational trial",
+              "commit verified completion"
+            ],
+            "asset_id": "asset.project.research_array",
+            "test_id": "T-PROJECT-RESEARCH_ARRAY"
+          }
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "Shared group purchases one industrial capital set and one group research ledger; each player pays separate equipment and operating inputs. Independent comparison multiplies one solo ledger without cross-player sharing. Not all equipment mandatory for peaceful progress.",
+    "30-day operating-input stress is added after capital progression, not a forecast that progression fits 30 days. Iron/coal inputs represent a declared independent full starter-chain workload, not a produced output or simulated machine cycle. No invented output credit; serial work excludes those operating cycles, actual travel and construction.",
+    "Repair and treatment quantities are hypothetical budgets; no exact actual wear or damage simulation. Industrial repair cost not yet included; scrap allowance only. Optional contests budget declaration and fictional equipment charges; no outcome or cargo credit.",
+    "Original ledger chooses manual acquisition and serial recipes, does not enforce real map, per-stage content loading, actual station geometry, or player session constraints. Injury/stabilizer and sample canister excluded (typed sample assumed)."
+  ]
+}
