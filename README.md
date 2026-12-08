@@ -1,7 +1,57 @@
-# Industrial Civilization Survival
+# Wild Fusion
 
-Documentation repository for the Industrial Civilization Survival project. See `docs/00_MASTER_PLAN_v0.4.md` for the current consolidated planning baseline.
+**Project:** Wild Fusion  
+**Repository:** `MrWizard94-Compile/Wild-Fusion`  
+**Repository purpose:** Canonical product, game-design, technical, and production-planning documentation.  
+**Planning baseline:** Master Plan v0.4 and supporting specifications v0.1.  
+**Status:** Preproduction planning; no engine, networking stack, content scale, or production milestone is approved solely by these documents.
 
-The repository name is **Wild-Fusion**; the game/project working title remains **Industrial Civilization Survival**.
+## Vision
 
-Status: preproduction planning. Proposed technology, balancing values, player counts, and schedules remain unapproved until supported by recorded validation.
+Wild Fusion is a persistent industrial survival sandbox in which players progress from vulnerable individuals to organized industrial powers by gathering resources, building infrastructure, automating production, exploring a dangerous world, trading and cooperating, and competing over strategic territory.
+
+The design combines deep factory automation, first-person 3D construction and exploration, and persistent multiplayer survival and conflict. Its identity must come from the interdependence of those systems rather than treating them as separate feature sets.
+
+## Start here
+
+1. [Master Plan v0.4](docs/00_MASTER_PLAN_v0.4.md) — end-to-end product vision, design principles, system map, technical direction, production sequence, and governance.
+2. [Project Charter](docs/01_PROJECT_CHARTER_v0.1.md) — product identity, scope boundaries, non-goals, and decision governance.
+3. [First Playable Specification](docs/02_FIRST_PLAYABLE_SPEC_v0.1.md) — the bounded first complete gameplay loop and its acceptance criteria.
+4. [Technical Proof-of-Technology Plan](docs/03_TECHNICAL_PROOF_OF_TECHNOLOGY_v0.1.md) — experiments required before engine and architecture decisions are locked.
+5. [Game Design Document](docs/04_GAME_DESIGN_DOCUMENT_v0.1.md) and [Technical Design Document](docs/05_TECHNICAL_DESIGN_DOCUMENT_v0.1.md) — player-facing systems and technical architecture intent.
+6. [Production Roadmap](docs/06_PRODUCTION_ROADMAP_v0.1.md) and [Risk Register](docs/07_RISK_REGISTER_AND_TEST_STRATEGY_v0.1.md) — delivery gates, risks, and verification approach.
+7. [Detailed Systems Design Package](docs/00_PACKAGE_INDEX_AND_EXECUTION_ORDER.md) — resource economy, world, society, UX, content pipeline, and validation matrix.
+
+## Document index
+
+| Document | Purpose |
+|---|---|
+| [00 — Master Plan v0.4](docs/00_MASTER_PLAN_v0.4.md) | Consolidated end-to-end plan |
+| [01 — Project Charter](docs/01_PROJECT_CHARTER_v0.1.md) | Product authority and governance |
+| [02 — First Playable Specification](docs/02_FIRST_PLAYABLE_SPEC_v0.1.md) | First playable scope and acceptance |
+| [03 — Technical Proof-of-Technology](docs/03_TECHNICAL_PROOF_OF_TECHNOLOGY_v0.1.md) | Engine and architecture experiments |
+| [04 — Game Design Document](docs/04_GAME_DESIGN_DOCUMENT_v0.1.md) | Core gameplay and player-facing design |
+| [05 — Technical Design Document](docs/05_TECHNICAL_DESIGN_DOCUMENT_v0.1.md) | Simulation, networking, persistence, security, operations |
+| [06 — Production Roadmap](docs/06_PRODUCTION_ROADMAP_v0.1.md) | Milestones and delivery gates |
+| [07 — Risk Register and Test Strategy](docs/07_RISK_REGISTER_AND_TEST_STRATEGY_v0.1.md) | Risks, tests, and quality strategy |
+| [08 — Resource Economy and Recipe Catalog](docs/08_RESOURCE_ECONOMY_AND_RECIPE_CATALOG_v0.1.md) | Resources, recipes, machines, and progression |
+| [09 — World Generation and Environment](docs/09_WORLD_GENERATION_AND_ENVIRONMENT_v0.1.md) | Biomes, terrain, deposits, and environment |
+| [10 — Multiplayer Society and Conflict](docs/10_MULTIPLAYER_SOCIETY_AND_CONFLICT_RULES_v0.1.md) | Groups, permissions, trade, territory, conflict |
+| [11 — Player Experience and UX](docs/11_PLAYER_EXPERIENCE_AND_UX_SPEC_v0.1.md) | Onboarding, interfaces, construction, diagnostics |
+| [12 — Content Pipeline and Balance](docs/12_CONTENT_PIPELINE_AND_BALANCE_SPEC_v0.1.md) | Content schemas, assets, validation, balancing |
+| [13 — Design Decisions and Validation Matrix](docs/13_DESIGN_DECISIONS_AND_VALIDATION_MATRIX_v0.1.md) | Decision states and evidence gates |
+
+## Authority and status
+
+These files are planning specifications, not evidence that proposed systems have been implemented or technically validated. The Project Charter governs product identity and scope governance. The First Playable Specification governs first-playable scope. The Technical Proof-of-Technology results and approved architecture decisions must govern final technology selection. Provisional values remain tunable until validated.
+
+When documents conflict, use the authority and conflict-resolution rules in the package index. Record material decisions and changes; do not silently convert a proposal into an approved requirement.
+
+## Repository conventions
+
+- Keep the canonical source documents in `docs/`.
+- Use Markdown for planning and decision records.
+- Preserve historical versions when a document is materially superseded; update the index and status explicitly.
+- Do not add an engine, library, performance, player-count, or schedule commitment without evidence and a recorded decision.
+- Do not treat future-scope catalog items as first-playable requirements.
+- Do not add a license until the project owner explicitly selects one.
