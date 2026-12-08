@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_synthetic_stock_and_delivery_screen",
+  "input_commit": "e248210b02ca1fe2b57a7a89199b8855dad9e025",
+  "source_fixture_blob": "7261f3d7ce846fd7aa89924d7f1dc7387f9c1db4",
+  "source_report_blob": "d627164320d3777e7b90a386a53479d45b469abe",
+  "days": 60,
+  "policies": [
+    {
+      "id": "JIT",
+      "lookahead": 0,
+      "storage_site_equivalents": 0
+    },
+    {
+      "id": "P2",
+      "lookahead": 2,
+      "storage_site_equivalents": 1
+    },
+    {
+      "id": "P7",
+      "lookahead": 7,
+      "storage_site_equivalents": 2
+    },
+    {
+      "id": "P7L",
+      "lookahead": 7,
+      "storage_site_equivalents": 4
+    }
+  ],
+  "site_sizing": [
+    "smoothed",
+    "staged"
+  ],
+  "delivery_percent": [
+    25,
+    50,
+    100
+  ],
+  "cooldown_days": [
+    1,
+    2,
+    4
+  ],
+  "blocked_sites": 1,
+  "notes": [
+    "All demand is shared cohort demand from the historical v0.18 stage schedule. No day is a real progression deadline.",
+    "Every finite site is a hypothetical public reserve. Cooldown days are abstract active-day buckets, not wall time.",
+    "Storage per resource is a typed quantity, not a real warehouse footprint. Delivery budget per resource per day is floor(available sites * site capacity * percent / 100). This is an independent-resource optimistic ceiling, not a shared truck/fuel/labor model.",
+    "Day order: reopen/regrow; consume stored units against oldest due; deliver directly against backlog; prefetch remaining future demand with unused delivery budget; retain unserved orders. One site per resource permanently inaccessible. No initial warehouse stock.",
+    "All resources assumed accessible from day 1; no stage unlock, terrain, source-to-store distance, output chains, stock cost or residue; perfect deterministic demand knowledge limited to lookahead. No production decisions."
+  ]
+}
