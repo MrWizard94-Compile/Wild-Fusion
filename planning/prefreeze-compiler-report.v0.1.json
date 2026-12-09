@@ -1,0 +1,74 @@
+{
+  "schema_version": "0.1",
+  "input_commit": "22b7a1af5cad1e1fb6ca2919be46628f9219820f",
+  "status": "executed_connector_data_structural_screen_not_PLAN_008_acceptance",
+  "result": {
+    "errors": [],
+    "counts": {
+      "parents": 86,
+      "requirements": 170,
+      "packets": 1086,
+      "registered_cases": 97,
+      "outputs": 211,
+      "foundation_links": 378,
+      "remaining_family_links": 857,
+      "proposed_direct_cases": 29,
+      "capabilities": 16
+    },
+    "freeze_authorized": false
+  },
+  "repeat_identical": true,
+  "negative_controls": [
+    {
+      "id": "duplicate_output",
+      "expected": "NORMAL_OUTPUT_PARTITION",
+      "detected": true
+    },
+    {
+      "id": "missing_family_link",
+      "expected": "FAMILY_PARTITION",
+      "detected": true
+    },
+    {
+      "id": "forged_output_acceptance",
+      "expected": "OUTPUT_VERDICT:",
+      "detected": true
+    },
+    {
+      "id": "stale_pin",
+      "expected": "SOURCE_PIN:",
+      "detected": true
+    },
+    {
+      "id": "orphan_packet",
+      "expected": "OUTPUT_PACKET_REF:",
+      "detected": true
+    },
+    {
+      "id": "orphan_case",
+      "expected": "OUTPUT_CASE_REF:",
+      "detected": true
+    },
+    {
+      "id": "case_owner_drift",
+      "expected": "DIRECT_CASE:",
+      "detected": true
+    },
+    {
+      "id": "false_capability",
+      "expected": "CAPABILITY_PROMOTION",
+      "detected": true
+    },
+    {
+      "id": "forged_gate",
+      "expected": "PREFLIGHT_PREMATURE:",
+      "detected": true
+    },
+    {
+      "id": "normalization_drift",
+      "expected": "NORMAL_DRIFT:",
+      "detected": true
+    }
+  ],
+  "limitations": "Compiler core executed in connector JS on fetched JSON, tree blob IDs supplied by repository API. Node CLI and raw file hash mode not run on a clean checkout; semantic closure, full graph compilation, independent review and freeze remain open."
+}
