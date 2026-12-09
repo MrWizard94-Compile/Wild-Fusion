@@ -1,13 +1,13 @@
 # Wild Fusion
 
-**Current planning entry point (v0.37):** [Candidate baseline and open gates](docs/136_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.31.md) · [Pinned registry manifest](planning/current-baseline.v0.37.json). Not a production freeze.
+**Current planning entry point (v0.38):** [Candidate baseline and open gates](docs/138_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.32.md) · [Pinned registry manifest](planning/current-baseline.v0.38.json). Not a production freeze.
 
 
 
 **Project:** Wild Fusion  
 **Repository:** `MrWizard94-Compile/Wild-Fusion`  
 **Repository purpose:** Canonical product, game-design, technical, and production-planning documentation.  
-**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.46 and supporting specifications.  
+**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.47 and supporting specifications.  
 **Status:** Preproduction planning; no engine, networking stack, content scale, or production milestone is approved solely by these documents.
 
 ## Vision
@@ -344,3 +344,7 @@ Candidate definitions only; no production lock or implementation evidence.
 ## v0.46 — M6 bounded applicability
 
 [Current candidate baseline v0.37](docs/136_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.31.md). 349 candidate classifications; 508 links remain unclassified. No freeze.
+
+## v0.47 — M7 bounded applicability
+
+[Current candidate baseline v0.38](docs/138_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.32.md). 127 M7 candidate classifications; 381 remaining unclassified, twelve M7 inspector ownership/lease gaps remain open. No freeze.

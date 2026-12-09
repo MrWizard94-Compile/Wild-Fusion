@@ -1,6 +1,6 @@
 # WILD FUSION
 
-**Current candidate registry selection:** [136 baseline](136_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.31.md) and [manifest](../planning/current-baseline.v0.37.json). Prior sections historical; no freeze.
+**Current candidate registry selection:** [138 baseline](138_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.32.md) and [manifest](../planning/current-baseline.v0.38.json). Prior sections historical; no freeze.
 
 
 ## Detailed Systems Design Package — Read Me and Execution Order
@@ -320,3 +320,7 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 ## v0.46 — M6 bounded applicability
 
 [Current candidate baseline v0.37](136_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.31.md). 349 candidate classifications; 508 links remain unclassified. No freeze.
+
+## v0.47 — M7 bounded applicability
+
+[Current candidate baseline v0.38](138_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.32.md). 127 M7 candidate classifications; 381 remaining unclassified, twelve M7 inspector ownership/lease gaps remain open. No freeze.
