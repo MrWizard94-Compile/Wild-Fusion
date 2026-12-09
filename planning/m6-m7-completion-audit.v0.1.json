@@ -1,0 +1,136 @@
+{
+  "schema_version": "0.1",
+  "status": "author_connector_core_executed_not_independent_acceptance",
+  "input_commit": "cfdd78f71efcdcfdabfabcd97f9ada068b37c1a1",
+  "inputs": [
+    {
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2"
+    },
+    {
+      "path": "planning/obligation-parent-inventory.v0.1.json",
+      "blob": "cfed24646d5f2f4d05192ffd0af904a0f36a2029"
+    },
+    {
+      "path": "planning/obligation-packet-index.v0.1.json",
+      "blob": "ce6c13487f1e0e73c48c282bef7f4ea19adad4ba"
+    },
+    {
+      "path": "planning/prefreeze-candidate-case-registry.v0.1.json",
+      "blob": "83bc40d987a54a59e32b6b83320bcbbb950ed260"
+    },
+    {
+      "path": "planning/prefreeze-phase-case-bindings.v0.3.json",
+      "blob": "7d7694044ce0dbd7307dd7d250fd80507142bd51"
+    },
+    {
+      "path": "planning/m6-output-dispositions.v0.1.json",
+      "blob": "ae42fea29689742bb721d31ecfe017c4c21790e3"
+    },
+    {
+      "path": "planning/m6-requirement-applicability.v0.1.json",
+      "blob": "30410d999c19fce71ab0c0aacce7286ec97656e5"
+    },
+    {
+      "path": "planning/m7-output-dispositions.v0.1.json",
+      "blob": "b5c008d4089c28bc8d7209caaab12d59a8711eee"
+    },
+    {
+      "path": "planning/m7-requirement-applicability.v0.1.json",
+      "blob": "e441da8d608a67cf25bef0eac8575e70a4710822"
+    },
+    {
+      "path": "planning/m7-inspector-task-packets.v0.1.json",
+      "blob": "69a8c4aad1e9b7f9833ac3dd611ce056d23ec456"
+    },
+    {
+      "path": "planning/m6-acceptance-coverage.v0.1.json",
+      "blob": "2f2e60df9ccb400c2b52dba6bf5ceeb489658d5b"
+    }
+  ],
+  "summary": {
+    "parents": 32,
+    "outputs": 98,
+    "direct_links": 101,
+    "family_links": 476,
+    "asset_slots": 1095,
+    "assertions": 459,
+    "variants": 16,
+    "surfaces": 5,
+    "pairs": 348,
+    "existing_gate_cases": 52,
+    "candidate_gate_controls": 22,
+    "adopted": 0,
+    "barriers_removed": 0,
+    "ready": 0
+  },
+  "errors": [],
+  "repeat_identical": true,
+  "negative_controls": [
+    {
+      "id": "omitted_output",
+      "expected": "INVENTORY",
+      "detected": true
+    },
+    {
+      "id": "omitted_asset",
+      "expected": "INVENTORY",
+      "detected": true
+    },
+    {
+      "id": "wrong_asset_owner",
+      "expected": "ASSET_ROUTE",
+      "detected": true
+    },
+    {
+      "id": "omitted_assertion",
+      "expected": "ASSERTIONS",
+      "detected": true
+    },
+    {
+      "id": "omitted_inspector",
+      "expected": "PACKET_COUNT",
+      "detected": true
+    },
+    {
+      "id": "wrong_requirement_route",
+      "expected": "LOCAL_ROUTE",
+      "detected": true
+    },
+    {
+      "id": "future_case",
+      "expected": "PHASE",
+      "detected": true
+    },
+    {
+      "id": "gate_rerun_bypass",
+      "expected": "GATE_COVERAGE",
+      "detected": true
+    },
+    {
+      "id": "case_control_wrong_gate",
+      "expected": "GATE_CONTROL",
+      "detected": true
+    },
+    {
+      "id": "missing_completion_slot",
+      "expected": "COMPLETION",
+      "detected": true
+    },
+    {
+      "id": "invented_lease",
+      "expected": "FALSE_BINDING",
+      "detected": true
+    },
+    {
+      "id": "premature_acceptance",
+      "expected": "FALSE_CLOSURE",
+      "detected": true
+    }
+  ],
+  "limitations": [
+    "Packet registry pointers identify actual procedure and evidence contract; runtime commands, leases and reviewer remain unbound. Decision modes not present in legacy packets still require semantic binding.",
+    "No independently adopted parent scope, actual receipt or graph barrier replacement. All 86 remain."
+  ],
+  "freeze_authorized": false
+}
