@@ -1,0 +1,168 @@
+{
+  "baseline": "f12b5295f0891d2d80b165c5e2abcae88a2981cb",
+  "status": "candidate_source_wording_corrected_not_decision_acceptance",
+  "issues": [
+    {
+      "id": "EW-01",
+      "issue": "02 permits optional survival water/hydration and excludes fluid networks; 08 proposes FP plate/rod and alternative inputs; candidate release scope schedules water/plate/rod and corresponding recipes at M7.",
+      "decision": "D-06/D-14/D-36",
+      "proposal": "Keep the narrower existing M6 candidate catalog, including no industrial water or plate/rod definitions; survival hydration remains an optional source-level decision under D-14, not a source prohibition. Preserve existing starter fixture pending D-06/D-14/D-36 acceptance.",
+      "source_refs": [
+        {
+          "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+          "line": 104,
+          "excerpt": "- Hunger and hydration may be included as slow pressures; they must not force constant maintenance."
+        },
+        {
+          "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+          "line": 133,
+          "excerpt": "Water can be represented as a survival resource rather than an industrial fluid network in this milestone. If that is too much, use refill points and defer fluid simulation entirely."
+        },
+        {
+          "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+          "line": 68,
+          "excerpt": "- Fluid networks."
+        },
+        {
+          "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+          "line": 276,
+          "excerpt": "- Character HUD: health and stamina; hunger/hydration only if included."
+        }
+      ],
+      "candidate_scope_checks": [
+        {
+          "id": "resource.water",
+          "scope": "M7"
+        },
+        {
+          "id": "material.iron_plate",
+          "scope": "M7"
+        },
+        {
+          "id": "material.iron_rod",
+          "scope": "M7"
+        },
+        {
+          "id": "recipe.iron_plate",
+          "scope": "M7"
+        },
+        {
+          "id": "recipe.iron_rod",
+          "scope": "M7"
+        }
+      ],
+      "status": "source_wording_reconciled_candidate_decision_open"
+    },
+    {
+      "id": "EW-02",
+      "issue": "09 requires essentials not exclusive to one biome; sulfur catalog geothermal only",
+      "decision": "D-07/D-08",
+      "proposal": "Two separate geothermal regions and a safe public approach meet geographic resilience but not literal multi-biome rule; propose low-grade sulfur seam in coal basin (catalog change and art/terrain review) or explicit alternative source. Test both; no silent acceptance."
+    },
+    {
+      "id": "EW-03",
+      "issue": "08 mentions uranium, drones/robotic cells and broader consumables; 29 defers or omits",
+      "decision": "D-36",
+      "proposal": "F-102 is explicitly POST-1.0; uranium and robotic cells are absent from the current definition ledger, not approved deferred definitions. Record their exclusion from this candidate without excluding existing precision components or controls. D-36 must decide explicit final disposition.",
+      "status": "scope_disposition_candidate_verified_decision_open",
+      "scope_checks": {
+        "deferred_feature": {
+          "id": "F-102",
+          "name": "Aircraft, drones, maritime freight and specialized cranes",
+          "milestone": "POST-1.0",
+          "disposition": "deferred_candidate",
+          "decision": "D-36",
+          "status": "not_frozen",
+          "dependencies": []
+        },
+        "uranium_or_robotic_definition_ids": []
+      }
+    },
+    {
+      "id": "EW-04",
+      "issue": "09 proposes coastal areas and survival refill; candidate F-107 defers coastal biome, F-102 defers maritime freight; 02 permits optional hydration.",
+      "decision": "D-14/D-36",
+      "proposal": "Preserve candidate deferred coastal/maritime features and no mandatory hydration. Optional hydration remains D-14 choice; no categorical source prohibition.",
+      "source_refs": [
+        {
+          "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+          "line": 67,
+          "excerpt": "- Rail, road networks, drones, aircraft, boats, and complex vehicles."
+        },
+        {
+          "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+          "line": 104,
+          "excerpt": "- Hunger and hydration may be included as slow pressures; they must not force constant maintenance."
+        },
+        {
+          "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+          "line": 133,
+          "excerpt": "Water can be represented as a survival resource rather than an industrial fluid network in this milestone. If that is too much, use refill points and defer fluid simulation entirely."
+        },
+        {
+          "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+          "line": 276,
+          "excerpt": "- Character HUD: health and stamina; hunger/hydration only if included."
+        }
+      ],
+      "scope_checks": [
+        {
+          "id": "F-102",
+          "name": "Aircraft, drones, maritime freight and specialized cranes",
+          "milestone": "POST-1.0",
+          "disposition": "deferred_candidate",
+          "decision": "D-36",
+          "status": "not_frozen",
+          "dependencies": []
+        },
+        {
+          "id": "F-107",
+          "name": "Coastal biome and marine-specific infrastructure",
+          "milestone": "POST-1.0",
+          "disposition": "deferred_candidate",
+          "decision": "D-36",
+          "status": "not_frozen",
+          "dependencies": []
+        }
+      ],
+      "status": "source_wording_reconciled_candidate_decision_open"
+    },
+    {
+      "id": "EW-05",
+      "issue": "08 expects positive-cycle and byproduct checks; prior arithmetic ledger excludes reprocess recipe and assumes storage",
+      "decision": "D-40",
+      "proposal": "Add explicit cycle and residue capacity audit; no claim full economy safety from reachability."
+    },
+    {
+      "id": "EW-06",
+      "issue": "09 starting fairness and persistent population vs 61 abstract reserve counts",
+      "decision": "D-07/D-08/D-15",
+      "proposal": "Test candidate spatial fixtures with two distinct resource regions, safe corridors, one unavailable site; actual generator, settlement capacity, travel and player fairness require evidence."
+    }
+  ],
+  "schema_version": "0.2",
+  "input_commit": "3a2164e9cae9386fac444be1b49592ce670ac959",
+  "inputs": [
+    {
+      "path": "planning/economy-world-conflicts.v0.1.json",
+      "blob": "aaf8ccd0f1295b7bbf51cbaccbed1dd9e075fa05"
+    },
+    {
+      "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+      "blob": "c8f812c5224cc957b854d310731357dcf322f0fe"
+    },
+    {
+      "path": "docs/08_RESOURCE_ECONOMY_AND_RECIPE_CATALOG_v0.1.md",
+      "blob": "e5e7fcab1bdd0063ef04261cb48f2c8d4d87c450"
+    },
+    {
+      "path": "planning/release-scope.v0.2.json",
+      "blob": "87f7f66d3a0e0432a303365601ae4d8992fd580f"
+    },
+    {
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74"
+    }
+  ],
+  "note": "Corrected descriptions and checked current candidate scope only. EW-02/05/06 unchanged; all six require their existing decision and evidence gates. No accepted decisions or balance values."
+}

@@ -1,0 +1,221 @@
+{
+  "schema_version": "0.1",
+  "status": "author_executed_exact_source_integrity_not_semantic_acceptance",
+  "input_commit": "3a2164e9cae9386fac444be1b49592ce670ac959",
+  "requirements": {
+    "path": "planning/requirements.v0.9.json",
+    "blob": "6a24c36e13d815655d07e2dbe4af3f5b6e1345c0"
+  },
+  "previous": {
+    "path": "planning/requirements.v0.8.json",
+    "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49"
+  },
+  "method": "Four connector batches of 5,5,5,4 immutable source documents. All excerpt strings compared without trimming to source lines at one-based indices, all document blob identifiers compared. Batches observed zero mismatches. No clean checkout or independent semantic review.",
+  "documents": [
+    {
+      "path": "docs/01_PROJECT_CHARTER_v0.1.md",
+      "blob": "15637d37e25f1671f4cb853a52ef3b69515649de",
+      "references": 1,
+      "exact": 1,
+      "mismatches": 0
+    },
+    {
+      "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+      "blob": "c8f812c5224cc957b854d310731357dcf322f0fe",
+      "references": 232,
+      "exact": 232,
+      "mismatches": 0
+    },
+    {
+      "path": "docs/04_GAME_DESIGN_DOCUMENT_v0.1.md",
+      "blob": "85f576047a0d4ee4b0c2b50f462325e940215902",
+      "references": 240,
+      "exact": 240,
+      "mismatches": 0
+    },
+    {
+      "path": "docs/05_TECHNICAL_DESIGN_DOCUMENT_v0.1.md",
+      "blob": "775cf6b6b6cdbac6916acb0f96a57b3aff302677",
+      "references": 114,
+      "exact": 114,
+      "mismatches": 0
+    },
+    {
+      "path": "docs/08_RESOURCE_ECONOMY_AND_RECIPE_CATALOG_v0.1.md",
+      "blob": "e5e7fcab1bdd0063ef04261cb48f2c8d4d87c450",
+      "references": 197,
+      "exact": 197,
+      "mismatches": 0
+    },
+    {
+      "path": "docs/09_WORLD_GENERATION_AND_ENVIRONMENT_v0.1.md",
+      "blob": "0c4fd8e05c5a210194cb37d3e820c71e1cba24cb",
+      "references": 137,
+      "exact": 137,
+      "mismatches": 0
+    },
+    {
+      "path": "docs/10_MULTIPLAYER_SOCIETY_AND_CONFLICT_RULES_v0.1.md",
+      "blob": "7a7b4798d1dcda121c167d8ddd14bbc167960266",
+      "references": 171,
+      "exact": 171,
+      "mismatches": 0
+    },
+    {
+      "path": "docs/11_PLAYER_EXPERIENCE_AND_UX_SPEC_v0.1.md",
+      "blob": "277dda9c9fee4c8b5c74253d527fc28ad9fafea8",
+      "references": 1,
+      "exact": 1,
+      "mismatches": 0
+    },
+    {
+      "path": "docs/12_CONTENT_PIPELINE_AND_BALANCE_SPEC_v0.1.md",
+      "blob": "036b9edfcd2826495d126662b35d9f863fcf6c62",
+      "references": 2,
+      "exact": 2,
+      "mismatches": 0
+    },
+    {
+      "path": "docs/14_CONSTRUCTION_AND_STRUCTURAL_SYSTEMS_v0.1.md",
+      "blob": "7f2ead32004bf8cfb72c0be242e93eff0993be3b",
+      "references": 140,
+      "exact": 140,
+      "mismatches": 0
+    },
+    {
+      "path": "docs/15_COMBAT_DAMAGE_EQUIPMENT_AND_RAID_DESIGN_v0.1.md",
+      "blob": "b2f8adea2f8232f6c85f5e4e5f6cba6bf04d4879",
+      "references": 157,
+      "exact": 157,
+      "mismatches": 0
+    },
+    {
+      "path": "docs/16_VEHICLES_TRANSPORT_AND_INFRASTRUCTURE_v0.1.md",
+      "blob": "71f2ba7690cf56cd5aab661b3ea611e9daea37ee",
+      "references": 124,
+      "exact": 124,
+      "mismatches": 0
+    },
+    {
+      "path": "docs/17_ECOLOGY_FAUNA_AND_WORLD_THREATS_v0.1.md",
+      "blob": "6ee81c84cfb032059eab4a9c9524d6a2fd91b1e6",
+      "references": 130,
+      "exact": 130,
+      "mismatches": 0
+    },
+    {
+      "path": "docs/18_LIVE_OPERATIONS_SECURITY_AND_ADMINISTRATION_v0.1.md",
+      "blob": "772f954ae0e34d5a28b4444409bee95d2fa03d7a",
+      "references": 2,
+      "exact": 2,
+      "mismatches": 0
+    },
+    {
+      "path": "docs/20_SYSTEMS_INTEGRATION_AND_IMPLEMENTATION_SEQUENCING_v0.1.md",
+      "blob": "f6a2f5257044487fc9853a2f4726c6dcbf8c664d",
+      "references": 5,
+      "exact": 5,
+      "mismatches": 0
+    },
+    {
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3",
+      "references": 23,
+      "exact": 23,
+      "mismatches": 0
+    },
+    {
+      "path": "docs/23_AI_CONTENT_FACTORY_AND_ART_PRODUCTION_v0.1.md",
+      "blob": "7ff57c2bd2eebb08b8f18a0d0cf75dc29906561f",
+      "references": 15,
+      "exact": 15,
+      "mismatches": 0
+    },
+    {
+      "path": "docs/24_FULL_RELEASE_QUALITY_AND_AUTONOMOUS_VERIFICATION_v0.1.md",
+      "blob": "cf6987fc0f9cf372df2e49cc37e98058b6600678",
+      "references": 26,
+      "exact": 26,
+      "mismatches": 0
+    },
+    {
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4",
+      "references": 37,
+      "exact": 37,
+      "mismatches": 0
+    }
+  ],
+  "summary": {
+    "requirements": 170,
+    "documents": 19,
+    "references": 1754,
+    "exact_matches": 1754,
+    "mismatches": 0,
+    "normative_drift": [],
+    "trace_status_updates": [
+      "R-004",
+      "R-005",
+      "R-006",
+      "R-007",
+      "R-008",
+      "R-009",
+      "R-010",
+      "R-011",
+      "R-012",
+      "R-013",
+      "R-014",
+      "R-024",
+      "R-025"
+    ]
+  },
+  "validator_fixture_controls": [
+    {
+      "id": "wrong_line",
+      "expected": "SOURCE_LINE",
+      "detected": true
+    },
+    {
+      "id": "wrong_blob",
+      "expected": "SOURCE_BLOB",
+      "detected": true
+    },
+    {
+      "id": "missing_source",
+      "expected": "SOURCE_MISSING",
+      "detected": true
+    },
+    {
+      "id": "wrong_source_id",
+      "expected": "SOURCE_ID",
+      "detected": true
+    },
+    {
+      "id": "missing_anchor",
+      "expected": "MISSING_ANCHOR",
+      "detected": true
+    },
+    {
+      "id": "normative_change",
+      "expected": "NORMATIVE_DRIFT",
+      "detected": true
+    },
+    {
+      "id": "removed_requirement",
+      "expected": "REMOVED_REQUIREMENT",
+      "detected": true
+    },
+    {
+      "id": "duplicate_requirement",
+      "expected": "DUPLICATE_REQUIREMENT",
+      "detected": true
+    }
+  ],
+  "validator_fixture_positive": {
+    "errors": [],
+    "requirements": 1,
+    "references": 1,
+    "documents": 1
+  },
+  "freeze_authorized": false
+}
