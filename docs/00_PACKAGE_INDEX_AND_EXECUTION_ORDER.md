@@ -1,6 +1,6 @@
 # WILD FUSION
 
-**Current candidate registry selection:** [142 baseline](142_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.35.md) and [manifest](../planning/current-baseline.v0.41.json). Prior sections historical; no freeze.
+**Current candidate registry selection:** [143 baseline](143_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.36.md) and [manifest](../planning/current-baseline.v0.42.json). Prior sections historical; no freeze.
 
 
 ## Detailed Systems Design Package — Read Me and Execution Order

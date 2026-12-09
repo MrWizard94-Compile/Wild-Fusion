@@ -1,6 +1,6 @@
 # Wild Fusion
 
-**Current planning entry point (v0.41):** [Candidate baseline and open gates](docs/142_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.35.md) · [Pinned registry manifest](planning/current-baseline.v0.41.json). Not a production freeze.
+**Current planning entry point (v0.42):** [Candidate baseline and open gates](docs/143_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.36.md) · [Pinned registry manifest](planning/current-baseline.v0.42.json). Not a production freeze.
 
 
 

@@ -1,6 +1,6 @@
 # Wild Fusion — Document order
 
-**Start here:** [Current candidate baseline v0.41](142_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.35.md) and [registry manifest](../planning/current-baseline.v0.41.json). No freeze.
+**Start here:** [Current candidate baseline v0.42](143_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.36.md) and [registry manifest](../planning/current-baseline.v0.42.json). No freeze.
 
 
 
