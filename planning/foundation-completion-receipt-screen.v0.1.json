@@ -1,0 +1,222 @@
+{
+  "schema_version": "0.1",
+  "status": "synthetic_fixture_screen_not_actual_acceptance",
+  "input_commit": "bebb3ad6c5e2d914d229a4d0ce317e1dbc42b356",
+  "inputs": [
+    {
+      "path": "planning/foundation-completion-contracts.v0.1.json",
+      "blob": "4439365eb26bddb2454a9343246891c475a5b5b7"
+    },
+    {
+      "path": "planning/evidence-state-contract.v0.1.json",
+      "blob": "1619d383195b4ef37d335175c6d9e278c33acfde"
+    }
+  ],
+  "method": "Mock receipt coverage and fail-closed shape checks only; not trusted provenance, identity, signatures, permissions, actual artifact bytes or runtime evidence.",
+  "prior_failed_attempt": "12/13 negatives detected; future-case mutant shared an array with contract, mutating expected input. Corrected via defensive copy and explicit input immutability assertion. Failed attempt was not published as a pass.",
+  "positives": [
+    {
+      "id": "WP-000",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "WP-101",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "WP-102",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "WP-103",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "WP-104",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "G-M1",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "WP-201",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "WP-202",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "G-M2",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "WP-301",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "WP-302",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "WP-303",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "G-M3",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "WP-401",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "WP-402",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "WP-403",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "G-M4",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "WP-501",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "WP-502",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "WP-503",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "WP-504",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    },
+    {
+      "id": "G-M5",
+      "errors": [],
+      "mock_eligible": true,
+      "actual_eligible": false
+    }
+  ],
+  "negative_controls": [
+    {
+      "id": "missing_output",
+      "expected": "COVERAGE",
+      "detected": true
+    },
+    {
+      "id": "stale_baseline",
+      "expected": "EVIDENCE",
+      "detected": true
+    },
+    {
+      "id": "self_review",
+      "expected": "EVIDENCE",
+      "detected": true
+    },
+    {
+      "id": "unverified_remote",
+      "expected": "EVIDENCE",
+      "detected": true
+    },
+    {
+      "id": "missing_adoption",
+      "expected": "SCOPE_ADOPTION",
+      "detected": true
+    },
+    {
+      "id": "missing_authority",
+      "expected": "AUTHORITY",
+      "detected": true
+    },
+    {
+      "id": "failed_case",
+      "expected": "EVIDENCE",
+      "detected": true
+    },
+    {
+      "id": "stale_contract",
+      "expected": "EVIDENCE",
+      "detected": true
+    },
+    {
+      "id": "missing_hash",
+      "expected": "EVIDENCE",
+      "detected": true
+    },
+    {
+      "id": "hidden_defect",
+      "expected": "EVIDENCE",
+      "detected": true
+    },
+    {
+      "id": "duplicate_output",
+      "expected": "COVERAGE",
+      "detected": true
+    },
+    {
+      "id": "actual_promotion",
+      "expected": "MODE",
+      "detected": true
+    },
+    {
+      "id": "future_case_promoted",
+      "expected": "PHASE",
+      "detected": true
+    }
+  ],
+  "immutable_inputs": true,
+  "ok": true,
+  "repeat_identical": true,
+  "freeze_authorized": false
+}
