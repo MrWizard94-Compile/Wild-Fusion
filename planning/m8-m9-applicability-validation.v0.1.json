@@ -1,0 +1,129 @@
+{
+  "schema_version": "0.1",
+  "input_commit": "21aae8b21576f2bfd2b695542276a34e6d1bad27",
+  "status": "executed_connector_data_structural_screen_not_independent_semantic_acceptance",
+  "baseline": {
+    "errors": [],
+    "counts": {
+      "milestones": {
+        "M8": {
+          "parents": 9,
+          "parents_with_gaps": 9,
+          "groups": 18,
+          "relationships": 88,
+          "by_classification": {
+            "local_partial_obligation": 16,
+            "integration_or_interface_obligation": 72,
+            "later_phase_obligation": 0,
+            "crosscutting_planning_or_evidence_control": 0
+          },
+          "accepted": 0
+        },
+        "M9": {
+          "parents": 9,
+          "parents_with_gaps": 7,
+          "groups": 19,
+          "relationships": 101,
+          "by_classification": {
+            "local_partial_obligation": 16,
+            "integration_or_interface_obligation": 64,
+            "later_phase_obligation": 0,
+            "crosscutting_planning_or_evidence_control": 21
+          },
+          "accepted": 0
+        }
+      },
+      "relationships": 189,
+      "groups": 37,
+      "prior_m6_m7": 476,
+      "remaining_unclassified": 192,
+      "m8_gate_owned": 0,
+      "m8_gate_contributors": 10
+    },
+    "acceptance": false
+  },
+  "repeat_identical": true,
+  "negative_controls": [
+    {
+      "id": "omit_relationship",
+      "expected": "RELATIONSHIP_PARTITION",
+      "detected": true
+    },
+    {
+      "id": "duplicate_group",
+      "expected": "GROUP_IDS",
+      "detected": true
+    },
+    {
+      "id": "orphan_membership",
+      "expected": "ROW_GROUP:",
+      "detected": true
+    },
+    {
+      "id": "foreign_review",
+      "expected": "GROUP_PAIR:",
+      "detected": true
+    },
+    {
+      "id": "cross_phase_case",
+      "expected": "GROUP_CASE:",
+      "detected": true
+    },
+    {
+      "id": "missing_negative",
+      "expected": "GROUP_ORACLE:",
+      "detected": true
+    },
+    {
+      "id": "false_verdict",
+      "expected": "ROW_VERDICT:",
+      "detected": true
+    },
+    {
+      "id": "source_pointer_drift",
+      "expected": "ROW_SOURCE:",
+      "detected": true
+    },
+    {
+      "id": "owner_drift",
+      "expected": "ROW_OWNER_DRIFT:",
+      "detected": true
+    },
+    {
+      "id": "stale_pin",
+      "expected": "PIN:",
+      "detected": true
+    },
+    {
+      "id": "fake_count",
+      "expected": "SUMMARY",
+      "detected": true
+    },
+    {
+      "id": "false_gate_owner",
+      "expected": "GATE_OWNERSHIP",
+      "detected": true
+    },
+    {
+      "id": "gate_missing_contributor",
+      "expected": "GATE_CONTRIBUTORS",
+      "detected": true
+    },
+    {
+      "id": "tranche_overlap",
+      "expected": "TRANCHE_OVERLAP",
+      "detected": true
+    },
+    {
+      "id": "milestone_drift",
+      "expected": "ROW_GROUP:",
+      "detected": true
+    },
+    {
+      "id": "milestone_summary_drift",
+      "expected": "MILESTONE_SUMMARY:M9",
+      "detected": true
+    }
+  ],
+  "limitations": "Core executed against fetched repository data and repository Git blob IDs. Standalone Node checkout, independent semantic review and actual runtime case execution not demonstrated."
+}
