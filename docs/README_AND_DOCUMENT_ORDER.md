@@ -1,10 +1,10 @@
 # Wild Fusion — Document order
 
-**Start here:** [Current candidate baseline v0.38](138_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.32.md) and [registry manifest](../planning/current-baseline.v0.38.json). No freeze.
+**Start here:** [Current candidate baseline v0.39](140_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.33.md) and [registry manifest](../planning/current-baseline.v0.39.json). No freeze.
 
 
 
-Master Plan v0.5 + draft autonomy addenda v0.6–v0.47. See [package index](00_PACKAGE_INDEX_AND_EXECUTION_ORDER.md) and [root README](../README.md) for full links. Read 00–06 first, 07–20 domain specs, 21–27 autonomy and decisions, 28–31 source/scope, 32–34 industrial, 35–38 world/player/presentation and integration, 39–40 integration resolutions and economy arithmetic. [Latest addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.47.md). Historical versions preserved; proposed charter v0.2 effective only at final freeze. 02 controls M6 scope. No game implementation before PLAN-010.
+Master Plan v0.5 + draft autonomy addenda v0.6–v0.48. See [package index](00_PACKAGE_INDEX_AND_EXECUTION_ORDER.md) and [root README](../README.md) for full links. Read 00–06 first, 07–20 domain specs, 21–27 autonomy and decisions, 28–31 source/scope, 32–34 industrial, 35–38 world/player/presentation and integration, 39–40 integration resolutions and economy arithmetic. [Latest addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.48.md). Historical versions preserved; proposed charter v0.2 effective only at final freeze. 02 controls M6 scope. No game implementation before PLAN-010.
 
 See 42–43 for capability requirements and draft production DAG. No production authorization.
 
@@ -78,3 +78,7 @@ See 42–43 for capability requirements and draft production DAG. No production 
 ## v0.47 — M7 bounded applicability
 
 [Current candidate baseline v0.38](138_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.32.md). 127 M7 candidate classifications; 381 remaining unclassified, twelve M7 inspector ownership/lease gaps remain open. No freeze.
+
+## v0.48 — M8/M9 bounded applicability
+
+[Current candidate baseline v0.39](140_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.33.md). 189 M8/M9 candidate classifications; 192 remaining unclassified. No freeze.
