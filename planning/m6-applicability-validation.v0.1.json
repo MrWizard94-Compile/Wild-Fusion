@@ -1,0 +1,80 @@
+{
+  "schema_version": "0.1",
+  "input_commit": "7cdf60ef6795df13e4b9a0c9a81b1dd17c25b363",
+  "status": "executed_connector_data_structural_screen_not_independent_semantic_acceptance",
+  "baseline": {
+    "errors": [],
+    "counts": {
+      "parents": 17,
+      "groups": 56,
+      "relationships": 349,
+      "by_classification": {
+        "local_partial_obligation": 111,
+        "integration_or_interface_obligation": 161,
+        "later_phase_obligation": 54,
+        "crosscutting_planning_or_evidence_control": 23
+      },
+      "remaining_unclassified": 508
+    },
+    "acceptance": false
+  },
+  "repeat_identical": true,
+  "negative_controls": [
+    {
+      "id": "omit_relationship",
+      "expected": "RELATIONSHIP_PARTITION",
+      "detected": true
+    },
+    {
+      "id": "duplicate_group",
+      "expected": "GROUP_IDS",
+      "detected": true
+    },
+    {
+      "id": "orphan_membership",
+      "expected": "ROW_GROUP:",
+      "detected": true
+    },
+    {
+      "id": "foreign_review",
+      "expected": "GROUP_PAIR:",
+      "detected": true
+    },
+    {
+      "id": "later_case_as_local",
+      "expected": "GROUP_CASE:",
+      "detected": true
+    },
+    {
+      "id": "weaken_negative",
+      "expected": "GROUP_ORACLE:",
+      "detected": true
+    },
+    {
+      "id": "false_verdict",
+      "expected": "ROW_VERDICT:",
+      "detected": true
+    },
+    {
+      "id": "source_pointer_drift",
+      "expected": "ROW_SOURCE:",
+      "detected": true
+    },
+    {
+      "id": "owner_drift",
+      "expected": "ROW_OWNER_DRIFT:",
+      "detected": true
+    },
+    {
+      "id": "stale_pin",
+      "expected": "PIN:",
+      "detected": true
+    },
+    {
+      "id": "fake_count",
+      "expected": "SUMMARY",
+      "detected": true
+    }
+  ],
+  "limitations": "Core executed against fetched repository data and Git blob IDs; standalone Node clean checkout not executed; grouped oracles are candidate scope dispositions, not actual case execution or independent semantic acceptance."
+}

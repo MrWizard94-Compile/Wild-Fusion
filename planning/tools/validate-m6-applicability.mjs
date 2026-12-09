@@ -1,0 +1,34 @@
+// M6 bounded applicability validator; run from repository root.
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+function validate(src,pins){
+ const err=[],check=(b,c)=>{if(!b)err.push(c)},P=n=>`planning/${n}.v0.1.json`,get=n=>src[P(n)].data,same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),sort=a=>[...a].sort(),seteq=(a,b)=>same(sort(a),sort(b)),nonempty=s=>typeof s==="string"&&s.trim().length>0;
+ const a=get("m6-requirement-applicability"),parents=get("obligation-parent-inventory").parents.filter(p=>p.milestone==="M6"),pmap=new Map(parents.map(p=>[p.id,p])),req=new Map(get("obligation-requirement-index").requirementRows.map(r=>[r.id,r])),packets=new Map(get("obligation-packet-index").rows.map(r=>[r.id,r])),cases=new Set(get("obligation-case-index").caseRows.map(r=>r.id)),raw=src["planning/requirements.v0.8.json"].data.requirements,old=get("prefreeze-closure-index");
+ const expected=parents.flatMap(p=>p.family_candidates_not_work_referenced.map(r=>`${p.id}/${r}`)),ids=a.relationships.map(r=>r.id),groups=new Map(a.groups.map(g=>[g.id,g])),valid=["local_partial_obligation","integration_or_interface_obligation","later_phase_obligation","crosscutting_planning_or_evidence_control"];
+ check(expected.length===349&&seteq(ids,expected)&&new Set(ids).size===ids.length,"RELATIONSHIP_PARTITION");check(seteq(ids,old.remaining_family_links.filter(r=>r.milestone==="M6").map(r=>r.id)),"PREVIOUS_QUEUE_PARTITION");
+ check(a.groups.length===groups.size&&groups.size===56,"GROUP_IDS");check(a.status==="candidate_semantic_applicability_not_acceptance","OVERLAY_STATUS");for(const p of a.inputs)check(pins[p.path]===p.blob,`PIN:${p.path}`);
+ for(const g of a.groups){const p=pmap.get(g.parent);check(!!p&&g.milestone==="M6"&&g.id.startsWith(g.parent+"/AP-"),`GROUP_PARENT:${g.id}`);check(valid.includes(g.classification)&&g.status==="candidate_not_accepted",`GROUP_STATUS:${g.id}`);check(g.requirements.length>0&&new Set(g.requirements).size===g.requirements.length&&seteq(g.requirements,a.relationships.filter(r=>r.group===g.id).map(r=>r.requirement)),`GROUP_MEMBERS:${g.id}`);check(g.work_ids.length>0&&g.work_ids.length===g.review_ids.length&&new Set(g.work_ids).size===g.work_ids.length&&new Set(g.review_ids).size===g.review_ids.length&&g.work_ids.every((w,i)=>p?.work_ids.includes(w)&&packets.get(w)?.parent===g.parent&&g.review_ids[i]===w.replace(/-A$/,"-B")&&p?.review_ids.includes(g.review_ids[i])&&packets.get(g.review_ids[i])?.parent===g.parent),`GROUP_PAIR:${g.id}`);check(g.case_candidates.length>0&&g.case_candidates.every(c=>cases.has(c)&&c.startsWith("M6-")),`GROUP_CASE:${g.id}`);check([g.scope,g.positive,g.negative,g.case_role].every(nonempty),`GROUP_ORACLE:${g.id}`)}
+ for(const r of a.relationships){const g=groups.get(r.group),q=req.get(r.requirement),p=pmap.get(r.parent),i=raw.findIndex(x=>x.id===r.requirement);check(r.id===`${r.parent}/${r.requirement}`&&p?.family_candidates_not_work_referenced.includes(r.requirement)&&q?.statement===r.statement,`ROW_ID:${r.id}`);check(g?.parent===r.parent&&g?.classification===r.classification&&g?.requirements.includes(r.requirement),`ROW_GROUP:${r.id}`);check(r.verdict===null&&r.status==="candidate_not_accepted"&&nonempty(r.remaining_clause_rule),`ROW_VERDICT:${r.id}`);check(i>=0&&r.requirement_source.path==="planning/requirements.v0.8.json"&&r.requirement_source.blob===pins[r.requirement_source.path]&&r.requirement_source.pointer===`/requirements/${i}`,`ROW_SOURCE:${r.id}`);check(same(r.registered_direct_parents,q?.direct_parent_ids)&&same(r.registered_case_ids,q?.registered_case_ids),`ROW_OWNER_DRIFT:${r.id}`)}
+ const by=Object.fromEntries(valid.map(c=>[c,a.relationships.filter(r=>r.classification===c).length]));check(a.summary.parents===parents.length&&a.summary.groups===groups.size&&a.summary.relationships===ids.length&&a.summary.accepted===0&&a.summary.remaining_other_milestones===old.remaining_family_links.length-ids.length&&valid.every(c=>a.summary.by_classification[c]===by[c]),"SUMMARY");
+ return {errors:err.sort(),counts:{parents:parents.length,groups:groups.size,relationships:ids.length,by_classification:by,remaining_unclassified:old.remaining_family_links.length-ids.length},acceptance:false};
+}
+const paths=["planning/m6-requirement-applicability.v0.1.json","planning/obligation-parent-inventory.v0.1.json","planning/obligation-requirement-index.v0.1.json","planning/obligation-packet-index.v0.1.json","planning/obligation-case-index.v0.1.json","planning/requirements.v0.8.json","planning/prefreeze-closure-index.v0.1.json"];
+function blob(p){const b=readFileSync(p);return createHash('sha1').update('blob '+b.length).update(Buffer.from([0])).update(b).digest('hex');}
+const src=Object.fromEntries(paths.map(p=>[p,{blob:blob(p),data:JSON.parse(readFileSync(p,'utf8'))}]));
+const pins=Object.fromEntries([...new Set([...paths,...src['planning/m6-requirement-applicability.v0.1.json'].data.inputs.map(p=>p.path)])].map(p=>[p,blob(p)]));
+const P=n=>`planning/${n}.v0.1.json`;
+const mutations=[["omit_relationship",x=>x[P("m6-requirement-applicability")].data.relationships.pop(),"RELATIONSHIP_PARTITION"],
+["duplicate_group",x=>x[P("m6-requirement-applicability")].data.groups.push(x[P("m6-requirement-applicability")].data.groups[0]),"GROUP_IDS"],
+["orphan_membership",x=>x[P("m6-requirement-applicability")].data.relationships[0].group="unregistered","ROW_GROUP:"],
+["foreign_review",x=>x[P("m6-requirement-applicability")].data.groups[0].review_ids[0]="M6P-F-002-01-B","GROUP_PAIR:"],
+["later_case_as_local",x=>x[P("m6-requirement-applicability")].data.groups[0].case_candidates.push("M9-007"),"GROUP_CASE:"],
+["weaken_negative",x=>x[P("m6-requirement-applicability")].data.groups[0].negative="","GROUP_ORACLE:"],
+["false_verdict",x=>x[P("m6-requirement-applicability")].data.relationships[0].verdict="accepted","ROW_VERDICT:"],
+["source_pointer_drift",x=>x[P("m6-requirement-applicability")].data.relationships[0].requirement_source.pointer="/requirements/0","ROW_SOURCE:"],
+["owner_drift",x=>x[P("m6-requirement-applicability")].data.relationships[0].registered_direct_parents=[],"ROW_OWNER_DRIFT:"],
+["stale_pin",x=>x[P("m6-requirement-applicability")].data.inputs[0].blob="0".repeat(40),"PIN:"],
+["fake_count",x=>x[P("m6-requirement-applicability")].data.summary.accepted=349,"SUMMARY"]];
+const baseline=validate(src,pins);
+const negative_controls=mutations.map(([id,fn,code])=>{const x=JSON.parse(JSON.stringify(src));fn(x);return {id,expected:code,detected:validate(x,pins).errors.some(c=>c.startsWith(code))}});
+const repeat_identical=JSON.stringify(baseline)===JSON.stringify(validate(src,pins));
+console.log(JSON.stringify({baseline,repeat_identical,negative_controls},null,2));if(baseline.errors.length||!repeat_identical||negative_controls.some(c=>!c.detected))process.exitCode=1;
