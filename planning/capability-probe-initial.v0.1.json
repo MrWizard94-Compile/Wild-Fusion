@@ -1,0 +1,118 @@
+{
+  "schema_version": "0.1",
+  "case_id": "PLAN-CASE-05",
+  "source_baseline": "ea23eba0c49a7e090c219a000c02e91966b3c0f4",
+  "status": "partial_environment_screen_not_case_pass",
+  "environment": {
+    "os": "Linux x86_64",
+    "python": "3.13.5",
+    "node": "22.16.0",
+    "git": "2.47.3",
+    "gcc": "14.2.0",
+    "shell_remote_git": "DNS resolution failed",
+    "incremental_spend_usd": 0
+  },
+  "capabilities": [
+    {
+      "id": "CAP-01",
+      "status": "partial",
+      "observed": "GitHub pinned tree read (435 entries), main only, no open PR; shell git ls-remote failed DNS. Publication and stale lease not certified.",
+      "verified_for_production": false
+    },
+    {
+      "id": "CAP-02",
+      "status": "partial",
+      "observed": "GCC 14.2.0 compiled and executed same C fixture twice, exit 0/0 each; both SHA256 977818780f2bf0e98eb94d3f24e03c07cc60e2507ec90a763f2a95d24c5b3928; no clean remote checkout or game toolchain.",
+      "verified_for_production": false
+    },
+    {
+      "id": "CAP-03",
+      "status": "partial",
+      "observed": "Node v22.16.0 semantic integer fixture with --: +1 exit 0, -1 exit 7. Prior -1 without -- exited 9 due CLI parsing and is discarded. Not unified compiler or game harness.",
+      "verified_for_production": false
+    },
+    {
+      "id": "CAP-04",
+      "status": "blocked_in_runner",
+      "observed": "No godot/godot4, vulkaninfo, nvidia-smi or /dev/dri or /dev/nvidia0 detected. DISPLAY=:0 and Xvfb present; not proof of GPU or engine runtime.",
+      "verified_for_production": false
+    },
+    {
+      "id": "CAP-05",
+      "status": "blocked_in_runner",
+      "observed": "Blender not found on PATH; no editable machine/import probe.",
+      "verified_for_production": false
+    },
+    {
+      "id": "CAP-06",
+      "status": "not_run",
+      "observed": "No project-authorized style-board experiment or visual review performed.",
+      "verified_for_production": false
+    },
+    {
+      "id": "CAP-07",
+      "status": "not_run",
+      "observed": "No rig or runtime import attempted; DCC absent on PATH.",
+      "verified_for_production": false
+    },
+    {
+      "id": "CAP-08",
+      "status": "partial",
+      "observed": "Python generated one 1s 8kHz 16-bit mono original sine WAV; SHA256 d377c73f18eb09057d2484177f9af93721d14917d22c90e777e554dd77c39111; ffmpeg present; no listening, mix or editable session.",
+      "verified_for_production": false
+    },
+    {
+      "id": "CAP-09",
+      "status": "not_run",
+      "observed": "DISPLAY/Xvfb availability only; no runtime accessibility test.",
+      "verified_for_production": false
+    },
+    {
+      "id": "CAP-10",
+      "status": "partial",
+      "observed": "Loopback TCP bind and two sequential echo clients succeeded (one,two); not real game clients or impairment.",
+      "verified_for_production": false
+    },
+    {
+      "id": "CAP-11",
+      "status": "partial",
+      "observed": "Disposable SQLite process exited 9 after uncommitted UPDATE; reopened value remained 1; no game journal migration or security fuzz.",
+      "verified_for_production": false
+    },
+    {
+      "id": "CAP-12",
+      "status": "not_run",
+      "observed": "No reference hardware inventory, runtime workload or soak; local disk reported 30G available, not guaranteed quota.",
+      "verified_for_production": false
+    },
+    {
+      "id": "CAP-13",
+      "status": "partial",
+      "observed": "Missing license negative fixture rejected by simple presence predicate; no real asset provenance or import.",
+      "verified_for_production": false
+    },
+    {
+      "id": "CAP-14",
+      "status": "not_run",
+      "observed": "No separate independent review invocation demonstrated.",
+      "verified_for_production": false
+    },
+    {
+      "id": "CAP-15",
+      "status": "not_run",
+      "observed": "Linux runner only; no authorized disposable Windows packaging environment exercised.",
+      "verified_for_production": false
+    },
+    {
+      "id": "CAP-16",
+      "status": "blocked_authority",
+      "observed": "No external hosting/distribution/spending authority; no attempt.",
+      "verified_for_production": false
+    }
+  ],
+  "limitations": "Ephemeral fixtures were executed and tool output transcribed by author; raw artifact files and full transcripts not retained, independent review absent. No production capability accepted.",
+  "decision_implications": {
+    "D-01": "Do not rank or select engine from absence in this runner; obtain authorized runtime/GPU environment and execute POT-00–07.",
+    "D-42": "Separate API integration, shell build, graphics/DCC, review and Windows runners; verify permission, compute and fallback before assignment."
+  }
+}

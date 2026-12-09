@@ -1,0 +1,73 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_resolution_paths_not_decisions",
+  "input_commit": "ea23eba0c49a7e090c219a000c02e91966b3c0f4",
+  "issues": [
+    {
+      "id": "EW-01",
+      "issue": "08 lists FP water, plate/rod and alternative recipe inputs; 02 and 30 exclude industrial water/plate/rod and set exact starter recipes",
+      "decision": "D-06/D-14/D-36",
+      "proposal": "Keep 02 starter boundary, water scenery only; no hydration system; 30 exact candidate numerical fixture. Water as typed M7 sample.",
+      "resolution_candidate": "Preserve authoritative M6 exclusions; reconcile catalog and fixtures explicitly; water only scenery M6.",
+      "status": "open_pending_evidence_and_authority"
+    },
+    {
+      "id": "EW-02",
+      "issue": "09 requires essentials not exclusive to one biome; sulfur catalog geothermal only",
+      "decision": "D-07/D-08",
+      "proposal": "Two separate geothermal regions and a safe public approach meet geographic resilience but not literal multi-biome rule; propose low-grade sulfur seam in coal basin (catalog change and art/terrain review) or explicit alternative source. Test both; no silent acceptance.",
+      "resolution_candidate": "Compare literal multi-biome sulfur alternative versus explicit rule change; no map/catalog mutation before accepted evidence.",
+      "status": "open_pending_evidence_and_authority"
+    },
+    {
+      "id": "EW-03",
+      "issue": "08 mentions uranium, drones/robotic cells and broader consumables; 29 defers or omits",
+      "decision": "D-36",
+      "proposal": "No nuclear, aircraft or robotics expansion by implication; explicit deferred classification, preserve bounded control.",
+      "resolution_candidate": "Record uranium, drones and robotics as deferred; scope checker rejects early spawn.",
+      "status": "open_pending_evidence_and_authority"
+    },
+    {
+      "id": "EW-04",
+      "issue": "09 includes coastal and survival refill; scope 29 defers coast, no hydration",
+      "decision": "D-14/D-36",
+      "proposal": "Keep five biome candidate, coast/waterways transport deferred; M6 dry-land survival baseline.",
+      "resolution_candidate": "Keep no hydration and deferred coastal transport; test M6 exclusions and future profile compatibility.",
+      "status": "open_pending_evidence_and_authority"
+    },
+    {
+      "id": "EW-05",
+      "issue": "08 expects positive-cycle and byproduct checks; prior arithmetic ledger excludes reprocess recipe and assumes storage",
+      "decision": "D-40",
+      "proposal": "Add explicit cycle and residue capacity audit; no claim full economy safety from reachability.",
+      "resolution_candidate": "Add bounded positive-cycle and residue-capacity audit including recycling; no proof from DAG alone.",
+      "status": "open_pending_evidence_and_authority"
+    },
+    {
+      "id": "EW-06",
+      "issue": "09 starting fairness and persistent population vs 61 abstract reserve counts",
+      "decision": "D-07/D-08/D-15",
+      "proposal": "Test candidate spatial fixtures with two distinct resource regions, safe corridors, one unavailable site; actual generator, settlement capacity, travel and player fairness require evidence.",
+      "resolution_candidate": "Joint staged geography plus logistics and population test with site outage and route detour; no population claim.",
+      "status": "open_pending_evidence_and_authority"
+    }
+  ],
+  "bottlenecks": [
+    {
+      "id": "THR",
+      "observed": "6/36 pass: serial 1/12, parallel 2/12, double 3/12.",
+      "next": "Use paired seeds to compare session, manual labor, fuel, buffers and paid capital; identify earliest event-level cause; do not lower useful-output target."
+    },
+    {
+      "id": "FREIGHT",
+      "observed": "0/384 within threshold; solid-only 0 complete; sealed-canister 96/192 complete but not authorized.",
+      "next": "Compare typed pipe/local refining, relay depot and multimodal routes with paid fuel, refill time, loss and storage; retain solid-only negative control."
+    },
+    {
+      "id": "INV",
+      "observed": "29/216 pass; staged 25% delivery/4-day cooldown fails all shown policies.",
+      "next": "Use shared labor, freight and finite reserve model; compare staged replenishment and storage policy with outage, no free stock or perfect forecast assumption."
+    }
+  ],
+  "acceptance": "PLAN-004/005 remain open; distinct reviewer must reproduce corrected results, document decision receipts and propagate accepted values."
+}
