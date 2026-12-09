@@ -1,0 +1,1523 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_adjudication_not_authoritative_adoption",
+  "input_commit": "9cee1c40404c8d44c33d02c3902e5171be93bd05",
+  "inputs": [
+    {
+      "path": "planning/prefreeze-closure-index.v0.1.json",
+      "blob": "79075ae5340a874c3538bae576e74b17c4e90a3f"
+    },
+    {
+      "path": "planning/obligation-parent-inventory.v0.1.json",
+      "blob": "cfed24646d5f2f4d05192ffd0af904a0f36a2029"
+    },
+    {
+      "path": "planning/obligation-case-index.v0.1.json",
+      "blob": "d03110134e7765fcbebf7465b139cef3d7a56653"
+    },
+    {
+      "path": "planning/obligation-variant-index.v0.1.json",
+      "blob": "4b7cbd1bf89caa49afe1f226a2c33e21b8258b51"
+    },
+    {
+      "path": "planning/m7-requirement-applicability.v0.1.json",
+      "blob": "e441da8d608a67cf25bef0eac8575e70a4710822"
+    },
+    {
+      "path": "planning/m7-task-packets.v0.1.json",
+      "blob": "b2f77efc954fc04c97660e07960546782131e265"
+    },
+    {
+      "path": "planning/requirements.v0.8.json",
+      "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49"
+    },
+    {
+      "path": "planning/preflight-closure-contracts.v0.1.json",
+      "blob": "b09cd4757cb83c3873dfb13f26c58a1491033730"
+    },
+    {
+      "path": "planning/economy-world-closure-candidates.v0.1.json",
+      "blob": "e9b4321cfbc525c2b3e3410ed364c0f0272c4bdf"
+    }
+  ],
+  "direct_case_adjudications": [
+    {
+      "id": "RC-R-007",
+      "requirement_ids": [
+        "R-007"
+      ],
+      "statement": "Durable snapshot/journal or proven equivalent",
+      "owner_candidate": "WP-402",
+      "contributor_parents": [
+        "WP-403",
+        "G-M4",
+        "WP-F-011",
+        "G-M6",
+        "WP-1004"
+      ],
+      "registered_gate": "M4",
+      "owner_phase": "M4",
+      "setup": "Create snapshot plus journal; commit two operations; kill at each write boundary and replay.",
+      "positive_oracle": "Every acknowledged operation recovered exactly once; state hash equals committed prefix.",
+      "negative_control": "Truncated journal, corrupt snapshot, duplicate replay; refuse invalid recovery.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M4",
+      "owner_gate_candidate": "M4",
+      "full_clause_completion_phase_candidate": "M4",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Accept crash fixtures only on declared durability class, committed prefix and corrupt data rejection; no implementation choice.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-020",
+      "requirement_ids": [
+        "R-020"
+      ],
+      "statement": "Operational backup, restore and rollback",
+      "owner_candidate": "WP-F-035",
+      "contributor_parents": [
+        "WP-M10-UX",
+        "WP-1004",
+        "G-M10",
+        "WP-1102",
+        "WP-M12"
+      ],
+      "registered_gate": "M10",
+      "owner_phase": "M10",
+      "setup": "Backup populated server, apply schema migration, restore in disposable install and roll back.",
+      "positive_oracle": "Restore and rollback reproduce approved world and compatible build; original immutable.",
+      "negative_control": "Corrupt backup, incompatible schema, insufficient storage; abort safely.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M10",
+      "owner_gate_candidate": "M10",
+      "full_clause_completion_phase_candidate": "M10",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Rehearse actual supported install with immutable backup and exact recovery/rollback; do not assume OS.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-091",
+      "requirement_ids": [
+        "R-091"
+      ],
+      "statement": "Industrial infrastructure changes player capability; prioritize agency, visible progress, automation, expansion and cooperation over combat",
+      "owner_candidate": "WP-F-033",
+      "contributor_parents": [
+        "G-M6",
+        "G-M9"
+      ],
+      "owner_phase": "M9",
+      "setup": "Execute solo and shared starter-to-expansion journeys with actual paid automation.",
+      "positive_oracle": "Measured new capability and visible progress; cooperation optional and combat not required.",
+      "negative_control": "Remove machine benefits or force combat for baseline expansion; fail.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M9",
+      "owner_gate_candidate": "M9",
+      "full_clause_completion_phase_candidate": "M9",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Measure capability increase on paid actual end-to-end journey; use approved useful-benefit comparator, not synthetic play alone.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-092",
+      "requirement_ids": [
+        "R-092"
+      ],
+      "statement": "Short sessions deliver visible improvements; groups specialize without mandatory classes/leader; long-term progress is infrastructure and shared knowledge",
+      "owner_candidate": "WP-F-025",
+      "contributor_parents": [
+        "G-M9"
+      ],
+      "owner_phase": "M8",
+      "setup": "Run bounded short-session and long-form journeys with solo and rotating group participants.",
+      "positive_oracle": "Visible improvement per approved session target; role switching and shared knowledge persist.",
+      "negative_control": "Mandatory leader/class or idle-member lock prevents progress; fail.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M8",
+      "owner_gate_candidate": "M8",
+      "full_clause_completion_phase_candidate": "M8",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Use approved short-session comparator; group membership churn and absent-member evidence, no unsupported human satisfaction claim.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-093",
+      "requirement_ids": [
+        "R-093"
+      ],
+      "statement": "First-person movement, tools, construction, machines, vehicles, limited inventory, cooperation and conflict counterplay; avoid veteran stat dominance",
+      "owner_candidate": "WP-F-001",
+      "contributor_parents": [
+        "WP-F-027",
+        "G-M9"
+      ],
+      "owner_phase": "M6",
+      "setup": "Exercise locomotion, tools, construction, limited inventory, vehicle, cooperative and conflict scenarios at owning phases.",
+      "positive_oracle": "All admitted actions satisfy authoritative rules; equipment and tactics rather than veteran stats determine legal options.",
+      "negative_control": "Veteran-only stat bypass, invalid capacity, disallowed early feature; fail.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M6",
+      "owner_gate_candidate": "M6",
+      "full_clause_completion_phase_candidate": "M9",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "M6 movement/tools/build/inventory only; later vehicle/cooperation/conflict clauses at approved owning M7–M9 phases; no M6 advanced feature prerequisite.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-097",
+      "requirement_ids": [
+        "R-097"
+      ],
+      "statement": "Bounded streamed frontier with meaningful terrain and resource separation; every biome benefit and challenge, not linear superiority",
+      "owner_candidate": "WP-F-020",
+      "contributor_parents": [
+        "G-M7"
+      ],
+      "owner_phase": "M7",
+      "setup": "Generate multiple seeds with each scoped biome, traverse streamed boundaries and compare resources/access costs.",
+      "positive_oracle": "Every biome has recorded benefit/challenge; no universally superior biome under approved metrics.",
+      "negative_control": "Missing biome, inaccessible essential, seam mismatch or dominated biome; fail.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M7",
+      "owner_gate_candidate": "M7",
+      "full_clause_completion_phase_candidate": "M7",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Evaluate full compound clause only within approved owner scope; later-phase components use provider receipts and rerun at applicable approved milestone; no early feature dependency.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-100",
+      "requirement_ids": [
+        "R-100"
+      ],
+      "statement": "Server-side provenance for valuable items and transactions sufficient to investigate duplication and theft",
+      "owner_candidate": "WP-301",
+      "contributor_parents": [
+        "WP-1002"
+      ],
+      "owner_phase": "M3",
+      "setup": "Trace craft, transfer, trade and theft-report fixture through durable event records.",
+      "positive_oracle": "Authorized auditor reconstructs origin, owner changes and operation IDs without private leakage.",
+      "negative_control": "Duplicate provenance, missing event, unauthorized audit access; reject.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M3",
+      "owner_gate_candidate": "M3",
+      "full_clause_completion_phase_candidate": "M8",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "M3 generic transaction provenance PoT only; full trade/theft and privacy at M8 with later provider receipts.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-102",
+      "requirement_ids": [
+        "R-102"
+      ],
+      "statement": "Automation predictable and inspectable; diagnose six machine states and route/buffer/storage/connection/permission issues in game; storage exposes capacity and access",
+      "owner_candidate": "WP-F-009",
+      "contributor_parents": [
+        "WP-F-017"
+      ],
+      "owner_phase": "M6",
+      "setup": "Inject six machine states and route, buffer, storage, connection and permission faults.",
+      "positive_oracle": "Player-facing diagnostics correctly identify each fault and recovery; visible capacity matches ledger.",
+      "negative_control": "Misleading healthy state or unauthorized inspection; fail.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M6",
+      "owner_gate_candidate": "M6",
+      "full_clause_completion_phase_candidate": "M6",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Evaluate full compound clause only within approved owner scope; later-phase components use provider receipts and rerun at applicable approved milestone; no early feature dependency.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-104",
+      "requirement_ids": [
+        "R-104"
+      ],
+      "statement": "Power is strategic, understandable, connected supply/demand/storage/priority/fuel; stage generation, renewable and remote networks, no gratuitous cable complexity",
+      "owner_candidate": "WP-F-008",
+      "contributor_parents": [
+        "WP-F-018"
+      ],
+      "owner_phase": "M6",
+      "setup": "Build staged network fixtures with generation, storage, demand priorities, outages and remote connections.",
+      "positive_oracle": "Conserved energy and fuel; deterministic priority; readable topology and recovery.",
+      "negative_control": "Free power, priority inversion or gratuitous unsupported cable prerequisite; fail.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M6",
+      "owner_gate_candidate": "M6",
+      "full_clause_completion_phase_candidate": "M7",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "M6 approved starter power only; storage, priority, renewable and remote network clauses follow actual approved later scope.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-108",
+      "requirement_ids": [
+        "R-108"
+      ],
+      "statement": "Conflict targets objectives rather than erasure; protected core, exposed assets, visible prerequisites/warning, real costs and bounded loss; compare protective/permissive alternatives",
+      "owner_candidate": "WP-F-028",
+      "contributor_parents": [
+        "G-M8"
+      ],
+      "owner_phase": "M8",
+      "setup": "Compare protective and permissive profile scenarios with paid objectives, warning and recovery.",
+      "positive_oracle": "Approved protected core, exposed targets and bounded loss; prerequisites disclosed.",
+      "negative_control": "Core erasure, surprise raid or zero-cost objective bypass; reject.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M8",
+      "owner_gate_candidate": "M8",
+      "full_clause_completion_phase_candidate": "M8",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Only approved protected/permissive profiles; high-risk deferred; compare costs and bounded loss without selecting policy.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-110",
+      "requirement_ids": [
+        "R-110"
+      ],
+      "statement": "NPCs optional; wildlife/environmental threats affect travel and extraction, readable behavior and counterplay, no filler combat",
+      "owner_candidate": "WP-F-022",
+      "contributor_parents": [
+        "WP-F-023"
+      ],
+      "owner_phase": "M7",
+      "setup": "Traverse and extract in representative wildlife and hazard encounters, including avoidance.",
+      "positive_oracle": "Readable telegraphs, viable alternate routes and meaningful risk without mandatory filler combat.",
+      "negative_control": "Untelegraphed hazard or compulsory NPC quest; fail.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M7",
+      "owner_gate_candidate": "M7",
+      "full_clause_completion_phase_candidate": "M7",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Evaluate full compound clause only within approved owner scope; later-phase components use provider receipts and rerun at applicable approved milestone; no early feature dependency.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-112",
+      "requirement_ids": [
+        "R-112"
+      ],
+      "statement": "Grounded industrial sci-fi; prioritize function, resources, navigation, characters, atmosphere then effects; audible machine state and distant aggregation",
+      "owner_candidate": "WP-503",
+      "contributor_parents": [
+        "WP-504",
+        "WP-F-034"
+      ],
+      "owner_phase": "M5",
+      "setup": "Capture representative industrial scene, machine states and distant audio aggregation.",
+      "positive_oracle": "Independent capable evaluator checks approved readability hierarchy, cohesion and audible state.",
+      "negative_control": "Unusable navigation, indistinguishable state audio or absent actual media; fail.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M5",
+      "owner_gate_candidate": "M5",
+      "full_clause_completion_phase_candidate": "M9",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "M5 bounded actual presentation PoT, M9 cross-discipline full regression; independent capable visual/audio reviewer required.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-114",
+      "requirement_ids": [
+        "R-114"
+      ],
+      "statement": "Playtest comprehension, automation value, bottlenecks, exploration, group specialization, solo viability, conflict, recovery and continued improvement; record design change impacts and acceptance/migration",
+      "owner_candidate": "G-M9",
+      "contributor_parents": [
+        "WP-1101"
+      ],
+      "owner_phase": "M9",
+      "setup": "Run approved comprehension, automation, exploration, solo/group, conflict and recovery journeys.",
+      "positive_oracle": "Recorded observations, thresholds, changes and regression/migration impacts trace to decisions.",
+      "negative_control": "Missing journey, silently changed threshold or omitted adverse result; fail.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M9",
+      "owner_gate_candidate": "M9",
+      "full_clause_completion_phase_candidate": "M9",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Independent approved journey observations; distinguish human playtest from agent proxy.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-115",
+      "requirement_ids": [
+        "R-115"
+      ],
+      "statement": "Construction serves industry and expression; use readable hybrid snap/anchor rules, authoritative placement and bounded failure; categories are eventual, not M6 scope",
+      "owner_candidate": "WP-F-005",
+      "contributor_parents": [
+        "WP-F-014"
+      ],
+      "owner_phase": "M6",
+      "setup": "Place scoped snap/anchor pieces; exercise paid placement, removal and support failure.",
+      "positive_oracle": "Readable hybrid rules; authoritative geometry and bounded failure; only scoped pieces.",
+      "negative_control": "Unsupported placement, duplicated refund or M7 feature in M6; reject.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M6",
+      "owner_gate_candidate": "M6",
+      "full_clause_completion_phase_candidate": "M6",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Evaluate full compound clause only within approved owner scope; later-phase components use provider receipts and rerun at applicable approved milestone; no early feature dependency.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-118",
+      "requirement_ids": [
+        "R-118"
+      ],
+      "statement": "Material tiers offer tradeoffs in support/resistance, cost and repair; early safe shelter remains viable",
+      "owner_candidate": "WP-F-014",
+      "contributor_parents": [],
+      "owner_phase": "M7",
+      "setup": "Compare allowed material tiers under loads, damage and repair; construct early shelter.",
+      "positive_oracle": "Tradeoff matrix meets approved support/resistance and paid repair; early shelter viable.",
+      "negative_control": "Strictly dominant unpriced tier or early shelter impossible; fail.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M7",
+      "owner_gate_candidate": "M7",
+      "full_clause_completion_phase_candidate": "M7",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Evaluate full compound clause only within approved owner scope; later-phase components use provider receipts and rerun at applicable approved milestone; no early feature dependency.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-124",
+      "requirement_ids": [
+        "R-124"
+      ],
+      "statement": "Stable vehicle ownership, configuration, condition, fuel, cargo, operator and route persisted; distinct action permissions, offline recovery and predictable wear",
+      "owner_candidate": "WP-F-024",
+      "contributor_parents": [
+        "WP-F-025"
+      ],
+      "owner_phase": "M7",
+      "setup": "Persist vehicle identity, configuration, fuel, cargo, condition, operator and route across disconnect/restart.",
+      "positive_oracle": "Exactly restored state and permission distinctions; no duplicate cargo; predictable wear.",
+      "negative_control": "Stale operator, illegal action, duplicate vehicle/cargo or free wear reset; reject.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M7",
+      "owner_gate_candidate": "M7",
+      "full_clause_completion_phase_candidate": "M7",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Evaluate full compound clause only within approved owner scope; later-phase components use provider receipts and rerun at applicable approved milestone; no early feature dependency.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-125",
+      "requirement_ids": [
+        "R-125"
+      ],
+      "statement": "Utilities share coherent integration but distinct item/fluid/power semantics; deterministic routing, typed flow, bounded capacity, visible failures and atomic removal",
+      "owner_candidate": "WP-F-017",
+      "contributor_parents": [
+        "WP-F-018",
+        "WP-F-019"
+      ],
+      "owner_phase": "M7",
+      "setup": "Exercise item, fluid and power routes separately and at shared integration boundaries.",
+      "positive_oracle": "Typed capacity, deterministic routing, visible failures and atomic paid removal.",
+      "negative_control": "Cross-type routing, overflow, nondeterministic allocation or deletion duplication; reject.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M7",
+      "owner_gate_candidate": "M7",
+      "full_clause_completion_phase_candidate": "M7",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Evaluate full compound clause only within approved owner scope; later-phase components use provider receipts and rerun at applicable approved milestone; no early feature dependency.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-128",
+      "requirement_ids": [
+        "R-128"
+      ],
+      "statement": "Profile-dependent transport exposure and counterplay through route redundancy, locks, alarms, depots and contracts; no compulsory escorts",
+      "owner_candidate": "WP-F-024",
+      "contributor_parents": [
+        "WP-F-028"
+      ],
+      "owner_phase": "M7",
+      "setup": "Exercise both approved profile exposure rules, alternate routes, locks, alarms and depot/contracts.",
+      "positive_oracle": "Legible exposure and at least one lawful non-escort counterplay option.",
+      "negative_control": "Mandatory escort or hidden exposure change; fail.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M7",
+      "owner_gate_candidate": "M7",
+      "full_clause_completion_phase_candidate": "M8",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "M7 scoped vehicle/route evidence; M8 profile conflict and contract clauses only where approved; no high-risk prerequisite.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-131",
+      "requirement_ids": [
+        "R-131"
+      ],
+      "statement": "Versioned biome/habitat definitions combine terrain, weather, resources, species, hazards, mobility, construction and POIs; blended boundaries, stable generation/migration",
+      "owner_candidate": "WP-F-020",
+      "contributor_parents": [],
+      "owner_phase": "M7",
+      "setup": "Load versioned habitat templates; generate, cross boundaries, migrate same seed.",
+      "positive_oracle": "Approved fields, blended transitions and stable IDs; migration records expected differences.",
+      "negative_control": "Missing habitat field, unstable identity or unapproved migration; reject.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M7",
+      "owner_gate_candidate": "M7",
+      "full_clause_completion_phase_candidate": "M7",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Evaluate full compound clause only within approved owner scope; later-phase components use provider receipts and rerun at applicable approved milestone; no early feature dependency.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-142",
+      "requirement_ids": [
+        "R-142"
+      ],
+      "statement": "Audit events, report harassment, protect privacy, validate group/gear imbalance; profile rules disclosed and high-risk/custom limited; no mandatory advanced combat in M6",
+      "owner_candidate": "WP-F-028",
+      "contributor_parents": [
+        "WP-F-029",
+        "G-M6"
+      ],
+      "owner_phase": "M8",
+      "setup": "Run privacy-filtered reporting/audit and group/gear imbalance fixtures under each scoped profile.",
+      "positive_oracle": "Disclosed rules, authorized audit, validated balance checks; no required advanced M6 combat.",
+      "negative_control": "Private data leak, undisclosed high-risk profile or M6 combat gate; reject.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M8",
+      "owner_gate_candidate": "M8",
+      "full_clause_completion_phase_candidate": "M8",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Evaluate full compound clause only within approved owner scope; later-phase components use provider receipts and rerun at applicable approved milestone; no early feature dependency.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-149",
+      "requirement_ids": [
+        "R-149"
+      ],
+      "statement": "Trade exact revision confirmation, commit-time permissions, atomic inventory and durable receipts, disconnect safe; contracts later and no automatic price-setting market",
+      "owner_candidate": "WP-F-026",
+      "contributor_parents": [],
+      "owner_phase": "M8",
+      "setup": "Trade exact revision between two inventories; revoke permission and disconnect before/after commit.",
+      "positive_oracle": "Both sides atomically exchange once; durable receipts and correct recovery; no forced price.",
+      "negative_control": "Stale revision, unilateral commit, replay or revoked access; reject.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M8",
+      "owner_gate_candidate": "M8",
+      "full_clause_completion_phase_candidate": "M8",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Evaluate full compound clause only within approved owner scope; later-phase components use provider receipts and rerun at applicable approved milestone; no early feature dependency.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-150",
+      "requirement_ids": [
+        "R-150"
+      ],
+      "statement": "Player-authored diplomacy and explainable trust; shared research scope and no hidden reputation farming",
+      "owner_candidate": "WP-F-025",
+      "contributor_parents": [],
+      "owner_phase": "M8",
+      "setup": "Create diplomacy/trust and shared research scenarios; change group membership.",
+      "positive_oracle": "Player-authored states and explainable trust; shared entitlement scope retained.",
+      "negative_control": "Hidden reputation farming or cross-group entitlement duplication; fail.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M8",
+      "owner_gate_candidate": "M8",
+      "full_clause_completion_phase_candidate": "M8",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Evaluate full compound clause only within approved owner scope; later-phase components use provider receipts and rerun at applicable approved milestone; no early feature dependency.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-154",
+      "requirement_ids": [
+        "R-154"
+      ],
+      "statement": "Distinguish raw/refined/components/capital/consumables/knowledge; explicit first-playable scope, stable canonical wood ID and migration; broader catalogs candidates not implied launch content",
+      "owner_candidate": "WP-F-004",
+      "contributor_parents": [
+        "WP-F-016"
+      ],
+      "owner_phase": "M6",
+      "setup": "Load starter and later catalogs; migrate canonical wood alias and enumerate classes.",
+      "positive_oracle": "Stable wood ID and exact first-playable scope; categories distinct; no implicit launch expansion.",
+      "negative_control": "Alias collision, wrong resource class or unapproved catalog item; reject.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M6",
+      "owner_gate_candidate": "M6",
+      "full_clause_completion_phase_candidate": "M7",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "M6 exact starter catalog and stable alias; later catalog classes at owning approved stages, no implicit inclusion.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-157",
+      "requirement_ids": [
+        "R-157"
+      ],
+      "statement": "Each machine family solves distinct gameplay problem; scope progression explicit; logistics stack capacity, permissions, filters and no silent overflow; deterministic backpressure and removal",
+      "owner_candidate": "WP-F-016",
+      "contributor_parents": [
+        "WP-F-017"
+      ],
+      "owner_phase": "M7",
+      "setup": "Exercise each scoped machine family's role and staged logistics filters/capacity/removal.",
+      "positive_oracle": "Distinct utility; deterministic backpressure, permissions, no overflow and paid removal.",
+      "negative_control": "Duplicate output, silent overflow, unauthorized route or early machine; reject.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M7",
+      "owner_gate_candidate": "M7",
+      "full_clause_completion_phase_candidate": "M7",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Evaluate full compound clause only within approved owner scope; later-phase components use provider receipts and rerun at applicable approved milestone; no early feature dependency.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-158",
+      "requirement_ids": [
+        "R-158"
+      ],
+      "statement": "Power capacity/storage/priority and documented shedding; fluids after first playable, typed volume with explicit mixing/overflow; no waveform or particle requirement",
+      "owner_candidate": "WP-F-018",
+      "contributor_parents": [
+        "WP-F-019"
+      ],
+      "owner_phase": "M7",
+      "setup": "Exercise power storage, priority shedding and later fluid typing/mixing/overflow.",
+      "positive_oracle": "Exact accounting and documented shedding; fluids absent before scope allows.",
+      "negative_control": "Negative volume, unintended mixing, free power or early fluids; reject.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M7",
+      "owner_gate_candidate": "M7",
+      "full_clause_completion_phase_candidate": "M7",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Keep M6 fluids excluded; M7 scoped typed fluid and power interfaces; no additional scope.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-159",
+      "requirement_ids": [
+        "R-159"
+      ],
+      "statement": "Research inputs relate to technology, industry and exploration, with personal/group/settlement ownership; no mandatory trivial repetition or member-presence lock",
+      "owner_candidate": "WP-F-015",
+      "contributor_parents": [
+        "WP-F-025"
+      ],
+      "owner_phase": "M7",
+      "setup": "Acquire personal/group/settlement research via industry and exploration; rotate absent member.",
+      "positive_oracle": "Paid scope-specific unlocks, no trivial repetition or presence lock.",
+      "negative_control": "Duplicated entitlement, compulsory absent member or repetitive no-value gate; reject.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M7",
+      "owner_gate_candidate": "M7",
+      "full_clause_completion_phase_candidate": "M7",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Evaluate full compound clause only within approved owner scope; later-phase components use provider receipts and rerun at applicable approved milestone; no early feature dependency.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-163",
+      "requirement_ids": [
+        "R-163"
+      ],
+      "statement": "Logical regions independent of render tiles; benchmark granularities; explicit unloaded/active/warm/dormant/loading state and single-owner transitions",
+      "owner_candidate": "WP-401",
+      "contributor_parents": [
+        "WP-403"
+      ],
+      "owner_phase": "M4",
+      "setup": "Compare declared region granularities and transition unloaded/warm/active/dormant/loading under concurrent access.",
+      "positive_oracle": "Single authoritative owner per region; measured costs independent of render tiles.",
+      "negative_control": "Dual ownership, missing durable transition or invalid benchmark; fail.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M4",
+      "owner_gate_candidate": "M4",
+      "full_clause_completion_phase_candidate": "M4",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Evaluate full compound clause only within approved owner scope; later-phase components use provider receipts and rerun at applicable approved milestone; no early feature dependency.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-166",
+      "requirement_ids": [
+        "R-166"
+      ],
+      "statement": "Weather, temperature, water, local signals, hazards and day/night yield choices, not arbitrary constant penalties; telegraph and provide alternate counterplay",
+      "owner_candidate": "WP-F-022",
+      "contributor_parents": [
+        "WP-F-023"
+      ],
+      "owner_phase": "M7",
+      "setup": "Run weather, temperature, water scenery or scoped utilities, signals, hazards and day/night scenarios.",
+      "positive_oracle": "Telegraphed actionable choices and viable counterplay; no unsupported constant tax.",
+      "negative_control": "Hidden unavoidable penalty or early hydration mechanic; fail.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M7",
+      "owner_gate_candidate": "M7",
+      "full_clause_completion_phase_candidate": "M7",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "Evaluate full compound clause only within approved owner scope; later-phase components use provider receipts and rerun at applicable approved milestone; no early feature dependency.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    },
+    {
+      "id": "RC-R-167",
+      "requirement_ids": [
+        "R-167"
+      ],
+      "statement": "POIs reusable templates with placement, loot budgets, interactions and localization; exploration capability progresses via tools and maps, private information protected",
+      "owner_candidate": "WP-F-021",
+      "contributor_parents": [
+        "WP-F-025"
+      ],
+      "owner_phase": "M7",
+      "setup": "Instantiate scoped POI templates at multiple seeds; inspect budget, interaction, map unlock and privacy.",
+      "positive_oracle": "Reusable stable templates, bounded loot, localized interaction and authorized discovery.",
+      "negative_control": "Budget overflow, private map leak or unapproved placement; reject.",
+      "evidence": "Pinned fixture, exact commands, raw receipts/logs/captures as applicable, result hashes and distinct reviewer verdict; approved phase-specific thresholds before execution.",
+      "status": "proposed_case_not_registered_or_executed",
+      "command": null,
+      "verdict": null,
+      "owner_phase_candidate": "M7",
+      "owner_gate_candidate": "M7",
+      "full_clause_completion_phase_candidate": "M7",
+      "adjudication": "recommend_registration_after_independent_semantic_review",
+      "amendment": "M7 authorized scoped POIs; later exploration/map surfaces rerun at owning phases; no expansion.",
+      "adoption_blockers": [
+        "independent semantic coverage review",
+        "reviewed case registry and gate binding",
+        "actual command/oracle/threshold binding before execution"
+      ],
+      "registration_status": "not_registered"
+    }
+  ],
+  "inspector_binding_candidates": [
+    {
+      "id": "ui.machine.batch",
+      "scope": "M7",
+      "source_expected": "For machine.smelter, machine.assembler, machine.press, machine.lathe, machine.sawmill, machine.alloy_furnace, machine.kiln, machine.concrete_mixer, machine.electric_furnace, machine.refinery, machine.chemical_plant, machine.precision_assembler render Recipe revision, reserved inputs/output capacity, job/progress, power and fuel, byproducts, cancel; exercise input_starved, output_blocked, power_starved, paused, faulted, pending_removal; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "existing_owner_candidates": [
+        "WP-M6-UX",
+        "WP-M7-UX"
+      ],
+      "ui_owner_candidate": "WP-M7-UX",
+      "provider_candidate": "WP-F-016",
+      "registered_case_routes": [
+        {
+          "id": "M6-009",
+          "registered_owner": "WP-F-006",
+          "registered_gate": "M6"
+        },
+        {
+          "id": "M6-011",
+          "registered_owner": "WP-F-007",
+          "registered_gate": "M6"
+        },
+        {
+          "id": "M6-013",
+          "registered_owner": "WP-F-009",
+          "registered_gate": "M6"
+        },
+        {
+          "id": "M7-003",
+          "registered_owner": "WP-F-016",
+          "registered_gate": "M7"
+        }
+      ],
+      "existing_screen_contributor": "M7P-M7-UX-174-A",
+      "proposed_work_id": "M7-INSPECTOR-01-A",
+      "proposed_review_id": "M7-INSPECTOR-01-B",
+      "proposed_logical_write_scope": "presentation/M7/inspectors/batch/",
+      "actual_write_lease": null,
+      "interface_owner_review_required": true,
+      "acceptance": "All M7-scoped machine variants in source; phase-filter M6/M9 variants; actual runtime render, states, authoritative permissions, revision checks, keyboard navigation and localization. Provider owns data and semantics; UX owns rendering only.",
+      "negative_control": "Unauthorized/stale data, missing state, wrong type, inaccessible control, early variant or overlapping write lease denies acceptance.",
+      "status": "candidate_exact_variant_binding_pending_review_and_actual_lease",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.generator",
+      "scope": "M7",
+      "source_expected": "For machine.generator, machine.wind_generator render Fuel type and count, remaining active seconds, rated and allocated generation, network; exercise no_fuel, no_demand, disconnected, overload, disabled; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "existing_owner_candidates": [
+        "WP-M6-UX",
+        "WP-M7-UX"
+      ],
+      "ui_owner_candidate": "WP-M7-UX",
+      "provider_candidate": "WP-F-018",
+      "registered_case_routes": [
+        {
+          "id": "M6-012",
+          "registered_owner": "WP-F-008",
+          "registered_gate": "M6"
+        },
+        {
+          "id": "M7-005",
+          "registered_owner": "WP-F-018",
+          "registered_gate": "M7"
+        }
+      ],
+      "existing_screen_contributor": "M7P-M7-UX-174-A",
+      "proposed_work_id": "M7-INSPECTOR-02-A",
+      "proposed_review_id": "M7-INSPECTOR-02-B",
+      "proposed_logical_write_scope": "presentation/M7/inspectors/generator/",
+      "actual_write_lease": null,
+      "interface_owner_review_required": true,
+      "acceptance": "All M7-scoped machine variants in source; phase-filter M6/M9 variants; actual runtime render, states, authoritative permissions, revision checks, keyboard navigation and localization. Provider owns data and semantics; UX owns rendering only.",
+      "negative_control": "Unauthorized/stale data, missing state, wrong type, inaccessible control, early variant or overlapping write lease denies acceptance.",
+      "status": "candidate_exact_variant_binding_pending_review_and_actual_lease",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.source",
+      "scope": "M7",
+      "source_expected": "For machine.extractor, machine.quarry, machine.deep_drill render Deposit ID/type/remaining, rate, source reservation, output and power; exercise depleted, no_deposit, output_blocked, power_starved, denied; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "existing_owner_candidates": [
+        "WP-M6-UX",
+        "WP-M7-UX"
+      ],
+      "ui_owner_candidate": "WP-M7-UX",
+      "provider_candidate": "WP-F-021",
+      "registered_case_routes": [
+        {
+          "id": "M6-008",
+          "registered_owner": "WP-F-006",
+          "registered_gate": "M6"
+        },
+        {
+          "id": "M7-012",
+          "registered_owner": "G-M7",
+          "registered_gate": "M7"
+        }
+      ],
+      "existing_screen_contributor": "M7P-M7-UX-174-A",
+      "proposed_work_id": "M7-INSPECTOR-03-A",
+      "proposed_review_id": "M7-INSPECTOR-03-B",
+      "proposed_logical_write_scope": "presentation/M7/inspectors/source/",
+      "actual_write_lease": null,
+      "interface_owner_review_required": true,
+      "acceptance": "All M7-scoped machine variants in source; phase-filter M6/M9 variants; actual runtime render, states, authoritative permissions, revision checks, keyboard navigation and localization. Provider owns data and semantics; UX owns rendering only.",
+      "negative_control": "Unauthorized/stale data, missing state, wrong type, inaccessible control, early variant or overlapping write lease denies acceptance.",
+      "status": "candidate_exact_variant_binding_pending_review_and_actual_lease",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.research",
+      "scope": "M7",
+      "source_expected": "For machine.research_lab render Owner/ledger scope, prerequisite, cost, reserved inputs, progress, unlock result; exercise already_unlocked, unmet_prerequisite, denied, no_power, stale_owner; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "existing_owner_candidates": [
+        "WP-M7-UX"
+      ],
+      "ui_owner_candidate": "WP-M7-UX",
+      "provider_candidate": "WP-F-015",
+      "registered_case_routes": [
+        {
+          "id": "M7-002",
+          "registered_owner": "WP-F-015",
+          "registered_gate": "M7"
+        },
+        {
+          "id": "M8-006",
+          "registered_owner": "WP-F-025",
+          "registered_gate": "M8"
+        }
+      ],
+      "existing_screen_contributor": "M7P-M7-UX-176-A",
+      "proposed_work_id": "M7-INSPECTOR-04-A",
+      "proposed_review_id": "M7-INSPECTOR-04-B",
+      "proposed_logical_write_scope": "presentation/M7/inspectors/research/",
+      "actual_write_lease": null,
+      "interface_owner_review_required": true,
+      "acceptance": "All M7-scoped machine variants in source; phase-filter M6/M9 variants; actual runtime render, states, authoritative permissions, revision checks, keyboard navigation and localization. Provider owns data and semantics; UX owns rendering only.",
+      "negative_control": "Unauthorized/stale data, missing state, wrong type, inaccessible control, early variant or overlapping write lease denies acceptance.",
+      "status": "candidate_exact_variant_binding_pending_review_and_actual_lease",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.survey",
+      "scope": "M7",
+      "source_expected": "For machine.survey_station render Authorized known records, location confidence, source and scan progress; exercise unknown, out_of_range, no_power, private_record, stale; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "existing_owner_candidates": [
+        "WP-M7-UX"
+      ],
+      "ui_owner_candidate": "WP-M7-UX",
+      "provider_candidate": "WP-F-021",
+      "registered_case_routes": [
+        {
+          "id": "M7-008",
+          "registered_owner": "WP-F-021",
+          "registered_gate": "M7"
+        }
+      ],
+      "existing_screen_contributor": "M7P-M7-UX-175-A",
+      "proposed_work_id": "M7-INSPECTOR-05-A",
+      "proposed_review_id": "M7-INSPECTOR-05-B",
+      "proposed_logical_write_scope": "presentation/M7/inspectors/survey/",
+      "actual_write_lease": null,
+      "interface_owner_review_required": true,
+      "acceptance": "All M7-scoped machine variants in source; phase-filter M6/M9 variants; actual runtime render, states, authoritative permissions, revision checks, keyboard navigation and localization. Provider owns data and semantics; UX owns rendering only.",
+      "negative_control": "Unauthorized/stale data, missing state, wrong type, inaccessible control, early variant or overlapping write lease denies acceptance.",
+      "status": "candidate_exact_variant_binding_pending_review_and_actual_lease",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.network",
+      "scope": "M7",
+      "source_expected": "For machine.substation render Topology revision, supply/demand, rated edge capacity, isolation/priority; exercise isolated, overloaded, invalid_connection, stale; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "existing_owner_candidates": [
+        "WP-M7-UX"
+      ],
+      "ui_owner_candidate": "WP-M7-UX",
+      "provider_candidate": "WP-F-018",
+      "registered_case_routes": [
+        {
+          "id": "M7-005",
+          "registered_owner": "WP-F-018",
+          "registered_gate": "M7"
+        }
+      ],
+      "existing_screen_contributor": "M7P-M7-UX-174-A",
+      "proposed_work_id": "M7-INSPECTOR-06-A",
+      "proposed_review_id": "M7-INSPECTOR-06-B",
+      "proposed_logical_write_scope": "presentation/M7/inspectors/network/",
+      "actual_write_lease": null,
+      "interface_owner_review_required": true,
+      "acceptance": "All M7-scoped machine variants in source; phase-filter M6/M9 variants; actual runtime render, states, authoritative permissions, revision checks, keyboard navigation and localization. Provider owns data and semantics; UX owns rendering only.",
+      "negative_control": "Unauthorized/stale data, missing state, wrong type, inaccessible control, early variant or overlapping write lease denies acceptance.",
+      "status": "candidate_exact_variant_binding_pending_review_and_actual_lease",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.energy_store",
+      "scope": "M7",
+      "source_expected": "For machine.battery render Stored energy/capacity, charge/discharge mode and rate, losses, network revision; exercise empty, full, isolated, rate_limited, invalid_mode; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "existing_owner_candidates": [
+        "WP-M7-UX"
+      ],
+      "ui_owner_candidate": "WP-M7-UX",
+      "provider_candidate": "WP-F-018",
+      "registered_case_routes": [
+        {
+          "id": "M7-005",
+          "registered_owner": "WP-F-018",
+          "registered_gate": "M7"
+        }
+      ],
+      "existing_screen_contributor": "M7P-M7-UX-174-A",
+      "proposed_work_id": "M7-INSPECTOR-07-A",
+      "proposed_review_id": "M7-INSPECTOR-07-B",
+      "proposed_logical_write_scope": "presentation/M7/inspectors/energy_store/",
+      "actual_write_lease": null,
+      "interface_owner_review_required": true,
+      "acceptance": "All M7-scoped machine variants in source; phase-filter M6/M9 variants; actual runtime render, states, authoritative permissions, revision checks, keyboard navigation and localization. Provider owns data and semantics; UX owns rendering only.",
+      "negative_control": "Unauthorized/stale data, missing state, wrong type, inaccessible control, early variant or overlapping write lease denies acceptance.",
+      "status": "candidate_exact_variant_binding_pending_review_and_actual_lease",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.fluid_source_or_transfer",
+      "scope": "M7",
+      "source_expected": "For machine.pump render Fluid type, volume/rate, intake/output, direction and power; exercise wrong_type, dry_input, full_output, disconnected, power_starved; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "existing_owner_candidates": [
+        "WP-M7-UX"
+      ],
+      "ui_owner_candidate": "WP-M7-UX",
+      "provider_candidate": "WP-F-018",
+      "registered_case_routes": [
+        {
+          "id": "M7-006",
+          "registered_owner": "WP-F-019",
+          "registered_gate": "M7"
+        }
+      ],
+      "existing_screen_contributor": "M7P-M7-UX-174-A",
+      "proposed_work_id": "M7-INSPECTOR-08-A",
+      "proposed_review_id": "M7-INSPECTOR-08-B",
+      "proposed_logical_write_scope": "presentation/M7/inspectors/fluid_source_or_transfer/",
+      "actual_write_lease": null,
+      "interface_owner_review_required": true,
+      "acceptance": "All M7-scoped machine variants in source; phase-filter M6/M9 variants; actual runtime render, states, authoritative permissions, revision checks, keyboard navigation and localization. Provider owns data and semantics; UX owns rendering only.",
+      "negative_control": "Unauthorized/stale data, missing state, wrong type, inaccessible control, early variant or overlapping write lease denies acceptance.",
+      "status": "candidate_exact_variant_binding_pending_review_and_actual_lease",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.fluid_source",
+      "scope": "M7",
+      "source_expected": "For machine.pumpjack render Deposit, remaining volume, fluid type, throughput and output; exercise depleted, wrong_type, full_output, invalid_source, no_power; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "existing_owner_candidates": [
+        "WP-M7-UX"
+      ],
+      "ui_owner_candidate": "WP-M7-UX",
+      "provider_candidate": "WP-F-018",
+      "registered_case_routes": [
+        {
+          "id": "M7-006",
+          "registered_owner": "WP-F-019",
+          "registered_gate": "M7"
+        }
+      ],
+      "existing_screen_contributor": "M7P-M7-UX-174-A",
+      "proposed_work_id": "M7-INSPECTOR-09-A",
+      "proposed_review_id": "M7-INSPECTOR-09-B",
+      "proposed_logical_write_scope": "presentation/M7/inspectors/fluid_source/",
+      "actual_write_lease": null,
+      "interface_owner_review_required": true,
+      "acceptance": "All M7-scoped machine variants in source; phase-filter M6/M9 variants; actual runtime render, states, authoritative permissions, revision checks, keyboard navigation and localization. Provider owns data and semantics; UX owns rendering only.",
+      "negative_control": "Unauthorized/stale data, missing state, wrong type, inaccessible control, early variant or overlapping write lease denies acceptance.",
+      "status": "candidate_exact_variant_binding_pending_review_and_actual_lease",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.fluid_store",
+      "scope": "M7",
+      "source_expected": "For machine.tank render Fluid type, current/max volume, reserved capacity, fill/drain permissions; exercise empty, full, wrong_type, reserved, denied; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "existing_owner_candidates": [
+        "WP-M7-UX"
+      ],
+      "ui_owner_candidate": "WP-M7-UX",
+      "provider_candidate": "WP-F-018",
+      "registered_case_routes": [
+        {
+          "id": "M7-006",
+          "registered_owner": "WP-F-019",
+          "registered_gate": "M7"
+        }
+      ],
+      "existing_screen_contributor": "M7P-M7-UX-174-A",
+      "proposed_work_id": "M7-INSPECTOR-10-A",
+      "proposed_review_id": "M7-INSPECTOR-10-B",
+      "proposed_logical_write_scope": "presentation/M7/inspectors/fluid_store/",
+      "actual_write_lease": null,
+      "interface_owner_review_required": true,
+      "acceptance": "All M7-scoped machine variants in source; phase-filter M6/M9 variants; actual runtime render, states, authoritative permissions, revision checks, keyboard navigation and localization. Provider owns data and semantics; UX owns rendering only.",
+      "negative_control": "Unauthorized/stale data, missing state, wrong type, inaccessible control, early variant or overlapping write lease denies acceptance.",
+      "status": "candidate_exact_variant_binding_pending_review_and_actual_lease",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.fluid_network",
+      "scope": "M7",
+      "source_expected": "For machine.valve render Connections, direction/valve state, capacity/rate, type and isolation; exercise incompatible_type, blocked, isolated, stale_topology, denied; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "existing_owner_candidates": [
+        "WP-M7-UX"
+      ],
+      "ui_owner_candidate": "WP-M7-UX",
+      "provider_candidate": "WP-F-018",
+      "registered_case_routes": [
+        {
+          "id": "M7-006",
+          "registered_owner": "WP-F-019",
+          "registered_gate": "M7"
+        }
+      ],
+      "existing_screen_contributor": "M7P-M7-UX-174-A",
+      "proposed_work_id": "M7-INSPECTOR-11-A",
+      "proposed_review_id": "M7-INSPECTOR-11-B",
+      "proposed_logical_write_scope": "presentation/M7/inspectors/fluid_network/",
+      "actual_write_lease": null,
+      "interface_owner_review_required": true,
+      "acceptance": "All M7-scoped machine variants in source; phase-filter M6/M9 variants; actual runtime render, states, authoritative permissions, revision checks, keyboard navigation and localization. Provider owns data and semantics; UX owns rendering only.",
+      "negative_control": "Unauthorized/stale data, missing state, wrong type, inaccessible control, early variant or overlapping write lease denies acceptance.",
+      "status": "candidate_exact_variant_binding_pending_review_and_actual_lease",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.cargo",
+      "scope": "M7",
+      "source_expected": "For machine.freight_depot, machine.rail_station render Authorized cargo manifest and capacity, docked vehicle/station, load/unload, route; exercise not_docked, full, insufficient_cargo, denied, pending_handoff; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "existing_owner_candidates": [
+        "WP-M7-UX",
+        "WP-M9-UX"
+      ],
+      "ui_owner_candidate": "WP-M7-UX",
+      "provider_candidate": "WP-F-024",
+      "registered_case_routes": [
+        {
+          "id": "M7-011",
+          "registered_owner": "WP-F-024",
+          "registered_gate": "M7"
+        },
+        {
+          "id": "M9-001",
+          "registered_owner": "WP-F-030",
+          "registered_gate": "M9"
+        },
+        {
+          "id": "M9-002",
+          "registered_owner": "WP-F-031",
+          "registered_gate": "M9"
+        }
+      ],
+      "existing_screen_contributor": "M7P-M7-UX-177-A",
+      "proposed_work_id": "M7-INSPECTOR-12-A",
+      "proposed_review_id": "M7-INSPECTOR-12-B",
+      "proposed_logical_write_scope": "presentation/M7/inspectors/cargo/",
+      "actual_write_lease": null,
+      "interface_owner_review_required": true,
+      "acceptance": "All M7-scoped machine variants in source; phase-filter M6/M9 variants; actual runtime render, states, authoritative permissions, revision checks, keyboard navigation and localization. Provider owns data and semantics; UX owns rendering only.",
+      "negative_control": "Unauthorized/stale data, missing state, wrong type, inaccessible control, early variant or overlapping write lease denies acceptance.",
+      "status": "candidate_exact_variant_binding_pending_review_and_actual_lease",
+      "verdict": null
+    }
+  ],
+  "foundation_adjudications": [
+    {
+      "id": "WP-201/R-138",
+      "classification": "integration_or_interface_obligation",
+      "work_ids": [
+        "AP-201-01-A",
+        "AP-201-02-A"
+      ],
+      "review_ids": [
+        "AP-201-01-B",
+        "AP-201-02-B"
+      ],
+      "local_scope": "M2 network PoT only: generic authoritative action admission, rejection, replay and latency; use abstract damage-shaped payload without implementing combat. WP-202 and WP-F-027 retain full domain ownership.",
+      "positive": "Valid fixture request commits once; duplicate returns prior receipt; health-like and condition-like fixture state and log commit atomically.",
+      "negative": "Forged authority, range, cooldown, stale revision, duplicate or delayed request cannot mutate twice or bypass admission.",
+      "cases": [
+        "POT-02",
+        "M8-007"
+      ],
+      "case_role": "POT-02 local interface evidence; M8-007 future actual domain proof",
+      "status": "candidate_recommendation_not_accepted",
+      "verdict": null,
+      "adjudication": "recommend_phase_bounded_POT_02_interface_disposition",
+      "review_requirement": "POT-02 owner WP-201 local abstract admission/replay fixture; M8-007 actual domain proof at WP-F-027. Do not introduce combat at M2."
+    },
+    {
+      "id": "WP-303/R-075",
+      "classification": "integration_or_interface_obligation",
+      "work_ids": [
+        "AP-303-01-A",
+        "AP-303-02-A"
+      ],
+      "review_ids": [
+        "AP-303-01-B",
+        "AP-303-02-B"
+      ],
+      "local_scope": "M3 power graph PoT: generator fuel debit and fixed-point allocation interface only; WP-301 and WP-F-004 retain full inventory, stack and UI ownership.",
+      "positive": "Valid fuel reservation/debit once; reconcile input, remaining fuel, allocated power and receipt across retry and interruption.",
+      "negative": "Reject negative fuel, duplicate debit, stale reservation and interrupted partial commit; never grant free energy.",
+      "cases": [
+        "M9-007"
+      ],
+      "case_role": "M9-007 later actual regression; local fuel-ledger fixture must be separately bound",
+      "status": "candidate_recommendation_not_accepted",
+      "verdict": null,
+      "adjudication": "recommend_phase_bounded_fuel_ledger_fixture_disposition",
+      "review_requirement": "WP-303 local fuel reservation/debit and allocation receipt fixture, with negative duplicate/stale/interrupted debit; M9-007 remains presentation regression and cannot certify fuel accounting. Explicit supplemental local command/oracle binding required."
+    }
+  ],
+  "economy_world_issues": [
+    {
+      "id": "EW-01",
+      "issue": "08 lists FP water, plate/rod and alternative recipe inputs; 02 and 30 exclude industrial water/plate/rod and set exact starter recipes",
+      "decision": "D-06/D-14/D-36",
+      "proposal": "Keep 02 starter boundary, water scenery only; no hydration system; 30 exact candidate numerical fixture. Water as typed M7 sample.",
+      "resolution_candidate": "Preserve authoritative M6 exclusions; reconcile catalog and fixtures explicitly; water only scenery M6.",
+      "status": "open_pending_evidence_and_authority",
+      "adjudication": "retain_open_until_joint_evidence_and_decision_authority"
+    },
+    {
+      "id": "EW-02",
+      "issue": "09 requires essentials not exclusive to one biome; sulfur catalog geothermal only",
+      "decision": "D-07/D-08",
+      "proposal": "Two separate geothermal regions and a safe public approach meet geographic resilience but not literal multi-biome rule; propose low-grade sulfur seam in coal basin (catalog change and art/terrain review) or explicit alternative source. Test both; no silent acceptance.",
+      "resolution_candidate": "Compare literal multi-biome sulfur alternative versus explicit rule change; no map/catalog mutation before accepted evidence.",
+      "status": "open_pending_evidence_and_authority",
+      "adjudication": "retain_open_until_joint_evidence_and_decision_authority"
+    },
+    {
+      "id": "EW-03",
+      "issue": "08 mentions uranium, drones/robotic cells and broader consumables; 29 defers or omits",
+      "decision": "D-36",
+      "proposal": "No nuclear, aircraft or robotics expansion by implication; explicit deferred classification, preserve bounded control.",
+      "resolution_candidate": "Record uranium, drones and robotics as deferred; scope checker rejects early spawn.",
+      "status": "open_pending_evidence_and_authority",
+      "adjudication": "retain_open_until_joint_evidence_and_decision_authority"
+    },
+    {
+      "id": "EW-04",
+      "issue": "09 includes coastal and survival refill; scope 29 defers coast, no hydration",
+      "decision": "D-14/D-36",
+      "proposal": "Keep five biome candidate, coast/waterways transport deferred; M6 dry-land survival baseline.",
+      "resolution_candidate": "Keep no hydration and deferred coastal transport; test M6 exclusions and future profile compatibility.",
+      "status": "open_pending_evidence_and_authority",
+      "adjudication": "retain_open_until_joint_evidence_and_decision_authority"
+    },
+    {
+      "id": "EW-05",
+      "issue": "08 expects positive-cycle and byproduct checks; prior arithmetic ledger excludes reprocess recipe and assumes storage",
+      "decision": "D-40",
+      "proposal": "Add explicit cycle and residue capacity audit; no claim full economy safety from reachability.",
+      "resolution_candidate": "Add bounded positive-cycle and residue-capacity audit including recycling; no proof from DAG alone.",
+      "status": "open_pending_evidence_and_authority",
+      "adjudication": "retain_open_until_joint_evidence_and_decision_authority"
+    },
+    {
+      "id": "EW-06",
+      "issue": "09 starting fairness and persistent population vs 61 abstract reserve counts",
+      "decision": "D-07/D-08/D-15",
+      "proposal": "Test candidate spatial fixtures with two distinct resource regions, safe corridors, one unavailable site; actual generator, settlement capacity, travel and player fairness require evidence.",
+      "resolution_candidate": "Joint staged geography plus logistics and population test with site outage and route detour; no population claim.",
+      "status": "open_pending_evidence_and_authority",
+      "adjudication": "retain_open_until_joint_evidence_and_decision_authority"
+    }
+  ],
+  "balance_bottlenecks": [
+    {
+      "id": "THR",
+      "observed": "6/36 pass: serial 1/12, parallel 2/12, double 3/12.",
+      "next": "Use paired seeds to compare session, manual labor, fuel, buffers and paid capital; identify earliest event-level cause; do not lower useful-output target."
+    },
+    {
+      "id": "FREIGHT",
+      "observed": "0/384 within threshold; solid-only 0 complete; sealed-canister 96/192 complete but not authorized.",
+      "next": "Compare typed pipe/local refining, relay depot and multimodal routes with paid fuel, refill time, loss and storage; retain solid-only negative control."
+    },
+    {
+      "id": "INV",
+      "observed": "29/216 pass; staged 25% delivery/4-day cooldown fails all shown policies.",
+      "next": "Use shared labor, freight and finite reserve model; compare staged replenishment and storage policy with outage, no free stock or perfect forecast assumption."
+    }
+  ],
+  "planning_gate_adjudications": [
+    {
+      "id": "PLAN-001",
+      "dependency_ids": [],
+      "status": "open_not_accepted",
+      "reason": "Authority hierarchy, canonical constitution/mirror and freeze approvals not independently reconciled.",
+      "accepted": false
+    },
+    {
+      "id": "PLAN-002",
+      "dependency_ids": [
+        "PF-01"
+      ],
+      "status": "open_not_accepted",
+      "reason": "Exact candidate family links mapped; 13 original anchors, two foundation dispositions and independent source semantics unresolved.",
+      "accepted": false
+    },
+    {
+      "id": "PLAN-003",
+      "dependency_ids": [
+        "PF-01"
+      ],
+      "status": "open_not_accepted",
+      "reason": "Creative identity/style target selection and capable independent media review not established.",
+      "accepted": false
+    },
+    {
+      "id": "PLAN-004",
+      "dependency_ids": [
+        "PF-02",
+        "PF-03"
+      ],
+      "status": "open_not_accepted",
+      "reason": "Six EW conflicts, combined throughput/freight/inventory and staged scope/balance evidence unresolved.",
+      "accepted": false
+    },
+    {
+      "id": "PLAN-005",
+      "dependency_ids": [
+        "PF-02",
+        "PF-04"
+      ],
+      "status": "open_not_accepted",
+      "reason": "Decision contracts and accepted alternatives/values not adjudicated.",
+      "accepted": false
+    },
+    {
+      "id": "PLAN-006",
+      "dependency_ids": [
+        "PF-03",
+        "PF-04"
+      ],
+      "status": "open_not_accepted",
+      "reason": "Partial probes only, no production-certified capabilities or approved allocations.",
+      "accepted": false
+    },
+    {
+      "id": "PLAN-007",
+      "dependency_ids": [
+        "PF-04",
+        "PF-05",
+        "PF-06"
+      ],
+      "status": "open_not_accepted",
+      "reason": "29 proposed direct cases and 12 inspector variant bindings not adopted; actual commands/oracles and independent review unresolved.",
+      "accepted": false
+    },
+    {
+      "id": "PLAN-008",
+      "dependency_ids": [
+        "PF-05",
+        "PF-06",
+        "PF-07"
+      ],
+      "status": "open_not_accepted",
+      "reason": "Output projection and structural checks exist; full unified DAG/clean checkout/semantic/compiler acceptance absent; 86 residual barriers remain.",
+      "accepted": false
+    },
+    {
+      "id": "PLAN-009",
+      "dependency_ids": [
+        "PF-08"
+      ],
+      "status": "open_not_accepted",
+      "reason": "Fresh-agent independent role exercises not executed.",
+      "accepted": false
+    },
+    {
+      "id": "PLAN-010",
+      "dependency_ids": [
+        "PF-09"
+      ],
+      "status": "open_not_accepted",
+      "reason": "Predecessor gates and explicit single consolidated freeze authority absent.",
+      "accepted": false
+    }
+  ],
+  "summary": {
+    "direct_case_recommendations": 29,
+    "registered_new_cases": 0,
+    "inspector_candidates": 12,
+    "actual_leases": 0,
+    "foundation_recommendations": 2,
+    "accepted_foundations": 0,
+    "open_economy_conflicts": 6,
+    "open_gates": 10,
+    "accepted_gates": 0
+  },
+  "note": "Candidate routing and bounded phase recommendations only. No owner changes, new graph nodes, actual write leases, numeric balance choices, registered cases, waiver, production or publication authority."
+}
