@@ -1,0 +1,74 @@
+{
+  "schema_version": "0.1",
+  "status": "author_connector_core_executed_standalone_pending",
+  "input_commit": "6c11cf0862862df83cfb7f202734dd4e69fac2c0",
+  "inputs": [
+    {
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74"
+    },
+    {
+      "path": "planning/prefreeze-decision-phase-matrix.v0.1.json",
+      "blob": "fedcc6c517fcb5811c56eeae3af14dfef432a9df"
+    },
+    {
+      "path": "planning/preflight-closure-contracts.v0.1.json",
+      "blob": "b09cd4757cb83c3873dfb13f26c58a1491033730"
+    },
+    {
+      "path": "planning/foundation-interface-fixture-report.v0.1.json",
+      "blob": "7777651e488b9fb5a37b63b607b685adb35717f5"
+    }
+  ],
+  "errors": [],
+  "repeat_identical": true,
+  "negative_controls": [
+    {
+      "id": "future_value_to_freeze",
+      "expected": "PHASE_DRIFT",
+      "detected": true
+    },
+    {
+      "id": "remove_hard_gate",
+      "expected": "CONTRACT_DRIFT",
+      "detected": true
+    },
+    {
+      "id": "external_promotion",
+      "expected": "PREMATURE_AUTHORITY",
+      "detected": true
+    },
+    {
+      "id": "omit_decision",
+      "expected": "MISSING_DECISION",
+      "detected": true
+    },
+    {
+      "id": "early_gate",
+      "expected": "GATE_AUTHORITY",
+      "detected": true
+    },
+    {
+      "id": "gate_dependency_drift",
+      "expected": "GATE_DRIFT",
+      "detected": true
+    },
+    {
+      "id": "runtime_promotion",
+      "expected": "RUNTIME_PROMOTION",
+      "detected": true
+    },
+    {
+      "id": "forged_result",
+      "expected": "FIXTURE_EVIDENCE",
+      "detected": true
+    },
+    {
+      "id": "freeze_promotion",
+      "expected": "FREEZE_AUTHORITY",
+      "detected": true
+    }
+  ],
+  "standalone_fixture_replay": null,
+  "freeze_authorized": false
+}
