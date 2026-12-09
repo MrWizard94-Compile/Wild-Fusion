@@ -1,0 +1,168 @@
+{
+  "schema_version": "0.2",
+  "status": "partial_empirical_screen_not_case_pass",
+  "case_id": "PLAN-CASE-05",
+  "input_commit": "348f6ea189dec549427c72fa9cb8b3a6a6d923b7",
+  "inputs": [
+    {
+      "path": "planning/capabilities.v0.1.json",
+      "blob": "062ee2484d28588abd566bf2b3e0fd19317045de"
+    }
+  ],
+  "environment": {
+    "os": "Linux x86_64",
+    "python": "3.13.5",
+    "node": "22.16.0",
+    "gcc": "14.2.0",
+    "external_spend_usd": 0
+  },
+  "capabilities": [
+    {
+      "id": "CAP-01",
+      "status": "partial",
+      "observed": "Remote candidate commits created and read back through GitHub API; shell git ls-remote exit 128 DNS failure; stale lease negative and complete tree/policy check not run.",
+      "verified_for_production": false,
+      "required_full_probe": "Read pinned tree, commit planning fixture, compare remote hash, reject stale lease; verify allowed branches and no open PR",
+      "fallback": "Local patch + authenticated integrator; never claim push if denied"
+    },
+    {
+      "id": "CAP-02",
+      "status": "partial",
+      "observed": "Two gcc fixture builds exit 0, identical SHA-256 af6e1f14bf03de73a81d89ad4070cf8b1749d90f8ba1453640785e8d09f63224; binary executed successfully; same isolated directory, not remote clean checkout.",
+      "verified_for_production": false,
+      "required_full_probe": "Clean isolated checkout, toolchain lock, build two deterministic test artifacts, capture exit status/stdout and hashes",
+      "fallback": "Route to build-capable agent; no text-only completion"
+    },
+    {
+      "id": "CAP-03",
+      "status": "partial",
+      "observed": "Node v22.16.0 positive/negative/repeat exits 0/1/0; author connector structural negative controls also executed; no combined standalone checkout.",
+      "verified_for_production": false,
+      "required_full_probe": "Execute positive and intentional negative fixtures; pin seed; compare raw logs and exit code; repeat on clean checkout",
+      "fallback": "Separate QA runner; retain logs"
+    },
+    {
+      "id": "CAP-04",
+      "status": "blocked",
+      "observed": "No /dev/dri or named Godot/Unity/Unreal command detected; no engine framebuffer or real frame timing.",
+      "verified_for_production": false,
+      "required_full_probe": "Build and run interactive representative scene, record actual framebuffer, frame timings, input and crash logs; headless server separately",
+      "fallback": "Approved alternative engine/device; block if none"
+    },
+    {
+      "id": "CAP-05",
+      "status": "partial",
+      "observed": "Trimesh box GLB export/reload: 8 vertices, 12 faces, extents 1/2/3, watertight; no editable DCC machine source, complete export contract or runtime import.",
+      "verified_for_production": false,
+      "required_full_probe": "Author one machine with editable geometry/materials, UV, LOD, collision, sockets and import; compare scale and runtime capture",
+      "fallback": "Procedural modeling or approved DCC; never substitute flat image"
+    },
+    {
+      "id": "CAP-06",
+      "status": "partial",
+      "observed": "Three original geometric SVG fixtures generated, rendered into 240x160 PNGs, hashes and sampled pixels recorded; no project style board or independent aesthetic review.",
+      "verified_for_production": false,
+      "required_full_probe": "Produce three comparable original style boards, edit source, preserve provenance and compare readability; actual visual inspection",
+      "fallback": "Agent-authored vector/procedural concepts; if no visual evaluator, hold decision"
+    },
+    {
+      "id": "CAP-07",
+      "status": "blocked",
+      "observed": "Blender command absent; no character/creature rig, named animation or runtime inspection.",
+      "verified_for_production": false,
+      "required_full_probe": "Rig one character and creature, skin weights and named clips, attach equipment, export and inspect in runtime",
+      "fallback": "Procedural animation with explicit rig/clip contract; no placeholder acceptance"
+    },
+    {
+      "id": "CAP-08",
+      "status": "partial",
+      "observed": "Original 24kHz one-second PCM waveform, 24000 samples, peak 6553, zero clipped samples; no music stems/session, engine mix or independent listening.",
+      "verified_for_production": false,
+      "required_full_probe": "Original lossless masters and editable stems/session, loop/caption metadata; import, listen and measure actual mix, clipping and voice counts",
+      "fallback": "Procedural original sound/music, independent capable listener; block subjective gate if unavailable"
+    },
+    {
+      "id": "CAP-09",
+      "status": "partial",
+      "observed": "Headless Chromium keyboard focus name→go and pseudo-localized denial alert at 800x600 and 1280x720; captures retained; not game runtime UI.",
+      "verified_for_production": false,
+      "required_full_probe": "Render UI in runtime at fixture resolutions/scales, keyboard navigation, error states, captions and pseudo-locale; capture images",
+      "fallback": "Manual-like agent computer-use or deterministic input harness; actual captures mandatory"
+    },
+    {
+      "id": "CAP-10",
+      "status": "partial",
+      "observed": "Two sequential loopback sockets echo client-one and client-two; no simultaneous real game clients, impairment or reconnect.",
+      "verified_for_production": false,
+      "required_full_probe": "Run dedicated server and 2–4 real clients, impairment and reconnect, separate synthetic load; inspect network logs",
+      "fallback": "Isolated local loopback clients and impairment proxy if compliant; no synthetic-only acceptance"
+    },
+    {
+      "id": "CAP-11",
+      "status": "partial",
+      "observed": "SQLite uncommitted transaction process exit 73; committed qty 3 preserved and integrity_check ok; no game crash/security/migration harness.",
+      "verified_for_production": false,
+      "required_full_probe": "Kill process at transaction boundaries, restore, migrate, fuzz unauthorized requests and audit output",
+      "fallback": "Dedicated fault-injection runner; never test on public/live data without authorization"
+    },
+    {
+      "id": "CAP-12",
+      "status": "partial",
+      "observed": "Local CPU loop 500000 iterations elapsed 0.041068727s, RSS 169259008 bytes; not named hardware, GPU/frame/server benchmark or 24h soak.",
+      "verified_for_production": false,
+      "required_full_probe": "Measure actual CPU/GPU/frame/server timings, RAM/VRAM, load and 24h candidate soak; preserve raw telemetry",
+      "fallback": "Smaller authorized benchmark first; cannot advertise untested target"
+    },
+    {
+      "id": "CAP-13",
+      "status": "partial",
+      "observed": "Fixture manifest accepted correct source hash/rights label, rejected missing rights and corrupted hash; not full legal or runtime asset review.",
+      "verified_for_production": false,
+      "required_full_probe": "Validate stable IDs, source/export hashes, licenses, scope, reference integrity and migration; negative rights fixture",
+      "fallback": "Quarantine missing rights; regenerate original asset"
+    },
+    {
+      "id": "CAP-14",
+      "status": "blocked",
+      "observed": "No separately initialized reviewer invocation; self/author checks do not establish independence.",
+      "verified_for_production": false,
+      "required_full_probe": "Fresh separate invocation receives task packet only, reproduces actual evidence, challenges failure and verifies diff",
+      "fallback": "Route to another capable agent/invocation; self-review cannot count"
+    },
+    {
+      "id": "CAP-15",
+      "status": "blocked",
+      "observed": "Linux runner; Wine and pwsh absent; no authorized Windows/server installation/update/uninstall or rollback.",
+      "verified_for_production": false,
+      "required_full_probe": "Clean install/update/uninstall client and dedicated server, backup restore and rollback on declared OS",
+      "fallback": "Produce private candidate artifacts, block unsupported platform"
+    },
+    {
+      "id": "CAP-16",
+      "status": "blocked",
+      "observed": "External hosting/distribution/account/legal authority not granted; no purchase or external release attempted.",
+      "verified_for_production": false,
+      "required_full_probe": "Verify approved account permissions, resource ceiling, publication/commercial terms and incident process",
+      "fallback": "Private release-ready package; external publication blocked, not faked"
+    }
+  ],
+  "evidence_receipt": {
+    "storage": "conversation artifact; raw files not yet committed to repository",
+    "archive": "Wild-Fusion-CAP-probe-evidence.zip",
+    "archive_sha256": "f2ea7f4a2285a52353bb8c5f8553d3fcf4201a76f557a69c950bad9a4d10578c",
+    "raw_initial_sha256": "46cad28c939b0c9c4a5a36353074b5b94cd793242fdfbe221cbebc14b4b88490",
+    "raw_extended_sha256": "1d206c0280175ab4f208274844074c034d0dfec1d9809aac58cb689232b52d75",
+    "limitations": "Receipt is author-transcribed from actual local commands; archive includes scripts, raw JSON, fixture exports and captures. Raw evidence must be ingested and independently verified before PLAN-006 acceptance."
+  },
+  "decision_implications": {
+    "D_01": "Do not select or disqualify engine based on absence in this runner; allocate real GPU/engine PoT runner.",
+    "D_42": "Allocate separate authenticated repository integration, build/QA, graphics/DCC, independent review, Windows packaging and authorized operations environments; no production task assigned before verified capability and resource budget."
+  },
+  "summary": {
+    "partial": 11,
+    "blocked": 5,
+    "production_certified": 0,
+    "case_pass": false
+  },
+  "verdict": null
+}
