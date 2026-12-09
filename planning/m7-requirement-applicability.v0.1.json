@@ -1,0 +1,4546 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_semantic_applicability_not_acceptance",
+  "input_commit": "ea0fcb0d6d39369157bb12f1a9f6962167a4d840",
+  "inputs": [
+    {
+      "path": "planning/obligation-parent-inventory.v0.1.json",
+      "blob": "cfed24646d5f2f4d05192ffd0af904a0f36a2029"
+    },
+    {
+      "path": "planning/obligation-requirement-index.v0.1.json",
+      "blob": "94e2e90d937bae3f8bab9ba9ab5208c850a25fa6"
+    },
+    {
+      "path": "planning/obligation-packet-index.v0.1.json",
+      "blob": "ce6c13487f1e0e73c48c282bef7f4ea19adad4ba"
+    },
+    {
+      "path": "planning/obligation-case-index.v0.1.json",
+      "blob": "d03110134e7765fcbebf7465b139cef3d7a56653"
+    },
+    {
+      "path": "planning/requirements.v0.8.json",
+      "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49"
+    },
+    {
+      "path": "planning/m7-output-dispositions.v0.1.json",
+      "blob": "b5c008d4089c28bc8d7209caaab12d59a8711eee"
+    },
+    {
+      "path": "planning/prefreeze-closure-index.v0.1.json",
+      "blob": "79075ae5340a874c3538bae576e74b17c4e90a3f"
+    },
+    {
+      "path": "planning/m6-requirement-applicability.v0.1.json",
+      "blob": "30410d999c19fce71ab0c0aacce7286ec97656e5"
+    }
+  ],
+  "scope": "M7 exact family-derived gaps only; no new graph edges, cases or ownership.",
+  "groups": [
+    {
+      "id": "WP-F-014/AP-01",
+      "parent": "WP-F-014",
+      "milestone": "M7",
+      "classification": "local_partial_obligation",
+      "requirements": [
+        "R-063"
+      ],
+      "work_ids": [
+        "M7P-F-014-001-A",
+        "M7P-F-014-002-A"
+      ],
+      "review_ids": [
+        "M7P-F-014-001-B",
+        "M7P-F-014-002-B"
+      ],
+      "case_candidates": [
+        "M7-001",
+        "M7-016"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Extend starter placement preview and commit checks to M7 supports, stairs, ramps, roofs, gates and blueprints; keep one paid operation and explicit refund rules.",
+      "positive": "Every legal scoped placement has matching preview/commit receipt; partial blueprint cancellation releases only uncommitted reservations.",
+      "negative": "Unsupported, obstructed, stale permission or duplicate place/refund rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-014/AP-02",
+      "parent": "WP-F-014",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-066"
+      ],
+      "work_ids": [
+        "M7P-F-014-003-A"
+      ],
+      "review_ids": [
+        "M7P-F-014-003-B"
+      ],
+      "case_candidates": [
+        "M7-013",
+        "M7-020"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Consume existing controlled damage and permission contract for structural condition, repair and salvage; no raid or broader combat ownership.",
+      "positive": "Approved damaged object repaired once, salvage bounded, protected structure unchanged.",
+      "negative": "Unauthorized repair, free material cycle, destroyed-object repair or protected damage rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-015/AP-01",
+      "parent": "WP-F-015",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-098",
+        "R-135",
+        "R-164"
+      ],
+      "work_ids": [
+        "M7P-F-015-004-A",
+        "M7P-F-015-006-A"
+      ],
+      "review_ids": [
+        "M7P-F-015-004-B",
+        "M7P-F-015-006-B"
+      ],
+      "case_candidates": [
+        "M7-002",
+        "M7-008",
+        "M7-012"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Consume authorized survey and manufactured samples with alternative essential acquisition; optional fauna/POI rewards never mandatory research inputs.",
+      "positive": "Every scoped mandatory unlock has at least one viable non-PvP, non-rare-drop route in the accepted geography.",
+      "negative": "Exclusive optional loot, unavailable essential or biome lock rejects progression path.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-015/AP-02",
+      "parent": "WP-F-015",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-099",
+        "R-101",
+        "R-153",
+        "R-156",
+        "R-160"
+      ],
+      "work_ids": [
+        "M7P-F-015-004-A",
+        "M7P-F-015-006-A"
+      ],
+      "review_ids": [
+        "M7P-F-015-004-B",
+        "M7P-F-015-006-B"
+      ],
+      "case_candidates": [
+        "M7-002",
+        "M7-003",
+        "M7-012",
+        "M7-022"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Research consumes exact paid, versioned manufacturing inputs; detect circular bootstrap and compare actual labor/elapsed cost without changing recipe authority.",
+      "positive": "Unlock graph reachable from legitimate starter stock, input receipts exact, no free research cycle.",
+      "negative": "Malformed revision, negative input, circular dependency or free output rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-015/AP-03",
+      "parent": "WP-F-015",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-118",
+        "R-139"
+      ],
+      "work_ids": [
+        "M7P-F-015-004-A",
+        "M7P-F-015-005-A"
+      ],
+      "review_ids": [
+        "M7P-F-015-004-B",
+        "M7P-F-015-005-B"
+      ],
+      "case_candidates": [
+        "M7-002",
+        "M7-019",
+        "M7-020"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Research gates access to scoped material/equipment choices; same-phase structure and earlier/later equipment providers own actual condition, repair, and tier tradeoffs. Do not infer superior stats from unlock.",
+      "positive": "Only declared capabilities unlock; existing safe starter shelter and hand recovery remain available.",
+      "negative": "Unlock grants free repair, universal tier dominance or forced gear gate.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-015/AP-04",
+      "parent": "WP-F-015",
+      "milestone": "M7",
+      "classification": "crosscutting_planning_or_evidence_control",
+      "requirements": [
+        "R-161"
+      ],
+      "work_ids": [
+        "M7P-F-015-005-A",
+        "M7P-F-015-006-A"
+      ],
+      "review_ids": [
+        "M7P-F-015-005-B",
+        "M7P-F-015-006-B"
+      ],
+      "case_candidates": [
+        "M7-002",
+        "M7-012",
+        "M7-022"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Record solo/group research cost, actual session progress and shared knowledge continuity for integration.",
+      "positive": "Matched solo and small-group paid unlock traces, with failure and absent-member cases.",
+      "negative": "Skipped cohort, unsupported completion or absent-member lock fails.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/AP-01",
+      "parent": "WP-F-016",
+      "milestone": "M7",
+      "classification": "crosscutting_planning_or_evidence_control",
+      "requirements": [
+        "R-039",
+        "R-043",
+        "R-047"
+      ],
+      "work_ids": [
+        "M7P-F-016-007-A"
+      ],
+      "review_ids": [
+        "M7P-F-016-007-B"
+      ],
+      "case_candidates": [
+        "M7-003"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Validate catalog schema, canonical IDs, revision and references to owned assets/locale/rights; full rights and compiler gates remain separate.",
+      "positive": "Valid scoped catalog builds twice with same canonical hash and resolved mandatory references.",
+      "negative": "Orphan ID, missing required reference, invalid schema/revision or placeholder metadata rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/AP-02",
+      "parent": "WP-F-016",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-057",
+        "R-068",
+        "R-169"
+      ],
+      "work_ids": [
+        "M7P-F-016-007-A",
+        "M7P-F-016-008-A"
+      ],
+      "review_ids": [
+        "M7P-F-016-007-B",
+        "M7P-F-016-008-B"
+      ],
+      "case_candidates": [
+        "M7-003",
+        "M7-018"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Preserve M6 catalog compatibility and durable item/job versions when adding M7 manufacturing; consume persistence/world metadata rather than own region generation.",
+      "positive": "Old valid starter recipes and paid jobs restore under declared compatibility or explicit safe migration refusal.",
+      "negative": "Silent alias/remap, lost reservation, unapproved new M6 recipe or invalid restart rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/AP-03",
+      "parent": "WP-F-016",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-098",
+        "R-135",
+        "R-164"
+      ],
+      "work_ids": [
+        "M7P-F-016-009-A",
+        "DP-FLOW-04-A"
+      ],
+      "review_ids": [
+        "M7P-F-016-009-B",
+        "DP-FLOW-04-B"
+      ],
+      "case_candidates": [
+        "M7-012",
+        "M7-018",
+        "M7-022"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Manufacturing demand references finite, alternate accessible sources; no essential recipe depends on optional wildlife/POI drops or inaccessible biome.",
+      "positive": "Every mandatory input traced to accepted reachable sources; failed source/disruption retained.",
+      "negative": "Rare-drop gate, inaccessible sole source or fictitious replenishment rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/AP-04",
+      "parent": "WP-F-016",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-118",
+        "R-119",
+        "R-139",
+        "R-159"
+      ],
+      "work_ids": [
+        "M7P-F-016-007-A",
+        "M7P-F-016-009-A"
+      ],
+      "review_ids": [
+        "M7P-F-016-007-B",
+        "M7P-F-016-009-B"
+      ],
+      "case_candidates": [
+        "M7-002",
+        "M7-003",
+        "M7-020"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Catalog supplies paid material and component definitions to construction, equipment and research providers; no blueprint, tool stats or unlock ownership transferred.",
+      "positive": "Versioned material costs and unlock compatibility match provider receipts; basic safe tier retained.",
+      "negative": "Free repair, unsupported blueprint item, unapproved unlock or missing tier cost rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/AP-05",
+      "parent": "WP-F-016",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-083",
+        "R-131"
+      ],
+      "work_ids": [
+        "M7P-F-016-009-A"
+      ],
+      "review_ids": [
+        "M7P-F-016-009-B"
+      ],
+      "case_candidates": [
+        "M7-007",
+        "M7-021"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Consume world biome/deposit version and availability metadata for resource inputs; manufacturing never regenerates terrain or decides biome allocation.",
+      "positive": "Recipe input IDs resolve to versioned world sources, and changed source definitions trigger compatibility review.",
+      "negative": "Unknown deposit ID, silent source regeneration or inaccessible mandatory input rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/AP-06",
+      "parent": "WP-F-016",
+      "milestone": "M7",
+      "classification": "crosscutting_planning_or_evidence_control",
+      "requirements": [
+        "R-161"
+      ],
+      "work_ids": [
+        "M7P-F-016-008-A",
+        "M7P-F-016-009-A"
+      ],
+      "review_ids": [
+        "M7P-F-016-008-B",
+        "M7P-F-016-009-B"
+      ],
+      "case_candidates": [
+        "M7-012",
+        "M7-018",
+        "M7-022"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Integrated paid manufacturing contribution to solo/group throughput, source/sink and useful expansion evidence.",
+      "positive": "Exact raw-to-useful-output traces, waits, paid capital and person-minutes retained.",
+      "negative": "Free inputs, hidden residue or omitted failed workload fails.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-017/AP-01",
+      "parent": "WP-F-017",
+      "milestone": "M7",
+      "classification": "local_partial_obligation",
+      "requirements": [
+        "R-060"
+      ],
+      "work_ids": [
+        "M7P-F-017-010-A",
+        "M7P-F-017-011-A",
+        "M7P-F-017-012-A"
+      ],
+      "review_ids": [
+        "M7P-F-017-010-B",
+        "M7P-F-017-011-B",
+        "M7P-F-017-012-B"
+      ],
+      "case_candidates": [
+        "M7-004"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Extend M6 directional authoritative conveyor invariant to splitters, mergers, filters, lifts, loaders and storage; preserve deterministic removal and boundary semantics.",
+      "positive": "All items reconcile through blockage, topology change, removal and restart; bounded queue and graph update.",
+      "negative": "Duplicate item, unauthorized filter, silent overflow or lost endpoint rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-018/AP-01",
+      "parent": "WP-F-018",
+      "milestone": "M7",
+      "classification": "local_partial_obligation",
+      "requirements": [
+        "R-062",
+        "R-155"
+      ],
+      "work_ids": [
+        "M7P-F-018-013-A",
+        "M7P-F-018-014-A",
+        "M7P-F-018-015-A"
+      ],
+      "review_ids": [
+        "M7P-F-018-013-B",
+        "M7P-F-018-014-B",
+        "M7P-F-018-015-B"
+      ],
+      "case_candidates": [
+        "M7-005",
+        "M7-012"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Extend starter single-grid and paid fuel baseline to approved substations, storage, switches and alternative generation; retain existing bootstrap and visible bottlenecks.",
+      "positive": "No over-allocation or free energy; battery loss and priority exact, starter chain remains viable.",
+      "negative": "Simultaneous charge/discharge, hidden shedding, free fuel or AC simulation rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-019/AP-01",
+      "parent": "WP-F-019",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-098",
+        "R-135",
+        "R-164"
+      ],
+      "work_ids": [
+        "M7P-F-019-016-A",
+        "M7P-F-019-017-A",
+        "DP-REG-05-A"
+      ],
+      "review_ids": [
+        "M7P-F-019-016-B",
+        "M7P-F-019-017-B",
+        "DP-REG-05-B"
+      ],
+      "case_candidates": [
+        "M7-006",
+        "M7-007",
+        "M7-012"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Fluid sources and network commissioning consume accepted geographic alternatives; optional wildlife/POI rewards not essential industrial feedstock.",
+      "positive": "Typed reachable source and paid route supply approved demand; alternative path survives declared outage.",
+      "negative": "Inaccessible sole source, rare-drop gate, unapproved sulfur source or free fluid rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-019/AP-02",
+      "parent": "WP-F-019",
+      "milestone": "M7",
+      "classification": "local_partial_obligation",
+      "requirements": [
+        "R-099",
+        "R-153"
+      ],
+      "work_ids": [
+        "M7P-F-019-017-A",
+        "DP-FLOW-03-A"
+      ],
+      "review_ids": [
+        "M7P-F-019-017-B",
+        "DP-FLOW-03-B"
+      ],
+      "case_candidates": [
+        "M7-006",
+        "M7-012",
+        "M7-022"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Account typed volume, reactions, residue and useful byproducts; preserve scarcity without invented fees or free-output recycling.",
+      "positive": "Every typed source/sink and residue stock reconciles; no material creation absent declared reaction.",
+      "negative": "Unbounded waste, invisible residue deletion or positive free cycle rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-019/AP-03",
+      "parent": "WP-F-019",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-106",
+        "R-159"
+      ],
+      "work_ids": [
+        "M7P-F-019-017-A",
+        "M7P-F-019-018-A"
+      ],
+      "review_ids": [
+        "M7P-F-019-017-B",
+        "M7P-F-019-018-B"
+      ],
+      "case_candidates": [
+        "M7-002",
+        "M7-006",
+        "M7-022"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Consume approved research and manual fluid bootstrap unlocks; do not require unavailable advanced machine or future society roles.",
+      "positive": "A legal initial fluid operation reachable before automation; later unlock consumes exact scoped inputs.",
+      "negative": "Circular bootstrap, member-presence lock or unapproved unlock rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-019/AP-04",
+      "parent": "WP-F-019",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-118",
+        "R-139"
+      ],
+      "work_ids": [
+        "M7P-F-019-018-A"
+      ],
+      "review_ids": [
+        "M7P-F-019-018-B"
+      ],
+      "case_candidates": [
+        "M7-006",
+        "M7-019",
+        "M7-020"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Use approved construction materials and equipment mitigation interfaces where fluid systems meet repair and exposure; providers retain tier/condition authority.",
+      "positive": "Typed network isolation and paid repair preserve material and volume ledger.",
+      "negative": "Free repair, invalid containment or universal gear requirement rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-019/AP-05",
+      "parent": "WP-F-019",
+      "milestone": "M7",
+      "classification": "crosscutting_planning_or_evidence_control",
+      "requirements": [
+        "R-161"
+      ],
+      "work_ids": [
+        "M7P-F-019-016-A",
+        "M7P-F-019-017-A",
+        "M7P-F-019-018-A"
+      ],
+      "review_ids": [
+        "M7P-F-019-016-B",
+        "M7P-F-019-017-B",
+        "M7P-F-019-018-B"
+      ],
+      "case_candidates": [
+        "M7-006",
+        "M7-012",
+        "M7-022"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Provide actual scoped fluid and chemistry traces to solo/group regional logistics trial.",
+      "positive": "Paid source, reaction, storage, spill and recovery trace complete with measured waits.",
+      "negative": "Hidden residue, missing failure or unsupported workload claim fails.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-020/AP-01",
+      "parent": "WP-F-020",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-146"
+      ],
+      "work_ids": [
+        "M7P-F-020-020-A",
+        "DP-GEO-02-A"
+      ],
+      "review_ids": [
+        "M7P-F-020-020-B",
+        "DP-GEO-02-B"
+      ],
+      "case_candidates": [
+        "M7-007",
+        "M7-021"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Validate access corridors and protected public alternatives under current scope; later territory/claim policy remains society-owned.",
+      "positive": "Independent traversable sources and alternate legal route survive fixture obstruction.",
+      "negative": "Claim or obstruction makes essential unavailable; silent reroll rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-020/AP-02",
+      "parent": "WP-F-020",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-163"
+      ],
+      "work_ids": [
+        "M7P-F-020-019-A",
+        "M7P-F-020-021-A"
+      ],
+      "review_ids": [
+        "M7P-F-020-019-B",
+        "M7P-F-020-021-B"
+      ],
+      "case_candidates": [
+        "M7-007",
+        "M7-021"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Consume foundation region identity/activation contract independent of render tiles; actual biome generation and finite reserves remain world-owned.",
+      "positive": "Stable generation/region IDs and one owner through unload/load, no duplicated reserve.",
+      "negative": "Dual owner, silent seed regeneration or render-driven authoritative reset rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-020/AP-03",
+      "parent": "WP-F-020",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-165",
+        "R-167"
+      ],
+      "work_ids": [
+        "M7P-F-020-019-A",
+        "M7P-F-020-020-A"
+      ],
+      "review_ids": [
+        "M7P-F-020-019-B",
+        "M7P-F-020-020-B"
+      ],
+      "case_candidates": [
+        "M7-007",
+        "M7-008",
+        "M7-021"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Provide terrain/deposit characteristics, valid POI placement and alternate paths to survey/construction providers; private discovery remains their authority.",
+      "positive": "Terrain/access and survey confidence agree; valid landmarks and starter route exist.",
+      "negative": "Unbuildable required route, invalid POI budget or private intel leak rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-021/AP-01",
+      "parent": "WP-F-021",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-053",
+        "R-097",
+        "R-162",
+        "R-164",
+        "R-168"
+      ],
+      "work_ids": [
+        "M7P-F-021-022-A",
+        "M7P-F-021-023-A",
+        "M7P-F-021-024-A"
+      ],
+      "review_ids": [
+        "M7P-F-021-022-B",
+        "M7P-F-021-023-B",
+        "M7P-F-021-024-B"
+      ],
+      "case_candidates": [
+        "M7-007",
+        "M7-008",
+        "M7-021"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Use accepted geography, spawn privacy, alternate essential routes and scoped POI templates; M6 benchmark remains regression, not M7 world size target.",
+      "positive": "Survey and optional landmark/ruin placement preserve accessible alternatives and filtered private spawn data.",
+      "negative": "Required progression behind optional POI, inaccessible route, unsupported biome or spawn leak rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-021/AP-02",
+      "parent": "WP-F-021",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-082",
+        "R-083",
+        "R-131",
+        "R-163",
+        "R-169",
+        "R-170"
+      ],
+      "work_ids": [
+        "M7P-F-021-022-A",
+        "M7P-F-021-023-A",
+        "M7P-F-021-024-A"
+      ],
+      "review_ids": [
+        "M7P-F-021-022-B",
+        "M7P-F-021-023-B",
+        "M7P-F-021-024-B"
+      ],
+      "case_candidates": [
+        "M7-008",
+        "M7-021"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Stable POI/template/intel IDs, persisted discovery and loot, compatible region metadata and load-order independence; world and foundation owners retain generation/activation.",
+      "positive": "Survey and POI state survives unload/restart without loot duplication; render activation cannot reset authoritative discovery.",
+      "negative": "Silent regeneration, double loot, stale region or unapproved migration rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-021/AP-03",
+      "parent": "WP-F-021",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-146"
+      ],
+      "work_ids": [
+        "M7P-F-021-024-A"
+      ],
+      "review_ids": [
+        "M7P-F-021-024-B"
+      ],
+      "case_candidates": [
+        "M7-008",
+        "M7-021"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Survey exposes public traversal alternatives and authorized markers, not advanced claim management.",
+      "positive": "At least one legal route and scoped intel visible without claim bypass.",
+      "negative": "Private marker/claim data disclosure or mandatory inaccessible route rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-023/AP-01",
+      "parent": "WP-F-023",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-132",
+        "R-135",
+        "R-136"
+      ],
+      "work_ids": [
+        "M7P-F-023-028-A",
+        "M7P-F-023-029-A",
+        "M7P-F-023-030-A"
+      ],
+      "review_ids": [
+        "M7P-F-023-028-B",
+        "M7P-F-023-029-B",
+        "M7P-F-023-030-B"
+      ],
+      "case_candidates": [
+        "M7-009",
+        "M7-010",
+        "M7-015",
+        "M7-017"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Hazard and incident events consume bounded habitat/state interface; do not own creature spawning, optional rewards or population recovery.",
+      "positive": "Warning, local mitigation and event expiry survive restart; no duplicated hazard or wildlife reward.",
+      "negative": "Hazard triggers unbounded spawn/population, duplicate reward, offline damage or propagation beyond accepted bound rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-024/AP-01",
+      "parent": "WP-F-024",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-082"
+      ],
+      "work_ids": [
+        "M7P-F-024-031-A",
+        "M7P-F-024-032-A",
+        "M7P-F-024-033-A",
+        "DP-LSC-06-A"
+      ],
+      "review_ids": [
+        "M7P-F-024-031-B",
+        "M7P-F-024-032-B",
+        "M7P-F-024-033-B",
+        "DP-LSC-06-B"
+      ],
+      "case_candidates": [
+        "M7-011",
+        "M7-014"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Road/freight crossing consumes persisted boundary and single-owner region contracts; retain cargo owner, fuel and route on unload/restart.",
+      "positive": "One durable vehicle/cargo identity and fuel receipt across boundary and restart.",
+      "negative": "Two owners, teleport, duplicated cargo or loss on dormant boundary rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-024/AP-02",
+      "parent": "WP-F-024",
+      "milestone": "M7",
+      "classification": "later_phase_obligation",
+      "requirements": [
+        "R-126"
+      ],
+      "work_ids": [
+        "M7P-F-024-031-A",
+        "M7P-F-024-033-A"
+      ],
+      "review_ids": [
+        "M7P-F-024-031-B",
+        "M7P-F-024-033-B"
+      ],
+      "case_candidates": [
+        "M7-011",
+        "M7-014"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Road/freight only; rail block reservation, braking, station and train contracts remain M9 provider-owned. Do not introduce rail to satisfy family membership.",
+      "positive": "Road route and bounded depot/freight work; rail actions remain excluded.",
+      "negative": "Unapproved rail object, reservation or cargo teleport admitted.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-ART/AP-01",
+      "parent": "WP-M7-ART",
+      "milestone": "M7",
+      "classification": "local_partial_obligation",
+      "requirements": [
+        "R-038",
+        "R-039",
+        "R-040",
+        "R-042",
+        "R-112"
+      ],
+      "work_ids": [
+        "M7P-M7-ART-037-A",
+        "M7P-M7-ART-038-A",
+        "M7P-M7-ART-039-A",
+        "M7P-M7-ART-040-A",
+        "M7P-M7-ART-041-A",
+        "M7P-M7-ART-042-A",
+        "M7P-M7-ART-043-A",
+        "M7P-M7-ART-044-A",
+        "M7P-M7-ART-045-A",
+        "M7P-M7-ART-046-A",
+        "M7P-M7-ART-047-A",
+        "M7P-M7-ART-048-A",
+        "M7P-M7-ART-049-A",
+        "M7P-M7-ART-050-A",
+        "M7P-M7-ART-051-A",
+        "M7P-M7-ART-052-A",
+        "M7P-M7-ART-053-A",
+        "M7P-M7-ART-054-A",
+        "M7P-M7-ART-055-A",
+        "M7P-M7-ART-056-A",
+        "M7P-M7-ART-057-A",
+        "M7P-M7-ART-058-A",
+        "M7P-M7-ART-059-A",
+        "M7P-M7-ART-060-A",
+        "M7P-M7-ART-061-A",
+        "M7P-M7-ART-062-A",
+        "M7P-M7-ART-063-A",
+        "M7P-M7-ART-064-A",
+        "M7P-M7-ART-066-A",
+        "M7P-M7-ART-068-A",
+        "M7P-M7-ART-070-A",
+        "M7P-M7-ART-072-A",
+        "M7P-M7-ART-074-A",
+        "M7P-M7-ART-076-A",
+        "M7P-M7-ART-078-A",
+        "M7P-M7-ART-080-A",
+        "M7P-M7-ART-082-A",
+        "M7P-M7-ART-084-A",
+        "M7P-M7-ART-086-A",
+        "M7P-M7-ART-088-A",
+        "M7P-M7-ART-090-A",
+        "M7P-M7-ART-092-A",
+        "M7P-M7-ART-094-A",
+        "M7P-M7-ART-096-A",
+        "M7P-M7-ART-098-A",
+        "M7P-M7-ART-100-A",
+        "M7P-M7-ART-102-A",
+        "M7P-M7-ART-104-A",
+        "M7P-M7-ART-106-A",
+        "M7P-M7-ART-108-A",
+        "M7P-M7-ART-109-A",
+        "M7P-M7-ART-110-A",
+        "M7P-M7-ART-111-A",
+        "M7P-M7-ART-112-A",
+        "M7P-M7-ART-113-A",
+        "M7P-M7-ART-114-A",
+        "M7P-M7-ART-115-A",
+        "M7P-M7-ART-116-A",
+        "M7P-M7-ART-117-A",
+        "M7P-M7-ART-118-A",
+        "M7P-M7-ART-119-A",
+        "M7P-M7-ART-120-A",
+        "M7P-M7-ART-121-A",
+        "M7P-M7-ART-122-A",
+        "M7P-M7-ART-123-A",
+        "M7P-M7-ART-124-A",
+        "M7P-M7-ART-125-A",
+        "M7P-M7-ART-126-A",
+        "M7P-M7-ART-127-A",
+        "M7P-M7-ART-128-A",
+        "M7P-M7-ART-129-A",
+        "M7P-M7-ART-130-A",
+        "M7P-M7-ART-132-A",
+        "M7P-M7-ART-134-A",
+        "M7P-M7-ART-135-A",
+        "M7P-M7-ART-136-A",
+        "M7P-M7-ART-137-A",
+        "M7P-M7-ART-138-A",
+        "M7P-M7-ART-139-A",
+        "M7P-M7-ART-140-A",
+        "M7P-M7-ART-141-A",
+        "M7P-M7-ART-142-A",
+        "M7P-M7-ART-143-A",
+        "M7P-M7-ART-144-A",
+        "M7P-M7-ART-145-A",
+        "M7P-M7-ART-146-A",
+        "M7P-M7-ART-147-A",
+        "M7P-M7-ART-148-A",
+        "M7P-M7-ART-149-A",
+        "M7P-M7-ART-150-A",
+        "M7P-M7-ART-151-A",
+        "M7P-M7-ART-152-A",
+        "M7P-M7-ART-153-A",
+        "M7P-M7-ART-154-A",
+        "M7P-M7-ART-155-A",
+        "M7P-M7-ART-156-A",
+        "M7P-M7-ART-157-A",
+        "M7P-M7-ART-158-A",
+        "M7P-M7-ART-159-A",
+        "M7P-M7-ART-160-A",
+        "M7P-M7-ART-161-A",
+        "M7P-M7-ART-162-A",
+        "M7P-M7-ART-163-A",
+        "M7P-M7-ART-164-A",
+        "M7P-M7-ART-165-A",
+        "M7P-M7-ART-166-A",
+        "M7P-M7-ART-167-A",
+        "M7P-M7-ART-168-A",
+        "M7P-M7-ART-169-A",
+        "M7P-M7-ART-170-A",
+        "M7P-M7-ART-171-A",
+        "M7P-M7-ART-172-A",
+        "M7P-M7-ART-191-A",
+        "M7P-M7-ART-192-A",
+        "M7P-M7-ART-193-A",
+        "M7P-M7-ART-194-A",
+        "M7P-M7-ART-195-A"
+      ],
+      "review_ids": [
+        "M7P-M7-ART-037-B",
+        "M7P-M7-ART-038-B",
+        "M7P-M7-ART-039-B",
+        "M7P-M7-ART-040-B",
+        "M7P-M7-ART-041-B",
+        "M7P-M7-ART-042-B",
+        "M7P-M7-ART-043-B",
+        "M7P-M7-ART-044-B",
+        "M7P-M7-ART-045-B",
+        "M7P-M7-ART-046-B",
+        "M7P-M7-ART-047-B",
+        "M7P-M7-ART-048-B",
+        "M7P-M7-ART-049-B",
+        "M7P-M7-ART-050-B",
+        "M7P-M7-ART-051-B",
+        "M7P-M7-ART-052-B",
+        "M7P-M7-ART-053-B",
+        "M7P-M7-ART-054-B",
+        "M7P-M7-ART-055-B",
+        "M7P-M7-ART-056-B",
+        "M7P-M7-ART-057-B",
+        "M7P-M7-ART-058-B",
+        "M7P-M7-ART-059-B",
+        "M7P-M7-ART-060-B",
+        "M7P-M7-ART-061-B",
+        "M7P-M7-ART-062-B",
+        "M7P-M7-ART-063-B",
+        "M7P-M7-ART-064-B",
+        "M7P-M7-ART-066-B",
+        "M7P-M7-ART-068-B",
+        "M7P-M7-ART-070-B",
+        "M7P-M7-ART-072-B",
+        "M7P-M7-ART-074-B",
+        "M7P-M7-ART-076-B",
+        "M7P-M7-ART-078-B",
+        "M7P-M7-ART-080-B",
+        "M7P-M7-ART-082-B",
+        "M7P-M7-ART-084-B",
+        "M7P-M7-ART-086-B",
+        "M7P-M7-ART-088-B",
+        "M7P-M7-ART-090-B",
+        "M7P-M7-ART-092-B",
+        "M7P-M7-ART-094-B",
+        "M7P-M7-ART-096-B",
+        "M7P-M7-ART-098-B",
+        "M7P-M7-ART-100-B",
+        "M7P-M7-ART-102-B",
+        "M7P-M7-ART-104-B",
+        "M7P-M7-ART-106-B",
+        "M7P-M7-ART-108-B",
+        "M7P-M7-ART-109-B",
+        "M7P-M7-ART-110-B",
+        "M7P-M7-ART-111-B",
+        "M7P-M7-ART-112-B",
+        "M7P-M7-ART-113-B",
+        "M7P-M7-ART-114-B",
+        "M7P-M7-ART-115-B",
+        "M7P-M7-ART-116-B",
+        "M7P-M7-ART-117-B",
+        "M7P-M7-ART-118-B",
+        "M7P-M7-ART-119-B",
+        "M7P-M7-ART-120-B",
+        "M7P-M7-ART-121-B",
+        "M7P-M7-ART-122-B",
+        "M7P-M7-ART-123-B",
+        "M7P-M7-ART-124-B",
+        "M7P-M7-ART-125-B",
+        "M7P-M7-ART-126-B",
+        "M7P-M7-ART-127-B",
+        "M7P-M7-ART-128-B",
+        "M7P-M7-ART-129-B",
+        "M7P-M7-ART-130-B",
+        "M7P-M7-ART-132-B",
+        "M7P-M7-ART-134-B",
+        "M7P-M7-ART-135-B",
+        "M7P-M7-ART-136-B",
+        "M7P-M7-ART-137-B",
+        "M7P-M7-ART-138-B",
+        "M7P-M7-ART-139-B",
+        "M7P-M7-ART-140-B",
+        "M7P-M7-ART-141-B",
+        "M7P-M7-ART-142-B",
+        "M7P-M7-ART-143-B",
+        "M7P-M7-ART-144-B",
+        "M7P-M7-ART-145-B",
+        "M7P-M7-ART-146-B",
+        "M7P-M7-ART-147-B",
+        "M7P-M7-ART-148-B",
+        "M7P-M7-ART-149-B",
+        "M7P-M7-ART-150-B",
+        "M7P-M7-ART-151-B",
+        "M7P-M7-ART-152-B",
+        "M7P-M7-ART-153-B",
+        "M7P-M7-ART-154-B",
+        "M7P-M7-ART-155-B",
+        "M7P-M7-ART-156-B",
+        "M7P-M7-ART-157-B",
+        "M7P-M7-ART-158-B",
+        "M7P-M7-ART-159-B",
+        "M7P-M7-ART-160-B",
+        "M7P-M7-ART-161-B",
+        "M7P-M7-ART-162-B",
+        "M7P-M7-ART-163-B",
+        "M7P-M7-ART-164-B",
+        "M7P-M7-ART-165-B",
+        "M7P-M7-ART-166-B",
+        "M7P-M7-ART-167-B",
+        "M7P-M7-ART-168-B",
+        "M7P-M7-ART-169-B",
+        "M7P-M7-ART-170-B",
+        "M7P-M7-ART-171-B",
+        "M7P-M7-ART-172-B",
+        "M7P-M7-ART-191-B",
+        "M7P-M7-ART-192-B",
+        "M7P-M7-ART-193-B",
+        "M7P-M7-ART-194-B",
+        "M7P-M7-ART-195-B"
+      ],
+      "case_candidates": [
+        "M7-003",
+        "M7-007",
+        "M7-009",
+        "M7-012",
+        "M7-022"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Every assigned visual slot: editable source, rights, export/import, scale/LOD and actual representative runtime capture; independent industrial readability review.",
+      "positive": "Slot-specific source/export hashes and accepted budget, material/shape and runtime observations; capable review.",
+      "negative": "Missing source/rights, placeholder, incorrect scale/budget or absent capture/review rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-AUDIO/AP-01",
+      "parent": "WP-M7-AUDIO",
+      "milestone": "M7",
+      "classification": "local_partial_obligation",
+      "requirements": [
+        "R-038",
+        "R-039",
+        "R-040",
+        "R-042",
+        "R-112"
+      ],
+      "work_ids": [
+        "M7P-M7-AUDIO-065-A",
+        "M7P-M7-AUDIO-067-A",
+        "M7P-M7-AUDIO-069-A",
+        "M7P-M7-AUDIO-071-A",
+        "M7P-M7-AUDIO-073-A",
+        "M7P-M7-AUDIO-075-A",
+        "M7P-M7-AUDIO-077-A",
+        "M7P-M7-AUDIO-079-A",
+        "M7P-M7-AUDIO-081-A",
+        "M7P-M7-AUDIO-083-A",
+        "M7P-M7-AUDIO-085-A",
+        "M7P-M7-AUDIO-087-A",
+        "M7P-M7-AUDIO-089-A",
+        "M7P-M7-AUDIO-091-A",
+        "M7P-M7-AUDIO-093-A",
+        "M7P-M7-AUDIO-095-A",
+        "M7P-M7-AUDIO-097-A",
+        "M7P-M7-AUDIO-099-A",
+        "M7P-M7-AUDIO-101-A",
+        "M7P-M7-AUDIO-103-A",
+        "M7P-M7-AUDIO-105-A",
+        "M7P-M7-AUDIO-107-A",
+        "M7P-M7-AUDIO-131-A",
+        "M7P-M7-AUDIO-133-A",
+        "M7P-M7-AUDIO-179-A",
+        "M7P-M7-AUDIO-180-A",
+        "M7P-M7-AUDIO-181-A",
+        "M7P-M7-AUDIO-182-A",
+        "M7P-M7-AUDIO-183-A",
+        "M7P-M7-AUDIO-184-A",
+        "M7P-M7-AUDIO-185-A",
+        "M7P-M7-AUDIO-186-A",
+        "M7P-M7-AUDIO-187-A",
+        "M7P-M7-AUDIO-188-A",
+        "M7P-M7-AUDIO-189-A",
+        "M7P-M7-AUDIO-190-A"
+      ],
+      "review_ids": [
+        "M7P-M7-AUDIO-065-B",
+        "M7P-M7-AUDIO-067-B",
+        "M7P-M7-AUDIO-069-B",
+        "M7P-M7-AUDIO-071-B",
+        "M7P-M7-AUDIO-073-B",
+        "M7P-M7-AUDIO-075-B",
+        "M7P-M7-AUDIO-077-B",
+        "M7P-M7-AUDIO-079-B",
+        "M7P-M7-AUDIO-081-B",
+        "M7P-M7-AUDIO-083-B",
+        "M7P-M7-AUDIO-085-B",
+        "M7P-M7-AUDIO-087-B",
+        "M7P-M7-AUDIO-089-B",
+        "M7P-M7-AUDIO-091-B",
+        "M7P-M7-AUDIO-093-B",
+        "M7P-M7-AUDIO-095-B",
+        "M7P-M7-AUDIO-097-B",
+        "M7P-M7-AUDIO-099-B",
+        "M7P-M7-AUDIO-101-B",
+        "M7P-M7-AUDIO-103-B",
+        "M7P-M7-AUDIO-105-B",
+        "M7P-M7-AUDIO-107-B",
+        "M7P-M7-AUDIO-131-B",
+        "M7P-M7-AUDIO-133-B",
+        "M7P-M7-AUDIO-179-B",
+        "M7P-M7-AUDIO-180-B",
+        "M7P-M7-AUDIO-181-B",
+        "M7P-M7-AUDIO-182-B",
+        "M7P-M7-AUDIO-183-B",
+        "M7P-M7-AUDIO-184-B",
+        "M7P-M7-AUDIO-185-B",
+        "M7P-M7-AUDIO-186-B",
+        "M7P-M7-AUDIO-187-B",
+        "M7P-M7-AUDIO-188-B",
+        "M7P-M7-AUDIO-189-B",
+        "M7P-M7-AUDIO-190-B"
+      ],
+      "case_candidates": [
+        "M7-004",
+        "M7-005",
+        "M7-006",
+        "M7-009",
+        "M7-010",
+        "M7-012"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Every assigned audio slot: editable session/stems, rights, exports, actual spatial/priority mix, captions and distant aggregation; independent listening.",
+      "positive": "All owned slots traced with actual listening, measured mix/budget and audible states.",
+      "negative": "Missing stem/rights, clipping, masked critical cue, absent listening or unsupported distant aggregation rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-UX/AP-01",
+      "parent": "WP-M7-UX",
+      "milestone": "M7",
+      "classification": "local_partial_obligation",
+      "requirements": [
+        "R-067",
+        "R-075",
+        "R-094",
+        "R-102",
+        "R-111",
+        "R-113"
+      ],
+      "work_ids": [
+        "M7P-M7-UX-173-A",
+        "M7P-M7-UX-174-A",
+        "M7P-M7-UX-175-A",
+        "M7P-M7-UX-176-A",
+        "M7P-M7-UX-177-A",
+        "M7P-M7-UX-178-A"
+      ],
+      "review_ids": [
+        "M7P-M7-UX-173-B",
+        "M7P-M7-UX-174-B",
+        "M7P-M7-UX-175-B",
+        "M7P-M7-UX-176-B",
+        "M7P-M7-UX-177-B",
+        "M7P-M7-UX-178-B"
+      ],
+      "case_candidates": [
+        "M7-002",
+        "M7-004",
+        "M7-005",
+        "M7-006",
+        "M7-008",
+        "M7-012",
+        "M7-022"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Scoped research, network, cargo, storage, survey and machine state UX; retain starter controls and accessibility. Machine-inspector variant-specific ownership/lease remains unresolved.",
+      "positive": "Actual states and locales render, accessible control/focus, authorized pending/confirmed receipt, clear recovery and re-entry summary; separate variant owner proof.",
+      "negative": "Clipping, hidden overflow, false success, missing variant, inaccessible action or unsupported owner assignment rejected.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-UX/AP-02",
+      "parent": "WP-M7-UX",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-142",
+        "R-167"
+      ],
+      "work_ids": [
+        "M7P-M7-UX-173-A",
+        "M7P-M7-UX-174-A",
+        "M7P-M7-UX-175-A",
+        "M7P-M7-UX-176-A",
+        "M7P-M7-UX-177-A",
+        "M7P-M7-UX-178-A"
+      ],
+      "review_ids": [
+        "M7P-M7-UX-173-B",
+        "M7P-M7-UX-174-B",
+        "M7P-M7-UX-175-B",
+        "M7P-M7-UX-176-B",
+        "M7P-M7-UX-177-B",
+        "M7P-M7-UX-178-B"
+      ],
+      "case_candidates": [
+        "M7-008",
+        "M7-010",
+        "M7-021"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Render only authorized discovery/marker data, scoped hazard and access rules, no later moderation feature or claim-management UI.",
+      "positive": "Filtered maps/markers and readable warning/access reasons; scoped controls only.",
+      "negative": "Private intel/spawn leak, unauthorized profile controls or later feature exposed.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/AP-01",
+      "parent": "G-M7",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-053",
+        "R-060",
+        "R-062",
+        "R-063",
+        "R-066"
+      ],
+      "work_ids": [
+        "M7P-G-M7-034-A",
+        "M7P-G-M7-035-A",
+        "M7P-G-M7-036-A"
+      ],
+      "review_ids": [
+        "M7P-G-M7-034-B",
+        "M7P-G-M7-035-B",
+        "M7P-G-M7-036-B"
+      ],
+      "case_candidates": [
+        "M7-001",
+        "M7-004",
+        "M7-005",
+        "M7-007",
+        "M7-012",
+        "M7-013",
+        "M7-016",
+        "M7-020"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Rerun earlier starter world, placement, conveyor, power and bounded conflict invariants; M7 expands only approved domains and preserves prior paid behavior.",
+      "positive": "Actual starter regression and scoped M7 changes pass without loss/duplication or unauthorized scope.",
+      "negative": "Failed M6 regression, unsupported controlled damage or altered starter recipe accepted.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/AP-02",
+      "parent": "G-M7",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-076",
+        "R-078",
+        "R-079",
+        "R-080",
+        "R-094",
+        "R-102",
+        "R-104",
+        "R-125",
+        "R-157",
+        "R-158"
+      ],
+      "work_ids": [
+        "M7P-G-M7-034-A",
+        "M7P-G-M7-036-A"
+      ],
+      "review_ids": [
+        "M7P-G-M7-034-B",
+        "M7P-G-M7-036-B"
+      ],
+      "case_candidates": [
+        "M7-003",
+        "M7-004",
+        "M7-005",
+        "M7-006",
+        "M7-012",
+        "M7-018",
+        "M7-022"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Joint item/power/fluid graph and storage integration, authoritative typed routing, bounded queues, losses and actionable state; no waveform or particle simulation.",
+      "positive": "Every item, energy and volume reconciles under blockage, priority, outage, removal and restart; actual diagnostics.",
+      "negative": "Free energy, cross-type flow, hidden overflow, missing critical receipt or unclear blocked state fails.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/AP-03",
+      "parent": "G-M7",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-081",
+        "R-122",
+        "R-123",
+        "R-124",
+        "R-128"
+      ],
+      "work_ids": [
+        "M7P-G-M7-034-A",
+        "M7P-G-M7-035-A",
+        "M7P-G-M7-036-A"
+      ],
+      "review_ids": [
+        "M7P-G-M7-034-B",
+        "M7P-G-M7-035-B",
+        "M7P-G-M7-036-B"
+      ],
+      "case_candidates": [
+        "M7-011",
+        "M7-012",
+        "M7-014",
+        "M7-018",
+        "M7-021",
+        "M7-022"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Road vehicle, cargo, depot and alternative route proof; retain future rail and advanced profile exposure as later obligations.",
+      "positive": "Paid fuel, cargo owner, wear, recovery and alternate routes reconcile; no compulsory escort in current scope.",
+      "negative": "Free transit, duplicate cargo, inaccessible route, advanced rail/claims or unapproved exposure admitted.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/AP-04",
+      "parent": "G-M7",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-082",
+        "R-083",
+        "R-131",
+        "R-146",
+        "R-163",
+        "R-165",
+        "R-167"
+      ],
+      "work_ids": [
+        "M7P-G-M7-035-A",
+        "M7P-G-M7-036-A"
+      ],
+      "review_ids": [
+        "M7P-G-M7-035-B",
+        "M7P-G-M7-036-B"
+      ],
+      "case_candidates": [
+        "M7-007",
+        "M7-008",
+        "M7-012",
+        "M7-018",
+        "M7-021"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Joint world/region/terrain, public alternate access and optional survey/POI integration; later claim governance remains outside scope.",
+      "positive": "Accepted seeds and failed seeds retained, durable region/POI state, traversable alternatives and private intel protection.",
+      "negative": "Silent reroll, unreachable essential, dual owner, invalid terrain or intel leak fails.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/AP-05",
+      "parent": "G-M7",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-095",
+        "R-110",
+        "R-129",
+        "R-130",
+        "R-132",
+        "R-133",
+        "R-134",
+        "R-136",
+        "R-139",
+        "R-166"
+      ],
+      "work_ids": [
+        "M7P-G-M7-035-A",
+        "M7P-G-M7-036-A"
+      ],
+      "review_ids": [
+        "M7P-G-M7-035-B",
+        "M7P-G-M7-036-B"
+      ],
+      "case_candidates": [
+        "M7-009",
+        "M7-010",
+        "M7-015",
+        "M7-017",
+        "M7-019",
+        "M7-021"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Integrated habitat, bounded fauna, warning/mitigation, local incidents and starter equipment recovery; no obligatory combat or hidden survival tax.",
+      "positive": "Readable threats, lawful countermeasure/alternate route, bounded counts/propagation, restart and exact charge/condition recovery.",
+      "negative": "Unwarned harm, unavoidable gear lock, unbounded incident or duplicated creature/reward fails.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/AP-06",
+      "parent": "G-M7",
+      "milestone": "M7",
+      "classification": "integration_or_interface_obligation",
+      "requirements": [
+        "R-106",
+        "R-115",
+        "R-116",
+        "R-117",
+        "R-118",
+        "R-119",
+        "R-120",
+        "R-159"
+      ],
+      "work_ids": [
+        "M7P-G-M7-034-A",
+        "M7P-G-M7-035-A",
+        "M7P-G-M7-036-A"
+      ],
+      "review_ids": [
+        "M7P-G-M7-034-B",
+        "M7P-G-M7-035-B",
+        "M7P-G-M7-036-B"
+      ],
+      "case_candidates": [
+        "M7-001",
+        "M7-002",
+        "M7-013",
+        "M7-016",
+        "M7-019",
+        "M7-020",
+        "M7-022"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "Integrated paid research and construction/blueprint/support/repair progression; preserve scope-specific knowledge, no later society authority assumption.",
+      "positive": "Legal paid unlock and build chain, exact reservation, refunds and durable bounded support; solo/absent member viability.",
+      "negative": "Free unlock/material, unsupported geometry, duplicate refund or compulsory leader/membership lock fails.",
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/AP-07",
+      "parent": "G-M7",
+      "milestone": "M7",
+      "classification": "later_phase_obligation",
+      "requirements": [
+        "R-126"
+      ],
+      "work_ids": [
+        "M7P-G-M7-036-A"
+      ],
+      "review_ids": [
+        "M7P-G-M7-036-B"
+      ],
+      "case_candidates": [
+        "M7-011",
+        "M7-012",
+        "M7-022"
+      ],
+      "case_role": "Candidate local/integrated applicability; original registered owners and oracles unchanged. Supplemental controls require explicit command binding.",
+      "scope": "M7 road logistics cannot certify M9 rail reservations or station safety; require scope exclusion and preserve later rail owner.",
+      "positive": "Only approved road/vehicle logistics admitted, rail proof remains later.",
+      "negative": "Rail block/consist functionality enters M7 or receives premature acceptance.",
+      "status": "candidate_not_accepted"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "WP-F-014/R-063",
+      "parent": "WP-F-014",
+      "requirement": "R-063",
+      "statement": "Placement preview, terrain/collision/range/permission checks, charge once at commit and explicit dismantle refund",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/62"
+      },
+      "group": "WP-F-014/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [
+        "WP-F-005"
+      ],
+      "registered_case_ids": [
+        "M6-007",
+        "M7-001",
+        "M7-013"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-014/R-066",
+      "parent": "WP-F-014",
+      "requirement": "R-066",
+      "statement": "Controlled conflict: exposed non-core asset, one damage source and charged repair, authority/range/cooldown/permission validation, readable feedback, no unrestricted core or unattended inventory destruction; separate arena fallback",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/65"
+      },
+      "group": "WP-F-014/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-012",
+        "G-M6"
+      ],
+      "registered_case_ids": [
+        "M6-017",
+        "M7-001",
+        "M8-003",
+        "M8-004"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-015/R-098",
+      "parent": "WP-F-015",
+      "requirement": "R-098",
+      "statement": "POIs provide information/resources/routes/choices; essential acquisition alternatives, readable depletion/renewal, remote deposits justify transport; no irreversible monopolies",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/97"
+      },
+      "group": "WP-F-015/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-020",
+        "WP-F-021",
+        "G-M7"
+      ],
+      "registered_case_ids": [
+        "M7-018"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-015/R-135",
+      "parent": "WP-F-015",
+      "requirement": "R-135",
+      "statement": "Optional wildlife rewards and explicit habitat recovery; durable server-side drop events; no passive extinction or chunk reload farming; bounded rare events",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/134"
+      },
+      "group": "WP-F-015/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-022",
+        "G-M7"
+      ],
+      "registered_case_ids": [
+        "M7-017",
+        "M7-018"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-015/R-164",
+      "parent": "WP-F-015",
+      "requirement": "R-164",
+      "statement": "Biome diversity has meaningful advantages and constraints; one compact M6 biome; no essential resource exclusively inaccessible by biome, multiple regions or alternative acquisition",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/163"
+      },
+      "group": "WP-F-015/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-020",
+        "G-M7"
+      ],
+      "registered_case_ids": [
+        "M7-021"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-015/R-099",
+      "parent": "WP-F-015",
+      "requirement": "R-099",
+      "statement": "Items should have strategic identity/multiple uses where practical; economy monitors sources/sinks, hoarding, exhaustion and shortage; avoid arbitrary taxes",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/98"
+      },
+      "group": "WP-F-015/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-016",
+        "G-M7"
+      ],
+      "registered_case_ids": [
+        "M7-018"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-015/R-101",
+      "parent": "WP-F-015",
+      "requirement": "R-101",
+      "statement": "Manual crafting supports starter/emergency not bulk optimal; each machine family distinct purpose; recipes define stable ID/version, quantities, duration, power, compatibility, unlock, waste and validation",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/100"
+      },
+      "group": "WP-F-015/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-006",
+        "WP-F-007",
+        "WP-F-016"
+      ],
+      "registered_case_ids": [
+        "M9-010"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-015/R-153",
+      "parent": "WP-F-015",
+      "requirement": "R-153",
+      "statement": "Essential resources sustainable and legible; useful automation, geography and bottlenecks without grind or monopoly; authoritative and auditable data-driven recipes",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/152"
+      },
+      "group": "WP-F-015/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-016",
+        "G-M7",
+        "G-M9"
+      ],
+      "registered_case_ids": [
+        "M7-022"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-015/R-156",
+      "parent": "WP-F-015",
+      "requirement": "R-156",
+      "statement": "Recipe definitions specify versions, integer quantities, outputs/byproducts, duration, compatibility, energy, unlock, category and balance metadata; atomic reservation and no free positive cycle",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/155"
+      },
+      "group": "WP-F-015/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-301",
+        "WP-F-016"
+      ],
+      "registered_case_ids": [
+        "M7-022"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-015/R-160",
+      "parent": "WP-F-015",
+      "requirement": "R-160",
+      "statement": "Measure sources/sinks, stocks, depletion, utilization, throughput, concentration and exchange; balance graph validates unreachable inputs, unlocks, positive cycles, waste and bootstrap depth",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/159"
+      },
+      "group": "WP-F-015/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-016",
+        "G-M7"
+      ],
+      "registered_case_ids": [
+        "M7-022"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-015/R-118",
+      "parent": "WP-F-015",
+      "requirement": "R-118",
+      "statement": "Material tiers offer tradeoffs in support/resistance, cost and repair; early safe shelter remains viable",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/117"
+      },
+      "group": "WP-F-015/AP-03",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-014"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-015/R-139",
+      "parent": "WP-F-015",
+      "requirement": "R-139",
+      "statement": "Equipment has role, material, inventory, cost, visibility and condition tradeoffs, no universal tier advantage; status effects readable, bounded and treatable",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/138"
+      },
+      "group": "WP-F-015/AP-03",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-002",
+        "WP-F-027"
+      ],
+      "registered_case_ids": [
+        "M8-007",
+        "M7-019",
+        "M7-020"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-015/R-161",
+      "parent": "WP-F-015",
+      "requirement": "R-161",
+      "statement": "Verify solo and small groups, alternate essential access, short-session improvement, transaction integrity and clear bottlenecks; keep open decisions evidence-based",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/160"
+      },
+      "group": "WP-F-015/AP-04",
+      "classification": "crosscutting_planning_or_evidence_control",
+      "registered_direct_parents": [
+        "G-M6",
+        "G-M7",
+        "G-M9"
+      ],
+      "registered_case_ids": [
+        "M6-030",
+        "M7-022",
+        "M9-013"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/R-039",
+      "parent": "WP-F-016",
+      "requirement": "R-039",
+      "statement": "Asset manifest includes canonical ownership, source/output hashes, dimensions/budget, provenance, permitted use and revision",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/38"
+      },
+      "group": "WP-F-016/AP-01",
+      "classification": "crosscutting_planning_or_evidence_control",
+      "registered_direct_parents": [],
+      "registered_case_ids": [
+        "POT-07",
+        "M9-008"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/R-043",
+      "parent": "WP-F-016",
+      "requirement": "R-043",
+      "statement": "Require complete mandatory content/locale/rights and operations evidence",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/42"
+      },
+      "group": "WP-F-016/AP-01",
+      "classification": "crosscutting_planning_or_evidence_control",
+      "registered_direct_parents": [],
+      "registered_case_ids": [
+        "REL-001"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/R-047",
+      "parent": "WP-F-016",
+      "requirement": "R-047",
+      "statement": "Versioned machine-readable registry rejects orphan IDs, cycles, contradictions, missing tests, scope, rights and placeholder gaps",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/46"
+      },
+      "group": "WP-F-016/AP-01",
+      "classification": "crosscutting_planning_or_evidence_control",
+      "registered_direct_parents": [],
+      "registered_case_ids": [
+        "PLAN-CASE-02"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/R-057",
+      "parent": "WP-F-016",
+      "requirement": "R-057",
+      "statement": "Small M6 industrial item catalog: six candidate raw and six manufactured IDs; water optional not industrial fluid; recipe quantities data-defined",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/56"
+      },
+      "group": "WP-F-016/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-301",
+        "WP-F-004"
+      ],
+      "registered_case_ids": [
+        "M6-001",
+        "M6-005",
+        "M6-006"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/R-068",
+      "parent": "WP-F-016",
+      "requirement": "R-068",
+      "statement": "Persist identity/position, inventory/equipment, structures/owners, jobs/buffers, power/topology/fuel, deposits, permissions and world/version metadata through durable transaction interface",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/67"
+      },
+      "group": "WP-F-016/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-402",
+        "WP-F-011"
+      ],
+      "registered_case_ids": [
+        "M6-019",
+        "M6-020",
+        "POT-05"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/R-169",
+      "parent": "WP-F-016",
+      "requirement": "R-169",
+      "statement": "Seed/version/content/region metadata, terrain deltas, depletion, POI, ownership and environmental state persist; generator update never silently regenerates existing region",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/168"
+      },
+      "group": "WP-F-016/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-401",
+        "WP-402"
+      ],
+      "registered_case_ids": [
+        "M7-021"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/R-098",
+      "parent": "WP-F-016",
+      "requirement": "R-098",
+      "statement": "POIs provide information/resources/routes/choices; essential acquisition alternatives, readable depletion/renewal, remote deposits justify transport; no irreversible monopolies",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/97"
+      },
+      "group": "WP-F-016/AP-03",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-020",
+        "WP-F-021",
+        "G-M7"
+      ],
+      "registered_case_ids": [
+        "M7-018"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/R-135",
+      "parent": "WP-F-016",
+      "requirement": "R-135",
+      "statement": "Optional wildlife rewards and explicit habitat recovery; durable server-side drop events; no passive extinction or chunk reload farming; bounded rare events",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/134"
+      },
+      "group": "WP-F-016/AP-03",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-022",
+        "G-M7"
+      ],
+      "registered_case_ids": [
+        "M7-017",
+        "M7-018"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/R-164",
+      "parent": "WP-F-016",
+      "requirement": "R-164",
+      "statement": "Biome diversity has meaningful advantages and constraints; one compact M6 biome; no essential resource exclusively inaccessible by biome, multiple regions or alternative acquisition",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/163"
+      },
+      "group": "WP-F-016/AP-03",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-020",
+        "G-M7"
+      ],
+      "registered_case_ids": [
+        "M7-021"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/R-118",
+      "parent": "WP-F-016",
+      "requirement": "R-118",
+      "statement": "Material tiers offer tradeoffs in support/resistance, cost and repair; early safe shelter remains viable",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/117"
+      },
+      "group": "WP-F-016/AP-04",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-014"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/R-119",
+      "parent": "WP-F-016",
+      "requirement": "R-119",
+      "statement": "Versioned reusable blueprints support authorized sharing, safe rotation/mirroring, bounded bulk commit/cancel, migration and nonfunctional ghosts; never bypass checks",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/118"
+      },
+      "group": "WP-F-016/AP-04",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-014"
+      ],
+      "registered_case_ids": [
+        "M7-016"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/R-139",
+      "parent": "WP-F-016",
+      "requirement": "R-139",
+      "statement": "Equipment has role, material, inventory, cost, visibility and condition tradeoffs, no universal tier advantage; status effects readable, bounded and treatable",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/138"
+      },
+      "group": "WP-F-016/AP-04",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-002",
+        "WP-F-027"
+      ],
+      "registered_case_ids": [
+        "M8-007",
+        "M7-019",
+        "M7-020"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/R-159",
+      "parent": "WP-F-016",
+      "requirement": "R-159",
+      "statement": "Research inputs relate to technology, industry and exploration, with personal/group/settlement ownership; no mandatory trivial repetition or member-presence lock",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/158"
+      },
+      "group": "WP-F-016/AP-04",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-015",
+        "WP-F-025"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/R-083",
+      "parent": "WP-F-016",
+      "requirement": "R-083",
+      "statement": "Heightfield/localized deposits, versioned terrain deltas; explicit migration or compatibility, no silent regeneration; voxel only after evidence",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/82"
+      },
+      "group": "WP-F-016/AP-05",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-401",
+        "WP-F-020"
+      ],
+      "registered_case_ids": [
+        "POT-04",
+        "M7-007",
+        "M7-008"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/R-131",
+      "parent": "WP-F-016",
+      "requirement": "R-131",
+      "statement": "Versioned biome/habitat definitions combine terrain, weather, resources, species, hazards, mobility, construction and POIs; blended boundaries, stable generation/migration",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/130"
+      },
+      "group": "WP-F-016/AP-05",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-020"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-016/R-161",
+      "parent": "WP-F-016",
+      "requirement": "R-161",
+      "statement": "Verify solo and small groups, alternate essential access, short-session improvement, transaction integrity and clear bottlenecks; keep open decisions evidence-based",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/160"
+      },
+      "group": "WP-F-016/AP-06",
+      "classification": "crosscutting_planning_or_evidence_control",
+      "registered_direct_parents": [
+        "G-M6",
+        "G-M7",
+        "G-M9"
+      ],
+      "registered_case_ids": [
+        "M6-030",
+        "M7-022",
+        "M9-013"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-017/R-060",
+      "parent": "WP-F-017",
+      "requirement": "R-060",
+      "statement": "Directional authoritative conveyor, no inventory creation/destruction, backpressure and deterministic removal, test network boundary",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/59"
+      },
+      "group": "WP-F-017/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [
+        "WP-302",
+        "WP-F-007"
+      ],
+      "registered_case_ids": [
+        "M6-010",
+        "M6-026",
+        "POT-03"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-018/R-062",
+      "parent": "WP-F-018",
+      "requirement": "R-062",
+      "statement": "Single connected generator network, defined demand and shedding, visible status and preserved inventory; no AC/voltage simulation",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/61"
+      },
+      "group": "WP-F-018/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [
+        "WP-303",
+        "WP-F-008"
+      ],
+      "registered_case_ids": [
+        "M6-012"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-018/R-155",
+      "parent": "WP-F-018",
+      "requirement": "R-155",
+      "statement": "Starter manual bootstrap then fuel smelter, generator, extractor, assembler, conveyors; identify bottleneck and expand visibly; compare passive/powered belts",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/154"
+      },
+      "group": "WP-F-018/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [
+        "WP-F-006",
+        "WP-F-007",
+        "WP-F-008",
+        "WP-F-009"
+      ],
+      "registered_case_ids": [
+        "M6-030"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-019/R-098",
+      "parent": "WP-F-019",
+      "requirement": "R-098",
+      "statement": "POIs provide information/resources/routes/choices; essential acquisition alternatives, readable depletion/renewal, remote deposits justify transport; no irreversible monopolies",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/97"
+      },
+      "group": "WP-F-019/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-020",
+        "WP-F-021",
+        "G-M7"
+      ],
+      "registered_case_ids": [
+        "M7-018"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-019/R-135",
+      "parent": "WP-F-019",
+      "requirement": "R-135",
+      "statement": "Optional wildlife rewards and explicit habitat recovery; durable server-side drop events; no passive extinction or chunk reload farming; bounded rare events",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/134"
+      },
+      "group": "WP-F-019/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-022",
+        "G-M7"
+      ],
+      "registered_case_ids": [
+        "M7-017",
+        "M7-018"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-019/R-164",
+      "parent": "WP-F-019",
+      "requirement": "R-164",
+      "statement": "Biome diversity has meaningful advantages and constraints; one compact M6 biome; no essential resource exclusively inaccessible by biome, multiple regions or alternative acquisition",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/163"
+      },
+      "group": "WP-F-019/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-020",
+        "G-M7"
+      ],
+      "registered_case_ids": [
+        "M7-021"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-019/R-099",
+      "parent": "WP-F-019",
+      "requirement": "R-099",
+      "statement": "Items should have strategic identity/multiple uses where practical; economy monitors sources/sinks, hoarding, exhaustion and shortage; avoid arbitrary taxes",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/98"
+      },
+      "group": "WP-F-019/AP-02",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [
+        "WP-F-016",
+        "G-M7"
+      ],
+      "registered_case_ids": [
+        "M7-018"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-019/R-153",
+      "parent": "WP-F-019",
+      "requirement": "R-153",
+      "statement": "Essential resources sustainable and legible; useful automation, geography and bottlenecks without grind or monopoly; authoritative and auditable data-driven recipes",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/152"
+      },
+      "group": "WP-F-019/AP-02",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [
+        "WP-F-016",
+        "G-M7",
+        "G-M9"
+      ],
+      "registered_case_ids": [
+        "M7-022"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-019/R-106",
+      "parent": "WP-F-019",
+      "requirement": "R-106",
+      "statement": "Technology progression expands capability with viable alternative routes; research uses relevant goods/data/samples; shared knowledge survives member absence; endgame expands regional coordination",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/105"
+      },
+      "group": "WP-F-019/AP-03",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-015",
+        "WP-F-033"
+      ],
+      "registered_case_ids": [
+        "M8-006",
+        "M9-010",
+        "M9-013"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-019/R-159",
+      "parent": "WP-F-019",
+      "requirement": "R-159",
+      "statement": "Research inputs relate to technology, industry and exploration, with personal/group/settlement ownership; no mandatory trivial repetition or member-presence lock",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/158"
+      },
+      "group": "WP-F-019/AP-03",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-015",
+        "WP-F-025"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-019/R-118",
+      "parent": "WP-F-019",
+      "requirement": "R-118",
+      "statement": "Material tiers offer tradeoffs in support/resistance, cost and repair; early safe shelter remains viable",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/117"
+      },
+      "group": "WP-F-019/AP-04",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-014"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-019/R-139",
+      "parent": "WP-F-019",
+      "requirement": "R-139",
+      "statement": "Equipment has role, material, inventory, cost, visibility and condition tradeoffs, no universal tier advantage; status effects readable, bounded and treatable",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/138"
+      },
+      "group": "WP-F-019/AP-04",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-002",
+        "WP-F-027"
+      ],
+      "registered_case_ids": [
+        "M8-007",
+        "M7-019",
+        "M7-020"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-019/R-161",
+      "parent": "WP-F-019",
+      "requirement": "R-161",
+      "statement": "Verify solo and small groups, alternate essential access, short-session improvement, transaction integrity and clear bottlenecks; keep open decisions evidence-based",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/160"
+      },
+      "group": "WP-F-019/AP-05",
+      "classification": "crosscutting_planning_or_evidence_control",
+      "registered_direct_parents": [
+        "G-M6",
+        "G-M7",
+        "G-M9"
+      ],
+      "registered_case_ids": [
+        "M6-030",
+        "M7-022",
+        "M9-013"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-020/R-146",
+      "parent": "WP-F-020",
+      "requirement": "R-146",
+      "statement": "Bounded registered cores and outposts, visible claim rules and public access; no monopoly/obstruction or daily upkeep, profile changes explicit and disclosed before joining",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/145"
+      },
+      "group": "WP-F-020/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-025",
+        "WP-F-028"
+      ],
+      "registered_case_ids": [
+        "M8-010"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-020/R-163",
+      "parent": "WP-F-020",
+      "requirement": "R-163",
+      "statement": "Logical regions independent of render tiles; benchmark granularities; explicit unloaded/active/warm/dormant/loading state and single-owner transitions",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/162"
+      },
+      "group": "WP-F-020/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-401",
+        "WP-403"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-020/R-165",
+      "parent": "WP-F-020",
+      "requirement": "R-165",
+      "statement": "Survey conveys approximate deposit type/location/depth/grade/difficulty/confidence; terrain slopes, wetness, elevation and bounded persistent changes govern traversal and buildability",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/164"
+      },
+      "group": "WP-F-020/AP-03",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-014",
+        "WP-F-021"
+      ],
+      "registered_case_ids": [
+        "M7-021"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-020/R-167",
+      "parent": "WP-F-020",
+      "requirement": "R-167",
+      "statement": "POIs reusable templates with placement, loot budgets, interactions and localization; exploration capability progresses via tools and maps, private information protected",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/166"
+      },
+      "group": "WP-F-020/AP-03",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-021",
+        "WP-F-025"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-021/R-053",
+      "parent": "WP-F-021",
+      "requirement": "R-053",
+      "statement": "Benchmark region dimensions recorded; heightfield/authored terrain, accessible starter sources, remote deposit, at least two sites, landmark and optional ruin",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/52"
+      },
+      "group": "WP-F-021/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-401",
+        "WP-F-010",
+        "G-M6"
+      ],
+      "registered_case_ids": [
+        "M6-003",
+        "POT-04",
+        "M7-008"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-021/R-097",
+      "parent": "WP-F-021",
+      "requirement": "R-097",
+      "statement": "Bounded streamed frontier with meaningful terrain and resource separation; every biome benefit and challenge, not linear superiority",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/96"
+      },
+      "group": "WP-F-021/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-020",
+        "G-M7"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-021/R-162",
+      "parent": "WP-F-021",
+      "requirement": "R-162",
+      "statement": "World geography shapes industrial opportunity, constraints, travel, trade and alternate counterplay; bounded frontier setting and tone remain provisional",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/161"
+      },
+      "group": "WP-F-021/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-020",
+        "G-M9"
+      ],
+      "registered_case_ids": [
+        "M7-021"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-021/R-164",
+      "parent": "WP-F-021",
+      "requirement": "R-164",
+      "statement": "Biome diversity has meaningful advantages and constraints; one compact M6 biome; no essential resource exclusively inaccessible by biome, multiple regions or alternative acquisition",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/163"
+      },
+      "group": "WP-F-021/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-020",
+        "G-M7"
+      ],
+      "registered_case_ids": [
+        "M7-021"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-021/R-168",
+      "parent": "WP-F-021",
+      "requirement": "R-168",
+      "statement": "Spawn fairness considers resource distance, terrain, water where in scope, alternate routes, existing claims, camping and population; safe respawn protects private coordinates",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/167"
+      },
+      "group": "WP-F-021/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-002",
+        "WP-F-010",
+        "WP-F-020"
+      ],
+      "registered_case_ids": [
+        "M6-030",
+        "M7-021"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-021/R-082",
+      "parent": "WP-F-021",
+      "requirement": "R-082",
+      "statement": "Stable region IDs and versioned metadata; active/warm/dormant/unloaded state, stable persisted boundary endpoints, load-order independence with one side dormant",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/81"
+      },
+      "group": "WP-F-021/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-401",
+        "WP-403"
+      ],
+      "registered_case_ids": [
+        "POT-04",
+        "M7-008"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-021/R-083",
+      "parent": "WP-F-021",
+      "requirement": "R-083",
+      "statement": "Heightfield/localized deposits, versioned terrain deltas; explicit migration or compatibility, no silent regeneration; voxel only after evidence",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/82"
+      },
+      "group": "WP-F-021/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-401",
+        "WP-F-020"
+      ],
+      "registered_case_ids": [
+        "POT-04",
+        "M7-007",
+        "M7-008"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-021/R-131",
+      "parent": "WP-F-021",
+      "requirement": "R-131",
+      "statement": "Versioned biome/habitat definitions combine terrain, weather, resources, species, hazards, mobility, construction and POIs; blended boundaries, stable generation/migration",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/130"
+      },
+      "group": "WP-F-021/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-020"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-021/R-163",
+      "parent": "WP-F-021",
+      "requirement": "R-163",
+      "statement": "Logical regions independent of render tiles; benchmark granularities; explicit unloaded/active/warm/dormant/loading state and single-owner transitions",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/162"
+      },
+      "group": "WP-F-021/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-401",
+        "WP-403"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-021/R-169",
+      "parent": "WP-F-021",
+      "requirement": "R-169",
+      "statement": "Seed/version/content/region metadata, terrain deltas, depletion, POI, ownership and environmental state persist; generator update never silently regenerates existing region",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/168"
+      },
+      "group": "WP-F-021/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-401",
+        "WP-402"
+      ],
+      "registered_case_ids": [
+        "M7-021"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-021/R-170",
+      "parent": "WP-F-021",
+      "requirement": "R-170",
+      "statement": "Client presentation and simulation activation separate; relevant distant systems bounded; region boundaries preserve collision/ownership, logistics and state; test restart, surveying, comparable starts and alternate routes",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/169"
+      },
+      "group": "WP-F-021/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-403",
+        "WP-F-020",
+        "G-M7"
+      ],
+      "registered_case_ids": [
+        "M9-013"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-021/R-146",
+      "parent": "WP-F-021",
+      "requirement": "R-146",
+      "statement": "Bounded registered cores and outposts, visible claim rules and public access; no monopoly/obstruction or daily upkeep, profile changes explicit and disclosed before joining",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/145"
+      },
+      "group": "WP-F-021/AP-03",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-025",
+        "WP-F-028"
+      ],
+      "registered_case_ids": [
+        "M8-010"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-023/R-132",
+      "parent": "WP-F-023",
+      "requirement": "R-132",
+      "statement": "Bounded fauna state machine, local perception, disengagement and spawn eligibility/caps; no spawn in view or protected space, no reload duplication",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/131"
+      },
+      "group": "WP-F-023/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-022"
+      ],
+      "registered_case_ids": [
+        "M7-017"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-023/R-135",
+      "parent": "WP-F-023",
+      "requirement": "R-135",
+      "statement": "Optional wildlife rewards and explicit habitat recovery; durable server-side drop events; no passive extinction or chunk reload farming; bounded rare events",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/134"
+      },
+      "group": "WP-F-023/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-022",
+        "G-M7"
+      ],
+      "registered_case_ids": [
+        "M7-017",
+        "M7-018"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-023/R-136",
+      "parent": "WP-F-023",
+      "requirement": "R-136",
+      "statement": "Detailed active fauna only, dormant aggregate habitat/population, bounded deterministic catch-up, single owner and durable nests/regrowth/events/signatures through crash",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/135"
+      },
+      "group": "WP-F-023/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-403",
+        "WP-F-022"
+      ],
+      "registered_case_ids": [
+        "M7-015",
+        "M7-017",
+        "M7-018"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-024/R-082",
+      "parent": "WP-F-024",
+      "requirement": "R-082",
+      "statement": "Stable region IDs and versioned metadata; active/warm/dormant/unloaded state, stable persisted boundary endpoints, load-order independence with one side dormant",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/81"
+      },
+      "group": "WP-F-024/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-401",
+        "WP-403"
+      ],
+      "registered_case_ids": [
+        "POT-04",
+        "M7-008"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-F-024/R-126",
+      "parent": "WP-F-024",
+      "requirement": "R-126",
+      "statement": "Rail block reservations, visible junction/braking/length, bounded station buffers, safe stopping and durable single-owner cross-region train state",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/125"
+      },
+      "group": "WP-F-024/AP-02",
+      "classification": "later_phase_obligation",
+      "registered_direct_parents": [
+        "WP-F-030"
+      ],
+      "registered_case_ids": [
+        "M9-011",
+        "M9-012"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-ART/R-038",
+      "parent": "WP-M7-ART",
+      "requirement": "R-038",
+      "statement": "Asset pipeline requires editable source, technical validation, import, runtime inspection and independent review by family",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/37"
+      },
+      "group": "WP-M7-ART/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [],
+      "registered_case_ids": [
+        "POT-07",
+        "M9-008"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-ART/R-039",
+      "parent": "WP-M7-ART",
+      "requirement": "R-039",
+      "statement": "Asset manifest includes canonical ownership, source/output hashes, dimensions/budget, provenance, permitted use and revision",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/38"
+      },
+      "group": "WP-M7-ART/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [],
+      "registered_case_ids": [
+        "POT-07",
+        "M9-008"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-ART/R-040",
+      "parent": "WP-M7-ART",
+      "requirement": "R-040",
+      "statement": "Capture and profile all representative scenes; use accepted scenes as regression baselines",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/39"
+      },
+      "group": "WP-M7-ART/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [],
+      "registered_case_ids": [
+        "POT-07",
+        "M9-008",
+        "REL-003"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-ART/R-042",
+      "parent": "WP-M7-ART",
+      "requirement": "R-042",
+      "statement": "Evaluate polish across multiple quality dimensions, not only technical correctness",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/41"
+      },
+      "group": "WP-M7-ART/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [],
+      "registered_case_ids": [
+        "POT-07",
+        "M9-008",
+        "M9-009"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-ART/R-112",
+      "parent": "WP-M7-ART",
+      "requirement": "R-112",
+      "statement": "Grounded industrial sci-fi; prioritize function, resources, navigation, characters, atmosphere then effects; audible machine state and distant aggregation",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/111"
+      },
+      "group": "WP-M7-ART/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [
+        "WP-503",
+        "WP-504",
+        "WP-F-034"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-AUDIO/R-038",
+      "parent": "WP-M7-AUDIO",
+      "requirement": "R-038",
+      "statement": "Asset pipeline requires editable source, technical validation, import, runtime inspection and independent review by family",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/37"
+      },
+      "group": "WP-M7-AUDIO/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [],
+      "registered_case_ids": [
+        "POT-07",
+        "M9-008"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-AUDIO/R-039",
+      "parent": "WP-M7-AUDIO",
+      "requirement": "R-039",
+      "statement": "Asset manifest includes canonical ownership, source/output hashes, dimensions/budget, provenance, permitted use and revision",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/38"
+      },
+      "group": "WP-M7-AUDIO/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [],
+      "registered_case_ids": [
+        "POT-07",
+        "M9-008"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-AUDIO/R-040",
+      "parent": "WP-M7-AUDIO",
+      "requirement": "R-040",
+      "statement": "Capture and profile all representative scenes; use accepted scenes as regression baselines",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/39"
+      },
+      "group": "WP-M7-AUDIO/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [],
+      "registered_case_ids": [
+        "POT-07",
+        "M9-008",
+        "REL-003"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-AUDIO/R-042",
+      "parent": "WP-M7-AUDIO",
+      "requirement": "R-042",
+      "statement": "Evaluate polish across multiple quality dimensions, not only technical correctness",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/41"
+      },
+      "group": "WP-M7-AUDIO/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [],
+      "registered_case_ids": [
+        "POT-07",
+        "M9-008",
+        "M9-009"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-AUDIO/R-112",
+      "parent": "WP-M7-AUDIO",
+      "requirement": "R-112",
+      "statement": "Grounded industrial sci-fi; prioritize function, resources, navigation, characters, atmosphere then effects; audible machine state and distant aggregation",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/111"
+      },
+      "group": "WP-M7-AUDIO/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [
+        "WP-503",
+        "WP-504",
+        "WP-F-034"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-UX/R-067",
+      "parent": "WP-M7-UX",
+      "requirement": "R-067",
+      "statement": "M6 required UI covers HUD, interaction/errors, inventory/hotbar, crafting, build, machine, storage, power, belt, minimal permissions, connection and admin save/restart",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/66"
+      },
+      "group": "WP-M7-UX/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [
+        "WP-F-009",
+        "WP-F-013",
+        "WP-M6-UX",
+        "G-M6"
+      ],
+      "registered_case_ids": [
+        "M6-013",
+        "M6-021",
+        "M6-027",
+        "M9-007",
+        "M10-005"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-UX/R-075",
+      "parent": "WP-M7-UX",
+      "requirement": "R-075",
+      "statement": "Enforce stacks, nonnegative quantities, atomic transfers, single ownership, auditable consumption, idempotent requests and reconciled UI",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/74"
+      },
+      "group": "WP-M7-UX/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [
+        "WP-301",
+        "WP-F-004"
+      ],
+      "registered_case_ids": [
+        "M9-007"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-UX/R-094",
+      "parent": "WP-M7-UX",
+      "requirement": "R-094",
+      "statement": "Inventory pressure eases via logistics; explicit stack limits, quick access, no silent overflow, authoritative transfers; weight/volume only if justified",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/93"
+      },
+      "group": "WP-M7-UX/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [
+        "WP-F-004",
+        "WP-F-017"
+      ],
+      "registered_case_ids": [
+        "M6-029"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-UX/R-102",
+      "parent": "WP-M7-UX",
+      "requirement": "R-102",
+      "statement": "Automation predictable and inspectable; diagnose six machine states and route/buffer/storage/connection/permission issues in game; storage exposes capacity and access",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/101"
+      },
+      "group": "WP-M7-UX/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [
+        "WP-F-009",
+        "WP-F-017"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-UX/R-111",
+      "parent": "WP-M7-UX",
+      "requirement": "R-111",
+      "statement": "Normal factory diagnosis in-game; essential panels and plain actionable state language; remaps/FOV/sensitivity/scale/captions/configurable audio/reduced motion and redundant cues",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/110"
+      },
+      "group": "WP-M7-UX/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [
+        "WP-F-013",
+        "WP-F-034"
+      ],
+      "registered_case_ids": [
+        "M10-005"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-UX/R-113",
+      "parent": "WP-M7-UX",
+      "requirement": "R-113",
+      "statement": "Teach one complete production chain; concise authorized re-entry summary and loss recovery; events not daily attendance or exclusive permanent rewards",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/112"
+      },
+      "group": "WP-M7-UX/AP-01",
+      "classification": "local_partial_obligation",
+      "registered_direct_parents": [
+        "WP-F-013",
+        "WP-F-034",
+        "G-M9"
+      ],
+      "registered_case_ids": [
+        "M9-013"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-UX/R-142",
+      "parent": "WP-M7-UX",
+      "requirement": "R-142",
+      "statement": "Audit events, report harassment, protect privacy, validate group/gear imbalance; profile rules disclosed and high-risk/custom limited; no mandatory advanced combat in M6",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/141"
+      },
+      "group": "WP-M7-UX/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-028",
+        "WP-F-029",
+        "G-M6"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "WP-M7-UX/R-167",
+      "parent": "WP-M7-UX",
+      "requirement": "R-167",
+      "statement": "POIs reusable templates with placement, loot budgets, interactions and localization; exploration capability progresses via tools and maps, private information protected",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/166"
+      },
+      "group": "WP-M7-UX/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-021",
+        "WP-F-025"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-053",
+      "parent": "G-M7",
+      "requirement": "R-053",
+      "statement": "Benchmark region dimensions recorded; heightfield/authored terrain, accessible starter sources, remote deposit, at least two sites, landmark and optional ruin",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/52"
+      },
+      "group": "G-M7/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-401",
+        "WP-F-010",
+        "G-M6"
+      ],
+      "registered_case_ids": [
+        "M6-003",
+        "POT-04",
+        "M7-008"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-060",
+      "parent": "G-M7",
+      "requirement": "R-060",
+      "statement": "Directional authoritative conveyor, no inventory creation/destruction, backpressure and deterministic removal, test network boundary",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/59"
+      },
+      "group": "G-M7/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-302",
+        "WP-F-007"
+      ],
+      "registered_case_ids": [
+        "M6-010",
+        "M6-026",
+        "POT-03"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-062",
+      "parent": "G-M7",
+      "requirement": "R-062",
+      "statement": "Single connected generator network, defined demand and shedding, visible status and preserved inventory; no AC/voltage simulation",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/61"
+      },
+      "group": "G-M7/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-303",
+        "WP-F-008"
+      ],
+      "registered_case_ids": [
+        "M6-012"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-063",
+      "parent": "G-M7",
+      "requirement": "R-063",
+      "statement": "Placement preview, terrain/collision/range/permission checks, charge once at commit and explicit dismantle refund",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/62"
+      },
+      "group": "G-M7/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-005"
+      ],
+      "registered_case_ids": [
+        "M6-007",
+        "M7-001",
+        "M7-013"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-066",
+      "parent": "G-M7",
+      "requirement": "R-066",
+      "statement": "Controlled conflict: exposed non-core asset, one damage source and charged repair, authority/range/cooldown/permission validation, readable feedback, no unrestricted core or unattended inventory destruction; separate arena fallback",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/65"
+      },
+      "group": "G-M7/AP-01",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-012",
+        "G-M6"
+      ],
+      "registered_case_ids": [
+        "M6-017",
+        "M7-001",
+        "M8-003",
+        "M8-004"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-076",
+      "parent": "G-M7",
+      "requirement": "R-076",
+      "statement": "Use suitable hybrid graph/buffer representations instead of independently replicated every-item entities; bound queues and never silently drop critical transactions",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/75"
+      },
+      "group": "G-M7/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-302",
+        "WP-501",
+        "WP-F-017"
+      ],
+      "registered_case_ids": [
+        "POT-03",
+        "POT-06",
+        "M7-004",
+        "M10-004"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-078",
+      "parent": "G-M7",
+      "requirement": "R-078",
+      "statement": "Conveyor graph has lane capacity/rate, junctions, connect/disconnect, block/unblock, removal, serialization and cross-region links; invalidate affected portions where practical",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/77"
+      },
+      "group": "G-M7/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-403",
+        "WP-F-007",
+        "WP-F-017"
+      ],
+      "registered_case_ids": [
+        "M7-004"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-079",
+      "parent": "G-M7",
+      "requirement": "R-079",
+      "statement": "Logical electrical graph generation/demand/capacity/storage/priority, event-driven topology/load updates; no waveform emulation",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/78"
+      },
+      "group": "G-M7/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-303",
+        "WP-F-018"
+      ],
+      "registered_case_ids": [
+        "M7-005"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-080",
+      "parent": "G-M7",
+      "requirement": "R-080",
+      "statement": "Fluid network uses typed volume/throughput not particle simulation; mixing/pressure/loss only if justified",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/79"
+      },
+      "group": "G-M7/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-019"
+      ],
+      "registered_case_ids": [
+        "M7-006"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-094",
+      "parent": "G-M7",
+      "requirement": "R-094",
+      "statement": "Inventory pressure eases via logistics; explicit stack limits, quick access, no silent overflow, authoritative transfers; weight/volume only if justified",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/93"
+      },
+      "group": "G-M7/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-004",
+        "WP-F-017"
+      ],
+      "registered_case_ids": [
+        "M6-029"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-102",
+      "parent": "G-M7",
+      "requirement": "R-102",
+      "statement": "Automation predictable and inspectable; diagnose six machine states and route/buffer/storage/connection/permission issues in game; storage exposes capacity and access",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/101"
+      },
+      "group": "G-M7/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-009",
+        "WP-F-017"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-104",
+      "parent": "G-M7",
+      "requirement": "R-104",
+      "statement": "Power is strategic, understandable, connected supply/demand/storage/priority/fuel; stage generation, renewable and remote networks, no gratuitous cable complexity",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/103"
+      },
+      "group": "G-M7/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-008",
+        "WP-F-018"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-125",
+      "parent": "G-M7",
+      "requirement": "R-125",
+      "statement": "Utilities share coherent integration but distinct item/fluid/power semantics; deterministic routing, typed flow, bounded capacity, visible failures and atomic removal",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/124"
+      },
+      "group": "G-M7/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-017",
+        "WP-F-018",
+        "WP-F-019"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-157",
+      "parent": "G-M7",
+      "requirement": "R-157",
+      "statement": "Each machine family solves distinct gameplay problem; scope progression explicit; logistics stack capacity, permissions, filters and no silent overflow; deterministic backpressure and removal",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/156"
+      },
+      "group": "G-M7/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-016",
+        "WP-F-017"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-158",
+      "parent": "G-M7",
+      "requirement": "R-158",
+      "statement": "Power capacity/storage/priority and documented shedding; fluids after first playable, typed volume with explicit mixing/overflow; no waveform or particle requirement",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/157"
+      },
+      "group": "G-M7/AP-02",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-018",
+        "WP-F-019"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-081",
+      "parent": "G-M7",
+      "requirement": "R-081",
+      "statement": "Road and rail use separately justified replication/simulation strategies; presentation does not own cargo",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/80"
+      },
+      "group": "G-M7/AP-03",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-024",
+        "WP-F-030"
+      ],
+      "registered_case_ids": [
+        "M7-011",
+        "M9-001",
+        "M7-014"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-122",
+      "parent": "G-M7",
+      "requirement": "R-122",
+      "statement": "Cargo is bounded authoritative manifest with version, quantity, ownership, containment, state and transaction ID; atomic transfers and durable theft/loss/handoff",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/121"
+      },
+      "group": "G-M7/AP-03",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-403",
+        "WP-F-024"
+      ],
+      "registered_case_ids": [
+        "M9-011",
+        "M9-012"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-123",
+      "parent": "G-M7",
+      "requirement": "R-123",
+      "statement": "Road quality, slope and blockage affect traversal; bounded route graph and no required terrain deformation; validate alternate paths and handling",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/122"
+      },
+      "group": "G-M7/AP-03",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-024",
+        "WP-F-031"
+      ],
+      "registered_case_ids": [
+        "M9-011"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-124",
+      "parent": "G-M7",
+      "requirement": "R-124",
+      "statement": "Stable vehicle ownership, configuration, condition, fuel, cargo, operator and route persisted; distinct action permissions, offline recovery and predictable wear",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/123"
+      },
+      "group": "G-M7/AP-03",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-024",
+        "WP-F-025"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-128",
+      "parent": "G-M7",
+      "requirement": "R-128",
+      "statement": "Profile-dependent transport exposure and counterplay through route redundancy, locks, alarms, depots and contracts; no compulsory escorts",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/127"
+      },
+      "group": "G-M7/AP-03",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-024",
+        "WP-F-028"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-082",
+      "parent": "G-M7",
+      "requirement": "R-082",
+      "statement": "Stable region IDs and versioned metadata; active/warm/dormant/unloaded state, stable persisted boundary endpoints, load-order independence with one side dormant",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/81"
+      },
+      "group": "G-M7/AP-04",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-401",
+        "WP-403"
+      ],
+      "registered_case_ids": [
+        "POT-04",
+        "M7-008"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-083",
+      "parent": "G-M7",
+      "requirement": "R-083",
+      "statement": "Heightfield/localized deposits, versioned terrain deltas; explicit migration or compatibility, no silent regeneration; voxel only after evidence",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/82"
+      },
+      "group": "G-M7/AP-04",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-401",
+        "WP-F-020"
+      ],
+      "registered_case_ids": [
+        "POT-04",
+        "M7-007",
+        "M7-008"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-131",
+      "parent": "G-M7",
+      "requirement": "R-131",
+      "statement": "Versioned biome/habitat definitions combine terrain, weather, resources, species, hazards, mobility, construction and POIs; blended boundaries, stable generation/migration",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/130"
+      },
+      "group": "G-M7/AP-04",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-020"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-146",
+      "parent": "G-M7",
+      "requirement": "R-146",
+      "statement": "Bounded registered cores and outposts, visible claim rules and public access; no monopoly/obstruction or daily upkeep, profile changes explicit and disclosed before joining",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/145"
+      },
+      "group": "G-M7/AP-04",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-025",
+        "WP-F-028"
+      ],
+      "registered_case_ids": [
+        "M8-010"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-163",
+      "parent": "G-M7",
+      "requirement": "R-163",
+      "statement": "Logical regions independent of render tiles; benchmark granularities; explicit unloaded/active/warm/dormant/loading state and single-owner transitions",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/162"
+      },
+      "group": "G-M7/AP-04",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-401",
+        "WP-403"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-165",
+      "parent": "G-M7",
+      "requirement": "R-165",
+      "statement": "Survey conveys approximate deposit type/location/depth/grade/difficulty/confidence; terrain slopes, wetness, elevation and bounded persistent changes govern traversal and buildability",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/164"
+      },
+      "group": "G-M7/AP-04",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-014",
+        "WP-F-021"
+      ],
+      "registered_case_ids": [
+        "M7-021"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-167",
+      "parent": "G-M7",
+      "requirement": "R-167",
+      "statement": "POIs reusable templates with placement, loot budgets, interactions and localization; exploration capability progresses via tools and maps, private information protected",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/166"
+      },
+      "group": "G-M7/AP-04",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-021",
+        "WP-F-025"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-095",
+      "parent": "G-M7",
+      "requirement": "R-095",
+      "statement": "Survival motivates preparation without repetitive chores; meaningful environmental counterplay, automation should reduce chores if introduced; no complex medical/sleep systems without evidence",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/94"
+      },
+      "group": "G-M7/AP-05",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-002",
+        "WP-F-023",
+        "G-M9"
+      ],
+      "registered_case_ids": [
+        "M6-029",
+        "M7-019"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-110",
+      "parent": "G-M7",
+      "requirement": "R-110",
+      "statement": "NPCs optional; wildlife/environmental threats affect travel and extraction, readable behavior and counterplay, no filler combat",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/109"
+      },
+      "group": "G-M7/AP-05",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-022",
+        "WP-F-023"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-129",
+      "parent": "G-M7",
+      "requirement": "R-129",
+      "statement": "Ecology gives habitat meaning and bounded local interaction, telegraphing and counterplay; no constant combat or mandatory rare drops; exclude advanced ecology from M6",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/128"
+      },
+      "group": "G-M7/AP-05",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-022",
+        "WP-F-023"
+      ],
+      "registered_case_ids": [
+        "M7-017"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-130",
+      "parent": "G-M7",
+      "requirement": "R-130",
+      "statement": "Hazard vocabulary includes cue/severity/exposure/mitigation/recovery; stage warnings before danger, accessible feedback and explicit small survival-variable set",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/129"
+      },
+      "group": "G-M7/AP-05",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-023"
+      ],
+      "registered_case_ids": [
+        "M7-015"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-132",
+      "parent": "G-M7",
+      "requirement": "R-132",
+      "statement": "Bounded fauna state machine, local perception, disengagement and spawn eligibility/caps; no spawn in view or protected space, no reload duplication",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/131"
+      },
+      "group": "G-M7/AP-05",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-022"
+      ],
+      "registered_case_ids": [
+        "M7-017"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-133",
+      "parent": "G-M7",
+      "requirement": "R-133",
+      "statement": "Local bounded industry signatures modify habitat/behavior and resource choices with mitigation; no global pollution punishment",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/132"
+      },
+      "group": "G-M7/AP-05",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-022",
+        "WP-F-023"
+      ],
+      "registered_case_ids": [
+        "M7-017"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-134",
+      "parent": "G-M7",
+      "requirement": "R-134",
+      "statement": "Fire/spill incidents bounded by area, event rate and lifetime; provide detection, containment, repair and cleanup before important asset damage",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/133"
+      },
+      "group": "G-M7/AP-05",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-023"
+      ],
+      "registered_case_ids": [
+        "M7-015"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-136",
+      "parent": "G-M7",
+      "requirement": "R-136",
+      "statement": "Detailed active fauna only, dormant aggregate habitat/population, bounded deterministic catch-up, single owner and durable nests/regrowth/events/signatures through crash",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/135"
+      },
+      "group": "G-M7/AP-05",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-403",
+        "WP-F-022"
+      ],
+      "registered_case_ids": [
+        "M7-015",
+        "M7-017",
+        "M7-018"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-139",
+      "parent": "G-M7",
+      "requirement": "R-139",
+      "statement": "Equipment has role, material, inventory, cost, visibility and condition tradeoffs, no universal tier advantage; status effects readable, bounded and treatable",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/138"
+      },
+      "group": "G-M7/AP-05",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-002",
+        "WP-F-027"
+      ],
+      "registered_case_ids": [
+        "M8-007",
+        "M7-019",
+        "M7-020"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-166",
+      "parent": "G-M7",
+      "requirement": "R-166",
+      "statement": "Weather, temperature, water, local signals, hazards and day/night yield choices, not arbitrary constant penalties; telegraph and provide alternate counterplay",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/165"
+      },
+      "group": "G-M7/AP-05",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-022",
+        "WP-F-023"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-106",
+      "parent": "G-M7",
+      "requirement": "R-106",
+      "statement": "Technology progression expands capability with viable alternative routes; research uses relevant goods/data/samples; shared knowledge survives member absence; endgame expands regional coordination",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/105"
+      },
+      "group": "G-M7/AP-06",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-015",
+        "WP-F-033"
+      ],
+      "registered_case_ids": [
+        "M8-006",
+        "M9-010",
+        "M9-013"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-115",
+      "parent": "G-M7",
+      "requirement": "R-115",
+      "statement": "Construction serves industry and expression; use readable hybrid snap/anchor rules, authoritative placement and bounded failure; categories are eventual, not M6 scope",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/114"
+      },
+      "group": "G-M7/AP-06",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-005",
+        "WP-F-014"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-116",
+      "parent": "G-M7",
+      "requirement": "R-116",
+      "statement": "Preview and commit use same validation vocabulary for collision, support, terrain, clearance, permission, cost, utility and region; atomically place/deduct with idempotent result and bounded escrow",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/115"
+      },
+      "group": "G-M7/AP-06",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-005",
+        "WP-F-014"
+      ],
+      "registered_case_ids": [
+        "M7-016"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-117",
+      "parent": "G-M7",
+      "requirement": "R-117",
+      "statement": "Event-driven local support graph, abstract loads/capacities, five support states; bounded warning/debris, projected removal and restart-equivalent failure",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/116"
+      },
+      "group": "G-M7/AP-06",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-014"
+      ],
+      "registered_case_ids": [
+        "M7-016"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-118",
+      "parent": "G-M7",
+      "requirement": "R-118",
+      "statement": "Material tiers offer tradeoffs in support/resistance, cost and repair; early safe shelter remains viable",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/117"
+      },
+      "group": "G-M7/AP-06",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-014"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-119",
+      "parent": "G-M7",
+      "requirement": "R-119",
+      "statement": "Versioned reusable blueprints support authorized sharing, safe rotation/mirroring, bounded bulk commit/cancel, migration and nonfunctional ghosts; never bypass checks",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/118"
+      },
+      "group": "G-M7/AP-06",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-014"
+      ],
+      "registered_case_ids": [
+        "M7-016"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-120",
+      "parent": "G-M7",
+      "requirement": "R-120",
+      "statement": "Repair and deconstruction distinguish causes, charge/refund once, bounded salvage, separate permissions and atomic ownership transfer; no orphan owner or exploit",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/119"
+      },
+      "group": "G-M7/AP-06",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-014",
+        "WP-F-025"
+      ],
+      "registered_case_ids": [
+        "M7-016",
+        "M7-020"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-159",
+      "parent": "G-M7",
+      "requirement": "R-159",
+      "statement": "Research inputs relate to technology, industry and exploration, with personal/group/settlement ownership; no mandatory trivial repetition or member-presence lock",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/158"
+      },
+      "group": "G-M7/AP-06",
+      "classification": "integration_or_interface_obligation",
+      "registered_direct_parents": [
+        "WP-F-015",
+        "WP-F-025"
+      ],
+      "registered_case_ids": [],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    },
+    {
+      "id": "G-M7/R-126",
+      "parent": "G-M7",
+      "requirement": "R-126",
+      "statement": "Rail block reservations, visible junction/braking/length, bounded station buffers, safe stopping and durable single-owner cross-region train state",
+      "requirement_source": {
+        "path": "planning/requirements.v0.8.json",
+        "blob": "82c16908dcc86c05c7f17b383639d7ec08f88b49",
+        "pointer": "/requirements/125"
+      },
+      "group": "G-M7/AP-07",
+      "classification": "later_phase_obligation",
+      "registered_direct_parents": [
+        "WP-F-030"
+      ],
+      "registered_case_ids": [
+        "M9-011",
+        "M9-012"
+      ],
+      "remaining_clause_rule": "Canonical requirement retained, including earlier regression and later owner clauses; partial evidence cannot establish full acceptance or change graph/scope.",
+      "verdict": null,
+      "status": "candidate_not_accepted"
+    }
+  ],
+  "unresolved_inspector_variants": [
+    {
+      "id": "ui.machine.batch",
+      "status": "unresolved_variant_specific_owner_and_lease",
+      "existing_gap": "M7 UX work packets are screen bundles, not explicit inspector-variant deliverables. Contributor route is proposed only; extend accepted inspector integration contract and confirm exact UI owner/lease before assignment; no new slot or ownership assumed.",
+      "required_resolution": "Bind exact scoped inspector variant to provider data/state contract, authorized UX work/review slice and lease; prove actual render, localization, accessibility, authority filtering and negative states. No new asset slot or ownership inferred.",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.generator",
+      "status": "unresolved_variant_specific_owner_and_lease",
+      "existing_gap": "M7 UX work packets are screen bundles, not explicit inspector-variant deliverables. Contributor route is proposed only; extend accepted inspector integration contract and confirm exact UI owner/lease before assignment; no new slot or ownership assumed.",
+      "required_resolution": "Bind exact scoped inspector variant to provider data/state contract, authorized UX work/review slice and lease; prove actual render, localization, accessibility, authority filtering and negative states. No new asset slot or ownership inferred.",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.source",
+      "status": "unresolved_variant_specific_owner_and_lease",
+      "existing_gap": "M7 UX work packets are screen bundles, not explicit inspector-variant deliverables. Contributor route is proposed only; extend accepted inspector integration contract and confirm exact UI owner/lease before assignment; no new slot or ownership assumed.",
+      "required_resolution": "Bind exact scoped inspector variant to provider data/state contract, authorized UX work/review slice and lease; prove actual render, localization, accessibility, authority filtering and negative states. No new asset slot or ownership inferred.",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.research",
+      "status": "unresolved_variant_specific_owner_and_lease",
+      "existing_gap": "M7 UX work packets are screen bundles, not explicit inspector-variant deliverables. Contributor route is proposed only; extend accepted inspector integration contract and confirm exact UI owner/lease before assignment; no new slot or ownership assumed.",
+      "required_resolution": "Bind exact scoped inspector variant to provider data/state contract, authorized UX work/review slice and lease; prove actual render, localization, accessibility, authority filtering and negative states. No new asset slot or ownership inferred.",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.survey",
+      "status": "unresolved_variant_specific_owner_and_lease",
+      "existing_gap": "M7 UX work packets are screen bundles, not explicit inspector-variant deliverables. Contributor route is proposed only; extend accepted inspector integration contract and confirm exact UI owner/lease before assignment; no new slot or ownership assumed.",
+      "required_resolution": "Bind exact scoped inspector variant to provider data/state contract, authorized UX work/review slice and lease; prove actual render, localization, accessibility, authority filtering and negative states. No new asset slot or ownership inferred.",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.network",
+      "status": "unresolved_variant_specific_owner_and_lease",
+      "existing_gap": "M7 UX work packets are screen bundles, not explicit inspector-variant deliverables. Contributor route is proposed only; extend accepted inspector integration contract and confirm exact UI owner/lease before assignment; no new slot or ownership assumed.",
+      "required_resolution": "Bind exact scoped inspector variant to provider data/state contract, authorized UX work/review slice and lease; prove actual render, localization, accessibility, authority filtering and negative states. No new asset slot or ownership inferred.",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.energy_store",
+      "status": "unresolved_variant_specific_owner_and_lease",
+      "existing_gap": "M7 UX work packets are screen bundles, not explicit inspector-variant deliverables. Contributor route is proposed only; extend accepted inspector integration contract and confirm exact UI owner/lease before assignment; no new slot or ownership assumed.",
+      "required_resolution": "Bind exact scoped inspector variant to provider data/state contract, authorized UX work/review slice and lease; prove actual render, localization, accessibility, authority filtering and negative states. No new asset slot or ownership inferred.",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.fluid_source_or_transfer",
+      "status": "unresolved_variant_specific_owner_and_lease",
+      "existing_gap": "M7 UX work packets are screen bundles, not explicit inspector-variant deliverables. Contributor route is proposed only; extend accepted inspector integration contract and confirm exact UI owner/lease before assignment; no new slot or ownership assumed.",
+      "required_resolution": "Bind exact scoped inspector variant to provider data/state contract, authorized UX work/review slice and lease; prove actual render, localization, accessibility, authority filtering and negative states. No new asset slot or ownership inferred.",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.fluid_source",
+      "status": "unresolved_variant_specific_owner_and_lease",
+      "existing_gap": "M7 UX work packets are screen bundles, not explicit inspector-variant deliverables. Contributor route is proposed only; extend accepted inspector integration contract and confirm exact UI owner/lease before assignment; no new slot or ownership assumed.",
+      "required_resolution": "Bind exact scoped inspector variant to provider data/state contract, authorized UX work/review slice and lease; prove actual render, localization, accessibility, authority filtering and negative states. No new asset slot or ownership inferred.",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.fluid_store",
+      "status": "unresolved_variant_specific_owner_and_lease",
+      "existing_gap": "M7 UX work packets are screen bundles, not explicit inspector-variant deliverables. Contributor route is proposed only; extend accepted inspector integration contract and confirm exact UI owner/lease before assignment; no new slot or ownership assumed.",
+      "required_resolution": "Bind exact scoped inspector variant to provider data/state contract, authorized UX work/review slice and lease; prove actual render, localization, accessibility, authority filtering and negative states. No new asset slot or ownership inferred.",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.fluid_network",
+      "status": "unresolved_variant_specific_owner_and_lease",
+      "existing_gap": "M7 UX work packets are screen bundles, not explicit inspector-variant deliverables. Contributor route is proposed only; extend accepted inspector integration contract and confirm exact UI owner/lease before assignment; no new slot or ownership assumed.",
+      "required_resolution": "Bind exact scoped inspector variant to provider data/state contract, authorized UX work/review slice and lease; prove actual render, localization, accessibility, authority filtering and negative states. No new asset slot or ownership inferred.",
+      "verdict": null
+    },
+    {
+      "id": "ui.machine.cargo",
+      "status": "unresolved_variant_specific_owner_and_lease",
+      "existing_gap": "M7 UX work packets are screen bundles, not explicit inspector-variant deliverables. Contributor route is proposed only; extend accepted inspector integration contract and confirm exact UI owner/lease before assignment; no new slot or ownership assumed.",
+      "required_resolution": "Bind exact scoped inspector variant to provider data/state contract, authorized UX work/review slice and lease; prove actual render, localization, accessibility, authority filtering and negative states. No new asset slot or ownership inferred.",
+      "verdict": null
+    }
+  ],
+  "summary": {
+    "parents": 15,
+    "parents_with_gaps": 14,
+    "groups": 39,
+    "relationships": 127,
+    "by_classification": {
+      "local_partial_obligation": 22,
+      "integration_or_interface_obligation": 97,
+      "later_phase_obligation": 2,
+      "crosscutting_planning_or_evidence_control": 6
+    },
+    "accepted": 0,
+    "remaining_other_milestones": 381,
+    "unresolved_inspector_variants": 12
+  }
+}
