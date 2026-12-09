@@ -1,0 +1,98 @@
+{
+  "schema_version": "0.1",
+  "input_commit": "9d425ff275a1cfe72094c4c71fc8a7d9d3bebe7f",
+  "status": "executed_connector_data_structural_screen_not_independent_semantic_acceptance",
+  "baseline": {
+    "errors": [],
+    "counts": {
+      "parents": 15,
+      "parents_with_gaps": 14,
+      "groups": 39,
+      "relationships": 127,
+      "by_classification": {
+        "local_partial_obligation": 22,
+        "integration_or_interface_obligation": 97,
+        "later_phase_obligation": 2,
+        "crosscutting_planning_or_evidence_control": 6
+      },
+      "prior_m6": 349,
+      "remaining_unclassified": 381,
+      "unresolved_inspector_variants": 12
+    },
+    "acceptance": false
+  },
+  "repeat_identical": true,
+  "negative_controls": [
+    {
+      "id": "omit_relationship",
+      "expected": "RELATIONSHIP_PARTITION",
+      "detected": true
+    },
+    {
+      "id": "duplicate_group",
+      "expected": "GROUP_IDS",
+      "detected": true
+    },
+    {
+      "id": "orphan_membership",
+      "expected": "ROW_GROUP:",
+      "detected": true
+    },
+    {
+      "id": "foreign_review",
+      "expected": "GROUP_PAIR:",
+      "detected": true
+    },
+    {
+      "id": "later_case_as_local",
+      "expected": "GROUP_CASE:",
+      "detected": true
+    },
+    {
+      "id": "missing_negative",
+      "expected": "GROUP_ORACLE:",
+      "detected": true
+    },
+    {
+      "id": "false_verdict",
+      "expected": "ROW_VERDICT:",
+      "detected": true
+    },
+    {
+      "id": "source_pointer_drift",
+      "expected": "ROW_SOURCE:",
+      "detected": true
+    },
+    {
+      "id": "owner_drift",
+      "expected": "ROW_OWNER_DRIFT:",
+      "detected": true
+    },
+    {
+      "id": "stale_pin",
+      "expected": "PIN:",
+      "detected": true
+    },
+    {
+      "id": "fake_count",
+      "expected": "SUMMARY",
+      "detected": true
+    },
+    {
+      "id": "variant_omission",
+      "expected": "VARIANT_PARTITION",
+      "detected": true
+    },
+    {
+      "id": "variant_false_owner",
+      "expected": "VARIANT_PROMOTION:",
+      "detected": true
+    },
+    {
+      "id": "tranche_overlap",
+      "expected": "TRANCHE_OVERLAP",
+      "detected": true
+    }
+  ],
+  "limitations": "Core executed against actual fetched repository JSON and repository Git blob IDs; standalone Node clean checkout and independent semantic review not executed. Candidate fixture coverage does not certify runtime systems, owners or leases."
+}
