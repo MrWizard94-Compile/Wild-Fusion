@@ -1,6 +1,6 @@
 # WILD FUSION
 
-**Current candidate registry selection:** [115 baseline](115_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.20.md) and [manifest](../planning/current-baseline.v0.35.json). Prior sections historical; no freeze.
+**Current candidate registry selection:** [134 baseline](134_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.30.md) and [manifest](../planning/current-baseline.v0.36.json). Prior sections historical; no freeze.
 
 
 ## Detailed Systems Design Package — Read Me and Execution Order
@@ -312,3 +312,7 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 ## v0.35 candidate extension
 
 [Current baseline](115_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.20.md) · [Obligation reference audit](114_OBLIGATION_REFERENCE_AUDIT_AND_RESIDUAL_CLOSURE_PROTOCOL_v0.1.md). No freeze.
+
+## v0.36 refreshed candidate manifest / v0.45 planning increment
+
+[Current baseline](134_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.30.md) · [v0.45 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.45.md). Candidate only; no freeze.

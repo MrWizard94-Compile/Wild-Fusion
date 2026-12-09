@@ -1,13 +1,13 @@
 # Wild Fusion
 
-**Current planning entry point (v0.35):** [Candidate baseline and open gates](docs/115_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.20.md) · [Pinned registry manifest](planning/current-baseline.v0.35.json). Not a production freeze. Latest candidate supplement: [v0.44 foundation applicability](docs/133_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.29.md).
+**Current planning entry point (v0.36):** [Candidate baseline and open gates](docs/134_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.30.md) · [Pinned registry manifest](planning/current-baseline.v0.36.json). Not a production freeze.
 
 
 
 **Project:** Wild Fusion  
 **Repository:** `MrWizard94-Compile/Wild-Fusion`  
 **Repository purpose:** Canonical product, game-design, technical, and production-planning documentation.  
-**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.44 and supporting specifications.  
+**Planning baseline:** Master Plan v0.5 with draft AI-autonomy addenda v0.6–v0.45 and supporting specifications.  
 **Status:** Preproduction planning; no engine, networking stack, content scale, or production milestone is approved solely by these documents.
 
 ## Vision
@@ -336,3 +336,7 @@ Candidate definitions only; no production lock or implementation evidence.
 ## Planning increment v0.44 — foundation requirement applicability
 
 - [132 foundation applicability](docs/132_FOUNDATION_REQUIREMENT_APPLICABILITY_AND_PHASE_BOUNDARIES_v0.1.md), [registry](planning/foundation-requirement-applicability.v0.1.json), [133 candidate supplement](docs/133_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.29.md), [v0.44 addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.44.md). 378/1235 candidate family links inventoried, none accepted.
+
+## Planning increment v0.45 — prefreeze closure candidates and structural compiler
+
+[Addendum](docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.45.md) · [Current candidate baseline v0.36](docs/134_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.30.md) · [Compiler report](planning/prefreeze-compiler-report.v0.1.json). All gates remain open.
