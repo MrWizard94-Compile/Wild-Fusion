@@ -1,0 +1,839 @@
+{
+  "schema_version": "0.1",
+  "status": "synthetic_planning_interface_fixture_executed_not_runtime_proof",
+  "input_commit": "5b763cbb4678b3b99f7920709f4eea099cdc5939",
+  "inputs": [
+    {
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74"
+    },
+    {
+      "path": "planning/preflight-closure-contracts.v0.1.json",
+      "blob": "b09cd4757cb83c3873dfb13f26c58a1491033730"
+    },
+    {
+      "path": "planning/prefreeze-phase-case-bindings.v0.3.json",
+      "blob": "7d7694044ce0dbd7307dd7d250fd80507142bd51"
+    },
+    {
+      "path": "docs/92_EVIDENCE_LIFECYCLE_AND_PHASED_DECISION_READINESS_v0.1.md",
+      "blob": "f02e2e64f9aca4655062e544e52ed9d52bd79d66"
+    },
+    {
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4"
+    },
+    {
+      "path": "docs/01_PROJECT_CHARTER_v0.2.md",
+      "blob": "7af02dc8a3628445f2a62fbf2c6c9b8835e84d8c"
+    }
+  ],
+  "bindings": [
+    {
+      "id": "WP-201/R-138",
+      "fixture_id": "POT-02/R-138",
+      "work_ids": [
+        "AP-201-01-A",
+        "AP-201-02-A"
+      ],
+      "review_ids": [
+        "AP-201-01-B",
+        "AP-201-02-B"
+      ],
+      "actual_runtime_proof_command": null,
+      "planning_fixture_command": "node planning/tools/screen-foundation-interface-fixtures.mjs",
+      "production_verdict": null,
+      "disposition": "local planning oracle demonstrated; actual M2/M3 adapter and distinct review required"
+    },
+    {
+      "id": "WP-303/R-075",
+      "fixture_id": "POT-FUEL-R-075",
+      "work_ids": [
+        "AP-303-01-A",
+        "AP-303-02-A"
+      ],
+      "review_ids": [
+        "AP-303-01-B",
+        "AP-303-02-B"
+      ],
+      "actual_runtime_proof_command": null,
+      "planning_fixture_command": "node planning/tools/screen-foundation-interface-fixtures.mjs",
+      "production_verdict": null,
+      "disposition": "local planning oracle demonstrated; actual M2/M3 adapter and distinct review required"
+    }
+  ],
+  "fixture_constants": {
+    "latency_units_max": 3,
+    "fuel_conversion_units": 4,
+    "disclaimer": "Arbitrary dimensionless fixture values only; no game balance or latency thresholds selected."
+  },
+  "execution": "Connector JavaScript model, not network processes or durable store. Repeat identical.",
+  "repeat_identical": true,
+  "results": [
+    {
+      "id": "R138_admit",
+      "actual": [
+        "accepted",
+        17,
+        17,
+        1,
+        1
+      ],
+      "expected": [
+        "accepted",
+        17,
+        17,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "R138_replay",
+      "actual": [
+        "replay",
+        {
+          "health": 17,
+          "condition": 17,
+          "revision": 1,
+          "receipts": {
+            "a": {
+              "signature": "{\"id\":\"a\",\"authorized\":true,\"inRange\":true,\"legalTarget\":true,\"cooldownReady\":true,\"chargeReady\":true,\"revision\":0,\"delay\":1,\"delta\":3}",
+              "revision": 1,
+              "delta": 3
+            }
+          },
+          "journal": [
+            {
+              "signature": "{\"id\":\"a\",\"authorized\":true,\"inRange\":true,\"legalTarget\":true,\"cooldownReady\":true,\"chargeReady\":true,\"revision\":0,\"delay\":1,\"delta\":3}",
+              "revision": 1,
+              "delta": 3
+            }
+          ]
+        },
+        {
+          "signature": "{\"id\":\"a\",\"authorized\":true,\"inRange\":true,\"legalTarget\":true,\"cooldownReady\":true,\"chargeReady\":true,\"revision\":0,\"delay\":1,\"delta\":3}",
+          "revision": 1,
+          "delta": 3
+        }
+      ],
+      "expected": [
+        "replay",
+        {
+          "health": 17,
+          "condition": 17,
+          "revision": 1,
+          "receipts": {
+            "a": {
+              "signature": "{\"id\":\"a\",\"authorized\":true,\"inRange\":true,\"legalTarget\":true,\"cooldownReady\":true,\"chargeReady\":true,\"revision\":0,\"delay\":1,\"delta\":3}",
+              "revision": 1,
+              "delta": 3
+            }
+          },
+          "journal": [
+            {
+              "signature": "{\"id\":\"a\",\"authorized\":true,\"inRange\":true,\"legalTarget\":true,\"cooldownReady\":true,\"chargeReady\":true,\"revision\":0,\"delay\":1,\"delta\":3}",
+              "revision": 1,
+              "delta": 3
+            }
+          ]
+        },
+        {
+          "signature": "{\"id\":\"a\",\"authorized\":true,\"inRange\":true,\"legalTarget\":true,\"cooldownReady\":true,\"chargeReady\":true,\"revision\":0,\"delay\":1,\"delta\":3}",
+          "revision": 1,
+          "delta": 3
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R138_id_conflict",
+      "actual": [
+        "id_conflict",
+        {
+          "health": 17,
+          "condition": 17,
+          "revision": 1,
+          "receipts": {
+            "a": {
+              "signature": "{\"id\":\"a\",\"authorized\":true,\"inRange\":true,\"legalTarget\":true,\"cooldownReady\":true,\"chargeReady\":true,\"revision\":0,\"delay\":1,\"delta\":3}",
+              "revision": 1,
+              "delta": 3
+            }
+          },
+          "journal": [
+            {
+              "signature": "{\"id\":\"a\",\"authorized\":true,\"inRange\":true,\"legalTarget\":true,\"cooldownReady\":true,\"chargeReady\":true,\"revision\":0,\"delay\":1,\"delta\":3}",
+              "revision": 1,
+              "delta": 3
+            }
+          ]
+        }
+      ],
+      "expected": [
+        "id_conflict",
+        {
+          "health": 17,
+          "condition": 17,
+          "revision": 1,
+          "receipts": {
+            "a": {
+              "signature": "{\"id\":\"a\",\"authorized\":true,\"inRange\":true,\"legalTarget\":true,\"cooldownReady\":true,\"chargeReady\":true,\"revision\":0,\"delay\":1,\"delta\":3}",
+              "revision": 1,
+              "delta": 3
+            }
+          },
+          "journal": [
+            {
+              "signature": "{\"id\":\"a\",\"authorized\":true,\"inRange\":true,\"legalTarget\":true,\"cooldownReady\":true,\"chargeReady\":true,\"revision\":0,\"delay\":1,\"delta\":3}",
+              "revision": 1,
+              "delta": 3
+            }
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R138_authority",
+      "actual": [
+        "denied",
+        {
+          "health": 20,
+          "condition": 20,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "expected": [
+        "denied",
+        {
+          "health": 20,
+          "condition": 20,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R138_range",
+      "actual": [
+        "denied",
+        {
+          "health": 20,
+          "condition": 20,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "expected": [
+        "denied",
+        {
+          "health": 20,
+          "condition": 20,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R138_target",
+      "actual": [
+        "denied",
+        {
+          "health": 20,
+          "condition": 20,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "expected": [
+        "denied",
+        {
+          "health": 20,
+          "condition": 20,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R138_cooldown",
+      "actual": [
+        "denied",
+        {
+          "health": 20,
+          "condition": 20,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "expected": [
+        "denied",
+        {
+          "health": 20,
+          "condition": 20,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R138_charge",
+      "actual": [
+        "denied",
+        {
+          "health": 20,
+          "condition": 20,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "expected": [
+        "denied",
+        {
+          "health": 20,
+          "condition": 20,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R138_stale",
+      "actual": [
+        "denied",
+        {
+          "health": 20,
+          "condition": 20,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "expected": [
+        "denied",
+        {
+          "health": 20,
+          "condition": 20,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R138_late",
+      "actual": [
+        "denied",
+        {
+          "health": 20,
+          "condition": 20,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "expected": [
+        "denied",
+        {
+          "health": 20,
+          "condition": 20,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R138_negative",
+      "actual": [
+        "denied",
+        {
+          "health": 20,
+          "condition": 20,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "expected": [
+        "denied",
+        {
+          "health": 20,
+          "condition": 20,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R138_overdraw",
+      "actual": [
+        "denied",
+        {
+          "health": 20,
+          "condition": 20,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "expected": [
+        "denied",
+        {
+          "health": 20,
+          "condition": 20,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R075_admit",
+      "actual": [
+        "accepted",
+        7,
+        9,
+        3,
+        1,
+        1
+      ],
+      "expected": [
+        "accepted",
+        7,
+        9,
+        3,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "R075_conserve",
+      "actual": 12,
+      "expected": 12,
+      "pass": true
+    },
+    {
+      "id": "R075_replay",
+      "actual": [
+        "replay",
+        {
+          "fuel": 7,
+          "allocated": 9,
+          "unused": 3,
+          "revision": 1,
+          "receipts": {
+            "f": {
+              "signature": "{\"id\":\"f\",\"revision\":0,\"units\":3,\"demand\":9,\"interrupt\":false}",
+              "debit": 3,
+              "allocated": 9,
+              "unused": 3,
+              "revision": 1
+            }
+          },
+          "journal": [
+            {
+              "signature": "{\"id\":\"f\",\"revision\":0,\"units\":3,\"demand\":9,\"interrupt\":false}",
+              "debit": 3,
+              "allocated": 9,
+              "unused": 3,
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "signature": "{\"id\":\"f\",\"revision\":0,\"units\":3,\"demand\":9,\"interrupt\":false}",
+          "debit": 3,
+          "allocated": 9,
+          "unused": 3,
+          "revision": 1
+        }
+      ],
+      "expected": [
+        "replay",
+        {
+          "fuel": 7,
+          "allocated": 9,
+          "unused": 3,
+          "revision": 1,
+          "receipts": {
+            "f": {
+              "signature": "{\"id\":\"f\",\"revision\":0,\"units\":3,\"demand\":9,\"interrupt\":false}",
+              "debit": 3,
+              "allocated": 9,
+              "unused": 3,
+              "revision": 1
+            }
+          },
+          "journal": [
+            {
+              "signature": "{\"id\":\"f\",\"revision\":0,\"units\":3,\"demand\":9,\"interrupt\":false}",
+              "debit": 3,
+              "allocated": 9,
+              "unused": 3,
+              "revision": 1
+            }
+          ]
+        },
+        {
+          "signature": "{\"id\":\"f\",\"revision\":0,\"units\":3,\"demand\":9,\"interrupt\":false}",
+          "debit": 3,
+          "allocated": 9,
+          "unused": 3,
+          "revision": 1
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R075_id_conflict",
+      "actual": [
+        "id_conflict",
+        {
+          "fuel": 7,
+          "allocated": 9,
+          "unused": 3,
+          "revision": 1,
+          "receipts": {
+            "f": {
+              "signature": "{\"id\":\"f\",\"revision\":0,\"units\":3,\"demand\":9,\"interrupt\":false}",
+              "debit": 3,
+              "allocated": 9,
+              "unused": 3,
+              "revision": 1
+            }
+          },
+          "journal": [
+            {
+              "signature": "{\"id\":\"f\",\"revision\":0,\"units\":3,\"demand\":9,\"interrupt\":false}",
+              "debit": 3,
+              "allocated": 9,
+              "unused": 3,
+              "revision": 1
+            }
+          ]
+        }
+      ],
+      "expected": [
+        "id_conflict",
+        {
+          "fuel": 7,
+          "allocated": 9,
+          "unused": 3,
+          "revision": 1,
+          "receipts": {
+            "f": {
+              "signature": "{\"id\":\"f\",\"revision\":0,\"units\":3,\"demand\":9,\"interrupt\":false}",
+              "debit": 3,
+              "allocated": 9,
+              "unused": 3,
+              "revision": 1
+            }
+          },
+          "journal": [
+            {
+              "signature": "{\"id\":\"f\",\"revision\":0,\"units\":3,\"demand\":9,\"interrupt\":false}",
+              "debit": 3,
+              "allocated": 9,
+              "unused": 3,
+              "revision": 1
+            }
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R075_negative",
+      "actual": [
+        "denied",
+        {
+          "fuel": 10,
+          "allocated": 0,
+          "unused": 0,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "expected": [
+        "denied",
+        {
+          "fuel": 10,
+          "allocated": 0,
+          "unused": 0,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R075_zero",
+      "actual": [
+        "denied",
+        {
+          "fuel": 10,
+          "allocated": 0,
+          "unused": 0,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "expected": [
+        "denied",
+        {
+          "fuel": 10,
+          "allocated": 0,
+          "unused": 0,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R075_overdraw",
+      "actual": [
+        "denied",
+        {
+          "fuel": 10,
+          "allocated": 0,
+          "unused": 0,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "expected": [
+        "denied",
+        {
+          "fuel": 10,
+          "allocated": 0,
+          "unused": 0,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R075_stale",
+      "actual": [
+        "denied",
+        {
+          "fuel": 10,
+          "allocated": 0,
+          "unused": 0,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "expected": [
+        "denied",
+        {
+          "fuel": 10,
+          "allocated": 0,
+          "unused": 0,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R075_negativeDemand",
+      "actual": [
+        "denied",
+        {
+          "fuel": 10,
+          "allocated": 0,
+          "unused": 0,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "expected": [
+        "denied",
+        {
+          "fuel": 10,
+          "allocated": 0,
+          "unused": 0,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R075_fractional",
+      "actual": [
+        "denied",
+        {
+          "fuel": 10,
+          "allocated": 0,
+          "unused": 0,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "expected": [
+        "denied",
+        {
+          "fuel": 10,
+          "allocated": 0,
+          "unused": 0,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R075_interrupt",
+      "actual": [
+        "interrupted",
+        {
+          "fuel": 10,
+          "allocated": 0,
+          "unused": 0,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "expected": [
+        "interrupted",
+        {
+          "fuel": 10,
+          "allocated": 0,
+          "unused": 0,
+          "revision": 0,
+          "receipts": {},
+          "journal": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R075_retry",
+      "actual": [
+        "accepted",
+        {
+          "fuel": 7,
+          "allocated": 9,
+          "unused": 3,
+          "revision": 1,
+          "receipts": {
+            "f": {
+              "signature": "{\"id\":\"f\",\"revision\":0,\"units\":3,\"demand\":9,\"interrupt\":false}",
+              "debit": 3,
+              "allocated": 9,
+              "unused": 3,
+              "revision": 1
+            }
+          },
+          "journal": [
+            {
+              "signature": "{\"id\":\"f\",\"revision\":0,\"units\":3,\"demand\":9,\"interrupt\":false}",
+              "debit": 3,
+              "allocated": 9,
+              "unused": 3,
+              "revision": 1
+            }
+          ]
+        }
+      ],
+      "expected": [
+        "accepted",
+        {
+          "fuel": 7,
+          "allocated": 9,
+          "unused": 3,
+          "revision": 1,
+          "receipts": {
+            "f": {
+              "signature": "{\"id\":\"f\",\"revision\":0,\"units\":3,\"demand\":9,\"interrupt\":false}",
+              "debit": 3,
+              "allocated": 9,
+              "unused": 3,
+              "revision": 1
+            }
+          },
+          "journal": [
+            {
+              "signature": "{\"id\":\"f\",\"revision\":0,\"units\":3,\"demand\":9,\"interrupt\":false}",
+              "debit": 3,
+              "allocated": 9,
+              "unused": 3,
+              "revision": 1
+            }
+          ]
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "negative_controls": [
+    {
+      "id": "R138_forged_authority",
+      "detected": true
+    },
+    {
+      "id": "R138_partial_atomic_update",
+      "detected": true
+    },
+    {
+      "id": "R138_replay_bypass",
+      "detected": true
+    },
+    {
+      "id": "R075_free_energy",
+      "detected": true
+    },
+    {
+      "id": "R075_interrupted_commit",
+      "detected": true
+    },
+    {
+      "id": "R075_duplicate_debit",
+      "detected": true
+    }
+  ],
+  "passed": 24,
+  "all_pass": true,
+  "freeze_authorized": false
+}

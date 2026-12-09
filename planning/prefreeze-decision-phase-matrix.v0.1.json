@@ -1,0 +1,807 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_phase_adjudication_not_gate_acceptance",
+  "input_commit": "5b763cbb4678b3b99f7920709f4eea099cdc5939",
+  "inputs": [
+    {
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74"
+    },
+    {
+      "path": "planning/preflight-closure-contracts.v0.1.json",
+      "blob": "b09cd4757cb83c3873dfb13f26c58a1491033730"
+    },
+    {
+      "path": "planning/prefreeze-phase-case-bindings.v0.3.json",
+      "blob": "7d7694044ce0dbd7307dd7d250fd80507142bd51"
+    },
+    {
+      "path": "docs/92_EVIDENCE_LIFECYCLE_AND_PHASED_DECISION_READINESS_v0.1.md",
+      "blob": "f02e2e64f9aca4655062e544e52ed9d52bd79d66"
+    },
+    {
+      "path": "docs/25_PLANNING_COMPILER_AND_WORK_PACKAGE_REGISTRY_v0.1.md",
+      "blob": "a6b09e20e0601579057783ee5dd16cc024fab7a4"
+    },
+    {
+      "path": "docs/01_PROJECT_CHARTER_v0.2.md",
+      "blob": "7af02dc8a3628445f2a62fbf2c6c9b8835e84d8c"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D-01",
+      "question": "Engine",
+      "authority": "A2",
+      "source_gate": "M5",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M5"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "All critical gates in 03 pass; representative game-ready asset import and headless server proven.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-02",
+      "question": "Networking",
+      "authority": "A2",
+      "source_gate": "M2",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M2"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "No unauthorized mutation, duplication, or divergent authoritative state; impairment targets from 03.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-03",
+      "question": "Camera/input",
+      "authority": "A1",
+      "source_gate": "M6",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M6"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "First-person core tasks usable; no scope increase to M6.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-04",
+      "question": "Belts",
+      "authority": "A1",
+      "source_gate": "M3",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M3"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Conservation; clear shortage/blocked state; three-stage chain completes.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-05",
+      "question": "Capacity",
+      "authority": "A1",
+      "source_gate": "M3",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M3"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "No negative stock or overflow; deterministic transfer; clear capacity.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-06",
+      "question": "Wood identifier",
+      "authority": "A1",
+      "source_gate": "M3",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M3"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Single canonical ID, no duplicate content, preserve compatibility.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-07",
+      "question": "Deposits",
+      "authority": "A1",
+      "source_gate": "M7",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M7"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "No permanent essential-resource lockout; no unlimited free output.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-08",
+      "question": "World/regions",
+      "authority": "A2",
+      "source_gate": "M4",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M4"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "No ownership gap/duplication; measured memory and cadence budgets.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-09",
+      "question": "Terrain",
+      "authority": "A2",
+      "source_gate": "M4",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M4"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "No collision holes, invalid placements or lost edits; budgets pass.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-10",
+      "question": "Dormant industry",
+      "authority": "A2",
+      "source_gate": "M4",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M4"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "No invented inputs, duplicate output, excess catch-up or unauthorized mutation.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-11",
+      "question": "Power shedding",
+      "authority": "A1",
+      "source_gate": "M3",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M3"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Allocation within generation; starvation observable; no lost items.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-12",
+      "question": "Conflict policy",
+      "authority": "A2",
+      "source_gate": "M8",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M8"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Rules legible; no indefinite lockout; solo core path viable; no routine total wipes on default.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-13",
+      "question": "Research ownership",
+      "authority": "A1",
+      "source_gate": "M7",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M7"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Core unlock path viable and not casually erased; no duplicated rewards.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-14",
+      "question": "Survival",
+      "authority": "A1",
+      "source_gate": "M6",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M6"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Health/stamina; no obligatory grind or unreachable core tasks.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-15",
+      "question": "Server population",
+      "authority": "A2",
+      "source_gate": "M10",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M10"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "All accepted budgets; no security/correctness degradation.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-16",
+      "question": "Modding",
+      "authority": "A2",
+      "source_gate": "POST-1.0",
+      "phase_class": "deferred_value_no_base_launch_dependency",
+      "value_gates": [
+        "POST-1.0"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "No authority/host escape; reproducible safe updates.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Explicit exclusion from base release; no executable modding prerequisite."
+    },
+    {
+      "id": "D-17",
+      "question": "Placement",
+      "authority": "A1",
+      "source_gate": "M5",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M5"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "No overlap or double spend; reproducible valid placement.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-18",
+      "question": "Support",
+      "authority": "A2",
+      "source_gate": "M7",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M7"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Deterministic supported state; bounded cost and damage radius.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-19",
+      "question": "Collapse",
+      "authority": "A2",
+      "source_gate": "M8",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M8"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "No runaway chain or protected-core bypass; cues clear; budgets pass.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-20",
+      "question": "Permissions",
+      "authority": "A2",
+      "source_gate": "M8",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M8"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Deny by default; server enforcement; no confused deputy or unauthorized access.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-21",
+      "question": "Damage resolution",
+      "authority": "A2",
+      "source_gate": "M8",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M8"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Server validates outcomes; no client-awarded damage, bounded rewind.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-22",
+      "question": "Death inventory",
+      "authority": "A1",
+      "source_gate": "M8",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M8"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "One outcome per death; recoverable solo baseline; clear policy.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-23",
+      "question": "Raid implementation",
+      "authority": "A2",
+      "source_gate": "M8",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M8"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "No offline loophole/indefinite contest; authorized damage only.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-24",
+      "question": "Vehicle energy",
+      "authority": "A1",
+      "source_gate": "M7",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M7"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Energy conservation; viable route and understandable recovery.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-25",
+      "question": "Cargo handoff",
+      "authority": "A2",
+      "source_gate": "M7",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M7"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Exactly one authoritative owner; zero silent loss/duplication in declared durability.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-26",
+      "question": "Rail control",
+      "authority": "A2",
+      "source_gate": "M9 conditional",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M9_if_included"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "No conflicting reservations; safe stop and recovery.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-27",
+      "question": "Dormant ecology",
+      "authority": "A2",
+      "source_gate": "M7",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M7"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "No reset/duplicate harvest; bounded population and costs.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-28",
+      "question": "Industrial signatures",
+      "authority": "A1",
+      "source_gate": "M7",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M7"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Detectable cue and mitigation; no unbounded simulation.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-29",
+      "question": "Hazards",
+      "authority": "A2",
+      "source_gate": "M7",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M7"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Bounded propagation; no unavoidable mass loss; countermeasures usable.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-30",
+      "question": "Admin roles",
+      "authority": "A2",
+      "source_gate": "M10",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M10"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Least privilege; every privileged mutation logged; unauthorized access rejected.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-31",
+      "question": "Telemetry",
+      "authority": "A2",
+      "source_gate": "M10",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M10"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "No secrets/private chat in general analytics; documented purpose/retention/access; external requirements satisfied.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-32",
+      "question": "Accessibility",
+      "authority": "A1",
+      "source_gate": "M6+",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M6",
+        "each_later_applicable_milestone"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "All mandatory baseline tasks usable; settings persist; real accessibility feedback not fabricated.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-33",
+      "question": "Asset budgets",
+      "authority": "A2",
+      "source_gate": "M5/M9",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M5",
+        "M9"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "All mandatory frame, memory and simulation targets; required visual readability.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-34",
+      "question": "Recovery grants",
+      "authority": "A2",
+      "source_gate": "M10",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M10"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "No unlogged grants; no competitive economy bypass; traceable origin.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-35",
+      "question": "Creative identity",
+      "authority": "A1",
+      "source_gate": "PLAN-003",
+      "phase_class": "prefreeze_value_and_contract",
+      "value_gates": [
+        "PLAN-003"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Original assets; industrial readability; no mandatory narrative/faction gate.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Accepted disposition required before PLAN-010; do not invent proof. D-43 completeness of shipped strings is runtime verification, but language list and feasibility must be fixed before freeze."
+    },
+    {
+      "id": "D-36",
+      "question": "Full release scope",
+      "authority": "A2",
+      "source_gate": "PLAN-004",
+      "phase_class": "prefreeze_value_and_contract",
+      "value_gates": [
+        "PLAN-004"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Complete loop to civilization-scale endgame; solo viable; 1.0 complete and no hidden scope exclusions; approved envelope.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Accepted disposition required before PLAN-010; do not invent proof. D-43 completeness of shipped strings is runtime verification, but language list and feasibility must be fixed before freeze."
+    },
+    {
+      "id": "D-37",
+      "question": "CGP reuse",
+      "authority": "A2",
+      "source_gate": "M5",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M5"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "No dependency on unverified future CGP capability; identical mandatory gameplay gates.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-38",
+      "question": "Hosting and server OS",
+      "authority": "A2",
+      "source_gate": "M10",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M10"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "No unapproved purchase; operator usability; security and recovery targets.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-39",
+      "question": "Distribution and commercialization",
+      "authority": "X",
+      "source_gate": "M11",
+      "phase_class": "external_authority_at_declared_gate",
+      "value_gates": [
+        "M11"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Actual external authorization and rights; no assumed payment or publication.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Explicit permission or reserved private-only route; no public release or spending implied."
+    },
+    {
+      "id": "D-40",
+      "question": "Content schema and migration",
+      "authority": "A2",
+      "source_gate": "M3",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M3"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "No orphan refs or silent destructive migration; content scope enforced.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-41",
+      "question": "Hardware and performance tiers",
+      "authority": "A2",
+      "source_gate": "M5/M10",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M5",
+        "M10"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Accepted targets met on each claimed tier; no untested hardware claims.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted."
+    },
+    {
+      "id": "D-42",
+      "question": "AI toolchain/resource envelope",
+      "authority": "A2",
+      "source_gate": "PLAN-006",
+      "phase_class": "prefreeze_value_and_contract",
+      "value_gates": [
+        "PLAN-006"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Each mandatory role has verified tools or authorized fallback; no spend without authority.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Accepted disposition required before PLAN-010; do not invent proof. D-43 completeness of shipped strings is runtime verification, but language list and feasibility must be fixed before freeze."
+    },
+    {
+      "id": "D-43",
+      "question": "Languages and localization",
+      "authority": "A1",
+      "source_gate": "PLAN-004",
+      "phase_class": "prefreeze_value_and_contract",
+      "value_gates": [
+        "PLAN-004"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "All declared languages complete; no missing or truncated critical strings.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Accepted disposition required before PLAN-010; do not invent proof. D-43 completeness of shipped strings is runtime verification, but language list and feasibility must be fixed before freeze."
+    },
+    {
+      "id": "D-44",
+      "question": "Plan format and validation",
+      "authority": "A1",
+      "source_gate": "PLAN-008",
+      "phase_class": "prefreeze_value_and_contract",
+      "value_gates": [
+        "PLAN-008"
+      ],
+      "prefreeze_contract_required": true,
+      "hard_gates": "Fresh agent can select next ready WP and trace mandatory requirements; no invalid readiness.",
+      "value_accepted": false,
+      "decision_status": "proposed_unvalidated",
+      "pre_freeze_evidence_boundary": "Accepted disposition required before PLAN-010; do not invent proof. D-43 completeness of shipped strings is runtime verification, but language list and feasibility must be fixed before freeze."
+    }
+  ],
+  "summary": {
+    "postfreeze_value_with_prefreeze_contract": 37,
+    "deferred_value_no_base_launch_dependency": 1,
+    "prefreeze_value_and_contract": 5,
+    "external_authority_at_declared_gate": 1
+  },
+  "gate_rules": [
+    {
+      "id": "PLAN-001",
+      "depends_on": [],
+      "status": "open_not_accepted",
+      "prefreeze_required": "Reconciled authority, scope hierarchy, constitution and publication rules",
+      "oracle": "exact authority source, version and conflict resolution"
+    },
+    {
+      "id": "PLAN-002",
+      "depends_on": [
+        "PLAN-001"
+      ],
+      "status": "open_not_accepted",
+      "prefreeze_required": "Complete atomic normative inventory",
+      "oracle": "exact source IDs, accepted dispositions, duplicate/contradiction audit"
+    },
+    {
+      "id": "PLAN-003",
+      "depends_on": [
+        "PLAN-001"
+      ],
+      "status": "open_not_accepted",
+      "prefreeze_required": "Creative identity and style targets",
+      "oracle": "PLAN-CASE-06 actual comparable treatments plus D-35 assessment"
+    },
+    {
+      "id": "PLAN-004",
+      "depends_on": [
+        "PLAN-002",
+        "PLAN-003"
+      ],
+      "status": "open_not_accepted",
+      "prefreeze_required": "Full scope/progression ledger",
+      "oracle": "every launch/conditional/deferred ID, decision, journey, output and milestone mapped"
+    },
+    {
+      "id": "PLAN-005",
+      "depends_on": [
+        "PLAN-002",
+        "PLAN-004"
+      ],
+      "status": "open_not_accepted",
+      "prefreeze_required": "Complete decision contract registry",
+      "oracle": "all 44 current decision roles, options, hard gates, scoring, fallback, phase, authority"
+    },
+    {
+      "id": "PLAN-006",
+      "depends_on": [
+        "PLAN-003",
+        "PLAN-004"
+      ],
+      "status": "open_not_accepted",
+      "prefreeze_required": "Capabilities and resource envelope",
+      "oracle": "PLAN-CASE-05 probe each mandatory role; measure accepted yield and constraints"
+    },
+    {
+      "id": "PLAN-007",
+      "depends_on": [
+        "PLAN-004",
+        "PLAN-005",
+        "PLAN-006"
+      ],
+      "status": "open_not_accepted",
+      "prefreeze_required": "Quality, verification and evidence contracts",
+      "oracle": "positive/negative oracle, data capture, reviewer and defect disposition"
+    },
+    {
+      "id": "PLAN-008",
+      "depends_on": [
+        "PLAN-005",
+        "PLAN-006",
+        "PLAN-007"
+      ],
+      "status": "open_not_accepted",
+      "prefreeze_required": "Executable candidate DAG and output dispositions",
+      "oracle": "all 86 residuals semantically reconciled; planning readiness negative tests; no unresolved mandatory obligation"
+    },
+    {
+      "id": "PLAN-009",
+      "depends_on": [
+        "PLAN-008"
+      ],
+      "status": "open_not_accepted",
+      "prefreeze_required": "Autonomous studio dry-run",
+      "oracle": "PLAN-CASE-01 five clean invocations and independent replay"
+    },
+    {
+      "id": "PLAN-010",
+      "depends_on": [
+        "PLAN-009"
+      ],
+      "status": "open_not_accepted",
+      "prefreeze_required": "Single consolidated freeze",
+      "oracle": "all prerequisite gate evidence current and explicit director approval; production authorization separate from public release/spend"
+    }
+  ],
+  "notes": [
+    "PLAN-005 requires complete decision contracts, not successful postfreeze PoT or game implementation; see doc 25 and doc 92. No relaxation of hard gates.",
+    "PLAN-006 still requires actual mandatory representative tool proof before freeze; not all future production artifacts must exist. Tool probe and production case evidence are separate.",
+    "PLAN-007 requires complete case contracts before freeze; actual production commands/leases/review receipts must be bound by assignment, then executed at owning milestones. No placeholder logical command counted as execution.",
+    "PLAN-008 still requires all 86 residuals semantically reconciled; the future actual leases are not themselves freeze prerequisites, but executable scheduling and lease policy are.",
+    "PLAN-010 explicit consolidated Director approval remains mandatory. No gate accepted by this overlay."
+  ],
+  "freeze_authorized": false
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_governance_reconciliation_open",
+  "input_commit": "5b763cbb4678b3b99f7920709f4eea099cdc5939",
+  "constitutional_source": {
+    "repository": "MrWizard94-Compile/Agents-Constitution",
+    "commit": "046e57b33fc6d7e8a77df9f1e4da27a596481b1f",
+    "version": "7.0.0",
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "blob": "1dc5aa2306cec30e124ae1d772c1ffda0e920dcd"
+      },
+      {
+        "path": "law/COLLABORATION.md",
+        "blob": "456caed5a269c663500264c269c9b9e1b04e448d"
+      },
+      {
+        "path": "law/OPERATIONS.md",
+        "blob": "4e22a28e251abc3c1624b68a0942d71f25d9ae78"
+      },
+      {
+        "path": "SOURCE.json",
+        "blob": "28563fa0f2f30714636484ad508a07c028419c14"
+      }
+    ]
+  },
+  "authority": "Director project-wide Git publication instructions observed; charter v0.2 explicit Constitution adoption remains unresolved, no new authority inferred. Candidate alignment against current canonical law, not a complete verified mirror.",
+  "observed": {
+    "branch_names": [
+      "main"
+    ],
+    "open_pull_requests": 0,
+    "delete_branch_on_merge": false,
+    "rulesets": [],
+    "default_branch": "main"
+  },
+  "findings": [
+    {
+      "id": "GOV-WF-01",
+      "status": "pass_at_input_commit",
+      "requirement": "Only main at closeout, no open PRs",
+      "evidence": "GitHub branches and pulls API"
+    },
+    {
+      "id": "GOV-WF-02",
+      "status": "open",
+      "requirement": "Branch budget enforced by active creation-only ruleset with no bypass, excludes exactly main/staging, includes ~ALL; automatic head-branch deletion enabled.",
+      "evidence": "Rulesets empty, delete_branch_on_merge false",
+      "remediation": "Authorized repository administrator enables automatic deletion and configures exact canonical ruleset; run canonical check-branch-budget.py and check-branch-names.py --closeout; independently verify. No connector setting-write action exposed."
+    },
+    {
+      "id": "GOV-WF-03",
+      "status": "open",
+      "requirement": "Explicit constitutional adoption and canonical mirror verification",
+      "remediation": "Record applicable Director authority, exact upstream SHA and verify complete distribution using canonical verification tools, not selected file hashes alone."
+    },
+    {
+      "id": "GOV-WF-04",
+      "status": "open",
+      "requirement": "Section 0 and distinct review",
+      "remediation": "Run canonical applicable Section 0 checks, record all failures and inapplicables, hand off immutable commit to distinct invocation."
+    }
+  ],
+  "freeze_authorized": false
+}
