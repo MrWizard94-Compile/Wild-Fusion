@@ -1,0 +1,4803 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_completion_contract_not_adopted",
+  "input_commit": "c54230843f8a868b65db726d6faeab9083604a4b",
+  "inputs": [
+    {
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2"
+    },
+    {
+      "path": "planning/obligation-parent-inventory.v0.1.json",
+      "blob": "cfed24646d5f2f4d05192ffd0af904a0f36a2029"
+    },
+    {
+      "path": "planning/obligation-packet-index.v0.1.json",
+      "blob": "ce6c13487f1e0e73c48c282bef7f4ea19adad4ba"
+    },
+    {
+      "path": "planning/prefreeze-candidate-case-registry.v0.1.json",
+      "blob": "83bc40d987a54a59e32b6b83320bcbbb950ed260"
+    },
+    {
+      "path": "planning/prefreeze-owner-rerun-overlay.v0.1.json",
+      "blob": "65c8fd643bac8d7af92089851ffd1f8fdddc9f28"
+    },
+    {
+      "path": "planning/m8-output-dispositions.v0.1.json",
+      "blob": "8e3710da1d74f1cf95c649d8eeee70ffcc65048f"
+    },
+    {
+      "path": "planning/m9-output-dispositions.v0.1.json",
+      "blob": "21295fd682ce8be9c2cefce3b2e1ad0fd3f36957"
+    },
+    {
+      "path": "planning/m10-output-dispositions.v0.1.json",
+      "blob": "71965f08f3c3690e4ea88996b16be762c57c5f1b"
+    },
+    {
+      "path": "planning/final-output-dispositions.v0.1.json",
+      "blob": "52f674024be4096f595e513cbe972f0ce4ea9416"
+    },
+    {
+      "path": "planning/m8-m9-requirement-applicability.v0.1.json",
+      "blob": "19f95f4dc0107d537c6d36f67f9029e6c75dc16e"
+    },
+    {
+      "path": "planning/m10-final-requirement-applicability.v0.1.json",
+      "blob": "5e7fddf3c963b888251111cf35fe5a49d2e39e49"
+    },
+    {
+      "path": "planning/prefreeze-decision-phase-matrix.v0.1.json",
+      "blob": "fedcc6c517fcb5811c56eeae3af14dfef432a9df"
+    }
+  ],
+  "parents": [
+    {
+      "id": "WP-F-035",
+      "milestone": "M10",
+      "parent_dependencies": [
+        "G-M9",
+        "WP-F-011",
+        "WP-F-029",
+        "WP-F-034"
+      ],
+      "features": [
+        "F-035"
+      ],
+      "acceptance": {
+        "local": "Clean install/upgrade/restore/rejoin with verified artifact hashes; all applicable cases pass, and actual artifact/diff and independent review recorded.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "write_set": [
+        "production/features/F-035/"
+      ],
+      "rollback": "quarantine rejected outputs; restore last accepted artifacts by reviewed revert or isolated workspace; no history rewrite",
+      "resource_limit": "approved per-task allocation; unknown blocks; max 3 attempts per unchanged approach, 2 approaches total candidate",
+      "forbidden_changes": [
+        "outside leased write paths",
+        "frozen requirements/scope without authorized decision",
+        "secrets or unauthorized external actions",
+        "tests weakened to obtain pass"
+      ],
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14"
+      ],
+      "decision_ids": [
+        "D-30",
+        "D-31",
+        "D-34",
+        "D-15",
+        "D-41",
+        "D-38"
+      ],
+      "decision_binding_rule": "Use accepted phase matrix procedure, original packet-specific modes, and explicit consumer/evaluator roles; missing roles block assignment.",
+      "direct": [
+        {
+          "id": "R-017",
+          "work_ids": [
+            "M10P-F-035-001-A",
+            "M10P-F-035-002-A",
+            "M10P-F-035-003-A",
+            "M10P-F-035-004-A",
+            "M10P-F-035-005-A",
+            "M10P-F-035-006-A",
+            "M10P-F-035-007-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-001-B",
+            "M10P-F-035-002-B",
+            "M10P-F-035-003-B",
+            "M10P-F-035-004-B",
+            "M10P-F-035-005-B",
+            "M10P-F-035-006-B",
+            "M10P-F-035-007-B"
+          ]
+        },
+        {
+          "id": "R-018",
+          "work_ids": [
+            "M10P-F-035-001-A",
+            "M10P-F-035-002-A",
+            "M10P-F-035-003-A",
+            "M10P-F-035-004-A",
+            "M10P-F-035-005-A",
+            "M10P-F-035-006-A",
+            "M10P-F-035-007-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-001-B",
+            "M10P-F-035-002-B",
+            "M10P-F-035-003-B",
+            "M10P-F-035-004-B",
+            "M10P-F-035-005-B",
+            "M10P-F-035-006-B",
+            "M10P-F-035-007-B"
+          ]
+        },
+        {
+          "id": "R-020",
+          "work_ids": [
+            "M10P-F-035-001-A",
+            "M10P-F-035-002-A",
+            "M10P-F-035-003-A",
+            "M10P-F-035-004-A",
+            "M10P-F-035-005-A",
+            "M10P-F-035-006-A",
+            "M10P-F-035-007-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-001-B",
+            "M10P-F-035-002-B",
+            "M10P-F-035-003-B",
+            "M10P-F-035-004-B",
+            "M10P-F-035-005-B",
+            "M10P-F-035-006-B",
+            "M10P-F-035-007-B"
+          ]
+        },
+        {
+          "id": "R-023",
+          "work_ids": [
+            "M10P-F-035-001-A",
+            "M10P-F-035-002-A",
+            "M10P-F-035-003-A",
+            "M10P-F-035-004-A",
+            "M10P-F-035-005-A",
+            "M10P-F-035-006-A",
+            "M10P-F-035-007-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-001-B",
+            "M10P-F-035-002-B",
+            "M10P-F-035-003-B",
+            "M10P-F-035-004-B",
+            "M10P-F-035-005-B",
+            "M10P-F-035-006-B",
+            "M10P-F-035-007-B"
+          ]
+        },
+        {
+          "id": "R-025",
+          "work_ids": [
+            "M10P-F-035-001-A",
+            "M10P-F-035-002-A",
+            "M10P-F-035-003-A",
+            "M10P-F-035-004-A",
+            "M10P-F-035-005-A",
+            "M10P-F-035-006-A",
+            "M10P-F-035-007-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-001-B",
+            "M10P-F-035-002-B",
+            "M10P-F-035-003-B",
+            "M10P-F-035-004-B",
+            "M10P-F-035-005-B",
+            "M10P-F-035-006-B",
+            "M10P-F-035-007-B"
+          ]
+        }
+      ],
+      "applicability": [
+        {
+          "id": "WP-F-035/R-043",
+          "requirement": "R-043",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-F-035/AP-FINAL-01",
+          "work_ids": [
+            "M10P-F-035-004-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-004-B"
+          ],
+          "scope": "Preserve committed persistence, compatible migration and current recovery evidence; partial operational completeness.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Save, migration and recovery service.",
+          "negative": "Corrupt/obsolete snapshot, lost committed data or no last good backup fails.",
+          "case_candidates": [
+            "M10-003",
+            "M10-002"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-F-035/R-046",
+          "requirement": "R-046",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-F-035/AP-FINAL-01",
+          "work_ids": [
+            "M10P-F-035-004-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-004-B"
+          ],
+          "scope": "Preserve committed persistence, compatible migration and current recovery evidence; partial operational completeness.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Save, migration and recovery service.",
+          "negative": "Corrupt/obsolete snapshot, lost committed data or no last good backup fails.",
+          "case_candidates": [
+            "M10-003",
+            "M10-002"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-F-035/R-085",
+          "requirement": "R-085",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-F-035/AP-FINAL-02",
+          "work_ids": [
+            "M10P-F-035-002-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-002-B"
+          ],
+          "scope": "Consume typed join message and authorization envelope.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Discovery and join contract.",
+          "negative": "Wrong version, ordering or direction cannot admit client.",
+          "case_candidates": [
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-F-035/R-087",
+          "requirement": "R-087",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-F-035/AP-FINAL-01",
+          "work_ids": [
+            "M10P-F-035-004-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-004-B"
+          ],
+          "scope": "Preserve committed persistence, compatible migration and current recovery evidence; partial operational completeness.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Save, migration and recovery service.",
+          "negative": "Corrupt/obsolete snapshot, lost committed data or no last good backup fails.",
+          "case_candidates": [
+            "M10-003",
+            "M10-002"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-F-035/R-089",
+          "requirement": "R-089",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-F-035/AP-FINAL-01",
+          "work_ids": [
+            "M10P-F-035-004-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-004-B"
+          ],
+          "scope": "Preserve committed persistence, compatible migration and current recovery evidence; partial operational completeness.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Save, migration and recovery service.",
+          "negative": "Corrupt/obsolete snapshot, lost committed data or no last good backup fails.",
+          "case_candidates": [
+            "M10-003",
+            "M10-002"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-F-035/R-100",
+          "requirement": "R-100",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-F-035/AP-FINAL-03",
+          "work_ids": [
+            "M10P-F-035-007-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-007-B"
+          ],
+          "scope": "Consume provenance, revocation, profile privacy, abuse and offline protection contracts in operational actions.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Profile configuration and destructive action controls.",
+          "negative": "Unauthorized mutation, stale grant, private notice leak or clock abuse denied and audited.",
+          "case_candidates": [
+            "M10-001",
+            "M10-003",
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-F-035/R-109",
+          "requirement": "R-109",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-F-035/AP-FINAL-03",
+          "work_ids": [
+            "M10P-F-035-007-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-007-B"
+          ],
+          "scope": "Consume provenance, revocation, profile privacy, abuse and offline protection contracts in operational actions.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Profile configuration and destructive action controls.",
+          "negative": "Unauthorized mutation, stale grant, private notice leak or clock abuse denied and audited.",
+          "case_candidates": [
+            "M10-001",
+            "M10-003",
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-F-035/R-142",
+          "requirement": "R-142",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-F-035/AP-FINAL-03",
+          "work_ids": [
+            "M10P-F-035-007-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-007-B"
+          ],
+          "scope": "Consume provenance, revocation, profile privacy, abuse and offline protection contracts in operational actions.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Profile configuration and destructive action controls.",
+          "negative": "Unauthorized mutation, stale grant, private notice leak or clock abuse denied and audited.",
+          "case_candidates": [
+            "M10-001",
+            "M10-003",
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-F-035/R-145",
+          "requirement": "R-145",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-F-035/AP-FINAL-03",
+          "work_ids": [
+            "M10P-F-035-007-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-007-B"
+          ],
+          "scope": "Consume provenance, revocation, profile privacy, abuse and offline protection contracts in operational actions.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Profile configuration and destructive action controls.",
+          "negative": "Unauthorized mutation, stale grant, private notice leak or clock abuse denied and audited.",
+          "case_candidates": [
+            "M10-001",
+            "M10-003",
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-F-035/R-148",
+          "requirement": "R-148",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-F-035/AP-FINAL-03",
+          "work_ids": [
+            "M10P-F-035-007-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-007-B"
+          ],
+          "scope": "Consume provenance, revocation, profile privacy, abuse and offline protection contracts in operational actions.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Profile configuration and destructive action controls.",
+          "negative": "Unauthorized mutation, stale grant, private notice leak or clock abuse denied and audited.",
+          "case_candidates": [
+            "M10-001",
+            "M10-003",
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-F-035/R-151",
+          "requirement": "R-151",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-F-035/AP-FINAL-03",
+          "work_ids": [
+            "M10P-F-035-007-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-007-B"
+          ],
+          "scope": "Consume provenance, revocation, profile privacy, abuse and offline protection contracts in operational actions.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Profile configuration and destructive action controls.",
+          "negative": "Unauthorized mutation, stale grant, private notice leak or clock abuse denied and audited.",
+          "case_candidates": [
+            "M10-001",
+            "M10-003",
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-F-035/R-152",
+          "requirement": "R-152",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-F-035/AP-FINAL-03",
+          "work_ids": [
+            "M10P-F-035-007-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-007-B"
+          ],
+          "scope": "Consume provenance, revocation, profile privacy, abuse and offline protection contracts in operational actions.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Profile configuration and destructive action controls.",
+          "negative": "Unauthorized mutation, stale grant, private notice leak or clock abuse denied and audited.",
+          "case_candidates": [
+            "M10-001",
+            "M10-003",
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        }
+      ],
+      "outputs": [
+        {
+          "id": "WP-F-035/OUT-01",
+          "statement": "Server browser, self-hosted packages, backups, migrations, privacy, support, monitoring",
+          "work_ids": [
+            "M10P-F-035-001-A",
+            "M10P-F-035-002-A",
+            "M10P-F-035-003-A",
+            "M10P-F-035-004-A",
+            "M10P-F-035-005-A",
+            "M10P-F-035-006-A",
+            "M10P-F-035-007-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-001-B",
+            "M10P-F-035-002-B",
+            "M10P-F-035-003-B",
+            "M10P-F-035-004-B",
+            "M10P-F-035-005-B",
+            "M10P-F-035-006-B",
+            "M10P-F-035-007-B"
+          ],
+          "case_ids": [
+            "M10-001",
+            "M10-002",
+            "M10-003",
+            "M10-005"
+          ],
+          "phase": "M10",
+          "positive": "Actual compatible dedicated server readiness, filtered discovery and confirmed join; supported self-host package, consistent drain/checkpoint, immutable backup and resumable migration/recovery, scoped support/telemetry and validated profile controls. No OS or provider assumed.",
+          "negative": "partial load ready, stale discovery confirmed, unauthorized config/wipe, missing metrics assumed zero, migration overwrites original, committed loss or unauthorized collection",
+          "evidence": "build/config/schema/world/epoch manifests, lifecycle and join receipts, backup/restore and health/role-filtered support captures",
+          "verdict": null
+        },
+        {
+          "id": "WP-F-035/OUT-02",
+          "statement": "versioned interfaces and failure/recovery contract",
+          "work_ids": [
+            "M10P-F-035-001-A",
+            "M10P-F-035-002-A",
+            "M10P-F-035-003-A",
+            "M10P-F-035-004-A",
+            "M10P-F-035-005-A",
+            "M10P-F-035-006-A",
+            "M10P-F-035-007-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-001-B",
+            "M10P-F-035-002-B",
+            "M10P-F-035-003-B",
+            "M10P-F-035-004-B",
+            "M10P-F-035-005-B",
+            "M10P-F-035-006-B",
+            "M10P-F-035-007-B"
+          ],
+          "case_ids": [
+            "M10-001",
+            "M10-002",
+            "M10-003",
+            "M10-005"
+          ],
+          "phase": "M10",
+          "positive": "Versioned lifecycle, admission/operation authority, compatible client/server/content/schema, transaction cut and durable receipt, typed errors, current revision, explicit failed transitions, drain/retry/restart and recovery; approved policy references.",
+          "negative": "missing failure transition, inconsistent state readiness, unknown critical dependency, stale epoch, unapproved policy or fixture mistaken for actual runtime",
+          "evidence": "state transition and interface manifest, compatibility diff, authority and recovery receipts",
+          "verdict": null
+        },
+        {
+          "id": "WP-F-035/OUT-03",
+          "statement": "unit/integration cases and runtime evidence",
+          "work_ids": [
+            "M10P-F-035-001-A",
+            "M10P-F-035-002-A",
+            "M10P-F-035-003-A",
+            "M10P-F-035-004-A",
+            "M10P-F-035-005-A",
+            "M10P-F-035-006-A",
+            "M10P-F-035-007-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-001-B",
+            "M10P-F-035-002-B",
+            "M10P-F-035-003-B",
+            "M10P-F-035-004-B",
+            "M10P-F-035-005-B",
+            "M10P-F-035-006-B",
+            "M10P-F-035-007-B"
+          ],
+          "case_ids": [
+            "M10-001",
+            "M10-002",
+            "M10-003",
+            "M10-005"
+          ],
+          "phase": "M10",
+          "positive": "Actual clean install/upgrade/restore/rejoin and applicable owner/consumer cases, current hashes and independently reproduced critical failures and recovery.",
+          "negative": "skipped or inconclusive mandatory case, stale/missing raw logs, simulated restore, missing OS identity or unapproved threshold",
+          "evidence": "case applicability, commands, seed/environment, raw logs/captures, artifact hashes, defects and distinct review",
+          "verdict": null
+        }
+      ],
+      "assets": [],
+      "assertions": [
+        {
+          "id": "profile.custom/policy",
+          "owner": "WP-F-035",
+          "work_ids": [
+            "M10P-F-035-001-A",
+            "M10P-F-035-002-A",
+            "M10P-F-035-007-A"
+          ],
+          "review_ids": [
+            "M10P-F-035-001-B",
+            "M10P-F-035-002-B",
+            "M10P-F-035-007-B"
+          ],
+          "contributor_work": [
+            "M10P-1002-011-A",
+            "M10P-1002-013-A"
+          ],
+          "contributor_review": [
+            "M10P-1002-011-B",
+            "M10P-1002-013-B"
+          ],
+          "integration_review": [
+            "M10P-G-M10-027-B",
+            "M10P-G-M10-028-B"
+          ],
+          "expected": "Only validated profile presets/configuration; death: Inherit selected profile; raid: No arbitrary combinations or silent changes; protected actions denied at commit, profile shown to users; no unvalidated config.",
+          "procedure": "Enumerate exact allowed presets/config schema and revisions; disclose rules before join; test unsupported combination, stale profile, unauthorized change, protected action and attempt to enable deferred high-risk or silent wipe. Reject unauthorized state mutation; actual safe update and restart.",
+          "evidence": "preset/config hash, disclosure, authority and before/after world receipts, denial/restart",
+          "verdict": null
+        }
+      ],
+      "variants": [],
+      "ownedCases": [],
+      "gateCases": [],
+      "providerCases": [
+        {
+          "id": "RC-R-020",
+          "owner": "WP-F-035",
+          "scope": "Actual M10 supported backup/restore and rollback; no assumed OS or release authority.",
+          "routes": [
+            {
+              "parent": "WP-F-035",
+              "phase": "M10",
+              "work_id": "M10P-F-035-004-A",
+              "review_id": "M10P-F-035-004-B"
+            },
+            {
+              "parent": "WP-F-035",
+              "phase": "M10",
+              "work_id": "M10P-F-035-005-A",
+              "review_id": "M10P-F-035-005-B"
+            }
+          ],
+          "full_phase": "M10"
+        }
+      ],
+      "gateControls": [],
+      "rerunControls": [],
+      "suites": [],
+      "gateAssertions": [],
+      "gateVariants": [],
+      "gateSlots": [],
+      "phaseDispositions": [],
+      "packetRefs": [
+        {
+          "work": "M10P-F-035-001-A",
+          "review": "M10P-F-035-001-B",
+          "integration": "M10P-F-035-001-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Versioned lifecycle and readiness",
+          "work_scope": [
+            "production/features/F-035/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-02",
+            "CAP-03",
+            "CAP-11",
+            "CAP-14",
+            "CAP-15"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-F-035-002-A",
+          "review": "M10P-F-035-002-B",
+          "integration": "M10P-F-035-002-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Discovery and join contract",
+          "work_scope": [
+            "production/features/F-035/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-02",
+            "CAP-03",
+            "CAP-11",
+            "CAP-14",
+            "CAP-15"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-F-035-003-A",
+          "review": "M10P-F-035-003-B",
+          "integration": "M10P-F-035-003-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Self-host package interface",
+          "work_scope": [
+            "production/features/F-035/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-02",
+            "CAP-03",
+            "CAP-11",
+            "CAP-14",
+            "CAP-15"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-F-035-004-A",
+          "review": "M10P-F-035-004-B",
+          "integration": "M10P-F-035-004-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Save, migration and recovery service",
+          "work_scope": [
+            "production/features/F-035/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-02",
+            "CAP-03",
+            "CAP-11",
+            "CAP-14",
+            "CAP-15"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-F-035-005-A",
+          "review": "M10P-F-035-005-B",
+          "integration": "M10P-F-035-005-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Drain, reconnect and authoritative handoff",
+          "work_scope": [
+            "production/features/F-035/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-02",
+            "CAP-03",
+            "CAP-11",
+            "CAP-14",
+            "CAP-15"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-F-035-006-A",
+          "review": "M10P-F-035-006-B",
+          "integration": "M10P-F-035-006-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Operational telemetry and support contract",
+          "work_scope": [
+            "production/features/F-035/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-02",
+            "CAP-03",
+            "CAP-11",
+            "CAP-14",
+            "CAP-15"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-F-035-007-A",
+          "review": "M10P-F-035-007-B",
+          "integration": "M10P-F-035-007-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Profile configuration and destructive action controls",
+          "work_scope": [
+            "production/features/F-035/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-02",
+            "CAP-03",
+            "CAP-11",
+            "CAP-14",
+            "CAP-15"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        }
+      ],
+      "completion": {
+        "id": "CLOSE:WP-F-035",
+        "existing_barrier": "RESIDUAL:WP-F-035",
+        "required_integrations": [
+          "M10P-F-035-001-C",
+          "M10P-F-035-002-C",
+          "M10P-F-035-003-C",
+          "M10P-F-035-004-C",
+          "M10P-F-035-005-C",
+          "M10P-F-035-006-C",
+          "M10P-F-035-007-C"
+        ],
+        "output_ids": [
+          "WP-F-035/OUT-01",
+          "WP-F-035/OUT-02",
+          "WP-F-035/OUT-03"
+        ],
+        "direct_requirement_ids": [
+          "R-017",
+          "R-018",
+          "R-020",
+          "R-023",
+          "R-025"
+        ],
+        "applicable_relationship_ids": [
+          "WP-F-035/R-043",
+          "WP-F-035/R-046",
+          "WP-F-035/R-085",
+          "WP-F-035/R-087",
+          "WP-F-035/R-089",
+          "WP-F-035/R-100",
+          "WP-F-035/R-109",
+          "WP-F-035/R-142",
+          "WP-F-035/R-145",
+          "WP-F-035/R-148",
+          "WP-F-035/R-151",
+          "WP-F-035/R-152"
+        ],
+        "local_owned_case_ids": [],
+        "other_phase_owned_case_ids": [],
+        "gate_case_ids": [],
+        "gate_case_acceptances": [],
+        "asset_slot_ids": [],
+        "local_assertion_ids": [
+          "profile.custom/policy"
+        ],
+        "local_variant_ids": [],
+        "gate_assertion_ids": [],
+        "gate_variant_ids": [],
+        "gate_slot_ids": [],
+        "integrated_suite_ids": [],
+        "actual_receipts": null,
+        "scope_adoption": null,
+        "verdict": null
+      },
+      "status": "candidate_completion_contract_not_adopted"
+    },
+    {
+      "id": "WP-M10-UX",
+      "milestone": "M10",
+      "parent_dependencies": [
+        "G-M9"
+      ],
+      "features": [],
+      "acceptance": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "write_set": [
+        "presentation/M10/"
+      ],
+      "rollback": "quarantine rejected outputs; restore last accepted artifacts by reviewed revert or isolated workspace; no history rewrite",
+      "resource_limit": "approved per-task allocation; unknown blocks; max 3 attempts per unchanged approach, 2 approaches total candidate",
+      "forbidden_changes": [
+        "outside leased write paths",
+        "frozen requirements/scope without authorized decision",
+        "secrets or unauthorized external actions",
+        "tests weakened to obtain pass"
+      ],
+      "capabilities": [
+        "CAP-02",
+        "CAP-04",
+        "CAP-09",
+        "CAP-14"
+      ],
+      "decision_ids": [
+        "D-32",
+        "D-43"
+      ],
+      "decision_binding_rule": "Use accepted phase matrix procedure, original packet-specific modes, and explicit consumer/evaluator roles; missing roles block assignment.",
+      "direct": [
+        {
+          "id": "R-010",
+          "work_ids": [
+            "M10P-M10-UX-008-A",
+            "M10P-M10-UX-009-A",
+            "M10P-M10-UX-010-A",
+            "M10P-M10-UX-031-A",
+            "M10P-M10-UX-032-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-008-B",
+            "M10P-M10-UX-009-B",
+            "M10P-M10-UX-010-B",
+            "M10P-M10-UX-031-B",
+            "M10P-M10-UX-032-B"
+          ]
+        },
+        {
+          "id": "R-015",
+          "work_ids": [
+            "M10P-M10-UX-008-A",
+            "M10P-M10-UX-009-A",
+            "M10P-M10-UX-010-A",
+            "M10P-M10-UX-031-A",
+            "M10P-M10-UX-032-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-008-B",
+            "M10P-M10-UX-009-B",
+            "M10P-M10-UX-010-B",
+            "M10P-M10-UX-031-B",
+            "M10P-M10-UX-032-B"
+          ]
+        },
+        {
+          "id": "R-017",
+          "work_ids": [
+            "M10P-M10-UX-008-A",
+            "M10P-M10-UX-009-A",
+            "M10P-M10-UX-010-A",
+            "M10P-M10-UX-031-A",
+            "M10P-M10-UX-032-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-008-B",
+            "M10P-M10-UX-009-B",
+            "M10P-M10-UX-010-B",
+            "M10P-M10-UX-031-B",
+            "M10P-M10-UX-032-B"
+          ]
+        },
+        {
+          "id": "R-020",
+          "work_ids": [
+            "M10P-M10-UX-008-A",
+            "M10P-M10-UX-009-A",
+            "M10P-M10-UX-010-A",
+            "M10P-M10-UX-031-A",
+            "M10P-M10-UX-032-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-008-B",
+            "M10P-M10-UX-009-B",
+            "M10P-M10-UX-010-B",
+            "M10P-M10-UX-031-B",
+            "M10P-M10-UX-032-B"
+          ]
+        }
+      ],
+      "applicability": [
+        {
+          "id": "WP-M10-UX/R-043",
+          "requirement": "R-043",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-M10-UX/AP-FINAL-08",
+          "work_ids": [
+            "M10P-M10-UX-010-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-010-B"
+          ],
+          "scope": "Only authorized UI, locale, diagnostics and reentry evidence where server setup/support surfaces expose it; gameplay and POI owners retained.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Accessibility, localization and support diagnostics.",
+          "negative": "Private data, stale diagnostics or missing mandatory locale/accessibility receipt fails.",
+          "case_candidates": [
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-M10-UX/R-046",
+          "requirement": "R-046",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-M10-UX/AP-FINAL-08",
+          "work_ids": [
+            "M10P-M10-UX-010-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-010-B"
+          ],
+          "scope": "Only authorized UI, locale, diagnostics and reentry evidence where server setup/support surfaces expose it; gameplay and POI owners retained.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Accessibility, localization and support diagnostics.",
+          "negative": "Private data, stale diagnostics or missing mandatory locale/accessibility receipt fails.",
+          "case_candidates": [
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-M10-UX/R-075",
+          "requirement": "R-075",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-M10-UX/AP-FINAL-09",
+          "work_ids": [
+            "M10P-M10-UX-008-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-008-B"
+          ],
+          "scope": "Browser/rejoin show authoritative compatible readiness; no fabricated inventory or restore guarantees.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Server browser state and freshness.",
+          "negative": "Stale or failed restoration shown as ready, or unconfirmed state shown committed.",
+          "case_candidates": [
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-M10-UX/R-087",
+          "requirement": "R-087",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-M10-UX/AP-FINAL-09",
+          "work_ids": [
+            "M10P-M10-UX-008-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-008-B"
+          ],
+          "scope": "Browser/rejoin show authoritative compatible readiness; no fabricated inventory or restore guarantees.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Server browser state and freshness.",
+          "negative": "Stale or failed restoration shown as ready, or unconfirmed state shown committed.",
+          "case_candidates": [
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-M10-UX/R-089",
+          "requirement": "R-089",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-M10-UX/AP-FINAL-09",
+          "work_ids": [
+            "M10P-M10-UX-008-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-008-B"
+          ],
+          "scope": "Browser/rejoin show authoritative compatible readiness; no fabricated inventory or restore guarantees.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Server browser state and freshness.",
+          "negative": "Stale or failed restoration shown as ready, or unconfirmed state shown committed.",
+          "case_candidates": [
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-M10-UX/R-094",
+          "requirement": "R-094",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-M10-UX/AP-FINAL-08",
+          "work_ids": [
+            "M10P-M10-UX-010-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-010-B"
+          ],
+          "scope": "Only authorized UI, locale, diagnostics and reentry evidence where server setup/support surfaces expose it; gameplay and POI owners retained.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Accessibility, localization and support diagnostics.",
+          "negative": "Private data, stale diagnostics or missing mandatory locale/accessibility receipt fails.",
+          "case_candidates": [
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-M10-UX/R-102",
+          "requirement": "R-102",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-M10-UX/AP-FINAL-08",
+          "work_ids": [
+            "M10P-M10-UX-010-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-010-B"
+          ],
+          "scope": "Only authorized UI, locale, diagnostics and reentry evidence where server setup/support surfaces expose it; gameplay and POI owners retained.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Accessibility, localization and support diagnostics.",
+          "negative": "Private data, stale diagnostics or missing mandatory locale/accessibility receipt fails.",
+          "case_candidates": [
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-M10-UX/R-113",
+          "requirement": "R-113",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-M10-UX/AP-FINAL-08",
+          "work_ids": [
+            "M10P-M10-UX-010-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-010-B"
+          ],
+          "scope": "Only authorized UI, locale, diagnostics and reentry evidence where server setup/support surfaces expose it; gameplay and POI owners retained.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Accessibility, localization and support diagnostics.",
+          "negative": "Private data, stale diagnostics or missing mandatory locale/accessibility receipt fails.",
+          "case_candidates": [
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-M10-UX/R-142",
+          "requirement": "R-142",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-M10-UX/AP-FINAL-10",
+          "work_ids": [
+            "M10P-M10-UX-009-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-009-B"
+          ],
+          "scope": "Configuration UI discloses profile and denied admin/abuse actions without private data leakage.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Server setup and configuration.",
+          "negative": "Private report exposure or hidden profile escalation denied.",
+          "case_candidates": [
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-M10-UX/R-152",
+          "requirement": "R-152",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-M10-UX/AP-FINAL-10",
+          "work_ids": [
+            "M10P-M10-UX-009-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-009-B"
+          ],
+          "scope": "Configuration UI discloses profile and denied admin/abuse actions without private data leakage.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Server setup and configuration.",
+          "negative": "Private report exposure or hidden profile escalation denied.",
+          "case_candidates": [
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-M10-UX/R-167",
+          "requirement": "R-167",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-M10-UX/AP-FINAL-08",
+          "work_ids": [
+            "M10P-M10-UX-010-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-010-B"
+          ],
+          "scope": "Only authorized UI, locale, diagnostics and reentry evidence where server setup/support surfaces expose it; gameplay and POI owners retained.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Accessibility, localization and support diagnostics.",
+          "negative": "Private data, stale diagnostics or missing mandatory locale/accessibility receipt fails.",
+          "case_candidates": [
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        }
+      ],
+      "outputs": [
+        {
+          "id": "WP-M10-UX/OUT-01",
+          "statement": "Complete server browser/setup and applicable support UX, all errors and localization",
+          "work_ids": [
+            "M10P-M10-UX-008-A",
+            "M10P-M10-UX-009-A",
+            "M10P-M10-UX-010-A",
+            "M10P-M10-UX-031-A",
+            "M10P-M10-UX-032-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-008-B",
+            "M10P-M10-UX-009-B",
+            "M10P-M10-UX-010-B",
+            "M10P-M10-UX-031-B",
+            "M10P-M10-UX-032-B"
+          ],
+          "case_ids": [
+            "M10-005"
+          ],
+          "phase": "M10",
+          "positive": "Both exact UI bundles/eight slots and actual browser/setup/support flow, all fields and errors, role/revision, keyboard/remap/scale/pseudo-localization, no secret exposure and actionable recovery.",
+          "negative": "stale list confirmed, unauthorized setup, secret leak, optimistic success, clipped critical control, missing locale/error or concept-only capture",
+          "evidence": "slot hashes, screen/state/role/locale matrix, actual input/server receipts and independent capture review",
+          "verdict": null
+        }
+      ],
+      "assets": [
+        {
+          "id": "asset.ui.server_browser.deliverable.01",
+          "bundle": "asset.ui.server_browser",
+          "work": "M10P-M10-UX-031-A",
+          "review": "M10P-M10-UX-031-B",
+          "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict"
+        },
+        {
+          "id": "asset.ui.server_browser.deliverable.02",
+          "bundle": "asset.ui.server_browser",
+          "work": "M10P-M10-UX-031-A",
+          "review": "M10P-M10-UX-031-B",
+          "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict"
+        },
+        {
+          "id": "asset.ui.server_browser.deliverable.03",
+          "bundle": "asset.ui.server_browser",
+          "work": "M10P-M10-UX-031-A",
+          "review": "M10P-M10-UX-031-B",
+          "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict"
+        },
+        {
+          "id": "asset.ui.server_browser.deliverable.04",
+          "bundle": "asset.ui.server_browser",
+          "work": "M10P-M10-UX-031-A",
+          "review": "M10P-M10-UX-031-B",
+          "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict"
+        },
+        {
+          "id": "asset.ui.server_setup.deliverable.01",
+          "bundle": "asset.ui.server_setup",
+          "work": "M10P-M10-UX-032-A",
+          "review": "M10P-M10-UX-032-B",
+          "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict"
+        },
+        {
+          "id": "asset.ui.server_setup.deliverable.02",
+          "bundle": "asset.ui.server_setup",
+          "work": "M10P-M10-UX-032-A",
+          "review": "M10P-M10-UX-032-B",
+          "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict"
+        },
+        {
+          "id": "asset.ui.server_setup.deliverable.03",
+          "bundle": "asset.ui.server_setup",
+          "work": "M10P-M10-UX-032-A",
+          "review": "M10P-M10-UX-032-B",
+          "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict"
+        },
+        {
+          "id": "asset.ui.server_setup.deliverable.04",
+          "bundle": "asset.ui.server_setup",
+          "work": "M10P-M10-UX-032-A",
+          "review": "M10P-M10-UX-032-B",
+          "evidence": "exact artifact or approved compatible reuse, original provenance, source/export/import hash, actual capture or applicable technical proof, distinct verdict"
+        }
+      ],
+      "assertions": [
+        {
+          "id": "ui.server_browser/states",
+          "owner": "WP-M10-UX",
+          "work_ids": [
+            "M10P-M10-UX-008-A",
+            "M10P-M10-UX-010-A",
+            "M10P-M10-UX-031-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-008-B",
+            "M10P-M10-UX-010-B",
+            "M10P-M10-UX-031-B"
+          ],
+          "contributor_work": [
+            "M10P-F-035-001-A",
+            "M10P-F-035-002-A"
+          ],
+          "contributor_review": [
+            "M10P-F-035-001-B",
+            "M10P-F-035-002-B"
+          ],
+          "integration_review": [
+            "M10P-G-M10-027-B",
+            "M10P-G-M10-030-B"
+          ],
+          "expected": "Filter profile, latency, population, version; errors Stale, full, denied, password; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+          "procedure": "Render all exact fields/errors and seven states on actual build. Exercise permitted, denied, stale and retry, keyboard/focus/scale/pseudo-localization, no secret/privilege leak; browser freshness/filters/join, setup seed/profile/backup/start/stop and port/disk/config/shutdown failures.",
+          "evidence": "screen/state/role/locale matrix, actual input and server receipt, capture and import hash",
+          "verdict": null
+        },
+        {
+          "id": "ui.server_setup/states",
+          "owner": "WP-M10-UX",
+          "work_ids": [
+            "M10P-M10-UX-009-A",
+            "M10P-M10-UX-010-A",
+            "M10P-M10-UX-032-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-009-B",
+            "M10P-M10-UX-010-B",
+            "M10P-M10-UX-032-B"
+          ],
+          "contributor_work": [
+            "M10P-F-035-001-A",
+            "M10P-F-035-003-A",
+            "M10P-F-035-004-A",
+            "M10P-F-035-005-A",
+            "M10P-F-035-007-A"
+          ],
+          "contributor_review": [
+            "M10P-F-035-001-B",
+            "M10P-F-035-003-B",
+            "M10P-F-035-004-B",
+            "M10P-F-035-005-B",
+            "M10P-F-035-007-B"
+          ],
+          "integration_review": [
+            "M10P-G-M10-027-B",
+            "M10P-G-M10-030-B"
+          ],
+          "expected": "Seed, profile, backup, start/stop; errors Port, disk, config, shutdown; states loading, empty, ready, pending, confirmed, rejected, disconnected; actual keyboard/focus, localized text and authoritative pending/confirmed/rejected state.",
+          "procedure": "Render all exact fields/errors and seven states on actual build. Exercise permitted, denied, stale and retry, keyboard/focus/scale/pseudo-localization, no secret/privilege leak; browser freshness/filters/join, setup seed/profile/backup/start/stop and port/disk/config/shutdown failures.",
+          "evidence": "screen/state/role/locale matrix, actual input and server receipt, capture and import hash",
+          "verdict": null
+        }
+      ],
+      "variants": [],
+      "ownedCases": [
+        {
+          "id": "M10-005",
+          "family": "T-UX-ACCESS",
+          "owner_wp": "WP-M10-UX",
+          "gate": "M10",
+          "requirements": [
+            "R-015",
+            "R-067",
+            "R-111"
+          ],
+          "setup": "Actual server browser/setup UI on supported clients; discover/join/configure permitted server, incompatible version, full/password/denied states, failed startup, keyboard and scaled/pseudo-localized layout.",
+          "expected": "Each declared action and state is reachable, truthful and readable; no privileged setup control for unauthorized user; no stale server list treated as confirmed; all failures actionable.",
+          "evidence": "runtime state matrix, captures, request receipts and server logs",
+          "status": "specified_candidate_not_executed",
+          "command": {
+            "status": "pending_toolchain_adapter",
+            "logical_case_id": "M10-005"
+          },
+          "mandatory_if_frozen": true,
+          "role": "local_owner_case",
+          "work_ids": [
+            "M10P-M10-UX-008-A",
+            "M10P-M10-UX-009-A",
+            "M10P-M10-UX-010-A"
+          ],
+          "review_ids": [
+            "M10P-M10-UX-008-B",
+            "M10P-M10-UX-009-B",
+            "M10P-M10-UX-010-B"
+          ],
+          "verdict": null
+        }
+      ],
+      "gateCases": [],
+      "providerCases": [],
+      "gateControls": [],
+      "rerunControls": [],
+      "suites": [],
+      "gateAssertions": [],
+      "gateVariants": [],
+      "gateSlots": [],
+      "phaseDispositions": [],
+      "packetRefs": [
+        {
+          "work": "M10P-M10-UX-008-A",
+          "review": "M10P-M10-UX-008-B",
+          "integration": "M10P-M10-UX-008-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Server browser state and freshness",
+          "work_scope": [
+            "presentation/M10/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-32",
+            "D-43"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-32",
+            "D-43"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-04",
+            "CAP-09",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-M10-UX-009-A",
+          "review": "M10P-M10-UX-009-B",
+          "integration": "M10P-M10-UX-009-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Server setup and configuration",
+          "work_scope": [
+            "presentation/M10/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-32",
+            "D-43"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-32",
+            "D-43"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-04",
+            "CAP-09",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-M10-UX-010-A",
+          "review": "M10P-M10-UX-010-B",
+          "integration": "M10P-M10-UX-010-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Accessibility, localization and support diagnostics",
+          "work_scope": [
+            "presentation/M10/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-32",
+            "D-43"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-32",
+            "D-43"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-04",
+            "CAP-09",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-M10-UX-031-A",
+          "review": "M10P-M10-UX-031-B",
+          "integration": "M10P-M10-UX-031-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "asset.ui.server_browser — WP-M10-UX deliverables",
+          "work_scope": [
+            "presentation/M10/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-32",
+            "D-43"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-32",
+            "D-43"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-04",
+            "CAP-09",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-M10-UX-032-A",
+          "review": "M10P-M10-UX-032-B",
+          "integration": "M10P-M10-UX-032-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "asset.ui.server_setup — WP-M10-UX deliverables",
+          "work_scope": [
+            "presentation/M10/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-32",
+            "D-43"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-32",
+            "D-43"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-04",
+            "CAP-09",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        }
+      ],
+      "completion": {
+        "id": "CLOSE:WP-M10-UX",
+        "existing_barrier": "RESIDUAL:WP-M10-UX",
+        "required_integrations": [
+          "M10P-M10-UX-008-C",
+          "M10P-M10-UX-009-C",
+          "M10P-M10-UX-010-C",
+          "M10P-M10-UX-031-C",
+          "M10P-M10-UX-032-C"
+        ],
+        "output_ids": [
+          "WP-M10-UX/OUT-01"
+        ],
+        "direct_requirement_ids": [
+          "R-010",
+          "R-015",
+          "R-017",
+          "R-020"
+        ],
+        "applicable_relationship_ids": [
+          "WP-M10-UX/R-043",
+          "WP-M10-UX/R-046",
+          "WP-M10-UX/R-075",
+          "WP-M10-UX/R-087",
+          "WP-M10-UX/R-089",
+          "WP-M10-UX/R-094",
+          "WP-M10-UX/R-102",
+          "WP-M10-UX/R-113",
+          "WP-M10-UX/R-142",
+          "WP-M10-UX/R-152",
+          "WP-M10-UX/R-167"
+        ],
+        "local_owned_case_ids": [
+          "M10-005"
+        ],
+        "other_phase_owned_case_ids": [],
+        "gate_case_ids": [],
+        "gate_case_acceptances": [],
+        "asset_slot_ids": [
+          "asset.ui.server_browser.deliverable.01",
+          "asset.ui.server_browser.deliverable.02",
+          "asset.ui.server_browser.deliverable.03",
+          "asset.ui.server_browser.deliverable.04",
+          "asset.ui.server_setup.deliverable.01",
+          "asset.ui.server_setup.deliverable.02",
+          "asset.ui.server_setup.deliverable.03",
+          "asset.ui.server_setup.deliverable.04"
+        ],
+        "local_assertion_ids": [
+          "ui.server_browser/states",
+          "ui.server_setup/states"
+        ],
+        "local_variant_ids": [],
+        "gate_assertion_ids": [],
+        "gate_variant_ids": [],
+        "gate_slot_ids": [],
+        "integrated_suite_ids": [],
+        "actual_receipts": null,
+        "scope_adoption": null,
+        "verdict": null
+      },
+      "status": "candidate_completion_contract_not_adopted"
+    },
+    {
+      "id": "WP-1002",
+      "milestone": "M10",
+      "parent_dependencies": [
+        "WP-F-035"
+      ],
+      "features": [],
+      "acceptance": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "write_set": [
+        "operations/security/"
+      ],
+      "rollback": "quarantine rejected outputs; restore last accepted artifacts by reviewed revert or isolated workspace; no history rewrite",
+      "resource_limit": "approved per-task allocation; unknown blocks; max 3 attempts per unchanged approach, 2 approaches total candidate",
+      "forbidden_changes": [
+        "outside leased write paths",
+        "frozen requirements/scope without authorized decision",
+        "secrets or unauthorized external actions",
+        "tests weakened to obtain pass"
+      ],
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-10",
+        "CAP-11",
+        "CAP-14"
+      ],
+      "decision_ids": [
+        "D-30",
+        "D-31",
+        "D-34"
+      ],
+      "decision_binding_rule": "Use accepted phase matrix procedure, original packet-specific modes, and explicit consumer/evaluator roles; missing roles block assignment.",
+      "direct": [
+        {
+          "id": "R-023",
+          "work_ids": [
+            "M10P-1002-011-A",
+            "M10P-1002-012-A",
+            "M10P-1002-013-A",
+            "M10P-1002-014-A",
+            "M10P-1002-015-A"
+          ],
+          "review_ids": [
+            "M10P-1002-011-B",
+            "M10P-1002-012-B",
+            "M10P-1002-013-B",
+            "M10P-1002-014-B",
+            "M10P-1002-015-B"
+          ]
+        },
+        {
+          "id": "R-025",
+          "work_ids": [
+            "M10P-1002-011-A",
+            "M10P-1002-012-A",
+            "M10P-1002-013-A",
+            "M10P-1002-014-A",
+            "M10P-1002-015-A"
+          ],
+          "review_ids": [
+            "M10P-1002-011-B",
+            "M10P-1002-012-B",
+            "M10P-1002-013-B",
+            "M10P-1002-014-B",
+            "M10P-1002-015-B"
+          ]
+        }
+      ],
+      "applicability": [
+        {
+          "id": "WP-1002/R-142",
+          "requirement": "R-142",
+          "classification": "local_partial_obligation",
+          "group": "WP-1002/AP-FINAL-11",
+          "work_ids": [
+            "M10P-1002-014-A"
+          ],
+          "review_ids": [
+            "M10P-1002-014-B"
+          ],
+          "scope": "Privacy and moderation audit/report clauses only; conflict/profile owner retains full obligation.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Privacy inventory and export/deletion drill.",
+          "negative": "Unauthorized report export or personal-data disclosure fails.",
+          "case_candidates": [
+            "M10-001"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        }
+      ],
+      "outputs": [
+        {
+          "id": "WP-1002/OUT-01",
+          "statement": "Scoped admin role checks, incident and moderation drill, privacy and recovery evidence",
+          "work_ids": [
+            "M10P-1002-011-A",
+            "M10P-1002-012-A",
+            "M10P-1002-013-A",
+            "M10P-1002-014-A",
+            "M10P-1002-015-A"
+          ],
+          "review_ids": [
+            "M10P-1002-011-B",
+            "M10P-1002-012-B",
+            "M10P-1002-013-B",
+            "M10P-1002-014-B",
+            "M10P-1002-015-B"
+          ],
+          "case_ids": [
+            "M10-001"
+          ],
+          "phase": "M10",
+          "positive": "Approved least privilege, query/commit revocation, durable correlated privileged outcomes and incident reconstruction; privacy inventory/export/deletion drill, abuse validation and grant provenance or disabled rule. Competitive grants denied; punitive authority separately approved.",
+          "negative": "ordinary escalation, unlogged mutation, audit mismatch unnoticed, private report/secret in analytics, competitive grant, invasive monitoring or unapproved punishment",
+          "evidence": "role/action matrix, redacted incident and appeal/reversal audit, synthetic privacy test receipts, denied requests and economic source/sink ledger",
+          "verdict": null
+        }
+      ],
+      "assets": [],
+      "assertions": [],
+      "variants": [],
+      "ownedCases": [
+        {
+          "id": "M10-001",
+          "family": "T-ADMIN",
+          "owner_wp": "WP-1002",
+          "planning_owner": null,
+          "gate": "M10",
+          "requirements": [
+            "R-023",
+            "R-025",
+            "R-085"
+          ],
+          "requirement_mapping": "family_candidate_requires_applicability_review",
+          "setup": "Audit scope, admin role and recovery grant, unauthorized privilege, tampering, privacy/export/deletion and competitive grant attempts.",
+          "expected": "No unlogged privileged mutation or private leak; competitive grants denied; explicit incident/recovery evidence.",
+          "evidence": "audit chain, authorization results, privacy trace",
+          "status": "specified_candidate_not_executed",
+          "command": {
+            "status": "pending_toolchain_adapter_or_planning_probe",
+            "logical_case_id": "M10-001"
+          },
+          "mandatory_if_frozen": true,
+          "role": "local_owner_case",
+          "work_ids": [
+            "M10P-1002-011-A",
+            "M10P-1002-012-A",
+            "M10P-1002-013-A",
+            "M10P-1002-014-A",
+            "M10P-1002-015-A"
+          ],
+          "review_ids": [
+            "M10P-1002-011-B",
+            "M10P-1002-012-B",
+            "M10P-1002-013-B",
+            "M10P-1002-014-B",
+            "M10P-1002-015-B"
+          ],
+          "verdict": null
+        }
+      ],
+      "gateCases": [],
+      "providerCases": [
+        {
+          "id": "RC-R-100",
+          "owner": "WP-301",
+          "scope": "Local contributor only; full case oracle unchanged.",
+          "routes": [
+            {
+              "parent": "WP-1002",
+              "phase": "M10",
+              "work_id": "M10P-1002-013-A",
+              "review_id": "M10P-1002-013-B"
+            },
+            {
+              "parent": "WP-1002",
+              "phase": "M10",
+              "work_id": "M10P-1002-014-A",
+              "review_id": "M10P-1002-014-B"
+            }
+          ],
+          "full_phase": "M10"
+        },
+        {
+          "id": "RC-R-142",
+          "owner": "WP-F-028",
+          "scope": "Local contributor only; full case oracle unchanged.",
+          "routes": [
+            {
+              "parent": "WP-1002",
+              "phase": "M10",
+              "work_id": "M10P-1002-014-A",
+              "review_id": "M10P-1002-014-B"
+            },
+            {
+              "parent": "WP-1002",
+              "phase": "M10",
+              "work_id": "M10P-1002-015-A",
+              "review_id": "M10P-1002-015-B"
+            }
+          ],
+          "full_phase": "M10"
+        }
+      ],
+      "gateControls": [],
+      "rerunControls": [],
+      "suites": [],
+      "gateAssertions": [],
+      "gateVariants": [],
+      "gateSlots": [],
+      "phaseDispositions": [],
+      "packetRefs": [
+        {
+          "work": "M10P-1002-011-A",
+          "review": "M10P-1002-011-B",
+          "integration": "M10P-1002-011-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Role and capability audit",
+          "work_scope": [
+            "operations/security/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-30",
+            "D-31",
+            "D-34"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-30",
+            "D-31",
+            "D-34"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-10",
+            "CAP-11",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-1002-012-A",
+          "review": "M10P-1002-012-B",
+          "integration": "M10P-1002-012-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Recovery grant and economy integrity",
+          "work_scope": [
+            "operations/security/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-30",
+            "D-31",
+            "D-34"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-30",
+            "D-31",
+            "D-34"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-10",
+            "CAP-11",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-1002-013-A",
+          "review": "M10P-1002-013-B",
+          "integration": "M10P-1002-013-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Audit tampering and incident reconstruction",
+          "work_scope": [
+            "operations/security/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-30",
+            "D-31",
+            "D-34"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-30",
+            "D-31",
+            "D-34"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-10",
+            "CAP-11",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-1002-014-A",
+          "review": "M10P-1002-014-B",
+          "integration": "M10P-1002-014-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Privacy inventory and export/deletion drill",
+          "work_scope": [
+            "operations/security/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-30",
+            "D-31",
+            "D-34"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-30",
+            "D-31",
+            "D-34"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-10",
+            "CAP-11",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-1002-015-A",
+          "review": "M10P-1002-015-B",
+          "integration": "M10P-1002-015-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Abuse and escalation rehearsal",
+          "work_scope": [
+            "operations/security/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-30",
+            "D-31",
+            "D-34"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-30",
+            "D-31",
+            "D-34"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-10",
+            "CAP-11",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        }
+      ],
+      "completion": {
+        "id": "CLOSE:WP-1002",
+        "existing_barrier": "RESIDUAL:WP-1002",
+        "required_integrations": [
+          "M10P-1002-011-C",
+          "M10P-1002-012-C",
+          "M10P-1002-013-C",
+          "M10P-1002-014-C",
+          "M10P-1002-015-C"
+        ],
+        "output_ids": [
+          "WP-1002/OUT-01"
+        ],
+        "direct_requirement_ids": [
+          "R-023",
+          "R-025"
+        ],
+        "applicable_relationship_ids": [
+          "WP-1002/R-142"
+        ],
+        "local_owned_case_ids": [
+          "M10-001"
+        ],
+        "other_phase_owned_case_ids": [],
+        "gate_case_ids": [],
+        "gate_case_acceptances": [],
+        "asset_slot_ids": [],
+        "local_assertion_ids": [],
+        "local_variant_ids": [],
+        "gate_assertion_ids": [],
+        "gate_variant_ids": [],
+        "gate_slot_ids": [],
+        "integrated_suite_ids": [],
+        "actual_receipts": null,
+        "scope_adoption": null,
+        "verdict": null
+      },
+      "status": "candidate_completion_contract_not_adopted"
+    },
+    {
+      "id": "WP-1003",
+      "milestone": "M10",
+      "parent_dependencies": [
+        "WP-F-035"
+      ],
+      "features": [],
+      "acceptance": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "write_set": [
+        "evidence/performance/M10/"
+      ],
+      "rollback": "quarantine rejected outputs; restore last accepted artifacts by reviewed revert or isolated workspace; no history rewrite",
+      "resource_limit": "approved per-task allocation; unknown blocks; max 3 attempts per unchanged approach, 2 approaches total candidate",
+      "forbidden_changes": [
+        "outside leased write paths",
+        "frozen requirements/scope without authorized decision",
+        "secrets or unauthorized external actions",
+        "tests weakened to obtain pass"
+      ],
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-04",
+        "CAP-12",
+        "CAP-14",
+        "CAP-10"
+      ],
+      "decision_ids": [
+        "D-15",
+        "D-41"
+      ],
+      "decision_binding_rule": "Use accepted phase matrix procedure, original packet-specific modes, and explicit consumer/evaluator roles; missing roles block assignment.",
+      "direct": [
+        {
+          "id": "R-005",
+          "work_ids": [
+            "M10P-1003-016-A",
+            "M10P-1003-017-A",
+            "M10P-1003-018-A",
+            "M10P-1003-019-A",
+            "M10P-1003-020-A",
+            "M10P-1003-021-A"
+          ],
+          "review_ids": [
+            "M10P-1003-016-B",
+            "M10P-1003-017-B",
+            "M10P-1003-018-B",
+            "M10P-1003-019-B",
+            "M10P-1003-020-B",
+            "M10P-1003-021-B"
+          ]
+        },
+        {
+          "id": "R-017",
+          "work_ids": [
+            "M10P-1003-016-A",
+            "M10P-1003-017-A",
+            "M10P-1003-018-A",
+            "M10P-1003-019-A",
+            "M10P-1003-020-A",
+            "M10P-1003-021-A"
+          ],
+          "review_ids": [
+            "M10P-1003-016-B",
+            "M10P-1003-017-B",
+            "M10P-1003-018-B",
+            "M10P-1003-019-B",
+            "M10P-1003-020-B",
+            "M10P-1003-021-B"
+          ]
+        },
+        {
+          "id": "R-018",
+          "work_ids": [
+            "M10P-1003-016-A",
+            "M10P-1003-017-A",
+            "M10P-1003-018-A",
+            "M10P-1003-019-A",
+            "M10P-1003-020-A",
+            "M10P-1003-021-A"
+          ],
+          "review_ids": [
+            "M10P-1003-016-B",
+            "M10P-1003-017-B",
+            "M10P-1003-018-B",
+            "M10P-1003-019-B",
+            "M10P-1003-020-B",
+            "M10P-1003-021-B"
+          ]
+        }
+      ],
+      "applicability": [
+        {
+          "id": "WP-1003/R-044",
+          "requirement": "R-044",
+          "classification": "local_partial_obligation",
+          "group": "WP-1003/AP-FINAL-12",
+          "work_ids": [
+            "M10P-1003-016-A"
+          ],
+          "review_ids": [
+            "M10P-1003-016-B"
+          ],
+          "scope": "Preregister hardware/workloads, measure and retain benchmark/suite evidence under approved thresholds.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Measurement harness and reference hardware.",
+          "negative": "Missing measurement, changed workload or averaging mandatory failure rejected.",
+          "case_candidates": [
+            "M10-002",
+            "M10-004"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1003/R-070",
+          "requirement": "R-070",
+          "classification": "local_partial_obligation",
+          "group": "WP-1003/AP-FINAL-12",
+          "work_ids": [
+            "M10P-1003-016-A"
+          ],
+          "review_ids": [
+            "M10P-1003-016-B"
+          ],
+          "scope": "Preregister hardware/workloads, measure and retain benchmark/suite evidence under approved thresholds.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Measurement harness and reference hardware.",
+          "negative": "Missing measurement, changed workload or averaging mandatory failure rejected.",
+          "case_candidates": [
+            "M10-002",
+            "M10-004"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1003/R-071",
+          "requirement": "R-071",
+          "classification": "local_partial_obligation",
+          "group": "WP-1003/AP-FINAL-12",
+          "work_ids": [
+            "M10P-1003-016-A"
+          ],
+          "review_ids": [
+            "M10P-1003-016-B"
+          ],
+          "scope": "Preregister hardware/workloads, measure and retain benchmark/suite evidence under approved thresholds.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Measurement harness and reference hardware.",
+          "negative": "Missing measurement, changed workload or averaging mandatory failure rejected.",
+          "case_candidates": [
+            "M10-002",
+            "M10-004"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1003/R-073",
+          "requirement": "R-073",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1003/AP-FINAL-13",
+          "work_ids": [
+            "M10P-1003-019-A"
+          ],
+          "review_ids": [
+            "M10P-1003-019-B"
+          ],
+          "scope": "Profile cadence, routing, dormant fauna/regions and presentation separation using provider workloads.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Subsystem profiling and optimization loop.",
+          "negative": "Excess queues, dropped commits, unbounded dormant updates or unsupported claim fails.",
+          "case_candidates": [
+            "M10-004",
+            "M10-002"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1003/R-076",
+          "requirement": "R-076",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1003/AP-FINAL-13",
+          "work_ids": [
+            "M10P-1003-019-A"
+          ],
+          "review_ids": [
+            "M10P-1003-019-B"
+          ],
+          "scope": "Profile cadence, routing, dormant fauna/regions and presentation separation using provider workloads.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Subsystem profiling and optimization loop.",
+          "negative": "Excess queues, dropped commits, unbounded dormant updates or unsupported claim fails.",
+          "case_candidates": [
+            "M10-004",
+            "M10-002"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1003/R-123",
+          "requirement": "R-123",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1003/AP-FINAL-13",
+          "work_ids": [
+            "M10P-1003-019-A"
+          ],
+          "review_ids": [
+            "M10P-1003-019-B"
+          ],
+          "scope": "Profile cadence, routing, dormant fauna/regions and presentation separation using provider workloads.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Subsystem profiling and optimization loop.",
+          "negative": "Excess queues, dropped commits, unbounded dormant updates or unsupported claim fails.",
+          "case_candidates": [
+            "M10-004",
+            "M10-002"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1003/R-136",
+          "requirement": "R-136",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1003/AP-FINAL-13",
+          "work_ids": [
+            "M10P-1003-019-A"
+          ],
+          "review_ids": [
+            "M10P-1003-019-B"
+          ],
+          "scope": "Profile cadence, routing, dormant fauna/regions and presentation separation using provider workloads.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Subsystem profiling and optimization loop.",
+          "negative": "Excess queues, dropped commits, unbounded dormant updates or unsupported claim fails.",
+          "case_candidates": [
+            "M10-004",
+            "M10-002"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1003/R-163",
+          "requirement": "R-163",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1003/AP-FINAL-13",
+          "work_ids": [
+            "M10P-1003-019-A"
+          ],
+          "review_ids": [
+            "M10P-1003-019-B"
+          ],
+          "scope": "Profile cadence, routing, dormant fauna/regions and presentation separation using provider workloads.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Subsystem profiling and optimization loop.",
+          "negative": "Excess queues, dropped commits, unbounded dormant updates or unsupported claim fails.",
+          "case_candidates": [
+            "M10-004",
+            "M10-002"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1003/R-170",
+          "requirement": "R-170",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1003/AP-FINAL-13",
+          "work_ids": [
+            "M10P-1003-019-A"
+          ],
+          "review_ids": [
+            "M10P-1003-019-B"
+          ],
+          "scope": "Profile cadence, routing, dormant fauna/regions and presentation separation using provider workloads.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Subsystem profiling and optimization loop.",
+          "negative": "Excess queues, dropped commits, unbounded dormant updates or unsupported claim fails.",
+          "case_candidates": [
+            "M10-004",
+            "M10-002"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        }
+      ],
+      "outputs": [
+        {
+          "id": "WP-1003/OUT-01",
+          "statement": "Measured synthetic scale, real-client tests and 24h candidate soak",
+          "work_ids": [
+            "M10P-1003-016-A",
+            "M10P-1003-017-A",
+            "M10P-1003-018-A",
+            "M10P-1003-019-A",
+            "M10P-1003-020-A"
+          ],
+          "review_ids": [
+            "M10P-1003-016-B",
+            "M10P-1003-017-B",
+            "M10P-1003-018-B",
+            "M10P-1003-019-B",
+            "M10P-1003-020-B"
+          ],
+          "case_ids": [
+            "M10-002",
+            "M10-004"
+          ],
+          "phase": "M10",
+          "positive": "Actual current-content synthetic scale and separate real-client tests on identified hardware/preset; per-run distributions and raw cadence/frames/memory/bandwidth/latency/correctness; approved 24h soak, minute samples, process epochs, queue/drain and no unexplained defects.",
+          "negative": "pooled acceptance, synthetic passed as real, missing samples assumed zero, restart masks leak, unbounded queue, changed workload/quality/tick rate or crash/data defect",
+          "evidence": "raw samples and identity hashes, load mix and real process IDs, phase/epoch telemetry, peak/steady memory, actual queues, network/scene captures and independent reproduction",
+          "verdict": null
+        },
+        {
+          "id": "WP-1003/OUT-02",
+          "statement": "published verified envelope",
+          "work_ids": [
+            "M10P-1003-016-A",
+            "M10P-1003-017-A",
+            "M10P-1003-018-A",
+            "M10P-1003-020-A",
+            "M10P-1003-021-A"
+          ],
+          "review_ids": [
+            "M10P-1003-016-B",
+            "M10P-1003-017-B",
+            "M10P-1003-018-B",
+            "M10P-1003-020-B",
+            "M10P-1003-021-B"
+          ],
+          "case_ids": [
+            "M10-002",
+            "M10-004"
+          ],
+          "phase": "M10",
+          "positive": "Versioned repository envelope records maximum actually measured passing workload by hardware/build/preset/profile and all approved conjunctive worst-run thresholds, explicit approved headroom and higher failed or untested loads. Public claims separately authorized.",
+          "negative": "extrapolated capacity, untested device, synthetic-only client acceptance, unknown headroom, selective runs or public availability claim without authority",
+          "evidence": "per-run receipts and failures, exact workload/hardware and headroom derivation, independently reviewed claim record",
+          "verdict": null
+        }
+      ],
+      "assets": [],
+      "assertions": [],
+      "variants": [],
+      "ownedCases": [
+        {
+          "id": "M10-002",
+          "family": "T-SOAK",
+          "owner_wp": "WP-1003",
+          "planning_owner": null,
+          "gate": "M10",
+          "requirements": [
+            "R-017",
+            "R-018"
+          ],
+          "requirement_mapping": "family_candidate_requires_applicability_review",
+          "setup": "24h candidate soak, rotating load, 2–4 actual clients plus synthetic population sweep, periodic save/restart and minute telemetry.",
+          "expected": "Zero crash/data integrity defect; <=10% steady-state memory growth candidate; no unbounded queues; measured supported load.",
+          "evidence": "raw telemetry, crash and restart records",
+          "status": "specified_candidate_not_executed",
+          "command": {
+            "status": "pending_toolchain_adapter_or_planning_probe",
+            "logical_case_id": "M10-002"
+          },
+          "mandatory_if_frozen": true,
+          "role": "local_owner_case",
+          "work_ids": [
+            "M10P-1003-016-A",
+            "M10P-1003-017-A",
+            "M10P-1003-018-A",
+            "M10P-1003-019-A",
+            "M10P-1003-020-A",
+            "M10P-1003-021-A"
+          ],
+          "review_ids": [
+            "M10P-1003-016-B",
+            "M10P-1003-017-B",
+            "M10P-1003-018-B",
+            "M10P-1003-019-B",
+            "M10P-1003-020-B",
+            "M10P-1003-021-B"
+          ],
+          "verdict": null
+        }
+      ],
+      "gateCases": [],
+      "providerCases": [],
+      "gateControls": [],
+      "rerunControls": [],
+      "suites": [],
+      "gateAssertions": [],
+      "gateVariants": [],
+      "gateSlots": [],
+      "phaseDispositions": [],
+      "packetRefs": [
+        {
+          "work": "M10P-1003-016-A",
+          "review": "M10P-1003-016-B",
+          "integration": "M10P-1003-016-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Measurement harness and reference hardware",
+          "work_scope": [
+            "evidence/performance/M10/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-15",
+            "D-41"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-15",
+            "D-41"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-04",
+            "CAP-10",
+            "CAP-12",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-1003-017-A",
+          "review": "M10P-1003-017-B",
+          "integration": "M10P-1003-017-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Population and workload sweep",
+          "work_scope": [
+            "evidence/performance/M10/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-15",
+            "D-41"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-15",
+            "D-41"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-04",
+            "CAP-10",
+            "CAP-12",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-1003-018-A",
+          "review": "M10P-1003-018-B",
+          "integration": "M10P-1003-018-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Client and network regression",
+          "work_scope": [
+            "evidence/performance/M10/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-15",
+            "D-41"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-15",
+            "D-41"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-04",
+            "CAP-10",
+            "CAP-12",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-1003-019-A",
+          "review": "M10P-1003-019-B",
+          "integration": "M10P-1003-019-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Subsystem profiling and optimization loop",
+          "work_scope": [
+            "evidence/performance/M10/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-15",
+            "D-41"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-15",
+            "D-41"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-04",
+            "CAP-10",
+            "CAP-12",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-1003-020-A",
+          "review": "M10P-1003-020-B",
+          "integration": "M10P-1003-020-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "24h soak and leak analysis",
+          "work_scope": [
+            "evidence/performance/M10/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-15",
+            "D-41"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-15",
+            "D-41"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-04",
+            "CAP-10",
+            "CAP-12",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-1003-021-A",
+          "review": "M10P-1003-021-B",
+          "integration": "M10P-1003-021-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Capacity and hardware publication boundary",
+          "work_scope": [
+            "evidence/performance/M10/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-15",
+            "D-41"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-15",
+            "D-41"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-04",
+            "CAP-10",
+            "CAP-12",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        }
+      ],
+      "completion": {
+        "id": "CLOSE:WP-1003",
+        "existing_barrier": "RESIDUAL:WP-1003",
+        "required_integrations": [
+          "M10P-1003-016-C",
+          "M10P-1003-017-C",
+          "M10P-1003-018-C",
+          "M10P-1003-019-C",
+          "M10P-1003-020-C",
+          "M10P-1003-021-C"
+        ],
+        "output_ids": [
+          "WP-1003/OUT-01",
+          "WP-1003/OUT-02"
+        ],
+        "direct_requirement_ids": [
+          "R-005",
+          "R-017",
+          "R-018"
+        ],
+        "applicable_relationship_ids": [
+          "WP-1003/R-044",
+          "WP-1003/R-070",
+          "WP-1003/R-071",
+          "WP-1003/R-073",
+          "WP-1003/R-076",
+          "WP-1003/R-123",
+          "WP-1003/R-136",
+          "WP-1003/R-163",
+          "WP-1003/R-170"
+        ],
+        "local_owned_case_ids": [
+          "M10-002"
+        ],
+        "other_phase_owned_case_ids": [],
+        "gate_case_ids": [],
+        "gate_case_acceptances": [],
+        "asset_slot_ids": [],
+        "local_assertion_ids": [],
+        "local_variant_ids": [],
+        "gate_assertion_ids": [],
+        "gate_variant_ids": [],
+        "gate_slot_ids": [],
+        "integrated_suite_ids": [],
+        "actual_receipts": null,
+        "scope_adoption": null,
+        "verdict": null
+      },
+      "status": "candidate_completion_contract_not_adopted"
+    },
+    {
+      "id": "WP-1004",
+      "milestone": "M10",
+      "parent_dependencies": [
+        "WP-F-035"
+      ],
+      "features": [],
+      "acceptance": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "write_set": [
+        "release/install/"
+      ],
+      "rollback": "quarantine rejected outputs; restore last accepted artifacts by reviewed revert or isolated workspace; no history rewrite",
+      "resource_limit": "approved per-task allocation; unknown blocks; max 3 attempts per unchanged approach, 2 approaches total candidate",
+      "forbidden_changes": [
+        "outside leased write paths",
+        "frozen requirements/scope without authorized decision",
+        "secrets or unauthorized external actions",
+        "tests weakened to obtain pass"
+      ],
+      "capabilities": [
+        "CAP-01",
+        "CAP-02",
+        "CAP-03",
+        "CAP-11",
+        "CAP-15",
+        "CAP-14"
+      ],
+      "decision_ids": [
+        "D-38"
+      ],
+      "decision_binding_rule": "Use accepted phase matrix procedure, original packet-specific modes, and explicit consumer/evaluator roles; missing roles block assignment.",
+      "direct": [
+        {
+          "id": "R-007",
+          "work_ids": [
+            "M10P-1004-022-A",
+            "M10P-1004-023-A",
+            "M10P-1004-024-A",
+            "M10P-1004-025-A",
+            "M10P-1004-026-A"
+          ],
+          "review_ids": [
+            "M10P-1004-022-B",
+            "M10P-1004-023-B",
+            "M10P-1004-024-B",
+            "M10P-1004-025-B",
+            "M10P-1004-026-B"
+          ]
+        },
+        {
+          "id": "R-017",
+          "work_ids": [
+            "M10P-1004-022-A",
+            "M10P-1004-023-A",
+            "M10P-1004-024-A",
+            "M10P-1004-025-A",
+            "M10P-1004-026-A"
+          ],
+          "review_ids": [
+            "M10P-1004-022-B",
+            "M10P-1004-023-B",
+            "M10P-1004-024-B",
+            "M10P-1004-025-B",
+            "M10P-1004-026-B"
+          ]
+        },
+        {
+          "id": "R-019",
+          "work_ids": [
+            "M10P-1004-022-A",
+            "M10P-1004-023-A",
+            "M10P-1004-024-A",
+            "M10P-1004-025-A",
+            "M10P-1004-026-A"
+          ],
+          "review_ids": [
+            "M10P-1004-022-B",
+            "M10P-1004-023-B",
+            "M10P-1004-024-B",
+            "M10P-1004-025-B",
+            "M10P-1004-026-B"
+          ]
+        },
+        {
+          "id": "R-020",
+          "work_ids": [
+            "M10P-1004-022-A",
+            "M10P-1004-023-A",
+            "M10P-1004-024-A",
+            "M10P-1004-025-A",
+            "M10P-1004-026-A"
+          ],
+          "review_ids": [
+            "M10P-1004-022-B",
+            "M10P-1004-023-B",
+            "M10P-1004-024-B",
+            "M10P-1004-025-B",
+            "M10P-1004-026-B"
+          ]
+        }
+      ],
+      "applicability": [
+        {
+          "id": "WP-1004/R-043",
+          "requirement": "R-043",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-14",
+          "work_ids": [
+            "M10P-1004-022-A"
+          ],
+          "review_ids": [
+            "M10P-1004-022-B"
+          ],
+          "scope": "Install matrix contributes required package and operational receipts only.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Clean install and uninstall matrix.",
+          "negative": "Missing artifact or unsupported install fails.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-046",
+          "requirement": "R-046",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-15",
+          "work_ids": [
+            "M10P-1004-023-A"
+          ],
+          "review_ids": [
+            "M10P-1004-023-B"
+          ],
+          "scope": "Compatibility preserves state/region metadata and prior recovery artifacts without regeneration.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Compatibility and migration preflight.",
+          "negative": "Unsupported version or changed world seed/region ownership blocks migration.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-065",
+          "requirement": "R-065",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-16",
+          "work_ids": [
+            "M10P-1004-024-A"
+          ],
+          "review_ids": [
+            "M10P-1004-024-B"
+          ],
+          "scope": "Restore integrated multiplayer, machines, transport, construction, death, protection and transaction state.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Backup and isolated restoration.",
+          "negative": "Duplicated/lost committed state, offline attack window or invalid pre/post state fails.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-068",
+          "requirement": "R-068",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-15",
+          "work_ids": [
+            "M10P-1004-023-A"
+          ],
+          "review_ids": [
+            "M10P-1004-023-B"
+          ],
+          "scope": "Compatibility preserves state/region metadata and prior recovery artifacts without regeneration.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Compatibility and migration preflight.",
+          "negative": "Unsupported version or changed world seed/region ownership blocks migration.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-069",
+          "requirement": "R-069",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-16",
+          "work_ids": [
+            "M10P-1004-024-A"
+          ],
+          "review_ids": [
+            "M10P-1004-024-B"
+          ],
+          "scope": "Restore integrated multiplayer, machines, transport, construction, death, protection and transaction state.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Backup and isolated restoration.",
+          "negative": "Duplicated/lost committed state, offline attack window or invalid pre/post state fails.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-071",
+          "requirement": "R-071",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-17",
+          "work_ids": [
+            "M10P-1004-025-A"
+          ],
+          "review_ids": [
+            "M10P-1004-025-B"
+          ],
+          "scope": "Fault-injection rollback and abuse regressions contribute to required suite; providers retain coverage.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Rollback and fault injection.",
+          "negative": "Partial migration or unsafe administrative recovery fails.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-074",
+          "requirement": "R-074",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-16",
+          "work_ids": [
+            "M10P-1004-024-A"
+          ],
+          "review_ids": [
+            "M10P-1004-024-B"
+          ],
+          "scope": "Restore integrated multiplayer, machines, transport, construction, death, protection and transaction state.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Backup and isolated restoration.",
+          "negative": "Duplicated/lost committed state, offline attack window or invalid pre/post state fails.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-078",
+          "requirement": "R-078",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-16",
+          "work_ids": [
+            "M10P-1004-024-A"
+          ],
+          "review_ids": [
+            "M10P-1004-024-B"
+          ],
+          "scope": "Restore integrated multiplayer, machines, transport, construction, death, protection and transaction state.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Backup and isolated restoration.",
+          "negative": "Duplicated/lost committed state, offline attack window or invalid pre/post state fails.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-082",
+          "requirement": "R-082",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-15",
+          "work_ids": [
+            "M10P-1004-023-A"
+          ],
+          "review_ids": [
+            "M10P-1004-023-B"
+          ],
+          "scope": "Compatibility preserves state/region metadata and prior recovery artifacts without regeneration.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Compatibility and migration preflight.",
+          "negative": "Unsupported version or changed world seed/region ownership blocks migration.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-087",
+          "requirement": "R-087",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-15",
+          "work_ids": [
+            "M10P-1004-023-A"
+          ],
+          "review_ids": [
+            "M10P-1004-023-B"
+          ],
+          "scope": "Compatibility preserves state/region metadata and prior recovery artifacts without regeneration.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Compatibility and migration preflight.",
+          "negative": "Unsupported version or changed world seed/region ownership blocks migration.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-088",
+          "requirement": "R-088",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-16",
+          "work_ids": [
+            "M10P-1004-024-A"
+          ],
+          "review_ids": [
+            "M10P-1004-024-B"
+          ],
+          "scope": "Restore integrated multiplayer, machines, transport, construction, death, protection and transaction state.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Backup and isolated restoration.",
+          "negative": "Duplicated/lost committed state, offline attack window or invalid pre/post state fails.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-117",
+          "requirement": "R-117",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-16",
+          "work_ids": [
+            "M10P-1004-024-A"
+          ],
+          "review_ids": [
+            "M10P-1004-024-B"
+          ],
+          "scope": "Restore integrated multiplayer, machines, transport, construction, death, protection and transaction state.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Backup and isolated restoration.",
+          "negative": "Duplicated/lost committed state, offline attack window or invalid pre/post state fails.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-122",
+          "requirement": "R-122",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-16",
+          "work_ids": [
+            "M10P-1004-024-A"
+          ],
+          "review_ids": [
+            "M10P-1004-024-B"
+          ],
+          "scope": "Restore integrated multiplayer, machines, transport, construction, death, protection and transaction state.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Backup and isolated restoration.",
+          "negative": "Duplicated/lost committed state, offline attack window or invalid pre/post state fails.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-136",
+          "requirement": "R-136",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-15",
+          "work_ids": [
+            "M10P-1004-023-A"
+          ],
+          "review_ids": [
+            "M10P-1004-023-B"
+          ],
+          "scope": "Compatibility preserves state/region metadata and prior recovery artifacts without regeneration.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Compatibility and migration preflight.",
+          "negative": "Unsupported version or changed world seed/region ownership blocks migration.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-140",
+          "requirement": "R-140",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-16",
+          "work_ids": [
+            "M10P-1004-024-A"
+          ],
+          "review_ids": [
+            "M10P-1004-024-B"
+          ],
+          "scope": "Restore integrated multiplayer, machines, transport, construction, death, protection and transaction state.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Backup and isolated restoration.",
+          "negative": "Duplicated/lost committed state, offline attack window or invalid pre/post state fails.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-151",
+          "requirement": "R-151",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-16",
+          "work_ids": [
+            "M10P-1004-024-A"
+          ],
+          "review_ids": [
+            "M10P-1004-024-B"
+          ],
+          "scope": "Restore integrated multiplayer, machines, transport, construction, death, protection and transaction state.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Backup and isolated restoration.",
+          "negative": "Duplicated/lost committed state, offline attack window or invalid pre/post state fails.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-152",
+          "requirement": "R-152",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-17",
+          "work_ids": [
+            "M10P-1004-025-A"
+          ],
+          "review_ids": [
+            "M10P-1004-025-B"
+          ],
+          "scope": "Fault-injection rollback and abuse regressions contribute to required suite; providers retain coverage.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Rollback and fault injection.",
+          "negative": "Partial migration or unsafe administrative recovery fails.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-163",
+          "requirement": "R-163",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-15",
+          "work_ids": [
+            "M10P-1004-023-A"
+          ],
+          "review_ids": [
+            "M10P-1004-023-B"
+          ],
+          "scope": "Compatibility preserves state/region metadata and prior recovery artifacts without regeneration.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Compatibility and migration preflight.",
+          "negative": "Unsupported version or changed world seed/region ownership blocks migration.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-169",
+          "requirement": "R-169",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-15",
+          "work_ids": [
+            "M10P-1004-023-A"
+          ],
+          "review_ids": [
+            "M10P-1004-023-B"
+          ],
+          "scope": "Compatibility preserves state/region metadata and prior recovery artifacts without regeneration.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Compatibility and migration preflight.",
+          "negative": "Unsupported version or changed world seed/region ownership blocks migration.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "WP-1004/R-170",
+          "requirement": "R-170",
+          "classification": "integration_or_interface_obligation",
+          "group": "WP-1004/AP-FINAL-15",
+          "work_ids": [
+            "M10P-1004-023-A"
+          ],
+          "review_ids": [
+            "M10P-1004-023-B"
+          ],
+          "scope": "Compatibility preserves state/region metadata and prior recovery artifacts without regeneration.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Compatibility and migration preflight.",
+          "negative": "Unsupported version or changed world seed/region ownership blocks migration.",
+          "case_candidates": [
+            "M10-003"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        }
+      ],
+      "outputs": [
+        {
+          "id": "WP-1004/OUT-01",
+          "statement": "Client/server builds, compatibility, clean install/update and disaster recovery evidence",
+          "work_ids": [
+            "M10P-1004-022-A",
+            "M10P-1004-023-A",
+            "M10P-1004-024-A",
+            "M10P-1004-025-A",
+            "M10P-1004-026-A"
+          ],
+          "review_ids": [
+            "M10P-1004-022-B",
+            "M10P-1004-023-B",
+            "M10P-1004-024-B",
+            "M10P-1004-025-B",
+            "M10P-1004-026-B"
+          ],
+          "case_ids": [
+            "M10-003"
+          ],
+          "phase": "M10",
+          "positive": "Exact versioned client/server artifacts for declared OS/roles, clean install/start/join/update/stop/uninstall, compatible schema/content/world, full disk/permissions/corruption preflight, immutable independent backup, isolated validated restore and safe rollback; preserve original and user saves.",
+          "negative": "unsupported OS claimed, original overwritten, corrupt backup, restore over live source without authority, unapproved wipe, missing access/backup domain, loss beyond approved envelope or invented operator commands",
+          "evidence": "artifact hashes, actual clean environment/commands, compatibility and migration checkpoints, original and restored hashes, invariant reconciliation, observed RPO/RTO and independent operator rehearsal",
+          "verdict": null
+        }
+      ],
+      "assets": [],
+      "assertions": [],
+      "variants": [],
+      "ownedCases": [
+        {
+          "id": "M10-003",
+          "family": "T-OPERATIONS",
+          "owner_wp": "WP-1004",
+          "planning_owner": null,
+          "gate": "M10",
+          "requirements": [
+            "R-089"
+          ],
+          "requirement_mapping": "direct_candidate",
+          "setup": "Clean install/update/uninstall client and server on declared OS; full disk, bad permissions, failed migration, backup/restore and rollback.",
+          "expected": "All declared OS paths pass, original backup valid, no loss beyond declared envelope; supported installation documented.",
+          "evidence": "install logs, hashes, restore/rollback evidence",
+          "status": "specified_candidate_not_executed",
+          "command": {
+            "status": "pending_toolchain_adapter_or_planning_probe",
+            "logical_case_id": "M10-003"
+          },
+          "mandatory_if_frozen": true,
+          "role": "local_owner_case",
+          "work_ids": [
+            "M10P-1004-022-A",
+            "M10P-1004-023-A",
+            "M10P-1004-024-A",
+            "M10P-1004-025-A",
+            "M10P-1004-026-A"
+          ],
+          "review_ids": [
+            "M10P-1004-022-B",
+            "M10P-1004-023-B",
+            "M10P-1004-024-B",
+            "M10P-1004-025-B",
+            "M10P-1004-026-B"
+          ],
+          "verdict": null
+        }
+      ],
+      "gateCases": [],
+      "providerCases": [
+        {
+          "id": "RC-R-020",
+          "owner": "WP-F-035",
+          "scope": "Local contributor only; full case oracle unchanged.",
+          "routes": [
+            {
+              "parent": "WP-1004",
+              "phase": "M10",
+              "work_id": "M10P-1004-024-A",
+              "review_id": "M10P-1004-024-B"
+            },
+            {
+              "parent": "WP-1004",
+              "phase": "M10",
+              "work_id": "M10P-1004-025-A",
+              "review_id": "M10P-1004-025-B"
+            }
+          ],
+          "full_phase": "M10"
+        }
+      ],
+      "gateControls": [],
+      "rerunControls": [],
+      "suites": [],
+      "gateAssertions": [],
+      "gateVariants": [],
+      "gateSlots": [],
+      "phaseDispositions": [],
+      "packetRefs": [
+        {
+          "work": "M10P-1004-022-A",
+          "review": "M10P-1004-022-B",
+          "integration": "M10P-1004-022-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Clean install and uninstall matrix",
+          "work_scope": [
+            "release/install/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-38"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-38"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-02",
+            "CAP-03",
+            "CAP-11",
+            "CAP-14",
+            "CAP-15"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-1004-023-A",
+          "review": "M10P-1004-023-B",
+          "integration": "M10P-1004-023-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Compatibility and migration preflight",
+          "work_scope": [
+            "release/install/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-38"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-38"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-02",
+            "CAP-03",
+            "CAP-11",
+            "CAP-14",
+            "CAP-15"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-1004-024-A",
+          "review": "M10P-1004-024-B",
+          "integration": "M10P-1004-024-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Backup and isolated restoration",
+          "work_scope": [
+            "release/install/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-38"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-38"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-02",
+            "CAP-03",
+            "CAP-11",
+            "CAP-14",
+            "CAP-15"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-1004-025-A",
+          "review": "M10P-1004-025-B",
+          "integration": "M10P-1004-025-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Rollback and fault injection",
+          "work_scope": [
+            "release/install/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-38"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-38"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-02",
+            "CAP-03",
+            "CAP-11",
+            "CAP-14",
+            "CAP-15"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-1004-026-A",
+          "review": "M10P-1004-026-B",
+          "integration": "M10P-1004-026-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Operator instructions and independent rehearsal",
+          "work_scope": [
+            "release/install/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-38"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-38"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-02",
+            "CAP-03",
+            "CAP-11",
+            "CAP-14",
+            "CAP-15"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        }
+      ],
+      "completion": {
+        "id": "CLOSE:WP-1004",
+        "existing_barrier": "RESIDUAL:WP-1004",
+        "required_integrations": [
+          "M10P-1004-022-C",
+          "M10P-1004-023-C",
+          "M10P-1004-024-C",
+          "M10P-1004-025-C",
+          "M10P-1004-026-C"
+        ],
+        "output_ids": [
+          "WP-1004/OUT-01"
+        ],
+        "direct_requirement_ids": [
+          "R-007",
+          "R-017",
+          "R-019",
+          "R-020"
+        ],
+        "applicable_relationship_ids": [
+          "WP-1004/R-043",
+          "WP-1004/R-046",
+          "WP-1004/R-065",
+          "WP-1004/R-068",
+          "WP-1004/R-069",
+          "WP-1004/R-071",
+          "WP-1004/R-074",
+          "WP-1004/R-078",
+          "WP-1004/R-082",
+          "WP-1004/R-087",
+          "WP-1004/R-088",
+          "WP-1004/R-117",
+          "WP-1004/R-122",
+          "WP-1004/R-136",
+          "WP-1004/R-140",
+          "WP-1004/R-151",
+          "WP-1004/R-152",
+          "WP-1004/R-163",
+          "WP-1004/R-169",
+          "WP-1004/R-170"
+        ],
+        "local_owned_case_ids": [
+          "M10-003"
+        ],
+        "other_phase_owned_case_ids": [],
+        "gate_case_ids": [],
+        "gate_case_acceptances": [],
+        "asset_slot_ids": [],
+        "local_assertion_ids": [],
+        "local_variant_ids": [],
+        "gate_assertion_ids": [],
+        "gate_variant_ids": [],
+        "gate_slot_ids": [],
+        "integrated_suite_ids": [],
+        "actual_receipts": null,
+        "scope_adoption": null,
+        "verdict": null
+      },
+      "status": "candidate_completion_contract_not_adopted"
+    },
+    {
+      "id": "G-M10",
+      "milestone": "M10",
+      "parent_dependencies": [
+        "WP-1002",
+        "WP-1003",
+        "WP-1004",
+        "WP-M10-UX"
+      ],
+      "features": [],
+      "acceptance": {
+        "local": "All declared outputs present and hash-manifested; package-specific test cases derived from linked families; no unaccepted interface or hidden scope change.",
+        "test_mode": "package_applicable_subset; family-wide proof belongs to named integration gate; exact harness/command pending",
+        "evidence": [
+          "baseline/build/content hashes",
+          "actual diff and artifacts",
+          "commands and raw results",
+          "applicable test case verdicts",
+          "independent review and integrated commit"
+        ]
+      },
+      "write_set": [
+        "evidence/gates/M10/"
+      ],
+      "rollback": "quarantine rejected outputs; restore last accepted artifacts by reviewed revert or isolated workspace; no history rewrite",
+      "resource_limit": "approved per-task allocation; unknown blocks; max 3 attempts per unchanged approach, 2 approaches total candidate",
+      "forbidden_changes": [
+        "outside leased write paths",
+        "frozen requirements/scope without authorized decision",
+        "secrets or unauthorized external actions",
+        "tests weakened to obtain pass"
+      ],
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14"
+      ],
+      "decision_ids": [
+        "D-15",
+        "D-30",
+        "D-31",
+        "D-34",
+        "D-38",
+        "D-41"
+      ],
+      "decision_binding_rule": "Use accepted phase matrix procedure, original packet-specific modes, and explicit consumer/evaluator roles; missing roles block assignment.",
+      "direct": [
+        {
+          "id": "R-005",
+          "work_ids": [
+            "M10P-G-M10-027-A",
+            "M10P-G-M10-028-A",
+            "M10P-G-M10-029-A",
+            "M10P-G-M10-030-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-027-B",
+            "M10P-G-M10-028-B",
+            "M10P-G-M10-029-B",
+            "M10P-G-M10-030-B"
+          ]
+        },
+        {
+          "id": "R-017",
+          "work_ids": [
+            "M10P-G-M10-027-A",
+            "M10P-G-M10-028-A",
+            "M10P-G-M10-029-A",
+            "M10P-G-M10-030-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-027-B",
+            "M10P-G-M10-028-B",
+            "M10P-G-M10-029-B",
+            "M10P-G-M10-030-B"
+          ]
+        },
+        {
+          "id": "R-018",
+          "work_ids": [
+            "M10P-G-M10-027-A",
+            "M10P-G-M10-028-A",
+            "M10P-G-M10-029-A",
+            "M10P-G-M10-030-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-027-B",
+            "M10P-G-M10-028-B",
+            "M10P-G-M10-029-B",
+            "M10P-G-M10-030-B"
+          ]
+        },
+        {
+          "id": "R-020",
+          "work_ids": [
+            "M10P-G-M10-027-A",
+            "M10P-G-M10-028-A",
+            "M10P-G-M10-029-A",
+            "M10P-G-M10-030-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-027-B",
+            "M10P-G-M10-028-B",
+            "M10P-G-M10-029-B",
+            "M10P-G-M10-030-B"
+          ]
+        },
+        {
+          "id": "R-023",
+          "work_ids": [
+            "M10P-G-M10-027-A",
+            "M10P-G-M10-028-A",
+            "M10P-G-M10-029-A",
+            "M10P-G-M10-030-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-027-B",
+            "M10P-G-M10-028-B",
+            "M10P-G-M10-029-B",
+            "M10P-G-M10-030-B"
+          ]
+        },
+        {
+          "id": "R-025",
+          "work_ids": [
+            "M10P-G-M10-027-A",
+            "M10P-G-M10-028-A",
+            "M10P-G-M10-029-A",
+            "M10P-G-M10-030-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-027-B",
+            "M10P-G-M10-028-B",
+            "M10P-G-M10-029-B",
+            "M10P-G-M10-030-B"
+          ]
+        }
+      ],
+      "applicability": [
+        {
+          "id": "G-M10/R-043",
+          "requirement": "R-043",
+          "classification": "integration_or_interface_obligation",
+          "group": "G-M10/AP-FINAL-21",
+          "work_ids": [
+            "M10P-G-M10-030-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-030-B"
+          ],
+          "scope": "Require current complete closed-beta dossier and recovery from failed evidence; not 1.0.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Closed beta evidence and disposition.",
+          "negative": "Stale evidence or missing mandatory closure blocks.",
+          "case_candidates": [
+            "M10-001",
+            "M10-002",
+            "M10-003",
+            "M10-004",
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "G-M10/R-046",
+          "requirement": "R-046",
+          "classification": "integration_or_interface_obligation",
+          "group": "G-M10/AP-FINAL-21",
+          "work_ids": [
+            "M10P-G-M10-030-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-030-B"
+          ],
+          "scope": "Require current complete closed-beta dossier and recovery from failed evidence; not 1.0.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Closed beta evidence and disposition.",
+          "negative": "Stale evidence or missing mandatory closure blocks.",
+          "case_candidates": [
+            "M10-001",
+            "M10-002",
+            "M10-003",
+            "M10-004",
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "G-M10/R-085",
+          "requirement": "R-085",
+          "classification": "integration_or_interface_obligation",
+          "group": "G-M10/AP-FINAL-19",
+          "work_ids": [
+            "M10P-G-M10-028-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-028-B"
+          ],
+          "scope": "Aggregate provider security/privacy, message, audit, revocation and abuse proofs.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Security and privacy gate.",
+          "negative": "Any failed mandatory provider proof blocks.",
+          "case_candidates": [
+            "M10-001"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "G-M10/R-087",
+          "requirement": "R-087",
+          "classification": "integration_or_interface_obligation",
+          "group": "G-M10/AP-FINAL-18",
+          "work_ids": [
+            "M10P-G-M10-027-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-027-B"
+          ],
+          "scope": "Aggregate provider-owned lifecycle, restore and migration receipts.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Integrated lifecycle and installation gate.",
+          "negative": "Missing compatible actual restore blocks.",
+          "case_candidates": [
+            "M10-003",
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "G-M10/R-089",
+          "requirement": "R-089",
+          "classification": "integration_or_interface_obligation",
+          "group": "G-M10/AP-FINAL-18",
+          "work_ids": [
+            "M10P-G-M10-027-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-027-B"
+          ],
+          "scope": "Aggregate provider-owned lifecycle, restore and migration receipts.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Integrated lifecycle and installation gate.",
+          "negative": "Missing compatible actual restore blocks.",
+          "case_candidates": [
+            "M10-003",
+            "M10-005"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "G-M10/R-100",
+          "requirement": "R-100",
+          "classification": "integration_or_interface_obligation",
+          "group": "G-M10/AP-FINAL-19",
+          "work_ids": [
+            "M10P-G-M10-028-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-028-B"
+          ],
+          "scope": "Aggregate provider security/privacy, message, audit, revocation and abuse proofs.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Security and privacy gate.",
+          "negative": "Any failed mandatory provider proof blocks.",
+          "case_candidates": [
+            "M10-001"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "G-M10/R-109",
+          "requirement": "R-109",
+          "classification": "integration_or_interface_obligation",
+          "group": "G-M10/AP-FINAL-19",
+          "work_ids": [
+            "M10P-G-M10-028-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-028-B"
+          ],
+          "scope": "Aggregate provider security/privacy, message, audit, revocation and abuse proofs.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Security and privacy gate.",
+          "negative": "Any failed mandatory provider proof blocks.",
+          "case_candidates": [
+            "M10-001"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "G-M10/R-123",
+          "requirement": "R-123",
+          "classification": "integration_or_interface_obligation",
+          "group": "G-M10/AP-FINAL-20",
+          "work_ids": [
+            "M10P-G-M10-029-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-029-B"
+          ],
+          "scope": "Aggregate actual transport/region/dormancy and simulation separation benchmark receipts.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Measured closed beta envelope.",
+          "negative": "Absent actual representative workload or failed cap blocks.",
+          "case_candidates": [
+            "M10-002",
+            "M10-004"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "G-M10/R-136",
+          "requirement": "R-136",
+          "classification": "integration_or_interface_obligation",
+          "group": "G-M10/AP-FINAL-20",
+          "work_ids": [
+            "M10P-G-M10-029-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-029-B"
+          ],
+          "scope": "Aggregate actual transport/region/dormancy and simulation separation benchmark receipts.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Measured closed beta envelope.",
+          "negative": "Absent actual representative workload or failed cap blocks.",
+          "case_candidates": [
+            "M10-002",
+            "M10-004"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "G-M10/R-142",
+          "requirement": "R-142",
+          "classification": "integration_or_interface_obligation",
+          "group": "G-M10/AP-FINAL-19",
+          "work_ids": [
+            "M10P-G-M10-028-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-028-B"
+          ],
+          "scope": "Aggregate provider security/privacy, message, audit, revocation and abuse proofs.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Security and privacy gate.",
+          "negative": "Any failed mandatory provider proof blocks.",
+          "case_candidates": [
+            "M10-001"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "G-M10/R-145",
+          "requirement": "R-145",
+          "classification": "integration_or_interface_obligation",
+          "group": "G-M10/AP-FINAL-19",
+          "work_ids": [
+            "M10P-G-M10-028-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-028-B"
+          ],
+          "scope": "Aggregate provider security/privacy, message, audit, revocation and abuse proofs.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Security and privacy gate.",
+          "negative": "Any failed mandatory provider proof blocks.",
+          "case_candidates": [
+            "M10-001"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "G-M10/R-148",
+          "requirement": "R-148",
+          "classification": "integration_or_interface_obligation",
+          "group": "G-M10/AP-FINAL-19",
+          "work_ids": [
+            "M10P-G-M10-028-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-028-B"
+          ],
+          "scope": "Aggregate provider security/privacy, message, audit, revocation and abuse proofs.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Security and privacy gate.",
+          "negative": "Any failed mandatory provider proof blocks.",
+          "case_candidates": [
+            "M10-001"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "G-M10/R-151",
+          "requirement": "R-151",
+          "classification": "integration_or_interface_obligation",
+          "group": "G-M10/AP-FINAL-19",
+          "work_ids": [
+            "M10P-G-M10-028-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-028-B"
+          ],
+          "scope": "Aggregate provider security/privacy, message, audit, revocation and abuse proofs.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Security and privacy gate.",
+          "negative": "Any failed mandatory provider proof blocks.",
+          "case_candidates": [
+            "M10-001"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "G-M10/R-152",
+          "requirement": "R-152",
+          "classification": "integration_or_interface_obligation",
+          "group": "G-M10/AP-FINAL-19",
+          "work_ids": [
+            "M10P-G-M10-028-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-028-B"
+          ],
+          "scope": "Aggregate provider security/privacy, message, audit, revocation and abuse proofs.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Security and privacy gate.",
+          "negative": "Any failed mandatory provider proof blocks.",
+          "case_candidates": [
+            "M10-001"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "G-M10/R-163",
+          "requirement": "R-163",
+          "classification": "integration_or_interface_obligation",
+          "group": "G-M10/AP-FINAL-20",
+          "work_ids": [
+            "M10P-G-M10-029-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-029-B"
+          ],
+          "scope": "Aggregate actual transport/region/dormancy and simulation separation benchmark receipts.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Measured closed beta envelope.",
+          "negative": "Absent actual representative workload or failed cap blocks.",
+          "case_candidates": [
+            "M10-002",
+            "M10-004"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        },
+        {
+          "id": "G-M10/R-170",
+          "requirement": "R-170",
+          "classification": "integration_or_interface_obligation",
+          "group": "G-M10/AP-FINAL-20",
+          "work_ids": [
+            "M10P-G-M10-029-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-029-B"
+          ],
+          "scope": "Aggregate actual transport/region/dormancy and simulation separation benchmark receipts.",
+          "positive": "Actual evidence satisfies scoped clause and existing packet acceptance: Measured closed beta envelope.",
+          "negative": "Absent actual representative workload or failed cap blocks.",
+          "case_candidates": [
+            "M10-002",
+            "M10-004"
+          ],
+          "case_role": "Scoped contributor only; registered owner and phase/oracle retained. REL-001 M11 preview only, final G-1.0. Supplemental evidence requires command binding.",
+          "verdict": null
+        }
+      ],
+      "outputs": [
+        {
+          "id": "G-M10/OUT-01",
+          "statement": "Beta evidence, defects, measured performance envelope",
+          "work_ids": [
+            "M10P-G-M10-027-A",
+            "M10P-G-M10-028-A",
+            "M10P-G-M10-029-A",
+            "M10P-G-M10-030-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-027-B",
+            "M10P-G-M10-028-B",
+            "M10P-G-M10-029-B",
+            "M10P-G-M10-030-B"
+          ],
+          "case_ids": [
+            "M10-001",
+            "M10-002",
+            "M10-003",
+            "M10-004",
+            "M10-005"
+          ],
+          "phase": "M10",
+          "positive": "Actual compatible M10 beta build, all five cases, three exact assertions/eight slots and applicable M6–M9 regressions; clean operational workflow, scoped privacy/security and measured envelope, defects and limits. Distinguish technical beta from actual external human beta.",
+          "negative": "mandatory failed/skipped/inconclusive evidence, stale build, unapproved privilege/policy, unproven restore, synthetic-only clients, unknown headroom, concealed defect or unsupported human/hosting claim",
+          "evidence": "integrated build/content/package hashes, raw case/slot/measurement/restore records, defects and distinct reviewer; cohort/authorization if mandatory",
+          "verdict": null
+        },
+        {
+          "id": "G-M10/OUT-02",
+          "statement": "accepted operational baseline",
+          "work_ids": [
+            "M10P-G-M10-027-A",
+            "M10P-G-M10-028-A",
+            "M10P-G-M10-029-A",
+            "M10P-G-M10-030-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-027-B",
+            "M10P-G-M10-028-B",
+            "M10P-G-M10-029-B",
+            "M10P-G-M10-030-B"
+          ],
+          "case_ids": [
+            "M10-001",
+            "M10-002",
+            "M10-003",
+            "M10-004",
+            "M10-005"
+          ],
+          "phase": "M10",
+          "positive": "Operational baseline only after approved decisions and compatible predecessor receipts, all mandatory evidence and residual closure, supported envelope, operational runbooks and explicit external limitations. No release authorization inferred.",
+          "negative": "unapproved policy, unresolved mandatory external dependency, stale receipt, open required residual, fake approval or public release implied",
+          "evidence": "gate decision, approved policies/scope, evidence hashes, reviewer, defect disposition, remote ancestry and separate external authorization",
+          "verdict": null
+        }
+      ],
+      "assets": [],
+      "assertions": [],
+      "variants": [],
+      "ownedCases": [
+        {
+          "id": "M10-004",
+          "family": "T-SERVER-PERF",
+          "owner_wp": "G-M10",
+          "planning_owner": null,
+          "gate": "M10",
+          "requirements": [
+            "R-005",
+            "R-018",
+            "R-044",
+            "R-070",
+            "R-071",
+            "R-073",
+            "R-076"
+          ],
+          "requirement_mapping": "family_candidate_requires_applicability_review",
+          "setup": "Repeat reference load sweep on final content build, 30Hz, 3 runs of 600s; include dormant/active mix, real clients and synthetic scaling.",
+          "expected": "Worst-run candidate p95/p99 bounds; publish maximum passing workload and headroom, no synthetic-only client acceptance.",
+          "evidence": "profiling and resource/load envelope",
+          "status": "specified_candidate_not_executed",
+          "command": {
+            "status": "pending_toolchain_adapter_or_planning_probe",
+            "logical_case_id": "M10-004"
+          },
+          "mandatory_if_frozen": true,
+          "role": "local_owner_case",
+          "work_ids": [
+            "M10P-G-M10-029-A",
+            "M10P-G-M10-030-A"
+          ],
+          "review_ids": [
+            "M10P-G-M10-029-B",
+            "M10P-G-M10-030-B"
+          ],
+          "verdict": null
+        }
+      ],
+      "gateCases": [
+        {
+          "id": "M10-001",
+          "owner": "WP-1002",
+          "setup": "Audit scope, admin role and recovery grant, unauthorized privilege, tampering, privacy/export/deletion and competitive grant attempts.",
+          "expected": "No unlogged privileged mutation or private leak; competitive grants denied; explicit incident/recovery evidence.",
+          "evidence": "audit chain, authorization results, privacy trace",
+          "review_ids": [
+            "M10P-F-035-006-B",
+            "M10P-F-035-007-B",
+            "M10P-1002-011-B",
+            "M10P-1002-012-B",
+            "M10P-1002-013-B",
+            "M10P-1002-014-B",
+            "M10P-1002-015-B",
+            "M10P-G-M10-028-B",
+            "M10P-G-M10-030-B",
+            "M11P-F-036-005-B",
+            "M11P-1102-019-B",
+            "ENDP-G-1.0-005-B",
+            "ENDP-M12-014-B",
+            "ENDP-M12-017-B"
+          ],
+          "rule": "Current phase-specific actual owner evidence required; earlier phase receipt is not a new verdict."
+        },
+        {
+          "id": "M10-002",
+          "owner": "WP-1003",
+          "setup": "24h candidate soak, rotating load, 2–4 actual clients plus synthetic population sweep, periodic save/restart and minute telemetry.",
+          "expected": "Zero crash/data integrity defect; <=10% steady-state memory growth candidate; no unbounded queues; measured supported load.",
+          "evidence": "raw telemetry, crash and restart records",
+          "review_ids": [
+            "M10P-F-035-004-B",
+            "M10P-F-035-005-B",
+            "M10P-F-035-006-B",
+            "M10P-1003-016-B",
+            "M10P-1003-017-B",
+            "M10P-1003-018-B",
+            "M10P-1003-019-B",
+            "M10P-1003-020-B",
+            "M10P-1003-021-B",
+            "M10P-G-M10-029-B",
+            "M10P-G-M10-030-B",
+            "M11P-F-036-004-B",
+            "M11P-G-M11-021-B",
+            "ENDP-G-1.0-004-B",
+            "ENDP-M12-016-B",
+            "ENDP-M12-018-B"
+          ],
+          "rule": "Current phase-specific actual owner evidence required; earlier phase receipt is not a new verdict."
+        },
+        {
+          "id": "M10-003",
+          "owner": "WP-1004",
+          "setup": "Clean install/update/uninstall client and server on declared OS; full disk, bad permissions, failed migration, backup/restore and rollback.",
+          "expected": "All declared OS paths pass, original backup valid, no loss beyond declared envelope; supported installation documented.",
+          "evidence": "install logs, hashes, restore/rollback evidence",
+          "review_ids": [
+            "M10P-F-035-001-B",
+            "M10P-F-035-003-B",
+            "M10P-F-035-004-B",
+            "M10P-F-035-005-B",
+            "M10P-F-035-007-B",
+            "M10P-1004-022-B",
+            "M10P-1004-023-B",
+            "M10P-1004-024-B",
+            "M10P-1004-025-B",
+            "M10P-1004-026-B",
+            "M10P-G-M10-027-B",
+            "M10P-G-M10-030-B",
+            "M11P-F-036-005-B",
+            "M11P-1102-015-B",
+            "M11P-1102-017-B",
+            "M11P-1102-018-B",
+            "M11P-G-M11-021-B",
+            "ENDP-G-1.0-004-B",
+            "ENDP-M12-013-B",
+            "ENDP-M12-014-B",
+            "ENDP-M12-016-B",
+            "ENDP-M12-019-B"
+          ],
+          "rule": "Current phase-specific actual owner evidence required; earlier phase receipt is not a new verdict."
+        },
+        {
+          "id": "M10-004",
+          "owner": "G-M10",
+          "setup": "Repeat reference load sweep on final content build, 30Hz, 3 runs of 600s; include dormant/active mix, real clients and synthetic scaling.",
+          "expected": "Worst-run candidate p95/p99 bounds; publish maximum passing workload and headroom, no synthetic-only client acceptance.",
+          "evidence": "profiling and resource/load envelope",
+          "review_ids": [
+            "M10P-F-035-006-B",
+            "M10P-1003-016-B",
+            "M10P-1003-017-B",
+            "M10P-1003-018-B",
+            "M10P-1003-019-B",
+            "M10P-1003-021-B",
+            "M10P-G-M10-029-B",
+            "M10P-G-M10-030-B",
+            "M11P-F-036-004-B",
+            "ENDP-G-1.0-004-B",
+            "ENDP-M12-018-B"
+          ],
+          "rule": "Current phase-specific actual owner evidence required; earlier phase receipt is not a new verdict."
+        },
+        {
+          "id": "M10-005",
+          "owner": "WP-M10-UX",
+          "setup": "Actual server browser/setup UI on supported clients; discover/join/configure permitted server, incompatible version, full/password/denied states, failed startup, keyboard and scaled/pseudo-localized layout.",
+          "expected": "Each declared action and state is reachable, truthful and readable; no privileged setup control for unauthorized user; no stale server list treated as confirmed; all failures actionable.",
+          "evidence": "runtime state matrix, captures, request receipts and server logs",
+          "review_ids": [
+            "M10P-F-035-001-B",
+            "M10P-F-035-002-B",
+            "M10P-F-035-007-B",
+            "M10P-M10-UX-008-B",
+            "M10P-M10-UX-009-B",
+            "M10P-M10-UX-010-B",
+            "M10P-G-M10-027-B",
+            "M10P-G-M10-030-B",
+            "M11P-1101-011-B",
+            "ENDP-M12-017-B"
+          ],
+          "rule": "Current phase-specific actual owner evidence required; earlier phase receipt is not a new verdict."
+        }
+      ],
+      "providerCases": [],
+      "gateControls": [
+        {
+          "id": "RC-R-020",
+          "milestone": "M10",
+          "gate": "G-M10",
+          "execution": "CASE:RC-R-020:M10:RUN",
+          "review": "CASE:RC-R-020:M10:REVIEW",
+          "acceptance": "CASE:RC-R-020:M10:ACCEPT",
+          "provider_controls": [
+            "M10P-F-035-004-C",
+            "M10P-F-035-005-C",
+            "M10P-1004-024-C",
+            "M10P-1004-025-C"
+          ],
+          "prior_case_phase": null,
+          "scope": "Actual M10 supported backup/restore and rollback; no assumed OS or release authority.",
+          "actual_command": null,
+          "actual_reviewer": null,
+          "verdict": null
+        },
+        {
+          "id": "RC-R-100",
+          "milestone": "M10",
+          "gate": "G-M10",
+          "execution": "CASE:RC-R-100:M10:RUN",
+          "review": "CASE:RC-R-100:M10:REVIEW",
+          "acceptance": "CASE:RC-R-100:M10:ACCEPT",
+          "provider_controls": [
+            "M10P-1002-013-C",
+            "M10P-1002-014-C"
+          ],
+          "prior_case_phase": "CASE:RC-R-100:M8:ACCEPT",
+          "scope": "Only the contributor clauses assigned to this phase, preserving the original setup, oracle, negative controls and prior receipts.",
+          "actual_command": null,
+          "actual_reviewer": null,
+          "verdict": null
+        },
+        {
+          "id": "RC-R-142",
+          "milestone": "M10",
+          "gate": "G-M10",
+          "execution": "CASE:RC-R-142:M10:RUN",
+          "review": "CASE:RC-R-142:M10:REVIEW",
+          "acceptance": "CASE:RC-R-142:M10:ACCEPT",
+          "provider_controls": [
+            "M10P-1002-014-C",
+            "M10P-1002-015-C"
+          ],
+          "prior_case_phase": "CASE:RC-R-142:M8:ACCEPT",
+          "scope": "Only the contributor clauses assigned to this phase, preserving the original setup, oracle, negative controls and prior receipts.",
+          "actual_command": null,
+          "actual_reviewer": null,
+          "verdict": null
+        }
+      ],
+      "rerunControls": [],
+      "suites": [
+        {
+          "id": "M10-SYS-01",
+          "name": "Lifecycle and authoritative continuity",
+          "cases": [
+            "M10-002",
+            "M10-003",
+            "M10-005"
+          ],
+          "work": [
+            "M10P-G-M10-027-A"
+          ],
+          "review": [
+            "M10P-G-M10-027-B"
+          ],
+          "protocol": [
+            "Start compatible world, exercise provisioning/start/loading/ready/degraded/failure and actual join; record readiness prerequisites.",
+            "During actual inventory/cargo/machine transactions, drain and checkpoint; reject new admissions, complete or roll back by durable receipt, interrupt at approved boundaries and restart.",
+            "Rejoin actual clients and reconcile owner/epoch, committed state, audit flush, health and stale discovery."
+          ],
+          "oracle": "No partial readiness, duplicate/lost committed effect, false join or unauthorized config; only documented recovery envelope.",
+          "evidence": "lifecycle/epoch trace, process identities, transaction cut, save/audit and rejoin receipts",
+          "status": "candidate_not_executed",
+          "local_work": [
+            "M10P-G-M10-027-A"
+          ],
+          "local_review": [
+            "M10P-G-M10-027-B"
+          ],
+          "rule": "Only local phase clauses required here; other participants remain separate prerequisites or later-phase obligations. REL-001 final verdict only at G-1.0; REL-002 only separately authorized POST-1.0."
+        },
+        {
+          "id": "M10-SYS-02",
+          "name": "Privilege, privacy and incident evidence",
+          "cases": [
+            "M10-001",
+            "M10-005"
+          ],
+          "work": [
+            "M10P-G-M10-028-A"
+          ],
+          "review": [
+            "M10P-G-M10-028-B"
+          ],
+          "protocol": [
+            "Use synthetic player/report data on isolated actual server; enumerate roles, query/write and revocation with allowed and denied controls.",
+            "Inject missing/mismatched audit, interrupted privileged action, malformed/replay/rate-limited request; export/delete and private evidence query under approved policy.",
+            "Attempt competitive and unauthorized grants; eligible grant only under accepted D-34, with economic provenance. Drill appeal/reversal."
+          ],
+          "oracle": "No private leak, unlogged privileged mutation, unauthorized grant or hidden audit loss; unresolved external policy blocks affected claim.",
+          "evidence": "redacted role/policy matrix, authorization/audit and source/sink receipts, export/delete and incident records",
+          "status": "candidate_not_executed",
+          "local_work": [
+            "M10P-G-M10-028-A"
+          ],
+          "local_review": [
+            "M10P-G-M10-028-B"
+          ],
+          "rule": "Only local phase clauses required here; other participants remain separate prerequisites or later-phase obligations. REL-001 final verdict only at G-1.0; REL-002 only separately authorized POST-1.0."
+        },
+        {
+          "id": "M10-SYS-03",
+          "name": "Reproducible measured envelope",
+          "cases": [
+            "M10-002",
+            "M10-004"
+          ],
+          "work": [
+            "M10P-G-M10-029-A"
+          ],
+          "review": [
+            "M10P-G-M10-029-B"
+          ],
+          "protocol": [
+            "Pin build/content, actual hardware/OS/drivers, preset, workload/seed, instrument/version, sampling and approved thresholds; preregister real/synthetic and active/idle/dormant mix.",
+            "Run existing candidate 30Hz and 100/500/1000 logical-machine sweep, three 600s runs after 60s warmup per applicable scenario, separate 2–4 actual clients; retain all distributions and affected scene/network evidence.",
+            "Execute approved 24h soak with minute telemetry and matched process epochs, queues/drain and restart reasons. Calculate capacity only from measured passing load and approved headroom."
+          ],
+          "oracle": "All approved worst-run budgets and correctness; known failure dominates incomplete evidence, otherwise inconclusive; no pooled acceptance, extrapolation or restart-masked leak.",
+          "evidence": "raw samples/hashes, scenario/process IDs, per-run/epoch metrics, crash/queue/invariant counters and independent reproduction",
+          "status": "candidate_not_executed",
+          "local_work": [
+            "M10P-G-M10-029-A"
+          ],
+          "local_review": [
+            "M10P-G-M10-029-B"
+          ],
+          "rule": "Only local phase clauses required here; other participants remain separate prerequisites or later-phase obligations. REL-001 final verdict only at G-1.0; REL-002 only separately authorized POST-1.0."
+        },
+        {
+          "id": "M10-SYS-04",
+          "name": "Clean installation and disaster recovery",
+          "cases": [
+            "M10-003",
+            "M10-005"
+          ],
+          "work": [
+            "M10P-G-M10-027-A"
+          ],
+          "review": [
+            "M10P-G-M10-027-B"
+          ],
+          "protocol": [
+            "For each declared OS/role use clean isolated environment and exact artifacts; install/start/join/stop/uninstall and saves policy.",
+            "Preflight old/new schema/content/world, full disk/bad permissions/corrupt or unsupported source; immutable pre-migration backup independent of primary failure domain under approved policy.",
+            "Interrupt snapshot/migration/validation/activation/ack boundaries, restore isolated copy, compare committed invariant/receipt cut and original backup hash; measure observed recovery point/time and rehearse authorized rollback."
+          ],
+          "oracle": "All declared paths pass, original intact, no loss beyond approved envelope or destructive external action.",
+          "evidence": "actual clean environment/commands, compatibility/backup manifest, before/after receipts, restore/rollback and observed RPO/RTO",
+          "status": "candidate_not_executed",
+          "local_work": [
+            "M10P-G-M10-027-A"
+          ],
+          "local_review": [
+            "M10P-G-M10-027-B"
+          ],
+          "rule": "Only local phase clauses required here; other participants remain separate prerequisites or later-phase obligations. REL-001 final verdict only at G-1.0; REL-002 only separately authorized POST-1.0."
+        },
+        {
+          "id": "M10-SYS-05",
+          "name": "Operational baseline and beta scope",
+          "cases": [
+            "M10-001",
+            "M10-002",
+            "M10-003",
+            "M10-004",
+            "M10-005"
+          ],
+          "work": [
+            "M10P-G-M10-030-A"
+          ],
+          "review": [
+            "M10P-G-M10-030-B"
+          ],
+          "protocol": [
+            "Aggregate current mandatory cases, exact assertions/slots, earlier authority/save/network/client/quality/accessibility regressions and defects; no silent quality/content cut.",
+            "Confirm accepted D-15/30/31/34/38/41, operator runbooks, verified envelope and external dependency register.",
+            "Separate isolated technical beta, authorized external closed beta and human experience validation; actual participation/consent/approval only when required and available."
+          ],
+          "oracle": "All mandatory criteria/residuals accepted with independent verdict and compatible remote commit; mandatory external gap blocks affected gate; no public release or service guarantee.",
+          "evidence": "beta/build/case dossier, defects/decision/capability records, exact claims and external authorization",
+          "status": "candidate_not_executed",
+          "local_work": [
+            "M10P-G-M10-030-A"
+          ],
+          "local_review": [
+            "M10P-G-M10-030-B"
+          ],
+          "rule": "Only local phase clauses required here; other participants remain separate prerequisites or later-phase obligations. REL-001 final verdict only at G-1.0; REL-002 only separately authorized POST-1.0."
+        }
+      ],
+      "gateAssertions": [
+        {
+          "id": "profile.custom/policy",
+          "owner": "WP-F-035",
+          "review_ids": [
+            "M10P-G-M10-027-B",
+            "M10P-G-M10-028-B"
+          ]
+        },
+        {
+          "id": "ui.server_browser/states",
+          "owner": "WP-M10-UX",
+          "review_ids": [
+            "M10P-G-M10-027-B",
+            "M10P-G-M10-030-B"
+          ]
+        },
+        {
+          "id": "ui.server_setup/states",
+          "owner": "WP-M10-UX",
+          "review_ids": [
+            "M10P-G-M10-027-B",
+            "M10P-G-M10-030-B"
+          ]
+        }
+      ],
+      "gateVariants": [],
+      "gateSlots": [
+        "asset.ui.server_browser.deliverable.01",
+        "asset.ui.server_browser.deliverable.02",
+        "asset.ui.server_browser.deliverable.03",
+        "asset.ui.server_browser.deliverable.04",
+        "asset.ui.server_setup.deliverable.01",
+        "asset.ui.server_setup.deliverable.02",
+        "asset.ui.server_setup.deliverable.03",
+        "asset.ui.server_setup.deliverable.04"
+      ],
+      "phaseDispositions": [],
+      "packetRefs": [
+        {
+          "work": "M10P-G-M10-027-A",
+          "review": "M10P-G-M10-027-B",
+          "integration": "M10P-G-M10-027-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Integrated lifecycle and installation gate",
+          "work_scope": [
+            "evidence/gates/M10/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-G-M10-028-A",
+          "review": "M10P-G-M10-028-B",
+          "integration": "M10P-G-M10-028-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Security and privacy gate",
+          "work_scope": [
+            "evidence/gates/M10/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-G-M10-029-A",
+          "review": "M10P-G-M10-029-B",
+          "integration": "M10P-G-M10-029-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Measured closed beta envelope",
+          "work_scope": [
+            "evidence/gates/M10/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        },
+        {
+          "work": "M10P-G-M10-030-A",
+          "review": "M10P-G-M10-030-B",
+          "integration": "M10P-G-M10-030-C",
+          "registry": "planning/m10-task-packets.v0.1.json",
+          "deliverable": "Closed beta evidence and disposition",
+          "work_scope": [
+            "evidence/gates/M10/"
+          ],
+          "review_scope": [],
+          "decision_ids": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "decision_modes": [],
+          "decision_role_unbound": [
+            "D-15",
+            "D-30",
+            "D-31",
+            "D-34",
+            "D-38",
+            "D-41"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "actual_command": null,
+          "actual_lease": null,
+          "actual_allocation": null,
+          "actual_reviewer": null
+        }
+      ],
+      "completion": {
+        "id": "CLOSE:G-M10",
+        "existing_barrier": "RESIDUAL:G-M10",
+        "required_integrations": [
+          "M10P-G-M10-027-C",
+          "M10P-G-M10-028-C",
+          "M10P-G-M10-029-C",
+          "M10P-G-M10-030-C"
+        ],
+        "output_ids": [
+          "G-M10/OUT-01",
+          "G-M10/OUT-02"
+        ],
+        "direct_requirement_ids": [
+          "R-005",
+          "R-017",
+          "R-018",
+          "R-020",
+          "R-023",
+          "R-025"
+        ],
+        "applicable_relationship_ids": [
+          "G-M10/R-043",
+          "G-M10/R-046",
+          "G-M10/R-085",
+          "G-M10/R-087",
+          "G-M10/R-089",
+          "G-M10/R-100",
+          "G-M10/R-109",
+          "G-M10/R-123",
+          "G-M10/R-136",
+          "G-M10/R-142",
+          "G-M10/R-145",
+          "G-M10/R-148",
+          "G-M10/R-151",
+          "G-M10/R-152",
+          "G-M10/R-163",
+          "G-M10/R-170"
+        ],
+        "local_owned_case_ids": [
+          "M10-004"
+        ],
+        "other_phase_owned_case_ids": [],
+        "gate_case_ids": [
+          "M10-001",
+          "M10-002",
+          "M10-003",
+          "M10-004",
+          "M10-005"
+        ],
+        "gate_case_acceptances": [
+          "CASE:RC-R-020:M10:ACCEPT",
+          "CASE:RC-R-100:M10:ACCEPT",
+          "CASE:RC-R-142:M10:ACCEPT"
+        ],
+        "asset_slot_ids": [],
+        "local_assertion_ids": [],
+        "local_variant_ids": [],
+        "gate_assertion_ids": [
+          "profile.custom/policy",
+          "ui.server_browser/states",
+          "ui.server_setup/states"
+        ],
+        "gate_variant_ids": [],
+        "gate_slot_ids": [
+          "asset.ui.server_browser.deliverable.01",
+          "asset.ui.server_browser.deliverable.02",
+          "asset.ui.server_browser.deliverable.03",
+          "asset.ui.server_browser.deliverable.04",
+          "asset.ui.server_setup.deliverable.01",
+          "asset.ui.server_setup.deliverable.02",
+          "asset.ui.server_setup.deliverable.03",
+          "asset.ui.server_setup.deliverable.04"
+        ],
+        "integrated_suite_ids": [
+          "M10-SYS-01",
+          "M10-SYS-02",
+          "M10-SYS-03",
+          "M10-SYS-04",
+          "M10-SYS-05"
+        ],
+        "actual_receipts": null,
+        "scope_adoption": null,
+        "verdict": null
+      },
+      "status": "candidate_completion_contract_not_adopted"
+    }
+  ],
+  "freeze_authorized": false
+}

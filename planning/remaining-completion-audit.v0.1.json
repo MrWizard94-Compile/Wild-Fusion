@@ -1,0 +1,147 @@
+{
+  "input_commit": "c54230843f8a868b65db726d6faeab9083604a4b",
+  "inputs": [
+    {
+      "path": "planning/work-packages.v0.1.json",
+      "blob": "cd95fcb2222ad1d10bd67e70315326bc439af3b2"
+    },
+    {
+      "path": "planning/obligation-parent-inventory.v0.1.json",
+      "blob": "cfed24646d5f2f4d05192ffd0af904a0f36a2029"
+    },
+    {
+      "path": "planning/obligation-packet-index.v0.1.json",
+      "blob": "ce6c13487f1e0e73c48c282bef7f4ea19adad4ba"
+    },
+    {
+      "path": "planning/prefreeze-candidate-case-registry.v0.1.json",
+      "blob": "83bc40d987a54a59e32b6b83320bcbbb950ed260"
+    },
+    {
+      "path": "planning/prefreeze-owner-rerun-overlay.v0.1.json",
+      "blob": "65c8fd643bac8d7af92089851ffd1f8fdddc9f28"
+    },
+    {
+      "path": "planning/m8-output-dispositions.v0.1.json",
+      "blob": "8e3710da1d74f1cf95c649d8eeee70ffcc65048f"
+    },
+    {
+      "path": "planning/m9-output-dispositions.v0.1.json",
+      "blob": "21295fd682ce8be9c2cefce3b2e1ad0fd3f36957"
+    },
+    {
+      "path": "planning/m10-output-dispositions.v0.1.json",
+      "blob": "71965f08f3c3690e4ea88996b16be762c57c5f1b"
+    },
+    {
+      "path": "planning/final-output-dispositions.v0.1.json",
+      "blob": "52f674024be4096f595e513cbe972f0ce4ea9416"
+    },
+    {
+      "path": "planning/m8-m9-requirement-applicability.v0.1.json",
+      "blob": "19f95f4dc0107d537c6d36f67f9029e6c75dc16e"
+    },
+    {
+      "path": "planning/m10-final-requirement-applicability.v0.1.json",
+      "blob": "5e7fddf3c963b888251111cf35fe5a49d2e39e49"
+    },
+    {
+      "path": "planning/prefreeze-decision-phase-matrix.v0.1.json",
+      "blob": "fedcc6c517fcb5811c56eeae3af14dfef432a9df"
+    }
+  ],
+  "summary": {
+    "parents": 32,
+    "outputs": 74,
+    "direct_links": 112,
+    "family_links": 381,
+    "asset_slots": 197,
+    "assertions": 71,
+    "variants": 2,
+    "ordinary_pairs": 163,
+    "gate_cases": 30,
+    "additional_gate_controls": 16,
+    "earlier_owner_reruns": 3,
+    "pairs_with_unbound_decision_roles": 156,
+    "all_parent_contracts": 86,
+    "remaining_parent_contracts": 0,
+    "residuals_closed": 0,
+    "accepted_gates": 0
+  },
+  "errors": [],
+  "negative_controls": [
+    {
+      "id": "omit_output",
+      "expected": "INVENTORY",
+      "detected": true
+    },
+    {
+      "id": "omit_family",
+      "expected": "INVENTORY",
+      "detected": true
+    },
+    {
+      "id": "wrong_asset_owner",
+      "expected": "ASSET_ROUTE",
+      "detected": true
+    },
+    {
+      "id": "omit_assertion",
+      "expected": "ASSERTIONS",
+      "detected": true
+    },
+    {
+      "id": "claim_inspector_binding",
+      "expected": "VARIANT_GAP",
+      "detected": true
+    },
+    {
+      "id": "missing_local_pair",
+      "expected": "PACKET_COUNT",
+      "detected": true
+    },
+    {
+      "id": "early_final_case",
+      "expected": "GATE_PHASE",
+      "detected": true
+    },
+    {
+      "id": "missing_rerun",
+      "expected": "RERUN",
+      "detected": true
+    },
+    {
+      "id": "wrong_case_owner",
+      "expected": "GATE_PHASE",
+      "detected": true
+    },
+    {
+      "id": "missing_gate_control",
+      "expected": "GATE_CONTROL",
+      "detected": true
+    },
+    {
+      "id": "invented_lease",
+      "expected": "FALSE_BINDING",
+      "detected": true
+    },
+    {
+      "id": "publication_cycle",
+      "expected": "PUBLICATION_CYCLE",
+      "detected": true
+    },
+    {
+      "id": "premature_acceptance",
+      "expected": "FALSE_CLOSURE",
+      "detected": true
+    },
+    {
+      "id": "missing_completion_output",
+      "expected": "COMPLETION",
+      "detected": true
+    }
+  ],
+  "repeat_identical": true,
+  "execution": "connector JavaScript author reconstruction; standalone Node and independent acceptance not executed",
+  "freeze_authorized": false
+}
