@@ -1,0 +1,212 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_structural_checks_only",
+  "input_commit": "0eb9e34ae52bfca91f434f4e39be61b0ddea389d",
+  "inputs": [
+    {
+      "path": "planning/prefreeze-phase-case-bindings.v0.2.json",
+      "blob": "f791188568fa3968b00f620142fc1233ff478465"
+    },
+    {
+      "path": "planning/requirements.v0.9.json",
+      "blob": "6a24c36e13d815655d07e2dbe4af3f5b6e1345c0"
+    },
+    {
+      "path": "planning/obligation-packet-index.v0.1.json",
+      "blob": "ce6c13487f1e0e73c48c282bef7f4ea19adad4ba"
+    },
+    {
+      "path": "planning/current-baseline.v0.41.json",
+      "blob": "74dada6a06a8ad2d25acf616429447f570f63275"
+    },
+    {
+      "path": "planning/preflight-closure-contracts.v0.1.json",
+      "blob": "b09cd4757cb83c3873dfb13f26c58a1491033730"
+    }
+  ],
+  "baseline_pin_references": 468,
+  "distinct_baseline_paths": 465,
+  "pin_drift": 0,
+  "phase_completion_corrections": {
+    "RC-R-092": {
+      "to": "M9",
+      "why": "GDD 43 long-term infrastructure and shared knowledge; G-M9 journey regression is necessary to complete the compound requirement."
+    },
+    "RC-R-100": {
+      "to": "M10",
+      "why": "GDD 209 auditability of valuable transactions; M8 actual trade/theft proof and M10 authorized administrative privacy regression are both required by the existing route."
+    },
+    "RC-R-102": {
+      "to": "M7",
+      "why": "GDD 255/275 extended route/buffer/connection diagnostics require WP-F-017 contributor after starter M6."
+    },
+    "RC-R-115": {
+      "to": "M7",
+      "why": "Construction source 169 explicitly excludes advanced structural features from M6; WP-F-014 contributor supplies later support/placement proof."
+    },
+    "RC-R-142": {
+      "to": "M10",
+      "why": "Combat source 167/169/219 moderation and privacy requirements require the existing M10 administrative contributor; no advanced M6 combat."
+    }
+  },
+  "rerun_reclassification": {
+    "M8-009": [
+      "M11P-1101-008-B"
+    ]
+  },
+  "inspector_future_routes": [
+    {
+      "id": "ui.machine.research",
+      "routes": [
+        {
+          "id": "M8-006",
+          "registered_owner": "WP-F-025",
+          "gate": "M8"
+        }
+      ]
+    },
+    {
+      "id": "ui.machine.cargo",
+      "routes": [
+        {
+          "id": "M9-001",
+          "registered_owner": "WP-F-030",
+          "gate": "M9"
+        },
+        {
+          "id": "M9-002",
+          "registered_owner": "WP-F-031",
+          "gate": "M9"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "repeat_identical": true,
+  "negative_controls": [
+    {
+      "id": "premature_completion",
+      "expected": "COMPLETION_PHASE",
+      "detected": true
+    },
+    {
+      "id": "future_prerequisite",
+      "expected": "FUTURE_PREREQUISITE",
+      "detected": true
+    },
+    {
+      "id": "future_rerun",
+      "expected": "RERUN_FUTURE",
+      "detected": true
+    },
+    {
+      "id": "future_inspector",
+      "expected": "VARIANT_FUTURE",
+      "detected": true
+    },
+    {
+      "id": "asset_transfer",
+      "expected": "LEASE_OR_ASSET",
+      "detected": true
+    },
+    {
+      "id": "forged_verdict",
+      "expected": "FALSE_ACCEPTANCE",
+      "detected": true
+    },
+    {
+      "id": "registered_owner",
+      "expected": "REGISTERED_DRIFT",
+      "detected": true
+    },
+    {
+      "id": "dropped_requirement",
+      "expected": "CASE_DRIFT",
+      "detected": true
+    },
+    {
+      "id": "pin_drift",
+      "expected": "PIN_DRIFT",
+      "detected": true
+    },
+    {
+      "id": "scope_overlap",
+      "expected": "SCOPE_OVERLAP",
+      "detected": true
+    },
+    {
+      "id": "foundation_promotion",
+      "expected": "FOUNDATION_OR_DEFERRED_DRIFT",
+      "detected": true
+    },
+    {
+      "id": "false_registration",
+      "expected": "FALSE_AUTHORITY",
+      "detected": true
+    }
+  ],
+  "execution": "Connector JavaScript validator core executed twice on immutable GitHub source content and tree blob IDs. Standalone Node wrapper and clean checkout not run. Not independent semantic acceptance.",
+  "gates": [
+    {
+      "id": "PLAN-001",
+      "disposition": "open_not_accepted",
+      "work": "PF-01-A",
+      "review": "PF-01-B"
+    },
+    {
+      "id": "PLAN-002",
+      "disposition": "open_not_accepted",
+      "work": "PF-02-A",
+      "review": "PF-02-B"
+    },
+    {
+      "id": "PLAN-003",
+      "disposition": "open_not_accepted",
+      "work": "PF-03-A",
+      "review": "PF-03-B"
+    },
+    {
+      "id": "PLAN-004",
+      "disposition": "open_not_accepted",
+      "work": "PF-04-A",
+      "review": "PF-04-B"
+    },
+    {
+      "id": "PLAN-005",
+      "disposition": "open_not_accepted",
+      "work": "PF-05-A",
+      "review": "PF-05-B"
+    },
+    {
+      "id": "PLAN-006",
+      "disposition": "open_not_accepted",
+      "work": "PF-06-A",
+      "review": "PF-06-B"
+    },
+    {
+      "id": "PLAN-007",
+      "disposition": "open_not_accepted",
+      "work": "PF-07-A",
+      "review": "PF-07-B"
+    },
+    {
+      "id": "PLAN-008",
+      "disposition": "open_not_accepted",
+      "work": "PF-08-A",
+      "review": "PF-08-B"
+    },
+    {
+      "id": "PLAN-009",
+      "disposition": "open_not_accepted",
+      "work": "PF-09-A",
+      "review": "PF-09-B"
+    },
+    {
+      "id": "PLAN-010",
+      "disposition": "open_not_accepted",
+      "work": "PF-10-A",
+      "review": "PF-10-B"
+    }
+  ],
+  "freeze_authorized": false
+}
