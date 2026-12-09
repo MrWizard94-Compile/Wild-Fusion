@@ -1,0 +1,160 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_author_evidence_not_acceptance",
+  "input_revision": "ad575533739267c30b4df76b28d73c8b88a683e1",
+  "inputs": [
+    {
+      "path": "planning/integrated-economy-screen.v0.1.json",
+      "blob": "dd198ed5dedb05e3175b18a4d7c4b61a8125a92a"
+    },
+    {
+      "path": "planning/batched-starter-economy-screen.v0.1.json",
+      "blob": "ced0db3eb502792b189e23b61105ceac9093dc12"
+    },
+    {
+      "path": "planning/concurrent-starter-economy-screen.v0.1.json",
+      "blob": "f8f380181c03c598dffecf5eccf3fbbd46d77a26"
+    },
+    {
+      "path": "planning/requirements.v0.9.json",
+      "blob": "6a24c36e13d815655d07e2dbe4af3f5b6e1345c0"
+    },
+    {
+      "path": "planning/prefreeze-phase-case-bindings.v0.2.json",
+      "blob": "f791188568fa3968b00f620142fc1233ff478465"
+    },
+    {
+      "path": "planning/tools/integrated-economy-screen.mjs",
+      "blob": "b4520d3d5b6b824d3795bbb55a8c2f9ecde4b570"
+    },
+    {
+      "path": "planning/tools/batched-starter-economy-screen.mjs",
+      "blob": "728c5058cd1e10a6823dd0925f212baff0b7693c"
+    },
+    {
+      "path": "planning/tools/concurrent-starter-economy-screen.mjs",
+      "blob": "aeef51ead1d1011e1f9a47e57655ea8a90aa3b6a"
+    }
+  ],
+  "previous_manifest_verification": {
+    "path": "planning/current-baseline.v0.40.json",
+    "blob": "2c0a5f1062ad8ef2708fa852e770d252da87d5a1",
+    "references": 459,
+    "distinct_paths": 456,
+    "mismatches": 0,
+    "method": "authenticated nontruncated Git tree API"
+  },
+  "structural_replay": {
+    "revision": "a201864f4b6d95a5f99fb42301b36050bd696f96",
+    "method": "Fetched actual script text and pinned inputs; checked input blob identities against Git tree; executed script cores with filesystem/hash wrappers substituted by verified tree values. Not a standalone Node checkout or independent review. Full outputs in author session transcript; this is a summary receipt.",
+    "tools": [
+      {
+        "path": "planning/tools/compile-prefreeze-overlays.mjs",
+        "blob": "61155c6c2dec927656eef0ea2d636c9397efdad5",
+        "exit_code": 0,
+        "errors": 0,
+        "repeat_equal": true,
+        "negative_controls": 10,
+        "detected": 10
+      },
+      {
+        "path": "planning/tools/validate-m6-applicability.mjs",
+        "blob": "c96cbe894a63e278e0268cb9fcc50d018c713cde",
+        "exit_code": 0,
+        "errors": 0,
+        "repeat_equal": true,
+        "negative_controls": 11,
+        "detected": 11
+      },
+      {
+        "path": "planning/tools/validate-m7-applicability.mjs",
+        "blob": "0ef682fb9bcd456c002acb59fa97f320be72479a",
+        "exit_code": 0,
+        "errors": 0,
+        "repeat_equal": true,
+        "negative_controls": 14,
+        "detected": 14
+      },
+      {
+        "path": "planning/tools/validate-m8-m9-applicability.mjs",
+        "blob": "dc5c007ba36a4b499ccaeded16df40562c144140",
+        "exit_code": 0,
+        "errors": 0,
+        "repeat_equal": true,
+        "negative_controls": 16,
+        "detected": 16
+      },
+      {
+        "path": "planning/tools/validate-prefreeze-closure-increment.mjs",
+        "blob": "81a5296392a782c40fa5abee59b27582b1fafd0e",
+        "exit_code": 0,
+        "errors": 0,
+        "repeat_equal": true,
+        "negative_controls": 12,
+        "detected": 12
+      }
+    ],
+    "total_detected": 63,
+    "total_controls": 63
+  },
+  "economy_conflicts": [
+    {
+      "id": "EW-01",
+      "disposition": "candidate_scope_reconciliation",
+      "evidence": "02 permits optional survival hydration/refills; 30 and present M6 ledger exclude industrial fluids, plate and rod. Preserve 12 items/7 recipes; no hydration assumed in candidate model, not a prohibition.",
+      "open": "D-36 and scope acceptance."
+    },
+    {
+      "id": "EW-02",
+      "disposition": "open",
+      "evidence": "None of 96 regional configurations passed all constraints; tested sulfur alternatives do not preserve cross-biome redundancy after nearest-source loss.",
+      "open": "Actual terrain, alternate sites and outage-safe multi-biome access."
+    },
+    {
+      "id": "EW-03",
+      "disposition": "candidate_scope_reconciliation",
+      "evidence": "29 identifies aircraft, drones and maritime freight as deferred F102; nuclear and robotics not in current release inventory.",
+      "open": "No new scope; D-36 adoption pending."
+    },
+    {
+      "id": "EW-04",
+      "disposition": "candidate_scope_reconciliation",
+      "evidence": "29 identifies coastal F107 as proposed deferred scope; fluid/coastal variants not inferred as launch obligations.",
+      "open": "D-36 and final release inventory acceptance."
+    },
+    {
+      "id": "EW-05",
+      "disposition": "recipe_only_proof_complete_full_economy_open",
+      "evidence": "All 30 catalog recipes strictly decrease an exact positive integer potential; injected reverse recipe detected.",
+      "open": "Salvage, refunds, trade, renewal, equipment repair and other energy transitions."
+    },
+    {
+      "id": "EW-06",
+      "disposition": "open",
+      "evidence": "Revised copper demand for cohorts 1/4/8: 1204/3944/7600; capacity-only necessary finite source counts including one outage: 5/11/20 at 400 per site or 17/51/96 at 80 per site. Not selected site counts.",
+      "open": "Physical source placement, shared freight, finite fuel, storage, stage unlocks and commissioning."
+    }
+  ],
+  "remaining": {
+    "planning_gates_open": 10,
+    "independently_accepted": 0,
+    "residual_decomposition_barriers": 86,
+    "ready_nodes": 0,
+    "registered_cases": 97,
+    "draft_case_count": 126,
+    "production_capabilities_certified": 0,
+    "capability_partial": 11,
+    "capability_blocked": 5,
+    "accepted_foundation_resolutions": 0,
+    "actual_leases": 0,
+    "standalone_checkout": "blocked: shell DNS failure, archive retrieval failed",
+    "production_authorized": false,
+    "freeze": false
+  },
+  "limitations": [
+    "The economic screens are bounded candidate arithmetic, not engine or actual terrain validation. The first starter screen uses abstract available sites; the outage applies to regional screening, not starter cases.",
+    "Regional freight is a greedy partial-haul estimate, not a universal fuel lower bound. No real-world geography infeasibility conclusion.",
+    "Concurrent screen overlaps manufacturing only; procurement remains separate. No claim that freed operator time is productively spent. No new numeric or scope value adopted.",
+    "Draft phase bindings and source anchor additions require independent semantic acceptance. Historical 97 cases and 170 requirements' normative fields are preserved."
+  ]
+}
