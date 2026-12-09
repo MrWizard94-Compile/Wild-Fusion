@@ -1,6 +1,6 @@
 # Wild Fusion — Document order
 
-**Start here:** [Current candidate baseline v0.39](140_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.33.md) and [registry manifest](../planning/current-baseline.v0.39.json). No freeze.
+**Start here:** [Current candidate baseline v0.40](141_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.34.md) and [registry manifest](../planning/current-baseline.v0.40.json). No freeze.
 
 
 
@@ -82,3 +82,7 @@ See 42–43 for capability requirements and draft production DAG. No production 
 ## v0.48 — M8/M9 bounded applicability
 
 [Current candidate baseline v0.39](140_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.33.md). 189 M8/M9 candidate classifications; 192 remaining unclassified. No freeze.
+
+## Prefreeze closure candidate v0.40
+
+[Current candidate baseline v0.40](141_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.34.md). All 192 remaining family links classified; lossless 211-output projection, candidate adjudications and bounded capability probes recorded. All ten PLAN gates remain open; no freeze.
