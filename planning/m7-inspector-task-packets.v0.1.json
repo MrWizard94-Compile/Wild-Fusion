@@ -1,0 +1,910 @@
+{
+  "schema_version": "0.1",
+  "status": "candidate_inspector_packets_not_assignable",
+  "input_commit": "ae2caa80aa2f414bca163c06a5bc05ef3846f0e9",
+  "inputs": [
+    {
+      "path": "planning/deep-execution-graph.v0.3.json",
+      "blob": "905f0b7f7045fd6f814d11d819483a7db76c3e05"
+    },
+    {
+      "path": "planning/m7-graph-overlay.v0.1.json",
+      "blob": "17be956922b806d1812552fcdb9806f2eb515f56"
+    },
+    {
+      "path": "planning/m8-graph-overlay.v0.1.json",
+      "blob": "6ba54f66188466206bc27270561bacf774fd310f"
+    },
+    {
+      "path": "planning/m9-graph-overlay.v0.1.json",
+      "blob": "0ac88b67826d5462955f53908cff1a06bc257c6c"
+    },
+    {
+      "path": "planning/m10-graph-overlay.v0.1.json",
+      "blob": "f266d02e8a0935807f4db8cad42f3685e2402a26"
+    },
+    {
+      "path": "planning/m11-graph-overlay.v0.1.json",
+      "blob": "dffe875e868e7682b27ea7f6517368cc23860d66"
+    },
+    {
+      "path": "planning/endgame-graph-overlay.v0.1.json",
+      "blob": "a411ec0e996ee9765e87706f520a987f8f7a994f"
+    },
+    {
+      "path": "planning/prefreeze-phase-case-bindings.v0.3.json",
+      "blob": "7d7694044ce0dbd7307dd7d250fd80507142bd51"
+    }
+  ],
+  "packets": [
+    {
+      "id": "M7-INSPECTOR-01-A",
+      "parent_wp": "WP-M7-UX",
+      "kind": "implementation_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.batch",
+      "deliverable": "For machine.smelter, machine.assembler, machine.press, machine.lathe, machine.sawmill, machine.alloy_furnace, machine.kiln, machine.concrete_mixer, machine.electric_furnace, machine.refinery, machine.chemical_plant, machine.precision_assembler render Recipe revision, reserved inputs/output capacity, job/progress, power and fuel, byproducts, cancel; exercise input_starved, output_blocked, power_starved, paused, faulted, pending_removal; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "local_acceptance": "Render exactly M7 machines and states from authoritative provider contracts, with keyboard navigation, localization, permission/revision filtering and actual captures. Existing M6 and M9 variants stay in original milestone and owner.",
+      "negative_control": "Premature M9 variant, M6 regression, unknown provider, stale/private state, overlapping lease, missing state or unreachable control denies acceptance.",
+      "logical_write_set": [
+        "presentation/M7/inspectors/batch/"
+      ],
+      "shared_asset_access": "read-only; coordinate integration with original WP-M6-UX asset owner; no slot transfer or concurrent parent mutation",
+      "provider_integration_controls": [
+        "M7P-F-016-007-C",
+        "M7P-F-016-008-C",
+        "M7P-F-016-009-C",
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "dependencies": [
+        "ENTER:WP-M7-UX",
+        "ACCEPT:WP-M6-UX",
+        "M7P-M7-UX-178-C",
+        "M7P-F-016-007-C",
+        "M7P-F-016-008-C",
+        "M7P-F-016-009-C",
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "actual_write_lease": null,
+      "actual_command": null,
+      "allocation": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-01-B",
+      "parent_wp": "WP-M7-UX",
+      "kind": "independent_verification_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.batch",
+      "logical_write_set": [],
+      "depends_on": [
+        "M7-INSPECTOR-01-A"
+      ],
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-02-A",
+      "parent_wp": "WP-M7-UX",
+      "kind": "implementation_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.generator",
+      "deliverable": "For machine.generator, machine.wind_generator render Fuel type and count, remaining active seconds, rated and allocated generation, network; exercise no_fuel, no_demand, disconnected, overload, disabled; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "local_acceptance": "Render exactly M7 machines and states from authoritative provider contracts, with keyboard navigation, localization, permission/revision filtering and actual captures. Existing M6 and M9 variants stay in original milestone and owner.",
+      "negative_control": "Premature M9 variant, M6 regression, unknown provider, stale/private state, overlapping lease, missing state or unreachable control denies acceptance.",
+      "logical_write_set": [
+        "presentation/M7/inspectors/generator/"
+      ],
+      "shared_asset_access": "read-only; coordinate integration with original WP-M6-UX asset owner; no slot transfer or concurrent parent mutation",
+      "provider_integration_controls": [
+        "M7P-F-018-013-C",
+        "M7P-F-018-014-C",
+        "M7P-F-018-015-C"
+      ],
+      "dependencies": [
+        "ENTER:WP-M7-UX",
+        "ACCEPT:WP-M6-UX",
+        "M7-INSPECTOR-01-C",
+        "M7P-F-018-013-C",
+        "M7P-F-018-014-C",
+        "M7P-F-018-015-C"
+      ],
+      "actual_write_lease": null,
+      "actual_command": null,
+      "allocation": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-02-B",
+      "parent_wp": "WP-M7-UX",
+      "kind": "independent_verification_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.generator",
+      "logical_write_set": [],
+      "depends_on": [
+        "M7-INSPECTOR-02-A"
+      ],
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-03-A",
+      "parent_wp": "WP-M7-UX",
+      "kind": "implementation_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.source",
+      "deliverable": "For machine.extractor, machine.quarry, machine.deep_drill render Deposit ID/type/remaining, rate, source reservation, output and power; exercise depleted, no_deposit, output_blocked, power_starved, denied; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "local_acceptance": "Render exactly M7 machines and states from authoritative provider contracts, with keyboard navigation, localization, permission/revision filtering and actual captures. Existing M6 and M9 variants stay in original milestone and owner.",
+      "negative_control": "Premature M9 variant, M6 regression, unknown provider, stale/private state, overlapping lease, missing state or unreachable control denies acceptance.",
+      "logical_write_set": [
+        "presentation/M7/inspectors/source/"
+      ],
+      "shared_asset_access": "read-only; coordinate integration with original WP-M6-UX asset owner; no slot transfer or concurrent parent mutation",
+      "provider_integration_controls": [
+        "M7P-F-016-007-C",
+        "M7P-F-016-008-C",
+        "M7P-F-016-009-C"
+      ],
+      "dependencies": [
+        "ENTER:WP-M7-UX",
+        "ACCEPT:WP-M6-UX",
+        "M7-INSPECTOR-02-C",
+        "M7P-F-016-007-C",
+        "M7P-F-016-008-C",
+        "M7P-F-016-009-C"
+      ],
+      "actual_write_lease": null,
+      "actual_command": null,
+      "allocation": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-03-B",
+      "parent_wp": "WP-M7-UX",
+      "kind": "independent_verification_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.source",
+      "logical_write_set": [],
+      "depends_on": [
+        "M7-INSPECTOR-03-A"
+      ],
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-04-A",
+      "parent_wp": "WP-M7-UX",
+      "kind": "implementation_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.research",
+      "deliverable": "For machine.research_lab render Owner/ledger scope, prerequisite, cost, reserved inputs, progress, unlock result; exercise already_unlocked, unmet_prerequisite, denied, no_power, stale_owner; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "local_acceptance": "Render exactly M7 machines and states from authoritative provider contracts, with keyboard navigation, localization, permission/revision filtering and actual captures. Existing M6 and M9 variants stay in original milestone and owner.",
+      "negative_control": "Premature M9 variant, M6 regression, unknown provider, stale/private state, overlapping lease, missing state or unreachable control denies acceptance.",
+      "logical_write_set": [
+        "presentation/M7/inspectors/research/"
+      ],
+      "shared_asset_access": "read-only; coordinate integration with original WP-M6-UX asset owner; no slot transfer or concurrent parent mutation",
+      "provider_integration_controls": [
+        "M7P-F-015-004-C",
+        "M7P-F-015-005-C",
+        "M7P-F-015-006-C"
+      ],
+      "dependencies": [
+        "ENTER:WP-M7-UX",
+        "ACCEPT:WP-M6-UX",
+        "M7-INSPECTOR-03-C",
+        "M7P-F-015-004-C",
+        "M7P-F-015-005-C",
+        "M7P-F-015-006-C"
+      ],
+      "actual_write_lease": null,
+      "actual_command": null,
+      "allocation": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-04-B",
+      "parent_wp": "WP-M7-UX",
+      "kind": "independent_verification_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.research",
+      "logical_write_set": [],
+      "depends_on": [
+        "M7-INSPECTOR-04-A"
+      ],
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-05-A",
+      "parent_wp": "WP-M7-UX",
+      "kind": "implementation_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.survey",
+      "deliverable": "For machine.survey_station render Authorized known records, location confidence, source and scan progress; exercise unknown, out_of_range, no_power, private_record, stale; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "local_acceptance": "Render exactly M7 machines and states from authoritative provider contracts, with keyboard navigation, localization, permission/revision filtering and actual captures. Existing M6 and M9 variants stay in original milestone and owner.",
+      "negative_control": "Premature M9 variant, M6 regression, unknown provider, stale/private state, overlapping lease, missing state or unreachable control denies acceptance.",
+      "logical_write_set": [
+        "presentation/M7/inspectors/survey/"
+      ],
+      "shared_asset_access": "read-only; coordinate integration with original WP-M6-UX asset owner; no slot transfer or concurrent parent mutation",
+      "provider_integration_controls": [
+        "M7P-F-021-022-C",
+        "M7P-F-021-024-C"
+      ],
+      "dependencies": [
+        "ENTER:WP-M7-UX",
+        "ACCEPT:WP-M6-UX",
+        "M7-INSPECTOR-04-C",
+        "M7P-F-021-022-C",
+        "M7P-F-021-024-C"
+      ],
+      "actual_write_lease": null,
+      "actual_command": null,
+      "allocation": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-05-B",
+      "parent_wp": "WP-M7-UX",
+      "kind": "independent_verification_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.survey",
+      "logical_write_set": [],
+      "depends_on": [
+        "M7-INSPECTOR-05-A"
+      ],
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-06-A",
+      "parent_wp": "WP-M7-UX",
+      "kind": "implementation_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.network",
+      "deliverable": "For machine.substation render Topology revision, supply/demand, rated edge capacity, isolation/priority; exercise isolated, overloaded, invalid_connection, stale; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "local_acceptance": "Render exactly M7 machines and states from authoritative provider contracts, with keyboard navigation, localization, permission/revision filtering and actual captures. Existing M6 and M9 variants stay in original milestone and owner.",
+      "negative_control": "Premature M9 variant, M6 regression, unknown provider, stale/private state, overlapping lease, missing state or unreachable control denies acceptance.",
+      "logical_write_set": [
+        "presentation/M7/inspectors/network/"
+      ],
+      "shared_asset_access": "read-only; coordinate integration with original WP-M6-UX asset owner; no slot transfer or concurrent parent mutation",
+      "provider_integration_controls": [
+        "M7P-F-018-013-C",
+        "M7P-F-018-014-C",
+        "M7P-F-018-015-C"
+      ],
+      "dependencies": [
+        "ENTER:WP-M7-UX",
+        "ACCEPT:WP-M6-UX",
+        "M7-INSPECTOR-05-C",
+        "M7P-F-018-013-C",
+        "M7P-F-018-014-C",
+        "M7P-F-018-015-C"
+      ],
+      "actual_write_lease": null,
+      "actual_command": null,
+      "allocation": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-06-B",
+      "parent_wp": "WP-M7-UX",
+      "kind": "independent_verification_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.network",
+      "logical_write_set": [],
+      "depends_on": [
+        "M7-INSPECTOR-06-A"
+      ],
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-07-A",
+      "parent_wp": "WP-M7-UX",
+      "kind": "implementation_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.energy_store",
+      "deliverable": "For machine.battery render Stored energy/capacity, charge/discharge mode and rate, losses, network revision; exercise empty, full, isolated, rate_limited, invalid_mode; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "local_acceptance": "Render exactly M7 machines and states from authoritative provider contracts, with keyboard navigation, localization, permission/revision filtering and actual captures. Existing M6 and M9 variants stay in original milestone and owner.",
+      "negative_control": "Premature M9 variant, M6 regression, unknown provider, stale/private state, overlapping lease, missing state or unreachable control denies acceptance.",
+      "logical_write_set": [
+        "presentation/M7/inspectors/energy_store/"
+      ],
+      "shared_asset_access": "read-only; coordinate integration with original WP-M6-UX asset owner; no slot transfer or concurrent parent mutation",
+      "provider_integration_controls": [
+        "M7P-F-018-013-C",
+        "M7P-F-018-014-C",
+        "M7P-F-018-015-C"
+      ],
+      "dependencies": [
+        "ENTER:WP-M7-UX",
+        "ACCEPT:WP-M6-UX",
+        "M7-INSPECTOR-06-C",
+        "M7P-F-018-013-C",
+        "M7P-F-018-014-C",
+        "M7P-F-018-015-C"
+      ],
+      "actual_write_lease": null,
+      "actual_command": null,
+      "allocation": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-07-B",
+      "parent_wp": "WP-M7-UX",
+      "kind": "independent_verification_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.energy_store",
+      "logical_write_set": [],
+      "depends_on": [
+        "M7-INSPECTOR-07-A"
+      ],
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-08-A",
+      "parent_wp": "WP-M7-UX",
+      "kind": "implementation_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.fluid_source_or_transfer",
+      "deliverable": "For machine.pump render Fluid type, volume/rate, intake/output, direction and power; exercise wrong_type, dry_input, full_output, disconnected, power_starved; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "local_acceptance": "Render exactly M7 machines and states from authoritative provider contracts, with keyboard navigation, localization, permission/revision filtering and actual captures. Existing M6 and M9 variants stay in original milestone and owner.",
+      "negative_control": "Premature M9 variant, M6 regression, unknown provider, stale/private state, overlapping lease, missing state or unreachable control denies acceptance.",
+      "logical_write_set": [
+        "presentation/M7/inspectors/fluid_source_or_transfer/"
+      ],
+      "shared_asset_access": "read-only; coordinate integration with original WP-M6-UX asset owner; no slot transfer or concurrent parent mutation",
+      "provider_integration_controls": [
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "dependencies": [
+        "ENTER:WP-M7-UX",
+        "ACCEPT:WP-M6-UX",
+        "M7-INSPECTOR-07-C",
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "actual_write_lease": null,
+      "actual_command": null,
+      "allocation": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-08-B",
+      "parent_wp": "WP-M7-UX",
+      "kind": "independent_verification_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.fluid_source_or_transfer",
+      "logical_write_set": [],
+      "depends_on": [
+        "M7-INSPECTOR-08-A"
+      ],
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-09-A",
+      "parent_wp": "WP-M7-UX",
+      "kind": "implementation_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.fluid_source",
+      "deliverable": "For machine.pumpjack render Deposit, remaining volume, fluid type, throughput and output; exercise depleted, wrong_type, full_output, invalid_source, no_power; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "local_acceptance": "Render exactly M7 machines and states from authoritative provider contracts, with keyboard navigation, localization, permission/revision filtering and actual captures. Existing M6 and M9 variants stay in original milestone and owner.",
+      "negative_control": "Premature M9 variant, M6 regression, unknown provider, stale/private state, overlapping lease, missing state or unreachable control denies acceptance.",
+      "logical_write_set": [
+        "presentation/M7/inspectors/fluid_source/"
+      ],
+      "shared_asset_access": "read-only; coordinate integration with original WP-M6-UX asset owner; no slot transfer or concurrent parent mutation",
+      "provider_integration_controls": [
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "dependencies": [
+        "ENTER:WP-M7-UX",
+        "ACCEPT:WP-M6-UX",
+        "M7-INSPECTOR-08-C",
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "actual_write_lease": null,
+      "actual_command": null,
+      "allocation": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-09-B",
+      "parent_wp": "WP-M7-UX",
+      "kind": "independent_verification_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.fluid_source",
+      "logical_write_set": [],
+      "depends_on": [
+        "M7-INSPECTOR-09-A"
+      ],
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-10-A",
+      "parent_wp": "WP-M7-UX",
+      "kind": "implementation_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.fluid_store",
+      "deliverable": "For machine.tank render Fluid type, current/max volume, reserved capacity, fill/drain permissions; exercise empty, full, wrong_type, reserved, denied; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "local_acceptance": "Render exactly M7 machines and states from authoritative provider contracts, with keyboard navigation, localization, permission/revision filtering and actual captures. Existing M6 and M9 variants stay in original milestone and owner.",
+      "negative_control": "Premature M9 variant, M6 regression, unknown provider, stale/private state, overlapping lease, missing state or unreachable control denies acceptance.",
+      "logical_write_set": [
+        "presentation/M7/inspectors/fluid_store/"
+      ],
+      "shared_asset_access": "read-only; coordinate integration with original WP-M6-UX asset owner; no slot transfer or concurrent parent mutation",
+      "provider_integration_controls": [
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "dependencies": [
+        "ENTER:WP-M7-UX",
+        "ACCEPT:WP-M6-UX",
+        "M7-INSPECTOR-09-C",
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "actual_write_lease": null,
+      "actual_command": null,
+      "allocation": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-10-B",
+      "parent_wp": "WP-M7-UX",
+      "kind": "independent_verification_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.fluid_store",
+      "logical_write_set": [],
+      "depends_on": [
+        "M7-INSPECTOR-10-A"
+      ],
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-11-A",
+      "parent_wp": "WP-M7-UX",
+      "kind": "implementation_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.fluid_network",
+      "deliverable": "For machine.valve render Connections, direction/valve state, capacity/rate, type and isolation; exercise incompatible_type, blocked, isolated, stale_topology, denied; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "local_acceptance": "Render exactly M7 machines and states from authoritative provider contracts, with keyboard navigation, localization, permission/revision filtering and actual captures. Existing M6 and M9 variants stay in original milestone and owner.",
+      "negative_control": "Premature M9 variant, M6 regression, unknown provider, stale/private state, overlapping lease, missing state or unreachable control denies acceptance.",
+      "logical_write_set": [
+        "presentation/M7/inspectors/fluid_network/"
+      ],
+      "shared_asset_access": "read-only; coordinate integration with original WP-M6-UX asset owner; no slot transfer or concurrent parent mutation",
+      "provider_integration_controls": [
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "dependencies": [
+        "ENTER:WP-M7-UX",
+        "ACCEPT:WP-M6-UX",
+        "M7-INSPECTOR-10-C",
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "actual_write_lease": null,
+      "actual_command": null,
+      "allocation": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-11-B",
+      "parent_wp": "WP-M7-UX",
+      "kind": "independent_verification_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.fluid_network",
+      "logical_write_set": [],
+      "depends_on": [
+        "M7-INSPECTOR-11-A"
+      ],
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-12-A",
+      "parent_wp": "WP-M7-UX",
+      "kind": "implementation_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.cargo",
+      "deliverable": "For machine.freight_depot, machine.rail_station render Authorized cargo manifest and capacity, docked vehicle/station, load/unload, route; exercise not_docked, full, insufficient_cargo, denied, pending_handoff; authoritative capability and revision validation, localized cues and keyboard navigation; no early variant or unauthorized data.",
+      "local_acceptance": "Render exactly M7 machines and states from authoritative provider contracts, with keyboard navigation, localization, permission/revision filtering and actual captures. Existing M6 and M9 variants stay in original milestone and owner.",
+      "negative_control": "Premature M9 variant, M6 regression, unknown provider, stale/private state, overlapping lease, missing state or unreachable control denies acceptance.",
+      "logical_write_set": [
+        "presentation/M7/inspectors/cargo/"
+      ],
+      "shared_asset_access": "read-only; coordinate integration with original WP-M6-UX asset owner; no slot transfer or concurrent parent mutation",
+      "provider_integration_controls": [
+        "M7P-F-024-032-C",
+        "M7P-F-024-033-C"
+      ],
+      "dependencies": [
+        "ENTER:WP-M7-UX",
+        "ACCEPT:WP-M6-UX",
+        "M7-INSPECTOR-11-C",
+        "M7P-F-024-032-C",
+        "M7P-F-024-033-C"
+      ],
+      "actual_write_lease": null,
+      "actual_command": null,
+      "allocation": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    },
+    {
+      "id": "M7-INSPECTOR-12-B",
+      "parent_wp": "WP-M7-UX",
+      "kind": "independent_verification_slice",
+      "milestone": "M7",
+      "variant_id": "ui.machine.cargo",
+      "logical_write_set": [],
+      "depends_on": [
+        "M7-INSPECTOR-12-A"
+      ],
+      "actual_reviewer": null,
+      "evidence": null,
+      "status": "candidate_not_assignable"
+    }
+  ],
+  "bindings": [
+    {
+      "variant_id": "ui.machine.batch",
+      "owner": "WP-M7-UX",
+      "work": "M7-INSPECTOR-01-A",
+      "review": "M7-INSPECTOR-01-B",
+      "integration": "M7-INSPECTOR-01-C",
+      "provider_integration_controls": [
+        "M7P-F-016-007-C",
+        "M7P-F-016-008-C",
+        "M7P-F-016-009-C",
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "prior_or_local_case_routes": [
+        {
+          "id": "M6-009",
+          "registered_owner": "WP-F-006",
+          "gate": "M6"
+        },
+        {
+          "id": "M6-011",
+          "registered_owner": "WP-F-007",
+          "gate": "M6"
+        },
+        {
+          "id": "M6-013",
+          "registered_owner": "WP-F-009",
+          "gate": "M6"
+        },
+        {
+          "id": "M7-003",
+          "registered_owner": "WP-F-016",
+          "gate": "M7"
+        }
+      ],
+      "later_regressions": [],
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false
+    },
+    {
+      "variant_id": "ui.machine.generator",
+      "owner": "WP-M7-UX",
+      "work": "M7-INSPECTOR-02-A",
+      "review": "M7-INSPECTOR-02-B",
+      "integration": "M7-INSPECTOR-02-C",
+      "provider_integration_controls": [
+        "M7P-F-018-013-C",
+        "M7P-F-018-014-C",
+        "M7P-F-018-015-C"
+      ],
+      "prior_or_local_case_routes": [
+        {
+          "id": "M6-012",
+          "registered_owner": "WP-F-008",
+          "gate": "M6"
+        },
+        {
+          "id": "M7-005",
+          "registered_owner": "WP-F-018",
+          "gate": "M7"
+        }
+      ],
+      "later_regressions": [],
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false
+    },
+    {
+      "variant_id": "ui.machine.source",
+      "owner": "WP-M7-UX",
+      "work": "M7-INSPECTOR-03-A",
+      "review": "M7-INSPECTOR-03-B",
+      "integration": "M7-INSPECTOR-03-C",
+      "provider_integration_controls": [
+        "M7P-F-016-007-C",
+        "M7P-F-016-008-C",
+        "M7P-F-016-009-C"
+      ],
+      "prior_or_local_case_routes": [
+        {
+          "id": "M6-008",
+          "registered_owner": "WP-F-006",
+          "gate": "M6"
+        },
+        {
+          "id": "M7-012",
+          "registered_owner": "G-M7",
+          "gate": "M7"
+        }
+      ],
+      "later_regressions": [],
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false
+    },
+    {
+      "variant_id": "ui.machine.research",
+      "owner": "WP-M7-UX",
+      "work": "M7-INSPECTOR-04-A",
+      "review": "M7-INSPECTOR-04-B",
+      "integration": "M7-INSPECTOR-04-C",
+      "provider_integration_controls": [
+        "M7P-F-015-004-C",
+        "M7P-F-015-005-C",
+        "M7P-F-015-006-C"
+      ],
+      "prior_or_local_case_routes": [
+        {
+          "id": "M7-002",
+          "registered_owner": "WP-F-015",
+          "gate": "M7"
+        }
+      ],
+      "later_regressions": [
+        {
+          "id": "M8-006",
+          "registered_owner": "WP-F-025",
+          "gate": "M8"
+        }
+      ],
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false
+    },
+    {
+      "variant_id": "ui.machine.survey",
+      "owner": "WP-M7-UX",
+      "work": "M7-INSPECTOR-05-A",
+      "review": "M7-INSPECTOR-05-B",
+      "integration": "M7-INSPECTOR-05-C",
+      "provider_integration_controls": [
+        "M7P-F-021-022-C",
+        "M7P-F-021-024-C"
+      ],
+      "prior_or_local_case_routes": [
+        {
+          "id": "M7-008",
+          "registered_owner": "WP-F-021",
+          "gate": "M7"
+        }
+      ],
+      "later_regressions": [],
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false
+    },
+    {
+      "variant_id": "ui.machine.network",
+      "owner": "WP-M7-UX",
+      "work": "M7-INSPECTOR-06-A",
+      "review": "M7-INSPECTOR-06-B",
+      "integration": "M7-INSPECTOR-06-C",
+      "provider_integration_controls": [
+        "M7P-F-018-013-C",
+        "M7P-F-018-014-C",
+        "M7P-F-018-015-C"
+      ],
+      "prior_or_local_case_routes": [
+        {
+          "id": "M7-005",
+          "registered_owner": "WP-F-018",
+          "gate": "M7"
+        }
+      ],
+      "later_regressions": [],
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false
+    },
+    {
+      "variant_id": "ui.machine.energy_store",
+      "owner": "WP-M7-UX",
+      "work": "M7-INSPECTOR-07-A",
+      "review": "M7-INSPECTOR-07-B",
+      "integration": "M7-INSPECTOR-07-C",
+      "provider_integration_controls": [
+        "M7P-F-018-013-C",
+        "M7P-F-018-014-C",
+        "M7P-F-018-015-C"
+      ],
+      "prior_or_local_case_routes": [
+        {
+          "id": "M7-005",
+          "registered_owner": "WP-F-018",
+          "gate": "M7"
+        }
+      ],
+      "later_regressions": [],
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false
+    },
+    {
+      "variant_id": "ui.machine.fluid_source_or_transfer",
+      "owner": "WP-M7-UX",
+      "work": "M7-INSPECTOR-08-A",
+      "review": "M7-INSPECTOR-08-B",
+      "integration": "M7-INSPECTOR-08-C",
+      "provider_integration_controls": [
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "prior_or_local_case_routes": [
+        {
+          "id": "M7-006",
+          "registered_owner": "WP-F-019",
+          "gate": "M7"
+        }
+      ],
+      "later_regressions": [],
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false
+    },
+    {
+      "variant_id": "ui.machine.fluid_source",
+      "owner": "WP-M7-UX",
+      "work": "M7-INSPECTOR-09-A",
+      "review": "M7-INSPECTOR-09-B",
+      "integration": "M7-INSPECTOR-09-C",
+      "provider_integration_controls": [
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "prior_or_local_case_routes": [
+        {
+          "id": "M7-006",
+          "registered_owner": "WP-F-019",
+          "gate": "M7"
+        }
+      ],
+      "later_regressions": [],
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false
+    },
+    {
+      "variant_id": "ui.machine.fluid_store",
+      "owner": "WP-M7-UX",
+      "work": "M7-INSPECTOR-10-A",
+      "review": "M7-INSPECTOR-10-B",
+      "integration": "M7-INSPECTOR-10-C",
+      "provider_integration_controls": [
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "prior_or_local_case_routes": [
+        {
+          "id": "M7-006",
+          "registered_owner": "WP-F-019",
+          "gate": "M7"
+        }
+      ],
+      "later_regressions": [],
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false
+    },
+    {
+      "variant_id": "ui.machine.fluid_network",
+      "owner": "WP-M7-UX",
+      "work": "M7-INSPECTOR-11-A",
+      "review": "M7-INSPECTOR-11-B",
+      "integration": "M7-INSPECTOR-11-C",
+      "provider_integration_controls": [
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "prior_or_local_case_routes": [
+        {
+          "id": "M7-006",
+          "registered_owner": "WP-F-019",
+          "gate": "M7"
+        }
+      ],
+      "later_regressions": [],
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false
+    },
+    {
+      "variant_id": "ui.machine.cargo",
+      "owner": "WP-M7-UX",
+      "work": "M7-INSPECTOR-12-A",
+      "review": "M7-INSPECTOR-12-B",
+      "integration": "M7-INSPECTOR-12-C",
+      "provider_integration_controls": [
+        "M7P-F-024-032-C",
+        "M7P-F-024-033-C"
+      ],
+      "prior_or_local_case_routes": [
+        {
+          "id": "M7-011",
+          "registered_owner": "WP-F-024",
+          "gate": "M7"
+        }
+      ],
+      "later_regressions": [
+        {
+          "id": "M9-001",
+          "registered_owner": "WP-F-030",
+          "gate": "M9"
+        },
+        {
+          "id": "M9-002",
+          "registered_owner": "WP-F-031",
+          "gate": "M9"
+        }
+      ],
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false
+    }
+  ],
+  "summary": {
+    "pairs": 12,
+    "actual_leases": 0,
+    "asset_transfers": 0
+  },
+  "freeze_authorized": false
+}

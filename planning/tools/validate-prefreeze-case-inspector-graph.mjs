@@ -1,0 +1,60 @@
+// Candidate graph overlay replay. No dispatch or acceptance authority.
+import {readFileSync} from 'node:fs';
+function build(base,ovs,phase){
+ const old=ovs.reduce((g,o)=>{const m=new Map(o.updated_parent_nodes.map(n=>[n.id,n]));return{nodes:[...g.nodes.map(n=>m.get(n.id)||n),...o.added_nodes],stats:o.stats}},base);
+ const nodes=JSON.parse(JSON.stringify(old.nodes)),map=new Map(nodes.map(n=>[n.id,n])),added=[],updated=new Set(),packets=[],bindings=[],cases=[],d=(id,receipt="accepted")=>({id,receipt}),rank=x=>Number(x.slice(1));
+ const add=(id,kind,parent,dependencies,required)=>{if(map.has(id))throw Error("DUPLICATE:"+id);const n={id,kind,parent_wp:parent,dependencies,required};nodes.push(n);map.set(id,n);added.push(n);return n;};
+ const append=(id,dep)=>{const n=map.get(id);if(!n)throw Error("MISSING:"+id);if(n.dependencies.some(x=>x.id===dep))throw Error("DUP_EDGE:"+id);n.dependencies.push(d(dep));updated.add(id);};
+ let prev=map.get("RESIDUAL:WP-M7-UX").dependencies.at(-1).id;
+ for(const v of phase.inspector_variant_bindings){
+ const a=v.logical_work_id,b=v.logical_review_id,c=a.slice(0,-2)+"-C",parent=v.ux_owner,providers=[...new Set(v.provider_routes.flatMap(r=>r.packets.map(p=>p.work_id.slice(0,-2)+"-C")))];
+ const deps=[...new Set(["ENTER:"+parent,"ACCEPT:WP-M6-UX",prev,...providers])].map(x=>d(x));add(a,"implementation_slice",parent,deps,"Actual adapter, lease, scope, allocation and capability before assignment; variant-specific self-tested captures and negative tests.");add(b,"independent_verification_slice",parent,[d(a,"self_tested_candidate")],"Distinct review of actual source, captures, all states, access, regressions and negative tests.");add(c,"slice_integration_acceptance",parent,[d(a,"self_tested_candidate"),d(b,"independently_reviewed")],"Matching artifact hash, accepted integration, mandatory tests and remote verification; no asset transfer.");
+ append("RESIDUAL:"+parent,c);append("ACCEPT:"+parent,c);prev=c;
+ packets.push({id:a,parent_wp:parent,kind:"implementation_slice",milestone:"M7",variant_id:v.id,deliverable:v.source_expected,local_acceptance:v.local_acceptance,negative_control:v.negative,logical_write_set:[v.proposed_logical_write_scope],shared_asset_access:v.shared_asset_parent_access,provider_integration_controls:providers,dependencies:deps.map(x=>x.id),actual_write_lease:null,actual_command:null,allocation:null,evidence:null,status:"candidate_not_assignable"},{id:b,parent_wp:parent,kind:"independent_verification_slice",milestone:"M7",variant_id:v.id,logical_write_set:[],depends_on:[a],actual_reviewer:null,evidence:null,status:"candidate_not_assignable"});
+ bindings.push({variant_id:v.id,owner:parent,work:a,review:b,integration:c,provider_integration_controls:providers,prior_or_local_case_routes:v.owner_gate_case_routes,later_regressions:v.later_regression_case_routes,asset_parent:v.existing_asset_parent,asset_transfer:false});
+ }
+ for(const x of phase.additional_direct_cases){
+ const grouped=new Map();for(const r of [...x.owner_routes,...x.contributor_routes]){const m=rank(r.phase)<=rank(x.gate)?x.gate:r.phase;if(!grouped.has(m))grouped.set(m,[]);grouped.get(m).push(r);}
+ if(!grouped.has(x.gate))throw Error("MISSING_OWNER_PHASE:"+x.id);
+ let prior=null;const rows=[];
+ for(const [milestone,routes] of [...grouped].sort((a,b)=>rank(a[0])-rank(b[0]))){
+ const gate="G-"+milestone,stem="CASE:"+x.id+":"+milestone,a=stem+":RUN",b=stem+":REVIEW",c=stem+":ACCEPT",controls=[...new Set(routes.map(r=>r.work_id.slice(0,-2)+"-C"))];const dep=[...new Set(["ENTER:"+gate,...controls,...(prior?[prior]:[])])].map(id=>d(id));
+ add(a,"case_execution_slice",gate,dep,"Bind actual milestone-specific case adapter, evidence oracle, environment, allocation and capability; run positive and negative controls; emit self_tested_candidate.");
+ add(b,"case_independent_review",gate,[d(a,"self_tested_candidate")],"Distinct invocation reproduces actual case evidence and rejects skipped, stale or incomplete clauses.");
+ add(c,"case_evidence_acceptance",gate,[d(a,"self_tested_candidate"),d(b,"independently_reviewed")],"Accept exact matching reviewed evidence only; no generic provider receipt substitutes for this case.");
+ append("ACCEPT:"+gate,c);rows.push({milestone,gate,execution:a,review:b,acceptance:c,provider_controls:controls,prior_case_phase:prior,scope:milestone===x.gate?x.owner_phase_scope:"Only the contributor clauses assigned to this phase, preserving the original setup, oracle, negative controls and prior receipts.",actual_command:null,actual_reviewer:null,verdict:null});prior=c;
+ }
+ if(rows.at(-1).milestone!==x.full_clause_completion_phase_candidate)throw Error("FULL_PHASE:"+x.id);
+ cases.push({...x,status:"registered_in_candidate_case_registry_not_adopted",registration_scope:"candidate_only",phase_evidence_controls:rows,verdict:null});
+ }
+ const existing=phase.existing_cases;const graph={added_nodes:added,updated_parent_nodes:nodes.filter(n=>updated.has(n.id)),stats:{...old.stats,nodes:nodes.length,edges:nodes.reduce((s,n)=>s+n.dependencies.length,0),work_slices:old.stats.work_slices+bindings.length,review_slices:old.stats.review_slices+bindings.length,integration_controls:old.stats.integration_controls+bindings.length,case_execution_slices:cases.reduce((s,x)=>s+x.phase_evidence_controls.length,0),case_review_slices:cases.reduce((s,x)=>s+x.phase_evidence_controls.length,0),case_evidence_controls:cases.reduce((s,x)=>s+x.phase_evidence_controls.length,0),ready:0}};
+ return{graph,packets,bindings,cases,existing,old};
+}
+function audit(out){
+ const errors=[],fail=(c,id)=>errors.push(c+":"+id),old=out.old.nodes,updates=new Map(out.graph.updated_parent_nodes.map(n=>[n.id,n])),nodes=[...old.map(n=>updates.get(n.id)||n),...out.graph.added_nodes],map=new Map(nodes.map(n=>[n.id,n]));if(map.size!==nodes.length)fail("DUPLICATE_NODE","graph");
+ const pending=new Map(nodes.map(n=>[n.id,new Set(n.dependencies.map(x=>x.id))]));for(const n of nodes){if(n.dependencies.length!==pending.get(n.id).size)fail("DUPLICATE_EDGE",n.id);for(const x of n.dependencies)if(!map.has(x.id))fail("ORPHAN_EDGE",n.id+"/"+x.id);}
+ const sorted=[];while(pending.size){const ready=[...pending].filter(([id,deps])=>!deps.size).map(([id])=>id).sort();if(!ready.length){fail("CYCLE","graph");break;}for(const id of ready){pending.delete(id);sorted.push(id);for(const deps of pending.values())deps.delete(id);}}
+ const closure=id=>{const seen=new Set(),todo=[id];while(todo.length){const x=todo.pop();if(seen.has(x))continue;seen.add(x);todo.push(...(map.get(x)?.dependencies??[]).map(q=>q.id));}return seen;};
+ const has=(id,dep,receipt)=>map.get(id)?.dependencies.some(x=>x.id===dep&&x.receipt===receipt);
+ const existingIds=new Set(out.existing.map(x=>x.id)),ids=new Set();if(out.existing.length!==97||out.cases.length!==29||out.bindings.length!==12||out.packets.length!==24)fail("COUNTS","registry");
+ for(const x of out.cases){if(ids.has(x.id)||existingIds.has(x.id))fail("CASE_ID",x.id);ids.add(x.id);if(x.verdict!==null||x.registration_scope!=="candidate_only")fail("FALSE_ACCEPTANCE",x.id);let previous=null;for(const q of x.phase_evidence_controls){if(q.actual_command!==null||q.actual_reviewer!==null||q.verdict!==null)fail("FALSE_ACCEPTANCE",q.execution);if(!has("ACCEPT:"+q.gate,q.acceptance,"accepted")||!has(q.review,q.execution,"self_tested_candidate")||!has(q.acceptance,q.review,"independently_reviewed")||!has(q.acceptance,q.execution,"self_tested_candidate")||!q.provider_controls.every(p=>has(q.execution,p,"accepted"))||q.prior_case_phase!==previous||(previous&&!has(q.execution,previous,"accepted")))fail("CASE_CONTROL",q.execution);previous=q.acceptance;}if(x.phase_evidence_controls.at(-1)?.milestone!==x.full_clause_completion_phase_candidate)fail("CASE_PHASE",x.id);}
+ for(const v of out.bindings){if(v.asset_transfer||!has("ACCEPT:WP-M7-UX",v.integration,"accepted")||!has("RESIDUAL:WP-M7-UX",v.integration,"accepted")||!v.provider_integration_controls.every(p=>has(v.work,p,"accepted"))||!has(v.review,v.work,"self_tested_candidate")||!has(v.integration,v.review,"independently_reviewed"))fail("INSPECTOR_CONTROL",v.variant_id);if(v.later_regressions.some(x=>Number(x.gate.slice(1))<=7)||v.prior_or_local_case_routes.some(x=>Number(x.gate.slice(1))>7))fail("INSPECTOR_PHASE",v.variant_id);}
+ const scopes=out.packets.filter(x=>x.kind==="implementation_slice").flatMap(x=>x.logical_write_set);for(let i=0;i<scopes.length;i++)for(let j=i+1;j<scopes.length;j++)if(scopes[i].startsWith(scopes[j])||scopes[j].startsWith(scopes[i]))fail("LEASE_OVERLAP",scopes[i]);
+ if(out.packets.some(x=>x.actual_write_lease!=null||x.actual_command!=null||x.actual_reviewer!=null||x.evidence!=null))fail("FALSE_LEASE","packets");
+ if(nodes.filter(n=>n.kind==="unresolved_decomposition").length!==86||out.graph.stats.residual_barriers!==86||out.graph.stats.ready!==0)fail("RESIDUAL_OR_READY","graph");
+ if([...closure("ACCEPT:G-1.0")].some(id=>["WP-PUBLISH","WP-M12","WP-POST-MODS"].includes(map.get(id)?.parent_wp)))fail("EXTERNAL_ANCESTOR","G-1.0");
+ if(!closure("ACCEPT:WP-M12").has("ACCEPT:WP-PUBLISH")||!closure("ACCEPT:WP-POST-MODS").has("ACCEPT:G-1.0"))fail("AUTHORITY_DEPENDENCY","endgame");
+ return{errors:errors.sort(),topological_order:sorted,nodes:nodes.length,edges:nodes.reduce((s,n)=>s+n.dependencies.length,0)};
+}
+const read=p=>JSON.parse(readFileSync(p,'utf8'));
+const paths=["planning/deep-execution-graph.v0.3.json","planning/m7-graph-overlay.v0.1.json","planning/m8-graph-overlay.v0.1.json","planning/m9-graph-overlay.v0.1.json","planning/m10-graph-overlay.v0.1.json","planning/m11-graph-overlay.v0.1.json","planning/endgame-graph-overlay.v0.1.json","planning/prefreeze-phase-case-bindings.v0.3.json"];const [base,...rest]=paths.map(read),phase=rest.pop();const out=build(base,rest,phase),a=audit(out);const o=read('planning/prefreeze-case-inspector-graph-overlay.v0.1.json'),r=read('planning/prefreeze-candidate-case-registry.v0.1.json'),p=read('planning/m7-inspector-task-packets.v0.1.json');const eq=(x,y)=>JSON.stringify(x)===JSON.stringify(y);const repeat_identical=eq(out.graph,build(base,rest,phase).graph);const matches=Object.keys(out.graph).every(k=>eq(out.graph[k],o[k]))&&eq(a.topological_order,o.topological_order)&&eq(out.existing,r.existing_cases)&&eq(out.cases,r.additional_cases)&&eq(out.packets,p.packets)&&eq(out.bindings,p.bindings);
+const mutations=[["cycle","CYCLE",x=>x.graph.added_nodes[0].dependencies.push({id:x.bindings[0].integration,receipt:"accepted"})],
+["missing_provider","INSPECTOR_CONTROL",x=>{const v=x.bindings[0];x.graph.added_nodes.find(n=>n.id===v.work).dependencies=x.graph.added_nodes.find(n=>n.id===v.work).dependencies.filter(d=>d.id!==v.provider_integration_controls[0])}],
+["case_bypass","CASE_CONTROL",x=>{const q=x.cases[0].phase_evidence_controls[0];x.graph.updated_parent_nodes.find(n=>n.id==="ACCEPT:"+q.gate).dependencies=x.graph.updated_parent_nodes.find(n=>n.id==="ACCEPT:"+q.gate).dependencies.filter(d=>d.id!==q.acceptance)}],
+["false_verdict","FALSE_ACCEPTANCE",x=>x.cases[0].verdict="pass"],
+["asset_transfer","INSPECTOR_CONTROL",x=>x.bindings[0].asset_transfer=true],
+["overlap","LEASE_OVERLAP",x=>x.packets[2].logical_write_set=x.packets[0].logical_write_set],
+["premature_lease","FALSE_LEASE",x=>x.packets[0].actual_write_lease="invented"],
+["future_inspector","INSPECTOR_PHASE",x=>x.bindings[0].prior_or_local_case_routes.push({gate:"M9"})],
+["lost_barrier","RESIDUAL_OR_READY",x=>x.graph.stats.residual_barriers=85],
+["false_ready","RESIDUAL_OR_READY",x=>x.graph.stats.ready=1]];const negative_controls=mutations.map(([id,expected,mutate])=>{const x=JSON.parse(JSON.stringify(out));mutate(x);return{id,expected,detected:audit(x).errors.some(s=>s.startsWith(expected+':'))}});const ok=!a.errors.length&&matches&&repeat_identical&&negative_controls.every(x=>x.detected);console.log(JSON.stringify({stats:out.graph.stats,errors:a.errors,matches,repeat_identical,negative_controls,ok,freeze_authorized:false},null,2));if(!ok)process.exitCode=1;
