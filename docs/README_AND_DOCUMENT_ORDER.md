@@ -1,6 +1,6 @@
 # Wild Fusion — Document order
 
-**Start here:** [Current candidate baseline v0.47](152_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.41.md) and [registry manifest](../planning/current-baseline.v0.47.json). No freeze.
+**Start here:** [Current candidate baseline v0.47](154_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.42.md) and [registry manifest](../planning/current-baseline.v0.48.json). No freeze.
 
 
 
@@ -86,3 +86,7 @@ See 42–43 for capability requirements and draft production DAG. No production 
 ## Prefreeze closure candidate v0.40
 
 [Current candidate baseline v0.40](141_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.34.md). All 192 remaining family links classified; lossless 211-output projection, candidate adjudications and bounded capability probes recorded. All ten PLAN gates remain open; no freeze.
+
+## Prefreeze closure candidate v0.48
+
+[Current candidate baseline](154_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.42.md) · [Remaining parent contracts](153_REMAINING_PARENT_COMPLETION_CONTRACTS_v0.1.md). 86/86 candidate parent contracts consolidated; all 86 residuals and ten PLAN gates remain open.
