@@ -1,6 +1,6 @@
 # Wild Fusion
 
-**Current planning entry point (v0.39):** [Candidate baseline and open gates](docs/140_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.33.md) · [Pinned registry manifest](planning/current-baseline.v0.39.json). Not a production freeze.
+**Current planning entry point (v0.40):** [Candidate baseline and open gates](docs/141_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.34.md) · [Pinned registry manifest](planning/current-baseline.v0.40.json). Not a production freeze.
 
 
 
@@ -352,3 +352,7 @@ Candidate definitions only; no production lock or implementation evidence.
 ## v0.48 — M8/M9 bounded applicability
 
 [Current candidate baseline v0.39](docs/140_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.33.md). 189 M8/M9 candidate classifications; 192 remaining unclassified. No freeze.
+
+## Prefreeze closure candidate v0.40
+
+[Current candidate baseline v0.40](docs/141_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.34.md). All 192 remaining family links classified; lossless 211-output projection, candidate adjudications and bounded capability probes recorded. All ten PLAN gates remain open; no freeze.
