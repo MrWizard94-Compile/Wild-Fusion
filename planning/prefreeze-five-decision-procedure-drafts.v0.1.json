@@ -1,0 +1,617 @@
+{
+  "schema_version": "0.1",
+  "status": "additive_candidate_not_active_baseline",
+  "input_commit": "aea4d3187561273877efa9b292f98482168b1063",
+  "source_inputs": [
+    {
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74"
+    },
+    {
+      "path": "planning/prefreeze-decision-phase-matrix.v0.1.json",
+      "blob": "fedcc6c517fcb5811c56eeae3af14dfef432a9df"
+    },
+    {
+      "path": "planning/release-scope.v0.2.json",
+      "blob": "87f7f66d3a0e0432a303365601ae4d8992fd580f"
+    },
+    {
+      "path": "planning/capabilities.v0.1.json",
+      "blob": "062ee2484d28588abd566bf2b3e0fd19317045de"
+    },
+    {
+      "path": "planning/capability-probe-extended.v0.2.json",
+      "blob": "62585ae9fdc8f4446a259c98c367d436cde58ad0"
+    },
+    {
+      "path": "docs/19_AUDIOVISUAL_FEEDBACK_ACCESSIBILITY_AND_PRESENTATION_v0.1.md",
+      "blob": "9fd7fe02839c84ef1a9059627d600a4e6c55d9e4"
+    },
+    {
+      "path": "docs/21_AUTONOMOUS_AI_STUDIO_AND_DECISION_AUTHORITY_v0.1.md",
+      "blob": "2808f5585408bacf1f592f2e030dcd2532dec2c3"
+    },
+    {
+      "path": "docs/22_CREATIVE_DIRECTION_AND_FULL_GAME_SCOPE_v0.1.md",
+      "blob": "d228a8870e5586ed4a0be423cc6227bc969980d4"
+    },
+    {
+      "path": "docs/27_AUTONOMOUS_DECISION_CONTRACTS_v0.1.md",
+      "blob": "f2a6b3abf5faa28f5336fe51ecfbdeddbe97d30c"
+    },
+    {
+      "path": "docs/42_AI_PRODUCTION_CAPABILITY_AND_RESOURCE_CONTRACT_v0.1.md",
+      "blob": "89451bc5dca186fce9db8a53257a61cc895e9c63"
+    },
+    {
+      "path": "docs/49_CREATIVE_TREATMENTS_AND_QUALITY_BENCHMARKS_v0.1.md",
+      "blob": "b47c1212bd7e5ab3e65a05c27b20042f7c39d0f0"
+    },
+    {
+      "path": "docs/54_RELEASE_SCOPE_AND_CATALOG_ACCEPTANCE_v0.1.md",
+      "blob": "fcae02b5732ce67ed4b42c55e06cf217b5e2052a"
+    },
+    {
+      "path": "docs/145_PREFREEZE_EVIDENCE_BOUNDARY_AND_FOUNDATION_ORACLES_v0.1.md",
+      "blob": "0a5e0566d047ab9b219a81deb6a1f34dcd6b66e3"
+    },
+    {
+      "path": "docs/159_DETAILED_DECISION_STAGING_AND_EXECUTION_CONTRACTS_v0.1.md",
+      "blob": "fbb2fa3bbed532107e9499e9bdf9e94689657f74"
+    }
+  ],
+  "prerequisite": "Previous v0.52 binding module is not integrated; this draft does not claim it is. No approved procedure, predicate implementation or real evidence resolver.",
+  "reference_inventory": {
+    "features": 43,
+    "definitions": 292,
+    "assets": 241,
+    "embedded_variants": 14,
+    "conditional_rules": [
+      "D-36 must accept rail, scheduled transport, controls and civilization together or resolve their dependencies and replace any promised core payoff before freeze.",
+      "Core siege, hydration/nutrition, autonomous robotics and server-wide projects remain conditional or deferred per GD-01–08; no silent scope cut.",
+      "M6 uses milestone filter; later recipes/biome references/animations on earlier entities need explicit per-child gating.",
+      "Asset brief presence is not production acceptance."
+    ],
+    "capability_ids": [
+      "CAP-01",
+      "CAP-02",
+      "CAP-03",
+      "CAP-04",
+      "CAP-05",
+      "CAP-06",
+      "CAP-07",
+      "CAP-08",
+      "CAP-09",
+      "CAP-10",
+      "CAP-11",
+      "CAP-12",
+      "CAP-13",
+      "CAP-14",
+      "CAP-15",
+      "CAP-16"
+    ],
+    "prior_capability_summary": {
+      "partial": 11,
+      "blocked": 5,
+      "production_certified": 0,
+      "case_pass": false
+    }
+  },
+  "score_policy": "Use source doc27 0–5 scale and doc21 tie order: score, lifecycle risk, cost/rework, registered default, stable lexical ID. Exact measured 0–5 thresholds, signed authority, workload and budget hashes must be fixed before scoring. No run-controlled procedure inventory.",
+  "decisions": [
+    {
+      "id": "D-35",
+      "authority": "A1",
+      "gate": "PLAN-003",
+      "source": {
+        "options": "Treatments A/B/C in 22",
+        "protocol": "Generate comparable style samples and assess coherence, originality, gameplay and asset reuse.",
+        "hard_gates": "Original assets; industrial readability; no mandatory narrative/faction gate.",
+        "default": "A abandoned industrial frontier",
+        "fallback": "Use simplest coherent passing treatment, revise samples."
+      },
+      "option_families": [
+        {
+          "id": "A",
+          "meaning": "abandoned industrial frontier"
+        },
+        {
+          "id": "B",
+          "meaning": "fractured expedition"
+        },
+        {
+          "id": "C",
+          "meaning": "reclaiming wild"
+        }
+      ],
+      "inventory_closure_rule": "Exact three source treatments; no additional candidate without a new approved procedure.",
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "clause": "Original assets",
+          "oracle": "For every submitted concept/audio/source artifact resolve provenance, rights and editable source; zero unresolved provenance or unapproved reuse.",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "clause": "Industrial readability",
+          "oracle": "Two separately invoked reviewers identify starter path, tool silhouette, machine functional interfaces and warning state from common QSC-01/02 concept fixtures; all required affordances identifiable by both; unresolved disagreement blocks.",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "clause": "No mandatory narrative/faction gate",
+          "oracle": "Trace every required progression step through the treatment; zero mandatory scripted story/faction requirements or lost solo/cooperative routes.",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "comparator_workload": "Same terrace layout, scale, path, camera, environment board, character silhouette, starter and advanced machine, POI and audio sample for A/B/C; same dimensions, duration and production resource ceilings fixed before generation. Runtime QSC-01–07 later; concept proof does not close runtime.",
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Distinctiveness",
+          "weight": 30,
+          "observable_measure": "Independent reviewers score coherent original visual/audio identity, recognizable differentiators and absence of generic or derivative motifs.",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "gameplay fit",
+          "weight": 30,
+          "observable_measure": "Count successful required affordance recognitions and solo/group progression traces.",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "coherence",
+          "weight": 25,
+          "observable_measure": "Check repeated material, silhouette, palette and audio language across all six output classes.",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C04",
+          "criterion": "production feasibility",
+          "weight": 15,
+          "observable_measure": "Measure actual creation, revision, source editability and accepted yield per identical asset workload.",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "candidate_threshold_boundary": "Candidate minimum 3/5 each from doc49; actual criterion anchors and budget require preregistration. Release target 4/5 remains later evidence.",
+      "default_rule": "A only after hard gates and source tie order; no selected treatment.",
+      "required_evidence": [
+        "Three actual comparable concept bundles",
+        "Original audio samples and editable source",
+        "Provenance manifest",
+        "Independent review records with disagreements",
+        "Measured throughput and revision logs"
+      ],
+      "remaining": [
+        "Generate actual samples",
+        "Bind exact visual task and reviewer thresholds",
+        "Bind actual resource ceiling",
+        "Current prefreeze authority receipt"
+      ],
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_selected_value": null,
+      "actual_resource_budget": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-36",
+      "authority": "A2",
+      "gate": "PLAN-004",
+      "source": {
+        "options": "Release ledger candidate baseline vs bounded variants",
+        "protocol": "Enumerate every feature, progression dependency, content/asset/test/capability; model costs and critical path.",
+        "hard_gates": "Complete loop to civilization-scale endgame; solo viable; 1.0 complete and no hidden scope exclusions; approved envelope.",
+        "default": "Full coherent base game rather than breadth at expense of polish",
+        "fallback": "Before freeze revise candidate scope transparently; after freeze block incompatible reductions."
+      },
+      "option_families": [
+        {
+          "id": "BASE",
+          "meaning": "Full existing candidate ledger with linked conditional-core bundle accepted"
+        },
+        {
+          "id": "VARIANT",
+          "meaning": "Explicit bounded revised ledger with all changes enumerated and equivalent core endgame payoff"
+        }
+      ],
+      "inventory_closure_rule": "BASE and VARIANT are comparator families; exact VARIANT members must be enumerated as full ledger diffs before approval. No silent scope reduction. Preserve 43 features, 292 definitions, 241 assets and 14 embedded variants as the reference inventory, plus reconcile later overlays.",
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "clause": "Complete loop to civilization-scale endgame",
+          "oracle": "Every required chapter from arrival to civilization has reachable prerequisite chain and an endgame payoff; linked rail/scheduled transport/controls/civilization dispositions resolved together or explicit equivalent accepted.",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "clause": "Solo viable",
+          "oracle": "No mandatory PvP win, rival-controlled indispensable source, or group-only unlock on the core route; resolve geography and essential-resource conflicts against integrated model.",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "clause": "Complete 1.0 and no hidden exclusions",
+          "oracle": "Every reference ID and supplemental scope entry has explicit retained/replaced/deferred disposition, downstream requirements, cases, assets, localization and UX; no dangling required links.",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H04",
+          "clause": "Approved envelope",
+          "oracle": "Demonstrate bounded cost, time, throughput, compute, staffing-by-role and dependency path under D-42; no spend assumed; no authority inferred.",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "comparator_workload": "Freeze full feature/definition/asset/variant ledger, supplemental scope overlays, progression graph, integrated economy/world scenarios and role throughput data. Compare identical mandatory experience criteria.",
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Player completeness",
+          "weight": 40,
+          "observable_measure": "Count satisfied mandatory player jobs and reachable progression payoffs; hard gates must all pass.",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "integration risk",
+          "weight": 30,
+          "observable_measure": "Count unresolved cross-system interfaces, high-risk dependencies and critical-path uncertainty; lower is better.",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "feasible quality",
+          "weight": 30,
+          "observable_measure": "Measure accepted asset/test yield and critical path versus approved resource envelope; no extrapolation from document count.",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "candidate_threshold_boundary": "Zero unresolved mandatory scope/disposition/dependency gaps; actual balance and resource thresholds remain to be fixed from source and empirical evidence.",
+      "default_rule": "Full coherent base game; no default if evidence incomplete.",
+      "required_evidence": [
+        "Full per-ID ledger diff and dependency closure",
+        "Integrated progression and economy/world evidence",
+        "Asset and case mapping",
+        "Critical path and resource model",
+        "Independent scope and balance review"
+      ],
+      "remaining": [
+        "Enumerate exact bounded variants",
+        "Resolve EW-01–06 and integrated transport/inventory throughput",
+        "Reconcile all supplemental overlays",
+        "Bind D-42 measured budgets",
+        "Current prefreeze authority receipt"
+      ],
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_selected_value": null,
+      "actual_resource_budget": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-42",
+      "authority": "A2",
+      "gate": "PLAN-006",
+      "source": {
+        "options": "Available local and connected tools; approved alternatives",
+        "protocol": "Execute sample output per role; measure yield, quota, cost, access, import, review and rollback.",
+        "hard_gates": "Each mandatory role has verified tools or authorized fallback; no spend without authority.",
+        "default": "Available tools with reproducible source and zero unauthorized spend",
+        "fallback": "Block dependent package, continue independent work, consolidate external blocker."
+      },
+      "option_families": [
+        {
+          "id": "LOCAL_CONNECTED",
+          "meaning": "Available authorized local and connected tools"
+        },
+        {
+          "id": "FALLBACK",
+          "meaning": "Explicit authorized alternative tool portfolio"
+        }
+      ],
+      "inventory_closure_rule": "Portfolio families only; every comparator must bind actual tool identity/version, permission, host, quota, role and fallback per CAP-01–16. No invented tools or unlimited compute.",
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "clause": "Each mandatory role has verified tools or authorized fallback",
+          "oracle": "For all 16 capabilities resolve actual scoped probe results and role routes; if a capability is required for private production, no partial or blocked proof counts as pass. CAP-16 external actions stay blocked absent actual permission.",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "clause": "No spend without authority",
+          "oracle": "Every proposed action has known authorized cost and quota; incremental external spend ceiling $0 absent separate authority; no inferred accounts, licenses or permissions.",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "comparator_workload": "Run exact CAP-01–16 probes in doc42, with actual commands, raw artifacts and environment; three representative samples per asset/tool family, separate independent review; prefreeze capability evidence is not future game release evidence.",
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Capability",
+          "weight": 40,
+          "observable_measure": "Count mandatory role probes passing actual acceptance, separately from partial observations.",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "reliability",
+          "weight": 30,
+          "observable_measure": "Measure accepted yield, failure/retry and reproducibility across identical samples.",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "cost",
+          "weight": 20,
+          "observable_measure": "Measure actual authorized monetary cost, elapsed compute/review time and storage; lower is better.",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C04",
+          "criterion": "portability",
+          "weight": 10,
+          "observable_measure": "Check reproducible inputs, editable outputs and successful restore/import on declared environments.",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "candidate_threshold_boundary": "16 capability dispositions required, no mandatory private-production capability waived. Three samples per asset/tool family per doc42; provisional retry max 3 same approach/2 approaches. Actual quotas and resource ceilings remain unknown.",
+      "default_rule": "Available reproducible tools with no unauthorized spend; blocked roles remain blocked.",
+      "required_evidence": [
+        "Actual CAP-01–16 receipt set",
+        "Tool/host/version and authorization inventory",
+        "Sample outputs with raw logs",
+        "Measured yield, review, quota and cost",
+        "Fallback and independent reproduction evidence"
+      ],
+      "remaining": [
+        "11 partial and 5 blocked prior capability dispositions; zero production certified",
+        "Actual tool portfolio and resource bounds",
+        "Independent reviewer access",
+        "Current prefreeze authority receipt"
+      ],
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_selected_value": null,
+      "actual_resource_budget": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-43",
+      "authority": "A1",
+      "gate": "PLAN-004",
+      "source": {
+        "options": "English baseline; additional languages if complete validation feasible",
+        "protocol": "Test text keys, pseudolocalization, overflow, glyphs and translation coverage.",
+        "hard_gates": "All declared languages complete; no missing or truncated critical strings.",
+        "default": "English initially, localization-ready architecture",
+        "fallback": "Do not advertise unverified languages."
+      },
+      "option_families": [
+        {
+          "id": "EN",
+          "meaning": "English baseline with localization-ready architecture"
+        },
+        {
+          "id": "EN_PLUS",
+          "meaning": "English plus individually named and fully supported additional languages"
+        }
+      ],
+      "inventory_closure_rule": "EN_PLUS is parameterized; enumerate exact locale IDs and feasible combinations before approval, or explicitly exclude unavailable comparators with reviewed feasibility evidence. Pseudolocale is a fixture, not a shipped language.",
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "clause": "All declared languages complete",
+          "oracle": "Prefreeze: bind complete language list, key inventory method, translation/review capability and feasible resource plan. Release: actual complete key coverage in every declared locale.",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "clause": "No missing or truncated critical strings",
+          "oracle": "Prefreeze: preregister critical string inventory, UI fixture and layout/glyph checks. Release: zero missing, fallback-only, unreadable or truncated critical strings in actual supported configurations.",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "comparator_workload": "Same critical key corpus, machine diagnostics, plural/unit/dynamic value fixtures, expansion and glyph tests, supported resolution/UI-scale matrix; use pseudolocale for structural feasibility, actual language reviewers for declared translations.",
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Quality",
+          "weight": 50,
+          "observable_measure": "Independent language review and UI task/terminology checks against same critical corpus.",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "coverage",
+          "weight": 30,
+          "observable_measure": "Exact declared locale/key/UX state coverage; release requires complete actual keys.",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "cost",
+          "weight": 20,
+          "observable_measure": "Actual translation, review, layout repair and maintenance effort under D-42.",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "candidate_threshold_boundary": "Zero missing/truncated critical strings at release; proposed 100% declared key coverage. Prefreeze evidence is feasibility and procedure, not fabricated shipped-string proof.",
+      "default_rule": "English initially, localization-ready architecture; not accepted solely by default.",
+      "required_evidence": [
+        "Exact language and key inventory procedure",
+        "Pseudo-locale/layout fixture and raw results",
+        "Actual translation/review role evidence",
+        "Budget and terminology plan",
+        "Release-time per-locale completeness and captures (later)"
+      ],
+      "remaining": [
+        "Enumerate additional locale alternatives or reviewed exclusion rationale",
+        "Bind critical strings and resolution matrix",
+        "Measure translation/review capacity",
+        "Current prefreeze authority receipt"
+      ],
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_selected_value": null,
+      "actual_resource_budget": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-44",
+      "authority": "A1",
+      "gate": "PLAN-008",
+      "source": {
+        "options": "Versioned JSON registry, Markdown authority, alternative portable formats",
+        "protocol": "Validate schema, IDs, references, DAG, evidence status, stale hashes and negative fixtures.",
+        "hard_gates": "Fresh agent can select next ready WP and trace mandatory requirements; no invalid readiness.",
+        "default": "Versioned JSON + Markdown, deterministic validator",
+        "fallback": "Simplify schema, retain exact source traces; no freeze if validation fails."
+      },
+      "option_families": [
+        {
+          "id": "JSON_MD",
+          "meaning": "Versioned JSON registries plus Markdown authority and deterministic validator"
+        },
+        {
+          "id": "PORTABLE_ALT",
+          "meaning": "Alternative portable typed registry plus Markdown authority"
+        },
+        {
+          "id": "MD_ONLY",
+          "meaning": "Markdown-authoritative structured text with deterministic extraction"
+        }
+      ],
+      "inventory_closure_rule": "JSON_MD is source default; PORTABLE_ALT and MD_ONLY are proposed comparator families, not approved alternatives. Freeze exact grammar, parser and representation for each viable comparator or record independently reviewed exclusion.",
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "clause": "Fresh agent can select next ready WP",
+          "oracle": "Fresh isolated invocation receives immutable candidate and bounded task packet only; exact next eligible WP matches independent readiness oracle, or exact blocked state if no work eligible.",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "clause": "Trace mandatory requirements",
+          "oracle": "Every dispatched WP resolves exact requirement, decision, source, case, evidence and lease references; zero missing/ambiguous mandatory routes.",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "clause": "No invalid readiness",
+          "oracle": "Reject malformed, stale, missing, duplicate, cyclic, cross-phase, unauthorized and provisional-for-final evidence and leases; all preregistered negative fixtures must reject; no gate weakening.",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "comparator_workload": "Same 86 parents, 170 requirements and candidate graph, all 86 residuals retained; exact same valid/invalid evidence corpus and fresh-agent task selection challenges for each format. Twenty-tool suite plus trusted resolver, staged isolation and lease controls; clean checkout and separate review.",
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Traceability",
+          "weight": 45,
+          "observable_measure": "Exact source/ID/reference recovery and correct negative-case rejection.",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "portability",
+          "weight": 30,
+          "observable_measure": "Reproduce byte-pinned compile and outputs in declared clean environments with documented commands.",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "simplicity",
+          "weight": 25,
+          "observable_measure": "Measure packet size, parse/compile complexity, recovery steps and repair effort on equivalent workload without dropping checks.",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "candidate_threshold_boundary": "100% mandatory traceability and expected negative-control rejection; zero invalid ready nodes; actual runtime and independent exercises required.",
+      "default_rule": "Versioned JSON + Markdown with deterministic validator only if it passes.",
+      "required_evidence": [
+        "Immutable clean-checkout suite outputs",
+        "Trusted evidence resolver and lease tests",
+        "Exact deterministic compile outputs",
+        "Fresh-agent task packets and independent oracle outcomes",
+        "Independent review and gate-integrity evidence"
+      ],
+      "remaining": [
+        "Bind exact alternative formats and parser implementations",
+        "Integrate v0.52 binding proposal and actual receipt resolver",
+        "Execute combined suite and independent review",
+        "Current prefreeze authority receipt"
+      ],
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_selected_value": null,
+      "actual_resource_budget": null,
+      "status": "candidate_draft_not_preregistered"
+    }
+  ],
+  "acceptance": {
+    "procedures_preregistered": 0,
+    "values_accepted": 0,
+    "plan_gates_accepted": 0,
+    "residuals_closed": 0,
+    "freeze_authorized": false,
+    "production_authorized": false,
+    "external_spend_usd": 0
+  },
+  "limitations": [
+    "Only the five prefreeze value decisions; 39 further decision procedures remain.",
+    "Alternative families that are parameterized are explicitly not exact option inventories.",
+    "No clean checkout, full integrated suite, actual decision experiments, independent semantic approval, or governance mirror verification.",
+    "Author-selected proposed comparators, predicate splits and candidate measurements are not normative decisions. Source authority remains unchanged."
+  ],
+  "author_screen": {
+    "method": "Connector JavaScript structural source comparison and injected mutation tests; not independent, not full suite",
+    "errors": [],
+    "negatives": [
+      {
+        "id": "missing_decision",
+        "detected": true
+      },
+      {
+        "id": "duplicate_decision",
+        "detected": true
+      },
+      {
+        "id": "source_drift",
+        "detected": true
+      },
+      {
+        "id": "weight_drift",
+        "detected": true
+      },
+      {
+        "id": "missing_measure",
+        "detected": true
+      },
+      {
+        "id": "missing_predicate",
+        "detected": true
+      },
+      {
+        "id": "missing_option",
+        "detected": true
+      },
+      {
+        "id": "false_selection",
+        "detected": true
+      },
+      {
+        "id": "false_freeze",
+        "detected": true
+      },
+      {
+        "id": "bad_pin",
+        "detected": true
+      }
+    ],
+    "pass": true
+  }
+}
