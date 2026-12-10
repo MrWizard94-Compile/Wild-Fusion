@@ -1,0 +1,15 @@
+# Detailed decision staging and execution contract envelopes
+
+Candidate prefreeze planning only. No actual decision, procedure, authority, lease, resource, production or freeze acceptance.
+
+## Detailed staged graph
+
+[Detailed staging overlay](../planning/prefreeze-detailed-decision-staging-overlay.v0.1.json) reconstructs the prior 2,073-node / 4,788-edge graph and preserves every original dependency edge and all 86 unresolved residuals. Adds 1,213 provisional clones limited to same-milestone dependency ancestry, 284 clause-specific evidence nodes, 284 independent clause reviews, 284 final selected-option reviews, 24 authority nodes and one staging authorization node. Candidate graph: 4,163 nodes / 10,768 edges. Original work must consume actual accepted decision receipts before final execution; provisional receipts cannot replace original final dependencies. Prior milestone edges remain final accepted dependencies. D-23 clause evidence requires accepted D-12. Candidate harness preparation must not perform a dependent clause prematurely; independently prove separability, or block. No actual authorization, lease, command, review, decision or receipt. [Validator](../planning/tools/validate-prefreeze-detailed-decision-staging.mjs): zero structural errors, 13/13 injected faults detected, repeat identical. No runtime or integrated receipt-evaluator acceptance.
+
+## Decision execution contracts
+
+[Registry](../planning/prefreeze-decision-execution-contracts.v0.1.json) normalizes all 44 source decisions, 139 weighted criteria and 1,320 original packet-to-decision references. Original normative options, hard gates, experiment, weights, default, fallback, authority and phase retained. All exact option IDs, hard predicates, thresholds, workload fixtures, measurable rubrics, budget, actual preregistration and authorization remain unbound. The five prefreeze dispositions require presently valid authority; delegated postfreeze authority cannot bootstrap freeze. [Evaluator](../planning/tools/validate-prefreeze-decision-execution.mjs) checks synthetic record shape, hard-gate disqualification, inconclusive missing evidence, weighted scoring, lifecycle risk/cost/default/lexical tie break and external authority boundary. 17/17 synthetic fixtures pass, zero structural errors. No real decision recommendations or selections. Hash syntax is not artifact authenticity or proof of source-complete preregistration; authoritative evidence resolution, exact predicates and independent adoption remain mandatory.
+
+## Closure boundary
+
+[Twenty-tool structural suite](../planning/tools/run-prefreeze-structural-suite.v0.13.mjs) defined, not run from standalone clean checkout. Detailed graph is a candidate overlay, not adopted production compiler semantics. Receipt kinds, isolation, lease rules, non-same-phase decisions, resource bounds, scope and comparator completeness must be enforced by actual readiness evaluator before dispatch. All ten PLAN gates and 86 residual barriers remain open. No external CI or spend.
