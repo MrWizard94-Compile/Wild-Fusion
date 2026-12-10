@@ -1,0 +1,3224 @@
+{
+  "schema_version": "0.1",
+  "status": "additive_candidate_not_active_baseline",
+  "input_commit": "e51792d30041aa652bb3f2382fe046d1e3b60b8b",
+  "source_inputs": [
+    {
+      "path": "planning/decisions.v0.1.json",
+      "blob": "68b8599861f638817fbdbe5e618bfc4d34b7bf74"
+    },
+    {
+      "path": "planning/prefreeze-decision-phase-matrix.v0.1.json",
+      "blob": "fedcc6c517fcb5811c56eeae3af14dfef432a9df"
+    },
+    {
+      "path": "planning/prefreeze-decision-execution-contracts.v0.1.json",
+      "blob": "9157da057ebdab48953944c4d592a8422e1c5183"
+    },
+    {
+      "path": "planning/prefreeze-five-decision-procedure-drafts.v0.1.json",
+      "blob": "79ee346f806b4ee43f9c50b6430ba47250af7a81"
+    },
+    {
+      "path": "docs/03_TECHNICAL_PROOF_OF_TECHNOLOGY_v0.1.md",
+      "blob": "ee310be9fc01da57f023a6564b204610667b2f1c"
+    },
+    {
+      "path": "docs/26_GOVERNANCE_RECONCILIATION_AND_CONFLICT_LEDGER_v0.1.md",
+      "blob": "6e516ff903909588da0ea76e2edf19ddd0754bb9"
+    },
+    {
+      "path": "docs/27_AUTONOMOUS_DECISION_CONTRACTS_v0.1.md",
+      "blob": "f2a6b3abf5faa28f5336fe51ecfbdeddbe97d30c"
+    }
+  ],
+  "companion_five_decisions": [
+    "D-35",
+    "D-36",
+    "D-42",
+    "D-43",
+    "D-44"
+  ],
+  "policy": {
+    "options": "Proposed stable family identifiers, not exhaustive exact concrete comparator inventory. Enumerate all parameterized combinations and reviewed exclusions before preregistration. Source defaults and fallbacks remain unchanged and are not selections.",
+    "predicates": "Candidate observable oracles, not executable tests; expand compound conditions into individual exact fixtures, thresholds, and traceable acceptance predicates before preregistration.",
+    "scoring": "Preserve all source weights and source doc27 scale 0–5. Bind exact anchors, workload, resource caps and authenticated evidence before scoring. Unknown evidence blocks. Tie order: score, lifecycle risk, cost/rework, registered default, stable lexical ID.",
+    "phase": "37 postfreeze decisions, D-16 deferred and D-39 external authority. D-26 conditional, D-32 recurring, D-33/D-41 multiple gates. No new production or external authority.",
+    "source_limits": "Registry and cited PoT/governance sources used; no full domain source semantic audit in this increment. Other docs must be reconciled before predicate adoption."
+  },
+  "decisions": [
+    {
+      "id": "D-01",
+      "question": "Engine",
+      "authority": "A2",
+      "gate": "M5",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M5"
+      ],
+      "source": {
+        "options": "Bevy first; Unreal and Godot alternatives",
+        "protocol": "Run POT-00–07 on same scene, content, networking and headless workload; record build iteration and repair throughput.",
+        "hard_gates": "All critical gates in 03 pass; representative game-ready asset import and headless server proven.",
+        "default": "Bevy if tied",
+        "fallback": "Test next candidate; if none passes, block architecture lock."
+      },
+      "option_families": [
+        {
+          "id": "BEVY",
+          "meaning": "Bevy + Rust"
+        },
+        {
+          "id": "UNREAL",
+          "meaning": "Unreal"
+        },
+        {
+          "id": "GODOT",
+          "meaning": "Godot"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "POT-00–07 critical conditions individually mapped and passed, including clean build, authority, conservation, streaming, crash recovery, profiling and pipeline",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Representative editable game-ready model imported, inspected and reimported",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Headless dedicated server starts, reports healthy and stops without GPU/display",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Performance headroom",
+          "weight": 30,
+          "observable_measure": "Client/server p95/p99, memory and GPU headroom on equal workload",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "tool/asset throughput",
+          "weight": 30,
+          "observable_measure": "Accepted asset imports per hour and build/rework duration",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "maintainability",
+          "weight": 25,
+          "observable_measure": "Clean rebuild, dependency change and reproduced defect repair effort",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C04",
+          "criterion": "operating cost",
+          "weight": 15,
+          "observable_measure": "Measured authorized compute, license and maintenance cost",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Common doc03 outdoor region, 100/500/1000 logical machines, 2–4 real clients; Bevy first; alternatives use identical scene and critical questions.",
+      "unresolved_exact_bindings": "Exact versions, critical-gate ID expansion, client-frame target and staged alternative eligibility; do not score an untested alternative as passing.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 14,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-02",
+      "question": "Networking",
+      "authority": "A2",
+      "gate": "M2",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M2"
+      ],
+      "source": {
+        "options": "Lightyear if Bevy; engine-native or independent compatible alternatives",
+        "protocol": "Run actual multi-client movement, inventory, reconnect, duplicate commands and impairment matrix.",
+        "hard_gates": "No unauthorized mutation, duplication, or divergent authoritative state; impairment targets from 03.",
+        "default": "Simplest passing stack native to selected candidate",
+        "fallback": "Isolate domain/protocol; test alternate transport; block dependent work if none."
+      },
+      "option_families": [
+        {
+          "id": "LIGHTYEAR",
+          "meaning": "Lightyear conditional on Bevy"
+        },
+        {
+          "id": "NATIVE",
+          "meaning": "engine-native transport"
+        },
+        {
+          "id": "INDEPENDENT",
+          "meaning": "compatible independent transport"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Zero unauthorized inventory/placement mutations in admission and replay matrix",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Zero duplicated/lost acknowledged transactions; reconnect state digest converges",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Pass accepted impairment and usability/bandwidth targets from POT-02",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Responsiveness",
+          "weight": 35,
+          "observable_measure": "Input-to-confirmation and reconciliation p95/p99 under impairment",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "server scale",
+          "weight": 30,
+          "observable_measure": "Maximum measured sustainable real/synthetic clients, reported separately",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "integration",
+          "weight": 20,
+          "observable_measure": "Adapter integration hours, interface coverage and failure isolation",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C04",
+          "criterion": "maintainability",
+          "weight": 15,
+          "observable_measure": "Rebuild and representative protocol-change effort",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "One server, 2–4 real clients; competing take requests, disconnect/reconnect, 100 ms RTT initial and 150 ms/1% loss stress from doc03.",
+      "unresolved_exact_bindings": "Exact compatible versions and candidate set; impairment jitter, cadence, latency and bandwidth thresholds; coordinate provisional engine work without early D-01 selection.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 10,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-03",
+      "question": "Camera/input",
+      "authority": "A1",
+      "gate": "M6",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M6"
+      ],
+      "source": {
+        "options": "First-person vs extra modes",
+        "protocol": "Run gathering, construction, diagnostic and controlled combat tasks, comfort checks, keyboard remap.",
+        "hard_gates": "First-person core tasks usable; no scope increase to M6.",
+        "default": "First-person only",
+        "fallback": "Tune sensitivity/FOV/interaction; defer extra modes."
+      },
+      "option_families": [
+        {
+          "id": "FP",
+          "meaning": "first-person only"
+        },
+        {
+          "id": "FP_EXTRA",
+          "meaning": "first-person plus specifically bounded extra camera/input modes"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "All mandatory first-person gathering, construction, diagnostics and controlled combat tasks completed",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "No expansion of frozen M6 content or required work",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Task success",
+          "weight": 50,
+          "observable_measure": "Successful task count and completion/error times",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "comfort",
+          "weight": 30,
+          "observable_measure": "Recorded motion discomfort and camera/control task failures; actual reviewer limits disclosed",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "cost",
+          "weight": 20,
+          "observable_measure": "Implementation, settings, test and repair effort",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same task sequence, layout, input mappings, camera collision and remap cases; extra modes never replace FP.",
+      "unresolved_exact_bindings": "Exact extra-mode alternatives or reviewed exclusion, usability sample protocol and comfort anchors.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 4,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-04",
+      "question": "Belts",
+      "authority": "A1",
+      "gate": "M3",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M3"
+      ],
+      "source": {
+        "options": "Passive vs powered",
+        "protocol": "Run equal factory layouts with blocked output, power loss and topology changes.",
+        "hard_gates": "Conservation; clear shortage/blocked state; three-stage chain completes.",
+        "default": "Passive",
+        "fallback": "Use passive for M6 if powered fails; block if both violate invariants."
+      },
+      "option_families": [
+        {
+          "id": "PASSIVE",
+          "meaning": "passive belt"
+        },
+        {
+          "id": "POWERED",
+          "meaning": "powered belt"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Ledger conservation across topology, restart and blocked output; zero unaccounted items",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Shortage and blockage distinguishable without color alone",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Same three-stage chain completes with permitted inputs and power",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Readability",
+          "weight": 40,
+          "observable_measure": "Correct diagnostic identifications and time to resolve blockage",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "strategic value",
+          "weight": 35,
+          "observable_measure": "Meaningful layout/power tradeoffs in identical production objectives",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "complexity",
+          "weight": 25,
+          "observable_measure": "State/transition count, test and repair effort",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Equal belt lengths, throughput demand, topology edits, output block and power interruption; preserve inputs.",
+      "unresolved_exact_bindings": "Exact rate/power configurations, completion and readability thresholds.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 27,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-05",
+      "question": "Capacity",
+      "authority": "A1",
+      "gate": "M3",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M3"
+      ],
+      "source": {
+        "options": "Slots vs volume or mass",
+        "protocol": "Simulate stacking, splits, concurrent transfers, storage expansion, UI tasks.",
+        "hard_gates": "No negative stock or overflow; deterministic transfer; clear capacity.",
+        "default": "Slots",
+        "fallback": "Use slots, defer weight/volume."
+      },
+      "option_families": [
+        {
+          "id": "SLOTS",
+          "meaning": "slot capacity"
+        },
+        {
+          "id": "VOLUME",
+          "meaning": "volume"
+        },
+        {
+          "id": "MASS",
+          "meaning": "mass"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Zero negative inventory or capacity overflow after splits/transfers",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Identical initial state and command log produce same authoritative result",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Capacity and rejection reason readable in UI tasks",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Clarity",
+          "weight": 45,
+          "observable_measure": "Capacity prediction and transfer task success/error rates",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "logistical depth",
+          "weight": 30,
+          "observable_measure": "Useful logistics decisions on common storage and freight workloads",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "simplicity",
+          "weight": 25,
+          "observable_measure": "Schema/UI complexity and migration/rework cost",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same item corpus, stack/split/concurrent transfer, storage upgrade and overflow fixtures.",
+      "unresolved_exact_bindings": "Per-item dimensions or masses, precision/rounding and capacity scaling; no invented catalog values.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 26,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-06",
+      "question": "Wood identifier",
+      "authority": "A1",
+      "gate": "M3",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M3"
+      ],
+      "source": {
+        "options": "resource.wood vs resource.timber",
+        "protocol": "Scan all canonical definitions/references; trace first-playable scope; test alias/import normalization and conflicting definitions.",
+        "hard_gates": "Single canonical ID, no duplicate content, preserve compatibility.",
+        "default": "resource.wood, display name Timber",
+        "fallback": "Block schema freeze until all references reconcile; alias old input only if needed."
+      },
+      "option_families": [
+        {
+          "id": "WOOD",
+          "meaning": "resource.wood with Timber display name"
+        },
+        {
+          "id": "TIMBER",
+          "meaning": "resource.timber canonical identifier"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Exactly one canonical ID and explicit alias rules; no conflicting definitions",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "No duplicate unlocks, recipes, items or content under old/new identifiers",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Accepted compatibility import preserves amounts/references or fails without mutation",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Authority consistency",
+          "weight": 60,
+          "observable_measure": "Exact authoritative source/registry reference reconciliation rate",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "migration cost",
+          "weight": 40,
+          "observable_measure": "Changed references, migration operations and compatibility repair effort",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Scan complete pinned catalog and normative source references; mixed legacy input, duplicate definitions and failed import cases; C-005 remains candidate.",
+      "unresolved_exact_bindings": "Complete semantic audit and versioned migration/alias policy.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 14,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-07",
+      "question": "Deposits",
+      "authority": "A1",
+      "gate": "M7",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M7"
+      ],
+      "source": {
+        "options": "Finite vs regeneration vs mixed",
+        "protocol": "Simulate resource sources/sinks, monopolies, solo paths and long-lived worlds.",
+        "hard_gates": "No permanent essential-resource lockout; no unlimited free output.",
+        "default": "Mixed by resource class",
+        "fallback": "Introduce alternate acquisition or bounded renewal; retest."
+      },
+      "option_families": [
+        {
+          "id": "FINITE",
+          "meaning": "finite deposits"
+        },
+        {
+          "id": "REGEN",
+          "meaning": "bounded regeneration"
+        },
+        {
+          "id": "MIXED",
+          "meaning": "resource-class-specific mixture"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Every essential resource has recoverable solo path under exhaustion/monopoly scenarios",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Long-run source/sink ledger rejects unlimited free output and positive-cycle exploits",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Long-term viability",
+          "weight": 45,
+          "observable_measure": "Reachable essential progression and recovery time across seeds",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "exploration",
+          "weight": 35,
+          "observable_measure": "New meaningful destinations and traversal effort",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "balance cost",
+          "weight": 20,
+          "observable_measure": "Integrated balance model sensitivity and tuning effort",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Common depletion, replenishment, monopolization, long-lived world and alternate-source scenarios.",
+      "unresolved_exact_bindings": "Exact class/renewal parameters, terrain and EW conflict resolution; no new sulfur source assumed.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 39,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-08",
+      "question": "World/regions",
+      "authority": "A2",
+      "gate": "M4",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M4"
+      ],
+      "source": {
+        "options": "Candidate extent and region sizes",
+        "protocol": "Sweep candidate sizes on same hardware with streaming, cross-boundary operations, save/load and traversal.",
+        "hard_gates": "No ownership gap/duplication; measured memory and cadence budgets.",
+        "default": "Smallest passing region/extent satisfying content",
+        "fallback": "Reduce test extent, preserve architecture scalability; no launch scale promise."
+      },
+      "option_families": [
+        {
+          "id": "EXTENT_REGION_SWEEP",
+          "meaning": "enumerated extent and region-size combinations"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Zero ownership gaps/duplication through streaming and cross-boundary mutations",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Measured memory and simulation cadence meet preregistered budgets",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Scale",
+          "weight": 35,
+          "observable_measure": "Supported measured extent and active region count",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "persistence",
+          "weight": 30,
+          "observable_measure": "Save/load duration, state digest equality and journal growth",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "traversal",
+          "weight": 20,
+          "observable_measure": "Traversal/streaming stall distribution",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C04",
+          "criterion": "cost",
+          "weight": 15,
+          "observable_measure": "Resource consumption and implementation cost",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Two adjacent regions minimum; identical hardware, density, save/load and crossing logs across fixed sweep.",
+      "unresolved_exact_bindings": "Exact extent/region grid, seed set, memory and cadence limits; no extrapolated launch scale.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 23,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-09",
+      "question": "Terrain",
+      "authority": "A2",
+      "gate": "M4",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M4"
+      ],
+      "source": {
+        "options": "Static heightfield, localized edits, voxel",
+        "protocol": "Prototype excavation, placement, terrain save deltas and collision at boundaries.",
+        "hard_gates": "No collision holes, invalid placements or lost edits; budgets pass.",
+        "default": "Heightfield plus localized edits if proven",
+        "fallback": "Static terrain with resource nodes; defer deformation."
+      },
+      "option_families": [
+        {
+          "id": "STATIC",
+          "meaning": "static heightfield"
+        },
+        {
+          "id": "LOCAL_EDIT",
+          "meaning": "heightfield with localized edits"
+        },
+        {
+          "id": "VOXEL",
+          "meaning": "bounded voxel prototype"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Zero collision holes/invalid placements across boundary/slope fixtures",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Persisted permitted edits survive unload, restart and failed operation",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Measured memory, frame and cadence budgets pass",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Gameplay value",
+          "weight": 35,
+          "observable_measure": "Successful relevant excavation/construction objectives",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "robustness",
+          "weight": 35,
+          "observable_measure": "Collision, placement, persistence and recovery defect rate",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "cost",
+          "weight": 30,
+          "observable_measure": "Compute, storage and authoring/rework cost",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same terrain, edits, structures and boundary crossings; voxel only bounded alternative if needed.",
+      "unresolved_exact_bindings": "Exact edit types, grid precision, slope and performance budgets.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 15,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-10",
+      "question": "Dormant industry",
+      "authority": "A2",
+      "gate": "M4",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M4"
+      ],
+      "source": {
+        "options": "Pause, capped catch-up, reduced simulation, scheduled events",
+        "protocol": "Compare against active simulation on seeded chains; time skip, restart, boundary crossing.",
+        "hard_gates": "No invented inputs, duplicate output, excess catch-up or unauthorized mutation.",
+        "default": "Bounded scheduled/catch-up if proven",
+        "fallback": "Pause affected processes with clear UI and resume."
+      },
+      "option_families": [
+        {
+          "id": "PAUSE",
+          "meaning": "pause"
+        },
+        {
+          "id": "CAPPED",
+          "meaning": "capped catch-up"
+        },
+        {
+          "id": "REDUCED",
+          "meaning": "reduced simulation"
+        },
+        {
+          "id": "SCHEDULED",
+          "meaning": "scheduled events"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Resource ledger excludes invented input and duplicate production",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Catch-up duration and output stay within authorized bound",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Unauthorized mutation rejected on dormant/active transition",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Fairness",
+          "weight": 35,
+          "observable_measure": "Production and recovery divergence from active reference",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "correctness",
+          "weight": 35,
+          "observable_measure": "Invariant and replay mismatch count",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "CPU",
+          "weight": 30,
+          "observable_measure": "CPU time and peak cost per activation",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Seeded chain, elapsed-time skips, restart and boundary crossing versus active oracle.",
+      "unresolved_exact_bindings": "Exact time cap, event ordering and permitted divergence; clocks and resource limits.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 11,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-11",
+      "question": "Power shedding",
+      "authority": "A1",
+      "gate": "M3",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M3"
+      ],
+      "source": {
+        "options": "Priority on/off vs proportional",
+        "protocol": "Test brownouts, reconnection, simultaneous loads, deterministic graph changes.",
+        "hard_gates": "Allocation within generation; starvation observable; no lost items.",
+        "default": "Priority on/off",
+        "fallback": "Use simple stable priority; defer fractional load."
+      },
+      "option_families": [
+        {
+          "id": "PRIORITY",
+          "meaning": "priority on/off"
+        },
+        {
+          "id": "PROPORTIONAL",
+          "meaning": "proportional allocation"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Total supplied power never exceeds generation/storage-authorized discharge",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Starved consumers have observable reason",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Production and inventory ledger conserves items during brownout/reconnect",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Clarity",
+          "weight": 45,
+          "observable_measure": "Correct player diagnosis of starvation and restoration",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "useful decisions",
+          "weight": 30,
+          "observable_measure": "Meaningful priority/configuration choices in matched demand scenarios",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "complexity",
+          "weight": 25,
+          "observable_measure": "Algorithm/state complexity and rework cost",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same generator/load graph, simultaneous demand, topology edits and brownouts.",
+      "unresolved_exact_bindings": "Allocation precision, ordering, fairness and brownout/recovery thresholds.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 33,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-12",
+      "question": "Conflict policy",
+      "authority": "A2",
+      "gate": "M8",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M8"
+      ],
+      "source": {
+        "options": "Protected core/exposed frontier, contested zones, permissive",
+        "protocol": "Simulate offline owners, solo vs groups, repeated contest and recovery.",
+        "hard_gates": "Rules legible; no indefinite lockout; solo core path viable; no routine total wipes on default.",
+        "default": "Protected core/exposed frontier",
+        "fallback": "Use contested-only default if tests fail; preserve distinct explicitly risky profile."
+      },
+      "option_families": [
+        {
+          "id": "PROTECTED_FRONTIER",
+          "meaning": "protected core/exposed frontier"
+        },
+        {
+          "id": "CONTESTED",
+          "meaning": "contested zones"
+        },
+        {
+          "id": "PERMISSIVE",
+          "meaning": "permissive profile"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Players correctly identify protected/exposed actions and recovery rules",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "No indefinite essential-resource/territory lockout",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Solo core progression reachable without PvP victory",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H04",
+          "oracle": "Default profile does not permit routine total wipes",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Recoverability",
+          "weight": 40,
+          "observable_measure": "Time/resources needed to recover after matched incidents",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "stakes",
+          "weight": 35,
+          "observable_measure": "Meaningful stakes without compulsory PvP or unrecoverable loss",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "abuse resistance",
+          "weight": 25,
+          "observable_measure": "Abuse scenario rejection and offline protection coverage",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Matched solo/group, absent owner, repeated contest, contested-resource and recovery scenarios; policy owns D-23 implementation.",
+      "unresolved_exact_bindings": "Exact profile matrices, recovery windows and acceptable loss thresholds; separate risky profile.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 11,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-13",
+      "question": "Research ownership",
+      "authority": "A1",
+      "gate": "M7",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M7"
+      ],
+      "source": {
+        "options": "Personal, group, settlement, server",
+        "protocol": "Test join/leave, group deletion, solo unlocks and ownership transfer.",
+        "hard_gates": "Core unlock path viable and not casually erased; no duplicated rewards.",
+        "default": "Personal baseline with shared settlement capability",
+        "fallback": "Use personal unlocks and explicit shared facility access."
+      },
+      "option_families": [
+        {
+          "id": "PERSONAL",
+          "meaning": "personal"
+        },
+        {
+          "id": "GROUP",
+          "meaning": "group"
+        },
+        {
+          "id": "SETTLEMENT",
+          "meaning": "settlement"
+        },
+        {
+          "id": "SERVER",
+          "meaning": "server"
+        },
+        {
+          "id": "PERSONAL_SHARED",
+          "meaning": "personal baseline plus shared settlement access"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Solo core unlock route reachable and not casually erased on leave/disband",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Zero duplicated research rewards through retries/transfers",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Fairness",
+          "weight": 45,
+          "observable_measure": "Retained progression and access fairness after membership changes",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "specialization",
+          "weight": 35,
+          "observable_measure": "Distinct cooperative roles/facility sharing benefits",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "clarity",
+          "weight": 20,
+          "observable_measure": "Correct player predictions of ownership and unlock status",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same research chain; join/leave, group deletion, role/owner transfer, concurrent unlock and retries.",
+      "unresolved_exact_bindings": "Exact ownership and shared access rule set, research corpus and player task rubric.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 26,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-14",
+      "question": "Survival",
+      "authority": "A1",
+      "gate": "M6",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M6"
+      ],
+      "source": {
+        "options": "Health/stamina plus hydration vs simpler",
+        "protocol": "Compare objective completion, interruption frequency, recovery and settings.",
+        "hard_gates": "Health/stamina; no obligatory grind or unreachable core tasks.",
+        "default": "Health and stamina; hydration only if useful",
+        "fallback": "Defer additional needs."
+      },
+      "option_families": [
+        {
+          "id": "HS",
+          "meaning": "health and stamina"
+        },
+        {
+          "id": "HSH",
+          "meaning": "health/stamina with hydration"
+        },
+        {
+          "id": "SIMPLER",
+          "meaning": "source-compatible simpler needs retaining health/stamina"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Health and stamina retained in all eligible alternatives",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "No mandatory maintenance grind or unreachable core objective",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Pacing",
+          "weight": 50,
+          "observable_measure": "Useful progress per session, interruptions and recovery time",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "clarity",
+          "weight": 30,
+          "observable_measure": "Correct interpretation of need states and remedies",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "depth",
+          "weight": 20,
+          "observable_measure": "Meaningful survival tradeoffs distinct from repetitive upkeep",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Equal starter objectives, travel, work, recovery and settings under common scenario time.",
+      "unresolved_exact_bindings": "Exact simpler/hydration variants and acceptable interruption/pacing bounds.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 9,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-15",
+      "question": "Server population",
+      "authority": "A2",
+      "gate": "M10",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M10"
+      ],
+      "source": {
+        "options": "Measured low/medium/high configurations",
+        "protocol": "Load actual and synthetic clients on representative dense factories; record p95/p99 cadence, bandwidth, memory and soak.",
+        "hard_gates": "All accepted budgets; no security/correctness degradation.",
+        "default": "Highest passing capacity with reserved headroom",
+        "fallback": "Publish lower measured limit, never extrapolate."
+      },
+      "option_families": [
+        {
+          "id": "LOW",
+          "meaning": "measured low configuration"
+        },
+        {
+          "id": "MEDIUM",
+          "meaning": "measured medium configuration"
+        },
+        {
+          "id": "HIGH",
+          "meaning": "measured high configuration"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Every accepted frame/server cadence, bandwidth, memory and soak budget passes on claimed configuration",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "No authority, transaction or security regression under load",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Headroom",
+          "weight": 50,
+          "observable_measure": "Measured reserve capacity after steady and burst workload",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "responsiveness",
+          "weight": 30,
+          "observable_measure": "p95/p99 action confirmation and simulation step latency",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "cost",
+          "weight": 20,
+          "observable_measure": "Measured host and operational resource cost",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Dense factory, real clients plus explicitly labeled synthetic load, startup/reconnect and sustained soak; report real count separately.",
+      "unresolved_exact_bindings": "Exact hardware, client counts, workload mix, headroom, soak duration and accepted targets; no extrapolation.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 33,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-16",
+      "question": "Modding",
+      "authority": "A2",
+      "gate": "POST-1.0",
+      "phase_class": "deferred_value_no_base_launch_dependency",
+      "value_gates": [
+        "POST-1.0"
+      ],
+      "source": {
+        "options": "None, data only, sandboxed scripts",
+        "protocol": "Validate threat model, content compatibility, malicious definitions and migrations.",
+        "hard_gates": "No authority/host escape; reproducible safe updates.",
+        "default": "No public mod API for 1.0",
+        "fallback": "Retain internal data schema; defer external modding."
+      },
+      "option_families": [
+        {
+          "id": "NONE",
+          "meaning": "no public API"
+        },
+        {
+          "id": "DATA",
+          "meaning": "validated data only"
+        },
+        {
+          "id": "SANDBOX",
+          "meaning": "sandboxed scripts"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "No host/authority escape under malicious content or script cases",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Reproducible safe update/migration/rollback with invalid content rejected",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Safety",
+          "weight": 45,
+          "observable_measure": "Threat-model coverage and exploit rejection",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "usefulness",
+          "weight": 35,
+          "observable_measure": "Supported legitimate modification tasks",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "cost",
+          "weight": 20,
+          "observable_measure": "Implementation, moderation and ongoing security cost",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Isolated post-1.0 fixture, malformed packs, privilege attempts, version migration; never an ancestor of base release.",
+      "unresolved_exact_bindings": "Exact sandbox and data schema, threat cases, resource caps; no external mod API for 1.0 by default.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 4,
+      "phase_boundary": "Explicit exclusion from base release; no executable modding prerequisite.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-17",
+      "question": "Placement",
+      "authority": "A1",
+      "gate": "M5",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M5"
+      ],
+      "source": {
+        "options": "Grid/sockets, hybrid, free anchors",
+        "protocol": "Greybox build/rotate/snap/undo and concurrency, alignment, blueprint tests.",
+        "hard_gates": "No overlap or double spend; reproducible valid placement.",
+        "default": "Hybrid grid/socket",
+        "fallback": "Grid/socket only."
+      },
+      "option_families": [
+        {
+          "id": "GRID",
+          "meaning": "grid/socket"
+        },
+        {
+          "id": "HYBRID",
+          "meaning": "hybrid grid/socket"
+        },
+        {
+          "id": "FREE",
+          "meaning": "free anchors"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "No overlap or duplicate placement cost under concurrent commands",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Identical valid placement reproducible through save/reload and blueprint",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Usability",
+          "weight": 45,
+          "observable_measure": "Build/rotate/snap/undo task success and time",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "alignment",
+          "weight": 35,
+          "observable_measure": "Measured alignment and collision error across fixtures",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "cost",
+          "weight": 20,
+          "observable_measure": "Authoring, validation and repair effort",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Greybox construction kit, varied slopes, sockets, invalid placements, blueprint and concurrent placement.",
+      "unresolved_exact_bindings": "Exact tolerances, coordinate frames, costs and occupancy oracle.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 11,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-18",
+      "question": "Support",
+      "authority": "A2",
+      "gate": "M7",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M7"
+      ],
+      "source": {
+        "options": "Local graph, bounded clusters, heavy-anchor checks",
+        "protocol": "Stress support removal and repeated save/reload; run affected-cluster benchmark.",
+        "hard_gates": "Deterministic supported state; bounded cost and damage radius.",
+        "default": "Local support graph",
+        "fallback": "Heavy-anchor checks; no broad collapse."
+      },
+      "option_families": [
+        {
+          "id": "LOCAL",
+          "meaning": "local graph"
+        },
+        {
+          "id": "CLUSTER",
+          "meaning": "bounded clusters"
+        },
+        {
+          "id": "ANCHOR",
+          "meaning": "heavy-anchor checks"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Identical supported state from same topology/removal and reload",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Affected-region processing and damage radius within accepted bounds",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Clarity",
+          "weight": 35,
+          "observable_measure": "Correct support diagnosis and remedy selection",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "correctness",
+          "weight": 35,
+          "observable_measure": "Structural state agreement with reference graph and replay",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "cost",
+          "weight": 30,
+          "observable_measure": "Time/memory per affected cluster and engineering cost",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same supports, loads, removal, reconnect and save/reload; protected structures unaffected absent authorization.",
+      "unresolved_exact_bindings": "Exact support/load rules, affected cluster and damage caps.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 7,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-19",
+      "question": "Collapse",
+      "authority": "A2",
+      "gate": "M8",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M8"
+      ],
+      "source": {
+        "options": "Disabled, telegraphed local, profile-specific",
+        "protocol": "Damage supports in occupied factory; test exploit and loss/recovery.",
+        "hard_gates": "No runaway chain or protected-core bypass; cues clear; budgets pass.",
+        "default": "Telegraphed bounded failure if proven",
+        "fallback": "Disable collapse, preserve explicit unsupported state."
+      },
+      "option_families": [
+        {
+          "id": "DISABLED",
+          "meaning": "disabled collapse"
+        },
+        {
+          "id": "LOCAL",
+          "meaning": "telegraphed local collapse"
+        },
+        {
+          "id": "PROFILE",
+          "meaning": "profile-specific collapse"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "No runaway propagation outside allowed radius/work cap",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "No bypass of protected-core or damage permissions",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Warnings and recovery cues legible",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H04",
+          "oracle": "Accepted performance and loss budgets pass",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Counterplay",
+          "weight": 40,
+          "observable_measure": "Successful warning response, repair and recovery options",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "clarity",
+          "weight": 30,
+          "observable_measure": "Correct cause/affected region identification",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "stability",
+          "weight": 30,
+          "observable_measure": "Bounded processing and absence of cascading faults",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Occupied factory damage, adversarial support removal and repeated recovery under same profile.",
+      "unresolved_exact_bindings": "Exact D-12/D-20 compatibility, damage cap, cue timing and recovery budgets.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 5,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-20",
+      "question": "Permissions",
+      "authority": "A2",
+      "gate": "M8",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M8"
+      ],
+      "source": {
+        "options": "Owner, group/claim, layered access lists",
+        "protocol": "Generate owner/member/visitor/admin and leaving-member permission matrix; fuzz conflicting actions.",
+        "hard_gates": "Deny by default; server enforcement; no confused deputy or unauthorized access.",
+        "default": "Server policy > claim restrictions > explicit grant > role grant; deny wins",
+        "fallback": "Simplify roles and deny by default; quarantine affected shared features."
+      },
+      "option_families": [
+        {
+          "id": "OWNER",
+          "meaning": "owner-only"
+        },
+        {
+          "id": "CLAIM",
+          "meaning": "group/claim roles"
+        },
+        {
+          "id": "LAYERED",
+          "meaning": "layered access lists"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Default deny for missing, expired or ambiguous grant",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Server independently enforces policy for every privileged mutation",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "No confused-deputy, role/claim escalation or unauthorized access in matrix",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Safety",
+          "weight": 50,
+          "observable_measure": "Adversarial request rejection and authorized path correctness",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "explainability",
+          "weight": 30,
+          "observable_measure": "Correct explanation of decision and precedence in UI/audit",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "flexibility",
+          "weight": 20,
+          "observable_measure": "Supported legitimate sharing and revocation tasks",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Owner/member/visitor/admin/leaving-member matrix, conflicting grants, resource and claim boundaries; preserve proposed deny-wins precedence, do not accept it by draft.",
+      "unresolved_exact_bindings": "Exact actor/action/resource/profile precedence and revocation semantics; reconcile governance and D-12 policy.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 16,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-21",
+      "question": "Damage resolution",
+      "authority": "A2",
+      "gate": "M8",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M8"
+      ],
+      "source": {
+        "options": "Server projectile, bounded rewind, hybrid",
+        "protocol": "Repeat hit tests at accepted RTT/loss; replay/duplicate and invalid movement scenarios.",
+        "hard_gates": "Server validates outcomes; no client-awarded damage, bounded rewind.",
+        "default": "Hybrid by equipment only if justified",
+        "fallback": "Server-only damage model for limited equipment."
+      },
+      "option_families": [
+        {
+          "id": "PROJECTILE",
+          "meaning": "server projectile"
+        },
+        {
+          "id": "REWIND",
+          "meaning": "bounded server rewind"
+        },
+        {
+          "id": "HYBRID",
+          "meaning": "equipment-specific hybrid"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Server validates all hits and damage; client cannot award outcomes",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Replayed/invalid movement or hit commands cannot duplicate damage",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Rewind strictly bounded by accepted temporal policy",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Fairness",
+          "weight": 40,
+          "observable_measure": "Hit outcome parity across latency and exploit scenarios",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "responsiveness",
+          "weight": 35,
+          "observable_measure": "p95/p99 feedback and authoritative confirmation latency",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "cost",
+          "weight": 25,
+          "observable_measure": "CPU, bandwidth and integration cost",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Identical equipment, targets, movement, RTT/loss, replay and invalid requests.",
+      "unresolved_exact_bindings": "Exact rewind cap, equipment classes and fairness tolerances.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 17,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-22",
+      "question": "Death inventory",
+      "authority": "A1",
+      "gate": "M8",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M8"
+      ],
+      "source": {
+        "options": "Full drop, partial, profile-specific",
+        "protocol": "Repeated death, spawn recovery, offline and contested loot tests.",
+        "hard_gates": "One outcome per death; recoverable solo baseline; clear policy.",
+        "default": "Profile-specific partial default",
+        "fallback": "Retain essential starter equipment; simplify loot."
+      },
+      "option_families": [
+        {
+          "id": "FULL",
+          "meaning": "full drop"
+        },
+        {
+          "id": "PARTIAL",
+          "meaning": "partial drop"
+        },
+        {
+          "id": "PROFILE",
+          "meaning": "profile-specific rules"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Exactly one inventory outcome per death including retries/restart",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Solo recovery remains viable on default profile",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Player can accurately predict loss/retention and reclaim rules",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Recovery",
+          "weight": 45,
+          "observable_measure": "Time and resources to recover essential equipment",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "stakes",
+          "weight": 35,
+          "observable_measure": "Meaningful loss risk under approved profile",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "clarity",
+          "weight": 20,
+          "observable_measure": "Correct interpretation of death and loot policy",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same death/rejoin, contested loot, recovery and concurrent pickup fixtures.",
+      "unresolved_exact_bindings": "Exact retained/dropped item classes, loot authority and recovery caps.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 15,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-23",
+      "question": "Raid implementation",
+      "authority": "A2",
+      "gate": "M8",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M8"
+      ],
+      "source": {
+        "options": "Protected core, declared windows, open profiles",
+        "protocol": "Use D-12 accepted policy; verify warning, eligibility, objective, end, crash and repair.",
+        "hard_gates": "No offline loophole/indefinite contest; authorized damage only.",
+        "default": "Protected core + exposed assets with bounded declared escalation",
+        "fallback": "Restrict to contested sites; no major core siege until proven."
+      },
+      "option_families": [
+        {
+          "id": "CORE",
+          "meaning": "protected core/exposed assets"
+        },
+        {
+          "id": "WINDOW",
+          "meaning": "bounded declared windows"
+        },
+        {
+          "id": "OPEN",
+          "meaning": "explicit open profiles"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "No offline loophole or indefinite contest under accepted D-12",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Damage limited to authorized actors, targets, state and interval",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Counterplay",
+          "weight": 40,
+          "observable_measure": "Successful warning, defense, exit and repair actions",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "abuse resistance",
+          "weight": 40,
+          "observable_measure": "Rejection of timing, replay and authorization exploits",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "complexity",
+          "weight": 20,
+          "observable_measure": "Implementation/state complexity and rework effort",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "D-12 accepted receipt prerequisite; same warning, eligibility, objective, termination, crash and repair matrix.",
+      "unresolved_exact_bindings": "Exact D-12 selected policy, window/objective limits and D-20 precedence; no policy reselection.",
+      "cross_decision_prerequisites": [
+        "D-12"
+      ],
+      "packet_route_count": 11,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-24",
+      "question": "Vehicle energy",
+      "authority": "A1",
+      "gate": "M7",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M7"
+      ],
+      "source": {
+        "options": "Fuel, battery, hybrid/category",
+        "protocol": "Run freight route with refuel, charging, breakdown and restart.",
+        "hard_gates": "Energy conservation; viable route and understandable recovery.",
+        "default": "Fuel for first freight vehicle",
+        "fallback": "One energy type only."
+      },
+      "option_families": [
+        {
+          "id": "FUEL",
+          "meaning": "fuel"
+        },
+        {
+          "id": "BATTERY",
+          "meaning": "battery"
+        },
+        {
+          "id": "HYBRID",
+          "meaning": "hybrid or category-specific"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Energy ledger conserved across travel, refueling/charging and restart",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Freight route reachable within accepted cost/energy envelope",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Depletion, stop and recovery visible and usable",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Logistics",
+          "weight": 40,
+          "observable_measure": "Completed deliveries, resource consumption and service delays",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "clarity",
+          "weight": 35,
+          "observable_measure": "Correct energy/recovery predictions",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "cost",
+          "weight": 25,
+          "observable_measure": "Capital/operating cost and implementation effort",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same route, vehicle workload, mass/cargo, stops, breakdown and restart.",
+      "unresolved_exact_bindings": "Exact energy unit conversion, vehicle classes, load profile and route bounds.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 15,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-25",
+      "question": "Cargo handoff",
+      "authority": "A2",
+      "gate": "M7",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M7"
+      ],
+      "source": {
+        "options": "Atomic durable transfer vs central authority",
+        "protocol": "Crash before/after each transfer stage; replay and concurrent boundary crossing.",
+        "hard_gates": "Exactly one authoritative owner; zero silent loss/duplication in declared durability.",
+        "default": "Single world authority initially; durable handoff if needed",
+        "fallback": "Keep cargo transfer within authority domain until proven."
+      },
+      "option_families": [
+        {
+          "id": "CENTRAL",
+          "meaning": "single world authority"
+        },
+        {
+          "id": "DURABLE",
+          "meaning": "atomic durable cross-authority handoff"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Exactly one authoritative cargo owner at each observable committed transition",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Zero silent loss or duplication within declared durability; explicit recovery on incomplete transfer",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Correctness",
+          "weight": 50,
+          "observable_measure": "Conserved cargo and unique owner after each fault/replay",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "recovery",
+          "weight": 30,
+          "observable_measure": "Recovery completion time and unresolved state count",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "performance",
+          "weight": 20,
+          "observable_measure": "Transfer latency, throughput and durable write overhead",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Kill before/after each transfer stage, retry and concurrent boundary crossing; check raw ledger.",
+      "unresolved_exact_bindings": "Exact durable acknowledgment boundary, authority domain and fault injection points.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 17,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-26",
+      "question": "Rail control",
+      "authority": "A2",
+      "gate": "M9 conditional",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M9_if_included"
+      ],
+      "source": {
+        "options": "Block, moving block, hybrid",
+        "protocol": "Run junctions, braking, reservations, route changes and restart; detect deadlocks.",
+        "hard_gates": "No conflicting reservations; safe stop and recovery.",
+        "default": "Block reservation",
+        "fallback": "Simpler route layouts; defer rail if not frozen 1.0."
+      },
+      "option_families": [
+        {
+          "id": "BLOCK",
+          "meaning": "block reservation"
+        },
+        {
+          "id": "MOVING",
+          "meaning": "moving block"
+        },
+        {
+          "id": "HYBRID",
+          "meaning": "hybrid"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "No conflicting reservations or overlapping unsafe occupancy",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Safe stop and recovery from deadlock, restart and route change",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Safety",
+          "weight": 45,
+          "observable_measure": "Reservation/occupancy safety and braking failures",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "scalability",
+          "weight": 30,
+          "observable_measure": "Measured trains/route throughput under equal layouts",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "clarity",
+          "weight": 25,
+          "observable_measure": "Correct signal/reservation diagnosis and recovery",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same junctions, braking curves, reservations, restart and route change; conditional on D-36 scope.",
+      "unresolved_exact_bindings": "Exact train geometry, stopping margins, dispatch and deadlock limits; not a launch gate if excluded by accepted scope.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 12,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-27",
+      "question": "Dormant ecology",
+      "authority": "A2",
+      "gate": "M7",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M7"
+      ],
+      "source": {
+        "options": "Population aggregate, scheduled catch-up, reduced fidelity",
+        "protocol": "Load/unload repeatedly, hunt, migrate, skip time and restart.",
+        "hard_gates": "No reset/duplicate harvest; bounded population and costs.",
+        "default": "Aggregate habitat populations",
+        "fallback": "Pause detailed behavior; bounded replenishment."
+      },
+      "option_families": [
+        {
+          "id": "AGGREGATE",
+          "meaning": "habitat populations"
+        },
+        {
+          "id": "CATCHUP",
+          "meaning": "scheduled catch-up"
+        },
+        {
+          "id": "REDUCED",
+          "meaning": "reduced fidelity"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "No population reset exploit or duplicate harvest across load/unload",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Population, catch-up and compute bounded by accepted policy",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Integrity",
+          "weight": 40,
+          "observable_measure": "Population/harvest conservation and replay equality",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "performance",
+          "weight": 35,
+          "observable_measure": "CPU and memory under repeated activation",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "world credibility",
+          "weight": 25,
+          "observable_measure": "Observed plausible habitat transitions relative to reference",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same seed, habitat populations, hunt, migrate, elapsed time and restart.",
+      "unresolved_exact_bindings": "Exact birth/death/migration rates and catch-up/compute bounds.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 6,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-28",
+      "question": "Industrial signatures",
+      "authority": "A1",
+      "gate": "M7",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M7"
+      ],
+      "source": {
+        "options": "Local fields vs event influence",
+        "protocol": "Compare visible warnings and wildlife behavior in dense factory, active/dormant transitions.",
+        "hard_gates": "Detectable cue and mitigation; no unbounded simulation.",
+        "default": "Bounded local event-driven fields",
+        "fallback": "One local signature or cosmetic-only if not required."
+      },
+      "option_families": [
+        {
+          "id": "FIELDS",
+          "meaning": "local fields"
+        },
+        {
+          "id": "EVENTS",
+          "meaning": "event influence"
+        },
+        {
+          "id": "EVENT_FIELDS",
+          "meaning": "bounded local event-driven fields"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Detectable cue and usable mitigation in required contexts",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Simulation work and propagation radius bounded",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Player agency",
+          "weight": 45,
+          "observable_measure": "Successful mitigation actions and meaningful tradeoffs",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "performance",
+          "weight": 30,
+          "observable_measure": "CPU/memory at dense active/dormant factories",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "clarity",
+          "weight": 25,
+          "observable_measure": "Correct warning/source interpretation",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Matched dense factory signatures, wildlife response, mitigation and activation transitions.",
+      "unresolved_exact_bindings": "Exact field/event parameters, cue threshold, radius and update budget.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 6,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-29",
+      "question": "Hazards",
+      "authority": "A2",
+      "gate": "M7",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M7"
+      ],
+      "source": {
+        "options": "Bounded propagation, no persistent spread, profile-controlled",
+        "protocol": "Stress fire/spill at boundaries, save/load, mitigation and warning.",
+        "hard_gates": "Bounded propagation; no unavoidable mass loss; countermeasures usable.",
+        "default": "Bounded local incident",
+        "fallback": "Disable spread; preserve local warning and containment."
+      },
+      "option_families": [
+        {
+          "id": "BOUNDED",
+          "meaning": "bounded propagation"
+        },
+        {
+          "id": "NONE",
+          "meaning": "no persistent spread"
+        },
+        {
+          "id": "PROFILE",
+          "meaning": "profile-controlled spread"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Propagation limited by approved spatial/time/work caps",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "No unavoidable mass loss under default required scenarios",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Countermeasures visible and usable",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Safety",
+          "weight": 40,
+          "observable_measure": "Loss/radius cap violations and safe recovery",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "agency",
+          "weight": 35,
+          "observable_measure": "Successful mitigation and response task rate",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "cost",
+          "weight": 25,
+          "observable_measure": "Simulation and authoring/maintenance cost",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same fire/spill, boundary, restart, warning and countermeasure scenarios.",
+      "unresolved_exact_bindings": "Exact hazard severity, spread rules, protected areas and mitigation thresholds.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 3,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-30",
+      "question": "Admin roles",
+      "authority": "A2",
+      "gate": "M10",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M10"
+      ],
+      "source": {
+        "options": "Scoped owner/admin/moderator/support",
+        "protocol": "Permission and audit tampering tests, moderation reconstruction, restore.",
+        "hard_gates": "Least privilege; every privileged mutation logged; unauthorized access rejected.",
+        "default": "Scoped roles with durable append-only-style audit",
+        "fallback": "Disable mutation privileges not proven."
+      },
+      "option_families": [
+        {
+          "id": "SCOPED",
+          "meaning": "scoped owner/admin/moderator/support"
+        },
+        {
+          "id": "SCOPED_RESTRICTED",
+          "meaning": "scoped matrix with unproven mutation privileges disabled"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Every role uses least privilege under approved task matrix",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Every privileged mutation produces durable traceable audit event",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Unauthorized actions, tampering and restore bypass rejected",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Safety",
+          "weight": 50,
+          "observable_measure": "Denied adversarial actions and authorized action correctness",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "auditability",
+          "weight": 35,
+          "observable_measure": "Reconstructability and tamper detection from audit records",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "usability",
+          "weight": 15,
+          "observable_measure": "Operator task success/time and error rate",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same role matrix, admin changes, audit tamper, moderation reconstruction and backup restore.",
+      "unresolved_exact_bindings": "Exact role permissions, audit schema/retention and recovery procedures.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 19,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-31",
+      "question": "Telemetry",
+      "authority": "A2",
+      "gate": "M10",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M10"
+      ],
+      "source": {
+        "options": "Minimal pseudonymous metrics, opt-in optional data, configurable retention",
+        "protocol": "Data inventory, access/deletion/export tests, privacy review, operational drill.",
+        "hard_gates": "No secrets/private chat in general analytics; documented purpose/retention/access; external requirements satisfied.",
+        "default": "Minimal operational telemetry, optional gameplay data",
+        "fallback": "Disable nonessential collection; block publication if legal obligations unresolved."
+      },
+      "option_families": [
+        {
+          "id": "MINIMAL",
+          "meaning": "minimal pseudonymous operational metrics"
+        },
+        {
+          "id": "OPT_IN",
+          "meaning": "minimal plus opt-in optional data"
+        },
+        {
+          "id": "RETENTION",
+          "meaning": "configurable retention policy variants"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "General analytics contains no secrets or private chat",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Every field has documented purpose, access and retention; deletion/export tested",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Actual external legal/permission obligations met before publication",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Privacy",
+          "weight": 50,
+          "observable_measure": "Data minimization, deletion/export and privacy misuse coverage",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "usefulness",
+          "weight": 30,
+          "observable_measure": "Operational diagnosis task success",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "overhead",
+          "weight": 20,
+          "observable_measure": "CPU/storage/network and operational burden",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same synthetic data inventory, access/revocation, export/delete and incident drill; no real private records needed for fixture.",
+      "unresolved_exact_bindings": "Exact field list, opt-in semantics, retention durations and legal/authority evidence.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 19,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-32",
+      "question": "Accessibility",
+      "authority": "A1",
+      "gate": "M6+",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M6",
+        "each_later_applicable_milestone"
+      ],
+      "source": {
+        "options": "Baseline in 19 and iterative task testing",
+        "protocol": "Remapping, scale, reduced motion, captions, non-color/audio-only states, supported resolutions.",
+        "hard_gates": "All mandatory baseline tasks usable; settings persist; real accessibility feedback not fabricated.",
+        "default": "Apply all mandatory baseline, no tradeoff",
+        "fallback": "Repair failed flows; withhold release, not waive accessibility."
+      },
+      "option_families": [
+        {
+          "id": "MANDATORY",
+          "meaning": "all doc19 baseline commitments with iterative task repair"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "All mandatory accessibility tasks usable across accepted configurations",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Settings persist through restart and update",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Actual accessibility feedback, if absent, explicitly marked unavailable; no fabricated participant evidence",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Task access",
+          "weight": 50,
+          "observable_measure": "Task completion via remap, scale, captions, non-color alternatives and reduced motion",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "clarity",
+          "weight": 30,
+          "observable_measure": "Correct interpretation of critical state across modalities",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "consistency",
+          "weight": 20,
+          "observable_measure": "Consistent controls, settings and cues across screens",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same supported resolution/UI-scale matrix, key workflows, audio/visual alternatives, settings persistence at M6 and later milestones.",
+      "unresolved_exact_bindings": "Exact doc19 item-by-item task inventory, thresholds and configuration set; no alternative may waive baseline.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 46,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-33",
+      "question": "Asset budgets",
+      "authority": "A2",
+      "gate": "M5/M9",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M5",
+        "M9"
+      ],
+      "source": {
+        "options": "Measured per-class LOD/material/audio/VFX budgets",
+        "protocol": "Profile reference scenes on defined hardware with dense factories, vehicles and multiplayer.",
+        "hard_gates": "All mandatory frame, memory and simulation targets; required visual readability.",
+        "default": "Largest quality tier passing all budgets with headroom",
+        "fallback": "Optimize/re-author, add settings tiers; no silent quality downgrade."
+      },
+      "option_families": [
+        {
+          "id": "TIER_SWEEP",
+          "meaning": "enumerated per-class LOD/material/audio/VFX budget tiers"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "All accepted frame, memory and server simulation targets pass at declared density",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Required visual and audio state readability preserved",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Headroom",
+          "weight": 40,
+          "observable_measure": "p95/p99 time, peak VRAM/RAM and simulation reserve",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "visual quality",
+          "weight": 35,
+          "observable_measure": "Independent scene readability/quality outcomes at matched settings",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "authoring yield",
+          "weight": 25,
+          "observable_measure": "Accepted asset yield and repair time by class",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Reference scenes, dense factories, vehicle and multiplayer load; M5 budget proof then M9 recheck.",
+      "unresolved_exact_bindings": "Exact class/tier budgets, hardware, scene counts, headroom and quality anchors.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 260,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-34",
+      "question": "Recovery grants",
+      "authority": "A2",
+      "gate": "M10",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M10"
+      ],
+      "source": {
+        "options": "Disabled, audited profile-limited grants",
+        "protocol": "Test abuse, authority, duplication, audit provenance and recovery dispute.",
+        "hard_gates": "No unlogged grants; no competitive economy bypass; traceable origin.",
+        "default": "Disabled competitive; audited eligible servers",
+        "fallback": "Disable all grants until proven."
+      },
+      "option_families": [
+        {
+          "id": "DISABLED",
+          "meaning": "disabled grants"
+        },
+        {
+          "id": "PROFILE",
+          "meaning": "audited profile-limited grants"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "No unlogged or unattributed grant",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "No competitive economy bypass or duplication",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Grant origin and authorization traceable through recovery/dispute",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Integrity",
+          "weight": 50,
+          "observable_measure": "Ledger integrity and rejected abusive requests",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "support usefulness",
+          "weight": 30,
+          "observable_measure": "Successful eligible support recovery cases",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "auditability",
+          "weight": 20,
+          "observable_measure": "Audit reconstruction completeness and time",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same abuse, authorization, replay, dispute and recovery fixtures under profiles.",
+      "unresolved_exact_bindings": "Exact eligible profiles, grant caps and role/audit policy.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 19,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-37",
+      "question": "CGP reuse",
+      "authority": "A2",
+      "gate": "M5",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M5"
+      ],
+      "source": {
+        "options": "Standalone game, isolated CGP reuse, full integration",
+        "protocol": "Compare actual interface, test, licensing, performance and integration/rework costs.",
+        "hard_gates": "No dependency on unverified future CGP capability; identical mandatory gameplay gates.",
+        "default": "Standalone unless reuse measurably wins",
+        "fallback": "Isolate adapters; use independent domain architecture."
+      },
+      "option_families": [
+        {
+          "id": "STANDALONE",
+          "meaning": "standalone"
+        },
+        {
+          "id": "ISOLATED",
+          "meaning": "isolated CGP reuse"
+        },
+        {
+          "id": "FULL",
+          "meaning": "full CGP integration"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "No mandatory dependence on unverified future CGP capability",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Identical mandatory gameplay and verification gates pass; actual rights compatible",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Risk",
+          "weight": 35,
+          "observable_measure": "Unresolved dependencies, failure isolation and license risk",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "maintainability",
+          "weight": 30,
+          "observable_measure": "Change/rebuild/repair cost on representative interface",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "reuse benefit",
+          "weight": 25,
+          "observable_measure": "Verified reusable behavior and accepted artifacts saved",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C04",
+          "criterion": "cost",
+          "weight": 10,
+          "observable_measure": "Integration and ongoing resource cost",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same representative interface and gameplay/test slice on pinned actual CGP revision where available.",
+      "unresolved_exact_bindings": "Exact CGP version/interfaces and rights evidence; no invented future capability.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 12,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-38",
+      "question": "Hosting and server OS",
+      "authority": "A2",
+      "gate": "M10",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M10"
+      ],
+      "source": {
+        "options": "Local/self-hosted, managed, hybrid; Windows/Linux candidate",
+        "protocol": "Prove clean installation, backup/restore, load and operating-cost model.",
+        "hard_gates": "No unapproved purchase; operator usability; security and recovery targets.",
+        "default": "Self-hosted dedicated server on proven supported OS",
+        "fallback": "Produce local package; block managed service if authorization absent."
+      },
+      "option_families": [
+        {
+          "id": "SELF_WINDOWS",
+          "meaning": "self-hosted Windows"
+        },
+        {
+          "id": "SELF_LINUX",
+          "meaning": "self-hosted Linux"
+        },
+        {
+          "id": "MANAGED",
+          "meaning": "authorized managed hosting"
+        },
+        {
+          "id": "HYBRID",
+          "meaning": "authorized hybrid"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "No unapproved purchase or account action",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Operator can install, configure and recover using documented steps",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Security and recovery targets pass on claimed OS",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Cost",
+          "weight": 30,
+          "observable_measure": "Measured hosting/operation and maintenance cost",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "reliability",
+          "weight": 35,
+          "observable_measure": "Availability, restart and backup restore success",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "support",
+          "weight": 20,
+          "observable_measure": "Operator task time, documentation and support coverage",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C04",
+          "criterion": "performance",
+          "weight": 15,
+          "observable_measure": "Measured cadence, memory, bandwidth under common load",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Clean install/update, backup/restore, load and incident drill; managed/hybrid only if actual authorized.",
+      "unresolved_exact_bindings": "Exact OS builds/host resources, provider if any, costs and support/recovery targets.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 23,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-39",
+      "question": "Distribution and commercialization",
+      "authority": "X",
+      "gate": "M11",
+      "phase_class": "external_authority_at_declared_gate",
+      "value_gates": [
+        "M11"
+      ],
+      "source": {
+        "options": "Private artifact, free distribution, paid distribution; EA vs 1.0",
+        "protocol": "Compare distribution terms, rights, packaging, support, cost and permissions.",
+        "hard_gates": "Actual external authorization and rights; no assumed payment or publication.",
+        "default": "Private release-ready artifacts pending permission",
+        "fallback": "Deliver validated package; no publication/charge/legal assent."
+      },
+      "option_families": [
+        {
+          "id": "PRIVATE",
+          "meaning": "private release-ready artifact"
+        },
+        {
+          "id": "FREE",
+          "meaning": "free distribution"
+        },
+        {
+          "id": "PAID",
+          "meaning": "paid distribution"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Actual external authority for each distribution/commercial action and rights for all artifacts",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "No assumed payment, legal assent or publication; private artifact remains distinct from release",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Player access",
+          "weight": 35,
+          "observable_measure": "Measured accessible supported delivery paths and player access constraints",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "sustainability",
+          "weight": 30,
+          "observable_measure": "Documented operational sustainability against authorized resources",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "support burden",
+          "weight": 20,
+          "observable_measure": "Support workload and incident/recovery obligations",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C04",
+          "criterion": "cost",
+          "weight": 15,
+          "observable_measure": "Actual fees and packaging/maintenance cost",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same private candidate package and rights inventory; EA vs 1.0 classification recorded separately; no public upload or checkout.",
+      "unresolved_exact_bindings": "Exact channel/terms, commercial permission, release classification and support budget; X authority mandatory.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 33,
+      "phase_boundary": "Explicit permission or reserved private-only route; no public release or spending implied.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-40",
+      "question": "Content schema and migration",
+      "authority": "A2",
+      "gate": "M3",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M3"
+      ],
+      "source": {
+        "options": "Versioned JSON or equivalent typed schema; binary runtime format optional",
+        "protocol": "Validate IDs, refs, required fields, graph, migrations, deterministic bundle hash and incompatibility handling.",
+        "hard_gates": "No orphan refs or silent destructive migration; content scope enforced.",
+        "default": "Human-readable typed definitions, compiled runtime representation if justified",
+        "fallback": "Use simplest validated schema; block content production until pass."
+      },
+      "option_families": [
+        {
+          "id": "JSON",
+          "meaning": "versioned human-readable JSON"
+        },
+        {
+          "id": "TYPED",
+          "meaning": "equivalent typed schema"
+        },
+        {
+          "id": "COMPILED",
+          "meaning": "typed source plus optional compiled binary runtime"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Zero orphan references or invalid required fields",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "Incompatible/destructive migration rejected while old source preserved",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H03",
+          "oracle": "Scope enforcement and deterministic bundle digest",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Correctness",
+          "weight": 40,
+          "observable_measure": "Invalid fixture rejection, migration preservation and digest repeatability",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "tooling",
+          "weight": 35,
+          "observable_measure": "Authoring/validation iteration time and diagnostic usefulness",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "compatibility",
+          "weight": 25,
+          "observable_measure": "Version compatibility, round trip and recovery success",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same content IDs, refs, graph, negative packs, old version migration and deterministic compilation.",
+      "unresolved_exact_bindings": "Exact schema formats/versions, canonical serialization, compatibility and fixture inventory.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 37,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    },
+    {
+      "id": "D-41",
+      "question": "Hardware and performance tiers",
+      "authority": "A2",
+      "gate": "M5/M10",
+      "phase_class": "postfreeze_value_with_prefreeze_contract",
+      "value_gates": [
+        "M5",
+        "M10"
+      ],
+      "source": {
+        "options": "Reference machine plus representative available low/mid/high configurations",
+        "protocol": "Measure all approved scenes with exact hardware/settings and workloads; record unavailable coverage.",
+        "hard_gates": "Accepted targets met on each claimed tier; no untested hardware claims.",
+        "default": "Declare only measured configurations",
+        "fallback": "Restrict supported claims; test broader tiers when tools available."
+      },
+      "option_families": [
+        {
+          "id": "REFERENCE",
+          "meaning": "reference machine only"
+        },
+        {
+          "id": "TIER_SET",
+          "meaning": "explicit measured low/mid/high hardware configuration sets"
+        }
+      ],
+      "hard_predicate_drafts": [
+        {
+          "id": "H01",
+          "oracle": "Every accepted target passes on each claimed tier and settings/workload combination",
+          "status": "candidate_not_executed"
+        },
+        {
+          "id": "H02",
+          "oracle": "No claim for untested hardware or extrapolated capacity",
+          "status": "candidate_not_executed"
+        }
+      ],
+      "criteria": [
+        {
+          "id": "C01",
+          "criterion": "Coverage",
+          "weight": 40,
+          "observable_measure": "Measured supported configuration and scenario coverage",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C02",
+          "criterion": "quality",
+          "weight": 35,
+          "observable_measure": "Observed visual/readability/UX quality at accepted settings",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        },
+        {
+          "id": "C03",
+          "criterion": "performance",
+          "weight": 25,
+          "observable_measure": "p95/p99 timings, RAM/VRAM and simulation reserve",
+          "score_anchors_status": "unbound_candidate_measure_only"
+        }
+      ],
+      "comparator_workload": "Same approved scenes, exact machine/driver/settings and workloads; M5 and M10 evidence distinct.",
+      "unresolved_exact_bindings": "Actual available hardware inventory, target thresholds and supported claim matrix.",
+      "cross_decision_prerequisites": [],
+      "packet_route_count": 36,
+      "phase_boundary": "Freeze comparator, thresholds, prerequisites, budget, options, scope and fallback; evaluate actual production proof at declared gate, block dependent tasks until accepted.",
+      "actual_procedure_hash": null,
+      "actual_approved_authority_receipt": null,
+      "actual_resource_budget": null,
+      "actual_selected_value": null,
+      "status": "candidate_draft_not_preregistered"
+    }
+  ],
+  "acceptance": {
+    "procedures_preregistered": 0,
+    "values_accepted": 0,
+    "plan_gates_accepted": 0,
+    "residuals_closed": 0,
+    "freeze_authorized": false,
+    "production_authorized": false,
+    "external_spend_usd": 0
+  },
+  "author_screen": {
+    "method": "Connector JS author structural comparison against pinned registries and in-memory mutations. No standalone validator or independent review.",
+    "errors": [],
+    "negatives": [
+      {
+        "id": "missing_row",
+        "detected": true
+      },
+      {
+        "id": "duplicate_row",
+        "detected": true
+      },
+      {
+        "id": "missing_companion",
+        "detected": true
+      },
+      {
+        "id": "source_gate_drift",
+        "detected": true
+      },
+      {
+        "id": "phase_drift",
+        "detected": true
+      },
+      {
+        "id": "conditional_gate_drift",
+        "detected": true
+      },
+      {
+        "id": "external_authority_drift",
+        "detected": true
+      },
+      {
+        "id": "lost_D12_dependency",
+        "detected": true
+      },
+      {
+        "id": "weight_drift",
+        "detected": true
+      },
+      {
+        "id": "missing_measure",
+        "detected": true
+      },
+      {
+        "id": "missing_option",
+        "detected": true
+      },
+      {
+        "id": "missing_predicate",
+        "detected": true
+      },
+      {
+        "id": "false_value",
+        "detected": true
+      },
+      {
+        "id": "false_budget",
+        "detected": true
+      },
+      {
+        "id": "bad_pin",
+        "detected": true
+      },
+      {
+        "id": "false_freeze",
+        "detected": true
+      }
+    ],
+    "pass": true
+  },
+  "summary": {
+    "new_decisions": 39,
+    "companion_decisions": 5,
+    "total_draft_coverage": 44,
+    "option_families": 107,
+    "predicate_drafts": 101,
+    "criteria": 122,
+    "packet_routes": 944,
+    "phase_counts": {
+      "postfreeze_value_with_prefreeze_contract": 37,
+      "deferred_value_no_base_launch_dependency": 1,
+      "external_authority_at_declared_gate": 1
+    }
+  }
+}
