@@ -1,6 +1,6 @@
 # Wild Fusion
 
-**Current planning entry point (v0.50):** [Candidate baseline and open gates](docs/158_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.44.md) · [Pinned registry manifest](planning/current-baseline.v0.50.json). Not a production freeze.
+**Current planning entry point (v0.51):** [Candidate baseline and open gates](docs/160_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.45.md) · [Pinned registry manifest](planning/current-baseline.v0.51.json). Not a production freeze.
 
 
 
@@ -359,12 +359,16 @@ Candidate definitions only; no production lock or implementation evidence.
 
 ## Prefreeze closure candidate v0.48
 
-[Current candidate baseline](docs/158_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.44.md) · [Remaining parent contracts](docs/153_REMAINING_PARENT_COMPLETION_CONTRACTS_v0.1.md). 86/86 candidate parent contracts consolidated; all 86 residuals and ten PLAN gates remain open.
+[Current candidate baseline](docs/160_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.45.md) · [Remaining parent contracts](docs/153_REMAINING_PARENT_COMPLETION_CONTRACTS_v0.1.md). 86/86 candidate parent contracts consolidated; all 86 residuals and ten PLAN gates remain open.
 
 ## Prefreeze closure candidate v0.49
 
-[Current candidate baseline](docs/158_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.44.md) · [Decision routing and inspector alignment](docs/155_LEGACY_DECISION_ROUTING_AND_M9_INSPECTOR_ALIGNMENT_v0.1.md). 487 legacy pairs phase-classified; 284 same-phase references pending explicit adjudication; all ten gates open.
+[Current candidate baseline](docs/160_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.45.md) · [Decision routing and inspector alignment](docs/155_LEGACY_DECISION_ROUTING_AND_M9_INSPECTOR_ALIGNMENT_v0.1.md). 487 legacy pairs phase-classified; 284 same-phase references pending explicit adjudication; all ten gates open.
 
 ## Prefreeze closure candidate v0.50
 
-[Current candidate baseline](docs/158_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.44.md) · [Same-phase adjudication and staged readiness](docs/157_SAME_PHASE_DECISION_ADJUDICATION_AND_STAGED_READINESS_v0.1.md). All 284 same-phase references candidate-adjudicated; 117 staging conflicts modeled, detailed graph integration pending; all ten gates open.
+[Current candidate baseline](docs/160_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.45.md) · [Same-phase adjudication and staged readiness](docs/157_SAME_PHASE_DECISION_ADJUDICATION_AND_STAGED_READINESS_v0.1.md). All 284 same-phase references candidate-adjudicated; 117 staging conflicts modeled, detailed graph integration pending; all ten gates open.
+
+## Prefreeze closure candidate v0.51
+
+[Current candidate baseline](docs/160_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.45.md) · [Detailed staging and decision envelopes](docs/159_DETAILED_DECISION_STAGING_AND_EXECUTION_CONTRACTS_v0.1.md). Detailed candidate graph 4,163 nodes; 44 decision envelopes normalized; all ten gates open.
