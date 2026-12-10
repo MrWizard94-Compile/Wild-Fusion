@@ -1,6 +1,6 @@
 # WILD FUSION
 
-**Current candidate registry selection:** [152 baseline](156_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.43.md) and [manifest](../planning/current-baseline.v0.49.json). Prior sections historical; no freeze.
+**Current candidate registry selection:** [152 baseline](158_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.44.md) and [manifest](../planning/current-baseline.v0.50.json). Prior sections historical; no freeze.
 
 
 ## Detailed Systems Design Package — Read Me and Execution Order
@@ -335,8 +335,12 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 
 ## Prefreeze closure candidate v0.48
 
-[Current candidate baseline](156_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.43.md) · [Remaining parent contracts](153_REMAINING_PARENT_COMPLETION_CONTRACTS_v0.1.md). 86/86 candidate parent contracts consolidated; all 86 residuals and ten PLAN gates remain open.
+[Current candidate baseline](158_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.44.md) · [Remaining parent contracts](153_REMAINING_PARENT_COMPLETION_CONTRACTS_v0.1.md). 86/86 candidate parent contracts consolidated; all 86 residuals and ten PLAN gates remain open.
 
 ## Prefreeze closure candidate v0.49
 
-[Current candidate baseline](156_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.43.md) · [Decision routing and inspector alignment](155_LEGACY_DECISION_ROUTING_AND_M9_INSPECTOR_ALIGNMENT_v0.1.md). 487 legacy pairs phase-classified; 284 same-phase references pending explicit adjudication; all ten gates open.
+[Current candidate baseline](158_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.44.md) · [Decision routing and inspector alignment](155_LEGACY_DECISION_ROUTING_AND_M9_INSPECTOR_ALIGNMENT_v0.1.md). 487 legacy pairs phase-classified; 284 same-phase references pending explicit adjudication; all ten gates open.
+
+## Prefreeze closure candidate v0.50
+
+[Current candidate baseline](158_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.44.md) · [Same-phase adjudication and staged readiness](157_SAME_PHASE_DECISION_ADJUDICATION_AND_STAGED_READINESS_v0.1.md). All 284 same-phase references candidate-adjudicated; 117 staging conflicts modeled, detailed graph integration pending; all ten gates open.
