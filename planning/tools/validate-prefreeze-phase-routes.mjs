@@ -31,7 +31,18 @@ const pins=[...baseline.registries,...baseline.historical_registries,...baseline
 const pinMap=new Map();for(const p of pins){const bytes=readFileSync(p.path);pinMap.set(p.path,createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex'));}
 const errors=validate(old,n,req,packet,baseline,pinMap);
 const repeat=JSON.stringify(errors)===JSON.stringify(validate(old,n,req,packet,baseline,pinMap));
-const mutants=[["premature_completion","COMPLETION_PHASE",x=>x.additional_direct_cases.find(c=>c.id==="RC-R-092").full_clause_completion_phase_candidate="M8"],\n["future_prerequisite","FUTURE_PREREQUISITE",x=>x.additional_direct_cases.find(c=>c.id==="RC-R-092").owner_gate_prerequisite_routes.push(x.additional_direct_cases.find(c=>c.id==="RC-R-092").later_clause_routes[0])],\n["future_rerun","RERUN_FUTURE",x=>{let r=x.earlier_owner_rerun_bindings[0];r.gate_rerun_contributors.push(r.later_regression_contributors.pop())}],\n["future_inspector","VARIANT_FUTURE",x=>{let v=x.inspector_variant_bindings.find(v=>v.later_regression_case_routes.length);v.owner_gate_case_routes.push(v.later_regression_case_routes.pop())}],\n["asset_transfer","LEASE_OR_ASSET",x=>x.inspector_variant_bindings[0].existing_asset_slot_transfer=true],\n["forged_verdict","FALSE_ACCEPTANCE",x=>x.additional_direct_cases[0].verdict="pass"],\n["registered_owner","REGISTERED_DRIFT",x=>x.existing_cases[0].owner_wp="FAKE"],\n["dropped_requirement","CASE_DRIFT",x=>x.additional_direct_cases[0].requirements=[]],\n["pin_drift","PIN_DRIFT",x=>x.inputs[0].blob="0".repeat(40)],\n["scope_overlap","SCOPE_OVERLAP",x=>x.inspector_variant_bindings[1].proposed_logical_write_scope=x.inspector_variant_bindings[0].proposed_logical_write_scope],\n["foundation_promotion","FOUNDATION_OR_DEFERRED_DRIFT",x=>x.foundation_fixture_bindings[0].verdict="pass"],\n["false_registration","FALSE_AUTHORITY",x=>x.summary.registered_authoritative_new_cases=29]];
+const mutants=[["premature_completion","COMPLETION_PHASE",x=>x.additional_direct_cases.find(c=>c.id==="RC-R-092").full_clause_completion_phase_candidate="M8"],
+["future_prerequisite","FUTURE_PREREQUISITE",x=>x.additional_direct_cases.find(c=>c.id==="RC-R-092").owner_gate_prerequisite_routes.push(x.additional_direct_cases.find(c=>c.id==="RC-R-092").later_clause_routes[0])],
+["future_rerun","RERUN_FUTURE",x=>{let r=x.earlier_owner_rerun_bindings[0];r.gate_rerun_contributors.push(r.later_regression_contributors.pop())}],
+["future_inspector","VARIANT_FUTURE",x=>{let v=x.inspector_variant_bindings.find(v=>v.later_regression_case_routes.length);v.owner_gate_case_routes.push(v.later_regression_case_routes.pop())}],
+["asset_transfer","LEASE_OR_ASSET",x=>x.inspector_variant_bindings[0].existing_asset_slot_transfer=true],
+["forged_verdict","FALSE_ACCEPTANCE",x=>x.additional_direct_cases[0].verdict="pass"],
+["registered_owner","REGISTERED_DRIFT",x=>x.existing_cases[0].owner_wp="FAKE"],
+["dropped_requirement","CASE_DRIFT",x=>x.additional_direct_cases[0].requirements=[]],
+["pin_drift","PIN_DRIFT",x=>x.inputs[0].blob="0".repeat(40)],
+["scope_overlap","SCOPE_OVERLAP",x=>x.inspector_variant_bindings[1].proposed_logical_write_scope=x.inspector_variant_bindings[0].proposed_logical_write_scope],
+["foundation_promotion","FOUNDATION_OR_DEFERRED_DRIFT",x=>x.foundation_fixture_bindings[0].verdict="pass"],
+["false_registration","FALSE_AUTHORITY",x=>x.summary.registered_authoritative_new_cases=29]];
 const negative_controls=mutants.map(([id,expected,mutate])=>{const x=JSON.parse(JSON.stringify(n));mutate(x);return{id,expected,detected:validate(old,x,req,packet,baseline,pinMap).some(s=>s.startsWith(expected+':'))}});
 console.log(JSON.stringify({errors,repeat_identical:repeat,negative_controls,freeze_authorized:false},null,2));
 if(errors.length||!repeat||negative_controls.some(x=>!x.detected))process.exitCode=1;
