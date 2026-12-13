@@ -1,0 +1,81 @@
+name: Wild Fusion planning verification
+on:
+  push:
+    branches: [main, staging]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  planning:
+    name: Clean checkout planning checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Check out exact triggering commit
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Set up Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22.16.0'
+      - name: Verify checkout and candidate baseline pins
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test -z "$(git status --porcelain)"
+          git --version
+          node --version
+          python3 --version
+          python3 - <<'PY'
+          import json, pathlib, subprocess
+          def git(*args):
+              return subprocess.check_output(['git', *args], text=True).strip()
+          m = json.loads(pathlib.Path('planning/current-baseline.v0.52.json').read_text())
+          baseline = m['baseline']
+          assert git('rev-parse', baseline) == baseline
+          refs = [r for k in ('registries', 'historical_registries', 'source_documents') for r in m[k]]
+          assert len(refs) == 553 and len({r['path'] for r in refs}) == 550
+          for r in refs:
+              p, blob = r['path'], r['blob']
+              assert git('rev-parse', f'{baseline}:{p}') == blob, (p, 'baseline mismatch')
+              assert git('rev-parse', f'HEAD:{p}') == blob, (p, 'HEAD mismatch')
+              assert git('hash-object', '--no-filters', '--', p) == blob, (p, 'working bytes mismatch')
+          print(f'PIN_VERIFICATION: {len(refs)} references, 550 unique paths, baseline={baseline}, head={git("rev-parse", "HEAD")}')
+          PY
+      - name: Run required structural suite
+        shell: bash
+        run: node planning/tools/run-prefreeze-structural-suite.v0.13.mjs
+      - name: Run pinned standalone planning tools and parse JSON
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, pathlib, subprocess
+          m = json.loads(pathlib.Path('planning/current-baseline.v0.52.json').read_text())
+          paths = sorted({r['path'] for k in ('registries', 'historical_registries', 'source_documents') for r in m[k]})
+          scripts = [p for p in paths if p.startswith('planning/tools/') and p.endswith('.mjs') and not pathlib.Path(p).name.startswith('run-prefreeze-structural-suite')]
+          assert scripts, 'no pinned standalone scripts'
+          failures = []
+          for p in scripts:
+              print(f'::group::{p}', flush=True)
+              try:
+                  result = subprocess.run(['node', p], timeout=120, check=False)
+                  if result.returncode: failures.append((p, result.returncode))
+              except subprocess.TimeoutExpired:
+                  failures.append((p, 'timeout'))
+              finally:
+                  print('::endgroup::', flush=True)
+          files = sorted(pathlib.Path('planning').rglob('*.json'))
+          for p in files:
+              try: json.loads(p.read_text())
+              except (ValueError, OSError) as e: failures.append((str(p), str(e)))
+          print(json.dumps({'standalone_scripts': len(scripts), 'json_files': len(files), 'failures': failures, 'freeze_authorized': False}))
+          if failures: raise SystemExit(1)
+          PY
+      - name: Confirm verification did not change tracked sources
+        if: always()
+        shell: bash
+        run: git diff --exit-code HEAD --
