@@ -1,6 +1,6 @@
 # Wild Fusion — Document order
 
-**Start here:** [Current candidate baseline v0.47](160_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.45.md) and [registry manifest](../planning/current-baseline.v0.51.json). No freeze.
+**Start here:** [Current candidate baseline v0.52](162_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.46.md) and [registry manifest](../planning/current-baseline.v0.52.json). No freeze.
 
 
 
@@ -102,3 +102,7 @@ See 42–43 for capability requirements and draft production DAG. No production 
 ## Prefreeze closure candidate v0.51
 
 [Current candidate baseline](160_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.45.md) · [Detailed staging and decision envelopes](159_DETAILED_DECISION_STAGING_AND_EXECUTION_CONTRACTS_v0.1.md). Detailed candidate graph 4,163 nodes; 44 decision envelopes normalized; all ten gates open.
+
+## Repair revision v0.52
+
+[Current candidate baseline](162_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.46.md) · [Termination audit](161_PLANNING_TERMINATION_AUDIT_AND_BOUNDED_FREEZE_CAMPAIGN_v0.1.md). Phase route validator syntax repaired; twenty-tool structural suite passes 20/20 standalone (single environment). All ten gates open.

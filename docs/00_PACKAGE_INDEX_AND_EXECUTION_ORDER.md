@@ -1,6 +1,6 @@
 # WILD FUSION
 
-**Current candidate registry selection:** [152 baseline](160_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.45.md) and [manifest](../planning/current-baseline.v0.51.json). Prior sections historical; no freeze.
+**Current candidate registry selection:** [162 baseline](162_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.46.md) and [manifest](../planning/current-baseline.v0.52.json). Prior sections historical; no freeze.
 
 
 ## Detailed Systems Design Package — Read Me and Execution Order
@@ -348,3 +348,7 @@ Read [v0.10 addendum](00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.10.md), [35 world/ecol
 ## Prefreeze closure candidate v0.51
 
 [Current candidate baseline](160_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.45.md) · [Detailed staging and decision envelopes](159_DETAILED_DECISION_STAGING_AND_EXECUTION_CONTRACTS_v0.1.md). Detailed candidate graph 4,163 nodes; 44 decision envelopes normalized; all ten gates open.
+
+## Repair revision v0.52
+
+[Current candidate baseline](162_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.46.md) · [Termination audit](161_PLANNING_TERMINATION_AUDIT_AND_BOUNDED_FREEZE_CAMPAIGN_v0.1.md). Phase route validator syntax repaired; twenty-tool structural suite passes 20/20 standalone (single environment). All ten gates open.

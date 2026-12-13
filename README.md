@@ -1,6 +1,6 @@
 # Wild Fusion
 
-**Current planning entry point (v0.51):** [Candidate baseline and open gates](docs/160_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.45.md) · [Pinned registry manifest](planning/current-baseline.v0.51.json). Not a production freeze.
+**Current planning entry point (v0.52):** [Candidate baseline and open gates](docs/162_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.46.md) · [Pinned registry manifest](planning/current-baseline.v0.52.json). Not a production freeze.
 
 
 
@@ -372,3 +372,7 @@ Candidate definitions only; no production lock or implementation evidence.
 ## Prefreeze closure candidate v0.51
 
 [Current candidate baseline](docs/160_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.45.md) · [Detailed staging and decision envelopes](docs/159_DETAILED_DECISION_STAGING_AND_EXECUTION_CONTRACTS_v0.1.md). Detailed candidate graph 4,163 nodes; 44 decision envelopes normalized; all ten gates open.
+
+## Repair revision v0.52
+
+[Current candidate baseline](docs/162_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.46.md) · [Termination audit](docs/161_PLANNING_TERMINATION_AUDIT_AND_BOUNDED_FREEZE_CAMPAIGN_v0.1.md). Phase route validator syntax repaired; twenty-tool structural suite passes 20/20 standalone (single environment). All ten gates open.
