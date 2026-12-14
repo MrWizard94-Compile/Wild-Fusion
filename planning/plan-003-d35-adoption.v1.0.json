@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.0",
+  "gate": "PLAN-003",
+  "work_id": "PF-03-A",
+  "review_ids": [
+    "D35-REV-1",
+    "D35-REV-2"
+  ],
+  "status": "accepted_prefreeze",
+  "preregistration_file": "planning/evidence/plan-case-06/d35-preregistration.v1.0.json",
+  "preregistration_sha256": "73f607f3ba71aeb38ccd7af70ce7984e2b1e05d843b314c5bf3b19843b7ccaff",
+  "verified_bundle_file": "planning/evidence/plan-case-06/d35-verified-bundle.v1.0.json",
+  "verified_bundle_sha256": "452ba6b51d54168399953401783fdeae673645698c65fb60922601737ac4db09",
+  "decision_id": "D-35",
+  "selected_value": "A",
+  "selected_title": "Abandoned industrial frontier",
+  "treatments_audited": {
+    "A": {
+      "file_count": 11,
+      "file_digests": {
+        "audio_analysis.json": {
+          "bytes": 2145,
+          "sha256": "8b0c0151cee4a885b04fc1a1312680ddd466718289e039c764cc01e01b34e186"
+        },
+        "master_mix.wav": {
+          "bytes": 384044,
+          "sha256": "4798c44fb4c6236648e37264f5e0a5405b133495448cb73284710e418537cb8a"
+        },
+        "provenance.json": {
+          "bytes": 1978,
+          "sha256": "696e1cdc8f7ed8666324b2dd3bc5f4bac107beb3b04fa58b65aa946e8857efb1"
+        },
+        "qsc01_terrace_day.png": {
+          "bytes": 1420566,
+          "sha256": "c30288233cb47a604dc335509c9fdb8699051fec047a1e2c2c68413f17c40e1c"
+        },
+        "qsc02_workshop_night.png": {
+          "bytes": 1736428,
+          "sha256": "921c4d46f1d03fbd35fbb27744767bf665d250f6919429863a9c69c7af3379a0"
+        },
+        "scene.glb": {
+          "bytes": 113628,
+          "sha256": "40ea5ac8e79a9d00a0f00583ab0371b2bf434cf442d0cccb26b5cc5e9ec5c9c2"
+        },
+        "stem_ambience.wav": {
+          "bytes": 384044,
+          "sha256": "5093777f0a797aefd0e5217a5e4c93dd16f9ebc07ac01b7462faed85af145076"
+        },
+        "stem_industrial_motif.wav": {
+          "bytes": 384044,
+          "sha256": "cd36ada956a0ede618e09a0fb78d2995f39db9445b6ba0069f66e8f896066b82"
+        },
+        "stem_warning_cue.wav": {
+          "bytes": 384044,
+          "sha256": "0c32cf42304432db94d60c9e77a9f9a3d4d27bc618bc57c5f1f47e0f7ebcb21d"
+        },
+        "style_sheet.png": {
+          "bytes": 195034,
+          "sha256": "c5d5065941e62d0a76ea5d9f4dfee1798c4d0cdf80c5ff4a097c8526be838209"
+        },
+        "style_sheet.svg": {
+          "bytes": 9137,
+          "sha256": "7475bbe019c3daf6dc660cc9765ec3b22073d37da70504d837006ba7a1bb0a7f"
+        }
+      },
+      "provenance_attestation": "100% original procedural 3D, SVG, and PCM WAV synthesis; zero third-party copyrighted assets",
+      "external_spend_usd": 0,
+      "audio_master_peak_dbfs": -5.07,
+      "audio_clipped_samples": 0
+    },
+    "B": {
+      "file_count": 11,
+      "file_digests": {
+        "audio_analysis.json": {
+          "bytes": 2129,
+          "sha256": "05a3a7619768fe0e0b486301a361a8a267bc5c5f7014688c5dc69a7caa75158a"
+        },
+        "master_mix.wav": {
+          "bytes": 384044,
+          "sha256": "0112acd52a7122a06cd75d5beffede4ecd304279e13a8a630ed7352554198a3e"
+        },
+        "provenance.json": {
+          "bytes": 1968,
+          "sha256": "9608300d9dacd5b46f658011b0909b822d13184a2ab14aecabfbf46a49f9c712"
+        },
+        "qsc01_terrace_day.png": {
+          "bytes": 1339451,
+          "sha256": "5ad9228acff6e36df903db7741cd421034c433d57053647751bb498b6d1651ed"
+        },
+        "qsc02_workshop_night.png": {
+          "bytes": 1734656,
+          "sha256": "ef43a70cccf3b344a45f71d29284c71eb4ad02e0eb2859991a7721cbe37e3b53"
+        },
+        "scene.glb": {
+          "bytes": 94452,
+          "sha256": "7e3818349eb531886168da7108603bc19d5f7c1e6460b49b305af914507dfd07"
+        },
+        "stem_ambience.wav": {
+          "bytes": 384044,
+          "sha256": "b62c6715ca3ae2f53223ad134c08175c8da48c4e72e831ead3e225ba65175cc0"
+        },
+        "stem_industrial_motif.wav": {
+          "bytes": 384044,
+          "sha256": "b43fb298579d76b4c2cfc9fb27dd2b421ed465df56acaf156bf1efa2487130ad"
+        },
+        "stem_warning_cue.wav": {
+          "bytes": 384044,
+          "sha256": "0c32cf42304432db94d60c9e77a9f9a3d4d27bc618bc57c5f1f47e0f7ebcb21d"
+        },
+        "style_sheet.png": {
+          "bytes": 187863,
+          "sha256": "f54aff7fb773c90c0cf17872c377843b94ca2e197905e24ce13cf51fbcadffda"
+        },
+        "style_sheet.svg": {
+          "bytes": 9139,
+          "sha256": "232c33d68b02d627edcb188aed1b6e851c0e9df8f310e34dfaa205b2dacff93c"
+        }
+      },
+      "provenance_attestation": "100% original procedural 3D, SVG, and PCM WAV synthesis; zero third-party copyrighted assets",
+      "external_spend_usd": 0,
+      "audio_master_peak_dbfs": -8.78,
+      "audio_clipped_samples": 0
+    },
+    "C": {
+      "file_count": 11,
+      "file_digests": {
+        "audio_analysis.json": {
+          "bytes": 2132,
+          "sha256": "74d8ebb817274942e8e083bd3131141583fff87fb9aebfb1fe1930de4f66e304"
+        },
+        "master_mix.wav": {
+          "bytes": 384044,
+          "sha256": "a45479cf5031b1a30d0b3498beb0c3edc9f75102bde1cd11f5bbb6288a40b823"
+        },
+        "provenance.json": {
+          "bytes": 1964,
+          "sha256": "ddcc4adf95582df48856122820a236923867d4ca7b23e41a4e5b009b9abd4cc3"
+        },
+        "qsc01_terrace_day.png": {
+          "bytes": 1406075,
+          "sha256": "aa4eb68dd208ce4ba187c4d609a5e59b5c37c26c1f2c8dfff037b5309f09469a"
+        },
+        "qsc02_workshop_night.png": {
+          "bytes": 1699457,
+          "sha256": "5663fd92f23c6d5dbc6125ab869ccef28f9f6793531a5fd4c2dd1459ced96c08"
+        },
+        "scene.glb": {
+          "bytes": 115272,
+          "sha256": "1881866ece42b18aae549720ae847d56173a0366258e6f2839c0d04f3d3d6e0f"
+        },
+        "stem_ambience.wav": {
+          "bytes": 384044,
+          "sha256": "bd7a56178eff6637be7c060d70b459dba654a26bd691bb9fa6e9c9f3d644e29b"
+        },
+        "stem_industrial_motif.wav": {
+          "bytes": 384044,
+          "sha256": "6292ee18149a0f56c7402982c6f2639ff05de7c208eeef2eab18186074f9789b"
+        },
+        "stem_warning_cue.wav": {
+          "bytes": 384044,
+          "sha256": "0c32cf42304432db94d60c9e77a9f9a3d4d27bc618bc57c5f1f47e0f7ebcb21d"
+        },
+        "style_sheet.png": {
+          "bytes": 195003,
+          "sha256": "defac3c6543eec977762074b42fa582755eec82b362e8558cf62b322e4f5ce70"
+        },
+        "style_sheet.svg": {
+          "bytes": 9145,
+          "sha256": "94e58ad2d84ae7b814863888e5c4214a266d370d8dbc9074e878551bd2467937"
+        }
+      },
+      "provenance_attestation": "100% original procedural 3D, SVG, and PCM WAV synthesis; zero third-party copyrighted assets",
+      "external_spend_usd": 0,
+      "audio_master_peak_dbfs": -5.66,
+      "audio_clipped_samples": 0
+    }
+  },
+  "evaluator_summary": {
+    "D35_REV_1": {
+      "status": "recommendation_only",
+      "recommendation": "A",
+      "scored": [
+        {
+          "id": "A",
+          "score": 71,
+          "risk": 2,
+          "cost": 2,
+          "default": true
+        },
+        {
+          "id": "B",
+          "score": 66,
+          "risk": 3,
+          "cost": 3,
+          "default": false
+        },
+        {
+          "id": "C",
+          "score": 60,
+          "risk": 4,
+          "cost": 4,
+          "default": false
+        }
+      ],
+      "excluded": [],
+      "unknown": [],
+      "authority_accepted": false,
+      "trust_boundary": "host_supplied_snapshot_verified_structure_and_bytes",
+      "dispatch_allowed": false
+    },
+    "D35_REV_2": {
+      "status": "recommendation_only",
+      "recommendation": "A",
+      "scored": [
+        {
+          "id": "A",
+          "score": 80,
+          "risk": 2,
+          "cost": 2,
+          "default": true
+        },
+        {
+          "id": "C",
+          "score": 66,
+          "risk": 3,
+          "cost": 3,
+          "default": false
+        },
+        {
+          "id": "B",
+          "score": 60,
+          "risk": 4,
+          "cost": 4,
+          "default": false
+        }
+      ],
+      "excluded": [],
+      "unknown": [],
+      "authority_accepted": false,
+      "trust_boundary": "host_supplied_snapshot_verified_structure_and_bytes",
+      "dispatch_allowed": false
+    },
+    "CONSENSUS": {
+      "status": "recommendation_only",
+      "recommendation": "A",
+      "scored": [
+        {
+          "id": "A",
+          "score": 71,
+          "risk": 2,
+          "cost": 2,
+          "default": true
+        },
+        {
+          "id": "B",
+          "score": 60,
+          "risk": 4,
+          "cost": 4,
+          "default": false
+        },
+        {
+          "id": "C",
+          "score": 60,
+          "risk": 4,
+          "cost": 4,
+          "default": false
+        }
+      ],
+      "excluded": [],
+      "unknown": [],
+      "authority_accepted": false,
+      "trust_boundary": "host_supplied_snapshot_verified_structure_and_bytes",
+      "dispatch_allowed": false
+    }
+  },
+  "independent_review": {
+    "distinct_reviewer_count": 2,
+    "reviewer_conversation_ids": [
+      "ce8331cf1cc1e1a68588ef22bb4ed47b",
+      "ca376442c982409f27e69431b3dedad8"
+    ],
+    "verdicts": [
+      {
+        "label": "D35-REV-1",
+        "id": "ce8331cf1cc1e1a68588ef22bb4ed47b",
+        "recommended_treatment": "A"
+      },
+      {
+        "label": "D35-REV-2",
+        "id": "ca376442c982409f27e69431b3dedad8",
+        "recommended_treatment": "A"
+      }
+    ],
+    "unanimous_recommendation": "A",
+    "verdict": "accepted_prefreeze"
+  },
+  "deferred_m6_craft_refinements": [
+    "Eliminate ReadablePath overlap Z-fighting near starter foot",
+    "Adjust daytime albedo of QSC-01 dish and path, and add metallic creak transient to ambience stem",
+    "Align style sheet warning caption timestamp to 4.0-6.2s matching audio synthesis and expose PrecisionPort_Output cleanly"
+  ],
+  "freeze_authorized": false
+}

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#182026"/>
+  <rect x="24" y="20" width="1232" height="76" rx="8" fill="#263238" stroke="#C6A56D" stroke-width="2"/>
+  <text x="44" y="54" fill="#C9C5B8" font-family="DejaVu Sans, sans-serif" font-size="26" font-weight="bold">WILD FUSION — TREATMENT A: ABANDONED INDUSTRIAL FRONTIER</text>
+  <text x="44" y="80" fill="#C6A56D" font-family="DejaVu Sans, sans-serif" font-size="15">PLAN-CASE-06 Comparator Sheet | Fixed 1.75m Eye Camera | Non-Color State Language | $0 Original Concept</text>
+
+  <!-- Palette Swatches -->
+  <g transform="translate(24,114)">
+    <rect width="380" height="160" rx="8" fill="#202A31" stroke="#78836A" stroke-width="1.5"/>
+    <text x="18" y="28" fill="#C9C5B8" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold">MATERIAL &amp; PALETTE LANGUAGE</text>
+    <rect x="18" y="46" width="76" height="62" rx="6" fill="#263238" stroke="#FFFFFF" stroke-width="1"/>
+    <text x="56" y="128" text-anchor="middle" fill="#C9C5B8" font-family="DejaVu Mono, monospace" font-size="13">#263238</text>
+    <rect x="108" y="46" width="76" height="62" rx="6" fill="#78836A" stroke="#FFFFFF" stroke-width="1"/>
+    <text x="146" y="128" text-anchor="middle" fill="#C9C5B8" font-family="DejaVu Mono, monospace" font-size="13">#78836A</text>
+    <rect x="198" y="46" width="76" height="62" rx="6" fill="#C6A56D" stroke="#FFFFFF" stroke-width="1"/>
+    <text x="236" y="128" text-anchor="middle" fill="#C9C5B8" font-family="DejaVu Mono, monospace" font-size="13">#C6A56D</text>
+    <rect x="288" y="46" width="76" height="62" rx="6" fill="#C9C5B8" stroke="#FFFFFF" stroke-width="1"/>
+    <text x="326" y="128" text-anchor="middle" fill="#C9C5B8" font-family="DejaVu Mono, monospace" font-size="13">#C9C5B8</text>
+  </g>
+
+  <!-- Orthographic Silhouettes -->
+  <g transform="translate(424,114)">
+    <rect width="420" height="330" rx="8" fill="#202A31" stroke="#78836A" stroke-width="1.5"/>
+    <text x="18" y="28" fill="#C9C5B8" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold">ORTHOGRAPHIC SILHOUETTES &amp; PORTS</text>
+    <!-- Player + Tool 1.8m -->
+    <rect x="42" y="72" width="32" height="32" rx="6" fill="#C9C5B8"/>
+    <rect x="30" y="110" width="56" height="72" rx="6" fill="#78836A"/>
+    <rect x="26" y="152" width="64" height="14" fill="#C6A56D"/>
+    <rect x="34" y="186" width="20" height="76" fill="#263238"/>
+    <rect x="62" y="186" width="20" height="76" fill="#263238"/>
+    <line x1="90" y1="138" x2="124" y2="104" stroke="#C6A56D" stroke-width="8" stroke-linecap="round"/>
+    <text x="72" y="294" text-anchor="middle" fill="#C9C5B8" font-family="DejaVu Sans, sans-serif" font-size="11">Player 1.8m + Tool</text>
+    <!-- Smelter with Ports -->
+    <rect x="176" y="118" width="96" height="114" rx="8" fill="#263238" stroke="#C6A56D" stroke-width="2"/>
+    <rect x="208" y="64" width="32" height="54" fill="#78836A"/>
+    <rect x="154" y="160" width="22" height="28" fill="#1AC4E0"/>
+    <polygon points="224,218 240,234 224,250 208,234" fill="#F29E1A"/>
+    <circle cx="284" cy="174" r="14" fill="#40E06B"/>
+    <text x="224" y="294" text-anchor="middle" fill="#C9C5B8" font-family="DejaVu Sans, sans-serif" font-size="11">In [Sq] · Fuel [Dia] · Out [Cir]</text>
+    <!-- POI -->
+    <rect x="348" y="74" width="20" height="188" fill="#78836A"/>
+    <rect x="324" y="96" width="68" height="14" fill="#C6A56D"/>
+    <text x="358" y="294" text-anchor="middle" fill="#C9C5B8" font-family="DejaVu Sans, sans-serif" font-size="11">POI Anchor</text>
+  </g>
+
+  <!-- 4 Non-Color-Only Machine State Badges -->
+  <g transform="translate(864,114)">
+    <rect width="392" height="330" rx="8" fill="#202A31" stroke="#78836A" stroke-width="1.5"/>
+    <text x="18" y="28" fill="#C9C5B8" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold">NON-COLOR MACHINE DIAGNOSTICS</text>
+    <!-- IDLE -->
+    <rect x="20" y="48" width="166" height="118" rx="6" fill="#151B20" stroke="#F2B826" stroke-width="2"/>
+    <polygon points="103,64 130,91 103,118 76,91" fill="#F2B826"/>
+    <text x="103" y="148" text-anchor="middle" fill="#FFFFFF" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="bold">IDLE [Diamond]</text>
+    <!-- RUNNING -->
+    <rect x="206" y="48" width="166" height="118" rx="6" fill="#151B20" stroke="#1FD9A6" stroke-width="2"/>
+    <polygon points="274,64 322,91 274,118" fill="#1FD9A6"/>
+    <text x="289" y="148" text-anchor="middle" fill="#FFFFFF" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="bold">RUNNING [Play]</text>
+    <!-- BLOCKED -->
+    <rect x="20" y="186" width="166" height="118" rx="6" fill="#151B20" stroke="#FA4D2E" stroke-width="2"/>
+    <line x1="78" y1="206" x2="128" y2="256" stroke="#FA4D2E" stroke-width="12"/>
+    <line x1="128" y1="206" x2="78" y2="256" stroke="#FA4D2E" stroke-width="12"/>
+    <text x="103" y="286" text-anchor="middle" fill="#FFFFFF" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="bold">BLOCKED [X-Mark]</text>
+    <!-- UNPOWERED -->
+    <rect x="206" y="186" width="166" height="118" rx="6" fill="#151B20" stroke="#C8D1E0" stroke-width="2"/>
+    <rect x="242" y="224" width="34" height="14" fill="#C8D1E0"/>
+    <rect x="302" y="224" width="34" height="14" fill="#C8D1E0"/>
+    <line x1="280" y1="256" x2="298" y2="206" stroke="#C8D1E0" stroke-width="10"/>
+    <text x="289" y="286" text-anchor="middle" fill="#FFFFFF" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="bold">UNPOWERED [Break]</text>
+  </g>
+
+  <!-- Specifications & Solo/Co-op Traceability -->
+  <g transform="translate(24,292)">
+    <rect width="380" height="404" rx="8" fill="#202A31" stroke="#78836A" stroke-width="1.5"/>
+    <text x="18" y="30" fill="#C9C5B8" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold">GAMEPLAY &amp; PROGRESSION CONTRACT</text>
+    <text x="18" y="62" fill="#E6ECEF" font-family="DejaVu Sans, sans-serif" font-size="11.5">Player: Canvas workwear, salvaged service belt,</text>
+    <text x="18" y="83" fill="#E6ECEF" font-family="DejaVu Sans, sans-serif" font-size="11.5">amber enamel accents</text>
+    <text x="18" y="104" fill="#E6ECEF" font-family="DejaVu Sans, sans-serif" font-size="11.5">Smelter: Squat refractory smelter + exposed</text>
+    <text x="18" y="125" fill="#E6ECEF" font-family="DejaVu Sans, sans-serif" font-size="11.5">timber/steel workbench</text>
+    <text x="18" y="146" fill="#E6ECEF" font-family="DejaVu Sans, sans-serif" font-size="11.5">Precision Cell: Enclosed graphite-steel</text>
+    <text x="18" y="167" fill="#E6ECEF" font-family="DejaVu Sans, sans-serif" font-size="11.5">precision cell with labeled service ports</text>
+    <text x="18" y="196" fill="#C6A56D" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="bold">Distant POI: Silent Relay Tower</text>
+    <text x="18" y="226" fill="#9FD3C7" font-family="DejaVu Sans, sans-serif" font-size="12">H01 Rights: 100% original procedural source ($0)</text>
+    <text x="18" y="248" fill="#9FD3C7" font-family="DejaVu Sans, sans-serif" font-size="12">H02 Readability: Shape + text + icon diagnostics</text>
+    <text x="18" y="270" fill="#9FD3C7" font-family="DejaVu Sans, sans-serif" font-size="12">H03 Progression: Zero mandatory faction/story lock</text>
+    <text x="18" y="300" fill="#C9C5B8" font-family="DejaVu Sans, sans-serif" font-size="12">Solo Path: Unclaimed terrace -> manual ore -> smelter</text>
+    <text x="18" y="322" fill="#C9C5B8" font-family="DejaVu Sans, sans-serif" font-size="12">Co-op Path: Shared ports -> belt -> precision cell</text>
+  </g>
+
+  <!-- Audio Captions & Technical Budgets -->
+  <g transform="translate(424,462)">
+    <rect width="832" height="234" rx="8" fill="#202A31" stroke="#78836A" stroke-width="1.5"/>
+    <text x="18" y="30" fill="#C9C5B8" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold">AUDIO STEMS &amp; ACCESSIBILITY CAPTIONS (8.0s @ 24kHz 16-bit PCM)</text>
+    <text x="18" y="64" fill="#E6ECEF" font-family="DejaVu Sans, sans-serif" font-size="13">Soundscape: Sparse canyon wind, hollow metallic creaks, gradual rhythmic industrial pulse</text>
+    <text x="18" y="96" fill="#9FD3C7" font-family="DejaVu Sans, sans-serif" font-size="12.5">[CAPTION 0.0-8.0s] Stem 1 (Ambience): Continuous terrace environmental bed (bandlimited noise + harmonic drone)</text>
+    <text x="18" y="124" fill="#9FD3C7" font-family="DejaVu Sans, sans-serif" font-size="12.5">[CAPTION 0.0-8.0s] Stem 2 (Industrial Motif): Tuned 110.0Hz pulse @ 88.0 BPM</text>
+    <text x="18" y="152" fill="#F2B826" font-family="DejaVu Sans, sans-serif" font-size="12.5">[CAPTION 4.0-6.5s] Stem 3 (Warning Cue): Distinct high-contrast two-tone blockage alert (paired w/ X badge)</text>
+    <text x="18" y="186" fill="#C9C5B8" font-family="DejaVu Sans, sans-serif" font-size="12.5">Zero clipping guarantee (peak &lt;= -1.5 dBFS); seamless zero-crossing loop boundary at t=0.0s / t=8.0s.</text>
+  </g>
+</svg>

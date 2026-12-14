@@ -1,0 +1,61 @@
+{
+  "variant": "B",
+  "name": "Fractured expedition",
+  "original_rights_attestation": "100% original procedural 3D, SVG, and PCM WAV synthesis; zero third-party copyrighted assets",
+  "external_spend_usd": 0,
+  "wall_seconds": 26.52,
+  "tools": {
+    "blender": "4.0.2",
+    "rsvg_convert": "2.58.0",
+    "sox": "14.4.2",
+    "python": "3.12"
+  },
+  "editable_sources": [
+    "planning/tools/generate-plan-case-06-treatments.py",
+    "planning/evidence/plan-case-06/B/style_sheet.svg",
+    "stem_*.wav"
+  ],
+  "artifacts": {
+    "scene.glb": {
+      "bytes": 94452,
+      "sha256": "7e3818349eb531886168da7108603bc19d5f7c1e6460b49b305af914507dfd07"
+    },
+    "qsc01_terrace_day.png": {
+      "bytes": 1339451,
+      "sha256": "5ad9228acff6e36df903db7741cd421034c433d57053647751bb498b6d1651ed"
+    },
+    "qsc02_workshop_night.png": {
+      "bytes": 1734656,
+      "sha256": "ef43a70cccf3b344a45f71d29284c71eb4ad02e0eb2859991a7721cbe37e3b53"
+    },
+    "style_sheet.svg": {
+      "bytes": 9139,
+      "sha256": "232c33d68b02d627edcb188aed1b6e851c0e9df8f310e34dfaa205b2dacff93c"
+    },
+    "style_sheet.png": {
+      "bytes": 187863,
+      "sha256": "f54aff7fb773c90c0cf17872c377843b94ca2e197905e24ce13cf51fbcadffda"
+    },
+    "stem_ambience.wav": {
+      "bytes": 384044,
+      "sha256": "b62c6715ca3ae2f53223ad134c08175c8da48c4e72e831ead3e225ba65175cc0"
+    },
+    "stem_industrial_motif.wav": {
+      "bytes": 384044,
+      "sha256": "b43fb298579d76b4c2cfc9fb27dd2b421ed465df56acaf156bf1efa2487130ad"
+    },
+    "stem_warning_cue.wav": {
+      "bytes": 384044,
+      "sha256": "0c32cf42304432db94d60c9e77a9f9a3d4d27bc618bc57c5f1f47e0f7ebcb21d"
+    },
+    "master_mix.wav": {
+      "bytes": 384044,
+      "sha256": "0112acd52a7122a06cd75d5beffede4ecd304279e13a8a630ed7352554198a3e"
+    },
+    "audio_analysis.json": {
+      "bytes": 2129,
+      "sha256": "05a3a7619768fe0e0b486301a361a8a267bc5c5f7014688c5dc69a7caa75158a"
+    }
+  },
+  "audio_zero_clipping": true
+}

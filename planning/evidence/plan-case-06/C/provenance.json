@@ -1,0 +1,61 @@
+{
+  "variant": "C",
+  "name": "Reclaiming wild",
+  "original_rights_attestation": "100% original procedural 3D, SVG, and PCM WAV synthesis; zero third-party copyrighted assets",
+  "external_spend_usd": 0,
+  "wall_seconds": 27.87,
+  "tools": {
+    "blender": "4.0.2",
+    "rsvg_convert": "2.58.0",
+    "sox": "14.4.2",
+    "python": "3.12"
+  },
+  "editable_sources": [
+    "planning/tools/generate-plan-case-06-treatments.py",
+    "planning/evidence/plan-case-06/C/style_sheet.svg",
+    "stem_*.wav"
+  ],
+  "artifacts": {
+    "scene.glb": {
+      "bytes": 115272,
+      "sha256": "1881866ece42b18aae549720ae847d56173a0366258e6f2839c0d04f3d3d6e0f"
+    },
+    "qsc01_terrace_day.png": {
+      "bytes": 1406075,
+      "sha256": "aa4eb68dd208ce4ba187c4d609a5e59b5c37c26c1f2c8dfff037b5309f09469a"
+    },
+    "qsc02_workshop_night.png": {
+      "bytes": 1699457,
+      "sha256": "5663fd92f23c6d5dbc6125ab869ccef28f9f6793531a5fd4c2dd1459ced96c08"
+    },
+    "style_sheet.svg": {
+      "bytes": 9145,
+      "sha256": "94e58ad2d84ae7b814863888e5c4214a266d370d8dbc9074e878551bd2467937"
+    },
+    "style_sheet.png": {
+      "bytes": 195003,
+      "sha256": "defac3c6543eec977762074b42fa582755eec82b362e8558cf62b322e4f5ce70"
+    },
+    "stem_ambience.wav": {
+      "bytes": 384044,
+      "sha256": "bd7a56178eff6637be7c060d70b459dba654a26bd691bb9fa6e9c9f3d644e29b"
+    },
+    "stem_industrial_motif.wav": {
+      "bytes": 384044,
+      "sha256": "6292ee18149a0f56c7402982c6f2639ff05de7c208eeef2eab18186074f9789b"
+    },
+    "stem_warning_cue.wav": {
+      "bytes": 384044,
+      "sha256": "0c32cf42304432db94d60c9e77a9f9a3d4d27bc618bc57c5f1f47e0f7ebcb21d"
+    },
+    "master_mix.wav": {
+      "bytes": 384044,
+      "sha256": "a45479cf5031b1a30d0b3498beb0c3edc9f75102bde1cd11f5bbb6288a40b823"
+    },
+    "audio_analysis.json": {
+      "bytes": 2132,
+      "sha256": "74d8ebb817274942e8e083bd3131141583fff87fb9aebfb1fe1930de4f66e304"
+    }
+  },
+  "audio_zero_clipping": true
+}

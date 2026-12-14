@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "gate": "PLAN-003",
+  "case_id": "PLAN-CASE-06",
+  "decision_id": "D-35",
+  "authority": "A1",
+  "preregistered_before_asset_generation": true,
+  "verifier_tool": {
+    "path": "planning/tools/verify-bound-decision-evidence.mjs",
+    "blob": "97c44cc89f731004061e8c7ad0d3f3a809da20d1",
+    "self_test_exit_code": 0,
+    "semantics": "content-addressed SHA-256 canonical-JSON decision evidence and independent review verifier"
+  },
+  "options": ["A", "B", "C"],
+  "option_definitions": {
+    "A": "Abandoned industrial frontier (docs/22, docs/49) — conifer terrace, silent relay ridge POI, canvas workwear + amber enamel, squat refractory smelter + graphite steel precision cell, palette #263238/#78836A/#C6A56D/#C9C5B8",
+    "B": "Fractured expedition (docs/22, docs/49) — expedition cargo modules, fractured logistics terminal POI, safety-patched utility suit, standardized modular assembly, palette #29323C/#ACAD9F/#D7B34B/#55778C",
+    "C": "Reclaiming wild (docs/22, docs/49) — botanical reclamation, old elevated waterworks POI, weatherproof field suit with survey rig, elevated sealed housing, palette #263C37/#72856D/#B3A184/#D9D2B8"
+  },
+  "hard_gates": ["H01", "H02", "H03"],
+  "hard_gate_definitions": {
+    "H01": "Original assets & verifiable provenance: every 3D/2D/audio/source artifact resolves to editable source (.svg/.py/.wav), SHA-256 hash, tool version, $0 spend, and 100% original rights clearance",
+    "H02": "Industrial readability: two independently invoked reviewers inspect QSC-01 (terrace day), QSC-02 (workshop night), and style sheets and unambiguously identify starter path, starter ore, player+tool silhouette, input/fuel/output machine ports, POI, and all 4 non-color-only state badges (idle, running, blocked, unpowered)",
+    "H03": "No mandatory narrative/faction gate & solo/coop viability: zero required scripted story beats, zero faction-locked progression, and intact solo + co-op paths"
+  },
+  "criteria": [
+    {
+      "id": "C01",
+      "name": "Distinctiveness",
+      "weight": 30,
+      "min_score": 3,
+      "scale": "integer 0..5",
+      "anchors": {
+        "0": "Generic copied tropes or indistinguishable from stock kits",
+        "1": "Minimal differentiation; muddled silhouettes or muddy palette",
+        "2": "Partially recognizable theme with derivative visual/audio clichés",
+        "3": "Clear original frontier/expedition/ecological identity with distinct POI and audio motif",
+        "4": "Memorable unmistakable silhouette, palette separation, and non-generic industrial character",
+        "5": "Iconic, cohesive identity with zero generic clutter across every scene and audio layer"
+      }
+    },
+    {
+      "id": "C02",
+      "name": "gameplay_fit",
+      "weight": 30,
+      "min_score": 3,
+      "scale": "integer 0..5",
+      "anchors": {
+        "0": "Affordances hidden or obstructed; fails navigation or state readability",
+        "1": "Major navigation or port identification ambiguities",
+        "2": "Some ports or warning cues ambiguous without external explanation",
+        "3": "Starter path, ore outcrop, ports, states, and solo/coop paths all readable at first glance",
+        "4": "Fast unmistakable day/night diagnostic readability, strong silhouette separation, clear warning audio balance",
+        "5": "Zero-friction industrial legibility across every camera distance, lighting mode, and accessibility badge"
+      }
+    },
+    {
+      "id": "C03",
+      "name": "coherence",
+      "weight": 25,
+      "min_score": 3,
+      "scale": "integer 0..5",
+      "anchors": {
+        "0": "Conflicting styles, broken palette harmony, clashing audio",
+        "1": "Weak visual or acoustic connection between architecture, character, and UI",
+        "2": "Partially aligned palette/materials with noticeable day/night or audio drift",
+        "3": "Consistent material/palette/audio grammar across QSC-01, QSC-02, style sheet, and WAV stems",
+        "4": "Strong unified industrial design language linking props, armor/suit, machines, UI, and soundscape",
+        "5": "Seamless cross-medium unity across 3D lighting, 2D iconography, and acoustic cues"
+      }
+    },
+    {
+      "id": "C04",
+      "name": "production_feasibility",
+      "weight": 15,
+      "min_score": 3,
+      "scale": "integer 0..5",
+      "anchors": {
+        "0": "Unbounded bespoke sculpt/VFX dependency or non-editable binary artifacts",
+        "1": "Excessive manual asset variance blocking modular kit reuse",
+        "2": "Moderate kit complexity; editable source partial or heavy draw-call/polygon bloat",
+        "3": "Clean modular low/mid-poly primitives, procedural/editable SVG/WAV sources, bounded pipeline yield",
+        "4": "High modular reuse across kits/machines with crisp LODs, clean sockets, and fast headless regeneration",
+        "5": "Optimal modular industrial kit architecture minimizing content cost while preserving unmistakable style"
+      }
+    }
+  ],
+  "fixed_comparator_workload": {
+    "camera_eye_height_m": 1.75,
+    "image_resolution": "1280x720",
+    "audio_sample_rate_hz": 24000,
+    "audio_bit_depth": 16,
+    "audio_duration_s": 8.0,
+    "identical_layout_objects": [
+      "terraced_ridge_terrain",
+      "readable_path_to_ore",
+      "starter_ore_outcrop",
+      "shelter_and_bench",
+      "starter_smelter_with_3_ports",
+      "advanced_precision_cell_with_service_ports",
+      "player_1_8m_silhouette_with_hand_tool",
+      "distant_ridge_poi",
+      "four_diagnostic_state_panels_idle_running_blocked_unpowered"
+    ]
+  },
+  "resource_ceiling": {
+    "external_spend_usd": 0,
+    "max_wall_seconds_per_treatment": 300
+  },
+  "registered_default_option": "A",
+  "tie_break_order": ["highest_weighted_score", "lowest_lifecycle_risk", "lowest_cost_rework", "registered_default_option_A", "lexical_option_id"]
+}

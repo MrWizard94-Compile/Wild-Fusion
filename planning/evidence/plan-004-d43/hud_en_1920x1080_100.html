@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<title>Wild Fusion UI Localization Fixture (en-US 100% hud_inspector)</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #141c21; color: #e8eef2; font-family: "DejaVu Sans", sans-serif; width: 100vw; height: 100vh; overflow: hidden; }
+  .viewport { padding: 8px; transform: scale(1); transform-origin: top left; width: 100vw; height: 100vh; display: grid; grid-template-rows: auto 1fr auto; gap: 6px; }
+  .hud-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; background: #1d2930; padding: 6px; border: 1px solid #78836a; border-radius: 5px; }
+  .loc-box { padding: 4px 6px; background: #263238; border: 1px solid #4c5a50; border-radius: 4px; font-size: 10.5px; line-height: 1.25; overflow-wrap: anywhere;  }
+  .main-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; min-height: 0; }
+  .panel { background: #1d2930; border: 1px solid #c6a56d; border-radius: 5px; padding: 6px; display: flex; flex-direction: column; gap: 5px; min-height: 0; }
+  .panel h2 { margin: 0 0 2px 0; font-size: 11px; color: #c6a56d; text-transform: uppercase; letter-spacing: 0.03em; }
+  .badge { border-left: 3px solid #c6a56d; }
+  .footer-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  #layout-metrics { display: none; }
+</style>
+</head>
+<body>
+<div class="viewport" id="root">
+  <div class="hud-top">
+    <div class="loc-box">Health: 100/100</div>
+    <div class="loc-box">Stamina: 100/100</div>
+    <div class="loc-box">Hydration: 88%</div>
+    <div class="loc-box">Nutrition: 92%</div>
+    <div class="loc-box">Grid Supply 120 kW / Demand 95 kW</div>
+    <div class="loc-box">Server Policy: Cooperative PvE — Core Protected</div>
+  </div>
+  <div class="main-grid">
+    <div class="panel">
+      <h2>Factory Diagnostics (1/2)</h2>
+      <div class="loc-box badge">[◆] IDLE — Waiting for valid recipe or input stock</div>
+      <div class="loc-box badge">[▶] RUNNING — Cycle 64% (2.2s remaining)</div>
+      <div class="loc-box badge">[✕] BLOCKED — Output slot full; clear belt or add depot</div>
+      <div class="loc-box badge">[⚡/] UNPOWERED — Connect generator grid (needs 40 kW)</div>
+    </div>
+    <div class="panel">
+      <h2>Factory Diagnostics (2/2)</h2>
+      <div class="loc-box badge">[□] NO INPUT — Missing Iron Ore in input hopper</div>
+      <div class="loc-box badge">[⊘] ACCESS DENIED — Role lacks configure capability</div>
+      <div class="loc-box">Input Port [Square]</div>
+      <div class="loc-box">Fuel Port [Diamond] | Output Chute [Circle]</div>
+    </div>
+    <div class="panel">
+      <h2>Construction</h2>
+      <div class="loc-box">Press [E] to Inspect Smelter #1</div>
+      <div class="loc-box">Placement Valid — Snap Locked (4 deg)</div>
+      <div class="loc-box">Placement Blocked — Overlaps existing structure</div>
+      <div class="loc-box">Support Insufficient — Reinforce foundation frame</div>
+    </div>
+  </div>
+  <div class="footer-bar">
+    <div class="loc-box">[Warning Cue] Conveyor output buffer full at Sector B</div>
+    <div class="loc-box">Offline Digest: 3 completed builds, 0 perimeter breaches</div>
+  </div>
+</div>
+<pre id="layout-metrics"></pre>
+<script>
+  const vw = document.documentElement.clientWidth;
+  const vh = document.documentElement.clientHeight;
+  const boxes = [...document.querySelectorAll('.loc-box')];
+  const panels = [...document.querySelectorAll('.panel, .hud-top, .footer-bar')];
+  const overflows = [];
+  for (const el of boxes) {
+    if (el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1) {
+      overflows.push({ kind: 'box_scroll', text: el.textContent.slice(0, 48), sw: el.scrollWidth, cw: el.clientWidth, sh: el.scrollHeight, ch: el.clientHeight });
+    }
+    const r = el.getBoundingClientRect();
+    if (r.right > vw + 1 || r.bottom > vh + 1 || r.left < -1 || r.top < -1) {
+      overflows.push({ kind: 'box_clip', text: el.textContent.slice(0, 48), right: Math.round(r.right), vw, bottom: Math.round(r.bottom), vh });
+    }
+  }
+  for (const el of panels) {
+    if (el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1) {
+      overflows.push({ kind: 'panel_scroll', cls: el.className, sw: el.scrollWidth, cw: el.clientWidth, sh: el.scrollHeight, ch: el.clientHeight });
+    }
+  }
+  const root = document.getElementById('root');
+  const rootOverflow = root.scrollHeight > root.clientHeight + 1 || root.scrollWidth > root.clientWidth + 1;
+  if (rootOverflow) {
+    overflows.push({ kind: 'root_scroll', sw: root.scrollWidth, cw: root.clientWidth, sh: root.scrollHeight, ch: root.clientHeight });
+  }
+  document.getElementById('layout-metrics').textContent = JSON.stringify({
+    locale: 'en-US',
+    screen: 'hud_inspector',
+    scalePct: 100,
+    viewport: vw + 'x' + vh,
+    boxesChecked: boxes.length,
+    panelsChecked: panels.length,
+    overflowCount: overflows.length,
+    overflows
+  });
+</script>
+</body>
+</html>

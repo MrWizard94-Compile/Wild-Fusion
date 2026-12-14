@@ -1,0 +1,487 @@
+{
+  "schema_version": "1.0",
+  "decision_id": "D-35",
+  "gate": "PLAN-003",
+  "preregistration_sha256": "73f607f3ba71aeb38ccd7af70ce7984e2b1e05d843b314c5bf3b19843b7ccaff",
+  "independent_reviewers": [
+    {
+      "label": "D35-REV-1",
+      "conversation_id": "ce8331cf1cc1e1a68588ef22bb4ed47b",
+      "hard_gates": {
+        "A": {
+          "H01": "pass",
+          "H02": "pass",
+          "H03": "pass"
+        },
+        "B": {
+          "H01": "pass",
+          "H02": "pass",
+          "H03": "pass"
+        },
+        "C": {
+          "H01": "pass",
+          "H02": "pass",
+          "H03": "pass"
+        }
+      },
+      "scores": {
+        "A": {
+          "C01": 3,
+          "C02": 4,
+          "C03": 4,
+          "C04": 3
+        },
+        "B": {
+          "C01": 4,
+          "C02": 3,
+          "C03": 3,
+          "C04": 3
+        },
+        "C": {
+          "C01": 3,
+          "C02": 3,
+          "C03": 3,
+          "C04": 3
+        }
+      },
+      "tie_break": {
+        "A": {
+          "lifecycle_risk": 2,
+          "cost_rework": 2
+        },
+        "B": {
+          "lifecycle_risk": 3,
+          "cost_rework": 3
+        },
+        "C": {
+          "lifecycle_risk": 4,
+          "cost_rework": 4
+        }
+      },
+      "recommended_treatment": "A",
+      "summary": "A (71/100 weighted) leads on combined day/night readability, WCAG AAA style-sheet contrast, silhouette coherence, and lowest rework (2/2), avoiding B WCAG text failure (2.73:1/3.06:1) & night POI fade and C BioCanopy_3 crowding & 3D/spec gaps."
+    },
+    {
+      "label": "D35-REV-2",
+      "conversation_id": "ca376442c982409f27e69431b3dedad8",
+      "hard_gates": {
+        "A": {
+          "H01": "pass",
+          "H02": "pass",
+          "H03": "pass"
+        },
+        "B": {
+          "H01": "pass",
+          "H02": "pass",
+          "H03": "pass"
+        },
+        "C": {
+          "H01": "pass",
+          "H02": "pass",
+          "H03": "pass"
+        }
+      },
+      "scores": {
+        "A": {
+          "C01": 4,
+          "C02": 4,
+          "C03": 4,
+          "C04": 4
+        },
+        "B": {
+          "C01": 3,
+          "C02": 3,
+          "C03": 3,
+          "C04": 3
+        },
+        "C": {
+          "C01": 4,
+          "C02": 3,
+          "C03": 3,
+          "C04": 3
+        }
+      },
+      "tie_break": {
+        "A": {
+          "lifecycle_risk": 2,
+          "cost_rework": 2
+        },
+        "B": {
+          "lifecycle_risk": 4,
+          "cost_rework": 4
+        },
+        "C": {
+          "lifecycle_risk": 3,
+          "cost_rework": 3
+        }
+      },
+      "recommended_treatment": "A",
+      "summary": "A (80/100 weighted) leads cleanly on unobstructed relay skyline, WCAG AAA style sheet (7.62:1-12.25:1), aligned POI Anchor diagram, clean warning headroom, and lowest rework (2/2)."
+    }
+  ],
+  "evaluator_runs": {
+    "D35_REV_1": {
+      "result": {
+        "status": "recommendation_only",
+        "recommendation": "A",
+        "scored": [
+          {
+            "id": "A",
+            "score": 71,
+            "risk": 2,
+            "cost": 2,
+            "default": true
+          },
+          {
+            "id": "B",
+            "score": 66,
+            "risk": 3,
+            "cost": 3,
+            "default": false
+          },
+          {
+            "id": "C",
+            "score": 60,
+            "risk": 4,
+            "cost": 4,
+            "default": false
+          }
+        ],
+        "excluded": [],
+        "unknown": [],
+        "authority_accepted": false,
+        "trust_boundary": "host_supplied_snapshot_verified_structure_and_bytes",
+        "dispatch_allowed": false
+      },
+      "trust": {
+        "snapshot_hash": "08517fcc4ad71323e821a85193d783cac421a89cf883b616548ee4630a9fb778",
+        "expected_decision": "D-35",
+        "expected_gate": "PLAN-003"
+      },
+      "procedure_hash": "253b6c0ea08a0f97bffdab454c52460003dbc8fe1b03b0cad590f157842566b2",
+      "objects_count": 79
+    },
+    "D35_REV_2": {
+      "result": {
+        "status": "recommendation_only",
+        "recommendation": "A",
+        "scored": [
+          {
+            "id": "A",
+            "score": 80,
+            "risk": 2,
+            "cost": 2,
+            "default": true
+          },
+          {
+            "id": "C",
+            "score": 66,
+            "risk": 3,
+            "cost": 3,
+            "default": false
+          },
+          {
+            "id": "B",
+            "score": 60,
+            "risk": 4,
+            "cost": 4,
+            "default": false
+          }
+        ],
+        "excluded": [],
+        "unknown": [],
+        "authority_accepted": false,
+        "trust_boundary": "host_supplied_snapshot_verified_structure_and_bytes",
+        "dispatch_allowed": false
+      },
+      "trust": {
+        "snapshot_hash": "5c00d36227201f593a6d2b2b5472281eee4607a0bfb2bfb19a3a3674ae63d898",
+        "expected_decision": "D-35",
+        "expected_gate": "PLAN-003"
+      },
+      "procedure_hash": "253b6c0ea08a0f97bffdab454c52460003dbc8fe1b03b0cad590f157842566b2",
+      "objects_count": 79
+    },
+    "CONSENSUS": {
+      "result": {
+        "status": "recommendation_only",
+        "recommendation": "A",
+        "scored": [
+          {
+            "id": "A",
+            "score": 71,
+            "risk": 2,
+            "cost": 2,
+            "default": true
+          },
+          {
+            "id": "B",
+            "score": 60,
+            "risk": 4,
+            "cost": 4,
+            "default": false
+          },
+          {
+            "id": "C",
+            "score": 60,
+            "risk": 4,
+            "cost": 4,
+            "default": false
+          }
+        ],
+        "excluded": [],
+        "unknown": [],
+        "authority_accepted": false,
+        "trust_boundary": "host_supplied_snapshot_verified_structure_and_bytes",
+        "dispatch_allowed": false
+      },
+      "trust": {
+        "snapshot_hash": "a64a8dfc64a7366aeb520c9b9408c0c9dca531962d3f553b3eb42728131d9a1b",
+        "expected_decision": "D-35",
+        "expected_gate": "PLAN-003"
+      },
+      "contract": {
+        "id": "D-35",
+        "authority": "A2",
+        "value_gates": [
+          "PLAN-003"
+        ],
+        "source_gate": "PLAN-003",
+        "phase_class": "prefreeze_value_and_contract",
+        "criteria": [
+          {
+            "id": "C01",
+            "weight": 30
+          },
+          {
+            "id": "C02",
+            "weight": 30
+          },
+          {
+            "id": "C03",
+            "weight": 25
+          },
+          {
+            "id": "C04",
+            "weight": 15
+          }
+        ],
+        "default_option": "A"
+      },
+      "run": {
+        "decision": "D-35",
+        "procedure_hash": "270034273453bf867ae810909c50a2ec64b21ff800c1c215a4085857075d6587",
+        "fixture_hash": "eb9ad230c5b383fed134c9c5064206599a4c7e7c8cf649893ef30e47f7344daf",
+        "rubric_hash": "b638b88c2587ed336d47c344d11ddb006fba7cec9cbb6ab4c39a5fc030d61b2f",
+        "budget_hash": "0e7c14b4bb4376ec92ee06a2d0e648e669a39a802b9148bbc1228ef8e8a8596e",
+        "scope_hash": "e7fdf02c140ddadc075d74efe391b8deb99646792cc56465ef03f471659fb325",
+        "preregistration_receipt": "05f62db77c42065fa3856ccf152f02580e709bfd43e4c97b22d3ee44812ced32",
+        "expected_options": [
+          "A",
+          "B",
+          "C"
+        ],
+        "expected_gates": [
+          "H01",
+          "H02",
+          "H03"
+        ],
+        "registered_default_option": "A",
+        "options": [
+          {
+            "id": "A",
+            "gates": [
+              {
+                "id": "H01",
+                "verdict": "pass",
+                "evidence": "bf75bc4cd95233a7381235e4b82fb0f56094921fd9ded50da425bdc307a35b08",
+                "independent_review": "4be8eec686629e01c8767afd76f625e3d0177c009fc88210c4d4a9ee597198ac"
+              },
+              {
+                "id": "H02",
+                "verdict": "pass",
+                "evidence": "5cd834e8eee6f785caff1f301f27c141dcf081a2c7585f08d26b682b466d0f2c",
+                "independent_review": "6f7d07c9a9b95990d885db51404161347cd53f026603d504408588864af7cb50"
+              },
+              {
+                "id": "H03",
+                "verdict": "pass",
+                "evidence": "cf21ac04ce861b0babf7ae4322c2578619026ba2cc8dc81db9d4e6a77554275f",
+                "independent_review": "ea8dcc3911a399eab90281b0f3fad06c719dfe59e7ebe52a7a7b3767bff7ae27"
+              }
+            ],
+            "scores": [
+              {
+                "id": "C01",
+                "value": 3,
+                "evidence": "2e562834d8c1259e3478afa90c9d45eddf2924e15628f8dffdf6268fa9e1c766",
+                "independent_review": "7cabe1ae274ef7cb480e26da143923434c58ad28bfe0262478e4f6d5aa31e2dd"
+              },
+              {
+                "id": "C02",
+                "value": 4,
+                "evidence": "0c6e2f9d675e06d6f337eba75d43e087ecb480d3a956895437a8df41a854f135",
+                "independent_review": "40c2ad7aa7b66c17e9b08ec7b9e0b2504dd0b3b7f75a83d163ff9827a664f355"
+              },
+              {
+                "id": "C03",
+                "value": 4,
+                "evidence": "12b6efddd182debe9a28dcaf908504dfe95aaae1b84ec5d3c3650fc5c3659101",
+                "independent_review": "55ecd1739729387b38e8944b97d9c26752d929cf359d331eb03237b8bb63d7be"
+              },
+              {
+                "id": "C04",
+                "value": 3,
+                "evidence": "c39dfad4248a06d6e19df08e0daf5f912fc4284db0be6471b85d56ae72a8c5cf",
+                "independent_review": "00850c54b2b005cbadc385c97fc3d8349b62beeb84bd3507052cc25f6605fb26"
+              }
+            ],
+            "lifecycle_risk": 2,
+            "cost_rework": 2,
+            "tie_evidence": "811f8996272b6b25f3638ad202098a5f53e44d63c31d666697e2c2767cfc5964",
+            "tie_review": "a7c554ef204e6c8a147393f8f811c962a6b4c6cd01b8c4ea661907b1ce0c71b7"
+          },
+          {
+            "id": "B",
+            "gates": [
+              {
+                "id": "H01",
+                "verdict": "pass",
+                "evidence": "ed4221567574a77a300be39ea857bef350df8f8459d8aa0b1475fda62a861596",
+                "independent_review": "4d528811c9f0078e421191daad2681ae7f6674a1fef70ac8c8dba9c896d04570"
+              },
+              {
+                "id": "H02",
+                "verdict": "pass",
+                "evidence": "d02f8a6f2ac2f10e2e06f44c0b6de65ca441093044d43c203f21edb1a967f131",
+                "independent_review": "5ef265697ea5b8c39ce3f46353f77a8e1eb4c400afb6854c056740085638898e"
+              },
+              {
+                "id": "H03",
+                "verdict": "pass",
+                "evidence": "299412db52d118b1b460fd41916afb3920cb9d87e974b86d0ab0f25d24eab232",
+                "independent_review": "9d942c95ed99fa02915d591c817bba8e24c27ffc662eaccaa2217497bae9024c"
+              }
+            ],
+            "scores": [
+              {
+                "id": "C01",
+                "value": 3,
+                "evidence": "d8a44df8e187d2b975bed11786ec82298a644ed29637a2ca8c3c415f72401900",
+                "independent_review": "85b6c70153fca2871a689d6857ae431d5bc78fd295d99335fa06c09157bd9f5b"
+              },
+              {
+                "id": "C02",
+                "value": 3,
+                "evidence": "a58be31e460f728de1efad27e4631f6493790347f5e201b361904ae50e4896bd",
+                "independent_review": "26984b606a37dd48ad209dfc9d50fcf4753f31da2b75f97482f0b2e0d0007b7e"
+              },
+              {
+                "id": "C03",
+                "value": 3,
+                "evidence": "5091ce835e6cddb20d2392a84d130a60e66b8f722dd5ed41aa59e42833f7c82b",
+                "independent_review": "2d1a1fad7eeef87d87f7192ad15207c258ecfff8920b5aa405d7c7aecc161bf2"
+              },
+              {
+                "id": "C04",
+                "value": 3,
+                "evidence": "28d7d6605436a356fd92a4f0bda3c21ffea7d15bce9b995ea0c5f1788b3d63b0",
+                "independent_review": "53ce2f50b4226108b4e59d98db4138d494b11f3d27e65054b08b43edbcf98839"
+              }
+            ],
+            "lifecycle_risk": 4,
+            "cost_rework": 4,
+            "tie_evidence": "9f819bdd2278cd93591a926a2fcfbb156759a84e5e46c1b5f12193d429c60002",
+            "tie_review": "0b31d424129ba81d1da02f9ae6453120c5fe742692c52adc9c1642ba07cd70a7"
+          },
+          {
+            "id": "C",
+            "gates": [
+              {
+                "id": "H01",
+                "verdict": "pass",
+                "evidence": "101891ee116d8a006f0ffbb10961be27d2518ac384ad9317e67796e86636fd89",
+                "independent_review": "80611f471f268b2e35fee346b06d9493c37fc4b46568645553ad54983b00aa4b"
+              },
+              {
+                "id": "H02",
+                "verdict": "pass",
+                "evidence": "3686ad90bf303ef2b9580a20c475c5a325e2a9ccd459fcbfd13a5db284013e0e",
+                "independent_review": "9931be77515a48b0b0b1d4d0927baf605435f5cec03c3ff863d42def8644a697"
+              },
+              {
+                "id": "H03",
+                "verdict": "pass",
+                "evidence": "d122894a2af1b0961554df6c747b1a48b40c8d2e1b62975bf2b00fdc9a8a401f",
+                "independent_review": "b46a0c7d139cfcc436cfe22717839e1aa5862335e28f5130c31108cdb2d2966d"
+              }
+            ],
+            "scores": [
+              {
+                "id": "C01",
+                "value": 3,
+                "evidence": "24042df4a852eeb989bf93b61549d4677700e2601bf189a801c68ab2519c1f1e",
+                "independent_review": "41aaad2b8b0c2b5cb5dd772d446d26a19be0cc3343b0b1afe816908a0b3d1c67"
+              },
+              {
+                "id": "C02",
+                "value": 3,
+                "evidence": "af3ac32741d9c124e99e3b4dbacecffbce59b73f08a933c1477055fce0d57eb9",
+                "independent_review": "ede3c72d09cb4d58ed305926e10b3c7500f7b07e8795c0be1387de0f285a43e9"
+              },
+              {
+                "id": "C03",
+                "value": 3,
+                "evidence": "609cfbe96f7ab82f911abfe9e2ec2e70e29726bdc512f8971997d5aae7f3a354",
+                "independent_review": "469cce2cd7a1dacf38e4a944b66284b000977e31408afa4d438973f880fa9073"
+              },
+              {
+                "id": "C04",
+                "value": 3,
+                "evidence": "2ba29f238cc54aaf4cb61fac75a1f0f8f685b8539ec05d9471d6946c4041463e",
+                "independent_review": "8cad535e82d6c2df2e3e75f9fe74cef9e2efb9073d24fb126ca6cd845fca1c3e"
+              }
+            ],
+            "lifecycle_risk": 4,
+            "cost_rework": 4,
+            "tie_evidence": "74c88e8d181e5b58cbf50bdef8df950e0f3a186ce0aee085fdce6f62965d7308",
+            "tie_review": "098f0a4a48620cbcdf7d15a394fdd3d5b356b3f9c0ba1569562ddec659891228"
+          }
+        ]
+      },
+      "objects_count": 79
+    }
+  },
+  "negative_controls": {
+    "total": 5,
+    "detected": 5,
+    "cases": [
+      {
+        "id": "tampered_criterion_score_rejected",
+        "detected": true,
+        "reason": "evidence_scope_or_value"
+      },
+      {
+        "id": "self_review_actor_equals_reviewer_rejected",
+        "detected": true,
+        "reason": "object_digest_mismatch"
+      },
+      {
+        "id": "missing_hard_gate_rejected",
+        "detected": true,
+        "reason": "hard_gate_inventory_mismatch"
+      },
+      {
+        "id": "stale_procedure_hash_rejected",
+        "detected": true,
+        "reason": "procedure_inventory_mismatch"
+      },
+      {
+        "id": "missing_treatment_option_rejected",
+        "detected": true,
+        "reason": "procedure_inventory_mismatch"
+      }
+    ]
+  },
+  "freeze_authorized": false
+}

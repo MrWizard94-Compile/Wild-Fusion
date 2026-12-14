@@ -1,0 +1,627 @@
+{
+  "schema_version": "1.0",
+  "gate": "PLAN-008",
+  "work_id": "PF-08-A",
+  "review_id": "PF-08-B",
+  "status": "accepted_prefreeze",
+  "source_pins": {
+    "work_packages_v0_1_sha256": "d156b16b8e6b0540ac5832cc2f4ff1da5a33eadbd6a5da0f569485a1bf81a976",
+    "normalized_outputs_v0_2_sha256": "efe5a02b0d9ed394cbde87763821007e78f72e8b9ec65a1c63b7d17049e0fc75",
+    "obligation_packet_index_v0_1_sha256": "7257ae7b41a6e10a0e2d87d636af11a38904b5df95439d3e0f16ca2829a06352",
+    "deep_execution_graph_v0_3_sha256": "f94bb66e5f0e55ec74bcf60b075829b5ebe9bb5554cda3c5add766d904ea4536",
+    "adopted_requirements_v1_0_sha256": "74a1d4aaaa7486fbacd7a86c335336a1c8067af96b8664029da6cab123cc3329",
+    "adopted_decision_contracts_v1_0_sha256": "c16c1041a0ffcf176cb4e903b4bc4d5e12b8bcfeaed392f5c51c44f0a4ace921",
+    "adopted_verification_contracts_v1_0_sha256": "bb2e3ea3bc87d586c01c30b71db8b6f83233785d3375701c22a5ae586c2f32f8",
+    "cap01_16_probe_results_v1_0_sha256": "f0ab5922f34583ee10e09bda929cb34a8ebba6d213a31223cbea30d504aae141"
+  },
+  "counts": {
+    "work_packages": 86,
+    "normalized_outputs": 211,
+    "accepted_outputs": 0,
+    "obligation_packet_rows": 1086,
+    "obligation_parents": 86,
+    "active_write_leases": 0,
+    "deep_graph_nodes": 813,
+    "deep_graph_edges": 1782,
+    "deep_graph_ready": 0,
+    "ready_before_freeze": 0,
+    "adopted_requirements": 173,
+    "adopted_decisions": 44,
+    "prefreeze_values_accepted": 5,
+    "test_families": 41,
+    "verification_cases": 126,
+    "m0_m1_entry_packages": 6,
+    "m0_m1_obligation_rows": 24,
+    "m0_m1_outputs": 15
+  },
+  "capability_authority_summary": {
+    "pa03_bounded_capabilities": [
+      "CAP-04",
+      "CAP-12",
+      "CAP-15"
+    ],
+    "cap16_disposition": "blocked_awaiting_explicit_authority",
+    "external_spend_usd": 0
+  },
+  "m0_m1_entry_packets": [
+    {
+      "wp_id": "WP-000",
+      "milestone": "M0",
+      "role": "producer",
+      "name": "Activate frozen production baseline",
+      "depends_on": [],
+      "work_review_packets": [
+        {
+          "id": "AP-000-01-A",
+          "kind": "implementation_slice",
+          "deliverable": "activation receipt",
+          "depends_on": [],
+          "capabilities": [
+            "CAP-01",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "production/governance/"
+          ],
+          "actual_write_lease": null
+        },
+        {
+          "id": "AP-000-01-B",
+          "kind": "independent_verification_slice",
+          "deliverable": "Independent verification of activation receipt",
+          "depends_on": [
+            "AP-000-01-A"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "evidence/architecture-planning/AP-000-01/"
+          ],
+          "actual_write_lease": null
+        },
+        {
+          "id": "AP-000-02-A",
+          "kind": "implementation_slice",
+          "deliverable": "execution lease and integration protocol",
+          "depends_on": [],
+          "capabilities": [
+            "CAP-01",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "production/governance/"
+          ],
+          "actual_write_lease": null
+        },
+        {
+          "id": "AP-000-02-B",
+          "kind": "independent_verification_slice",
+          "deliverable": "Independent verification of execution lease and integration protocol",
+          "depends_on": [
+            "AP-000-02-A"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "evidence/architecture-planning/AP-000-02/"
+          ],
+          "actual_write_lease": null
+        }
+      ],
+      "normalized_output_ids": [
+        "WP-000/OUT-01",
+        "WP-000/OUT-02",
+        "WP-000/OUT-03"
+      ],
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14"
+      ],
+      "pa03_capabilities": [],
+      "workstation_pa03_bound": false,
+      "ready_before_freeze": false,
+      "status": "adopted_prefreeze_blocked_awaiting_director_freeze"
+    },
+    {
+      "wp_id": "WP-101",
+      "milestone": "M1",
+      "role": "engineer",
+      "name": "Pinned build toolchain and workspace",
+      "depends_on": [
+        "WP-000"
+      ],
+      "work_review_packets": [
+        {
+          "id": "AP-101-01-A",
+          "kind": "implementation_slice",
+          "deliverable": "candidate build/dependency lock",
+          "depends_on": [],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "toolchain/",
+            "build/"
+          ],
+          "actual_write_lease": null
+        },
+        {
+          "id": "AP-101-01-B",
+          "kind": "independent_verification_slice",
+          "deliverable": "Independent verification of candidate build/dependency lock",
+          "depends_on": [
+            "AP-101-01-A"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "evidence/architecture-planning/AP-101-01/"
+          ],
+          "actual_write_lease": null
+        },
+        {
+          "id": "AP-101-02-A",
+          "kind": "implementation_slice",
+          "deliverable": "workspace and clean runner adapter",
+          "depends_on": [],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "toolchain/",
+            "build/"
+          ],
+          "actual_write_lease": null
+        },
+        {
+          "id": "AP-101-02-B",
+          "kind": "independent_verification_slice",
+          "deliverable": "Independent verification of workspace and clean runner adapter",
+          "depends_on": [
+            "AP-101-02-A"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "evidence/architecture-planning/AP-101-02/"
+          ],
+          "actual_write_lease": null
+        }
+      ],
+      "normalized_output_ids": [
+        "WP-101/OUT-01",
+        "WP-101/OUT-02",
+        "WP-101/OUT-03"
+      ],
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14"
+      ],
+      "pa03_capabilities": [],
+      "workstation_pa03_bound": false,
+      "ready_before_freeze": false,
+      "status": "adopted_prefreeze_blocked_awaiting_director_freeze"
+    },
+    {
+      "wp_id": "WP-102",
+      "milestone": "M1",
+      "role": "engineer",
+      "name": "Engine world and headless runtime comparison",
+      "depends_on": [
+        "WP-101"
+      ],
+      "work_review_packets": [
+        {
+          "id": "AP-102-01-A",
+          "kind": "implementation_slice",
+          "deliverable": "first-person engine comparator scene",
+          "depends_on": [],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-04",
+            "CAP-12",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "prototypes/engine/"
+          ],
+          "actual_write_lease": null
+        },
+        {
+          "id": "AP-102-01-B",
+          "kind": "independent_verification_slice",
+          "deliverable": "Independent verification of first-person engine comparator scene",
+          "depends_on": [
+            "AP-102-01-A"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-04",
+            "CAP-12",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "evidence/architecture-planning/AP-102-01/"
+          ],
+          "actual_write_lease": null
+        },
+        {
+          "id": "AP-102-02-A",
+          "kind": "implementation_slice",
+          "deliverable": "headless and engine viability report",
+          "depends_on": [],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-04",
+            "CAP-12",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "prototypes/engine/"
+          ],
+          "actual_write_lease": null
+        },
+        {
+          "id": "AP-102-02-B",
+          "kind": "independent_verification_slice",
+          "deliverable": "Independent verification of headless and engine viability report",
+          "depends_on": [
+            "AP-102-02-A"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-04",
+            "CAP-12",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "evidence/architecture-planning/AP-102-02/"
+          ],
+          "actual_write_lease": null
+        }
+      ],
+      "normalized_output_ids": [
+        "WP-102/OUT-01",
+        "WP-102/OUT-02",
+        "WP-102/OUT-03"
+      ],
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14",
+        "CAP-04",
+        "CAP-12"
+      ],
+      "pa03_capabilities": [
+        "CAP-04",
+        "CAP-12"
+      ],
+      "workstation_pa03_bound": true,
+      "ready_before_freeze": false,
+      "status": "adopted_prefreeze_blocked_awaiting_director_freeze"
+    },
+    {
+      "wp_id": "WP-103",
+      "milestone": "M1",
+      "role": "art",
+      "name": "Asset source/export/import PoT",
+      "depends_on": [
+        "WP-101"
+      ],
+      "work_review_packets": [
+        {
+          "id": "AP-103-01-A",
+          "kind": "implementation_slice",
+          "deliverable": "editable asset import proof",
+          "depends_on": [],
+          "capabilities": [
+            "CAP-02",
+            "CAP-04",
+            "CAP-05",
+            "CAP-06",
+            "CAP-07",
+            "CAP-09",
+            "CAP-13",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "prototypes/assets/"
+          ],
+          "actual_write_lease": null
+        },
+        {
+          "id": "AP-103-01-B",
+          "kind": "independent_verification_slice",
+          "deliverable": "Independent verification of editable asset import proof",
+          "depends_on": [
+            "AP-103-01-A"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-04",
+            "CAP-05",
+            "CAP-06",
+            "CAP-07",
+            "CAP-09",
+            "CAP-13",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "evidence/architecture-planning/AP-103-01/"
+          ],
+          "actual_write_lease": null
+        },
+        {
+          "id": "AP-103-02-A",
+          "kind": "implementation_slice",
+          "deliverable": "asset capability and yield measurement",
+          "depends_on": [],
+          "capabilities": [
+            "CAP-02",
+            "CAP-04",
+            "CAP-05",
+            "CAP-06",
+            "CAP-07",
+            "CAP-09",
+            "CAP-13",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "prototypes/assets/"
+          ],
+          "actual_write_lease": null
+        },
+        {
+          "id": "AP-103-02-B",
+          "kind": "independent_verification_slice",
+          "deliverable": "Independent verification of asset capability and yield measurement",
+          "depends_on": [
+            "AP-103-02-A"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-04",
+            "CAP-05",
+            "CAP-06",
+            "CAP-07",
+            "CAP-09",
+            "CAP-13",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "evidence/architecture-planning/AP-103-02/"
+          ],
+          "actual_write_lease": null
+        }
+      ],
+      "normalized_output_ids": [
+        "WP-103/OUT-01",
+        "WP-103/OUT-02"
+      ],
+      "capabilities": [
+        "CAP-02",
+        "CAP-04",
+        "CAP-05",
+        "CAP-06",
+        "CAP-07",
+        "CAP-13",
+        "CAP-14",
+        "CAP-09"
+      ],
+      "pa03_capabilities": [
+        "CAP-04"
+      ],
+      "workstation_pa03_bound": true,
+      "ready_before_freeze": false,
+      "status": "adopted_prefreeze_blocked_awaiting_director_freeze"
+    },
+    {
+      "wp_id": "WP-104",
+      "milestone": "M1",
+      "role": "qa",
+      "name": "Common test and evidence harness PoT",
+      "depends_on": [
+        "WP-101"
+      ],
+      "work_review_packets": [
+        {
+          "id": "AP-104-01-A",
+          "kind": "implementation_slice",
+          "deliverable": "scenario runner and evidence envelope",
+          "depends_on": [],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "prototypes/test-harness/"
+          ],
+          "actual_write_lease": null
+        },
+        {
+          "id": "AP-104-01-B",
+          "kind": "independent_verification_slice",
+          "deliverable": "Independent verification of scenario runner and evidence envelope",
+          "depends_on": [
+            "AP-104-01-A"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "evidence/architecture-planning/AP-104-01/"
+          ],
+          "actual_write_lease": null
+        },
+        {
+          "id": "AP-104-02-A",
+          "kind": "implementation_slice",
+          "deliverable": "review and evidence validation adapter",
+          "depends_on": [],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "prototypes/test-harness/"
+          ],
+          "actual_write_lease": null
+        },
+        {
+          "id": "AP-104-02-B",
+          "kind": "independent_verification_slice",
+          "deliverable": "Independent verification of review and evidence validation adapter",
+          "depends_on": [
+            "AP-104-02-A"
+          ],
+          "capabilities": [
+            "CAP-02",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "evidence/architecture-planning/AP-104-02/"
+          ],
+          "actual_write_lease": null
+        }
+      ],
+      "normalized_output_ids": [
+        "WP-104/OUT-01",
+        "WP-104/OUT-02",
+        "WP-104/OUT-03"
+      ],
+      "capabilities": [
+        "CAP-02",
+        "CAP-03",
+        "CAP-14"
+      ],
+      "pa03_capabilities": [],
+      "workstation_pa03_bound": false,
+      "ready_before_freeze": false,
+      "status": "adopted_prefreeze_blocked_awaiting_director_freeze"
+    },
+    {
+      "wp_id": "G-M1",
+      "milestone": "M1",
+      "role": "producer",
+      "name": "Toolchain PoT gate",
+      "depends_on": [
+        "WP-102",
+        "WP-103",
+        "WP-104"
+      ],
+      "work_review_packets": [
+        {
+          "id": "AP-G-M1-01-A",
+          "kind": "integration_protocol",
+          "deliverable": "toolchain gate bundle",
+          "depends_on": [],
+          "capabilities": [
+            "CAP-01",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "evidence/gates/M1/"
+          ],
+          "actual_write_lease": null
+        },
+        {
+          "id": "AP-G-M1-01-B",
+          "kind": "independent_verification_slice",
+          "deliverable": "Independent verification of toolchain gate bundle",
+          "depends_on": [
+            "AP-G-M1-01-A"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "evidence/architecture-planning/AP-G-M1-01/"
+          ],
+          "actual_write_lease": null
+        },
+        {
+          "id": "AP-G-M1-02-A",
+          "kind": "integration_protocol",
+          "deliverable": "candidate continuation record",
+          "depends_on": [],
+          "capabilities": [
+            "CAP-01",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "evidence/gates/M1/"
+          ],
+          "actual_write_lease": null
+        },
+        {
+          "id": "AP-G-M1-02-B",
+          "kind": "independent_verification_slice",
+          "deliverable": "Independent verification of candidate continuation record",
+          "depends_on": [
+            "AP-G-M1-02-A"
+          ],
+          "capabilities": [
+            "CAP-01",
+            "CAP-03",
+            "CAP-14"
+          ],
+          "logical_write_set": [
+            "evidence/architecture-planning/AP-G-M1-02/"
+          ],
+          "actual_write_lease": null
+        }
+      ],
+      "normalized_output_ids": [
+        "G-M1/OUT-01"
+      ],
+      "capabilities": [
+        "CAP-01",
+        "CAP-03",
+        "CAP-14"
+      ],
+      "pa03_capabilities": [],
+      "workstation_pa03_bound": false,
+      "ready_before_freeze": false,
+      "status": "adopted_prefreeze_blocked_awaiting_director_freeze"
+    }
+  ],
+  "independent_review": {
+    "review_id": "PF-08-B",
+    "reviewer_conversation_id": "827c84e6acc7231c5a8f7ac1f59b78f9",
+    "verdict": "accepted_prefreeze"
+  },
+  "freeze_authorized": false
+}

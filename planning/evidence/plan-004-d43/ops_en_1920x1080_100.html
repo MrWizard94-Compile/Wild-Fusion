@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<title>Wild Fusion UI Localization Fixture (en-US 100% build_a11y_ops)</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #141c21; color: #e8eef2; font-family: "DejaVu Sans", sans-serif; width: 100vw; height: 100vh; overflow: hidden; }
+  .viewport { padding: 8px; transform: scale(1); transform-origin: top left; width: 100vw; height: 100vh; display: grid; grid-template-rows: auto 1fr auto; gap: 6px; }
+  .hud-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; background: #1d2930; padding: 6px; border: 1px solid #78836a; border-radius: 5px; }
+  .loc-box { padding: 4px 6px; background: #263238; border: 1px solid #4c5a50; border-radius: 4px; font-size: 10.5px; line-height: 1.25; overflow-wrap: anywhere;  }
+  .main-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; min-height: 0; }
+  .panel { background: #1d2930; border: 1px solid #c6a56d; border-radius: 5px; padding: 6px; display: flex; flex-direction: column; gap: 5px; min-height: 0; }
+  .panel h2 { margin: 0 0 2px 0; font-size: 11px; color: #c6a56d; text-transform: uppercase; letter-spacing: 0.03em; }
+  .badge { border-left: 3px solid #c6a56d; }
+  .footer-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  #layout-metrics { display: none; }
+</style>
+</head>
+<body>
+<div class="viewport" id="root">
+  <div class="hud-top">
+    <div class="loc-box">Inventory</div>
+    <div class="loc-box">Crafting</div>
+    <div class="loc-box">Research</div>
+    <div class="loc-box">World Map</div>
+    <div class="loc-box">Group &amp; Claims</div>
+    <div class="loc-box">Permission Denied — Outside claim boundary</div>
+  </div>
+  <div class="main-grid">
+    <div class="panel">
+      <h2>Trade &amp; Network</h2>
+      <div class="loc-box">Confirm Atomic Exchange (Revision 7)</div>
+      <div class="loc-box">Offer Changed — Confirmation Reset by Server</div>
+      <div class="loc-box">Duplicate transaction ignored safely (Idempotent Replay)</div>
+      <div class="loc-box">Transfer Rejected — Required 12 Copper Plates</div>
+    </div>
+    <div class="panel">
+      <h2>Logistics &amp; Sync</h2>
+      <div class="loc-box">Scheduled Stops: 4 (Fuel Est. 180 units)</div>
+      <div class="loc-box">Block Occupied — Signal Hold Active</div>
+      <div class="loc-box">Reconnecting to authoritative server state...</div>
+      <div class="loc-box">Client content manifest mismatch; update required</div>
+    </div>
+    <div class="panel">
+      <h2>A11y &amp; Ops (100%)</h2>
+      <div class="loc-box">UI Scale (100%) · Environmental &amp; Hazard Captions</div>
+      <div class="loc-box">High-Contrast &amp; Shape Badges Always On · Reduced Camera Shake &amp; Screen Flash</div>
+      <div class="loc-box">Hold-to-Toggle Interaction Assist · Press any key to bind action: Interact</div>
+      <div class="loc-box">Server Policy: Mixed Frontier — Outposts Contestable</div>
+    </div>
+  </div>
+  <div class="footer-bar">
+    <div class="loc-box">Server Draining in 60s — Saving Authoritative State</div>
+    <div class="loc-box">Offline Digest: 3 completed builds, 0 perimeter breaches</div>
+  </div>
+</div>
+<pre id="layout-metrics"></pre>
+<script>
+  const vw = document.documentElement.clientWidth;
+  const vh = document.documentElement.clientHeight;
+  const boxes = [...document.querySelectorAll('.loc-box')];
+  const panels = [...document.querySelectorAll('.panel, .hud-top, .footer-bar')];
+  const overflows = [];
+  for (const el of boxes) {
+    if (el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1) {
+      overflows.push({ kind: 'box_scroll', text: el.textContent.slice(0, 48), sw: el.scrollWidth, cw: el.clientWidth, sh: el.scrollHeight, ch: el.clientHeight });
+    }
+    const r = el.getBoundingClientRect();
+    if (r.right > vw + 1 || r.bottom > vh + 1 || r.left < -1 || r.top < -1) {
+      overflows.push({ kind: 'box_clip', text: el.textContent.slice(0, 48), right: Math.round(r.right), vw, bottom: Math.round(r.bottom), vh });
+    }
+  }
+  for (const el of panels) {
+    if (el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1) {
+      overflows.push({ kind: 'panel_scroll', cls: el.className, sw: el.scrollWidth, cw: el.clientWidth, sh: el.scrollHeight, ch: el.clientHeight });
+    }
+  }
+  const root = document.getElementById('root');
+  const rootOverflow = root.scrollHeight > root.clientHeight + 1 || root.scrollWidth > root.clientWidth + 1;
+  if (rootOverflow) {
+    overflows.push({ kind: 'root_scroll', sw: root.scrollWidth, cw: root.clientWidth, sh: root.scrollHeight, ch: root.clientHeight });
+  }
+  document.getElementById('layout-metrics').textContent = JSON.stringify({
+    locale: 'en-US',
+    screen: 'build_a11y_ops',
+    scalePct: 100,
+    viewport: vw + 'x' + vh,
+    boxesChecked: boxes.length,
+    panelsChecked: panels.length,
+    overflowCount: overflows.length,
+    overflows
+  });
+</script>
+</body>
+</html>

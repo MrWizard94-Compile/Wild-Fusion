@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "gate": "PLAN-001",
+  "work_id": "PF-01-A",
+  "review_id": "PF-01-B",
+  "status": "accepted_prefreeze",
+  "input_commit": "b70f75c0bfd31cc8308c7057a0b45ccc5b3b01bc",
+  "gitattributes_file": ".gitattributes",
+  "gitattributes_blob": "d8bbeaba29bd92f835fbb4dea48884fc663e2417",
+  "gitattributes_rules": [
+    "*.png binary",
+    "*.wav binary",
+    "*.flac binary",
+    "*.ogg binary",
+    "*.glb binary",
+    "*.blend binary",
+    "*.zip binary"
+  ],
+  "authority_hierarchy": [
+    {
+      "level": 1,
+      "authority": "Explicit Director constraints, applicable law, platform permissions, and frozen resource ceilings ($0 external spend)"
+    },
+    {
+      "level": 2,
+      "authority": "Accepted frozen Project Charter v0.2 (docs/01_PROJECT_CHARTER_v0.2.md), Release Scope Manifest (D-36), Quality Minima, and First Playable Spec (docs/02_FIRST_PLAYABLE_SPEC_v0.1.md), once frozen and accepted at PLAN-010"
+    },
+    {
+      "level": 3,
+      "authority": "Accepted ADR/DDR records within delegated authority (A0-A2; Class X requires external/Director authorization) and accepted detailed system specs"
+    },
+    {
+      "level": 4,
+      "authority": "Versioned machine-readable registry projections generated from canonical accepted sources"
+    },
+    {
+      "level": 5,
+      "authority": "Executed test suites, runtime measurements, and verified inspection receipts"
+    },
+    {
+      "level": 6,
+      "authority": "Historical drafts, superseded specs (00_MASTER_PLAN_v0.4.md, 01_PROJECT_CHARTER_v0.1.md, 13_DESIGN_DECISIONS_AND_VALIDATION_MATRIX_v0.1.md), prior baseline manifests v0.1-v0.51 (with current-baseline.v0.52.json serving as the active prefreeze navigation manifest until superseded at PLAN-010), prompts, and chat summaries"
+    }
+  ],
+  "d20_precedence_resolution": {
+    "decision_id": "D-20",
+    "domain": "In-game multiplayer claim, group, and server permission precedence at runtime (M2/M6/M8)",
+    "rule": "D-20 governs simulated player/claim permissions only (Server policy > claim restrictions > explicit grant > role grant; deny wins) and never overrides Levels 1-4 repository, studio, or constitutional governance."
+  },
+  "constitution_adoption": {
+    "repository": "MrWizard94-Compile/Agents-Constitution",
+    "version": "7.18.0",
+    "pinned_commit": "0b9c52ee9026bee33aa4a01c5e61c6c2723455d6",
+    "pin_file": "planning/constitution-pin.txt",
+    "pin_blob": "c3efca83bbffc9f0e102ff4be11e3adb87d69f41",
+    "pointer_file": "AGENTS.md",
+    "pointer_blob": "533bba2ec2562703dcaab1a1406cbed604e35ea2",
+    "doc_file": "docs/163_PLAN_001_GOVERNANCE_RECONCILIATION_AND_TIMING_AMENDMENTS_v1.0.md",
+    "doc_blob": "2a7d14e29e976ff4bc25f0785ce91fe0888db63d",
+    "source_validation": {
+      "command": "python3 -B /tmp/wpai-constitution/tools/validate-source.py",
+      "exit_code": 0,
+      "output": "PASS: WPAI Constitution source v7.18.0 validated"
+    },
+    "frozen_load_check": {
+      "command": "python3 -B /tmp/wpai-constitution/tools/check-frozen-load.py --sha 0b9c52ee9026bee33aa4a01c5e61c6c2723455d6",
+      "exit_code": 0,
+      "output": "PASS: /tmp/wpai-constitution is byte-exact frozen revision 0b9c52ee9026 (skill 7.18.0; 26 binding files hashed)"
+    },
+    "adoption_check": {
+      "command": "python3 -B /tmp/wpai-constitution/tools/check-adoption.py .",
+      "exit_code": 0,
+      "output": "PASS: no detected retired law artifact, active legacy consumer, or pack in Git project and bounded agent-config locations; indirect data flow still requires review"
+    }
+  },
+  "github_governance": {
+    "repository": "MrWizard94-Compile/Wild-Fusion",
+    "default_branch": "main",
+    "delete_branch_on_merge": true,
+    "active_ruleset": {
+      "id": 29483313,
+      "name": "WPAI branch budget",
+      "target": "branch",
+      "enforcement": "active",
+      "bypass_actors": [],
+      "include": ["~ALL"],
+      "exclude": ["refs/heads/main", "refs/heads/staging"],
+      "rules": [{"type": "creation"}]
+    },
+    "findings": {
+      "GOV-WF-01": {
+        "status": "pass",
+        "command": "python3 -B /tmp/wpai-constitution/tools/check-branch-names.py --repo MrWizard94-Compile/Wild-Fusion --closeout",
+        "exit_code": 0,
+        "output": "PASS: MrWizard94-Compile/Wild-Fusion has only main (closeout clean)"
+      },
+      "GOV-WF-02": {
+        "status": "pass",
+        "command": "python3 -B /tmp/wpai-constitution/tools/check-branch-budget.py --repo MrWizard94-Compile/Wild-Fusion",
+        "exit_code": 0,
+        "output": "PASS: MrWizard94-Compile/Wild-Fusion enforces the two-name branch budget"
+      },
+      "GOV-WF-03": {
+        "status": "pass",
+        "evidence": "AGENTS.md + planning/constitution-pin.txt + validate-source.py + check-frozen-load.py + check-adoption.py"
+      },
+      "GOV-WF-04": {
+        "status": "pass",
+        "reviewer_conversation_id": "35f4ad13c6aa3a5f5d84f929513c6db3"
+      }
+    }
+  },
+  "contradiction_ledger_adoption": [
+    {"id": "C-001", "resolution": "Charter v0.2 single freeze at PLAN-010 + evidence-gated A0-A2 delegation; Class X non-delegated", "gate": "PLAN-001/010", "status": "adopted_prefreeze"},
+    {"id": "C-002", "resolution": "PLAN-010 freeze grants M0 entry; M5 locks solely on passing POT-00-07 + independent ADR review", "gate": "PLAN-001/010", "status": "adopted_prefreeze"},
+    {"id": "C-003", "resolution": "Doc 27 + PLAN-005 preregistered contracts + independent content-addressed evidence verification govern post-freeze selection (candidate verifier scripts remain subject to explicit audit and pinning in PLAN-003/PLAN-005 per docs/161 section 6)", "gate": "PLAN-005/010", "status": "adopted_prefreeze"},
+    {"id": "C-004", "resolution": "Master Plan v0.5 approval clauses evaluated against Charter v0.2 and accepted gate records", "gate": "PLAN-001/010", "status": "adopted_prefreeze"},
+    {"id": "C-005", "resolution": "Canonical wood ID proposal resource.wood, display Timber; reconciled before M3 schema freeze", "gate": "D-06/M3", "status": "adopted_prefreeze"},
+    {"id": "C-006", "resolution": "G-M11 Early Access strictly distinct from G-1.0 complete 1.0 acceptance (D-36, R-021)", "gate": "PLAN-004/007", "status": "adopted_prefreeze"},
+    {"id": "C-007", "resolution": "Target resolution route at PLAN-004 (D-36): evaluate retaining conditional core F-030-033 and ecology alignment together as coherent 1.0 target without silent cuts", "gate": "PLAN-004", "status": "adopted_prefreeze"},
+    {"id": "C-008", "resolution": "Strict boundary: no game runtime code before PLAN-010 freeze; PoT M1-M5 execute post-freeze", "gate": "PLAN-001/010", "status": "adopted_prefreeze"},
+    {"id": "C-009", "resolution": "AI executes all production QA; human playtest optional external evidence, never AI-simulated (PA-05)", "gate": "PLAN-001/007", "status": "adopted_prefreeze"},
+    {"id": "C-010", "resolution": "D-12 owns server conflict policy; D-23 implements and tests enforcement against accepted D-12", "gate": "PLAN-005/M8", "status": "adopted_prefreeze"},
+    {"id": "C-011", "resolution": "Provisional numeric targets preregistered; publish only measured configurations under D-15/D-41", "gate": "PLAN-005/M5/M10", "status": "adopted_prefreeze"},
+    {"id": "C-012", "resolution": "Default retry cap 3 unchanged attempts / 2 distinct approaches bounded by WP allocation (PA-02)", "gate": "PLAN-006/008", "status": "adopted_prefreeze"}
+  ],
+  "phase_timing_amendments": [
+    {
+      "id": "PA-01",
+      "title": "Decision Timing Split",
+      "summary": "Only D-35, D-36, D-42, D-43, D-44 select values prefreeze; 37 postfreeze decisions freeze preregistered contracts at PLAN-005 and select empirical values at M2-M10 (M1 supplies PoT evidence inputs to M5 D-01); D-16 deferred POST-1.0; D-39 Class X at M11/WP-PUBLISH."
+    },
+    {
+      "id": "PA-02",
+      "title": "Execution Lease & Packet Binding Timing",
+      "summary": "WP-000 (M0) and WP-101-104 (M1) entry packets bind concrete pre-dispatch contracts at PLAN-008; downstream M2-M12 runtime leases, engine commands, and allocations bind at owning milestone entry."
+    },
+    {
+      "id": "PA-03",
+      "title": "Hardware GPU, Native Windows & External Capability Phase-Bounding",
+      "summary": "On the headless Linux planning VM (x86_64, no /dev/dri physical GPU, no Windows OS), PLAN-006 scopes prefreeze empirical capability probes to software, 3D modeling, rigging, audio, browser UI, networking, persistence, content validation, and isolated review domains (CAP-01,02,03,05,06,07,08,09,10,11,13,14), plus phase-bounded headless/software-raster CAP-04, CPU/memory harness CAP-12, and Linux dedicated-server packaging CAP-15, without certifying unexecuted probes in PLAN-001. Physical discrete-GPU frame timing (CAP-04/CAP-12 hardware tiers), native Windows client OS install/update/uninstall (CAP-15 Windows), and CAP-16 external commercial/hosting authorizations remain fail-closed pre-dispatch blockers at WP-102/WP-103/M5 (D-01/D-41), M10/M11, and WP-PUBLISH/WP-M12 respectively unless satisfied earlier via verified physical GPU/Windows workstation probe receipts. Software raster (llvmpipe) is never mislabeled as discrete GPU proof."
+    },
+    {
+      "id": "PA-04",
+      "title": "Economy & World Balance Timing",
+      "summary": "PLAN-004 locks rule invariants (EW-01-06), recipe conservation, multi-biome redundancy rule, and compliant starter/inventory bounds without lowering output targets; final seed/route/production tuning executes empirically at M3/M4/M6/M7/M9/M10 (covering EW-06 D-15), preserving failed historical screens as warning baselines."
+    },
+    {
+      "id": "PA-05",
+      "title": "Optional External Human Playtesting",
+      "summary": "All production QA is AI-executed; human audience playtesting is optional external evidence and is never fabricated or simulated as human by AI."
+    }
+  ],
+  "independent_review": {
+    "review_id": "PF-01-B",
+    "reviewer_conversation_id": "35f4ad13c6aa3a5f5d84f929513c6db3",
+    "verdict": "accepted_prefreeze",
+    "findings": [
+      "B-1: docs/163 PA-03 referenced unbuilt run-workstation-probes.mjs, hardcoded godot3-server, diverged from JSON on WP-102/WP-103 vs M5 blocker, and stated unexecuted PLAN-006 probes in present indicative.",
+      "B-2: C-003 prematurely referenced unpinned verify-bound-decision-evidence.mjs and called it a cryptographic verifier.",
+      "B-3: docs/163 stated PF-01-B verification as recorded and PF-01-B..PF-10-B as executed while PF-01-B was pending and PF-02-B..PF-10-B future.",
+      "NB-1: .gitattributes modification not manifested.",
+      "NB-2: Level 2 Charter v0.2 conditional prefreeze wording, doc 00/README v0.52 index note, exact doc 13 filename, and v0.52 active navigation distinction.",
+      "NB-3: C-007 target framing, PA-01 M2-M10 range, PA-04 M10 inclusion, and check-frozen-load.py in AGENTS.md.",
+      "NB-reverification: C-003 text in docs/163 line 53 and JSON line 115 cites PLAN-003/PLAN-005 while docs/161 section 6 scopes those candidate verifier/compiler scripts to PLAN-005/PLAN-008; non-blocking because PLAN-001 preserves non-adoption and explicit audit/pinning."
+    ],
+    "repairs": [
+      "Updated AGENTS.md, docs/163_PLAN_001_GOVERNANCE_RECONCILIATION_AND_TIMING_AMENDMENTS_v1.0.md, and planning/plan-001-governance-adoption.v1.0.json to resolve B-1, B-2, B-3, and NB-1 through NB-3, synchronized updated git blob SHAs, and obtained PF-01-B accepted_prefreeze reverification."
+    ]
+  },
+  "freeze_authorized": false
+}

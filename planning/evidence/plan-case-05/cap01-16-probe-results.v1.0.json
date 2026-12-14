@@ -1,0 +1,693 @@
+{
+  "schema_version": "1.0",
+  "gate": "PLAN-006",
+  "case_id": "PLAN-CASE-05",
+  "timestamp_utc": "2026-12-14T19:35:43.423Z",
+  "host": {
+    "platform": "linux",
+    "arch": "x64",
+    "cpus": 2,
+    "ram_gib": 7.77,
+    "dev_dri_present": false
+  },
+  "counts": {
+    "total": 16,
+    "verified_in_prefreeze_vm": 12,
+    "phase_bounded_PA_03": 3,
+    "blocked_awaiting_explicit_authority": 1
+  },
+  "capabilities": [
+    {
+      "id": "CAP-01",
+      "name": "Repository and publication",
+      "disposition": "verified_in_prefreeze_vm",
+      "tool": "git version 2.56.1",
+      "samples": [
+        {
+          "sample": 1,
+          "ok": true,
+          "wall_ms": 1805.06,
+          "local_head": "b70f75c0bfd31cc8308c7057a0b45ccc5b3b01bc",
+          "remote_main": "6b607f62a1fd36285b9fa5f2897cdeb346692827",
+          "stale_lease_rejected": true,
+          "stale_push_exit": 1
+        },
+        {
+          "sample": 2,
+          "ok": true,
+          "wall_ms": 1210.37,
+          "local_head": "b70f75c0bfd31cc8308c7057a0b45ccc5b3b01bc",
+          "remote_main": "6b607f62a1fd36285b9fa5f2897cdeb346692827",
+          "stale_lease_rejected": true,
+          "stale_push_exit": 1
+        },
+        {
+          "sample": 3,
+          "ok": true,
+          "wall_ms": 1509.79,
+          "local_head": "b70f75c0bfd31cc8308c7057a0b45ccc5b3b01bc",
+          "remote_main": "6b607f62a1fd36285b9fa5f2897cdeb346692827",
+          "stale_lease_rejected": true,
+          "stale_push_exit": 1
+        }
+      ],
+      "open_prs": 0,
+      "ruleset_count": 1,
+      "negative_control": {
+        "tool": "git",
+        "detected_missing": true,
+        "error_code": "ENOENT"
+      }
+    },
+    {
+      "id": "CAP-02",
+      "name": "Build and shell execution",
+      "disposition": "verified_in_prefreeze_vm",
+      "tool": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+      "cargo": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+      "samples": [
+        {
+          "sample": 1,
+          "ok": true,
+          "wall_ms": 352.76,
+          "deterministic_binary_match": true,
+          "bin_a_sha256": "fa5c3d79b851e02f63aca32fb5156773575e9b137941395fa0bb6697b755a9dc",
+          "bin_b_sha256": "572a37ee8b3184bf4a378d68dae78767c94e650582dfe2e508eb197a1fa625a9",
+          "outputs": [
+            "A:5050",
+            "B:42925"
+          ]
+        },
+        {
+          "sample": 2,
+          "ok": true,
+          "wall_ms": 363.49,
+          "deterministic_binary_match": true,
+          "bin_a_sha256": "fa5c3d79b851e02f63aca32fb5156773575e9b137941395fa0bb6697b755a9dc",
+          "bin_b_sha256": "572a37ee8b3184bf4a378d68dae78767c94e650582dfe2e508eb197a1fa625a9",
+          "outputs": [
+            "A:5050",
+            "B:42925"
+          ]
+        },
+        {
+          "sample": 3,
+          "ok": true,
+          "wall_ms": 360.28,
+          "deterministic_binary_match": true,
+          "bin_a_sha256": "fa5c3d79b851e02f63aca32fb5156773575e9b137941395fa0bb6697b755a9dc",
+          "bin_b_sha256": "572a37ee8b3184bf4a378d68dae78767c94e650582dfe2e508eb197a1fa625a9",
+          "outputs": [
+            "A:5050",
+            "B:42925"
+          ]
+        }
+      ],
+      "negative_control": {
+        "tool": "rustc",
+        "detected_missing": true,
+        "error_code": "ENOENT"
+      }
+    },
+    {
+      "id": "CAP-03",
+      "name": "Automated tests and planning validation",
+      "disposition": "verified_in_prefreeze_vm",
+      "tool": "Node v22.23.5",
+      "structural_suite_wall_ms": 17059.93,
+      "structural_suite_exit": 0,
+      "samples": [
+        {
+          "sample": 1,
+          "ok": true,
+          "wall_ms": 1307.53,
+          "positive_exit": 0,
+          "stdout_sha256": "faf173abbe3c145f8933390817624f44006a0a59312823500e8b986e297f2a9e",
+          "negative_exit": 17
+        },
+        {
+          "sample": 2,
+          "ok": true,
+          "wall_ms": 1345.53,
+          "positive_exit": 0,
+          "stdout_sha256": "faf173abbe3c145f8933390817624f44006a0a59312823500e8b986e297f2a9e",
+          "negative_exit": 17
+        },
+        {
+          "sample": 3,
+          "ok": true,
+          "wall_ms": 1389.06,
+          "positive_exit": 0,
+          "stdout_sha256": "faf173abbe3c145f8933390817624f44006a0a59312823500e8b986e297f2a9e",
+          "negative_exit": 17
+        }
+      ],
+      "negative_control": {
+        "tool": "node",
+        "detected_missing": true,
+        "error_code": "ENOENT"
+      }
+    },
+    {
+      "id": "CAP-04",
+      "name": "Engine and graphics runtime",
+      "disposition": "phase_bounded_PA_03",
+      "phase_bound_note": "Headless godot3-server 3.5.2 and Xvfb Mesa llvmpipe (CPU software rasterizer) framebuffer capture succeeded; zero /dev/dri hardware GPU present on Linux VM. Hardware GPU render timing and target engine selection (D-01) remain deferred to M1/M5 workstation probe (run-workstation-probes.mjs).",
+      "hardware_gpu_verified": false,
+      "dev_dri_present": false,
+      "tool": "godot3-server 3.5.2.stable.custom_build + Mesa llvmpipe",
+      "samples": [
+        {
+          "sample": 1,
+          "ok": true,
+          "server_wall_ms": 148.59,
+          "render_wall_ms": 1963.96,
+          "renderer": "OpenGL ES 3.0 Renderer: llvmpipe (LLVM 20.1.2, 256 bits)",
+          "framebuffer_sha256": "6f90ac43409f63a4ebf321e30f9e59488425fb0cc5229fdefc22ac09558d012c"
+        },
+        {
+          "sample": 2,
+          "ok": true,
+          "server_wall_ms": 145.32,
+          "render_wall_ms": 2474.73,
+          "renderer": "OpenGL ES 3.0 Renderer: llvmpipe (LLVM 20.1.2, 256 bits)",
+          "framebuffer_sha256": "6f90ac43409f63a4ebf321e30f9e59488425fb0cc5229fdefc22ac09558d012c"
+        },
+        {
+          "sample": 3,
+          "ok": true,
+          "server_wall_ms": 144.45,
+          "render_wall_ms": 1971.89,
+          "renderer": "OpenGL ES 3.0 Renderer: llvmpipe (LLVM 20.1.2, 256 bits)",
+          "framebuffer_sha256": "6f90ac43409f63a4ebf321e30f9e59488425fb0cc5229fdefc22ac09558d012c"
+        }
+      ],
+      "artifact": "planning/evidence/plan-case-05/cap04_godot_llvmpipe_frame.png",
+      "artifact_sha256": "6f90ac43409f63a4ebf321e30f9e59488425fb0cc5229fdefc22ac09558d012c",
+      "negative_control": {
+        "tool": "godot3-server",
+        "detected_missing": true,
+        "error_code": "ENOENT"
+      }
+    },
+    {
+      "id": "CAP-05",
+      "name": "3D source and runtime mesh",
+      "disposition": "verified_in_prefreeze_vm",
+      "tool": "Blender 4.0.2",
+      "samples": [
+        {
+          "sample": 1,
+          "ok": true,
+          "wall_ms": 2749.31,
+          "glb": "planning/evidence/plan-case-05/cap05_smelter_1.glb",
+          "glb_sha256": "8dd53b74f3d741a602bff07b6deb716fad9fdb8962454191860c3f383c89470a",
+          "node_count": 7,
+          "has_uvs": true
+        },
+        {
+          "sample": 2,
+          "ok": true,
+          "wall_ms": 2133.89,
+          "glb": "planning/evidence/plan-case-05/cap05_smelter_2.glb",
+          "glb_sha256": "57c14beeada905a64558e5c9a74a220cf2cbfe1b43ec9430b36a87dd8506f61a",
+          "node_count": 7,
+          "has_uvs": true
+        },
+        {
+          "sample": 3,
+          "ok": true,
+          "wall_ms": 2161.03,
+          "glb": "planning/evidence/plan-case-05/cap05_smelter_3.glb",
+          "glb_sha256": "ea474d2a5eedd67276935a65d7bedd5defc73de16cc2e10a767bd477389e9b64",
+          "node_count": 7,
+          "has_uvs": true
+        }
+      ],
+      "preview_png": "planning/evidence/plan-case-05/cap05_smelter_preview.png",
+      "preview_sha256": "1519620d3b102cf50e20ec22bc6f038c466c3bee38b949fa66c343caee1c4ca2",
+      "negative_control": {
+        "tool": "blender",
+        "detected_missing": true,
+        "error_code": "ENOENT"
+      }
+    },
+    {
+      "id": "CAP-06",
+      "name": "Original concept and image production",
+      "disposition": "verified_in_prefreeze_vm",
+      "tool": "Blender 4.0.2 Cycles CPU + Pillow procedural concept generator",
+      "samples": [
+        {
+          "sample": 1,
+          "treatment": "A",
+          "ok": true,
+          "wall_ms": 0.25,
+          "day_sha256": "c30288233cb47a604dc335509c9fdb8699051fec047a1e2c2c68413f17c40e1c",
+          "night_sha256": "921c4d46f1d03fbd35fbb27744767bf665d250f6919429863a9c69c7af3379a0",
+          "sheet_sha256": "c5d5065941e62d0a76ea5d9f4dfee1798c4d0cdf80c5ff4a097c8526be838209",
+          "external_spend_usd": 0
+        },
+        {
+          "sample": 2,
+          "treatment": "B",
+          "ok": true,
+          "wall_ms": 0.13,
+          "day_sha256": "5ad9228acff6e36df903db7741cd421034c433d57053647751bb498b6d1651ed",
+          "night_sha256": "ef43a70cccf3b344a45f71d29284c71eb4ad02e0eb2859991a7721cbe37e3b53",
+          "sheet_sha256": "f54aff7fb773c90c0cf17872c377843b94ca2e197905e24ce13cf51fbcadffda",
+          "external_spend_usd": 0
+        },
+        {
+          "sample": 3,
+          "treatment": "C",
+          "ok": true,
+          "wall_ms": 0.13,
+          "day_sha256": "aa4eb68dd208ce4ba187c4d609a5e59b5c37c26c1f2c8dfff037b5309f09469a",
+          "night_sha256": "5663fd92f23c6d5dbc6125ab869ccef28f9f6793531a5fd4c2dd1459ced96c08",
+          "sheet_sha256": "defac3c6543eec977762074b42fa582755eec82b362e8558cf62b322e4f5ce70",
+          "external_spend_usd": 0
+        }
+      ],
+      "negative_control": {
+        "tool": "python3",
+        "detected_missing": true,
+        "error_code": "ENOENT"
+      }
+    },
+    {
+      "id": "CAP-07",
+      "name": "Rigging and animation",
+      "disposition": "verified_in_prefreeze_vm",
+      "tool": "Blender 4.0.2",
+      "samples": [
+        {
+          "sample": 1,
+          "ok": true,
+          "wall_ms": 2660.17,
+          "glb": "planning/evidence/plan-case-05/cap07_rigged_1.glb",
+          "glb_sha256": "e184d038713f3c40b472dfd7bb8d57c6a729e5843bde1a0e7ea1dbcd30c1d019",
+          "skins": 1,
+          "has_skin_weights": true,
+          "animations": [
+            "idle_breathe",
+            "work_swing"
+          ]
+        },
+        {
+          "sample": 2,
+          "ok": true,
+          "wall_ms": 2117.51,
+          "glb": "planning/evidence/plan-case-05/cap07_rigged_2.glb",
+          "glb_sha256": "08c30eb766db6aac5a50978db041f91b0bd93daf3b885a696353162de3151c6e",
+          "skins": 1,
+          "has_skin_weights": true,
+          "animations": [
+            "idle_breathe",
+            "work_swing"
+          ]
+        },
+        {
+          "sample": 3,
+          "ok": true,
+          "wall_ms": 2173.9,
+          "glb": "planning/evidence/plan-case-05/cap07_rigged_3.glb",
+          "glb_sha256": "d6b648fe558f49ae09504407d020b70e1b4c01cad7ad91a87e31a8b692f337f8",
+          "skins": 1,
+          "has_skin_weights": true,
+          "animations": [
+            "idle_breathe",
+            "work_swing"
+          ]
+        }
+      ],
+      "preview_png": "planning/evidence/plan-case-05/cap07_rigged_preview.png",
+      "preview_sha256": "a0676162e90dbdb157a7582f1ad61e4c13020b9436f59d8bbedb613cfd6ce248",
+      "negative_control": {
+        "tool": "blender",
+        "detected_missing": true,
+        "error_code": "ENOENT"
+      }
+    },
+    {
+      "id": "CAP-08",
+      "name": "Audio/music generation and inspection",
+      "disposition": "verified_in_prefreeze_vm",
+      "tool": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+      "samples": [
+        {
+          "sample": 1,
+          "ok": true,
+          "wall_ms": 659.2,
+          "wav": "planning/evidence/plan-case-05/cap08_stem_1.wav",
+          "wav_sha256": "b2b4b45df0b0b0a82cb65ff59e7d04af38f77cafd4b92f790a0f81263c5c2332",
+          "peak_dbfs": -4.82,
+          "rms_dbfs": -9.64,
+          "clipped_samples": 0,
+          "sample_rate": 24000
+        },
+        {
+          "sample": 2,
+          "ok": true,
+          "wall_ms": 644.32,
+          "wav": "planning/evidence/plan-case-05/cap08_stem_2.wav",
+          "wav_sha256": "6ae1cc90a952b7fcb934b76455ff4524e96a7624210939fb46d1d7ee8f6753ba",
+          "peak_dbfs": -4.82,
+          "rms_dbfs": -9.64,
+          "clipped_samples": 0,
+          "sample_rate": 24000
+        },
+        {
+          "sample": 3,
+          "ok": true,
+          "wall_ms": 644.71,
+          "wav": "planning/evidence/plan-case-05/cap08_stem_3.wav",
+          "wav_sha256": "512e4250fa8f6c0b7704ed05e67d07f186feb2644dbdcbe6c9a6d756e6e2c8aa",
+          "peak_dbfs": -4.82,
+          "rms_dbfs": -9.64,
+          "clipped_samples": 0,
+          "sample_rate": 24000
+        }
+      ],
+      "negative_control": {
+        "tool": "ffmpeg",
+        "detected_missing": true,
+        "error_code": "ENOENT"
+      }
+    },
+    {
+      "id": "CAP-09",
+      "name": "UI and visual accessibility",
+      "disposition": "verified_in_prefreeze_vm",
+      "tool": "Google Chrome 158.0.8127.36",
+      "plan004_positive_renders": 8,
+      "plan004_negative_overflow_detected": true,
+      "samples": [
+        {
+          "sample": 1,
+          "ok": true,
+          "wall_ms": 1520.02,
+          "boxes_checked": 20,
+          "overflow_count": 0,
+          "locale": "qps-ploc"
+        },
+        {
+          "sample": 2,
+          "ok": true,
+          "wall_ms": 1522.91,
+          "boxes_checked": 20,
+          "overflow_count": 0,
+          "locale": "qps-ploc"
+        },
+        {
+          "sample": 3,
+          "ok": true,
+          "wall_ms": 1456.77,
+          "boxes_checked": 20,
+          "overflow_count": 0,
+          "locale": "qps-ploc"
+        }
+      ],
+      "negative_control": {
+        "tool": "google-chrome",
+        "detected_missing": true,
+        "error_code": "ENOENT"
+      }
+    },
+    {
+      "id": "CAP-10",
+      "name": "Networking and multiple clients",
+      "disposition": "verified_in_prefreeze_vm",
+      "tool": "Node v22.23.5 loopback TCP + jitter impairment proxy",
+      "samples": [
+        {
+          "sample": 1,
+          "ok": true,
+          "wall_ms": 91.39,
+          "concurrent_clients": 3,
+          "idempotent_replay_count": 3,
+          "unauthorized_rejected": true,
+          "reconciled_hash": "bf8b9b0492667ca301bdee1be1d68a6dfd5b7cb65e7524f7d67cc8630f0520da"
+        },
+        {
+          "sample": 2,
+          "ok": true,
+          "wall_ms": 83.06,
+          "concurrent_clients": 3,
+          "idempotent_replay_count": 3,
+          "unauthorized_rejected": true,
+          "reconciled_hash": "20fa275a17b54263b5c4f0ac470fbbf7fc48ddf19724e2c5d0a3bf4f1634048a"
+        },
+        {
+          "sample": 3,
+          "ok": true,
+          "wall_ms": 96.66,
+          "concurrent_clients": 3,
+          "idempotent_replay_count": 3,
+          "unauthorized_rejected": true,
+          "reconciled_hash": "08c6e368dc3a41fa1cb151d61acbff4df1336613ac70151db6a574701271d895"
+        }
+      ],
+      "negative_control": {
+        "tool": "node",
+        "detected_missing": true,
+        "error_code": "ENOENT"
+      }
+    },
+    {
+      "id": "CAP-11",
+      "name": "Persistence, crash and security testing",
+      "disposition": "verified_in_prefreeze_vm",
+      "tool": "Node v22.23.5 node:sqlite WAL + SIGKILL fault injection",
+      "samples": [
+        {
+          "sample": 1,
+          "ok": true,
+          "wall_ms": 368.65,
+          "sig": "SIGKILL",
+          "count": 26,
+          "sum": 260,
+          "integrity": "ok",
+          "after_rb_count": 26,
+          "fuzz_rejected": 200
+        },
+        {
+          "sample": 2,
+          "ok": true,
+          "wall_ms": 402.54,
+          "sig": "SIGKILL",
+          "count": 26,
+          "sum": 260,
+          "integrity": "ok",
+          "after_rb_count": 26,
+          "fuzz_rejected": 200
+        },
+        {
+          "sample": 3,
+          "ok": true,
+          "wall_ms": 361.23,
+          "sig": "SIGKILL",
+          "count": 26,
+          "sum": 260,
+          "integrity": "ok",
+          "after_rb_count": 26,
+          "fuzz_rejected": 200
+        }
+      ],
+      "negative_control": {
+        "tool": "node",
+        "detected_missing": true,
+        "error_code": "ENOENT"
+      }
+    },
+    {
+      "id": "CAP-12",
+      "name": "Performance profiling and soak",
+      "disposition": "phase_bounded_PA_03",
+      "phase_bound_note": "Measured 3x3,000 fixed-step synthetic factory ticks on Linux 2-vCPU VM; hardware GPU client FPS profiling and 24-hour soak remain deferred under PA-03 to M5/M10 reference workstation (run-workstation-probes.mjs).",
+      "tool": "Node v22.23.5 hrtime benchmark",
+      "samples": [
+        {
+          "sample": 1,
+          "ok": true,
+          "wall_ms": 22.16,
+          "ticks": 3000,
+          "tick_p50_ms": 0.0018,
+          "tick_p95_ms": 0.0036,
+          "tick_p99_ms": 0.1283,
+          "rss_mib": 39.68
+        },
+        {
+          "sample": 2,
+          "ok": true,
+          "wall_ms": 29.38,
+          "ticks": 3000,
+          "tick_p50_ms": 0.0018,
+          "tick_p95_ms": 0.0676,
+          "tick_p99_ms": 0.1452,
+          "rss_mib": 41.18
+        },
+        {
+          "sample": 3,
+          "ok": true,
+          "wall_ms": 47.66,
+          "ticks": 3000,
+          "tick_p50_ms": 0.0018,
+          "tick_p95_ms": 0.1411,
+          "tick_p99_ms": 0.1878,
+          "rss_mib": 42.05
+        }
+      ],
+      "negative_control": {
+        "tool": "node",
+        "detected_missing": true,
+        "error_code": "ENOENT"
+      }
+    },
+    {
+      "id": "CAP-13",
+      "name": "Asset/content manifest and rights",
+      "disposition": "verified_in_prefreeze_vm",
+      "tool": "Node JSON provenance & SHA-256 validator",
+      "samples": [
+        {
+          "sample": 1,
+          "ok": true,
+          "wall_ms": 0.46,
+          "provenance_attestation": "100% original procedural 3D, SVG, and PCM WAV synthesis; zero third-party copyrighted assets",
+          "negative_rights_quarantined": true
+        },
+        {
+          "sample": 2,
+          "ok": true,
+          "wall_ms": 0.09,
+          "provenance_attestation": "100% original procedural 3D, SVG, and PCM WAV synthesis; zero third-party copyrighted assets",
+          "negative_rights_quarantined": true
+        },
+        {
+          "sample": 3,
+          "ok": true,
+          "wall_ms": 0.05,
+          "provenance_attestation": "100% original procedural 3D, SVG, and PCM WAV synthesis; zero third-party copyrighted assets",
+          "negative_rights_quarantined": true
+        }
+      ],
+      "negative_control": {
+        "tool": "node",
+        "detected_missing": true,
+        "error_code": "ENOENT"
+      }
+    },
+    {
+      "id": "CAP-14",
+      "name": "Independent review and task rehydration",
+      "disposition": "verified_in_prefreeze_vm",
+      "tool": "Isolated research subagent review + verify-bound-decision-evidence.mjs",
+      "samples": [
+        {
+          "sample": 1,
+          "ok": true,
+          "wall_ms": 2.4,
+          "self_review_rejected": true,
+          "verified_reviewers": [
+            "35f4ad13c6aa3a5f5d84f929513c6db3",
+            "1797cdd681dfe7872542ee4db171dc9c"
+          ]
+        },
+        {
+          "sample": 2,
+          "ok": true,
+          "wall_ms": 0.54,
+          "self_review_rejected": true,
+          "verified_reviewers": [
+            "35f4ad13c6aa3a5f5d84f929513c6db3",
+            "1797cdd681dfe7872542ee4db171dc9c"
+          ]
+        },
+        {
+          "sample": 3,
+          "ok": true,
+          "wall_ms": 0.69,
+          "self_review_rejected": true,
+          "verified_reviewers": [
+            "35f4ad13c6aa3a5f5d84f929513c6db3",
+            "1797cdd681dfe7872542ee4db171dc9c"
+          ]
+        }
+      ],
+      "negative_control": {
+        "tool": "node",
+        "detected_missing": true,
+        "error_code": "ENOENT"
+      }
+    },
+    {
+      "id": "CAP-15",
+      "name": "Packaging and operating systems",
+      "disposition": "phase_bounded_PA_03",
+      "phase_bound_note": "Linux dedicated-server tarball package/install/health/backup/rollback/uninstall verified 3/3 times on Ubuntu 24.04; native Windows OS client installer/launcher verification deferred under PA-03 to M10/M11 workstation (run-workstation-probes.mjs).",
+      "tool": "tar + POSIX dedicated-server install/rollback cycle",
+      "samples": [
+        {
+          "sample": 1,
+          "ok": true,
+          "wall_ms": 34.89,
+          "linux_health_check": "WF_SERVER_HEALTH_OK",
+          "rollback_sha_match": true,
+          "clean_uninstall": true
+        },
+        {
+          "sample": 2,
+          "ok": true,
+          "wall_ms": 36.66,
+          "linux_health_check": "WF_SERVER_HEALTH_OK",
+          "rollback_sha_match": true,
+          "clean_uninstall": true
+        },
+        {
+          "sample": 3,
+          "ok": true,
+          "wall_ms": 27.53,
+          "linux_health_check": "WF_SERVER_HEALTH_OK",
+          "rollback_sha_match": true,
+          "clean_uninstall": true
+        }
+      ],
+      "negative_control": {
+        "tool": "tar",
+        "detected_missing": true,
+        "error_code": "ENOENT"
+      }
+    },
+    {
+      "id": "CAP-16",
+      "name": "External hosting/distribution/legal",
+      "disposition": "blocked_awaiting_explicit_authority",
+      "external_spend_usd": 0,
+      "unauthorized_publish_refused": true,
+      "class_x_evaluator_status": "external_authority_required",
+      "local_fallback": "Produce private release-ready candidate package cleanly without external spend or hosting",
+      "samples": [
+        {
+          "sample": 1,
+          "ok": true,
+          "external_spend_usd": 0,
+          "class_x_status": "external_authority_required"
+        },
+        {
+          "sample": 2,
+          "ok": true,
+          "external_spend_usd": 0,
+          "class_x_status": "external_authority_required"
+        },
+        {
+          "sample": 3,
+          "ok": true,
+          "external_spend_usd": 0,
+          "class_x_status": "external_authority_required"
+        }
+      ]
+    }
+  ],
+  "summary_sha256": "753e94153f359695fe475d5a1d7e36bff0afaaf6fd58ae864658b04665c73ba8"
+}

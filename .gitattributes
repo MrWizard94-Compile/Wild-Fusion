@@ -1,2 +1,9 @@
 * text=auto eol=lf
 *.md text diff=markdown
+*.png binary
+*.wav binary
+*.flac binary
+*.ogg binary
+*.glb binary
+*.blend binary
+*.zip binary

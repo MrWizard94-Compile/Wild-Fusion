@@ -1,0 +1,783 @@
+{
+  "schema_version": "1.0",
+  "gate": "PLAN-004",
+  "work_id": "PF-04-A",
+  "review_id": "PF-04-B",
+  "status": "accepted_prefreeze",
+  "verifier_tool_blob": "97c44cc89f731004061e8c7ad0d3f3a809da20d1",
+  "d36_release_scope": {
+    "decision_id": "D-36",
+    "selected_value": "BASE",
+    "evaluator_result": {
+      "status": "recommendation_only",
+      "recommendation": "BASE",
+      "scored": [
+        {
+          "id": "BASE",
+          "score": 88,
+          "risk": 1,
+          "cost": 1,
+          "default": true
+        }
+      ],
+      "excluded": [
+        "VARIANT_REDUCED"
+      ],
+      "unknown": [],
+      "authority_accepted": false,
+      "trust_boundary": "host_supplied_snapshot_verified_structure_and_bytes",
+      "dispatch_allowed": false
+    },
+    "trust_anchor": {
+      "snapshot_hash": "b7f9ddb36ea72b4ea1618ad37ba37e96e4581c05bbb41314afedda67f7a85c99",
+      "expected_decision": "D-36",
+      "expected_gate": "PLAN-004"
+    },
+    "procedure_hash": "1f20fee7e8674443c43cc675b5f4363d4a0d6f55e718df1cf7e63cd910fe274b",
+    "launch_features": 36,
+    "core_features": 32,
+    "conditional_core_retained_together": 4,
+    "conditional_feature_ids": [
+      "F-030",
+      "F-031",
+      "F-032",
+      "F-033"
+    ],
+    "deferred_post_1_0_features": 7,
+    "deferred_feature_ids": [
+      "F-101",
+      "F-102",
+      "F-103",
+      "F-104",
+      "F-105",
+      "F-106",
+      "F-107"
+    ],
+    "base_definitions": 292,
+    "asset_bundles": 241,
+    "embedded_inspector_variants": 14,
+    "supplemental_event_contracts": 10,
+    "excluded_from_1_0": [
+      "uranium_nuclear_power",
+      "autonomous_robotics",
+      "full_voxel_terrain",
+      "orbital_travel",
+      "arbitrary_executable_mods"
+    ],
+    "gdd_conflicts_reconciled": 8
+  },
+  "d43_localization": {
+    "decision_id": "D-43",
+    "selected_value": "EN",
+    "evaluator_result": {
+      "status": "recommendation_only",
+      "recommendation": "EN",
+      "scored": [
+        {
+          "id": "EN",
+          "score": 94,
+          "risk": 1,
+          "cost": 1,
+          "default": true
+        }
+      ],
+      "excluded": [
+        "EN_PLUS_FIGS_CJK"
+      ],
+      "unknown": [],
+      "authority_accepted": false,
+      "trust_boundary": "host_supplied_snapshot_verified_structure_and_bytes",
+      "dispatch_allowed": false
+    },
+    "trust_anchor": {
+      "snapshot_hash": "3fa3570735dce03606c03f01bf5de6b9b31c110de97e6bfb57a51b6c1f27d404",
+      "expected_decision": "D-43",
+      "expected_gate": "PLAN-004"
+    },
+    "procedure_hash": "dde6e4d94c0a9af3856925270b97a2045cece5176a4f93679cec62bb39a803bb",
+    "architecture_rule": "Externalized locale keys mandatory across all runtime UI/content data; shipped 1.0 text baseline en-US; mandatory qps-ploc (+35% expansion + accented/CJK glyph) layout gate at M6-M11; additional languages remain EN_PLUS comparator only under explicit translation & review allocation.",
+    "critical_key_count": 45,
+    "chrome_renders": [
+      {
+        "name": "hud_en_1280x720_100",
+        "width": 1280,
+        "height": 720,
+        "png": "planning/evidence/plan-004-d43/hud_en_1280x720_100.png",
+        "png_sha256": "7e78481fa0cfc97062bc19ffc73f9fc59c8bb9f5b2e30d74358f3ebdb41be64d",
+        "metrics": {
+          "locale": "en-US",
+          "screen": "hud_inspector",
+          "scalePct": 100,
+          "viewport": "1280x633",
+          "boxesChecked": 20,
+          "panelsChecked": 5,
+          "overflowCount": 0,
+          "overflows": []
+        }
+      },
+      {
+        "name": "ops_en_1280x720_100",
+        "width": 1280,
+        "height": 720,
+        "png": "planning/evidence/plan-004-d43/ops_en_1280x720_100.png",
+        "png_sha256": "1ec501c203ed43ac3dcbd2457ff81ed38e1c6a04204d3ffda83d35a1427b513e",
+        "metrics": {
+          "locale": "en-US",
+          "screen": "build_a11y_ops",
+          "scalePct": 100,
+          "viewport": "1280x633",
+          "boxesChecked": 20,
+          "panelsChecked": 5,
+          "overflowCount": 0,
+          "overflows": []
+        }
+      },
+      {
+        "name": "hud_qps_1280x720_150",
+        "width": 1280,
+        "height": 720,
+        "png": "planning/evidence/plan-004-d43/hud_qps_1280x720_150.png",
+        "png_sha256": "c852cee2ddcf8a34dca062f9c07f91f01a3b25a04786f4b3cf5961e1f04ce243",
+        "metrics": {
+          "locale": "qps-ploc",
+          "screen": "hud_inspector",
+          "scalePct": 150,
+          "viewport": "1280x633",
+          "boxesChecked": 20,
+          "panelsChecked": 5,
+          "overflowCount": 0,
+          "overflows": []
+        }
+      },
+      {
+        "name": "ops_qps_1280x720_150",
+        "width": 1280,
+        "height": 720,
+        "png": "planning/evidence/plan-004-d43/ops_qps_1280x720_150.png",
+        "png_sha256": "f8a71a46af20ea7a269ed1d18a09a65345fe95b973512efc0a51536afc926b5d",
+        "metrics": {
+          "locale": "qps-ploc",
+          "screen": "build_a11y_ops",
+          "scalePct": 150,
+          "viewport": "1280x633",
+          "boxesChecked": 20,
+          "panelsChecked": 5,
+          "overflowCount": 0,
+          "overflows": []
+        }
+      },
+      {
+        "name": "hud_en_1920x1080_100",
+        "width": 1920,
+        "height": 1080,
+        "png": "planning/evidence/plan-004-d43/hud_en_1920x1080_100.png",
+        "png_sha256": "9dfc53fe320b800d07bf533a19406939810c043a1023d6b552d9d2bbf5b70efd",
+        "metrics": {
+          "locale": "en-US",
+          "screen": "hud_inspector",
+          "scalePct": 100,
+          "viewport": "1920x993",
+          "boxesChecked": 20,
+          "panelsChecked": 5,
+          "overflowCount": 0,
+          "overflows": []
+        }
+      },
+      {
+        "name": "ops_en_1920x1080_100",
+        "width": 1920,
+        "height": 1080,
+        "png": "planning/evidence/plan-004-d43/ops_en_1920x1080_100.png",
+        "png_sha256": "4756c6f5f8e103e14345cfe435c76a4bb94a8a6a3c149818e22962b624f2bae6",
+        "metrics": {
+          "locale": "en-US",
+          "screen": "build_a11y_ops",
+          "scalePct": 100,
+          "viewport": "1920x993",
+          "boxesChecked": 20,
+          "panelsChecked": 5,
+          "overflowCount": 0,
+          "overflows": []
+        }
+      },
+      {
+        "name": "hud_qps_1920x1080_150",
+        "width": 1920,
+        "height": 1080,
+        "png": "planning/evidence/plan-004-d43/hud_qps_1920x1080_150.png",
+        "png_sha256": "e9c98c6ed75407ae019b410ec8d3e430ce10d131eba11854aee53bd41fa9f53a",
+        "metrics": {
+          "locale": "qps-ploc",
+          "screen": "hud_inspector",
+          "scalePct": 150,
+          "viewport": "1920x993",
+          "boxesChecked": 20,
+          "panelsChecked": 5,
+          "overflowCount": 0,
+          "overflows": []
+        }
+      },
+      {
+        "name": "ops_qps_1920x1080_150",
+        "width": 1920,
+        "height": 1080,
+        "png": "planning/evidence/plan-004-d43/ops_qps_1920x1080_150.png",
+        "png_sha256": "af4c5f3fc97680fc3315b19c6cd3bd9bdc17a6d9a18b1424d770ce7e0927bdfc",
+        "metrics": {
+          "locale": "qps-ploc",
+          "screen": "build_a11y_ops",
+          "scalePct": 150,
+          "viewport": "1920x993",
+          "boxesChecked": 20,
+          "panelsChecked": 5,
+          "overflowCount": 0,
+          "overflows": []
+        }
+      }
+    ],
+    "negative_overflow_control": {
+      "name": "neg_overflow_control",
+      "width": 1280,
+      "height": 720,
+      "png": "planning/evidence/plan-004-d43/neg_overflow_control.png",
+      "png_sha256": "6c5107a99dfb825034ff7157bb8d0cc0928713a03bf059151ec4259f18bb3b86",
+      "metrics": {
+        "locale": "qps-ploc",
+        "screen": "hud_inspector",
+        "scalePct": 150,
+        "viewport": "1280x633",
+        "boxesChecked": 20,
+        "panelsChecked": 5,
+        "overflowCount": 20,
+        "overflows": [
+          {
+            "kind": "box_scroll",
+            "text": "[!! Héálth ·测· !!]: 100/100",
+            "sw": 149,
+            "cw": 108,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[!! Stámïná ·测· !!]: 100/100",
+            "sw": 158,
+            "cw": 108,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[!! Hydrátïøn ·测·测 !!]: 88%",
+            "sw": 157,
+            "cw": 108,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[!! Nütrïtïøn ·测·测 !!]: 92%",
+            "sw": 151,
+            "cw": 108,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[!! Grïd Süpply 120 kW / Démánd 95 kW ·测·测·测·测·测",
+            "sw": 353,
+            "cw": 108,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[!! Sérvér Pølïcy: Cøøpérátïvé PvÊ — Cøré Prøtéc",
+            "sw": 417,
+            "cw": 108,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[◆] [!! ÎDLÊ — Wáïtïng før válïd récïpé ør ïnpüt",
+            "sw": 419,
+            "cw": 106,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[▶] [!! RÛNNÎNG — Cyclé 64% (2.2s rémáïnïng) ·测·",
+            "sw": 379,
+            "cw": 106,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[✕] [!! BLØCKÊD — Øütpüt sløt füll; cléár bélt ø",
+            "sw": 465,
+            "cw": 106,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[⚡/] [!! ÛNPØWÊRÊD — Cønnéct générátør grïd (néé",
+            "sw": 483,
+            "cw": 106,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[□] [!! NØ ÎNPÛT — Mïssïng Iron Ore ïn ïnpüt høp",
+            "sw": 419,
+            "cw": 106,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[⊘] [!! ÂCCÊSS DÊNÎÊD — Rølé lácks cønfïgüré cáp",
+            "sw": 444,
+            "cw": 106,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[!! Înpüt Pørt [Sqüáré] ·测·测·测· !!]",
+            "sw": 192,
+            "cw": 108,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[!! Füél Pørt [Dïámønd] ·测·测·测· !!] | [!! Øütpüt",
+            "sw": 410,
+            "cw": 108,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[!! Préss [Ê] tø Înspéct Smelter #1 ·测·测·测·测·测·测",
+            "sw": 295,
+            "cw": 108,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[!! Plácémént Válïd — Snáp Løckéd (4 dég) ·测·测·测",
+            "sw": 370,
+            "cw": 108,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[!! Plácémént Bløckéd — Øvérláps éxïstïng strüct",
+            "sw": 420,
+            "cw": 108,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[!! Süppørt Însüffïcïént — Réïnførcé føündátïøn ",
+            "sw": 435,
+            "cw": 108,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[!! [Wárnïng Cüé] Cønvéyør øütpüt büffér füll át",
+            "sw": 457,
+            "cw": 108,
+            "sh": 21,
+            "ch": 21
+          },
+          {
+            "kind": "box_scroll",
+            "text": "[!! Øfflïné Dïgést: 3 cømplétéd büïlds, 0 pérïmé",
+            "sw": 498,
+            "cw": 108,
+            "sh": 21,
+            "ch": 21
+          }
+        ]
+      }
+    }
+  },
+  "economy_world_rules_PA_04": {
+    "ew_dispositions": [
+      {
+        "id": "EW-01",
+        "rule": "Preserve M6 12-item/7-recipe ledger; survival hydration optional M6 parameter, mandatory multi-resource tracking M7+"
+      },
+      {
+        "id": "EW-02",
+        "rule": "Multi-biome essential-resource redundancy & alternate acquisition mandatory at M4/M7 world generation; sulfur/essential monopoly prohibited"
+      },
+      {
+        "id": "EW-03",
+        "rule": "Aircraft/drones/maritime freight remain F-102 POST-1.0; nuclear/robotics excluded from 1.0 launch catalog"
+      },
+      {
+        "id": "EW-04",
+        "rule": "Coastal industry remains F-107 POST-1.0; fluids explicitly post-M6 (M7+)"
+      },
+      {
+        "id": "EW-05",
+        "rule": "Strict positive-integer potential decrease across all 30 recipes enforced; sink/salvage/refund conservation invariant at M3/M6/M7"
+      },
+      {
+        "id": "EW-06",
+        "rule": "Copper demand cohorts 1/4/8 (1204/3944/7600) retain unchanged output targets; compliant source counts & freight relays tuned empirically at M3/M7/M9/M10"
+      }
+    ],
+    "empirical_screen_envelopes": {
+      "starter_concurrent_screen": {
+        "source": "planning/concurrent-starter-economy-screen.v0.1.json",
+        "passing_configurations": 40,
+        "total_tested": 288,
+        "by_relocation": {
+          "0": {
+            "cases": 96,
+            "passes": 16
+          },
+          "60": {
+            "cases": 96,
+            "passes": 16
+          },
+          "180": {
+            "cases": 96,
+            "passes": 8
+          }
+        },
+        "rule": "Restrict M6 starter layouts to verified passing parameter envelope without reducing useful-output targets"
+      },
+      "stage_inventory_screen": {
+        "source": "planning/stage-inventory-report.v0.1.json",
+        "passing_configurations": 29,
+        "total_tested": 216,
+        "rule": "Require 100%/1-day replenishment with P7/P7L buffer policies across 1p/4p/8p cohorts (staged_25_4 excluded)"
+      },
+      "single_vehicle_freight_screen": {
+        "source": "planning/freight-storage-report.v0.1.json",
+        "total_tested": 384,
+        "within_threshold": 0,
+        "rule": "Proves single-vehicle solid-only/canister haul cannot meet M7 fluid+throughput thresholds alone -> mandatory M7 multimodal pipeline + local refining + relay depot architecture"
+      }
+    }
+  },
+  "verified_bundles": {
+    "D36": {
+      "result": {
+        "status": "recommendation_only",
+        "recommendation": "BASE",
+        "scored": [
+          {
+            "id": "BASE",
+            "score": 88,
+            "risk": 1,
+            "cost": 1,
+            "default": true
+          }
+        ],
+        "excluded": [
+          "VARIANT_REDUCED"
+        ],
+        "unknown": [],
+        "authority_accepted": false,
+        "trust_boundary": "host_supplied_snapshot_verified_structure_and_bytes",
+        "dispatch_allowed": false
+      },
+      "trust": {
+        "snapshot_hash": "b7f9ddb36ea72b4ea1618ad37ba37e96e4581c05bbb41314afedda67f7a85c99",
+        "expected_decision": "D-36",
+        "expected_gate": "PLAN-004"
+      },
+      "contract": {
+        "id": "D-36",
+        "authority": "A2",
+        "value_gates": [
+          "PLAN-004"
+        ],
+        "source_gate": "PLAN-004",
+        "phase_class": "prefreeze_value_and_contract",
+        "criteria": [
+          {
+            "id": "C01",
+            "weight": 40
+          },
+          {
+            "id": "C02",
+            "weight": 30
+          },
+          {
+            "id": "C03",
+            "weight": 30
+          }
+        ],
+        "default_option": "BASE",
+        "fixture_summary": "32+4=36 launch features, 292 defs, 241 asset bundles, 14 inspector variants, 8 GD conflicts",
+        "rubric_summary": "C-007 coherence rule retaining F-030..F-033 together; silent cuts fail H03",
+        "budget_summary": "$0 external spend; D-42 bounded modular AI asset factory",
+        "scope_summary": "Full 1.0 Base Launch Ledger vs VARIANT_REDUCED"
+      },
+      "run": {
+        "decision": "D-36",
+        "procedure_hash": "1f20fee7e8674443c43cc675b5f4363d4a0d6f55e718df1cf7e63cd910fe274b",
+        "fixture_hash": "222d20759687abf9adcc1f0d8608bedbc29d61aa3344234fd568679935c6095c",
+        "rubric_hash": "7be0255386673979b6f0e8fcafd7599ce71c81bab866964d7d07e1f6ecb953ab",
+        "budget_hash": "626a6c4aa21da577bc01b7d177dfcda81f79978f58428d7f7e0364447ea30909",
+        "scope_hash": "e65378583f3428abdf6fc8269359905707710087bef20c03a11c0e9284952fba",
+        "preregistration_receipt": "9894fe7fc6ba927de35568b39e52df6a974561ddccedce55bb20bbca79a3296e",
+        "expected_options": [
+          "BASE",
+          "VARIANT_REDUCED"
+        ],
+        "expected_gates": [
+          "H01",
+          "H02",
+          "H03",
+          "H04"
+        ],
+        "registered_default_option": "BASE",
+        "options": [
+          {
+            "id": "BASE",
+            "gates": [
+              {
+                "id": "H01",
+                "verdict": "pass",
+                "evidence": "e1b10fc7d948bee9fca881be2064da5178ad86ba41e926bd4b32a07d71df78be",
+                "independent_review": "612c368e50ac2e6fea3a495de44d2e833393546867a4096b5e363d31243ec39a"
+              },
+              {
+                "id": "H02",
+                "verdict": "pass",
+                "evidence": "4cdec48425df3cf92b64762c78c4a7febebf82e0063ac51634f820b13d33547b",
+                "independent_review": "ceeed30030554d2e789a61272f305f2995e5cead221093a872ea11d71ff0e53e"
+              },
+              {
+                "id": "H03",
+                "verdict": "pass",
+                "evidence": "e0e6ef76fadb2629e00e4eec170c9c5273b726764af3674a262e0eb70aaf70db",
+                "independent_review": "56d35d58ad3276036b7a2b64dd00192883717863b1122a00e320a102195d71d6"
+              },
+              {
+                "id": "H04",
+                "verdict": "pass",
+                "evidence": "56076131245cf2a4834e8caabfd6def22cbe7c0f1e3467ce35a9c7419ef88f1e",
+                "independent_review": "b1054c818a9e4efcc0de420d29f1864b479e0656c65c3c7b20d496aa86afc9f9"
+              }
+            ],
+            "scores": [
+              {
+                "id": "C01",
+                "value": 5,
+                "evidence": "deae8132fc97cb9fafc8857edbd668249e1dcc7cc91093836219b28284c03c9c",
+                "independent_review": "8f487af9a153284358982bbcb1798b3f9dfdf8f860f1541ad07dc175445676ba"
+              },
+              {
+                "id": "C02",
+                "value": 4,
+                "evidence": "7d4de9191c70e274183425e61c34cbf41c8f516d2cd334a497a0e3ca67925032",
+                "independent_review": "73a7aff614145551ddd6c02cf2181b682eee67e40f6a298a5d4b5f23850eede7"
+              },
+              {
+                "id": "C03",
+                "value": 4,
+                "evidence": "8e8553cdd0a71a35d60f002f11b363145ff913bc1daa310147f9d08da9282530",
+                "independent_review": "4f60aac63c5eff033c61e1a66c4065dde8f1cb1f81df460f28ee778bb805f8be"
+              }
+            ],
+            "lifecycle_risk": 1,
+            "cost_rework": 1,
+            "tie_evidence": "cd648a215830a082f4516dff58c0637fe90aac2d1b59663a8c216051fa1d35c7",
+            "tie_review": "70662ab020d25438463dd02d273e197b2c9021f5470bf213988f84c7ef3508e9"
+          },
+          {
+            "id": "VARIANT_REDUCED",
+            "gates": [
+              {
+                "id": "H01",
+                "verdict": "fail",
+                "evidence": "0413a1e61545450f7f40fd8ba797387970f72575c562baf3e2f0230c1829840e",
+                "independent_review": "3766ccf0ea4f8d2699855df7b031f98440f91718f2fcb4f111f59ffd19eefb95"
+              },
+              {
+                "id": "H02",
+                "verdict": "pass",
+                "evidence": "249b5179adfccbe84493ee47311eadcdbab68579cd8f2b923cd56285868026ee",
+                "independent_review": "d1c957ec27b3e166e34820fee1981f8ab87069e240ca763886f30c34a68fb67c"
+              },
+              {
+                "id": "H03",
+                "verdict": "fail",
+                "evidence": "0653bc0fa1f7f29454815b58d647ba21a44de2e59f06772daa2b29eb41ade24f",
+                "independent_review": "a19b1c63933d7e441cb33b5802e144e8a0c305a2dbfadfc72927de3944698162"
+              },
+              {
+                "id": "H04",
+                "verdict": "pass",
+                "evidence": "c0e112de163bfd89855d9e2641c313c13962aad681c7c54f4321a2c17a11762b",
+                "independent_review": "ae05d495481b32a830a3d86b9394a6a3d2d00e80ab56bab3e65b0fe02d0b7edf"
+              }
+            ]
+          }
+        ]
+      },
+      "objects_count": 43,
+      "procedure_hash": "1f20fee7e8674443c43cc675b5f4363d4a0d6f55e718df1cf7e63cd910fe274b"
+    },
+    "D43": {
+      "result": {
+        "status": "recommendation_only",
+        "recommendation": "EN",
+        "scored": [
+          {
+            "id": "EN",
+            "score": 94,
+            "risk": 1,
+            "cost": 1,
+            "default": true
+          }
+        ],
+        "excluded": [
+          "EN_PLUS_FIGS_CJK"
+        ],
+        "unknown": [],
+        "authority_accepted": false,
+        "trust_boundary": "host_supplied_snapshot_verified_structure_and_bytes",
+        "dispatch_allowed": false
+      },
+      "trust": {
+        "snapshot_hash": "3fa3570735dce03606c03f01bf5de6b9b31c110de97e6bfb57a51b6c1f27d404",
+        "expected_decision": "D-43",
+        "expected_gate": "PLAN-004"
+      },
+      "contract": {
+        "id": "D-43",
+        "authority": "A1",
+        "value_gates": [
+          "PLAN-004"
+        ],
+        "source_gate": "PLAN-004",
+        "phase_class": "prefreeze_value_and_contract",
+        "criteria": [
+          {
+            "id": "C01",
+            "weight": 50
+          },
+          {
+            "id": "C02",
+            "weight": 30
+          },
+          {
+            "id": "C03",
+            "weight": 20
+          }
+        ],
+        "default_option": "EN",
+        "fixture_summary": "45 externalized UI keys rendered across hud_inspector and build_a11y_ops screens at 1280x720 and 1920x1080 (100% and 150% scale) in en-US and qps-ploc + Chrome DOM/rect overflow check",
+        "rubric_summary": "doc27 0-5 completeness/quality/cost rubric; unverified additional languages fail H01",
+        "budget_summary": "$0 external human translation spend ceiling",
+        "scope_summary": "en-US launch baseline + mandatory qps-ploc pseudo-locale gate"
+      },
+      "run": {
+        "decision": "D-43",
+        "procedure_hash": "dde6e4d94c0a9af3856925270b97a2045cece5176a4f93679cec62bb39a803bb",
+        "fixture_hash": "fef0c1682eff2f08ad31fc94af3d1eb9b1d86f50b638cab52d98cad02eeb326f",
+        "rubric_hash": "15eb89073d6d3261e66602fc338a024d31de0adb1384f484beb5749560f7f9d3",
+        "budget_hash": "4c4cf3a850ec87721bb0be8607018e610795116005f99ed673090a5dba8f4d7a",
+        "scope_hash": "2e1abdb53ee53078156ca60cab2a01fc2ece19493d37ea865e1dae9274c15df9",
+        "preregistration_receipt": "d53603b82c2128899d3eda9bf2d1ca9f49de05c2e27e05ea25fbee95dd02fdf3",
+        "expected_options": [
+          "EN",
+          "EN_PLUS_FIGS_CJK"
+        ],
+        "expected_gates": [
+          "H01",
+          "H02"
+        ],
+        "registered_default_option": "EN",
+        "options": [
+          {
+            "id": "EN",
+            "gates": [
+              {
+                "id": "H01",
+                "verdict": "pass",
+                "evidence": "9f08a799221e03efabfd044455ae7062a50bf33791554b81589dfa4e7ea80afb",
+                "independent_review": "e78ac6b0576f89662373c50a80e79876a2f5fdb0ead46cdb9dbed0cbc1adc58a"
+              },
+              {
+                "id": "H02",
+                "verdict": "pass",
+                "evidence": "f015031585342575f7d466ed4c9e357c1db0baa4c99ca8aa09de9a8e27e4a3a3",
+                "independent_review": "1ff965fb64add191d3c767cd1661edb0da12904af11bb6bb44b0193473db7e46"
+              }
+            ],
+            "scores": [
+              {
+                "id": "C01",
+                "value": 5,
+                "evidence": "258d87fd706cd17b13220394d7346cf12ed528a010596302960f132553da3bd9",
+                "independent_review": "3af6b7a2ff82d74797a32d0cdfba22bda74c6c272a59342e2ebf1736672ea3b2"
+              },
+              {
+                "id": "C02",
+                "value": 4,
+                "evidence": "95dcdb7f20a461cab1621004be52d807a5512f017c240b07f78855ad0df4f9ba",
+                "independent_review": "5e8ef889f4ac5b800f000b69ecb4712c8abc4be3f76427f017b9cd8642d4d66b"
+              },
+              {
+                "id": "C03",
+                "value": 5,
+                "evidence": "1ae4670fc3f64a8cc53e66c10579681ee2a5223b588e62f79fb7a615659046c3",
+                "independent_review": "eb9342e1fad2c8c7b2ed71f6ca69099d3cc35d0d47d7d9d7b4c4812d1f9b931c"
+              }
+            ],
+            "lifecycle_risk": 1,
+            "cost_rework": 1,
+            "tie_evidence": "cf03fd738918eda9a9fab948dcc9fc8c86134fca1ce5ac8bb23d06fe86d1e1d6",
+            "tie_review": "0e25e7feeb97322b6314cdab2f017f5aa2215204a3a3e9accc2fa8f538aa8d30"
+          },
+          {
+            "id": "EN_PLUS_FIGS_CJK",
+            "gates": [
+              {
+                "id": "H01",
+                "verdict": "fail",
+                "evidence": "2aabf76c817e15205321ab124545a3453ba7b9c5d4c06e5e4e8e54923752e6a7",
+                "independent_review": "f362cb658e605f17981e21392e9afc3ba58d0d114491e4355299f103b12f58bc"
+              },
+              {
+                "id": "H02",
+                "verdict": "pass",
+                "evidence": "3d8744f156874fdae8df4494ac19fd70e84431acf0e2519484fbfa862a59c988",
+                "independent_review": "eb89ee7cd87efe9b4ade4b8dc88a088db2e25741ae4656435f3059f56990d16d"
+              }
+            ]
+          }
+        ]
+      },
+      "objects_count": 31,
+      "procedure_hash": "dde6e4d94c0a9af3856925270b97a2045cece5176a4f93679cec62bb39a803bb"
+    }
+  },
+  "independent_review": {
+    "review_id": "PF-04-B",
+    "reviewer_conversation_id": "ce81b60bc0e4b484212dcf78ba0feabf",
+    "verdict": "accepted_prefreeze"
+  },
+  "freeze_authorized": false
+}

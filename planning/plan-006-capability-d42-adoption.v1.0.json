@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "gate": "PLAN-006",
+  "work_id": "PF-06-A",
+  "review_id": "PF-06-B",
+  "status": "accepted_with_phase_bounds",
+  "probe_results_file": "planning/evidence/plan-case-05/cap01-16-probe-results.v1.0.json",
+  "probe_results_sha256": "f0ab5922f34583ee10e09bda929cb34a8ebba6d213a31223cbea30d504aae141",
+  "workstation_probe_tool": "planning/tools/run-workstation-probes.mjs",
+  "capability_counts": {
+    "total": 16,
+    "verified_in_prefreeze_vm": 12,
+    "phase_bounded_PA_03": 3,
+    "blocked_awaiting_explicit_authority": 1
+  },
+  "pa03_phase_bounds": [
+    {
+      "id": "CAP-04",
+      "blocked_until_workstation_probe": [
+        "WP-102",
+        "WP-103",
+        "G-M5"
+      ],
+      "reason": "Linux VM lacks /dev/dri hardware GPU; Mesa llvmpipe software GLES3 framebuffer + godot3-server passed only"
+    },
+    {
+      "id": "CAP-12",
+      "blocked_until_workstation_probe": [
+        "G-M5",
+        "G-M10"
+      ],
+      "reason": "Synthetic 3,000-tick VM server timings measured; hardware GPU FPS and 24h soak require reference workstation"
+    },
+    {
+      "id": "CAP-15",
+      "blocked_until_workstation_probe": [
+        "G-M10",
+        "G-1.0"
+      ],
+      "reason": "Linux server install/backup/rollback/uninstall passed 3/3; native Windows installer requires Director Windows workstation"
+    }
+  ],
+  "cap16_external_authority": {
+    "disposition": "blocked_awaiting_explicit_authority",
+    "external_spend_usd": 0,
+    "fallback": "private_local_release_candidate_only"
+  },
+  "d42_decision": {
+    "decision_id": "D-42",
+    "selected_value": "LOCAL_CONNECTED",
+    "evaluator_result": {
+      "status": "recommendation_only",
+      "recommendation": "LOCAL_CONNECTED",
+      "scored": [
+        {
+          "id": "LOCAL_CONNECTED",
+          "score": 92,
+          "risk": 2,
+          "cost": 1,
+          "default": true
+        },
+        {
+          "id": "FALLBACK",
+          "score": 56,
+          "risk": 4,
+          "cost": 3,
+          "default": false
+        }
+      ],
+      "excluded": [],
+      "unknown": [],
+      "authority_accepted": false,
+      "trust_boundary": "host_supplied_snapshot_verified_structure_and_bytes",
+      "dispatch_allowed": false
+    },
+    "trust_anchor": {
+      "snapshot_hash": "eb96781cb2a124ffb5a5a9d573e3c3df89f0ff2426c7d840c602793afd4661d0",
+      "expected_decision": "D-42",
+      "expected_gate": "PLAN-006"
+    },
+    "procedure_hash": "b0da6ff0f874587167cac0b4f8d675cb5796c98296fff7264bc39e1863c25a14",
+    "resource_budget": {
+      "external_monetary_spend_usd": 0,
+      "vm_cpu_cores": 2,
+      "vm_ram_gib": 7.77,
+      "retry_ceiling_per_step": 3
+    }
+  },
+  "independent_review": {
+    "review_id": "PF-06-B",
+    "reviewer_conversation_id": "87b3ded22c334a0aa5580930be2fa100",
+    "verdict": "accepted_with_phase_bounds"
+  },
+  "freeze_authorized": false
+}

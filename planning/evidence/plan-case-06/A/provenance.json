@@ -1,0 +1,61 @@
+{
+  "variant": "A",
+  "name": "Abandoned industrial frontier",
+  "original_rights_attestation": "100% original procedural 3D, SVG, and PCM WAV synthesis; zero third-party copyrighted assets",
+  "external_spend_usd": 0,
+  "wall_seconds": 27.94,
+  "tools": {
+    "blender": "4.0.2",
+    "rsvg_convert": "2.58.0",
+    "sox": "14.4.2",
+    "python": "3.12"
+  },
+  "editable_sources": [
+    "planning/tools/generate-plan-case-06-treatments.py",
+    "planning/evidence/plan-case-06/A/style_sheet.svg",
+    "stem_*.wav"
+  ],
+  "artifacts": {
+    "scene.glb": {
+      "bytes": 113628,
+      "sha256": "40ea5ac8e79a9d00a0f00583ab0371b2bf434cf442d0cccb26b5cc5e9ec5c9c2"
+    },
+    "qsc01_terrace_day.png": {
+      "bytes": 1420566,
+      "sha256": "c30288233cb47a604dc335509c9fdb8699051fec047a1e2c2c68413f17c40e1c"
+    },
+    "qsc02_workshop_night.png": {
+      "bytes": 1736428,
+      "sha256": "921c4d46f1d03fbd35fbb27744767bf665d250f6919429863a9c69c7af3379a0"
+    },
+    "style_sheet.svg": {
+      "bytes": 9137,
+      "sha256": "7475bbe019c3daf6dc660cc9765ec3b22073d37da70504d837006ba7a1bb0a7f"
+    },
+    "style_sheet.png": {
+      "bytes": 195034,
+      "sha256": "c5d5065941e62d0a76ea5d9f4dfee1798c4d0cdf80c5ff4a097c8526be838209"
+    },
+    "stem_ambience.wav": {
+      "bytes": 384044,
+      "sha256": "5093777f0a797aefd0e5217a5e4c93dd16f9ebc07ac01b7462faed85af145076"
+    },
+    "stem_industrial_motif.wav": {
+      "bytes": 384044,
+      "sha256": "cd36ada956a0ede618e09a0fb78d2995f39db9445b6ba0069f66e8f896066b82"
+    },
+    "stem_warning_cue.wav": {
+      "bytes": 384044,
+      "sha256": "0c32cf42304432db94d60c9e77a9f9a3d4d27bc618bc57c5f1f47e0f7ebcb21d"
+    },
+    "master_mix.wav": {
+      "bytes": 384044,
+      "sha256": "4798c44fb4c6236648e37264f5e0a5405b133495448cb73284710e418537cb8a"
+    },
+    "audio_analysis.json": {
+      "bytes": 2145,
+      "sha256": "8b0c0151cee4a885b04fc1a1312680ddd466718289e039c764cc01e01b34e186"
+    }
+  },
+  "audio_zero_clipping": true
+}

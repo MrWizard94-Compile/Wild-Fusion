@@ -1,0 +1,176 @@
+{
+  "result": {
+    "status": "recommendation_only",
+    "recommendation": "LOCAL_CONNECTED",
+    "scored": [
+      {
+        "id": "LOCAL_CONNECTED",
+        "score": 92,
+        "risk": 2,
+        "cost": 1,
+        "default": true
+      },
+      {
+        "id": "FALLBACK",
+        "score": 56,
+        "risk": 4,
+        "cost": 3,
+        "default": false
+      }
+    ],
+    "excluded": [],
+    "unknown": [],
+    "authority_accepted": false,
+    "trust_boundary": "host_supplied_snapshot_verified_structure_and_bytes",
+    "dispatch_allowed": false
+  },
+  "trust": {
+    "snapshot_hash": "eb96781cb2a124ffb5a5a9d573e3c3df89f0ff2426c7d840c602793afd4661d0",
+    "expected_decision": "D-42",
+    "expected_gate": "PLAN-006"
+  },
+  "contract": {
+    "id": "D-42",
+    "authority": "A2",
+    "value_gates": [
+      "PLAN-006"
+    ],
+    "source_gate": "PLAN-006",
+    "phase_class": "prefreeze_value_and_contract",
+    "criteria": [
+      {
+        "id": "C01",
+        "weight": 40
+      },
+      {
+        "id": "C02",
+        "weight": 30
+      },
+      {
+        "id": "C03",
+        "weight": 20
+      },
+      {
+        "id": "C04",
+        "weight": 10
+      }
+    ],
+    "default_option": "LOCAL_CONNECTED"
+  },
+  "run": {
+    "decision": "D-42",
+    "procedure_hash": "b0da6ff0f874587167cac0b4f8d675cb5796c98296fff7264bc39e1863c25a14",
+    "fixture_hash": "9a095f08d96effa79581ef6607e679cfe812146ca23301f7d9c5c43ec72b40a2",
+    "rubric_hash": "ee77bd47099d41b5c16624f11db2993876fa4ee91466f625c13d6cc8440d0cfa",
+    "budget_hash": "4579226f24967b40afe66374646a53596a1b17d3bb80049daf21d278cf5a6b4d",
+    "scope_hash": "08ff1848fa7da468c4b15ecbf3d5d023cdf12127697ecb1ea90657adae0f6d11",
+    "preregistration_receipt": "b37b80cb28c12b560f140216246438c207971bd2e7ff8da999461471e0f2dc65",
+    "expected_options": [
+      "LOCAL_CONNECTED",
+      "FALLBACK"
+    ],
+    "expected_gates": [
+      "H01",
+      "H02"
+    ],
+    "registered_default_option": "LOCAL_CONNECTED",
+    "options": [
+      {
+        "id": "LOCAL_CONNECTED",
+        "gates": [
+          {
+            "id": "H01",
+            "verdict": "pass",
+            "evidence": "0c788db15f0e2f5037b121cf800d408a60e5ff6131d8e9a79c9d90a5d2358348",
+            "independent_review": "d2fac5e6f2bee158c15a97add02046bbae0cbb903270b68d88f6993b87b47afd"
+          },
+          {
+            "id": "H02",
+            "verdict": "pass",
+            "evidence": "e38eacf5f895ddc23168a74443dc39e33783d14cf8c20a7f406affb8e2155305",
+            "independent_review": "983d651e912ea5d1f8b4eb37f0ffd770e71e8496d403dafc8c830ff79f62d51e"
+          }
+        ],
+        "scores": [
+          {
+            "id": "C01",
+            "value": 4,
+            "evidence": "7cde174c8123e0b2c61cc31cdd381c97985611a66990f77f1b13fb1f99001f45",
+            "independent_review": "856f9978ae51a4bf814ccd9fb10177c758960a7a105de9cc3fb611aef893170c"
+          },
+          {
+            "id": "C02",
+            "value": 5,
+            "evidence": "d60c43495be394a4668303864f693792028afae3542bc5700eaecb37ace41714",
+            "independent_review": "05cd677c1260dd397e04549a2fe0a99edc141e85fe6cb923f30c6591b847ca62"
+          },
+          {
+            "id": "C03",
+            "value": 5,
+            "evidence": "9d1188d0758151b7d4a3491bc3ad4af153f7ed3655f631a51a93108a8a3d34f3",
+            "independent_review": "40bbbcd96664d0d758677f9ddd4f409fdbaa671acf76c38c5aa0ef1c86f949e8"
+          },
+          {
+            "id": "C04",
+            "value": 5,
+            "evidence": "4026b30ae253eedba15c7ef3f86f86aeb73dc5dcc317bc2e741f8f05f88aa45a",
+            "independent_review": "1346764044fce2d13c7604f01dcf496241aa0be13a2d391b8a8b4de4ed7f1deb"
+          }
+        ],
+        "lifecycle_risk": 2,
+        "cost_rework": 1,
+        "tie_evidence": "3f2d2c94ed0555bb348bc13f6b658eb2783fdffc3eeb794ed6fb55915d6dea41",
+        "tie_review": "87abe29693b555afd442fc1e0ce32906ff018b69cb5ba6287612946157a5831c"
+      },
+      {
+        "id": "FALLBACK",
+        "gates": [
+          {
+            "id": "H01",
+            "verdict": "pass",
+            "evidence": "b8a9038fccae8b6a8f1dd4dba9078f0069d5eb0b299ecef83c1d54e78c463545",
+            "independent_review": "f704bccc90731615ef896bd2729cb0e972c10822f9f0a836c2e6514bceeb8efe"
+          },
+          {
+            "id": "H02",
+            "verdict": "pass",
+            "evidence": "ec7674145fce1b484bd6262593dc2fda5433cf7088279e6e039f4bd2707818ec",
+            "independent_review": "e8a339f9abc95f1792a8249a1b112d958c011f3ce7dbaa1be7c0ade57624d766"
+          }
+        ],
+        "scores": [
+          {
+            "id": "C01",
+            "value": 2,
+            "evidence": "aae3aeccb5be5e924851c4b430db01c3eccfd1f51ab68da76640ba2501eb8049",
+            "independent_review": "21ce5408d45c3933d3c262ba0a38de5fed863a52fcbeae5649e095d82babf2cc"
+          },
+          {
+            "id": "C02",
+            "value": 3,
+            "evidence": "45230ccb6ef5eeb797f3f6cad5321565a8fa3ea7d5b8dfe362a62b3bb7417d4d",
+            "independent_review": "a62223c0e5edb48729dd36a416135decdd43b496b10b9b293d531025ce0e62b9"
+          },
+          {
+            "id": "C03",
+            "value": 4,
+            "evidence": "6864fe739db6e6cd352a9a01b723320659b522462700ab656fba070f4b4ad4a9",
+            "independent_review": "268cd8f23790b2e9e736f1c8389a40b42670e971cf0aaf9bdf3dc4cd1328ffaf"
+          },
+          {
+            "id": "C04",
+            "value": 3,
+            "evidence": "6aa277188b252a929762544076efcaa6868855c7ac4c216af4743e59a9e7f0d6",
+            "independent_review": "c14b0936ea87e764b030d0033eaf247125051d1cd243a3ef18acb102309e02eb"
+          }
+        ],
+        "lifecycle_risk": 4,
+        "cost_rework": 3,
+        "tie_evidence": "448afa75545c7389db0d016dd54d6cb90c719a33259a87879cc256df940887fa",
+        "tie_review": "cf70732645faa17100f5c7c1487f79130d26940b26c29dfcae7cd25f07266c70"
+      }
+    ]
+  },
+  "objects_count": 49,
+  "procedure_hash": "b0da6ff0f874587167cac0b4f8d675cb5796c98296fff7264bc39e1863c25a14"
+}

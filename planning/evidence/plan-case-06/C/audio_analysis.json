@@ -1,0 +1,81 @@
+{
+  "variant": "C",
+  "treatment": "Reclaiming wild",
+  "caption_transcript": [
+    {
+      "window_s": [
+        0.0,
+        8.0
+      ],
+      "stem": "stem_ambience.wav",
+      "caption": "Rich woodland breeze + filtered organic shimmer balanced with low machine pulse"
+    },
+    {
+      "window_s": [
+        0.0,
+        8.0
+      ],
+      "stem": "stem_industrial_motif.wav",
+      "caption": "Industrial pulse 98.0Hz @ 76.0 BPM"
+    },
+    {
+      "window_s": [
+        4.0,
+        6.2
+      ],
+      "stem": "stem_warning_cue.wav",
+      "caption": "Diagnostic blockage warning chirp (paired with X-Mark UI icon)"
+    }
+  ],
+  "files": {
+    "stem_ambience.wav": {
+      "file": "stem_ambience.wav",
+      "sample_rate_hz": 24000,
+      "bits": 16,
+      "duration_s": 8.0,
+      "samples": 192000,
+      "clipped_samples": 0,
+      "peak_dbfs": -12.99,
+      "rms_dbfs": -20.38,
+      "loop_edge_abs": 0,
+      "sha256": "bd7a56178eff6637be7c060d70b459dba654a26bd691bb9fa6e9c9f3d644e29b"
+    },
+    "stem_industrial_motif.wav": {
+      "file": "stem_industrial_motif.wav",
+      "sample_rate_hz": 24000,
+      "bits": 16,
+      "duration_s": 8.0,
+      "samples": 192000,
+      "clipped_samples": 0,
+      "peak_dbfs": -9.68,
+      "rms_dbfs": -25.23,
+      "loop_edge_abs": 0,
+      "sha256": "6292ee18149a0f56c7402982c6f2639ff05de7c208eeef2eab18186074f9789b"
+    },
+    "stem_warning_cue.wav": {
+      "file": "stem_warning_cue.wav",
+      "sample_rate_hz": 24000,
+      "bits": 16,
+      "duration_s": 8.0,
+      "samples": 192000,
+      "clipped_samples": 0,
+      "peak_dbfs": -9.9,
+      "rms_dbfs": -24.46,
+      "loop_edge_abs": 0,
+      "sha256": "0c32cf42304432db94d60c9e77a9f9a3d4d27bc618bc57c5f1f47e0f7ebcb21d"
+    },
+    "master_mix.wav": {
+      "file": "master_mix.wav",
+      "sample_rate_hz": 24000,
+      "bits": 16,
+      "duration_s": 8.0,
+      "samples": 192000,
+      "clipped_samples": 0,
+      "peak_dbfs": -5.66,
+      "rms_dbfs": -20.33,
+      "loop_edge_abs": 0,
+      "sha256": "a45479cf5031b1a30d0b3498beb0c3edc9f75102bde1cd11f5bbb6288a40b823"
+    }
+  },
+  "zero_clipping_verified": true
+}

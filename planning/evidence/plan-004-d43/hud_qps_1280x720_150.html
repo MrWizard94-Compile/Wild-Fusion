@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="qps-ploc">
+<head>
+<meta charset="utf-8">
+<title>Wild Fusion UI Localization Fixture (qps-ploc 150% hud_inspector)</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #141c21; color: #e8eef2; font-family: "DejaVu Sans", sans-serif; width: 100vw; height: 100vh; overflow: hidden; }
+  .viewport { padding: 8px; transform: scale(1.5); transform-origin: top left; width: 66.66666666666667vw; height: 66.66666666666667vh; display: grid; grid-template-rows: auto 1fr auto; gap: 6px; }
+  .hud-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; background: #1d2930; padding: 6px; border: 1px solid #78836a; border-radius: 5px; }
+  .loc-box { padding: 4px 6px; background: #263238; border: 1px solid #4c5a50; border-radius: 4px; font-size: 10.5px; line-height: 1.25; overflow-wrap: anywhere;  }
+  .main-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; min-height: 0; }
+  .panel { background: #1d2930; border: 1px solid #c6a56d; border-radius: 5px; padding: 6px; display: flex; flex-direction: column; gap: 5px; min-height: 0; }
+  .panel h2 { margin: 0 0 2px 0; font-size: 11px; color: #c6a56d; text-transform: uppercase; letter-spacing: 0.03em; }
+  .badge { border-left: 3px solid #c6a56d; }
+  .footer-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  #layout-metrics { display: none; }
+</style>
+</head>
+<body>
+<div class="viewport" id="root">
+  <div class="hud-top">
+    <div class="loc-box">[!! Héálth ·测· !!]: 100/100</div>
+    <div class="loc-box">[!! Stámïná ·测· !!]: 100/100</div>
+    <div class="loc-box">[!! Hydrátïøn ·测·测 !!]: 88%</div>
+    <div class="loc-box">[!! Nütrïtïøn ·测·测 !!]: 92%</div>
+    <div class="loc-box">[!! Grïd Süpply 120 kW / Démánd 95 kW ·测·测·测·测·测·测·测·测 !!]</div>
+    <div class="loc-box">[!! Sérvér Pølïcy: Cøøpérátïvé PvÊ — Cøré Prøtéctéd ·测·测·测·测·测·测·测·测· !!]</div>
+  </div>
+  <div class="main-grid">
+    <div class="panel">
+      <h2>[!! Fáctøry Dïágnøstïcs ·测·测·测· !!] (1/2)</h2>
+      <div class="loc-box badge">[◆] [!! ÎDLÊ — Wáïtïng før válïd récïpé ør ïnpüt støck ·测·测·测·测·测·测·测·测· !!]</div>
+      <div class="loc-box badge">[▶] [!! RÛNNÎNG — Cyclé 64% (2.2s rémáïnïng) ·测·测·测·测·测·测·测· !!]</div>
+      <div class="loc-box badge">[✕] [!! BLØCKÊD — Øütpüt sløt füll; cléár bélt ør ádd dépøt ·测·测·测·测·测·测·测·测·测 !!]</div>
+      <div class="loc-box badge">[⚡/] [!! ÛNPØWÊRÊD — Cønnéct générátør grïd (nééds 40 kW) ·测·测·测·测·测·测·测·测·测 !!]</div>
+    </div>
+    <div class="panel">
+      <h2>[!! Fáctøry Dïágnøstïcs ·测·测·测· !!] (2/2)</h2>
+      <div class="loc-box badge">[□] [!! NØ ÎNPÛT — Mïssïng Iron Ore ïn ïnpüt høppér ·测·测·测·测·测·测·测·测· !!]</div>
+      <div class="loc-box badge">[⊘] [!! ÂCCÊSS DÊNÎÊD — Rølé lácks cønfïgüré cápábïlïty ·测·测·测·测·测·测·测·测· !!]</div>
+      <div class="loc-box">[!! Înpüt Pørt [Sqüáré] ·测·测·测· !!]</div>
+      <div class="loc-box">[!! Füél Pørt [Dïámønd] ·测·测·测· !!] | [!! Øütpüt Chüté [Cïrclé] ·测·测·测·测 !!]</div>
+    </div>
+    <div class="panel">
+      <h2>[!! Cønstrüctïøn ·测·测· !!]</h2>
+      <div class="loc-box">[!! Préss [Ê] tø Înspéct Smelter #1 ·测·测·测·测·测·测 !!]</div>
+      <div class="loc-box">[!! Plácémént Válïd — Snáp Løckéd (4 dég) ·测·测·测·测·测·测·测·测· !!]</div>
+      <div class="loc-box">[!! Plácémént Bløckéd — Øvérláps éxïstïng strüctüré ·测·测·测·测·测·测·测·测· !!]</div>
+      <div class="loc-box">[!! Süppørt Însüffïcïént — Réïnførcé føündátïøn frámé ·测·测·测·测·测·测·测·测·测 !!]</div>
+    </div>
+  </div>
+  <div class="footer-bar">
+    <div class="loc-box">[!! [Wárnïng Cüé] Cønvéyør øütpüt büffér füll át Séctør B ·测·测·测·测·测·测·测·测·测· !!]</div>
+    <div class="loc-box">[!! Øfflïné Dïgést: 3 cømplétéd büïlds, 0 pérïmétér bréáchés ·测·测·测·测·测·测·测·测·测·测·测 !!]</div>
+  </div>
+</div>
+<pre id="layout-metrics"></pre>
+<script>
+  const vw = document.documentElement.clientWidth;
+  const vh = document.documentElement.clientHeight;
+  const boxes = [...document.querySelectorAll('.loc-box')];
+  const panels = [...document.querySelectorAll('.panel, .hud-top, .footer-bar')];
+  const overflows = [];
+  for (const el of boxes) {
+    if (el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1) {
+      overflows.push({ kind: 'box_scroll', text: el.textContent.slice(0, 48), sw: el.scrollWidth, cw: el.clientWidth, sh: el.scrollHeight, ch: el.clientHeight });
+    }
+    const r = el.getBoundingClientRect();
+    if (r.right > vw + 1 || r.bottom > vh + 1 || r.left < -1 || r.top < -1) {
+      overflows.push({ kind: 'box_clip', text: el.textContent.slice(0, 48), right: Math.round(r.right), vw, bottom: Math.round(r.bottom), vh });
+    }
+  }
+  for (const el of panels) {
+    if (el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1) {
+      overflows.push({ kind: 'panel_scroll', cls: el.className, sw: el.scrollWidth, cw: el.clientWidth, sh: el.scrollHeight, ch: el.clientHeight });
+    }
+  }
+  const root = document.getElementById('root');
+  const rootOverflow = root.scrollHeight > root.clientHeight + 1 || root.scrollWidth > root.clientWidth + 1;
+  if (rootOverflow) {
+    overflows.push({ kind: 'root_scroll', sw: root.scrollWidth, cw: root.clientWidth, sh: root.scrollHeight, ch: root.clientHeight });
+  }
+  document.getElementById('layout-metrics').textContent = JSON.stringify({
+    locale: 'qps-ploc',
+    screen: 'hud_inspector',
+    scalePct: 150,
+    viewport: vw + 'x' + vh,
+    boxesChecked: boxes.length,
+    panelsChecked: panels.length,
+    overflowCount: overflows.length,
+    overflows
+  });
+</script>
+</body>
+</html>

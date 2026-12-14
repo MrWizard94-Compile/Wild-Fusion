@@ -1,0 +1,93 @@
+{
+  "corpus_counts": {
+    "work_packages": 86,
+    "adopted_requirements": 173
+  },
+  "benchmarks": {
+    "JSON_MD": {
+      "wall_ms": 18.901,
+      "bytes": 709439,
+      "roundtrip": {
+        "ready": 0,
+        "wps": 86,
+        "reqs": 173
+      },
+      "git_diff_native": true,
+      "negative_controls_detected": "11/11"
+    },
+    "PORTABLE_ALT": {
+      "wall_ms": 26.027,
+      "bytes": 709406,
+      "roundtrip": {
+        "ready": 0,
+        "wps": 86,
+        "reqs": 173
+      },
+      "git_diff_native": false,
+      "requires_binary_sqlite_migration_of_63_tools": true
+    },
+    "MD_ONLY": {
+      "wall_ms": 0.44,
+      "bytes": 5404,
+      "extracted_wps": 86,
+      "fails_strict_typed_roundtrip": true
+    }
+  },
+  "negative_controls": [
+    {
+      "id": "duplicate_wp_id",
+      "detected": true,
+      "reason": "duplicate_wp_id"
+    },
+    {
+      "id": "false_ready_before_freeze",
+      "detected": true,
+      "reason": "false_ready_before_freeze"
+    },
+    {
+      "id": "broken_dependency_ref",
+      "detected": true,
+      "reason": "broken_dependency_ref"
+    },
+    {
+      "id": "duplicate_req_id",
+      "detected": true,
+      "reason": "duplicate_req_id"
+    },
+    {
+      "id": "unanchored_requirement",
+      "detected": true,
+      "reason": "unanchored_requirement"
+    },
+    {
+      "id": "empty_wp_id",
+      "detected": true,
+      "reason": "duplicate_wp_id"
+    },
+    {
+      "id": "false_req_freeze",
+      "detected": true,
+      "reason": "false_freeze"
+    },
+    {
+      "id": "null_anchors",
+      "detected": true,
+      "reason": "unanchored_requirement"
+    },
+    {
+      "id": "empty_req_id",
+      "detected": true,
+      "reason": "duplicate_req_id"
+    },
+    {
+      "id": "self_dependency_rejected",
+      "detected": true,
+      "reason": "self_dependency_ref"
+    },
+    {
+      "id": "cyclic_dependency_graph_rejected",
+      "detected": true,
+      "reason": "cyclic_dependency_graph"
+    }
+  ]
+}
