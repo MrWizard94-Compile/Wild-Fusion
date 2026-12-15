@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-102",
+  "slice_id": "AP-102-01",
+  "work_id": "AP-102-01-A",
+  "review_id": "AP-102-01-B",
+  "integration_id": "AP-102-01-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "prototypes/engine/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-102-01/"
+  ],
+  "execution_baseline": "583e9a6678b2692c986cdf93ec9863490ebc7fea",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "583e9a6678b2692c986cdf93ec9863490ebc7fea",
+    "adapter_path": "prototypes/engine/verify-ap-102-01-scene.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/engine/verify-ap-102-01-scene.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 600000,
+    "input_hashes": {
+      "prototypes/engine/bevy-comparator/Cargo.toml": "74d6c706770d6fcabaa6cafbef1ffaac5a20bf694309359fe1fba2786d8e169d",
+      "prototypes/engine/bevy-comparator/Cargo.lock": "79476509211554c4bcf97b86ef49c0bffae6241362a71bc0ea236d21ad9ff6db",
+      "prototypes/engine/bevy-comparator/server/src/main.rs": "7d322dddf6e843d021c0b548fd6631e02f977d3ed03eba264d618787a11a9221",
+      "prototypes/engine/bevy-comparator/client/src/main.rs": "be96340204892936436c2b5528fce82055ecfac0b7e1760e8f7419f3c7559d57",
+      "prototypes/engine/godot-comparator/pot01_client.gd": "b72671ec7b0e9fab6c4a1f043698d73433ab91d0edb7a32696dab00a06871f01",
+      "prototypes/engine/captures/bevy_pot01_scene.png": "1225ba75cd217717ae79cacbd57bf8abdbada799065fc41ead92314561740a5d",
+      "prototypes/engine/captures/godot_pot01_scene.png": "35d3c664f9432326f3330b9dfca15313add822554b5df4b9156ab3f84ef7d666",
+      "build/wp-101-completion-acceptance.v1.0.json": "97631901621dee8dc4fe6c9636d209d2a39c4eb3ee74cd115ca6769d768671e4",
+      "prototypes/assets/wp-103-completion-acceptance.v1.0.json": "e6d7d55ddd4218a62d7f97d4834b5cc63c54e5a1a3993593c74faefb0f78ef80",
+      "evidence/gates/M1/workstation-probe-receipt.json": "990cb0d776f45ca91656a0bfe8fbad83505fca3156e727e3b1560d2dc3691e14"
+    },
+    "expected_positive": "Bevy 0.20.1 (Vulkan lavapipe) and Godot 3.5.2 (GLES3 llvmpipe) load WP-103 GLB scenes, pass collision & raycast, render non-blank PNGs; Unreal probe honest; D-01 unlocked; 8/8 negative controls rejected",
+    "expected_negative": "Missing collision (Bevy/Godot), corrupt GLB (Bevy/Godot), blank screenshot, omitted alternative, premature D-01 lock, or repo target pollution fails"
+  },
+  "outputs_bound": [
+    {
+      "id": "WP-102/OUT-01",
+      "path": "prototypes/engine/captures/bevy_pot01_scene.png",
+      "sha256": "1225ba75cd217717ae79cacbd57bf8abdbada799065fc41ead92314561740a5d",
+      "godot_capture_path": "prototypes/engine/captures/godot_pot01_scene.png",
+      "godot_capture_sha256": "35d3c664f9432326f3330b9dfca15313add822554b5df4b9156ab3f84ef7d666",
+      "status": "independently_reviewed"
+    }
+  ],
+  "comparator_executions": {
+    "bevy": {
+      "server": {
+        "engine": "BEVY",
+        "bevy_version": "0.20.1",
+        "renderer_initialized": false,
+        "gpu_initialized": false,
+        "ticks": 30,
+        "bay_nodes": 6,
+        "smelter_sockets": 3,
+        "collision_blocked": true,
+        "raycast_hit": "LOD0_smelter",
+        "status": "ok"
+      },
+      "client": {
+        "engine": "BEVY",
+        "bevy_version": "0.20.1",
+        "renderer_class": "vm_software_rasterizer_vulkan_lavapipe",
+        "collision_blocked": true,
+        "raycast_hit": true,
+        "screenshot_saved": true,
+        "status": "ok"
+      },
+      "live_png": {
+        "width": 800,
+        "height": 480
+      },
+      "committed_png": {
+        "width": 800,
+        "height": 480,
+        "unique_colors": 171
+      }
+    },
+    "godot": {
+      "client": {
+        "engine": "GODOT",
+        "godot_version": "3.5.2.stable.custom_build",
+        "renderer_class": "vm_software_rasterizer_gles3_llvmpipe",
+        "collision_blocked": true,
+        "raycast_hit": true,
+        "screenshot_saved": true,
+        "status": "ok"
+      },
+      "live_png": {
+        "width": 1024,
+        "height": 600
+      },
+      "committed_png": {
+        "width": 1024,
+        "height": 600,
+        "unique_colors": 158
+      }
+    },
+    "unreal": {
+      "candidate_id": "UNREAL",
+      "checked_binaries": [
+        "UnrealEditor",
+        "UE5Editor",
+        "RunUAT"
+      ],
+      "found_binaries": [],
+      "status": "unavailable_in_local_connected_env"
+    }
+  },
+  "decision_d01_unlocked": true,
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "independent_review": {
+    "review_id": "AP-102-01-B",
+    "reviewer_conversation_id": "16d8375720ff063a2a0a4096383e0486",
+    "verdict": "independently_reviewed"
+  }
+}

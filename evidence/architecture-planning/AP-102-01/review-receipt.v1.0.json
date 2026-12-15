@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-102",
+  "slice_id": "AP-102-01",
+  "review_id": "AP-102-01-B",
+  "integration_id": "AP-102-01-C",
+  "reviewer_conversation_id": "16d8375720ff063a2a0a4096383e0486",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-15T10:55:00Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/engine/ap-102-01-scene-receipt.v1.0.json": "f2dbcb0a7a19c6be178cd878b92b5258a5004aadee022d4710c622faff5df136",
+    "prototypes/engine/verify-ap-102-01-scene.mjs": "14bdae4687ee17c95cf74e072d30cf205e57051eaf5e70b7ee5494d344779370",
+    "prototypes/engine/bevy-comparator/Cargo.toml": "74d6c706770d6fcabaa6cafbef1ffaac5a20bf694309359fe1fba2786d8e169d",
+    "prototypes/engine/bevy-comparator/Cargo.lock": "79476509211554c4bcf97b86ef49c0bffae6241362a71bc0ea236d21ad9ff6db",
+    "prototypes/engine/bevy-comparator/server/Cargo.toml": "97e74241a96608266a62207ec35db8ef6467b19dc88480dfde3fd9e0a1f0e273",
+    "prototypes/engine/bevy-comparator/server/src/main.rs": "7d322dddf6e843d021c0b548fd6631e02f977d3ed03eba264d618787a11a9221",
+    "prototypes/engine/bevy-comparator/client/Cargo.toml": "c7a6c782dab62f706a91932abb14a23b20e7afc1da6d1fc2fc40d125cacdd7da",
+    "prototypes/engine/bevy-comparator/client/src/main.rs": "be96340204892936436c2b5528fce82055ecfac0b7e1760e8f7419f3c7559d57",
+    "prototypes/engine/godot-comparator/project.godot": "71519ff92d80ccb0f025624b94641be936f81d5bf89b3fe0c37fd3a3ffc9c422",
+    "prototypes/engine/godot-comparator/pot01_client.gd": "b72671ec7b0e9fab6c4a1f043698d73433ab91d0edb7a32696dab00a06871f01",
+    "prototypes/engine/godot-comparator/pot01_server.gd": "e2da6c1d8ab21dd0c8e6cbbe90252db60f3379159748a5183fc0fc12d95f73c9",
+    "prototypes/engine/captures/bevy_pot01_scene.png": "1225ba75cd217717ae79cacbd57bf8abdbada799065fc41ead92314561740a5d",
+    "prototypes/engine/captures/godot_pot01_scene.png": "35d3c664f9432326f3330b9dfca15313add822554b5df4b9156ab3f84ef7d666"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/engine/ap-102-01-scene-receipt.v1.0.json": "312d969e266e0739f7203377cea84929cabe9f43756842fe20331abe59cc1aa2"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-102-01/verifier-output.json",
+  "raw_verifier_output_sha256": "cdd89c57fcd216eb3ceb1f9fc39809cb5132c0e8e696504c7da7d5c2ad3b0748",
+  "summary": "Strict read-only AP-102-01-B audit verified exact parity, Bevy 0.20.1 Vulkan lavapipe client + stripped headless server, Godot 3.5.2 GLES3 llvmpipe client, honest Unreal unavailability probe, WP-103 GLB imports, collision and raycast checks, crisp visual captures (171 Bevy colors / 158 Godot colors), 8/8 negative controls (including 4 live failing subprocesses), D-01 unlocked, 0 symlinks, 0 repo target directories, and 0 modified prior files.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-102-01-B (conversation_id: 16d8375720ff063a2a0a4096383e0486)\nBevy 0.20.1 & Godot 3.5.2 comparator scenes OK; Unreal unavailable honestly recorded; 8/8 negative controls; 0 symlinks; 0 modified prior files."
+}

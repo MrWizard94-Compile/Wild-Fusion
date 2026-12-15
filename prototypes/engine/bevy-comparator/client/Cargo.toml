@@ -1,0 +1,12 @@
+[package]
+name = "wf-bevy-client"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+bevy = { version = "0.20.1", default-features = false, features = [
+  "3d",
+  "png",
+] }
+gltf = "1.4"

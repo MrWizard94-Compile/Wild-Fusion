@@ -1,0 +1,13 @@
+; Engine configuration file.
+config_version=4
+
+[application]
+
+config/name="WF POT-01 Godot Comparator"
+run/main_scene=""
+
+[rendering]
+
+quality/driver/driver_name="GLES3"
+vram_compression/import_etc=true
+environment/default_environment=""

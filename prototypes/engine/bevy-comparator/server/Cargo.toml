@@ -1,0 +1,12 @@
+[package]
+name = "wf-bevy-server"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+bevy_app = "0.20.1"
+bevy_ecs = "0.20.1"
+bevy_math = "0.20.1"
+bevy_transform = "0.20.1"
+gltf = "1.4"

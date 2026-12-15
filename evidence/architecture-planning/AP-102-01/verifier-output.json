@@ -1,0 +1,123 @@
+{
+  "tool": "verify-ap-102-01-scene.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "583e9a6678b2692c986cdf93ec9863490ebc7fea",
+    "remote_head_sha": "583e9a6678b2692c986cdf93ec9863490ebc7fea",
+    "ancestry_verified": true
+  },
+  "comparator_executions": {
+    "bevy": {
+      "server": {
+        "engine": "BEVY",
+        "bevy_version": "0.20.1",
+        "renderer_initialized": false,
+        "gpu_initialized": false,
+        "ticks": 30,
+        "bay_nodes": 6,
+        "smelter_sockets": 3,
+        "collision_blocked": true,
+        "raycast_hit": "LOD0_smelter",
+        "status": "ok"
+      },
+      "client": {
+        "engine": "BEVY",
+        "bevy_version": "0.20.1",
+        "renderer_class": "vm_software_rasterizer_vulkan_lavapipe",
+        "collision_blocked": true,
+        "raycast_hit": true,
+        "screenshot_saved": true,
+        "status": "ok"
+      },
+      "live_png": {
+        "width": 800,
+        "height": 480
+      },
+      "committed_png": {
+        "width": 800,
+        "height": 480,
+        "unique_colors": 171
+      }
+    },
+    "godot": {
+      "client": {
+        "engine": "GODOT",
+        "godot_version": "3.5.2.stable.custom_build",
+        "renderer_class": "vm_software_rasterizer_gles3_llvmpipe",
+        "collision_blocked": true,
+        "raycast_hit": true,
+        "screenshot_saved": true,
+        "status": "ok"
+      },
+      "live_png": {
+        "width": 1024,
+        "height": 600
+      },
+      "committed_png": {
+        "width": 1024,
+        "height": 600,
+        "unique_colors": 158
+      }
+    },
+    "unreal": {
+      "candidate_id": "UNREAL",
+      "checked_binaries": [
+        "UnrealEditor",
+        "UE5Editor",
+        "RunUAT"
+      ],
+      "found_binaries": [],
+      "status": "unavailable_in_local_connected_env"
+    }
+  },
+  "comparator_elapsed_ms": 185758,
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "real_bevy_missing_collision_rejected",
+        "detected": true,
+        "reason": "real_bevy_missing_collision_failed:exit=5"
+      },
+      {
+        "id": "real_bevy_corrupt_glb_rejected",
+        "detected": true,
+        "reason": "real_bevy_corrupt_glb_failed:exit=3"
+      },
+      {
+        "id": "real_godot_missing_collision_rejected",
+        "detected": true,
+        "reason": "real_godot_missing_collision_failed:exit=5"
+      },
+      {
+        "id": "real_godot_corrupt_glb_rejected",
+        "detected": true,
+        "reason": "real_godot_corrupt_glb_failed:exit=3"
+      },
+      {
+        "id": "blank_or_flat_screenshot_rejected",
+        "detected": true,
+        "reason": "blank_or_flat_screenshot_detected"
+      },
+      {
+        "id": "omitted_alternative_candidate_rejected",
+        "detected": true,
+        "reason": "omitted_comparator_candidate_evidence"
+      },
+      {
+        "id": "premature_d01_engine_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-01"
+      },
+      {
+        "id": "repo_target_dir_pollution_rejected",
+        "detected": true,
+        "reason": "repo_target_dir_pollution"
+      }
+    ]
+  }
+}
