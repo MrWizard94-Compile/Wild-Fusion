@@ -14,7 +14,8 @@
     "production/governance/tools/verify-ap-000-02-leases-and-cas.mjs": "0be408d2469755a71c9605fd77a2e56438f601148d4c6b8f442c864f2e142401"
   },
   "post_bind_candidate_sha256": {
-    "production/governance/wp-000-lease-and-cas-receipt.v1.0.json": "102e9f322038b12e228f7cb59964070cbf1e9aa9b1589bb89a82255cf8d0fb15"
+    "production/governance/wp-000-lease-and-cas-receipt.v1.0.json": "102e9f322038b12e228f7cb59964070cbf1e9aa9b1589bb89a82255cf8d0fb15",
+    "production/governance/tools/verify-ap-000-02-leases-and-cas.mjs": "d2ac46d45a521120ebc38e1ac3556812e18c7263ace4bd24c9a0eeb0c8fedf95"
   },
   "raw_verifier_output_file": "evidence/architecture-planning/AP-000-02/verifier-output.json",
   "summary": "Strict read-only AP-000-02-B audit verified exact parity, LEASE-WP-000-01 closure at 4c4d0f0, LEASE-WP-000-02 $0 lease at base 4c4d0f0, prefix-disjoint M1 leases with PA-03 GPU blocks on WP-102/WP-103, PLAN-CASE-04 PASS, real bare-repo Git CAS positive+stale rejection, 10/10 negative controls, CLOSE:WP-000 completeness, and 0 modified v0.52/v0.53 pins.",

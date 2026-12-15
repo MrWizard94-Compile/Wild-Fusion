@@ -13,8 +13,8 @@
   },
   "ancestry": {
     "slice1_sha": "4c4d0f0571e7b607cd764ed839fb9c48d78f9eeb",
-    "head_sha": "4c4d0f0571e7b607cd764ed839fb9c48d78f9eeb",
-    "remote_head_sha": "4c4d0f0571e7b607cd764ed839fb9c48d78f9eeb",
+    "head_sha": "30a3d94698165d7c9cf7ac6926c12a7ae09f4339",
+    "remote_head_sha": "30a3d94698165d7c9cf7ac6926c12a7ae09f4339",
     "ancestry_verified": true
   },
   "negative_controls": {
@@ -64,7 +64,7 @@
       {
         "id": "real_git_cas_stale_head_rejected",
         "detected": true,
-        "reason": "stale_base_head_rejected_by_cas:expected=35270769153785ef18d05e647aec5b53250eb31a:actual_remote=b2992c2f30534ee3b218cdb55d235427c4bc7076"
+        "reason": "stale_base_head_rejected_by_cas:expected=66d895ee67ff9e40215df9b6c79685b76682abae:actual_remote=bbf4809130da26b82123caf7e1d1e6cd6933cd05"
       },
       {
         "id": "self_review_rejected",

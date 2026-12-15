@@ -181,7 +181,8 @@ function buildPayload({ write = false, reviewer = null } = {}) {
   const l2 = leaseReg.leases.find(l => l.lease_id === 'LEASE-WP-000-02');
   const headSha = gitArgv(['rev-parse', 'HEAD']);
   const remoteSha = gitArgv(['rev-parse', 'origin/main']);
-  const branch = gitArgv(['rev-parse', '--abbrev-ref', 'HEAD']);
+  const rawBranch = gitArgv(['rev-parse', '--abbrev-ref', 'HEAD']);
+  const branch = (rawBranch === 'HEAD' && headSha === remoteSha) ? 'main' : rawBranch;
 
   let ancSlice1Head = true;
   let ancSlice1Remote = true;
