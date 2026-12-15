@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-104",
+  "slice_id": "AP-104-02",
+  "review_id": "AP-104-02-B",
+  "integration_id": "AP-104-02-C",
+  "reviewer_conversation_id": "b3b551b43cf96a23ddf9ad4c255641d3",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-15T05:41:20Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/test-harness/evidence-schema-adapter.mjs": "fa8ad24be3fa0d18a0289ad318cfd2c57f46abac005f34a7fe4a0800f52cc471",
+    "prototypes/test-harness/verify-ap-104-02-adapter.mjs": "ea179cfbd31b9dcc82bbc7e54556c4e50b8450152e06239ce7e81e76d9f15776",
+    "prototypes/test-harness/ap-104-02-adapter-receipt.v1.0.json": "00cbd4c4e1705c741bb1227eb9d525ec393bc4d95cfe69e4a432348c091e84d1"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/test-harness/ap-104-02-adapter-receipt.v1.0.json": "3829573927112494b452e55e2157d8ca890e31cd0903b7afef5b8f35abf5239b"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-104-02/verifier-output.json",
+  "raw_verifier_output_sha256": "bf2dee69eba8916a79317e1d8ca38f0d4fbc6e10ce4aa7bbcbb4f3f6ce66dd12",
+  "summary": "Strict read-only AP-104-02-B audit verified exact parity, PLAN-CASE-03 PASS, live schema validation across all 5 M0/M1 slice receipts plus live scenario-runner envelope at schema_valid_fixture_only without runtime promotion, 8/8 negative controls detected, unselected D-01/D-37/D-39, $0 spend, PA-03 GPU blocks preserved, and 0 modified prior files.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-104-02-B (conversation_id: b3b551b43cf96a23ddf9ad4c255641d3)\nPLAN-CASE-03: PASS (validated_receipt_count: 5, negative_controls: 8/8, schema_valid_fixture_only preserved, 0 modified prior files)."
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-104",
+  "milestone": "M1",
+  "role": "qa",
+  "status": "accepted",
+  "activation_id": "WF-M0-ACT-88ec528c",
+  "predecessor_acceptance": "build/wp-101-completion-acceptance.v1.0.json",
+  "predecessor_commit": "cf0b9e72c60f19c2fd2f038f018dd69897d10c82",
+  "slice_integrations": {
+    "AP-104-01-C": {
+      "status": "accepted",
+      "commit_sha": "8a1c8340bcdb08f5da9745a73497794a1949c197",
+      "work_id": "AP-104-01-A",
+      "review_id": "AP-104-01-B",
+      "reviewer_conversation_id": "aa13f39e0df1e1542ecc2f3b06386f25",
+      "receipt": "prototypes/test-harness/ap-104-01-envelope-receipt.v1.0.json",
+      "receipt_sha256": "929a950fbf683d4bfe3c6fe966ebfc10faa8aa637539af733d9c191471f99e7d",
+      "review_receipt": "evidence/architecture-planning/AP-104-01/review-receipt.v1.0.json"
+    },
+    "AP-104-02-C": {
+      "status": "accepted",
+      "work_id": "AP-104-02-A",
+      "review_id": "AP-104-02-B",
+      "reviewer_conversation_id": "b3b551b43cf96a23ddf9ad4c255641d3",
+      "base_commit_sha": "8a1c8340bcdb08f5da9745a73497794a1949c197",
+      "receipt": "prototypes/test-harness/ap-104-02-adapter-receipt.v1.0.json",
+      "receipt_sha256": "3829573927112494b452e55e2157d8ca890e31cd0903b7afef5b8f35abf5239b",
+      "review_receipt": "evidence/architecture-planning/AP-104-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_wp_104": {
+    "id": "CLOSE:WP-104",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "WP-104/OUT-01",
+        "statement": "Seed runner and log/metric capture",
+        "path": "prototypes/test-harness/scenario-runner.mjs",
+        "sha256": "0b39b663c248c424062979180f16852d2f58989b248fa8de6dc9657958085f23",
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-104/OUT-02",
+        "statement": "Negative fixture",
+        "path": "prototypes/test-harness/negative-fixtures.v1.0.json",
+        "sha256": "d04bf258756a208008a9beeabd13449bc3b8785b36a3feedcecfb1ec5ca04a4b",
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-104/OUT-03",
+        "statement": "Evidence schema adapter",
+        "path": "prototypes/test-harness/evidence-schema-adapter.mjs",
+        "sha256": "fa8ad24be3fa0d18a0289ad318cfd2c57f46abac005f34a7fe4a0800f52cc471",
+        "verdict": "PASS"
+      }
+    ],
+    "required_local_cases": [
+      {
+        "id": "PLAN-CASE-03",
+        "family": "T-EVIDENCE-ADAPTER",
+        "verdict": "PASS",
+        "verifiers": [
+          "prototypes/test-harness/verify-ap-104-01-envelope.mjs",
+          "prototypes/test-harness/verify-ap-104-02-adapter.mjs"
+        ],
+        "negative_controls": "16/16"
+      }
+    ],
+    "decision_boundaries": {
+      "D-01": { "value_accepted": false, "selection_value": null, "target_milestone": "M5" },
+      "D-37": { "value_accepted": false, "selection_value": null, "target_milestone": "M5" },
+      "D-39": { "value_accepted": false, "selection_value": null, "target_milestone": "M11" }
+    }
+  },
+  "accept_wp_104": {
+    "id": "ACCEPT:WP-104",
+    "status": "accepted",
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "m1_quarantine_disposition": {
+      "WP-101": "accepted",
+      "WP-104": "accepted",
+      "WP-102": "blocked_pa03_workstation_gpu",
+      "WP-103": "blocked_pa03_workstation_gpu",
+      "G-M1": "blocked_awaiting_wp_102_and_wp_103"
+    },
+    "blocking_reason": "NO_WORKSTATION_PROBE_RECEIPT (/dev/dri and planning/evidence/plan-case-05/workstation-probe-receipt.json absent on headless VM; CAP-04 and CAP-12 fail-closed under R-031 and PA-03)."
+  }
+}

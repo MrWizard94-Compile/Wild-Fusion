@@ -1,0 +1,70 @@
+{
+  "tool": "verify-ap-104-02-adapter.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "8a1c8340bcdb08f5da9745a73497794a1949c197",
+    "remote_head_sha": "8a1c8340bcdb08f5da9745a73497794a1949c197",
+    "ancestry_verified": true
+  },
+  "plan_case_03": {
+    "id": "PLAN-CASE-03",
+    "family": "T-EVIDENCE-ADAPTER",
+    "owner_wp": "WP-104",
+    "verdict": "PASS",
+    "validated_receipt_count": 5,
+    "negative_controls_count": 8,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "validated_receipts_count": 5,
+  "live_runner_elapsed_ms": 416,
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "claimed_reviewer_without_record_rejected",
+        "detected": true,
+        "reason": "missing_persisted_review_record"
+      },
+      {
+        "id": "self_review_actor_equals_reviewer_rejected",
+        "detected": true,
+        "reason": "self_review_or_missing_reviewer:actor_equals_reviewer"
+      },
+      {
+        "id": "modified_artifact_hash_mismatch_rejected",
+        "detected": true,
+        "reason": "modified_artifact_hash_mismatch:prototypes/test-harness/scenario-runner.mjs"
+      },
+      {
+        "id": "incompatible_execution_head_rejected",
+        "detected": true,
+        "reason": "incompatible_execution_head:head_not_descendant:deadbeefdeadbeefdeadbeefdeadbeefdeadbeef"
+      },
+      {
+        "id": "missing_mandatory_case_rejected",
+        "detected": true,
+        "reason": "missing_mandatory_case:POT-99-MANDATORY-MISSING:verdict=missing"
+      },
+      {
+        "id": "schema_valid_marked_as_runtime_pass_rejected",
+        "detected": true,
+        "reason": "illegal_schema_valid_as_runtime_pass"
+      },
+      {
+        "id": "review_receipt_reviewer_mismatch_rejected",
+        "detected": true,
+        "reason": "review_receipt_reviewer_mismatch:mismatched-reviewer-id!=aa13f39e0df1e1542ecc2f3b06386f25"
+      },
+      {
+        "id": "missing_raw_verifier_output_rejected",
+        "detected": true,
+        "reason": "missing_raw_verifier_output_file:evidence/nonexistent/verifier-output.json"
+      }
+    ]
+  }
+}

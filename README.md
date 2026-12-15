@@ -1,6 +1,6 @@
 # Wild Fusion
 
-**Current production state (`M0 / WP-000` Accepted, `WP-101` Ready):** [Milestone M0 / WP-000 Activation Record](docs/174_M0_WP000_FREEZE_ACTIVATION_AND_PRODUCTION_AUTHORIZATION_v1.0.md) · [Frozen v0.53 baseline](docs/173_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.47.md) · [Pinned manifest v0.53](planning/current-baseline.v0.53.json). Director `PLAN-010` freeze accepted (`external_spend_usd = 0`, `public_release_authorized = false`, `PA-03` workstation GPU bounds active).
+**Current production state (`M1` Partial Progress — `WP-101` & `WP-104` Accepted; `WP-102`, `WP-103` & `G-M1` Blocked on `PA-03` GPU Probe):** [Milestone M1 Progress & PA-03 Blocker](docs/175_M1_WP101_WP104_COMPLETION_AND_PA03_BLOCKER_v1.0.md) · [Milestone M0 / WP-000 Activation Record](docs/174_M0_WP000_FREEZE_ACTIVATION_AND_PRODUCTION_AUTHORIZATION_v1.0.md) · [Frozen v0.53 baseline](docs/173_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.47.md) · [Pinned manifest v0.53](planning/current-baseline.v0.53.json). Director `PLAN-010` freeze accepted (`external_spend_usd = 0`, `public_release_authorized = false`, `PA-03` workstation GPU bounds active).
 
 
 
