@@ -1,6 +1,6 @@
 # Wild Fusion
 
-**Current planning entry point (v0.53):** [Prefreeze baseline and PLAN-010 handoff](docs/173_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.47.md) · [Pinned registry manifest](planning/current-baseline.v0.53.json). Awaiting Director `PLAN-010` freeze sign-off.
+**Current production state (`M0 / WP-000` Accepted, `WP-101` Ready):** [Milestone M0 / WP-000 Activation Record](docs/174_M0_WP000_FREEZE_ACTIVATION_AND_PRODUCTION_AUTHORIZATION_v1.0.md) · [Frozen v0.53 baseline](docs/173_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.47.md) · [Pinned manifest v0.53](planning/current-baseline.v0.53.json). Director `PLAN-010` freeze accepted (`external_spend_usd = 0`, `public_release_authorized = false`, `PA-03` workstation GPU bounds active).
 
 
 

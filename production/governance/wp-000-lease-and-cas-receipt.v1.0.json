@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-000",
+  "slice_id": "AP-000-02",
+  "work_id": "AP-000-02-A",
+  "review_id": "AP-000-02-B",
+  "integration_id": "AP-000-02-C",
+  "status": "independently_reviewed",
+  "actual_write_lease": "LEASE-WP-000-02",
+  "logical_write_set": [
+    "production/governance/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-000-02/"
+  ],
+  "execution_baseline": "4c4d0f0571e7b607cd764ed839fb9c48d78f9eeb",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "4c4d0f0571e7b607cd764ed839fb9c48d78f9eeb",
+    "adapter_path": "production/governance/tools/verify-ap-000-02-leases-and-cas.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "production/governance/tools/verify-ap-000-02-leases-and-cas.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 15000,
+    "input_hashes": {
+      "production/governance/execution-lease-registry.v1.0.json": "b904f3faaf878d368cd9bbbc673e5222b2028be4fdc1a34d977acbb0ab071129",
+      "production/governance/integration-protocol.v1.0.json": "6f2a36a7b8634fa1c5f3a74e041a3a8017b893dd398a6def509d1c54b2e2bda7"
+    },
+    "expected_positive": "Disjoint leases + live origin/main ancestry + real isolated Git CAS push pass cleanly; PLAN-CASE-04 PASS",
+    "expected_negative": "Overlapping paths, stale base head, revoked/expired lease, >$0 spend, force push, open PR, or bad branch rejects"
+  },
+  "cas_probe_summary": {
+    "positive_cas_push_passed": true,
+    "stale_non_force_push_rejected": true,
+    "remote_preserved_on_stale_rejection": true,
+    "rebase_and_ff_push_passed": true,
+    "disjoint_cleanup_verified": true
+  },
+  "case_execution": {
+    "id": "PLAN-CASE-04",
+    "family": "T-GIT",
+    "owner_wp": "WP-000",
+    "verdict": "PASS",
+    "open_pull_requests": 0,
+    "branch": "main"
+  },
+  "independent_review": {
+    "review_id": "AP-000-02-B",
+    "reviewer_conversation_id": "763301140944a23fccd0c276dadf9c2b",
+    "verdict": "independently_reviewed"
+  }
+}

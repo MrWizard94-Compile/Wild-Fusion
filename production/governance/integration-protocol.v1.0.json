@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-000",
+  "slice_id": "AP-000-02",
+  "protocol_id": "WF-INT-CAS-v1.0",
+  "title": "Execution Lease, Disjoint Write-Set, and Compare-and-Swap Integration Protocol",
+  "branch_and_cas_rules": {
+    "permitted_branches": [
+      "main",
+      "staging"
+    ],
+    "default_publication_branch": "main",
+    "allow_force_push": false,
+    "allow_history_rewrite": false,
+    "require_expected_base_head_ancestry": true,
+    "max_open_prs_at_closeout": 0
+  },
+  "write_set_disjointness_rules": {
+    "enforce_prefix_overlap_rejection": true,
+    "normalize_trailing_slash": true,
+    "disallow_concurrent_overlapping_active_leases": true
+  },
+  "authority_and_separation_rules": {
+    "require_distinct_reviewer": true,
+    "allow_self_review": false,
+    "gate_entry_separate_from_planning_freeze": true,
+    "freeze_cannot_bypass_per_wp_enter_and_pa03": true,
+    "external_spend_ceiling_usd": 0,
+    "external_spend_requires_class_x": true
+  },
+  "rollback_policy": {
+    "on_failure": "Quarantine failed artifact, preserve raw failure evidence, and restore reviewed compatible baseline without history rewrite or force push."
+  }
+}

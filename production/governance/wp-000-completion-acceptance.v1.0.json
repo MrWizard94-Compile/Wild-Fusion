@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-000",
+  "milestone": "M0",
+  "role": "producer",
+  "status": "accepted",
+  "activation_id": "WF-M0-ACT-88ec528c",
+  "prefreeze_baseline_commit": "88ec528c8776f057179592dc3f0bfd8b24ee6852",
+  "slice_integrations": {
+    "AP-000-01-C": {
+      "status": "accepted",
+      "commit_sha": "4c4d0f0571e7b607cd764ed839fb9c48d78f9eeb",
+      "work_id": "AP-000-01-A",
+      "review_id": "AP-000-01-B",
+      "reviewer_conversation_id": "41c51c5340f6e5c646c3eb65b586c2d0",
+      "lease_id": "LEASE-WP-000-01",
+      "review_receipt": "evidence/architecture-planning/AP-000-01/review-receipt.v1.0.json"
+    },
+    "AP-000-02-C": {
+      "status": "accepted",
+      "work_id": "AP-000-02-A",
+      "review_id": "AP-000-02-B",
+      "reviewer_conversation_id": "763301140944a23fccd0c276dadf9c2b",
+      "lease_id": "LEASE-WP-000-02",
+      "base_commit_sha": "4c4d0f0571e7b607cd764ed839fb9c48d78f9eeb",
+      "review_receipt": "evidence/architecture-planning/AP-000-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_wp_000": {
+    "id": "CLOSE:WP-000",
+    "replaces_barrier": "RESIDUAL:WP-000",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "WP-000/OUT-01",
+        "statement": "Frozen charter, registries and acceptance evidence",
+        "path": "production/governance/plan-010-director-freeze-authorization.v1.0.json",
+        "sha256": "6336d0d13fbc945e20e40fe9677a6f692841913f993c68457bb0673ab7960535",
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-000/OUT-02",
+        "statement": "Approved resource allocations",
+        "path": "production/governance/wp-000-resource-allocations.v1.0.json",
+        "sha256": "b5d440ccacb3180dd0f2d3111edc7808c81d8bfc0d839d555e669680ef08ea1a",
+        "supplemental_artifacts": [
+          {
+            "path": "production/governance/execution-lease-registry.v1.0.json",
+            "sha256": "b904f3faaf878d368cd9bbbc673e5222b2028be4fdc1a34d977acbb0ab071129"
+          },
+          {
+            "path": "production/governance/integration-protocol.v1.0.json",
+            "sha256": "6f2a36a7b8634fa1c5f3a74e041a3a8017b893dd398a6def509d1c54b2e2bda7"
+          }
+        ],
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-000/OUT-03",
+        "statement": "Production authorization record",
+        "path": "production/governance/wp-000-activation-receipt.v1.0.json",
+        "sha256": "74afba3cacd7c96da48b8c8355a060ae5557e5c3e2f32944bc02d97ee7772feb",
+        "supplemental_artifact": {
+          "path": "production/governance/wp-000-lease-and-cas-receipt.v1.0.json",
+          "sha256": "102e9f322038b12e228f7cb59964070cbf1e9aa9b1589bb89a82255cf8d0fb15"
+        },
+        "verdict": "PASS"
+      }
+    ],
+    "required_local_cases": [
+      {
+        "id": "PLAN-CASE-02",
+        "family": "T-PLAN-FREEZE",
+        "verdict": "PASS",
+        "verifier": "production/governance/tools/verify-ap-000-01-activation.mjs",
+        "negative_controls": "10/10"
+      },
+      {
+        "id": "PLAN-CASE-04",
+        "family": "T-GIT",
+        "verdict": "PASS",
+        "verifier": "production/governance/tools/verify-ap-000-02-leases-and-cas.mjs",
+        "negative_controls": "10/10"
+      }
+    ],
+    "required_local_requirements": [
+      {
+        "id": "R-002",
+        "satisfied_by": "Director PLAN-010 freeze acceptance recorded in plan-010-director-freeze-authorization.v1.0.json prior to M1 work."
+      },
+      {
+        "id": "R-003",
+        "satisfied_by": "Distinct independent auditors AP-000-01-B (41c51c53...) and AP-000-02-B (76330114...) verified real tool outputs and SHA-256 hashes."
+      },
+      {
+        "id": "R-021",
+        "satisfied_by": "D-36=BASE and PA-03 M10/1.0 boundaries preserved separately in plan-010-director-freeze-authorization.v1.0.json."
+      },
+      {
+        "id": "R-022",
+        "satisfied_by": "Linear Git history preserved across 88ec528 -> 4c4d0f0 -> HEAD with allow_force_push=false and 0 open PRs."
+      },
+      {
+        "id": "R-023",
+        "satisfied_by": "external_spend_ceiling_usd=0 and public_release_authorized=false enforced; CAP-16 and D-39 remain Class X blocked."
+      },
+      {
+        "id": "R-026",
+        "satisfied_by": "No unsupported human satisfaction claims; PA-03 hardware/OS bounds kept explicit in wp-000-resource-allocations.v1.0.json."
+      },
+      {
+        "id": "WP-000/R-030",
+        "satisfied_by": "Isolated bare-repo CAS test, 10/10 negative controls per slice, and distinct reviewer verification completed."
+      },
+      {
+        "id": "WP-000/R-031",
+        "satisfied_by": "CAP-04/12/15 PA-03 and CAP-16 Class X exclusions quarantined without weakening gates while unlocking ready M1 work (WP-101)."
+      },
+      {
+        "id": "WP-000/R-032",
+        "satisfied_by": "AP-000-01-B and AP-000-02-B independently re-executed non-write verifiers and inspected diffs/hashes."
+      },
+      {
+        "id": "WP-000/R-033",
+        "satisfied_by": "Both slices bind execution_baseline, write sets, outputs, spend ceilings, argv commands, rollback rules, and distinct reviewers."
+      },
+      {
+        "id": "WP-000/R-034",
+        "satisfied_by": "Prefix-disjoint write sets and live origin/main ancestry verified via verify-ap-000-02-leases-and-cas.mjs."
+      },
+      {
+        "id": "WP-000/R-037",
+        "satisfied_by": "Freeze occurred only after PLAN-001..PLAN-010 acceptance with verified tool inventory and budgets."
+      },
+      {
+        "id": "WP-000/R-045",
+        "satisfied_by": "Raw JSON verifier outputs and review receipts saved under evidence/architecture-planning/AP-000-01 and AP-000-02."
+      },
+      {
+        "id": "WP-000/R-046",
+        "satisfied_by": "Rollback quarantine policy documented in integration-protocol.v1.0.json; last verified commits preserved intact."
+      },
+      {
+        "id": "WP-000/R-047",
+        "satisfied_by": "v0.52 (553) and v0.53 (665) machine-readable registry pins verified unmodified; 0 orphan IDs or cycles."
+      }
+    ]
+  },
+  "accept_wp_000": {
+    "id": "ACCEPT:WP-000",
+    "status": "accepted",
+    "unlocks": [
+      "WP-101"
+    ],
+    "remains_blocked": [
+      {
+        "wp_id": "WP-102",
+        "reason": "Requires ACCEPT:WP-101 and PA-03 discrete-GPU Vulkan workstation probe (CAP-04)"
+      },
+      {
+        "wp_id": "WP-103",
+        "reason": "Requires ACCEPT:WP-101 and PA-03 discrete-GPU Vulkan workstation probe (CAP-04)"
+      },
+      {
+        "wp_id": "WP-104",
+        "reason": "Requires ACCEPT:WP-101"
+      },
+      {
+        "wp_id": "G-M1",
+        "reason": "Requires ACCEPT:WP-102, ACCEPT:WP-103, and ACCEPT:WP-104"
+      }
+    ]
+  },
+  "authority_limits_preserved": {
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_disposition": "blocked_awaiting_explicit_authority",
+    "d39_status": "contract_frozen_class_x_unselected"
+  }
+}

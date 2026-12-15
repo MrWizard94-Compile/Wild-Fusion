@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-000",
+  "slice_id": "AP-000-02",
+  "activation_id": "WF-M0-ACT-88ec528c",
+  "leases": [
+    {
+      "lease_id": "LEASE-WP-000-01",
+      "wp_id": "WP-000",
+      "packet_id": "AP-000-01-A",
+      "owner": "AP-000-01-A",
+      "reviewer": "41c51c5340f6e5c646c3eb65b586c2d0",
+      "base_head": "88ec528c8776f057179592dc3f0bfd8b24ee6852",
+      "integrated_commit": "4c4d0f0571e7b607cd764ed839fb9c48d78f9eeb",
+      "write_paths": [
+        "production/governance/"
+      ],
+      "review_write_paths": [
+        "evidence/architecture-planning/AP-000-01/"
+      ],
+      "expires_at_utc": "2027-01-15T00:00:00Z",
+      "revoked": false,
+      "approved_budget_usd": 0,
+      "status": "closed_integrated"
+    },
+    {
+      "lease_id": "LEASE-WP-000-02",
+      "wp_id": "WP-000",
+      "packet_id": "AP-000-02-A",
+      "owner": "AP-000-02-A",
+      "reviewer": null,
+      "base_head": "4c4d0f0571e7b607cd764ed839fb9c48d78f9eeb",
+      "integrated_commit": null,
+      "write_paths": [
+        "production/governance/"
+      ],
+      "review_write_paths": [
+        "evidence/architecture-planning/AP-000-02/"
+      ],
+      "expires_at_utc": "2027-01-15T00:00:00Z",
+      "revoked": false,
+      "approved_budget_usd": 0,
+      "status": "active_for_ap_000_02"
+    }
+  ],
+  "staged_m1_entry_leases": [
+    {
+      "wp_id": "WP-101",
+      "write_paths": [
+        "toolchain/",
+        "build/"
+      ],
+      "approved_budget_usd": 0,
+      "workstation_pa03_bound": false,
+      "status": "staged_eligible_upon_accept_wp_000"
+    },
+    {
+      "wp_id": "WP-102",
+      "write_paths": [
+        "prototypes/engine/"
+      ],
+      "approved_budget_usd": 0,
+      "workstation_pa03_bound": true,
+      "pa03_blockers": [
+        "CAP-04",
+        "CAP-12"
+      ],
+      "status": "blocked_pa03_workstation_gpu"
+    },
+    {
+      "wp_id": "WP-103",
+      "write_paths": [
+        "prototypes/assets/"
+      ],
+      "approved_budget_usd": 0,
+      "workstation_pa03_bound": true,
+      "pa03_blockers": [
+        "CAP-04"
+      ],
+      "status": "blocked_pa03_workstation_gpu"
+    },
+    {
+      "wp_id": "WP-104",
+      "write_paths": [
+        "prototypes/test-harness/"
+      ],
+      "approved_budget_usd": 0,
+      "workstation_pa03_bound": false,
+      "status": "blocked_awaiting_accept_wp_101"
+    },
+    {
+      "wp_id": "G-M1",
+      "write_paths": [
+        "evidence/gates/M1/"
+      ],
+      "approved_budget_usd": 0,
+      "workstation_pa03_bound": false,
+      "status": "blocked_awaiting_wp_102_103_104"
+    }
+  ]
+}

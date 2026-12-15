@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-000",
+  "slice_id": "AP-000-02",
+  "review_id": "AP-000-02-B",
+  "integration_id": "AP-000-02-C",
+  "reviewer_conversation_id": "763301140944a23fccd0c276dadf9c2b",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-15T04:45:14Z",
+  "pre_bind_candidate_sha256": {
+    "production/governance/execution-lease-registry.v1.0.json": "b904f3faaf878d368cd9bbbc673e5222b2028be4fdc1a34d977acbb0ab071129",
+    "production/governance/integration-protocol.v1.0.json": "6f2a36a7b8634fa1c5f3a74e041a3a8017b893dd398a6def509d1c54b2e2bda7",
+    "production/governance/wp-000-lease-and-cas-receipt.v1.0.json": "b4445a2c8b4dc919e533c60ed10e831290feab775b2e5c923d35f2fa83aba7a6",
+    "production/governance/tools/verify-ap-000-02-leases-and-cas.mjs": "0be408d2469755a71c9605fd77a2e56438f601148d4c6b8f442c864f2e142401"
+  },
+  "post_bind_candidate_sha256": {
+    "production/governance/wp-000-lease-and-cas-receipt.v1.0.json": "102e9f322038b12e228f7cb59964070cbf1e9aa9b1589bb89a82255cf8d0fb15"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-000-02/verifier-output.json",
+  "summary": "Strict read-only AP-000-02-B audit verified exact parity, LEASE-WP-000-01 closure at 4c4d0f0, LEASE-WP-000-02 $0 lease at base 4c4d0f0, prefix-disjoint M1 leases with PA-03 GPU blocks on WP-102/WP-103, PLAN-CASE-04 PASS, real bare-repo Git CAS positive+stale rejection, 10/10 negative controls, CLOSE:WP-000 completeness, and 0 modified v0.52/v0.53 pins.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-000-02-B (conversation_id: 763301140944a23fccd0c276dadf9c2b, distinct from AP-000-02-A, AP-000-01-B 41c51c5340f6e5c646c3eb65b586c2d0, and all 16 prior PLAN-001–PLAN-010 reviewers & PLAN-009 trial subagents)\nMode: Strict read-only audit (0 files written/modified; --write not passed; zero leaked /tmp/wf-cas-probe-* dirs)."
+}

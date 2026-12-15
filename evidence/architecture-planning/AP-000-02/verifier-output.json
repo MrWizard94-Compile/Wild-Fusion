@@ -1,0 +1,76 @@
+{
+  "tool": "verify-ap-000-02-leases-and-cas.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "plan_case_04": "PASS",
+  "cas_probe": {
+    "positive_cas_push_passed": true,
+    "stale_non_force_push_rejected": true,
+    "remote_preserved_on_stale_rejection": true,
+    "rebase_and_ff_push_passed": true,
+    "disjoint_cleanup_verified": true
+  },
+  "ancestry": {
+    "slice1_sha": "4c4d0f0571e7b607cd764ed839fb9c48d78f9eeb",
+    "head_sha": "4c4d0f0571e7b607cd764ed839fb9c48d78f9eeb",
+    "remote_head_sha": "4c4d0f0571e7b607cd764ed839fb9c48d78f9eeb",
+    "ancestry_verified": true
+  },
+  "negative_controls": {
+    "total": 10,
+    "detected": 10,
+    "cases": [
+      {
+        "id": "overlapping_write_paths_rejected",
+        "detected": true,
+        "reason": "overlapping_write_paths:WP-101:WP-104:toolchain/<->toolchain/sub/"
+      },
+      {
+        "id": "stale_base_head_rejected",
+        "detected": true,
+        "reason": "stale_base_head:LEASE-WP-000-02:0000000000000000000000000000000000000000"
+      },
+      {
+        "id": "revoked_lease_rejected",
+        "detected": true,
+        "reason": "revoked_lease_active:LEASE-WP-000-02"
+      },
+      {
+        "id": "expired_lease_rejected",
+        "detected": true,
+        "reason": "expired_lease:LEASE-WP-000-02"
+      },
+      {
+        "id": "unauthorized_spend_rejected",
+        "detected": true,
+        "reason": "unauthorized_lease_spend:LEASE-WP-000-02:25"
+      },
+      {
+        "id": "force_push_forbidden_rejected",
+        "detected": true,
+        "reason": "force_push_or_rewrite_allowed"
+      },
+      {
+        "id": "open_pr_at_closeout_rejected",
+        "detected": true,
+        "reason": "open_pull_requests_nonzero:1"
+      },
+      {
+        "id": "unauthorized_branch_name_rejected",
+        "detected": true,
+        "reason": "unauthorized_branch_name:feature/bad"
+      },
+      {
+        "id": "real_git_cas_stale_head_rejected",
+        "detected": true,
+        "reason": "stale_base_head_rejected_by_cas:expected=35270769153785ef18d05e647aec5b53250eb31a:actual_remote=b2992c2f30534ee3b218cdb55d235427c4bc7076"
+      },
+      {
+        "id": "self_review_rejected",
+        "detected": true,
+        "reason": "self_review_rejected:AP-000-02-A"
+      }
+    ]
+  }
+}
