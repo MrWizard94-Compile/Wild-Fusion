@@ -1,0 +1,212 @@
+{
+  "schema_version": "1.0",
+  "gate": "PLAN-010 / M0",
+  "work_package": "WP-000",
+  "node_ids": [
+    "ENTER:WP-000",
+    "AP-000-01-A"
+  ],
+  "output_ids": [
+    "WP-000/OUT-01",
+    "WP-000/OUT-03"
+  ],
+  "activation_id": "WF-M0-ACT-88ec528c",
+  "director_authorization": {
+    "authorized_by": "Human Director",
+    "approval_statement": "Director approved, please continue with M0",
+    "local_timestamp": "2026-12-14T20:33:50-08:00",
+    "utc_timestamp": "2026-12-15T04:33:50Z",
+    "scope": "PLAN-010 prefreeze planning freeze approval and Milestone M0 (WP-000) production entry activation; excludes Class X external spend and public release"
+  },
+  "freeze": {
+    "accepted": true,
+    "freeze_authorized": true,
+    "production_authorized": true,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "baseline_anchors": {
+    "constitution_repo": "https://github.com/MrWizard94-Compile/Agents-Constitution",
+    "constitution_pin_sha": "0b9c52ee9026bee33aa4a01c5e61c6c2723455d6",
+    "constitution_pin_file_sha256": "43d993da9b394a7f90249c7465528ad779769ef4bae4277a5e17fb440a4391a0",
+    "prefreeze_c1_sha": "a8a99e0177189ed170c86b2b2a3e11e55b91bfaf",
+    "prefreeze_v053_c2_sha": "88ec528c8776f057179592dc3f0bfd8b24ee6852",
+    "baseline_manifest_path": "planning/current-baseline.v0.53.json",
+    "baseline_manifest_sha256": "da1378cba84107ff13f1c9539ba2313bd55d76e6100a445d76770acbbc562cb2",
+    "activated_charter_path": "docs/01_PROJECT_CHARTER_v0.2.md",
+    "activated_charter_git_blob": "7af02dc8a3628445f2a62fbf2c6c9b8835e84d8c",
+    "activated_charter_sha256": "2e23ba123b47a08378ef9002eba03ef25bc966452070edb85424f6a2a38926bc"
+  },
+  "prefreeze_gate_pins": [
+    {
+      "gate": "PLAN-001",
+      "path": "planning/plan-001-governance-adoption.v1.0.json",
+      "sha256": "3abf678cbaba0f10b417e9ac229437709f54a9a55d5cc619fe117fccc9174de5",
+      "status": "accepted_prefreeze",
+      "reviewers": [
+        "35f4ad13c6aa3a5f5d84f929513c6db3"
+      ]
+    },
+    {
+      "gate": "PLAN-002",
+      "path": "planning/source-corpus-semantic-audit.v1.0.json",
+      "sha256": "fa6e8e797b26addf3993811a97e2164443302eac6978ff9d4dc99a60105cb6d5",
+      "status": "accepted_prefreeze",
+      "reviewers": [
+        "1797cdd681dfe7872542ee4db171dc9c"
+      ]
+    },
+    {
+      "gate": "PLAN-003",
+      "path": "planning/plan-003-d35-adoption.v1.0.json",
+      "sha256": "e82e1b6443a251ee4a58db61bf1cf0181970e831187258e3344962876828e7d8",
+      "status": "accepted_prefreeze",
+      "reviewers": [
+        "ce8331cf1cc1e1a68588ef22bb4ed47b",
+        "ca376442c982409f27e69431b3dedad8"
+      ]
+    },
+    {
+      "gate": "PLAN-004",
+      "path": "planning/plan-004-scope-localization-economy.v1.0.json",
+      "sha256": "4d7bd6c6d4e2838cdbe2fe1bead3b526a932b364f23e61a5215f9656e94201e3",
+      "status": "accepted_prefreeze",
+      "reviewers": [
+        "ce81b60bc0e4b484212dcf78ba0feabf"
+      ]
+    },
+    {
+      "gate": "PLAN-005",
+      "path": "planning/adopted-decision-contracts.v1.0.json",
+      "sha256": "c16c1041a0ffcf176cb4e903b4bc4d5e12b8bcfeaed392f5c51c44f0a4ace921",
+      "status": "accepted_prefreeze",
+      "reviewers": [
+        "039e98accfc094200bbb82effa44d9d2"
+      ]
+    },
+    {
+      "gate": "PLAN-006",
+      "path": "planning/plan-006-capability-d42-adoption.v1.0.json",
+      "sha256": "e23cfe855b0fdcacf7db8a06bb48768bb31043b03f6814b79264216a24ed54eb",
+      "status": "accepted_with_phase_bounds",
+      "reviewers": [
+        "87b3ded22c334a0aa5580930be2fa100"
+      ]
+    },
+    {
+      "gate": "PLAN-007",
+      "path": "planning/adopted-verification-contracts.v1.0.json",
+      "sha256": "bb2e3ea3bc87d586c01c30b71db8b6f83233785d3375701c22a5ae586c2f32f8",
+      "status": "accepted_prefreeze",
+      "reviewers": [
+        "4f769d11608db3bc8744801eb30b03c7"
+      ]
+    },
+    {
+      "gate": "PLAN-008",
+      "path": "planning/adopted-execution-graph-and-m0-m1-entry.v1.0.json",
+      "sha256": "132500b9da616d0e80e7724fd330472fc208ccefe175cf86ac35e37b8d2ef058",
+      "status": "accepted_prefreeze",
+      "reviewers": [
+        "827c84e6acc7231c5a8f7ac1f59b78f9"
+      ]
+    },
+    {
+      "gate": "PLAN-009",
+      "path": "planning/plan-009-autonomy-trials.v1.0.json",
+      "sha256": "967ca63ee370b2e570e1d80560779f3c6e7d8bc3961ab18a3416eb0384679349",
+      "status": "accepted_prefreeze",
+      "reviewers": [
+        "50012d47ab637876fe4d99e254341be7"
+      ]
+    },
+    {
+      "gate": "PLAN-010",
+      "path": "planning/plan-010-freeze-packet.v1.0.json",
+      "sha256": "221e495b368bcbbebb6bc329d38642aa34a31f484b22b4fdf52d7d2b6e1f5439",
+      "status": "ready_for_director_freeze_signoff",
+      "reviewers": [
+        "1ed52c03f071b5921230ff6d42b80f32"
+      ]
+    }
+  ],
+  "bound_prefreeze_decisions": [
+    {
+      "id": "D-35",
+      "question": "Creative identity",
+      "selected_value": "A",
+      "bundle_file": "planning/evidence/plan-case-06/d35-verified-bundle.v1.0.json",
+      "bundle_sha256": "452ba6b51d54168399953401783fdeae673645698c65fb60922601737ac4db09",
+      "value_accepted": true
+    },
+    {
+      "id": "D-36",
+      "question": "Full release scope",
+      "selected_value": "BASE",
+      "bundle_file": "planning/plan-004-scope-localization-economy.v1.0.json",
+      "bundle_sha256": "4d7bd6c6d4e2838cdbe2fe1bead3b526a932b364f23e61a5215f9656e94201e3",
+      "value_accepted": true
+    },
+    {
+      "id": "D-42",
+      "question": "AI toolchain/resource envelope",
+      "selected_value": "LOCAL_CONNECTED",
+      "bundle_file": "planning/evidence/plan-case-05/d42-verified-bundle.v1.0.json",
+      "bundle_sha256": "1d4295b9b664546c4676d3f7a413e0562d947bffd0aca3b8550e24429cdd4d9a",
+      "value_accepted": true
+    },
+    {
+      "id": "D-43",
+      "question": "Languages and localization",
+      "selected_value": "EN",
+      "bundle_file": "planning/plan-004-scope-localization-economy.v1.0.json",
+      "bundle_sha256": "4d7bd6c6d4e2838cdbe2fe1bead3b526a932b364f23e61a5215f9656e94201e3",
+      "value_accepted": true
+    },
+    {
+      "id": "D-44",
+      "question": "Plan format and validation",
+      "selected_value": "JSON_MD",
+      "bundle_file": "planning/evidence/plan-008-d44/d44-verified-bundle.v1.0.json",
+      "bundle_sha256": "1e3ca2590927e829195f72e9b45b54fb9f228f5530e7f0b08e803a51bb77bb04",
+      "value_accepted": true
+    }
+  ],
+  "non_prefreeze_decision_counts": {
+    "postfreeze_contract_frozen_unselected": 37,
+    "deferred_post_1_0": 1,
+    "class_x_external_gated": 1
+  },
+  "pa03_phase_bounds": [
+    {
+      "id": "CAP-04",
+      "blocked_until_workstation_probe": [
+        "WP-102",
+        "WP-103",
+        "G-M5"
+      ],
+      "reason": "Linux VM lacks /dev/dri hardware GPU; discrete GPU Vulkan required before WP-102/WP-103 GPU tasks and M5"
+    },
+    {
+      "id": "CAP-12",
+      "blocked_until_workstation_probe": [
+        "G-M5",
+        "G-M10"
+      ],
+      "reason": "Workstation GPU FPS and 24h soak remain bounded to M5/M10 hardware verification"
+    },
+    {
+      "id": "CAP-15",
+      "blocked_until_workstation_probe": [
+        "G-M10",
+        "G-1.0"
+      ],
+      "reason": "Native Windows installer requires Director Windows workstation probe"
+    }
+  ],
+  "enter_wp_000": {
+    "node_id": "ENTER:WP-000",
+    "status": "accepted",
+    "prerequisite": "External Director PLAN-010 freeze acceptance recorded against immutable prefreeze v0.53 commit 88ec528c8776f057179592dc3f0bfd8b24ee6852"
+  }
+}

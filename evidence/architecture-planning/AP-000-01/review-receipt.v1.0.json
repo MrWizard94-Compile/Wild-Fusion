@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-000",
+  "slice_id": "AP-000-01",
+  "review_id": "AP-000-01-B",
+  "integration_id": "AP-000-01-C",
+  "reviewer_conversation_id": "41c51c5340f6e5c646c3eb65b586c2d0",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-15T04:40:14Z",
+  "pre_bind_candidate_sha256": {
+    "production/governance/plan-010-director-freeze-authorization.v1.0.json": "6336d0d13fbc945e20e40fe9677a6f692841913f993c68457bb0673ab7960535",
+    "production/governance/wp-000-resource-allocations.v1.0.json": "b5d440ccacb3180dd0f2d3111edc7808c81d8bfc0d839d555e669680ef08ea1a",
+    "production/governance/wp-000-activation-receipt.v1.0.json": "7557285727a85f1ec1fbc70fd9b0823f440a4a05847839e208efa429d07b9303",
+    "production/governance/tools/verify-ap-000-01-activation.mjs": "6712fb757cbbc1025f4683d09b1e52471c431e665b25e0a5900dd2cf71d5a338"
+  },
+  "post_bind_candidate_sha256": {
+    "production/governance/wp-000-activation-receipt.v1.0.json": "74afba3cacd7c96da48b8c8355a060ae5557e5c3e2f32944bc02d97ee7772feb"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-000-01/verifier-output.json",
+  "summary": "Strict read-only AP-000-01-B audit verified exact parity, all 10 PLAN gate hashes, all 5 prefreeze decision bundles, PLAN-CASE-02 PASS, 10/10 negative controls, remote ancestry, 0 open PRs, $0 spend, public_release_authorized=false, PA-03 workstation guards, and 0 modifications to v0.52 (553) or v0.53 (665) pins.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-000-01-B (conversation_id: 41c51c5340f6e5c646c3eb65b586c2d0, distinct from all 16 prior PLAN-001–PLAN-010 reviewers & PLAN-009 trial subagents)\nScope: Strict read-only audit of Wild Fusion Milestone M0 (WP-000) Slice 1 (AP-000-01-A / AP-000-01-B).\nAll 10 PLAN gate pins, 5 prefreeze bundles, PLAN-CASE-02 PASS, 10/10 negative controls, live git/branch/PR checks, and v0.52/v0.53 pin checks passed with 0 blockers."
+}

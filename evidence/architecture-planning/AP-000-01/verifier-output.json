@@ -1,0 +1,76 @@
+{
+  "tool": "verify-ap-000-01-activation.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "activation_id": "WF-M0-ACT-88ec528c",
+  "plan_case_02": "PASS",
+  "remote_check": {
+    "head_sha": "88ec528c8776f057179592dc3f0bfd8b24ee6852",
+    "remote_head_sha": "88ec528c8776f057179592dc3f0bfd8b24ee6852",
+    "ancestry_verified": true
+  },
+  "negative_controls": {
+    "total": 10,
+    "detected": 10,
+    "cases": [
+      {
+        "id": "absent_freeze_rejected",
+        "detected": true,
+        "reason": "absent_freeze_authorization"
+      },
+      {
+        "id": "wrong_registry_hash_rejected",
+        "detected": true,
+        "reason": "gate_artifact_sha256_mismatch:PLAN-010"
+      },
+      {
+        "id": "missing_budget_ceiling_rejected",
+        "detected": true,
+        "reason": "invalid_spend_ceiling_allocation"
+      },
+      {
+        "id": "stale_remote_head_rejected",
+        "detected": true,
+        "reason": "stale_or_diverged_remote_head:head=88ec528c8776f057179592dc3f0bfd8b24ee6852:remote=88ec528c8776f057179592dc3f0bfd8b24ee6852"
+      },
+      {
+        "id": "forged_or_repeated_activation_rejected",
+        "detected": true,
+        "reason": "repeated_activation_id:WF-M0-ACT-88ec528c"
+      },
+      {
+        "id": "unresolved_mandatory_conflict_rejected",
+        "detected": true,
+        "reason": "unresolved_mandatory_conflict:1"
+      },
+      {
+        "id": "premature_public_release_or_cap16_rejected",
+        "detected": true,
+        "reason": "premature_spend_or_public_release_authorization"
+      },
+      {
+        "id": "missing_pa03_workstation_guard_rejected",
+        "detected": true,
+        "reason": "missing_pa03_workstation_guard:CAP-04"
+      },
+      {
+        "id": "premature_non_prefreeze_decision_lock_rejected",
+        "detected": true,
+        "reason": "premature_non_prefreeze_decision_lock:D-01"
+      },
+      {
+        "id": "self_review_or_write_set_violation_rejected",
+        "detected": true,
+        "reason": "write_set_violation:src/illegal/"
+      }
+    ]
+  },
+  "freeze": {
+    "accepted": true,
+    "freeze_authorized": true,
+    "production_authorized": true,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  }
+}

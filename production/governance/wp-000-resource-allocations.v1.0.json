@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-000",
+  "output_id": "WP-000/OUT-02",
+  "title": "Approved Resource Allocations and Capability/Spend Ceilings",
+  "activation_id": "WF-M0-ACT-88ec528c",
+  "authority_portfolio": "LOCAL_CONNECTED",
+  "spend_and_retry_ceilings": {
+    "external_spend_ceiling_usd": 0,
+    "external_spend_requires_class_x": true,
+    "public_release_authorized": false,
+    "retry_ceiling_per_step": 3,
+    "subagent_concurrency_ceiling": 2,
+    "active_subagent_roster_ceiling": 20,
+    "max_repairs_per_gate": 1
+  },
+  "capability_inventory": {
+    "verified_in_vm": [
+      "CAP-01",
+      "CAP-02",
+      "CAP-03",
+      "CAP-05",
+      "CAP-06",
+      "CAP-07",
+      "CAP-08",
+      "CAP-09",
+      "CAP-10",
+      "CAP-11",
+      "CAP-13",
+      "CAP-14"
+    ],
+    "phase_bounded_pa03": [
+      "CAP-04",
+      "CAP-12",
+      "CAP-15"
+    ],
+    "blocked_class_x_external": [
+      "CAP-16"
+    ],
+    "fallback_mode": "LOCAL_CONNECTED_$0_private_candidate"
+  },
+  "milestone_allocations": {
+    "M0": [
+      {
+        "wp_id": "WP-000",
+        "owner_role": "producer",
+        "write_set": [
+          "production/governance/"
+        ],
+        "review_write_set": [
+          "evidence/architecture-planning/AP-000-01/",
+          "evidence/architecture-planning/AP-000-02/"
+        ],
+        "capabilities": [
+          "CAP-01",
+          "CAP-03",
+          "CAP-14"
+        ],
+        "budget_usd": 0,
+        "workstation_pa03_bound": false,
+        "status": "active_m0_execution"
+      }
+    ],
+    "M1_staged": [
+      {
+        "wp_id": "WP-101",
+        "owner_role": "engineer",
+        "depends_on": [
+          "WP-000"
+        ],
+        "write_set": [
+          "toolchain/",
+          "build/"
+        ],
+        "capabilities": [
+          "CAP-02",
+          "CAP-03",
+          "CAP-14"
+        ],
+        "budget_usd": 0,
+        "workstation_pa03_bound": false,
+        "entry_condition": "ACCEPT:WP-000"
+      },
+      {
+        "wp_id": "WP-102",
+        "owner_role": "engineer",
+        "depends_on": [
+          "WP-101"
+        ],
+        "write_set": [
+          "prototypes/engine/"
+        ],
+        "capabilities": [
+          "CAP-02",
+          "CAP-03",
+          "CAP-04",
+          "CAP-12",
+          "CAP-14"
+        ],
+        "budget_usd": 0,
+        "workstation_pa03_bound": true,
+        "pa03_blockers": [
+          "CAP-04",
+          "CAP-12"
+        ],
+        "entry_condition": "ACCEPT:WP-101 AND physical discrete-GPU workstation probe receipt for CAP-04"
+      },
+      {
+        "wp_id": "WP-103",
+        "owner_role": "art",
+        "depends_on": [
+          "WP-101"
+        ],
+        "write_set": [
+          "prototypes/assets/"
+        ],
+        "capabilities": [
+          "CAP-02",
+          "CAP-04",
+          "CAP-05",
+          "CAP-06",
+          "CAP-07",
+          "CAP-09",
+          "CAP-13",
+          "CAP-14"
+        ],
+        "budget_usd": 0,
+        "workstation_pa03_bound": true,
+        "pa03_blockers": [
+          "CAP-04"
+        ],
+        "entry_condition": "ACCEPT:WP-101 AND physical discrete-GPU workstation probe receipt for CAP-04"
+      },
+      {
+        "wp_id": "WP-104",
+        "owner_role": "qa",
+        "depends_on": [
+          "WP-101"
+        ],
+        "write_set": [
+          "prototypes/test-harness/"
+        ],
+        "capabilities": [
+          "CAP-02",
+          "CAP-03",
+          "CAP-14"
+        ],
+        "budget_usd": 0,
+        "workstation_pa03_bound": false,
+        "entry_condition": "ACCEPT:WP-101"
+      },
+      {
+        "wp_id": "G-M1",
+        "owner_role": "producer",
+        "depends_on": [
+          "WP-102",
+          "WP-103",
+          "WP-104"
+        ],
+        "write_set": [
+          "evidence/gates/M1/"
+        ],
+        "capabilities": [
+          "CAP-01",
+          "CAP-03",
+          "CAP-14"
+        ],
+        "budget_usd": 0,
+        "workstation_pa03_bound": false,
+        "entry_condition": "ACCEPT:WP-102 AND ACCEPT:WP-103 AND ACCEPT:WP-104"
+      }
+    ]
+  }
+}

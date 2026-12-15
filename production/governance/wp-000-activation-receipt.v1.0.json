@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-000",
+  "slice_id": "AP-000-01",
+  "work_id": "AP-000-01-A",
+  "review_id": "AP-000-01-B",
+  "integration_id": "AP-000-01-C",
+  "status": "independently_reviewed",
+  "actual_write_lease": "LEASE-WP-000-01",
+  "logical_write_set": [
+    "production/governance/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-000-01/"
+  ],
+  "execution_baseline": "88ec528c8776f057179592dc3f0bfd8b24ee6852",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "88ec528c8776f057179592dc3f0bfd8b24ee6852",
+    "adapter_path": "production/governance/tools/verify-ap-000-01-activation.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "production/governance/tools/verify-ap-000-01-activation.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 10000,
+    "input_hashes": {
+      "production/governance/plan-010-director-freeze-authorization.v1.0.json": "6336d0d13fbc945e20e40fe9677a6f692841913f993c68457bb0673ab7960535",
+      "production/governance/wp-000-resource-allocations.v1.0.json": "b5d440ccacb3180dd0f2d3111edc7808c81d8bfc0d839d555e669680ef08ea1a",
+      "planning/current-baseline.v0.53.json": "da1378cba84107ff13f1c9539ba2313bd55d76e6100a445d76770acbbc562cb2",
+      "docs/01_PROJECT_CHARTER_v0.2.md": "2e23ba123b47a08378ef9002eba03ef25bc966452070edb85424f6a2a38926bc"
+    },
+    "expected_positive": "PLAN-CASE-02 PASS; 10/10 negative controls detected; activation recorded once with $0 spend",
+    "expected_negative": "Absent freeze, wrong hash, missing budget, stale remote HEAD, or repeated activation blocks"
+  },
+  "outputs_bound": [
+    {
+      "id": "WP-000/OUT-01",
+      "path": "production/governance/plan-010-director-freeze-authorization.v1.0.json",
+      "sha256": "6336d0d13fbc945e20e40fe9677a6f692841913f993c68457bb0673ab7960535",
+      "status": "self_tested_candidate"
+    },
+    {
+      "id": "WP-000/OUT-02",
+      "path": "production/governance/wp-000-resource-allocations.v1.0.json",
+      "sha256": "b5d440ccacb3180dd0f2d3111edc7808c81d8bfc0d839d555e669680ef08ea1a",
+      "status": "self_tested_candidate"
+    },
+    {
+      "id": "WP-000/OUT-03",
+      "path": "production/governance/wp-000-activation-receipt.v1.0.json",
+      "sha256": "self_persisted_artifact",
+      "status": "independently_reviewed"
+    }
+  ],
+  "case_execution": {
+    "id": "PLAN-CASE-02",
+    "family": "T-PLAN-FREEZE",
+    "owner_wp": "WP-000",
+    "verdict": "PASS",
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "independent_review": {
+    "review_id": "AP-000-01-B",
+    "reviewer_conversation_id": "41c51c5340f6e5c646c3eb65b586c2d0",
+    "verdict": "independently_reviewed"
+  }
+}
