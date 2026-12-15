@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-102",
+  "slice_id": "AP-102-02",
+  "review_id": "AP-102-02-B",
+  "integration_id": "AP-102-02-C",
+  "reviewer_conversation_id": "4d2eefb17a4e1a65dff18dc5f885c7be",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-15T11:11:00Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/engine/engine-viability-report.v1.0.json": "3a0d42019cf24308b974fd1e4e4b2960fb56612185210ef811ecfc10664d5c37",
+    "prototypes/engine/verify-ap-102-02-viability.mjs": "97539a839a307b7fede610c7ccdbbca8c3305d1e5e9c67a8664e1f601b706f86",
+    "prototypes/engine/ap-102-02-viability-receipt.v1.0.json": "1a13d9e4e1ecbbaa930feb1f6e454fddb74c1974d259a60b8d839a2d0adfdec1"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/engine/ap-102-02-viability-receipt.v1.0.json": "f10983ff8bdeb94abdb12c4e4f5ed1ac4f7909792c30fd3ce324776041b13602"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-102-02/verifier-output.json",
+  "raw_verifier_output_sha256": "771a5119a0c8f5101c2031b10dd932cef1cf901067ad34841df8a1884094ca67",
+  "summary": "Strict read-only AP-102-02-B audit verified headless server isolation (wf-bevy-server zero wgpu/winit/bevy_render/bevy_pbr crates and godot3-server stripped execution, renderer_initialized=false, gpu_initialized=false), Unreal unavailability disclosure, anti-compensatory-override rejection rule (failed_candidate_passed_by_aggregate_score=false), software rasterizer + PA-03 GTX 1660 Ti carry-forward disclosures, D-01/D-37/D-39 unlocked, POT-01 PASS with 8/8 negative controls (2 real failing server subprocesses), $0 spend, 0 symlinks, 0 repo target dirs, and 0 modified prior files.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-102-02-B (conversation_id: 4d2eefb17a4e1a65dff18dc5f885c7be)\nHeadless Bevy & Godot servers isolated OK; Unreal unavailable honestly blocked without override; D-01 unlocked; 8/8 negative controls; 0 symlinks; 0 modified prior files."
+}

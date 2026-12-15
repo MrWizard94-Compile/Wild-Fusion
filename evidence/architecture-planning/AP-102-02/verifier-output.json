@@ -1,0 +1,72 @@
+{
+  "tool": "verify-ap-102-02-viability.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "d66d119502ad3e129cfdefc3abffbc74920cc50f",
+    "remote_head_sha": "d66d119502ad3e129cfdefc3abffbc74920cc50f",
+    "ancestry_verified": true
+  },
+  "pot_01": {
+    "id": "POT-01",
+    "family": "T-POT-ENGINE",
+    "owner_wp": "WP-102",
+    "verdict": "PASS",
+    "d01_final_selection_locked": false,
+    "provisional_primary_candidate": "BEVY",
+    "provisional_fallback_candidate": "GODOT",
+    "unreal_status": "blocked_unavailable_in_local_env",
+    "failed_candidate_passed_by_aggregate_score": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "probe_elapsed_ms": 148647,
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "real_bevy_server_bad_asset_rejected",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail:bevy_bad_asset"
+      },
+      {
+        "id": "real_godot_server_missing_assets_rejected",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail:godot_missing_assets"
+      },
+      {
+        "id": "failed_candidate_passed_by_aggregate_score_rejected",
+        "detected": true,
+        "reason": "missing_or_invalid_unreal_unavailability_disclosure"
+      },
+      {
+        "id": "renderer_initialized_on_headless_server_rejected",
+        "detected": true,
+        "reason": "headless_server_renderer_or_exit_violation:bevy"
+      },
+      {
+        "id": "server_cargo_graph_render_dep_leak_rejected",
+        "detected": true,
+        "reason": "server_cargo_tree_contains_render_deps:wgpu"
+      },
+      {
+        "id": "unreviewed_ap102_01_rejected",
+        "detected": true,
+        "reason": "unreviewed_ap102_01"
+      },
+      {
+        "id": "missing_unreal_unavailability_disclosure_rejected",
+        "detected": true,
+        "reason": "missing_or_invalid_unreal_unavailability_disclosure"
+      },
+      {
+        "id": "premature_d01_engine_lock_rejected",
+        "detected": true,
+        "reason": "premature_d01_engine_lock"
+      }
+    ]
+  }
+}

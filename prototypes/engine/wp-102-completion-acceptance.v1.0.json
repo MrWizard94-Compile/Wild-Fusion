@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-102",
+  "milestone": "M1",
+  "role": "engineer",
+  "status": "accepted",
+  "activation_id": "WF-M0-ACT-88ec528c",
+  "pa03_workstation_unlock_commit": "ba07ad5e5e2588b841014b7843847c33fdff6447",
+  "pa03_workstation_receipt_sha256": "c6e32530019b0fa57b4fe71c23afec891625cf9248994ce45c4a9354be4a2e1b",
+  "predecessor_acceptances": [
+    "build/wp-101-completion-acceptance.v1.0.json",
+    "prototypes/assets/wp-103-completion-acceptance.v1.0.json"
+  ],
+  "slice_integrations": {
+    "AP-102-01-C": {
+      "status": "accepted",
+      "commit_sha": "d66d119502ad3e129cfdefc3abffbc74920cc50f",
+      "work_id": "AP-102-01-A",
+      "review_id": "AP-102-01-B",
+      "reviewer_conversation_id": "16d8375720ff063a2a0a4096383e0486",
+      "receipt": "prototypes/engine/ap-102-01-scene-receipt.v1.0.json",
+      "receipt_sha256": "312d969e266e0739f7203377cea84929cabe9f43756842fe20331abe59cc1aa2",
+      "review_receipt": "evidence/architecture-planning/AP-102-01/review-receipt.v1.0.json"
+    },
+    "AP-102-02-C": {
+      "status": "accepted",
+      "work_id": "AP-102-02-A",
+      "review_id": "AP-102-02-B",
+      "reviewer_conversation_id": "4d2eefb17a4e1a65dff18dc5f885c7be",
+      "base_commit_sha": "d66d119502ad3e129cfdefc3abffbc74920cc50f",
+      "receipt": "prototypes/engine/ap-102-02-viability-receipt.v1.0.json",
+      "receipt_sha256": "f10983ff8bdeb94abdb12c4e4f5ed1ac4f7909792c30fd3ce324776041b13602",
+      "review_receipt": "evidence/architecture-planning/AP-102-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_wp_102": {
+    "id": "CLOSE:WP-102",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "WP-102/OUT-01",
+        "statement": "Comparable candidate scene and server/client process",
+        "path": "prototypes/engine/captures/bevy_pot01_scene.png",
+        "sha256": "1225ba75cd217717ae79cacbd57bf8abdbada799065fc41ead92314561740a5d",
+        "comparator_capture_path": "prototypes/engine/captures/godot_pot01_scene.png",
+        "comparator_capture_sha256": "35d3c664f9432326f3330b9dfca15313add822554b5df4b9156ab3f84ef7d666",
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-102/OUT-02",
+        "statement": "Actual capability and failure logs",
+        "path": "prototypes/engine/engine-viability-report.v1.0.json",
+        "sha256": "3a0d42019cf24308b974fd1e4e4b2960fb56612185210ef811ecfc10664d5c37",
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-102/OUT-03",
+        "statement": "Engine evidence, not lock",
+        "path": "prototypes/engine/engine-viability-report.v1.0.json",
+        "sha256": "3a0d42019cf24308b974fd1e4e4b2960fb56612185210ef811ecfc10664d5c37",
+        "verdict": "PASS"
+      }
+    ],
+    "required_local_cases": [
+      {
+        "id": "POT-01",
+        "family": "T-POT-ENGINE",
+        "verdict": "PASS",
+        "verifiers": [
+          "prototypes/engine/verify-ap-102-01-scene.mjs",
+          "prototypes/engine/verify-ap-102-02-viability.mjs"
+        ],
+        "negative_controls": "16/16"
+      }
+    ],
+    "decision_boundaries": {
+      "D-01": { "value_accepted": false, "selection_value": null, "target_milestone": "M5" },
+      "D-37": { "value_accepted": false, "selection_value": null, "target_milestone": "M5" },
+      "D-39": { "value_accepted": false, "selection_value": null, "target_milestone": "M11" }
+    }
+  },
+  "accept_wp_102": {
+    "id": "ACCEPT:WP-102",
+    "status": "accepted",
+    "provisional_continuation_candidate": "BEVY",
+    "provisional_fallback_candidate": "GODOT",
+    "unreal_status": "blocked_unavailable_in_local_env",
+    "d01_final_selection_locked": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "unlocks": [
+      "G-M1"
+    ]
+  }
+}

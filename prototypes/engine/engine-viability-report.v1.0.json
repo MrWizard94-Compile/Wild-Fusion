@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-102",
+  "outputs_covered": [
+    "WP-102/OUT-02",
+    "WP-102/OUT-03"
+  ],
+  "local_case": "POT-01",
+  "case_family": "T-POT-ENGINE",
+  "d01_final_selection_locked": false,
+  "d01_target_milestone": "M5",
+  "failed_candidate_passed_by_aggregate_score": false,
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "provisional_continuation_candidate": "BEVY",
+  "provisional_continuation_version": "0.20.1",
+  "provisional_fallback_candidate": "GODOT",
+  "provisional_fallback_version": "3.5.2.stable.custom_build",
+  "environment_disclosures": {
+    "ci_vm_renderer": "vm_software_rasterizer",
+    "ci_vm_drivers": [
+      "Vulkan Mesa lavapipe (lvp_icd.json / LLVM 20.1.2)",
+      "GLES3 Mesa llvmpipe (LLVM 20.1.2)"
+    ],
+    "director_workstation_gpu": {
+      "hostname": "MrWizard94",
+      "platform": "win32",
+      "adapter": "NVIDIA GeForce GTX 1660 Ti",
+      "driver_version": "32.0.16.2147",
+      "pa03_receipt_path": "evidence/gates/M1/workstation-probe-receipt.json",
+      "pa03_receipt_sha256": "c6e32530019b0fa57b4fe71c23afec891625cf9248994ce45c4a9354be4a2e1b",
+      "hardware_gpu_timing_target_milestone": "M5"
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "BEVY",
+      "version": "0.20.1",
+      "scene_slice_receipt": "prototypes/engine/ap-102-01-scene-receipt.v1.0.json",
+      "hard_gates": {
+        "headless_server_no_renderer": "PASS",
+        "wp103_glb_import_and_sockets": "PASS",
+        "first_person_collision_and_raycast": "PASS",
+        "client_frame_capture": "PASS"
+      },
+      "hard_gate_failed": false,
+      "aggregate_override_attempted": false,
+      "disposition": "provisional_primary_candidate_for_M2",
+      "server_isolation_proof": {
+        "crate": "wf-bevy-server",
+        "forbidden_render_crates": [
+          "wgpu",
+          "winit",
+          "bevy_render",
+          "bevy_pbr"
+        ],
+        "forbidden_deps_present": 0,
+        "headless_display_unset_verified": true
+      },
+      "capability_gaps_or_risks": [
+        "Hardware NVIDIA GeForce GTX 1660 Ti frame-time soak deferred to M5 under PA-03",
+        "Lightyear / replication soak deferred to M2 and M3 vertical slice gates"
+      ]
+    },
+    {
+      "candidate_id": "GODOT",
+      "version": "3.5.2.stable.custom_build",
+      "scene_slice_receipt": "prototypes/engine/ap-102-01-scene-receipt.v1.0.json",
+      "hard_gates": {
+        "headless_server_no_renderer": "PASS",
+        "wp103_glb_import_and_sockets": "PASS",
+        "first_person_collision_and_raycast": "PASS",
+        "client_frame_capture": "PASS"
+      },
+      "hard_gate_failed": false,
+      "aggregate_override_attempted": false,
+      "disposition": "provisional_fallback_candidate",
+      "server_isolation_proof": {
+        "binary": "/usr/bin/godot3-server",
+        "renderer_initialized": false,
+        "gpu_initialized": false,
+        "headless_display_unset_verified": true
+      },
+      "capability_gaps_or_risks": [
+        "Debian 24.04 repository provides Godot 3.5.2 stable; Godot 4.x not present without unpinned external download",
+        "Large-factory entity determinism comparison deferred to M5 benchmark gate"
+      ]
+    },
+    {
+      "candidate_id": "UNREAL",
+      "version": "unavailable_in_local_connected_env",
+      "checked_binaries": [
+        "UnrealEditor",
+        "UE5Editor",
+        "RunUAT"
+      ],
+      "found_binaries": [],
+      "hard_gates": {
+        "binary_availability": "BLOCKED",
+        "headless_server_no_renderer": "NOT_RUN_BLOCKED",
+        "wp103_glb_import_and_sockets": "NOT_RUN_BLOCKED",
+        "first_person_collision_and_raycast": "NOT_RUN_BLOCKED",
+        "client_frame_capture": "NOT_RUN_BLOCKED"
+      },
+      "hard_gate_failed": true,
+      "aggregate_override_attempted": false,
+      "disposition": "blocked_unavailable_in_local_env",
+      "capability_gaps_or_risks": [
+        "Unreal Engine 5 SDK/editor binaries absent from sandbox and Director workstation receipt; cannot pass via aggregate estimation",
+        "External EULA/SDK installation omitted under pre-D01 M1 scope and $0 spend ceiling"
+      ]
+    }
+  ],
+  "selection_decision_procedure": {
+    "policy": "hard_gate_disqualification_no_compensatory_aggregate_override",
+    "m1_outcome": "Route provisional BEVY 0.20.1 primary and GODOT 3.5.2 fallback to M2 without locking D-01",
+    "d01_lock_gate": "M5"
+  }
+}
