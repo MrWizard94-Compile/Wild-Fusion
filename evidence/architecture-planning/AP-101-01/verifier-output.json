@@ -1,0 +1,80 @@
+{
+  "tool": "verify-ap-101-01-toolchain-lock.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "9e33782c9be5c084549587d2ec0e8c44b49658c3",
+    "remote_head_sha": "9e33782c9be5c084549587d2ec0e8c44b49658c3",
+    "ancestry_verified": true
+  },
+  "dual_clean_build_probe": {
+    "case_id": "POT-00",
+    "builds_verified": 2,
+    "unit_tests_passed": 3,
+    "deterministic_binary_sha256": "f1f656e0fe27631810d25c6883d9afa1be94415a6d99f2f92df072bb44acb8a6",
+    "deterministic_stdout_json": {
+      "probe": "wf-headless-server-probe",
+      "seed": 10101,
+      "ticks": 60,
+      "stockpile_milli": 13032,
+      "power_budget_milli": 3258,
+      "checksum": 2283524830550598100,
+      "display_required": false,
+      "gpu_required": false,
+      "status": "ok"
+    },
+    "godot3_server_probe_only": {
+      "version_line": "3.5.2.stable.custom_build",
+      "d01_lock_authorized": false
+    }
+  },
+  "ephemeral_build_elapsed_ms": 1481,
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "wp000_not_accepted_rejected",
+        "detected": true,
+        "reason": "wp000_not_accepted"
+      },
+      {
+        "id": "stale_or_non_main_baseline_rejected",
+        "detected": true,
+        "reason": "stale_or_non_main_baseline:branch=main:headAnc=false:remoteAnc=true"
+      },
+      {
+        "id": "premature_d01_lock_rejected",
+        "detected": true,
+        "reason": "premature_registry_decision_lock:D-01"
+      },
+      {
+        "id": "nonzero_external_spend_rejected",
+        "detected": true,
+        "reason": "unauthorized_external_spend_or_release"
+      },
+      {
+        "id": "toolchain_version_drift_rejected",
+        "detected": true,
+        "reason": "toolchain_version_or_path_drift:rustc:exit=0:rustc 0.0.0-tampered!=rustc 1.100.0 (0ef1bc386 2026-11-09)"
+      },
+      {
+        "id": "cargo_lock_hash_mismatch_rejected",
+        "detected": true,
+        "reason": "probe_crate_hash_mismatch:toolchain/probes/headless-server-probe/Cargo.lock:0000000000000000000000000000000000000000000000000000000000000000!=3168964829e0d5eace73e0f2c59eb0b266f95ce84797c81c707f8d255773f58a"
+      },
+      {
+        "id": "undocumented_local_target_state_rejected",
+        "detected": true,
+        "reason": "undocumented_local_target_or_state_present"
+      },
+      {
+        "id": "real_offline_missing_dependency_rejected",
+        "detected": true,
+        "reason": "missing_dependency_offline_build_failed:exit=101:error: no matching package named `wf-missing-dep` found"
+      }
+    ]
+  }
+}

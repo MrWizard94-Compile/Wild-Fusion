@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-101",
+  "output_id": "WP-101/OUT-01",
+  "slice_id": "AP-101-01",
+  "milestone": "M1",
+  "status": "pinned_m1_toolchain_lock",
+  "execution_baseline": "9e33782c9be5c084549587d2ec0e8c44b49658c3",
+  "activation_id": "WF-M0-ACT-88ec528c",
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "decision_boundaries": {
+    "D-01": {
+      "state": "unselected_M5_lock",
+      "value_accepted": false,
+      "selection_value": null,
+      "note": "Engine selection deferred to M5; godot3-server 3.5.2 presence probed read-only under stripped display env without locking D-01."
+    },
+    "D-37": {
+      "state": "unselected_M5_lock",
+      "value_accepted": false,
+      "selection_value": null,
+      "note": "CGP schema/format decision deferred to M5."
+    },
+    "D-39": {
+      "state": "unselected_M11_class_x_lock",
+      "value_accepted": false,
+      "selection_value": null,
+      "note": "Class X hosting/distribution decision deferred to M11."
+    }
+  },
+  "reproducibility_policy": {
+    "rust_probe_build": "two_clean_offline_builds_binary_and_stdout_checksum_parity",
+    "cargo_offline": true,
+    "rustflags_template": "-C debuginfo=0 --remap-path-prefix=<REPO_ROOT>=/wf-src --remap-path-prefix=<CARGO_TARGET_DIR>=/wf-target --remap-path-prefix=/opt/cargo=/wf-cargo",
+    "target_dir_isolation": "ephemeral_tmp_dir_outside_repo_deleted_in_finally",
+    "repo_target_dir_forbidden": true,
+    "offline_zero_network_probe": true
+  },
+  "host_environment": {
+    "os": "Linux",
+    "kernel_release": "6.18.65",
+    "arch": "x86_64",
+    "display_required_for_headless_server": false,
+    "gpu_required_for_headless_server": false,
+    "pa03_workstation_probe_present": false
+  },
+  "pinned_tools": {
+    "rustc": {
+      "path": "/opt/cargo/bin/rustc",
+      "args": ["--version"],
+      "version_line": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+    },
+    "cargo": {
+      "path": "/opt/cargo/bin/cargo",
+      "args": ["--version"],
+      "version_line": "cargo 1.100.0 (3acc79c0c 2026-11-05)"
+    },
+    "rustfmt": {
+      "path": "/opt/cargo/bin/rustfmt",
+      "args": ["--version"],
+      "version_line": "rustfmt 1.11.0-stable (0ef1bc3860 2026-11-09)"
+    },
+    "clang": {
+      "path": "/usr/bin/clang",
+      "args": ["--version"],
+      "version_line": "Ubuntu clang version 18.1.3 (1ubuntu1)"
+    },
+    "gcc": {
+      "path": "/usr/bin/gcc",
+      "args": ["--version"],
+      "version_line": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0"
+    },
+    "cmake": {
+      "path": "/usr/bin/cmake",
+      "args": ["--version"],
+      "version_line": "cmake version 3.28.3"
+    },
+    "ninja": {
+      "path": "/usr/bin/ninja",
+      "args": ["--version"],
+      "version_line": "1.11.1"
+    },
+    "node": {
+      "path": "/opt/nvm/current/bin/node",
+      "args": ["--version"],
+      "version_line": "v22.23.5"
+    },
+    "python3": {
+      "path": "/opt/pyenv/shims/python3",
+      "args": ["--version"],
+      "version_line": "Python 3.12.16"
+    },
+    "git": {
+      "path": "/usr/bin/git",
+      "args": ["--version"],
+      "version_line": "git version 2.56.1"
+    },
+    "godot3_server_probe_only": {
+      "path": "/usr/bin/godot3-server",
+      "args": ["--version"],
+      "version_line": "3.5.2.stable.custom_build",
+      "expected_exit_codes": [0, 255],
+      "d01_lock_authorized": false
+    }
+  },
+  "pinned_probe_crate": {
+    "name": "wf-headless-server-probe",
+    "version": "0.1.0",
+    "manifest_path": "toolchain/probes/headless-server-probe/Cargo.toml",
+    "lockfile_path": "toolchain/probes/headless-server-probe/Cargo.lock",
+    "source_path": "toolchain/probes/headless-server-probe/src/main.rs",
+    "external_crate_count": 0,
+    "files_sha256": {
+      "toolchain/probes/headless-server-probe/Cargo.toml": "b34fd9d39b2cb2e3628dd9461ddc060b79d8ea5e927721d3ee4c1c492c63e776",
+      "toolchain/probes/headless-server-probe/Cargo.lock": "3168964829e0d5eace73e0f2c59eb0b266f95ce84797c81c707f8d255773f58a",
+      "toolchain/probes/headless-server-probe/src/main.rs": "2db92086b5afe62917bd602c9d29078554c646b7869b85a65a9063c50383afac"
+    }
+  }
+}

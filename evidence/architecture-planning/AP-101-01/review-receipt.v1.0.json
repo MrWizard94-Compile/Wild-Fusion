@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-101",
+  "slice_id": "AP-101-01",
+  "review_id": "AP-101-01-B",
+  "integration_id": "AP-101-01-C",
+  "reviewer_conversation_id": "a4950c22b2000cb3cd44848665703ff9",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-15T05:32:00Z",
+  "pre_bind_candidate_sha256": {
+    "toolchain/probes/headless-server-probe/Cargo.toml": "b34fd9d39b2cb2e3628dd9461ddc060b79d8ea5e927721d3ee4c1c492c63e776",
+    "toolchain/probes/headless-server-probe/Cargo.lock": "3168964829e0d5eace73e0f2c59eb0b266f95ce84797c81c707f8d255773f58a",
+    "toolchain/probes/headless-server-probe/src/main.rs": "2db92086b5afe62917bd602c9d29078554c646b7869b85a65a9063c50383afac",
+    "toolchain/toolchain-manifest.v1.0.json": "000ea76657bccb2a22f26846a5bfae2459d5082f132b3df8ec199ec002690009",
+    "build/verify-ap-101-01-toolchain-lock.mjs": "d25616c06ef96ec9f53d55e516d57b67fe86899eb9d509835b70df509cb12597",
+    "build/ap-101-01-lock-receipt.v1.0.json": "1949986db05cf494602ad52ea9c2012daa7ec09fa16afd737598ca7be395276d"
+  },
+  "post_bind_candidate_sha256": {
+    "build/ap-101-01-lock-receipt.v1.0.json": "ccedd264162cc884ee152f2b5bd34caa80395f62cb29d97b12f6fcce54ba1c02"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-101-01/verifier-output.json",
+  "raw_verifier_output_sha256": "bd3c38daee21745bfd31dab059c7df0bfd2db6a587ebfa052f817ae068deae22",
+  "summary": "Strict read-only AP-101-01-B audit verified exact parity, live pinned toolchain binaries, two isolated clean offline Rust builds producing identical binary SHA-256 f1f656e0fe27631810d25c6883d9afa1be94415a6d99f2f92df072bb44acb8a6, zero-display/GPU execution, 8/8 negative controls (including real failing offline missing crate), unselected D-01/D-37/D-39, $0 spend, and 0 modified v0.52/v0.53/M0 files.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-101-01-B (conversation_id: a4950c22b2000cb3cd44848665703ff9)\nDual Clean Offline Builds (POT-00): 2 builds, 3 unit tests passed, deterministic binary SHA-256 f1f656e0fe27631810d25c6883d9afa1be94415a6d99f2f92df072bb44acb8a6, negative_controls 8/8."
+}

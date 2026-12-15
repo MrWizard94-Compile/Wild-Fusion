@@ -1,0 +1,11 @@
+[package]
+name = "wf-headless-server-probe"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "UNLICENSED"
+
+[profile.release]
+opt-level = 2
+lto = false
+codegen-units = 1

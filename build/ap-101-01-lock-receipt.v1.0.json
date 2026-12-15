@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-101",
+  "slice_id": "AP-101-01",
+  "work_id": "AP-101-01-A",
+  "review_id": "AP-101-01-B",
+  "integration_id": "AP-101-01-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "toolchain/",
+    "build/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-101-01/"
+  ],
+  "execution_baseline": "9e33782c9be5c084549587d2ec0e8c44b49658c3",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "9e33782c9be5c084549587d2ec0e8c44b49658c3",
+    "adapter_path": "build/verify-ap-101-01-toolchain-lock.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "build/verify-ap-101-01-toolchain-lock.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 120000,
+    "input_hashes": {
+      "toolchain/toolchain-manifest.v1.0.json": "000ea76657bccb2a22f26846a5bfae2459d5082f132b3df8ec199ec002690009",
+      "toolchain/probes/headless-server-probe/Cargo.toml": "b34fd9d39b2cb2e3628dd9461ddc060b79d8ea5e927721d3ee4c1c492c63e776",
+      "toolchain/probes/headless-server-probe/Cargo.lock": "3168964829e0d5eace73e0f2c59eb0b266f95ce84797c81c707f8d255773f58a",
+      "toolchain/probes/headless-server-probe/src/main.rs": "2db92086b5afe62917bd602c9d29078554c646b7869b85a65a9063c50383afac",
+      "production/governance/wp-000-completion-acceptance.v1.0.json": "35cbb5239d1023ddc358e1e5bb004af06c404ab7552452747f9dd6ff2a41a1bc"
+    },
+    "expected_positive": "Two isolated offline clean builds match SHA-256 and deterministic headless output; zero display/GPU required; 8/8 negative controls rejected",
+    "expected_negative": "Missing dependency offline cargo failure, undocumented local target state, hash mismatch, version drift, or premature D-01/D-37 lock fails"
+  },
+  "outputs_bound": [
+    {
+      "id": "WP-101/OUT-01",
+      "path": "toolchain/toolchain-manifest.v1.0.json",
+      "sha256": "000ea76657bccb2a22f26846a5bfae2459d5082f132b3df8ec199ec002690009",
+      "status": "independently_reviewed"
+    },
+    {
+      "id": "WP-101/OUT-02",
+      "path": "toolchain/probes/headless-server-probe/Cargo.toml",
+      "sha256": "b34fd9d39b2cb2e3628dd9461ddc060b79d8ea5e927721d3ee4c1c492c63e776",
+      "lockfile_sha256": "3168964829e0d5eace73e0f2c59eb0b266f95ce84797c81c707f8d255773f58a",
+      "source_sha256": "2db92086b5afe62917bd602c9d29078554c646b7869b85a65a9063c50383afac",
+      "verifier_sha256": "d25616c06ef96ec9f53d55e516d57b67fe86899eb9d509835b70df509cb12597",
+      "status": "independently_reviewed"
+    }
+  ],
+  "dual_clean_build_probe": {
+    "case_id": "POT-00",
+    "builds_verified": 2,
+    "unit_tests_passed": 3,
+    "deterministic_binary_sha256": "f1f656e0fe27631810d25c6883d9afa1be94415a6d99f2f92df072bb44acb8a6",
+    "deterministic_stdout_json": {
+      "probe": "wf-headless-server-probe",
+      "seed": 10101,
+      "ticks": 60,
+      "stockpile_milli": 13032,
+      "power_budget_milli": 3258,
+      "checksum": 2283524830550598100,
+      "display_required": false,
+      "gpu_required": false,
+      "status": "ok"
+    },
+    "godot3_server_probe_only": {
+      "version_line": "3.5.2.stable.custom_build",
+      "d01_lock_authorized": false
+    }
+  },
+  "independent_review": {
+    "review_id": "AP-101-01-B",
+    "reviewer_conversation_id": "a4950c22b2000cb3cd44848665703ff9",
+    "verdict": "independently_reviewed"
+  }
+}
