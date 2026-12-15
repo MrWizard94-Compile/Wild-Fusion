@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M1",
+  "slice_id": "AP-G-M1-01",
+  "review_id": "AP-G-M1-01-B",
+  "integration_id": "AP-G-M1-01-C",
+  "reviewer_conversation_id": "726d628c29fe09b7ccf3a4dc4716a788",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-15T11:16:00Z",
+  "pre_bind_candidate_sha256": {
+    "evidence/gates/M1/m1-gate-matrix.v1.0.json": "96bea845d11b2a05fcc5826bc5ae2c45c2587a6c27c4b6da295bbb50578b39f8",
+    "evidence/gates/M1/verify-ap-g-m1-01-bundle.mjs": "5fa41bdca66277558a0ca54ce5110b27b685b16911245b0da5f69ca6e321f25b",
+    "evidence/gates/M1/ap-g-m1-01-bundle-receipt.v1.0.json": "7a9aab3ccb63c84ff988cc0b762d8563e2041e6173d9f0aae0853ab390126c73"
+  },
+  "post_bind_candidate_sha256": {
+    "evidence/gates/M1/ap-g-m1-01-bundle-receipt.v1.0.json": "e2693905d542a7f3d6ceda2ad309bb7c697cba8da3a5875af7517cdbbb26c430"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-G-M1-01/verifier-output.json",
+  "raw_verifier_output_sha256": "0c7b75cc54fa43b98c6a80fee069ae2046222fe3d1459ef2fef3c1b9ddacc4a1",
+  "summary": "Strict read-only AP-G-M1-01-B audit verified exact read-only parity, validateSliceReceipt checks across all 10 M0+M1 slice receipts and 6 mandatory cases (PLAN-CASE-02, PLAN-CASE-04, POT-00, PLAN-CASE-03, POT-07, POT-01), all 5 accepted WPs (WP-000, WP-101, WP-104, WP-103, WP-102) and output hashes, PA-03 workstation GTX 1660 Ti receipt integrity with frozen planning/ untouched, unselected D-01/D-37/D-39, $0 spend, 8/8 negative controls (including real validateSliceReceipt rejections), 0 symlinks, 0 repo target dirs, and 0 modified prior files.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-G-M1-01-B (conversation_id: 726d628c29fe09b7ccf3a4dc4716a788)\n10/10 slice receipts, 5/5 WP acceptances, 6/6 mandatory cases, PA-03 intact, D-01 unlocked, 8/8 negative controls; 0 symlinks; 0 modified prior files."
+}

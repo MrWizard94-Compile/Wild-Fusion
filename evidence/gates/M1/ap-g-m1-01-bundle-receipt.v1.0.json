@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M1",
+  "slice_id": "AP-G-M1-01",
+  "work_id": "AP-G-M1-01-A",
+  "review_id": "AP-G-M1-01-B",
+  "integration_id": "AP-G-M1-01-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "evidence/gates/M1/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-G-M1-01/"
+  ],
+  "execution_baseline": "510074b0416a680d396ca9cb970f4ea168a09a28",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "510074b0416a680d396ca9cb970f4ea168a09a28",
+    "adapter_path": "evidence/gates/M1/verify-ap-g-m1-01-bundle.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "evidence/gates/M1/verify-ap-g-m1-01-bundle.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 120000,
+    "input_hashes": {
+      "evidence/gates/M1/m1-gate-matrix.v1.0.json": "96bea845d11b2a05fcc5826bc5ae2c45c2587a6c27c4b6da295bbb50578b39f8",
+      "evidence/gates/M1/workstation-probe-receipt.json": "990cb0d776f45ca91656a0bfe8fbad83505fca3156e727e3b1560d2dc3691e14",
+      "prototypes/engine/engine-viability-report.v1.0.json": "3a0d42019cf24308b974fd1e4e4b2960fb56612185210ef811ecfc10664d5c37",
+      "production/governance/wp-000-completion-acceptance.v1.0.json": "35cbb5239d1023ddc358e1e5bb004af06c404ab7552452747f9dd6ff2a41a1bc",
+      "build/wp-101-completion-acceptance.v1.0.json": "97631901621dee8dc4fe6c9636d209d2a39c4eb3ee74cd115ca6769d768671e4",
+      "prototypes/test-harness/wp-104-completion-acceptance.v1.0.json": "ee33c238952196aca3cff97846a19e7f5d689c3b790af1edad1a0355c7357b31",
+      "prototypes/assets/wp-103-completion-acceptance.v1.0.json": "e6d7d55ddd4218a62d7f97d4834b5cc63c54e5a1a3993593c74faefb0f78ef80",
+      "prototypes/engine/wp-102-completion-acceptance.v1.0.json": "6b2ec81fe03089cc2a3d9657cdca948be377dc7c96dfd73ccc9f1ec948b74b81",
+      "production/governance/wp-000-activation-receipt.v1.0.json": "74afba3cacd7c96da48b8c8355a060ae5557e5c3e2f32944bc02d97ee7772feb",
+      "production/governance/wp-000-lease-and-cas-receipt.v1.0.json": "102e9f322038b12e228f7cb59964070cbf1e9aa9b1589bb89a82255cf8d0fb15",
+      "build/ap-101-01-lock-receipt.v1.0.json": "ccedd264162cc884ee152f2b5bd34caa80395f62cb29d97b12f6fcce54ba1c02",
+      "build/ap-101-02-runner-receipt.v1.0.json": "09891af0ca49f61a1562ec56dcf6bf554932b572d21853613c1683a7dce7dbdb",
+      "prototypes/test-harness/ap-104-01-envelope-receipt.v1.0.json": "929a950fbf683d4bfe3c6fe966ebfc10faa8aa637539af733d9c191471f99e7d",
+      "prototypes/test-harness/ap-104-02-adapter-receipt.v1.0.json": "3829573927112494b452e55e2157d8ca890e31cd0903b7afef5b8f35abf5239b",
+      "prototypes/assets/ap-103-01-import-receipt.v1.0.json": "ea051f4ed82444ba6d86a2789164f8522fe223d08e824b9976c454b42a13a1f4",
+      "prototypes/assets/ap-103-02-yield-receipt.v1.0.json": "fb4052eff7ba239be720908c9443bc3eb660231ee1aaa71506ffc95242b53597",
+      "prototypes/engine/ap-102-01-scene-receipt.v1.0.json": "312d969e266e0739f7203377cea84929cabe9f43756842fe20331abe59cc1aa2",
+      "prototypes/engine/ap-102-02-viability-receipt.v1.0.json": "f10983ff8bdeb94abdb12c4e4f5ed1ac4f7909792c30fd3ce324776041b13602"
+    },
+    "expected_positive": "All 5 WP acceptances, all 10 M0/M1 slice receipts & cases validated via validateSliceReceipt, PA-03 GTX 1660 Ti receipt valid, D-01/D-37/D-39 unlocked, $0 spend, 8/8 negative controls rejected",
+    "expected_negative": "Missing WP acceptance, tampered slice input hash, skipped mandatory case, tampered PA-03 receipt, or premature D-01 lock fails"
+  },
+  "aggregated_summary": {
+    "acceptances_verified": [
+      "WP-000",
+      "WP-101",
+      "WP-104",
+      "WP-103",
+      "WP-102"
+    ],
+    "slices_verified": 10,
+    "mandatory_cases_verified": [
+      "PLAN-CASE-02",
+      "PLAN-CASE-04",
+      "POT-00",
+      "PLAN-CASE-03",
+      "POT-07",
+      "POT-01"
+    ],
+    "provisional_primary_candidate": "BEVY",
+    "provisional_fallback_candidate": "GODOT",
+    "d01_final_selection_locked": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "independent_review": {
+    "review_id": "AP-G-M1-01-B",
+    "reviewer_conversation_id": "726d628c29fe09b7ccf3a4dc4716a788",
+    "verdict": "independently_reviewed"
+  }
+}

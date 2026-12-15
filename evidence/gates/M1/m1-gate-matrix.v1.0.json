@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "gate": "G-M1",
+  "slice_id": "AP-G-M1-01",
+  "deliverable": "toolchain gate bundle",
+  "milestone": "M1",
+  "activation_id": "WF-M0-ACT-88ec528c",
+  "work_package_acceptances": [
+    {
+      "work_package": "WP-000",
+      "milestone": "M0",
+      "path": "production/governance/wp-000-completion-acceptance.v1.0.json",
+      "sha256": "35cbb5239d1023ddc358e1e5bb004af06c404ab7552452747f9dd6ff2a41a1bc",
+      "close_key": "close_wp_000",
+      "accept_key": "accept_wp_000",
+      "status": "accepted"
+    },
+    {
+      "work_package": "WP-101",
+      "milestone": "M1",
+      "path": "build/wp-101-completion-acceptance.v1.0.json",
+      "sha256": "97631901621dee8dc4fe6c9636d209d2a39c4eb3ee74cd115ca6769d768671e4",
+      "close_key": "close_wp_101",
+      "accept_key": "accept_wp_101",
+      "status": "accepted"
+    },
+    {
+      "work_package": "WP-104",
+      "milestone": "M1",
+      "path": "prototypes/test-harness/wp-104-completion-acceptance.v1.0.json",
+      "sha256": "ee33c238952196aca3cff97846a19e7f5d689c3b790af1edad1a0355c7357b31",
+      "close_key": "close_wp_104",
+      "accept_key": "accept_wp_104",
+      "status": "accepted"
+    },
+    {
+      "work_package": "WP-103",
+      "milestone": "M1",
+      "path": "prototypes/assets/wp-103-completion-acceptance.v1.0.json",
+      "sha256": "e6d7d55ddd4218a62d7f97d4834b5cc63c54e5a1a3993593c74faefb0f78ef80",
+      "close_key": "close_wp_103",
+      "accept_key": "accept_wp_103",
+      "status": "accepted"
+    },
+    {
+      "work_package": "WP-102",
+      "milestone": "M1",
+      "path": "prototypes/engine/wp-102-completion-acceptance.v1.0.json",
+      "sha256": "6b2ec81fe03089cc2a3d9657cdca948be377dc7c96dfd73ccc9f1ec948b74b81",
+      "close_key": "close_wp_102",
+      "accept_key": "accept_wp_102",
+      "status": "accepted"
+    }
+  ],
+  "slice_receipts": [
+    {
+      "work_package": "WP-000",
+      "slice_id": "AP-000-01",
+      "path": "production/governance/wp-000-activation-receipt.v1.0.json",
+      "sha256": "74afba3cacd7c96da48b8c8355a060ae5557e5c3e2f32944bc02d97ee7772feb",
+      "expected_mandatory_cases": ["PLAN-CASE-02"],
+      "reviewer_conversation_id": "41c51c5340f6e5c646c3eb65b586c2d0"
+    },
+    {
+      "work_package": "WP-000",
+      "slice_id": "AP-000-02",
+      "path": "production/governance/wp-000-lease-and-cas-receipt.v1.0.json",
+      "sha256": "102e9f322038b12e228f7cb59964070cbf1e9aa9b1589bb89a82255cf8d0fb15",
+      "expected_mandatory_cases": ["PLAN-CASE-04"],
+      "reviewer_conversation_id": "763301140944a23fccd0c276dadf9c2b"
+    },
+    {
+      "work_package": "WP-101",
+      "slice_id": "AP-101-01",
+      "path": "build/ap-101-01-lock-receipt.v1.0.json",
+      "sha256": "ccedd264162cc884ee152f2b5bd34caa80395f62cb29d97b12f6fcce54ba1c02",
+      "expected_mandatory_cases": [],
+      "reviewer_conversation_id": "a4950c22b2000cb3cd44848665703ff9"
+    },
+    {
+      "work_package": "WP-101",
+      "slice_id": "AP-101-02",
+      "path": "build/ap-101-02-runner-receipt.v1.0.json",
+      "sha256": "09891af0ca49f61a1562ec56dcf6bf554932b572d21853613c1683a7dce7dbdb",
+      "expected_mandatory_cases": ["POT-00"],
+      "reviewer_conversation_id": "f45b9ac321bee34bec7622a1f2235e68"
+    },
+    {
+      "work_package": "WP-104",
+      "slice_id": "AP-104-01",
+      "path": "prototypes/test-harness/ap-104-01-envelope-receipt.v1.0.json",
+      "sha256": "929a950fbf683d4bfe3c6fe966ebfc10faa8aa637539af733d9c191471f99e7d",
+      "expected_mandatory_cases": [],
+      "reviewer_conversation_id": "aa13f39e0df1e1542ecc2f3b06386f25"
+    },
+    {
+      "work_package": "WP-104",
+      "slice_id": "AP-104-02",
+      "path": "prototypes/test-harness/ap-104-02-adapter-receipt.v1.0.json",
+      "sha256": "3829573927112494b452e55e2157d8ca890e31cd0903b7afef5b8f35abf5239b",
+      "expected_mandatory_cases": ["PLAN-CASE-03"],
+      "reviewer_conversation_id": "b3b551b43cf96a23ddf9ad4c255641d3"
+    },
+    {
+      "work_package": "WP-103",
+      "slice_id": "AP-103-01",
+      "path": "prototypes/assets/ap-103-01-import-receipt.v1.0.json",
+      "sha256": "ea051f4ed82444ba6d86a2789164f8522fe223d08e824b9976c454b42a13a1f4",
+      "expected_mandatory_cases": [],
+      "reviewer_conversation_id": "38b13d761b94ee1eb8db3acf48f5f9b5"
+    },
+    {
+      "work_package": "WP-103",
+      "slice_id": "AP-103-02",
+      "path": "prototypes/assets/ap-103-02-yield-receipt.v1.0.json",
+      "sha256": "fb4052eff7ba239be720908c9443bc3eb660231ee1aaa71506ffc95242b53597",
+      "expected_mandatory_cases": ["POT-07"],
+      "reviewer_conversation_id": "d6ad06da7a4fa8ef5e49a7f0a4adaff5"
+    },
+    {
+      "work_package": "WP-102",
+      "slice_id": "AP-102-01",
+      "path": "prototypes/engine/ap-102-01-scene-receipt.v1.0.json",
+      "sha256": "312d969e266e0739f7203377cea84929cabe9f43756842fe20331abe59cc1aa2",
+      "expected_mandatory_cases": [],
+      "reviewer_conversation_id": "16d8375720ff063a2a0a4096383e0486"
+    },
+    {
+      "work_package": "WP-102",
+      "slice_id": "AP-102-02",
+      "path": "prototypes/engine/ap-102-02-viability-receipt.v1.0.json",
+      "sha256": "f10983ff8bdeb94abdb12c4e4f5ed1ac4f7909792c30fd3ce324776041b13602",
+      "expected_mandatory_cases": ["POT-01"],
+      "reviewer_conversation_id": "4d2eefb17a4e1a65dff18dc5f885c7be"
+    }
+  ],
+  "pa03_workstation_probe": {
+    "path": "evidence/gates/M1/workstation-probe-receipt.json",
+    "file_sha256": "990cb0d776f45ca91656a0bfe8fbad83505fca3156e727e3b1560d2dc3691e14",
+    "receipt_sha256": "c6e32530019b0fa57b4fe71c23afec891625cf9248994ce45c4a9354be4a2e1b",
+    "commit_sha": "ba07ad5e5e2588b841014b7843847c33fdff6447",
+    "hostname": "MrWizard94",
+    "platform": "win32",
+    "gpu_adapter": "NVIDIA GeForce GTX 1660 Ti",
+    "driver_version": "32.0.16.2147",
+    "workstation_tool_gaps": ["blender", "ffmpeg", "sox"]
+  },
+  "provisional_candidate_summary": {
+    "primary_candidate": "BEVY",
+    "primary_version": "0.20.1",
+    "fallback_candidate": "GODOT",
+    "fallback_version": "3.5.2.stable.custom_build",
+    "blocked_alternatives": [
+      {
+        "candidate_id": "UNREAL",
+        "status": "blocked_unavailable_in_local_env"
+      }
+    ],
+    "d01_final_selection_locked": false,
+    "d37_final_selection_locked": false,
+    "d39_final_selection_locked": false
+  },
+  "governance_bounds": {
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked",
+    "vm_renderer_class": "vm_software_rasterizer"
+  }
+}
