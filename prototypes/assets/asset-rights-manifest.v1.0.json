@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-103",
+  "slice_id": "AP-103-01",
+  "external_spend_usd": 0,
+  "provenance_policy": "100_percent_authored_in_repo_blender_pillow_ffmpeg_zero_third_party_licensed_assets",
+  "assets": [
+    {
+      "id": "ASSET-SMELTER",
+      "family": "machine",
+      "rights_verified": true,
+      "license": "CC0-1.0 / Wild-Fusion-First-Party",
+      "source_path": "prototypes/assets/sources/machine_smelter.blend",
+      "source_sha256": "80da1fb604d3095653d1d5b7dac3ba756195eaccf5d335f75b6b5c9e5ff36c46",
+      "export_path": "prototypes/assets/exports/machine_smelter.glb",
+      "export_sha256": "de0aae4ee7b18fb3c9b5e3eadd92da0a47b6c3ff97685ae69247fd8df28cc5ab",
+      "required_nodes": ["LOD0_smelter", "LOD1_smelter", "COL_smelter", "socket_input", "socket_output", "socket_power"],
+      "required_attributes": ["POSITION", "NORMAL", "TEXCOORD_0"]
+    },
+    {
+      "id": "ASSET-MODULAR-BAY",
+      "family": "structure",
+      "rights_verified": true,
+      "license": "CC0-1.0 / Wild-Fusion-First-Party",
+      "source_path": "prototypes/assets/sources/modular_bay.blend",
+      "source_sha256": "b5821713f2047fc6c19e0f70debfc30d51849b5e20f1a1e19ca1c34c1d343799",
+      "export_path": "prototypes/assets/exports/modular_bay.glb",
+      "export_sha256": "1eaefc58a40dbfeb57aaa941187f555ab2cb0f25d012478bead8b1e92859c78b",
+      "required_nodes": ["LOD0_bay", "COL_bay", "socket_north", "socket_south"],
+      "required_attributes": ["POSITION", "NORMAL", "TEXCOORD_0"]
+    },
+    {
+      "id": "ASSET-WORKER-RIG",
+      "family": "character_rig",
+      "rights_verified": true,
+      "license": "CC0-1.0 / Wild-Fusion-First-Party",
+      "source_path": "prototypes/assets/sources/worker_rig.blend",
+      "source_sha256": "456aa68abc3d066f832ce986d83a2a31192663e2285b8b7a851579159b4b9700",
+      "export_path": "prototypes/assets/exports/worker_rig.glb",
+      "export_sha256": "ec4ee62f536ab15caed0a713f55a5dce2bcb526ac4481a878fd03bb06ea953fe",
+      "required_nodes": ["WorkerRig", "LOD0_worker", "root", "spine", "arm_r", "socket_tool"],
+      "required_attributes": ["POSITION", "NORMAL", "TEXCOORD_0", "JOINTS_0", "WEIGHTS_0"],
+      "required_animations": ["idle_breathe", "work_swing"]
+    },
+    {
+      "id": "ASSET-UI-MACHINE-CARD",
+      "family": "ui",
+      "rights_verified": true,
+      "license": "CC0-1.0 / Wild-Fusion-First-Party",
+      "source_path": "prototypes/assets/ui/hud_machine_card.svg",
+      "source_sha256": "9698041d432385d8606d6355f7cc35beaf720f314ee33447bc895e8078d0c0cd",
+      "layout_path": "prototypes/assets/ui/hud_machine_card.layout.json",
+      "layout_sha256": "f03bd301339b493d160aee100bb2aeb9a2ba959dfed51305ab2c347585786cd1",
+      "export_path": "prototypes/assets/ui/hud_machine_card.png",
+      "export_sha256": "a80a8cbdb63797e75772ca5106c2a15afaa03f9c1b85ecfcaf71c7932b0519c0"
+    },
+    {
+      "id": "ASSET-AUDIO-SMELTER",
+      "family": "audio",
+      "rights_verified": true,
+      "license": "CC0-1.0 / Wild-Fusion-First-Party",
+      "source_path": "prototypes/assets/scripts/build_ui_and_audio.py",
+      "source_sha256": "3a99c6b1c38d863ebef59a91630c92cf136ba7a0f6ad566a398f06b82203d2dc",
+      "export_path": "prototypes/assets/audio/smelter_loop.wav",
+      "export_sha256": "055054a74ee259d6d86b9afa01367159083373808ac48233c160d80d8574b92d"
+    }
+  ],
+  "negative_fixtures": [
+    {
+      "id": "FIXTURE-MISSING-SOCKET",
+      "path": "prototypes/assets/fixtures/missing_socket_smelter.glb",
+      "sha256": "96fe17ce5bf772eee74e064bfca6c563fd6a0b2ba4c7dad1a7ff2337a9a898cc",
+      "expected_defect": "missing_required_node:socket_output"
+    },
+    {
+      "id": "FIXTURE-CORRUPT-GLB",
+      "path": "prototypes/assets/fixtures/corrupt_mesh.glb",
+      "sha256": "0dc9f6db4ffd95453f78032c7690e105e4f941559516cdb027e62d027b816114",
+      "expected_defect": "invalid_glb_magic_or_header"
+    }
+  ],
+  "committed_capture": {
+    "path": "prototypes/assets/captures/asset_import_inspection.png",
+    "sha256": "f6e2d2c303a7823479460e67b878eef25b2085f2305e64ebb31d67998d4796df"
+  }
+}

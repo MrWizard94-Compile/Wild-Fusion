@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-103",
+  "slice_id": "AP-103-01",
+  "review_id": "AP-103-01-B",
+  "integration_id": "AP-103-01-C",
+  "reviewer_conversation_id": "38b13d761b94ee1eb8db3acf48f5f9b5",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-15T06:00:25Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/assets/asset-rights-manifest.v1.0.json": "11c0ef6b5c6a22ae602217093a0bd7b1354d0df8727f266eb9d146159a237cba",
+    "prototypes/assets/verify-ap-103-01-import.mjs": "9a3c80879ce6c6d88a1b0f84fbfba60ecd05b182c2ca1e211cc4adcd4ee8db93",
+    "prototypes/assets/ap-103-01-import-receipt.v1.0.json": "f6663c801e712b5f68661fc929bbcec2c3b937151249a97186900f8daf4819bd",
+    "prototypes/assets/exports/machine_smelter.glb": "de0aae4ee7b18fb3c9b5e3eadd92da0a47b6c3ff97685ae69247fd8df28cc5ab",
+    "prototypes/assets/exports/modular_bay.glb": "1eaefc58a40dbfeb57aaa941187f555ab2cb0f25d012478bead8b1e92859c78b",
+    "prototypes/assets/exports/worker_rig.glb": "ec4ee62f536ab15caed0a713f55a5dce2bcb526ac4481a878fd03bb06ea953fe"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/assets/ap-103-01-import-receipt.v1.0.json": "ea051f4ed82444ba6d86a2789164f8522fe223d08e824b9976c454b42a13a1f4"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-103-01/verifier-output.json",
+  "raw_verifier_output_sha256": "8c03da24ce43a304489d4ecf326bf6a41888835b2c3e0e6e785b79fefcbb834e",
+  "summary": "Strict read-only AP-103-01-B audit verified exact parity, editable Blender .blend sources and runtime .glb exports (smelter, bay, rigged worker with JOINTS_0/WEIGHTS_0 and idle_breathe/work_swing animations), UI SVG/PNG card, 24kHz WAV stem (-11.15 dBFS, 0 clipped), live Godot 3.5.2 GLB runtime import + screenshot, PA-03 GTX 1660 Ti unlock receipt, 8/8 negative controls (incl. real corrupt/missing-socket GLBs), $0 spend, 0 symlinks, and 0 modified prior files.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-103-01-B (conversation_id: 38b13d761b94ee1eb8db3acf48f5f9b5)\nLive Godot runtime import OK; 8/8 negative controls; 0 symlinks; 0 modified prior files."
+}

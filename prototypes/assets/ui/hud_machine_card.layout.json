@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "id": "UI_HUD_MACHINE_CARD",
+  "width": 320,
+  "height": 120,
+  "elements": {
+    "header": [
+      12,
+      12,
+      296,
+      24
+    ],
+    "socket_input_badge": [
+      12,
+      46,
+      140,
+      28
+    ],
+    "socket_output_badge": [
+      168,
+      46,
+      140,
+      28
+    ],
+    "power_meter": [
+      12,
+      84,
+      296,
+      22
+    ]
+  },
+  "zero_overlap_verified": true
+}

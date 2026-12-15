@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-103",
+  "slice_id": "AP-103-01",
+  "work_id": "AP-103-01-A",
+  "review_id": "AP-103-01-B",
+  "integration_id": "AP-103-01-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "prototypes/assets/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-103-01/"
+  ],
+  "execution_baseline": "ba07ad5e5e2588b841014b7843847c33fdff6447",
+  "pa03_workstation_unlock": {
+    "path": "evidence/gates/M1/workstation-probe-receipt.json",
+    "file_sha256": "990cb0d776f45ca91656a0bfe8fbad83505fca3156e727e3b1560d2dc3691e14",
+    "receipt_sha256": "c6e32530019b0fa57b4fe71c23afec891625cf9248994ce45c4a9354be4a2e1b",
+    "host": "MrWizard94",
+    "gpu": "NVIDIA GeForce GTX 1660 Ti"
+  },
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "ba07ad5e5e2588b841014b7843847c33fdff6447",
+    "adapter_path": "prototypes/assets/verify-ap-103-01-import.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/assets/verify-ap-103-01-import.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 120000,
+    "input_hashes": {
+      "prototypes/assets/asset-rights-manifest.v1.0.json": "11c0ef6b5c6a22ae602217093a0bd7b1354d0df8727f266eb9d146159a237cba",
+      "evidence/gates/M1/workstation-probe-receipt.json": "990cb0d776f45ca91656a0bfe8fbad83505fca3156e727e3b1560d2dc3691e14",
+      "build/wp-101-completion-acceptance.v1.0.json": "97631901621dee8dc4fe6c9636d209d2a39c4eb3ee74cd115ca6769d768671e4",
+      "prototypes/assets/exports/machine_smelter.glb": "de0aae4ee7b18fb3c9b5e3eadd92da0a47b6c3ff97685ae69247fd8df28cc5ab",
+      "prototypes/assets/exports/modular_bay.glb": "1eaefc58a40dbfeb57aaa941187f555ab2cb0f25d012478bead8b1e92859c78b",
+      "prototypes/assets/exports/worker_rig.glb": "ec4ee62f536ab15caed0a713f55a5dce2bcb526ac4481a878fd03bb06ea953fe"
+    },
+    "expected_positive": "All 3 Blender GLB exports, rigged animations, UI card, and 24kHz WAV pass inspection + live Godot runtime import; 8/8 negative controls rejected",
+    "expected_negative": "Corrupt GLB, missing socket GLB, missing rights, concept-only pass, missing rig weights/anims, clipped audio, or tampered PA-03 receipt fails"
+  },
+  "outputs_bound": [
+    {
+      "id": "WP-103/OUT-01",
+      "path": "prototypes/assets/asset-rights-manifest.v1.0.json",
+      "sha256": "11c0ef6b5c6a22ae602217093a0bd7b1354d0df8727f266eb9d146159a237cba",
+      "status": "independently_reviewed"
+    }
+  ],
+  "asset_verification": {
+    "parsed_glbs": {
+      "ASSET-SMELTER": {
+        "bytes": 6944,
+        "nodes": [
+          "LOD0_smelter_chimney",
+          "socket_input",
+          "socket_output",
+          "socket_power",
+          "LOD0_smelter",
+          "LOD1_smelter",
+          "COL_smelter"
+        ],
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "skins": 0,
+        "animations": []
+      },
+      "ASSET-MODULAR-BAY": {
+        "bytes": 6692,
+        "nodes": [
+          "LOD0_bay_post_ne",
+          "LOD0_bay_post_nw",
+          "socket_north",
+          "socket_south",
+          "LOD0_bay",
+          "COL_bay"
+        ],
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "skins": 0,
+        "animations": []
+      },
+      "ASSET-WORKER-RIG": {
+        "bytes": 9428,
+        "nodes": [
+          "socket_tool",
+          "arm_r",
+          "spine",
+          "root",
+          "LOD0_worker",
+          "WorkerRig"
+        ],
+        "attributes": [
+          "JOINTS_0",
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0",
+          "WEIGHTS_0"
+        ],
+        "skins": 1,
+        "animations": [
+          "idle_breathe",
+          "work_swing"
+        ]
+      }
+    },
+    "ui_png": {
+      "width": 320,
+      "height": 120,
+      "unique_colors": 7,
+      "min_r": 24,
+      "max_r": 217
+    },
+    "committed_capture": {
+      "width": 1024,
+      "height": 600,
+      "unique_colors": 45,
+      "min_r": 35,
+      "max_r": 254
+    },
+    "audio_stats": {
+      "peak_dbfs": -11.15,
+      "rms_dbfs": -14.86,
+      "samples": "48.0k",
+      "clipped_samples": 0
+    },
+    "godot_runtime_import": {
+      "godot_version": "3.5.2-stable (custom_build)",
+      "smelter_node_count": 8,
+      "has_socket_input": true,
+      "has_socket_output": true,
+      "has_socket_power": true,
+      "rig_animations": [
+        "idle_breathe",
+        "work_swing"
+      ],
+      "status": "ok",
+      "screenshot_saved": true,
+      "width": 1024,
+      "height": 600
+    },
+    "external_spend_usd": 0
+  },
+  "independent_review": {
+    "review_id": "AP-103-01-B",
+    "reviewer_conversation_id": "38b13d761b94ee1eb8db3acf48f5f9b5",
+    "verdict": "independently_reviewed"
+  }
+}

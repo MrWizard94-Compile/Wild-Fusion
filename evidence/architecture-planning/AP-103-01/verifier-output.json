@@ -1,0 +1,159 @@
+{
+  "tool": "verify-ap-103-01-import.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "ba07ad5e5e2588b841014b7843847c33fdff6447",
+    "remote_head_sha": "ba07ad5e5e2588b841014b7843847c33fdff6447",
+    "ancestry_verified": true
+  },
+  "asset_verification": {
+    "parsed_glbs": {
+      "ASSET-SMELTER": {
+        "bytes": 6944,
+        "nodes": [
+          "LOD0_smelter_chimney",
+          "socket_input",
+          "socket_output",
+          "socket_power",
+          "LOD0_smelter",
+          "LOD1_smelter",
+          "COL_smelter"
+        ],
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "skins": 0,
+        "animations": []
+      },
+      "ASSET-MODULAR-BAY": {
+        "bytes": 6692,
+        "nodes": [
+          "LOD0_bay_post_ne",
+          "LOD0_bay_post_nw",
+          "socket_north",
+          "socket_south",
+          "LOD0_bay",
+          "COL_bay"
+        ],
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ],
+        "skins": 0,
+        "animations": []
+      },
+      "ASSET-WORKER-RIG": {
+        "bytes": 9428,
+        "nodes": [
+          "socket_tool",
+          "arm_r",
+          "spine",
+          "root",
+          "LOD0_worker",
+          "WorkerRig"
+        ],
+        "attributes": [
+          "JOINTS_0",
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0",
+          "WEIGHTS_0"
+        ],
+        "skins": 1,
+        "animations": [
+          "idle_breathe",
+          "work_swing"
+        ]
+      }
+    },
+    "ui_png": {
+      "width": 320,
+      "height": 120,
+      "unique_colors": 7,
+      "min_r": 24,
+      "max_r": 217
+    },
+    "committed_capture": {
+      "width": 1024,
+      "height": 600,
+      "unique_colors": 45,
+      "min_r": 35,
+      "max_r": 254
+    },
+    "audio_stats": {
+      "peak_dbfs": -11.15,
+      "rms_dbfs": -14.86,
+      "samples": "48.0k",
+      "clipped_samples": 0
+    },
+    "godot_runtime_import": {
+      "godot_version": "3.5.2-stable (custom_build)",
+      "smelter_node_count": 8,
+      "has_socket_input": true,
+      "has_socket_output": true,
+      "has_socket_power": true,
+      "rig_animations": [
+        "idle_breathe",
+        "work_swing"
+      ],
+      "status": "ok",
+      "screenshot_saved": true,
+      "width": 1024,
+      "height": 600
+    },
+    "external_spend_usd": 0
+  },
+  "godot_probe_elapsed_ms": 3805,
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "corrupt_glb_rejected",
+        "detected": true,
+        "reason": "invalid_glb_magic_or_header:too_short:prototypes/assets/fixtures/corrupt_mesh.glb"
+      },
+      {
+        "id": "invalid_or_missing_socket_rejected",
+        "detected": true,
+        "reason": "missing_required_node:socket_output"
+      },
+      {
+        "id": "missing_rights_attestation_rejected",
+        "detected": true,
+        "reason": "missing_rights_attestation:ASSET-SMELTER"
+      },
+      {
+        "id": "concept_only_png_without_mesh_rejected",
+        "detected": true,
+        "reason": "concept_only_output_without_3d_glb_meshes"
+      },
+      {
+        "id": "missing_rig_skin_weights_or_animation_rejected",
+        "detected": true,
+        "reason": "missing_required_attribute:TEXCOORD_0"
+      },
+      {
+        "id": "audio_clipping_or_peak_violation_rejected",
+        "detected": true,
+        "reason": "audio_clipping_or_peak_violation:peak=-11.15"
+      },
+      {
+        "id": "tampered_pa03_workstation_receipt_rejected",
+        "detected": true,
+        "reason": "invalid_or_tampered_pa03_workstation_receipt"
+      },
+      {
+        "id": "stale_source_or_export_hash_rejected",
+        "detected": true,
+        "reason": "stale_source_or_export_hash:ASSET-SMELTER"
+      }
+    ]
+  }
+}
