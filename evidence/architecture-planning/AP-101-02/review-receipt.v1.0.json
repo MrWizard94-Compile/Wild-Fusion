@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-101",
+  "slice_id": "AP-101-02",
+  "review_id": "AP-101-02-B",
+  "integration_id": "AP-101-02-C",
+  "reviewer_conversation_id": "f45b9ac321bee34bec7622a1f2235e68",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-15T05:35:00Z",
+  "pre_bind_candidate_sha256": {
+    "toolchain/workspace-conventions.v1.0.json": "ef505320926ee06d3d50ad041754421fc9b5a2c6aabc4bf61ae8618c33ea0b17",
+    "build/run-workspace-pipeline.mjs": "1188ca6d363dcb9883aaa5b31cd374e05c2e5b7869f10d0057eb269a1ac5a0ad",
+    "build/verify-ap-101-02-runner.mjs": "289ccd91ed32b550cff982363772de9b1dfff7ece45abeb739feab8c38e5e3a4",
+    "build/ap-101-02-runner-receipt.v1.0.json": "bfdba17de9f0953f2b873b3d9990f87df1dc9e0b19961ae5852f97351fdecadd"
+  },
+  "post_bind_candidate_sha256": {
+    "build/ap-101-02-runner-receipt.v1.0.json": "09891af0ca49f61a1562ec56dcf6bf554932b572d21853613c1683a7dce7dbdb"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-101-02/verifier-output.json",
+  "raw_verifier_output_sha256": "160bba27e76c0bdca3d50ac8e1a41af3c83b458dd4928d92239244e7d21a6214",
+  "summary": "Strict read-only AP-101-02-B audit verified exact parity, POT-00 PASS across dual isolated clean runs matching binary SHA-256 f1f656e0fe27631810d25c6883d9afa1be94415a6d99f2f92df072bb44acb8a6, zero-display server-smoke output, 8/8 negative controls (including 3 real failing pipeline subprocesses: missing cargo, broken Rust syntax, failing unit test), unselected D-01/D-37/D-39, $0 spend, PA-03 preservation, and 0 modified prior files.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-101-02-B (conversation_id: f45b9ac321bee34bec7622a1f2235e68)\nPOT-00 PASS (dual_clean_runs: 2, tests_passed: 3, binary_sha256: f1f656e0fe27631810d25c6883d9afa1be94415a6d99f2f92df072bb44acb8a6, negative_controls: 8/8)."
+}

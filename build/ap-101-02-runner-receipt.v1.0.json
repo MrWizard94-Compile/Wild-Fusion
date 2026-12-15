@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-101",
+  "slice_id": "AP-101-02",
+  "work_id": "AP-101-02-A",
+  "review_id": "AP-101-02-B",
+  "integration_id": "AP-101-02-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "toolchain/",
+    "build/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-101-02/"
+  ],
+  "execution_baseline": "9b48091469f08a524cf956acb3a330f744b03a51",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "9b48091469f08a524cf956acb3a330f744b03a51",
+    "adapter_path": "build/verify-ap-101-02-runner.mjs",
+    "pipeline_adapter_path": "build/run-workspace-pipeline.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "build/verify-ap-101-02-runner.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 120000,
+    "input_hashes": {
+      "toolchain/workspace-conventions.v1.0.json": "ef505320926ee06d3d50ad041754421fc9b5a2c6aabc4bf61ae8618c33ea0b17",
+      "build/run-workspace-pipeline.mjs": "1188ca6d363dcb9883aaa5b31cd374e05c2e5b7869f10d0057eb269a1ac5a0ad",
+      "build/ap-101-01-lock-receipt.v1.0.json": "ccedd264162cc884ee152f2b5bd34caa80395f62cb29d97b12f6fcce54ba1c02"
+    },
+    "expected_positive": "POT-00 PASS; two isolated clean pipeline runs match binary SHA-256 and headless server-smoke output; 8/8 negative controls (3 real subprocess failures) caught",
+    "expected_negative": "Missing cargo tool, broken Rust syntax build, failing unit test, target leakage, nondeterministic binary, or premature D-37 lock fails visibly"
+  },
+  "outputs_bound": [
+    {
+      "id": "WP-101/OUT-03",
+      "path": "toolchain/workspace-conventions.v1.0.json",
+      "sha256": "ef505320926ee06d3d50ad041754421fc9b5a2c6aabc4bf61ae8618c33ea0b17",
+      "pipeline_adapter_path": "build/run-workspace-pipeline.mjs",
+      "pipeline_adapter_sha256": "1188ca6d363dcb9883aaa5b31cd374e05c2e5b7869f10d0057eb269a1ac5a0ad",
+      "status": "independently_reviewed"
+    }
+  ],
+  "case_execution": {
+    "id": "POT-00",
+    "family": "T-TOOLCHAIN-SMOKE",
+    "owner_wp": "WP-101",
+    "verdict": "PASS",
+    "dual_clean_runs": 2,
+    "tests_passed": 3,
+    "deterministic_binary_sha256": "f1f656e0fe27631810d25c6883d9afa1be94415a6d99f2f92df072bb44acb8a6",
+    "server_smoke_output": {
+      "probe": "wf-headless-server-probe",
+      "seed": 10102,
+      "ticks": 90,
+      "stockpile_milli": 19234,
+      "power_budget_milli": 4808,
+      "checksum": 1387228488936153900,
+      "display_required": false,
+      "gpu_required": false,
+      "status": "ok"
+    },
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "independent_review": {
+    "review_id": "AP-101-02-B",
+    "reviewer_conversation_id": "f45b9ac321bee34bec7622a1f2235e68",
+    "verdict": "independently_reviewed"
+  }
+}

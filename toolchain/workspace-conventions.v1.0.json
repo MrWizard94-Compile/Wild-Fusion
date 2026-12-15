@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-101",
+  "output_id": "WP-101/OUT-03",
+  "slice_id": "AP-101-02",
+  "milestone": "M1",
+  "status": "pinned_m1_workspace_conventions",
+  "execution_baseline": "9b48091469f08a524cf956acb3a330f744b03a51",
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "canonical_entrypoints": [
+    "setup",
+    "format",
+    "lint",
+    "test",
+    "build",
+    "server-smoke",
+    "capture",
+    "all"
+  ],
+  "pipeline_adapter_path": "build/run-workspace-pipeline.mjs",
+  "isolated_build_rules": {
+    "target_dir_policy": "ephemeral_tmp_dir_outside_repo_deleted_in_finally",
+    "home_and_cargo_home_isolated": true,
+    "cargo_offline_flag": true,
+    "repo_target_dir_forbidden": true,
+    "clean_workdir_preserved": true
+  },
+  "reproducibility_policy": {
+    "policy_name": "two_clean_pipeline_runs_matching_binary_sha256_and_deterministic_server_smoke_json",
+    "rustflags_deterministic": true,
+    "required_steps_on_all": [
+      "setup",
+      "format",
+      "lint",
+      "test",
+      "build",
+      "server-smoke",
+      "capture"
+    ]
+  },
+  "display_and_gpu_policy": {
+    "headless_server_display_required": false,
+    "headless_server_gpu_required": false,
+    "stripped_env_vars": [
+      "DISPLAY",
+      "WAYLAND_DISPLAY",
+      "XDG_RUNTIME_DIR"
+    ]
+  },
+  "decision_boundaries": {
+    "D-01": { "state": "unselected_M5_lock", "value_accepted": false, "selection_value": null },
+    "D-37": { "state": "unselected_M5_lock", "value_accepted": false, "selection_value": null },
+    "D-39": { "state": "unselected_M11_class_x_lock", "value_accepted": false, "selection_value": null }
+  },
+  "write_set_boundaries": {
+    "WP-101": ["toolchain/", "build/", "evidence/architecture-planning/AP-101-01/", "evidence/architecture-planning/AP-101-02/"],
+    "WP-102": ["prototypes/engine/", "evidence/architecture-planning/AP-102-01/", "evidence/architecture-planning/AP-102-02/"],
+    "WP-103": ["prototypes/assets/", "evidence/architecture-planning/AP-103-01/", "evidence/architecture-planning/AP-103-02/"],
+    "WP-104": ["prototypes/test-harness/", "evidence/architecture-planning/AP-104-01/", "evidence/architecture-planning/AP-104-02/"],
+    "G-M1": ["evidence/gates/M1/"]
+  },
+  "pa03_workstation_gpu_blocked": [
+    "WP-102",
+    "WP-103"
+  ]
+}

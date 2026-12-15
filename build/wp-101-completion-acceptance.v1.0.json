@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-101",
+  "milestone": "M1",
+  "role": "engineer",
+  "status": "accepted",
+  "activation_id": "WF-M0-ACT-88ec528c",
+  "predecessor_acceptance": "production/governance/wp-000-completion-acceptance.v1.0.json",
+  "predecessor_commit": "9e33782c9be5c084549587d2ec0e8c44b49658c3",
+  "slice_integrations": {
+    "AP-101-01-C": {
+      "status": "accepted",
+      "commit_sha": "9b48091469f08a524cf956acb3a330f744b03a51",
+      "work_id": "AP-101-01-A",
+      "review_id": "AP-101-01-B",
+      "reviewer_conversation_id": "a4950c22b2000cb3cd44848665703ff9",
+      "receipt": "build/ap-101-01-lock-receipt.v1.0.json",
+      "receipt_sha256": "ccedd264162cc884ee152f2b5bd34caa80395f62cb29d97b12f6fcce54ba1c02",
+      "review_receipt": "evidence/architecture-planning/AP-101-01/review-receipt.v1.0.json"
+    },
+    "AP-101-02-C": {
+      "status": "accepted",
+      "work_id": "AP-101-02-A",
+      "review_id": "AP-101-02-B",
+      "reviewer_conversation_id": "f45b9ac321bee34bec7622a1f2235e68",
+      "base_commit_sha": "9b48091469f08a524cf956acb3a330f744b03a51",
+      "receipt": "build/ap-101-02-runner-receipt.v1.0.json",
+      "receipt_sha256": "09891af0ca49f61a1562ec56dcf6bf554932b572d21853613c1683a7dce7dbdb",
+      "review_receipt": "evidence/architecture-planning/AP-101-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_wp_101": {
+    "id": "CLOSE:WP-101",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "WP-101/OUT-01",
+        "statement": "Locked compiler/dependency manifest",
+        "path": "toolchain/toolchain-manifest.v1.0.json",
+        "sha256": "000ea76657bccb2a22f26846a5bfae2459d5082f132b3df8ec199ec002690009",
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-101/OUT-02",
+        "statement": "Reproducible build probe",
+        "path": "toolchain/probes/headless-server-probe/Cargo.toml",
+        "sha256": "b34fd9d39b2cb2e3628dd9461ddc060b79d8ea5e927721d3ee4c1c492c63e776",
+        "deterministic_binary_sha256": "f1f656e0fe27631810d25c6883d9afa1be94415a6d99f2f92df072bb44acb8a6",
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-101/OUT-03",
+        "statement": "Workspace conventions",
+        "path": "toolchain/workspace-conventions.v1.0.json",
+        "sha256": "ef505320926ee06d3d50ad041754421fc9b5a2c6aabc4bf61ae8618c33ea0b17",
+        "pipeline_adapter_path": "build/run-workspace-pipeline.mjs",
+        "pipeline_adapter_sha256": "1188ca6d363dcb9883aaa5b31cd374e05c2e5b7869f10d0057eb269a1ac5a0ad",
+        "verdict": "PASS"
+      }
+    ],
+    "required_local_cases": [
+      {
+        "id": "POT-00",
+        "family": "T-TOOLCHAIN-SMOKE",
+        "verdict": "PASS",
+        "verifiers": [
+          "build/verify-ap-101-01-toolchain-lock.mjs",
+          "build/verify-ap-101-02-runner.mjs"
+        ],
+        "negative_controls": "16/16"
+      }
+    ],
+    "decision_boundaries": {
+      "D-01": { "value_accepted": false, "selection_value": null, "target_milestone": "M5" },
+      "D-37": { "value_accepted": false, "selection_value": null, "target_milestone": "M5" },
+      "D-39": { "value_accepted": false, "selection_value": null, "target_milestone": "M11" }
+    }
+  },
+  "accept_wp_101": {
+    "id": "ACCEPT:WP-101",
+    "status": "accepted",
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "unlocks": [
+      "WP-104"
+    ],
+    "remains_blocked_pa03": [
+      {
+        "wp_id": "WP-102",
+        "reason": "PA-03 workstation GPU hardware probe missing (/dev/dri and planning/evidence/plan-case-05/workstation-probe-receipt.json absent); CAP-04/CAP-12 blocked."
+      },
+      {
+        "wp_id": "WP-103",
+        "reason": "PA-03 workstation GPU hardware probe missing; CAP-04 blocked."
+      },
+      {
+        "wp_id": "G-M1",
+        "reason": "Blocked awaiting WP-102 and WP-103 (after PA-03 workstation probe receipt), even after WP-104 accepts."
+      }
+    ]
+  }
+}

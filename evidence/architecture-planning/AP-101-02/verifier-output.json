@@ -1,0 +1,81 @@
+{
+  "tool": "verify-ap-101-02-runner.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "9b48091469f08a524cf956acb3a330f744b03a51",
+    "remote_head_sha": "9b48091469f08a524cf956acb3a330f744b03a51",
+    "ancestry_verified": true
+  },
+  "pot_00_execution": {
+    "id": "POT-00",
+    "family": "T-TOOLCHAIN-SMOKE",
+    "owner_wp": "WP-101",
+    "verdict": "PASS",
+    "dual_clean_runs": 2,
+    "tests_passed": 3,
+    "deterministic_binary_sha256": "f1f656e0fe27631810d25c6883d9afa1be94415a6d99f2f92df072bb44acb8a6",
+    "server_smoke_output": {
+      "probe": "wf-headless-server-probe",
+      "seed": 10102,
+      "ticks": 90,
+      "stockpile_milli": 19234,
+      "power_budget_milli": 4808,
+      "checksum": 1387228488936153900,
+      "display_required": false,
+      "gpu_required": false,
+      "status": "ok"
+    },
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "dual_pipeline_elapsed_ms": 1901,
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "real_missing_tool_binary_nonzero",
+        "detected": true,
+        "reason": "real_missing_tool_exit_1:missing_required_tool:cargo:/nonexistent/missing-cargo-bin"
+      },
+      {
+        "id": "real_broken_rust_build_nonzero",
+        "detected": true,
+        "reason": "real_broken_build_exit_1:build_failed:exit=101:Compiling wf-neg-probe v0.1.0 (/tmp/wf-ap10102-neg-AUAddm)"
+      },
+      {
+        "id": "real_failing_unit_test_nonzero",
+        "detected": true,
+        "reason": "real_failing_test_exit_1:unit_tests_failed:exit=101:running 1 test"
+      },
+      {
+        "id": "ap101_01_not_independently_reviewed_rejected",
+        "detected": true,
+        "reason": "ap101_01_not_independently_reviewed"
+      },
+      {
+        "id": "missing_canonical_entrypoint_rejected",
+        "detected": true,
+        "reason": "missing_canonical_entrypoint:server-smoke"
+      },
+      {
+        "id": "premature_d37_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-37"
+      },
+      {
+        "id": "nondeterministic_pipeline_binary_rejected",
+        "detected": true,
+        "reason": "nondeterministic_pipeline_binary:f1f656e0fe27631810d25c6883d9afa1be94415a6d99f2f92df072bb44acb8a6!=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      {
+        "id": "repo_target_dir_pollution_rejected",
+        "detected": true,
+        "reason": "repo_target_dir_pollution"
+      }
+    ]
+  }
+}
