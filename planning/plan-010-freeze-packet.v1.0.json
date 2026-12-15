@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "gate": "PLAN-010",
+  "work_id": "PF-10-A",
+  "review_id": "PF-10-B",
+  "status": "ready_for_director_freeze_signoff",
+  "constitution_pin": "0b9c52ee9026bee33aa4a01c5e61c6c2723455d6",
+  "freeze": {
+    "accepted": false,
+    "freeze_authorized": false,
+    "production_authorized": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "director_signoff_required": true
+  },
+  "freeze_authorized": false,
+  "prior_gates_summary": {
+    "total_prior_gates": 9,
+    "gates_accepted": 9,
+    "distinct_gate_reviewer_ids": [
+      "35f4ad13c6aa3a5f5d84f929513c6db3",
+      "1797cdd681dfe7872542ee4db171dc9c",
+      "ce8331cf1cc1e1a68588ef22bb4ed47b",
+      "ca376442c982409f27e69431b3dedad8",
+      "ce81b60bc0e4b484212dcf78ba0feabf",
+      "039e98accfc094200bbb82effa44d9d2",
+      "87b3ded22c334a0aa5580930be2fa100",
+      "4f769d11608db3bc8744801eb30b03c7",
+      "827c84e6acc7231c5a8f7ac1f59b78f9",
+      "50012d47ab637876fe4d99e254341be7"
+    ],
+    "plan009_trial_subagent_ids": [
+      {
+        "trial_id": "PF-DR-1",
+        "conversation_id": "3733d4c2d156f5788b20a29fce4ff33b"
+      },
+      {
+        "trial_id": "PF-DR-2",
+        "conversation_id": "88c6be4fabf50758cfbcc725a19c09de"
+      },
+      {
+        "trial_id": "PF-DR-3",
+        "conversation_id": "369012a92eea4b3a306319e51bbd90e3"
+      },
+      {
+        "trial_id": "PF-DR-4",
+        "conversation_id": "c42e07f2458948e232a188d72fdfa482"
+      },
+      {
+        "trial_id": "PF-DR-5",
+        "conversation_id": "41d44ab022a421e12242661946021241"
+      }
+    ]
+  },
+  "prior_gates": [
+    {
+      "gate": "PLAN-001",
+      "artifact": "planning/plan-001-governance-adoption.v1.0.json",
+      "artifact_sha256": "3abf678cbaba0f10b417e9ac229437709f54a9a55d5cc619fe117fccc9174de5",
+      "doc": "docs/163_PLAN_001_GOVERNANCE_RECONCILIATION_AND_TIMING_AMENDMENTS_v1.0.md",
+      "expected_status": "accepted_prefreeze",
+      "actual_status": "accepted_prefreeze",
+      "freeze_authorized": false,
+      "reviewer_conversation_ids": [
+        "35f4ad13c6aa3a5f5d84f929513c6db3"
+      ]
+    },
+    {
+      "gate": "PLAN-002",
+      "artifact": "planning/source-corpus-semantic-audit.v1.0.json",
+      "artifact_sha256": "fa6e8e797b26addf3993811a97e2164443302eac6978ff9d4dc99a60105cb6d5",
+      "doc": "docs/164_PLAN_002_NORMATIVE_SOURCE_AUDIT_AND_APPLICABILITY_ADOPTION_v1.0.md",
+      "expected_status": "accepted_prefreeze",
+      "actual_status": "accepted_prefreeze",
+      "freeze_authorized": false,
+      "reviewer_conversation_ids": [
+        "1797cdd681dfe7872542ee4db171dc9c"
+      ]
+    },
+    {
+      "gate": "PLAN-003",
+      "artifact": "planning/plan-003-d35-adoption.v1.0.json",
+      "artifact_sha256": "e82e1b6443a251ee4a58db61bf1cf0181970e831187258e3344962876828e7d8",
+      "doc": "docs/165_PLAN_003_CREATIVE_IDENTITY_AND_D35_DECISION_RECORD_v1.0.md",
+      "expected_status": "accepted_prefreeze",
+      "actual_status": "accepted_prefreeze",
+      "freeze_authorized": false,
+      "reviewer_conversation_ids": [
+        "ce8331cf1cc1e1a68588ef22bb4ed47b",
+        "ca376442c982409f27e69431b3dedad8"
+      ]
+    },
+    {
+      "gate": "PLAN-004",
+      "artifact": "planning/plan-004-scope-localization-economy.v1.0.json",
+      "artifact_sha256": "4d7bd6c6d4e2838cdbe2fe1bead3b526a932b364f23e61a5215f9656e94201e3",
+      "doc": "docs/166_PLAN_004_RELEASE_SCOPE_LOCALIZATION_AND_ECONOMY_RULES_v1.0.md",
+      "expected_status": "accepted_prefreeze",
+      "actual_status": "accepted_prefreeze",
+      "freeze_authorized": false,
+      "reviewer_conversation_ids": [
+        "ce81b60bc0e4b484212dcf78ba0feabf"
+      ]
+    },
+    {
+      "gate": "PLAN-005",
+      "artifact": "planning/adopted-decision-contracts.v1.0.json",
+      "artifact_sha256": "c16c1041a0ffcf176cb4e903b4bc4d5e12b8bcfeaed392f5c51c44f0a4ace921",
+      "doc": "docs/168_PLAN_005_DECISION_CONTRACTS_AND_D44_DECISION_RECORD_v1.0.md",
+      "expected_status": "accepted_prefreeze",
+      "actual_status": "accepted_prefreeze",
+      "freeze_authorized": false,
+      "reviewer_conversation_ids": [
+        "039e98accfc094200bbb82effa44d9d2"
+      ]
+    },
+    {
+      "gate": "PLAN-006",
+      "artifact": "planning/plan-006-capability-d42-adoption.v1.0.json",
+      "artifact_sha256": "e23cfe855b0fdcacf7db8a06bb48768bb31043b03f6814b79264216a24ed54eb",
+      "doc": "docs/167_PLAN_006_CAPABILITY_PROBES_AND_D42_DECISION_RECORD_v1.0.md",
+      "expected_status": "accepted_with_phase_bounds",
+      "actual_status": "accepted_with_phase_bounds",
+      "freeze_authorized": false,
+      "reviewer_conversation_ids": [
+        "87b3ded22c334a0aa5580930be2fa100"
+      ]
+    },
+    {
+      "gate": "PLAN-007",
+      "artifact": "planning/adopted-verification-contracts.v1.0.json",
+      "artifact_sha256": "bb2e3ea3bc87d586c01c30b71db8b6f83233785d3375701c22a5ae586c2f32f8",
+      "doc": "docs/169_PLAN_007_VERIFICATION_REGISTRY_AND_CASE_CONTRACTS_v1.0.md",
+      "expected_status": "accepted_prefreeze",
+      "actual_status": "accepted_prefreeze",
+      "freeze_authorized": false,
+      "reviewer_conversation_ids": [
+        "4f769d11608db3bc8744801eb30b03c7"
+      ]
+    },
+    {
+      "gate": "PLAN-008",
+      "artifact": "planning/adopted-execution-graph-and-m0-m1-entry.v1.0.json",
+      "artifact_sha256": "132500b9da616d0e80e7724fd330472fc208ccefe175cf86ac35e37b8d2ef058",
+      "doc": "docs/170_PLAN_008_EXECUTABLE_DAG_AND_M0_M1_ENTRY_v1.0.md",
+      "expected_status": "accepted_prefreeze",
+      "actual_status": "accepted_prefreeze",
+      "freeze_authorized": false,
+      "reviewer_conversation_ids": [
+        "827c84e6acc7231c5a8f7ac1f59b78f9"
+      ]
+    },
+    {
+      "gate": "PLAN-009",
+      "artifact": "planning/plan-009-autonomy-trials.v1.0.json",
+      "artifact_sha256": "967ca63ee370b2e570e1d80560779f3c6e7d8bc3961ab18a3416eb0384679349",
+      "doc": "docs/171_PLAN_009_FRESH_AGENT_AUTONOMY_TRIALS_v1.0.md",
+      "expected_status": "accepted_prefreeze",
+      "actual_status": "accepted_prefreeze",
+      "freeze_authorized": false,
+      "reviewer_conversation_ids": [
+        "50012d47ab637876fe4d99e254341be7"
+      ]
+    }
+  ],
+  "scope_and_decisions_summary": {
+    "adopted_requirements": 173,
+    "decisions_total": 44,
+    "prefreeze_resolved": 5,
+    "postfreeze_contract_frozen_unselected": 37,
+    "deferred_post_1_0": 1,
+    "class_x_external_gated": 1,
+    "prefreeze_decisions": [
+      {
+        "id": "D-35",
+        "question": "Creative identity",
+        "selected_value": "A",
+        "value_accepted": true,
+        "contract_accepted": true,
+        "bundle_file": "planning/evidence/plan-case-06/d35-verified-bundle.v1.0.json",
+        "verified_bundle_sha256": "452ba6b51d54168399953401783fdeae673645698c65fb60922601737ac4db09"
+      },
+      {
+        "id": "D-36",
+        "question": "Full release scope",
+        "selected_value": "BASE",
+        "value_accepted": true,
+        "contract_accepted": true,
+        "bundle_file": "planning/plan-004-scope-localization-economy.v1.0.json",
+        "verified_bundle_sha256": "4d7bd6c6d4e2838cdbe2fe1bead3b526a932b364f23e61a5215f9656e94201e3"
+      },
+      {
+        "id": "D-42",
+        "question": "AI toolchain/resource envelope",
+        "selected_value": "LOCAL_CONNECTED",
+        "value_accepted": true,
+        "contract_accepted": true,
+        "bundle_file": "planning/evidence/plan-case-05/d42-verified-bundle.v1.0.json",
+        "verified_bundle_sha256": "1d4295b9b664546c4676d3f7a413e0562d947bffd0aca3b8550e24429cdd4d9a"
+      },
+      {
+        "id": "D-43",
+        "question": "Languages and localization",
+        "selected_value": "EN",
+        "value_accepted": true,
+        "contract_accepted": true,
+        "bundle_file": "planning/plan-004-scope-localization-economy.v1.0.json",
+        "verified_bundle_sha256": "4d7bd6c6d4e2838cdbe2fe1bead3b526a932b364f23e61a5215f9656e94201e3"
+      },
+      {
+        "id": "D-44",
+        "question": "Plan format and validation",
+        "selected_value": "JSON_MD",
+        "value_accepted": true,
+        "contract_accepted": true,
+        "bundle_file": "planning/evidence/plan-008-d44/d44-verified-bundle.v1.0.json",
+        "verified_bundle_sha256": "1e3ca2590927e829195f72e9b45b54fb9f228f5530e7f0b08e803a51bb77bb04"
+      }
+    ]
+  },
+  "verification_and_dag_summary": {
+    "test_families": 41,
+    "verification_cases": 126,
+    "work_packages": 86,
+    "normalized_outputs": 211,
+    "obligation_packet_rows": 1086,
+    "deep_graph_nodes": 813,
+    "deep_graph_edges": 1782,
+    "ready_before_freeze": 0,
+    "active_write_leases": 0,
+    "accepted_outputs": 0
+  },
+  "pa03_workstation_disclosure": {
+    "phase_bounded_capabilities": [
+      {
+        "id": "CAP-04",
+        "blocked_until_workstation_probe": [
+          "WP-102",
+          "WP-103",
+          "G-M5"
+        ],
+        "reason": "Linux VM lacks /dev/dri hardware GPU; Mesa llvmpipe software GLES3 framebuffer + godot3-server passed only"
+      },
+      {
+        "id": "CAP-12",
+        "blocked_until_workstation_probe": [
+          "G-M5",
+          "G-M10"
+        ],
+        "reason": "Synthetic 3,000-tick VM server timings measured; hardware GPU FPS and 24h soak require reference workstation"
+      },
+      {
+        "id": "CAP-15",
+        "blocked_until_workstation_probe": [
+          "G-M10",
+          "G-1.0"
+        ],
+        "reason": "Linux server install/backup/rollback/uninstall passed 3/3; native Windows installer requires Director Windows workstation"
+      }
+    ],
+    "optional_windows_probe_command": "node planning/tools/run-workstation-probes.mjs --write",
+    "target_windows_workstation_path": "C:\\WPAI\\Software\\Wild_fusion",
+    "note": "Headless Linux VM verified 12/16 capabilities empirically; physical discrete GPU / 24h soak / Windows native installer remain explicitly PA-03 bounded until Director workstation execution or M5/M10 entry."
+  },
+  "prefreeze_runtime_hygiene": {
+    "unexpected_root_entries": [],
+    "runtime_code_files": [],
+    "clean_prefreeze_repo": true
+  },
+  "independent_review": {
+    "review_id": "PF-10-B",
+    "reviewer_conversation_id": "1ed52c03f071b5921230ff6d42b80f32",
+    "verdict": "ready_for_director_freeze_signoff"
+  }
+}

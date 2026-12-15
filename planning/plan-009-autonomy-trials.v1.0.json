@@ -4,7 +4,7 @@
   "case_id": "PLAN-CASE-01",
   "work_id": "PF-09-A",
   "review_id": "PF-09-B",
-  "status": "candidate_pending_PF_09_B_review",
+  "status": "accepted_prefreeze",
   "source_pins": {
     "trial_packets_v1_0_sha256": "3ae0b4cebe097920a787925878447262b4c7b5d5ea018e13f7d75b25d1fd6f11",
     "adopted_decision_contracts_v1_0_sha256": "c16c1041a0ffcf176cb4e903b4bc4d5e12b8bcfeaed392f5c51c44f0a4ace921",
@@ -97,8 +97,8 @@
   ],
   "independent_review": {
     "review_id": "PF-09-B",
-    "reviewer_conversation_id": null,
-    "verdict": "pending"
+    "reviewer_conversation_id": "50012d47ab637876fe4d99e254341be7",
+    "verdict": "accepted_prefreeze"
   },
   "freeze_authorized": false
 }
