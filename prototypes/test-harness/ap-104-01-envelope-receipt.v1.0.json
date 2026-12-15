@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-104",
+  "slice_id": "AP-104-01",
+  "work_id": "AP-104-01-A",
+  "review_id": "AP-104-01-B",
+  "integration_id": "AP-104-01-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "prototypes/test-harness/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-104-01/"
+  ],
+  "execution_baseline": "cf0b9e72c60f19c2fd2f038f018dd69897d10c82",
+  "predecessor_acceptance": {
+    "path": "build/wp-101-completion-acceptance.v1.0.json",
+    "sha256": "97631901621dee8dc4fe6c9636d209d2a39c4eb3ee74cd115ca6769d768671e4",
+    "accept_wp_101_status": "accepted"
+  },
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "cf0b9e72c60f19c2fd2f038f018dd69897d10c82",
+    "adapter_path": "prototypes/test-harness/verify-ap-104-01-envelope.mjs",
+    "runner_path": "prototypes/test-harness/scenario-runner.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/test-harness/verify-ap-104-01-envelope.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 120000,
+    "input_hashes": {
+      "prototypes/test-harness/scenario-runner.mjs": "0b39b663c248c424062979180f16852d2f58989b248fa8de6dc9657958085f23",
+      "prototypes/test-harness/negative-fixtures.v1.0.json": "d04bf258756a208008a9beeabd13449bc3b8785b36a3feedcecfb1ec5ca04a4b",
+      "build/wp-101-completion-acceptance.v1.0.json": "97631901621dee8dc4fe6c9636d209d2a39c4eb3ee74cd115ca6769d768671e4"
+    },
+    "expected_positive": "Dual scenario-runner executions produce identical envelope_sha256 and log_sha256 at schema_valid_fixture_only; 8/8 negative fixtures rejected",
+    "expected_negative": "Stale hash, missing log, self-review, skipped mandatory case, superseded baseline, undeclared env, runtime promotion, or unaccepted WP-101 fails"
+  },
+  "outputs_bound": [
+    {
+      "id": "WP-104/OUT-01",
+      "path": "prototypes/test-harness/scenario-runner.mjs",
+      "sha256": "0b39b663c248c424062979180f16852d2f58989b248fa8de6dc9657958085f23",
+      "status": "independently_reviewed"
+    },
+    {
+      "id": "WP-104/OUT-02",
+      "path": "prototypes/test-harness/negative-fixtures.v1.0.json",
+      "sha256": "d04bf258756a208008a9beeabd13449bc3b8785b36a3feedcecfb1ec5ca04a4b",
+      "fixture_count": 8,
+      "status": "independently_reviewed"
+    }
+  ],
+  "dual_envelope_capture": {
+    "scenario_id": "PLAN-CASE-03-ENVELOPE-FIXTURE",
+    "evidence_level": "schema_valid_fixture_only",
+    "runtime_promotion_allowed": false,
+    "seed": 10401,
+    "ticks": 120,
+    "binary_sha256": "f1f656e0fe27631810d25c6883d9afa1be94415a6d99f2f92df072bb44acb8a6",
+    "log_sha256": "eeaa19930ff220dd8e309a3f4e0cb6d096a20012f04b6de85969e6d2e0f29b45",
+    "envelope_sha256": "5230e1cd1a377a2e8dcb34f447af91cefde9b0f9779e52d56f71bedffb30261a",
+    "metrics": {
+      "probe": "wf-headless-server-probe",
+      "seed": 10401,
+      "ticks": 120,
+      "stockpile_milli": 24998,
+      "power_budget_milli": 6249,
+      "checksum": 1797909449772011000,
+      "display_required": false,
+      "gpu_required": false,
+      "status": "ok",
+      "log_lines": 1,
+      "stdout_bytes": 202,
+      "stderr_bytes": 0
+    }
+  },
+  "independent_review": {
+    "review_id": "AP-104-01-B",
+    "reviewer_conversation_id": "aa13f39e0df1e1542ecc2f3b06386f25",
+    "verdict": "independently_reviewed"
+  }
+}

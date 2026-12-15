@@ -1,0 +1,83 @@
+{
+  "tool": "verify-ap-104-01-envelope.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "cf0b9e72c60f19c2fd2f038f018dd69897d10c82",
+    "remote_head_sha": "cf0b9e72c60f19c2fd2f038f018dd69897d10c82",
+    "ancestry_verified": true
+  },
+  "dual_envelope_capture": {
+    "scenario_id": "PLAN-CASE-03-ENVELOPE-FIXTURE",
+    "evidence_level": "schema_valid_fixture_only",
+    "runtime_promotion_allowed": false,
+    "seed": 10401,
+    "ticks": 120,
+    "binary_sha256": "f1f656e0fe27631810d25c6883d9afa1be94415a6d99f2f92df072bb44acb8a6",
+    "log_sha256": "eeaa19930ff220dd8e309a3f4e0cb6d096a20012f04b6de85969e6d2e0f29b45",
+    "envelope_sha256": "5230e1cd1a377a2e8dcb34f447af91cefde9b0f9779e52d56f71bedffb30261a",
+    "metrics": {
+      "probe": "wf-headless-server-probe",
+      "seed": 10401,
+      "ticks": 120,
+      "stockpile_milli": 24998,
+      "power_budget_milli": 6249,
+      "checksum": 1797909449772011000,
+      "display_required": false,
+      "gpu_required": false,
+      "status": "ok",
+      "log_lines": 1,
+      "stdout_bytes": 202,
+      "stderr_bytes": 0
+    }
+  },
+  "runner_elapsed_ms": 841,
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "stale_hash_rejected",
+        "detected": true,
+        "reason": "stale_input_or_binary_hash:build/wp-101-completion-acceptance.v1.0.json"
+      },
+      {
+        "id": "missing_log_rejected",
+        "detected": true,
+        "reason": "missing_or_corrupt_capture_log"
+      },
+      {
+        "id": "self_review_rejected",
+        "detected": true,
+        "reason": "self_review_or_missing_reviewer"
+      },
+      {
+        "id": "skipped_mandatory_case_rejected",
+        "detected": true,
+        "reason": "skipped_or_missing_mandatory_case:skipped"
+      },
+      {
+        "id": "superseded_baseline_rejected",
+        "detected": true,
+        "reason": "superseded_or_non_ancestor_baseline:marked_superseded"
+      },
+      {
+        "id": "undeclared_env_rejected",
+        "detected": true,
+        "reason": "undeclared_host_or_display_env"
+      },
+      {
+        "id": "schema_to_runtime_promotion_rejected",
+        "detected": true,
+        "reason": "illegal_schema_to_runtime_promotion:claimed_passed_in_runtime"
+      },
+      {
+        "id": "unaccepted_wp101_predecessor_rejected",
+        "detected": true,
+        "reason": "wp101_not_accepted_for_wp104"
+      }
+    ]
+  }
+}

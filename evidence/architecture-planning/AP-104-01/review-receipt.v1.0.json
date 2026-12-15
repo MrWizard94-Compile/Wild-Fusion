@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-104",
+  "slice_id": "AP-104-01",
+  "review_id": "AP-104-01-B",
+  "integration_id": "AP-104-01-C",
+  "reviewer_conversation_id": "aa13f39e0df1e1542ecc2f3b06386f25",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-15T05:38:45Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/test-harness/scenario-runner.mjs": "0b39b663c248c424062979180f16852d2f58989b248fa8de6dc9657958085f23",
+    "prototypes/test-harness/negative-fixtures.v1.0.json": "d04bf258756a208008a9beeabd13449bc3b8785b36a3feedcecfb1ec5ca04a4b",
+    "prototypes/test-harness/verify-ap-104-01-envelope.mjs": "84cf47e3d4a4e90642c5a36fd980d62abcb09726faf3b55f7cca1bd9f1730b99",
+    "prototypes/test-harness/ap-104-01-envelope-receipt.v1.0.json": "be2d2c25d685250963f654ce9a3e87537e317dc3208b17127741d81495c2f2ec"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/test-harness/ap-104-01-envelope-receipt.v1.0.json": "929a950fbf683d4bfe3c6fe966ebfc10faa8aa637539af733d9c191471f99e7d"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-104-01/verifier-output.json",
+  "raw_verifier_output_sha256": "d4f999ebd1f9ef7c4cfd06f6c97b006f97db23fa1995fea9cede4a2a70a10f68",
+  "summary": "Strict read-only AP-104-01-B audit verified exact parity, ENTER:WP-104 unlock via ACCEPT:WP-101, dual deterministic scenario-runner captures (binary_sha256 f1f656e0..., log_sha256 eeaa1993..., envelope_sha256 5230e1cd...), strict schema_valid_fixture_only separation, 8/8 negative controls rejected, and 0 modified prior files.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-104-01-B (conversation_id: aa13f39e0df1e1542ecc2f3b06386f25)\nEnvelope SHA-256: 5230e1cd1a377a2e8dcb34f447af91cefde9b0f9779e52d56f71bedffb30261a; Log SHA-256: eeaa19930ff220dd8e309a3f4e0cb6d096a20012f04b6de85969e6d2e0f29b45; negative_controls: 8/8."
+}

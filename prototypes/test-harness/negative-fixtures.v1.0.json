@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-104",
+  "output_id": "WP-104/OUT-02",
+  "slice_id": "AP-104-01",
+  "milestone": "M1",
+  "purpose": "Canonical negative fixture catalog verifying fail-closed rejection of tampered, incomplete, self-reviewed, superseded, or improperly promoted evidence envelopes and schema records.",
+  "negative_fixtures": [
+    {
+      "id": "stale_hash_rejected",
+      "category": "integrity",
+      "expected_error": "stale_input_or_binary_hash",
+      "description": "Tampered binary_sha256 or input_hashes fails hash verification."
+    },
+    {
+      "id": "missing_log_rejected",
+      "category": "completeness",
+      "expected_error": "missing_or_corrupt_capture_log",
+      "description": "Missing stdout_raw or mismatched log_sha256 fails evidence capture check."
+    },
+    {
+      "id": "self_review_rejected",
+      "category": "independence",
+      "expected_error": "self_review_or_missing_reviewer",
+      "description": "Missing reviewer conversation ID or reviewer === work_id fails R-003 separation."
+    },
+    {
+      "id": "skipped_mandatory_case_rejected",
+      "category": "completeness",
+      "expected_error": "skipped_or_missing_mandatory_case",
+      "description": "Mandatory local case skipped or missing non-PASS verdict fails gate acceptance."
+    },
+    {
+      "id": "superseded_baseline_rejected",
+      "category": "lineage",
+      "expected_error": "superseded_or_non_ancestor_baseline",
+      "description": "Superseded or non-ancestor execution_baseline fails git merge-base ancestry."
+    },
+    {
+      "id": "undeclared_env_rejected",
+      "category": "reproducibility",
+      "expected_error": "undeclared_host_or_display_env",
+      "description": "Missing host fingerprint or display_stripped !== true fails determinism boundary."
+    },
+    {
+      "id": "schema_to_runtime_promotion_rejected",
+      "category": "honest_status",
+      "expected_error": "illegal_schema_to_runtime_promotion",
+      "description": "Schema-valid fixture attempting to declare passed_in_runtime or runtime_promotion_allowed === true is rejected."
+    },
+    {
+      "id": "unaccepted_wp101_predecessor_rejected",
+      "category": "dependencies",
+      "expected_error": "wp101_not_accepted_for_wp104",
+      "description": "WP-104 cannot enter or close unless ACCEPT:WP-101 is accepted."
+    }
+  ]
+}
