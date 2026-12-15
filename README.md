@@ -1,6 +1,6 @@
 # Wild Fusion
 
-**Current production state (`M1` Partial Progress — `WP-101` & `WP-104` Accepted; `WP-102`, `WP-103` & `G-M1` Blocked on `PA-03` GPU Probe):** [Milestone M1 Progress & PA-03 Blocker](docs/175_M1_WP101_WP104_COMPLETION_AND_PA03_BLOCKER_v1.0.md) · [Milestone M0 / WP-000 Activation Record](docs/174_M0_WP000_FREEZE_ACTIVATION_AND_PRODUCTION_AUTHORIZATION_v1.0.md) · [Frozen v0.53 baseline](docs/173_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.47.md) · [Pinned manifest v0.53](planning/current-baseline.v0.53.json). Director `PLAN-010` freeze accepted (`external_spend_usd = 0`, `public_release_authorized = false`, `PA-03` workstation GPU bounds active).
+**Current production state (`M1` Complete — `ACCEPT:G-M1`, Unlocking `M2` Pending Director Approval):** [Milestone M1 Complete (`WP-101`–`WP-104` & `G-M1`)](docs/176_M1_COMPLETE_WP102_WP103_GM1_PROVISIONAL_CONTINUATION_v1.0.md) · [M1 Partial Progress & PA-03 Record](docs/175_M1_WP101_WP104_COMPLETION_AND_PA03_BLOCKER_v1.0.md) · [Milestone M0 / WP-000 Activation Record](docs/174_M0_WP000_FREEZE_ACTIVATION_AND_PRODUCTION_AUTHORIZATION_v1.0.md) · [Frozen v0.53 baseline](docs/173_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.47.md) · [Pinned manifest v0.53](planning/current-baseline.v0.53.json). Director `PLAN-010` freeze accepted (`external_spend_usd = 0`, `public_release_authorized = false`; provisional `BEVY 0.20.1` / `GODOT 3.5.2` fallback routed to `M2`; `D-01`/`D-37` at `M5`, `D-39` Class `X` at `M11` unlocked).
 
 
 

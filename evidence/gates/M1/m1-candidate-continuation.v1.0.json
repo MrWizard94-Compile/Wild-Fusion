@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "gate": "G-M1",
+  "slice_id": "AP-G-M1-02",
+  "output_id": "G-M1/OUT-01",
+  "deliverable": "M1 evidence and accepted next-stage candidate",
+  "milestone": "M1",
+  "next_milestone": "M2",
+  "activation_id": "WF-M0-ACT-88ec528c",
+  "hard_gate_status": {
+    "WP-000": {
+      "cases": ["PLAN-CASE-02", "PLAN-CASE-04"],
+      "verdict": "PASS",
+      "acceptance_status": "accepted"
+    },
+    "WP-101": {
+      "cases": ["POT-00"],
+      "verdict": "PASS",
+      "acceptance_status": "accepted"
+    },
+    "WP-104": {
+      "cases": ["PLAN-CASE-03"],
+      "verdict": "PASS",
+      "acceptance_status": "accepted"
+    },
+    "WP-103": {
+      "cases": ["POT-07"],
+      "verdict": "PASS",
+      "acceptance_status": "accepted"
+    },
+    "WP-102": {
+      "cases": ["POT-01"],
+      "verdict": "PASS",
+      "acceptance_status": "accepted"
+    },
+    "PA-03": {
+      "status": "hardware_gpu_verified_on_workstation_timing_carried_to_M5",
+      "receipt_path": "evidence/gates/M1/workstation-probe-receipt.json",
+      "receipt_sha256": "c6e32530019b0fa57b4fe71c23afec891625cf9248994ce45c4a9354be4a2e1b",
+      "hostname": "MrWizard94",
+      "adapter": "NVIDIA GeForce GTX 1660 Ti",
+      "driver_version": "32.0.16.2147"
+    }
+  },
+  "provisional_continuation_route": {
+    "scope": "M2_experiments_only",
+    "primary_candidate": {
+      "candidate_id": "BEVY",
+      "version": "0.20.1",
+      "status": "provisional_primary_candidate_for_M2"
+    },
+    "fallback_candidate": {
+      "candidate_id": "GODOT",
+      "version": "3.5.2.stable.custom_build",
+      "status": "provisional_fallback_candidate"
+    },
+    "d01_final_selection_locked": false,
+    "silent_final_engine_lock": false,
+    "d01_target_milestone": "M5",
+    "d37_final_selection_locked": false,
+    "d37_target_milestone": "M5",
+    "d39_final_selection_locked": false,
+    "d39_target_milestone": "M11"
+  },
+  "rejected_or_blocked_alternatives": [
+    {
+      "candidate_id": "UNREAL",
+      "version": "unavailable_in_local_connected_env",
+      "disposition": "blocked_unavailable_in_local_env",
+      "hard_gate_failed": true,
+      "aggregate_override_attempted": false,
+      "reentry_rule": "May only be re-evaluated prior to D-01 selection at M5 if Director provisions a pinned UE5 SDK and headless server toolchain within project governance."
+    }
+  ],
+  "explicit_capability_blockers_and_carry_forward": {
+    "ci_vm_renderer_disclosure": "vm_software_rasterizer",
+    "cap_04_hardware_gpu_timing": {
+      "status": "carried_forward_to_M5",
+      "target_milestone": "M5",
+      "device": "NVIDIA GeForce GTX 1660 Ti (MrWizard94)"
+    },
+    "cap_12_gpu_soak": {
+      "status": "carried_forward_to_M5",
+      "target_milestone": "M5",
+      "device": "NVIDIA GeForce GTX 1660 Ti (MrWizard94)"
+    },
+    "cap_15_windows_install_smoke": {
+      "status": "carried_forward_to_M10_M11",
+      "target_milestones": ["M10", "M11"],
+      "os_verified": "win32 (MrWizard94)"
+    },
+    "workstation_missing_authoring_tools": [
+      "blender",
+      "ffmpeg",
+      "sox"
+    ],
+    "workstation_tool_gap_impact": "Non-blocking for M2 headless Rust/Bevy simulation work; optional Windows installation needed only if Director executes local Blender/ffmpeg/sox authoring outside cloud CI.",
+    "cap_16_external_release": {
+      "status": "blocked",
+      "authority": "X",
+      "target_milestone": "M11"
+    },
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "decision_procedure": {
+    "policy": "hard_gate_disqualification_no_compensatory_override",
+    "unknown_threshold_or_missing_tool_policy": "inconclusive_or_block_never_pass",
+    "d01_lock_gate": "M5",
+    "no_compensatory_override_enforced": true
+  },
+  "bounded_fallback_policy": {
+    "trigger_conditions": [
+      "Bevy 0.20.1 / Lightyear vertical-slice networking or factory determinacy soak fails a hard gate in M2-M5",
+      "Bevy headless server leaks windowing/GPU initialization or fails offline deterministic build checks",
+      "GTX 1660 Ti M5 hardware frame-time budget exceeds target while Godot 3.5.2 meets budget"
+    ],
+    "fallback_action": "Switch M2-M5 experimental track to provisional GODOT 3.5.2.stable.custom_build comparator or halt milestone gate progression for explicit Director ADR review prior to M5 D-01 selection.",
+    "fallback_target_candidate": "GODOT"
+  },
+  "m2_entry_authorization_policy": {
+    "m1_gate_ready_for_m2": true,
+    "m2_execution_requires_director_approval": true,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  }
+}

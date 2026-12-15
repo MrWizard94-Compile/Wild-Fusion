@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M1",
+  "milestone": "M1",
+  "role": "coordinator_gate",
+  "status": "accepted",
+  "activation_id": "WF-M0-ACT-88ec528c",
+  "pa03_workstation_unlock_commit": "ba07ad5e5e2588b841014b7843847c33fdff6447",
+  "pa03_workstation_receipt": "evidence/gates/M1/workstation-probe-receipt.json",
+  "pa03_workstation_receipt_sha256": "c6e32530019b0fa57b4fe71c23afec891625cf9248994ce45c4a9354be4a2e1b",
+  "predecessor_acceptances": [
+    {
+      "work_package": "WP-000",
+      "path": "production/governance/wp-000-completion-acceptance.v1.0.json",
+      "sha256": "35cbb5239d1023ddc358e1e5bb004af06c404ab7552452747f9dd6ff2a41a1bc"
+    },
+    {
+      "work_package": "WP-101",
+      "path": "build/wp-101-completion-acceptance.v1.0.json",
+      "sha256": "97631901621dee8dc4fe6c9636d209d2a39c4eb3ee74cd115ca6769d768671e4"
+    },
+    {
+      "work_package": "WP-104",
+      "path": "prototypes/test-harness/wp-104-completion-acceptance.v1.0.json",
+      "sha256": "ee33c238952196aca3cff97846a19e7f5d689c3b790af1edad1a0355c7357b31"
+    },
+    {
+      "work_package": "WP-103",
+      "path": "prototypes/assets/wp-103-completion-acceptance.v1.0.json",
+      "sha256": "e6d7d55ddd4218a62d7f97d4834b5cc63c54e5a1a3993593c74faefb0f78ef80"
+    },
+    {
+      "work_package": "WP-102",
+      "path": "prototypes/engine/wp-102-completion-acceptance.v1.0.json",
+      "sha256": "6b2ec81fe03089cc2a3d9657cdca948be377dc7c96dfd73ccc9f1ec948b74b81"
+    }
+  ],
+  "slice_integrations": {
+    "AP-G-M1-01-C": {
+      "status": "accepted",
+      "commit_sha": "aee1839b1a8e08977fb79c6605bdf732665f79db",
+      "work_id": "AP-G-M1-01-A",
+      "review_id": "AP-G-M1-01-B",
+      "reviewer_conversation_id": "726d628c29fe09b7ccf3a4dc4716a788",
+      "receipt": "evidence/gates/M1/ap-g-m1-01-bundle-receipt.v1.0.json",
+      "receipt_sha256": "e2693905d542a7f3d6ceda2ad309bb7c697cba8da3a5875af7517cdbbb26c430",
+      "review_receipt": "evidence/architecture-planning/AP-G-M1-01/review-receipt.v1.0.json"
+    },
+    "AP-G-M1-02-C": {
+      "status": "accepted",
+      "work_id": "AP-G-M1-02-A",
+      "review_id": "AP-G-M1-02-B",
+      "reviewer_conversation_id": "e553aa7b5b16c434e706f2d177720293",
+      "base_commit_sha": "aee1839b1a8e08977fb79c6605bdf732665f79db",
+      "receipt": "evidence/gates/M1/ap-g-m1-02-continuation-receipt.v1.0.json",
+      "receipt_sha256": "620c5243413fe28dc74c4f364b5203b214d90018d63f1d620a72e96bd4033d63",
+      "review_receipt": "evidence/architecture-planning/AP-G-M1-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_g_m1": {
+    "id": "CLOSE:G-M1",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "G-M1/OUT-01",
+        "statement": "M1 evidence and accepted next-stage candidate",
+        "path": "evidence/gates/M1/m1-candidate-continuation.v1.0.json",
+        "sha256": "d9aed0af46974893ffa73a9a4c1c2e0b1740eebd85c06aea4ab71d6897384c3f",
+        "verdict": "PASS"
+      }
+    ],
+    "mandatory_cases_closed": [
+      "PLAN-CASE-02",
+      "PLAN-CASE-04",
+      "POT-00",
+      "PLAN-CASE-03",
+      "POT-07",
+      "POT-01"
+    ],
+    "decision_boundaries": {
+      "D-01": { "value_accepted": false, "selection_value": null, "target_milestone": "M5" },
+      "D-37": { "value_accepted": false, "selection_value": null, "target_milestone": "M5" },
+      "D-39": { "value_accepted": false, "selection_value": null, "target_milestone": "M11" }
+    }
+  },
+  "accept_g_m1": {
+    "id": "ACCEPT:G-M1",
+    "status": "accepted",
+    "provisional_primary_candidate": "BEVY",
+    "provisional_primary_version": "0.20.1",
+    "provisional_fallback_candidate": "GODOT",
+    "provisional_fallback_version": "3.5.2.stable.custom_build",
+    "unreal_status": "blocked_unavailable_in_local_env",
+    "d01_final_selection_locked": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked",
+    "next_milestone": "M2",
+    "unlocks": [
+      "M2"
+    ],
+    "m2_execution_requires_director_approval": true
+  }
+}

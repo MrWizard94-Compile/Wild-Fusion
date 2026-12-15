@@ -1,0 +1,68 @@
+{
+  "tool": "verify-ap-g-m1-02-continuation.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "aee1839b1a8e08977fb79c6605bdf732665f79db",
+    "remote_head_sha": "aee1839b1a8e08977fb79c6605bdf732665f79db",
+    "ancestry_verified": true
+  },
+  "continuation_summary": {
+    "m1_gate_ready_for_m2": true,
+    "m2_execution_requires_director_approval": true,
+    "provisional_primary_candidate": "BEVY",
+    "provisional_fallback_candidate": "GODOT",
+    "unreal_status": "blocked_unavailable_in_local_env",
+    "d01_final_selection_locked": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "unreviewed_ap_g_m1_01_rejected",
+        "detected": true,
+        "reason": "unreviewed_ap_g_m1_01"
+      },
+      {
+        "id": "silent_final_engine_lock_rejected",
+        "detected": true,
+        "reason": "silent_or_premature_final_engine_lock"
+      },
+      {
+        "id": "premature_d01_registry_lock_rejected",
+        "detected": true,
+        "reason": "premature_or_corrupt_registry_lock:D-01"
+      },
+      {
+        "id": "unknown_threshold_passed_rejected",
+        "detected": true,
+        "reason": "weakened_unknown_threshold_or_override_policy"
+      },
+      {
+        "id": "omitted_unreal_blocker_or_override_rejected",
+        "detected": true,
+        "reason": "omitted_or_overridden_unreal_blocker"
+      },
+      {
+        "id": "missing_bounded_fallback_policy_rejected",
+        "detected": true,
+        "reason": "missing_bounded_fallback_policy"
+      },
+      {
+        "id": "missing_pa03_carry_forward_or_tool_gaps_rejected",
+        "detected": true,
+        "reason": "missing_pa03_carry_forward_or_tool_gaps"
+      },
+      {
+        "id": "nonzero_spend_or_public_release_rejected",
+        "detected": true,
+        "reason": "unauthorized_spend_release_or_m2_bypass"
+      }
+    ]
+  }
+}

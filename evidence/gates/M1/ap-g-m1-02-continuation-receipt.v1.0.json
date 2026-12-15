@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M1",
+  "slice_id": "AP-G-M1-02",
+  "work_id": "AP-G-M1-02-A",
+  "review_id": "AP-G-M1-02-B",
+  "integration_id": "AP-G-M1-02-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "evidence/gates/M1/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-G-M1-02/"
+  ],
+  "execution_baseline": "aee1839b1a8e08977fb79c6605bdf732665f79db",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "aee1839b1a8e08977fb79c6605bdf732665f79db",
+    "adapter_path": "evidence/gates/M1/verify-ap-g-m1-02-continuation.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "evidence/gates/M1/verify-ap-g-m1-02-continuation.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 60000,
+    "input_hashes": {
+      "evidence/gates/M1/m1-candidate-continuation.v1.0.json": "d9aed0af46974893ffa73a9a4c1c2e0b1740eebd85c06aea4ab71d6897384c3f",
+      "evidence/gates/M1/ap-g-m1-01-bundle-receipt.v1.0.json": "e2693905d542a7f3d6ceda2ad309bb7c697cba8da3a5875af7517cdbbb26c430",
+      "evidence/gates/M1/m1-gate-matrix.v1.0.json": "96bea845d11b2a05fcc5826bc5ae2c45c2587a6c27c4b6da295bbb50578b39f8",
+      "evidence/gates/M1/workstation-probe-receipt.json": "990cb0d776f45ca91656a0bfe8fbad83505fca3156e727e3b1560d2dc3691e14"
+    },
+    "expected_positive": "AP-G-M1-01 validated, G-M1/OUT-01 routes provisional BEVY 0.20.1 / GODOT 3.5.2 fallback to M2 with D-01/D-37/D-39 unlocked, Unreal blocked honestly, PA-03 carry-forward + workstation tool gaps recorded, $0 spend, 8/8 negative controls rejected",
+    "expected_negative": "Unreviewed AP-G-M1-01, silent/premature D-01 lock, unknown threshold passed, omitted Unreal blocker, missing fallback policy, missing PA-03 carry-forward, or nonzero spend fails"
+  },
+  "outputs_bound": [
+    {
+      "id": "G-M1/OUT-01",
+      "path": "evidence/gates/M1/m1-candidate-continuation.v1.0.json",
+      "sha256": "d9aed0af46974893ffa73a9a4c1c2e0b1740eebd85c06aea4ab71d6897384c3f",
+      "status": "independently_reviewed"
+    }
+  ],
+  "continuation_summary": {
+    "m1_gate_ready_for_m2": true,
+    "m2_execution_requires_director_approval": true,
+    "provisional_primary_candidate": "BEVY",
+    "provisional_fallback_candidate": "GODOT",
+    "unreal_status": "blocked_unavailable_in_local_env",
+    "d01_final_selection_locked": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "independent_review": {
+    "review_id": "AP-G-M1-02-B",
+    "reviewer_conversation_id": "e553aa7b5b16c434e706f2d177720293",
+    "verdict": "independently_reviewed"
+  }
+}

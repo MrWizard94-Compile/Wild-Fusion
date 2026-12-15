@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M1",
+  "slice_id": "AP-G-M1-02",
+  "review_id": "AP-G-M1-02-B",
+  "integration_id": "AP-G-M1-02-C",
+  "reviewer_conversation_id": "e553aa7b5b16c434e706f2d177720293",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-15T11:19:00Z",
+  "pre_bind_candidate_sha256": {
+    "evidence/gates/M1/m1-candidate-continuation.v1.0.json": "d9aed0af46974893ffa73a9a4c1c2e0b1740eebd85c06aea4ab71d6897384c3f",
+    "evidence/gates/M1/verify-ap-g-m1-02-continuation.mjs": "e84e217e5d533c1df6d5255f37a0ae46449545b511b3dfbe0584752fd26e6d2a",
+    "evidence/gates/M1/ap-g-m1-02-continuation-receipt.v1.0.json": "16fa16ba172f09d983dfec4b01e48f46f4f3ae0041cdb67289b001bd336b3ad3"
+  },
+  "post_bind_candidate_sha256": {
+    "evidence/gates/M1/ap-g-m1-02-continuation-receipt.v1.0.json": "620c5243413fe28dc74c4f364b5203b214d90018d63f1d620a72e96bd4033d63"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-G-M1-02/verifier-output.json",
+  "raw_verifier_output_sha256": "0f3cc926a911578357dc4981351056b43721df22fe366563315aa5adf6ce57ae",
+  "summary": "Strict read-only AP-G-M1-02-B audit verified AP-G-M1-01 review & ancestry (aee1839...), G-M1/OUT-01 provisional M2 routing (BEVY 0.20.1 primary, GODOT 3.5.2 fallback, UNREAL blocked without compensatory override), D-01/D-37/D-39 unlocked, PA-03 GTX 1660 Ti carry-forward (CAP-04/12 to M5, CAP-15 to M10/11) and workstation tool gaps (blender, ffmpeg, sox), vm_software_rasterizer disclosure, CAP-16 blocked, $0 spend, 8/8 negative controls, 0 symlinks, 0 repo target dirs, and 0 modified prior files.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-G-M1-02-B (conversation_id: e553aa7b5b16c434e706f2d177720293)\nG-M1/OUT-01 verified OK; provisional BEVY/GODOT M2 routing without D-01 lock; Unreal blocked honestly; 8/8 negative controls; 0 symlinks; 0 modified prior files."
+}
