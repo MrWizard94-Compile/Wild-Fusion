@@ -1,6 +1,6 @@
 # Wild Fusion — Document order
 
-**Start here:** [Current candidate baseline v0.52](162_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.46.md) and [registry manifest](../planning/current-baseline.v0.52.json). No freeze.
+**Start here:** [Current baseline v0.53](173_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.47.md) and [registry manifest](../planning/current-baseline.v0.53.json). Awaiting Director `PLAN-010` freeze sign-off.
 
 
 
@@ -106,3 +106,7 @@ See 42–43 for capability requirements and draft production DAG. No production 
 ## Repair revision v0.52
 
 [Current candidate baseline](162_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.46.md) · [Termination audit](161_PLANNING_TERMINATION_AUDIT_AND_BOUNDED_FREEZE_CAMPAIGN_v0.1.md). Phase route validator syntax repaired; twenty-tool structural suite passes 20/20 standalone (single environment). All ten gates open.
+
+## Prefreeze closure baseline v0.53 (`PLAN-001`–`PLAN-010`)
+
+[Baseline v0.53](173_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.47.md) · [PLAN-010 freeze packet](172_PLAN_010_CONSOLIDATED_FREEZE_PACKET_AND_HANDOFF_v1.0.md) · [`163 PLAN-001`](163_PLAN_001_GOVERNANCE_RECONCILIATION_AND_TIMING_AMENDMENTS_v1.0.md) · [`164 PLAN-002`](164_PLAN_002_NORMATIVE_SOURCE_AUDIT_AND_APPLICABILITY_ADOPTION_v1.0.md) · [`165 PLAN-003`](165_PLAN_003_CREATIVE_IDENTITY_AND_D35_DECISION_RECORD_v1.0.md) · [`166 PLAN-004`](166_PLAN_004_RELEASE_SCOPE_LOCALIZATION_AND_ECONOMY_RULES_v1.0.md) · [`167 PLAN-006`](167_PLAN_006_CAPABILITY_PROBES_AND_D42_DECISION_RECORD_v1.0.md) · [`168 PLAN-005`](168_PLAN_005_DECISION_CONTRACTS_AND_D44_DECISION_RECORD_v1.0.md) · [`169 PLAN-007`](169_PLAN_007_VERIFICATION_REGISTRY_AND_CASE_CONTRACTS_v1.0.md) · [`170 PLAN-008`](170_PLAN_008_EXECUTABLE_DAG_AND_M0_M1_ENTRY_v1.0.md) · [`171 PLAN-009`](171_PLAN_009_FRESH_AGENT_AUTONOMY_TRIALS_v1.0.md). Gates `PLAN-001`–`PLAN-009` accepted (`PLAN-006` phase-bounded); `PLAN-010` ready for Director freeze sign-off (`freeze.accepted: false`).

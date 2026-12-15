@@ -1,6 +1,6 @@
 # Wild Fusion
 
-**Current planning entry point (v0.52):** [Candidate baseline and open gates](docs/162_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.46.md) · [Pinned registry manifest](planning/current-baseline.v0.52.json). Not a production freeze.
+**Current planning entry point (v0.53):** [Prefreeze baseline and PLAN-010 handoff](docs/173_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.47.md) · [Pinned registry manifest](planning/current-baseline.v0.53.json). Awaiting Director `PLAN-010` freeze sign-off.
 
 
 
@@ -376,3 +376,7 @@ Candidate definitions only; no production lock or implementation evidence.
 ## Repair revision v0.52
 
 [Current candidate baseline](docs/162_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.46.md) · [Termination audit](docs/161_PLANNING_TERMINATION_AUDIT_AND_BOUNDED_FREEZE_CAMPAIGN_v0.1.md). Phase route validator syntax repaired; twenty-tool structural suite passes 20/20 standalone (single environment). All ten gates open.
+
+## Prefreeze closure baseline v0.53 (`PLAN-001`–`PLAN-010`)
+
+[Current candidate baseline v0.53](docs/173_CURRENT_CANDIDATE_PLANNING_BASELINE_v0.47.md) · [Consolidated freeze packet](docs/172_PLAN_010_CONSOLIDATED_FREEZE_PACKET_AND_HANDOFF_v1.0.md) · [Governance (`PLAN-001`)](docs/163_PLAN_001_GOVERNANCE_RECONCILIATION_AND_TIMING_AMENDMENTS_v1.0.md) · [Source audit (`PLAN-002`)](docs/164_PLAN_002_NORMATIVE_SOURCE_AUDIT_AND_APPLICABILITY_ADOPTION_v1.0.md) · [Creative `D-35` (`PLAN-003`)](docs/165_PLAN_003_CREATIVE_IDENTITY_AND_D35_DECISION_RECORD_v1.0.md) · [Scope & localization `D-36`/`D-43` (`PLAN-004`)](docs/166_PLAN_004_RELEASE_SCOPE_LOCALIZATION_AND_ECONOMY_RULES_v1.0.md) · [Decisions & `D-44` (`PLAN-005`)](docs/168_PLAN_005_DECISION_CONTRACTS_AND_D44_DECISION_RECORD_v1.0.md) · [Capabilities & `D-42` (`PLAN-006`)](docs/167_PLAN_006_CAPABILITY_PROBES_AND_D42_DECISION_RECORD_v1.0.md) · [Verification (`PLAN-007`)](docs/169_PLAN_007_VERIFICATION_REGISTRY_AND_CASE_CONTRACTS_v1.0.md) · [DAG & `M0`/`M1` (`PLAN-008`)](docs/170_PLAN_008_EXECUTABLE_DAG_AND_M0_M1_ENTRY_v1.0.md) · [Autonomy trials (`PLAN-009`)](docs/171_PLAN_009_FRESH_AGENT_AUTONOMY_TRIALS_v1.0.md). Gates `PLAN-001`–`PLAN-009` closed (`PLAN-006` with `PA-03` workstation phase bounds); `PLAN-010` independently verified `ready_for_director_freeze_signoff` (`freeze.accepted: false`, `production_authorized: false`).
