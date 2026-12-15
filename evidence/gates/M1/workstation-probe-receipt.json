@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "tool": "planning/tools/run-workstation-probes.mjs",
+  "timestamp_utc": "2026-12-15T05:48:27.449Z",
+  "host": {
+    "hostname": "MrWizard94",
+    "platform": "win32",
+    "arch": "x64",
+    "cpus": 8,
+    "ram_gib": 47.88
+  },
+  "toolchain": {
+    "git": "git version 2.55.0.windows.3",
+    "node": "v25.6.0",
+    "python3": "Python 3.14.3",
+    "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+    "cargo": "cargo 1.97.1 (c980f4866 2026-06-30)",
+    "blender": "not_found",
+    "ffmpeg": "not_found",
+    "sox": "not_found"
+  },
+  "gpu_probe": {
+    "platform": "win32",
+    "probe": "Win32_VideoController",
+    "raw": {
+      "ok": true,
+      "stdout": "{\r\n    \"Name\":  \"NVIDIA GeForce GTX 1660 Ti\",\r\n    \"AdapterRAM\":  4293918720,\r\n    \"DriverVersion\":  \"32.0.16.2147\"\r\n}",
+      "stderr": ""
+    }
+  },
+  "physical_discrete_gpu_detected": true,
+  "native_windows_os_detected": true,
+  "pa03_gate_dispositions": {
+    "CAP_04_hardware_gpu": "workstation_gpu_detected_ready_for_M5_timing",
+    "CAP_12_gpu_soak": "workstation_gpu_detected_ready_for_benchmark",
+    "CAP_15_windows_install": "windows_os_verified"
+  },
+  "freeze_authorized": false,
+  "receipt_sha256": "c6e32530019b0fa57b4fe71c23afec891625cf9248994ce45c4a9354be4a2e1b"
+}
