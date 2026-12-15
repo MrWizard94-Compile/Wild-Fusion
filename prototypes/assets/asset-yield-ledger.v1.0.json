@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-103",
+  "output_id": "WP-103/OUT-02",
+  "slice_id": "AP-103-02",
+  "external_spend_usd": 0,
+  "unsupported_throughput_extrapolation": false,
+  "measurement_environment": {
+    "vm_os": "Linux x86_64",
+    "blender": "Blender 4.0.2",
+    "ffmpeg": "ffmpeg 6.1.1",
+    "sox": "SoX v14.4.2",
+    "python_pillow": "13.0.0"
+  },
+  "workstation_tool_gap": {
+    "workstation_host": "MrWizard94",
+    "pa03_receipt_sha256": "c6e32530019b0fa57b4fe71c23afec891625cf9248994ce45c4a9354be4a2e1b",
+    "missing_on_windows_workstation": [
+      "blender",
+      "ffmpeg",
+      "sox"
+    ],
+    "note": "Director Windows workstation (MrWizard94) reported blender, ffmpeg, and sox as not_found; pre-rendered GLB/WAV exports work directly, while local authoring requires installing Blender 4.0+, ffmpeg, and SoX on Windows."
+  },
+  "families": [
+    {
+      "family": "machine_and_structure",
+      "attempts_total": 3,
+      "accepted_count": 2,
+      "rejected_count": 1,
+      "first_pass_yield_ratio": 0.6667,
+      "repair_elapsed_ms": 1,
+      "post_repair_recheck_accepted": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "asset": "missing_socket_smelter.glb",
+          "outcome": "rejected_missing_socket",
+          "defect": "missing_required_node:socket_output",
+          "elapsed_ms": 2158.01,
+          "sha256": "96fe17ce5bf772eee74e064bfca6c563fd6a0b2ba4c7dad1a7ff2337a9a898cc"
+        },
+        {
+          "attempt": 2,
+          "asset": "modular_bay.glb",
+          "outcome": "accepted",
+          "elapsed_ms": 2134.43,
+          "sha256": "1eaefc58a40dbfeb57aaa941187f555ab2cb0f25d012478bead8b1e92859c78b"
+        },
+        {
+          "attempt": 3,
+          "asset": "machine_smelter.glb",
+          "outcome": "accepted",
+          "elapsed_ms": 2209.06,
+          "sha256": "de0aae4ee7b18fb3c9b5e3eadd92da0a47b6c3ff97685ae69247fd8df28cc5ab"
+        }
+      ]
+    },
+    {
+      "family": "character_rig_and_animation",
+      "attempts_total": 2,
+      "accepted_count": 2,
+      "rejected_count": 0,
+      "first_pass_yield_ratio": 1,
+      "repair_elapsed_ms": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "asset": "worker_rig.glb",
+          "outcome": "accepted",
+          "elapsed_ms": 2142.41,
+          "sha256": "ec4ee62f536ab15caed0a713f55a5dce2bcb526ac4481a878fd03bb06ea953fe"
+        },
+        {
+          "attempt": 2,
+          "asset": "worker_rig.glb",
+          "outcome": "accepted",
+          "elapsed_ms": 2058.14,
+          "sha256": "ec4ee62f536ab15caed0a713f55a5dce2bcb526ac4481a878fd03bb06ea953fe"
+        }
+      ]
+    },
+    {
+      "family": "ui_vector_and_raster",
+      "attempts_total": 2,
+      "accepted_count": 2,
+      "rejected_count": 0,
+      "first_pass_yield_ratio": 1,
+      "repair_elapsed_ms": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "asset": "hud_machine_card.png",
+          "outcome": "accepted",
+          "elapsed_ms": 554.96,
+          "sha256": "a80a8cbdb63797e75772ca5106c2a15afaa03f9c1b85ecfcaf71c7932b0519c0"
+        },
+        {
+          "attempt": 2,
+          "asset": "hud_machine_card.png",
+          "outcome": "accepted",
+          "elapsed_ms": 535.89,
+          "sha256": "a80a8cbdb63797e75772ca5106c2a15afaa03f9c1b85ecfcaf71c7932b0519c0"
+        }
+      ]
+    },
+    {
+      "family": "audio_stem_inspection",
+      "attempts_total": 2,
+      "accepted_count": 2,
+      "rejected_count": 0,
+      "first_pass_yield_ratio": 1,
+      "repair_elapsed_ms": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "asset": "smelter_loop.wav",
+          "outcome": "accepted",
+          "elapsed_ms": 6.6,
+          "sha256": "055054a74ee259d6d86b9afa01367159083373808ac48233c160d80d8574b92d"
+        },
+        {
+          "attempt": 2,
+          "asset": "smelter_loop.wav",
+          "outcome": "accepted",
+          "elapsed_ms": 6.16,
+          "sha256": "055054a74ee259d6d86b9afa01367159083373808ac48233c160d80d8574b92d"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "attempts_total": 9,
+    "accepted_total": 8,
+    "rejected_total": 1,
+    "overall_first_pass_yield_ratio": 0.8889
+  }
+}

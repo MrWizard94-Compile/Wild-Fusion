@@ -1,0 +1,80 @@
+{
+  "tool": "verify-ap-103-02-yield.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "a71fcba20a3ff5be98e687d97e4f78104d637c0a",
+    "remote_head_sha": "a71fcba20a3ff5be98e687d97e4f78104d637c0a",
+    "ancestry_verified": true
+  },
+  "pot_07": {
+    "id": "POT-07",
+    "family": "T-ASSET-QUALITY",
+    "owner_wp": "WP-103",
+    "verdict": "PASS",
+    "totals": {
+      "attempts_total": 9,
+      "accepted_total": 8,
+      "rejected_total": 1,
+      "overall_first_pass_yield_ratio": 0.8889
+    },
+    "live_reexport_node_count": 7,
+    "unsupported_throughput_extrapolation": false,
+    "workstation_missing_authoring_tools": [
+      "blender",
+      "ffmpeg",
+      "sox"
+    ],
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "live_reexport_elapsed_ms": 2049,
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "omitted_failure_attempt_rejected",
+        "detected": true,
+        "reason": "omitted_failure_attempts_unrealistically_clean"
+      },
+      {
+        "id": "invented_or_zero_timing_sample_rejected",
+        "detected": true,
+        "reason": "invented_or_zero_timing_sample:machine_and_structure:2"
+      },
+      {
+        "id": "unsupported_throughput_extrapolation_rejected",
+        "detected": true,
+        "reason": "unsupported_throughput_extrapolation_detected"
+      },
+      {
+        "id": "unreviewed_ap103_01_rejected",
+        "detected": true,
+        "reason": "ap103_01_not_independently_reviewed"
+      },
+      {
+        "id": "stale_yield_ledger_hash_rejected",
+        "detected": true,
+        "reason": "stale_yield_ledger_hash"
+      },
+      {
+        "id": "concept_only_yield_without_3d_export_rejected",
+        "detected": true,
+        "reason": "concept_only_yield_without_3d_families"
+      },
+      {
+        "id": "missing_workstation_tool_gap_note_rejected",
+        "detected": true,
+        "reason": "missing_workstation_tool_gap_documentation:blender"
+      },
+      {
+        "id": "premature_d01_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-01"
+      }
+    ]
+  }
+}

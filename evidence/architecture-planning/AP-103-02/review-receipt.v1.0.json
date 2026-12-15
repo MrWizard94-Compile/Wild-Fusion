@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-103",
+  "slice_id": "AP-103-02",
+  "review_id": "AP-103-02-B",
+  "integration_id": "AP-103-02-C",
+  "reviewer_conversation_id": "d6ad06da7a4fa8ef5e49a7f0a4adaff5",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-15T06:03:00Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/assets/measure-asset-yield.mjs": "df959bce5e87953ad334497864d46acdfcaa62d49eec6c2287b6a27a2f983144",
+    "prototypes/assets/asset-yield-ledger.v1.0.json": "66b12cb831827753fbbd2e0d9bb78460dfe8b24e857b2257f7451d80bf391664",
+    "prototypes/assets/verify-ap-103-02-yield.mjs": "b61ebb25fd56d5c929997205c94f753cb2dd5b69287b1838fd58cad4df6b5db4",
+    "prototypes/assets/ap-103-02-yield-receipt.v1.0.json": "9763936731efe6d7f25d49accbeac8ed53512147eb2422a40af0d565eeb67858"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/assets/ap-103-02-yield-receipt.v1.0.json": "fb4052eff7ba239be720908c9443bc3eb660231ee1aaa71506ffc95242b53597"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-103-02/verifier-output.json",
+  "raw_verifier_output_sha256": "7c9f4726c9679b3589fb7198d31e73df795b99f4afde978bdb8770fced1487e0",
+  "summary": "Strict read-only AP-103-02-B audit verified exact parity, POT-07 PASS, honest multi-family yield ledger (9 attempts, 8 accepted, 1 intentional missing-socket rejection + repair elapsed ms), zero unsupported throughput extrapolation, documented Windows workstation authoring tool gap (blender/ffmpeg/sox), live Blender re-export, 8/8 negative controls, $0 spend, 0 symlinks, and 0 modified prior files.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-103-02-B (conversation_id: d6ad06da7a4fa8ef5e49a7f0a4adaff5)\nPOT-07 PASS; 9 attempts (8 accepted, 1 rejected); 8/8 negative controls; 0 symlinks; 0 modified prior files."
+}

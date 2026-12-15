@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-103",
+  "milestone": "M1",
+  "role": "asset",
+  "status": "accepted",
+  "activation_id": "WF-M0-ACT-88ec528c",
+  "pa03_workstation_unlock_commit": "ba07ad5e5e2588b841014b7843847c33fdff6447",
+  "pa03_workstation_receipt_sha256": "c6e32530019b0fa57b4fe71c23afec891625cf9248994ce45c4a9354be4a2e1b",
+  "predecessor_acceptance": "build/wp-101-completion-acceptance.v1.0.json",
+  "slice_integrations": {
+    "AP-103-01-C": {
+      "status": "accepted",
+      "commit_sha": "a71fcba20a3ff5be98e687d97e4f78104d637c0a",
+      "work_id": "AP-103-01-A",
+      "review_id": "AP-103-01-B",
+      "reviewer_conversation_id": "38b13d761b94ee1eb8db3acf48f5f9b5",
+      "receipt": "prototypes/assets/ap-103-01-import-receipt.v1.0.json",
+      "receipt_sha256": "ea051f4ed82444ba6d86a2789164f8522fe223d08e824b9976c454b42a13a1f4",
+      "review_receipt": "evidence/architecture-planning/AP-103-01/review-receipt.v1.0.json"
+    },
+    "AP-103-02-C": {
+      "status": "accepted",
+      "work_id": "AP-103-02-A",
+      "review_id": "AP-103-02-B",
+      "reviewer_conversation_id": "d6ad06da7a4fa8ef5e49a7f0a4adaff5",
+      "base_commit_sha": "a71fcba20a3ff5be98e687d97e4f78104d637c0a",
+      "receipt": "prototypes/assets/ap-103-02-yield-receipt.v1.0.json",
+      "receipt_sha256": "fb4052eff7ba239be720908c9443bc3eb660231ee1aaa71506ffc95242b53597",
+      "review_receipt": "evidence/architecture-planning/AP-103-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_wp_103": {
+    "id": "CLOSE:WP-103",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "WP-103/OUT-01",
+        "statement": "Representative mesh/material/rig/animation/UI export and actual import capture",
+        "path": "prototypes/assets/asset-rights-manifest.v1.0.json",
+        "sha256": "11c0ef6b5c6a22ae602217093a0bd7b1354d0df8727f266eb9d146159a237cba",
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-103/OUT-02",
+        "statement": "Tool yield record",
+        "path": "prototypes/assets/asset-yield-ledger.v1.0.json",
+        "sha256": "66b12cb831827753fbbd2e0d9bb78460dfe8b24e857b2257f7451d80bf391664",
+        "verdict": "PASS"
+      }
+    ],
+    "required_local_cases": [
+      {
+        "id": "POT-07",
+        "family": "T-ASSET-QUALITY",
+        "verdict": "PASS",
+        "verifiers": [
+          "prototypes/assets/verify-ap-103-01-import.mjs",
+          "prototypes/assets/verify-ap-103-02-yield.mjs"
+        ],
+        "negative_controls": "16/16"
+      }
+    ],
+    "decision_boundaries": {
+      "D-01": { "value_accepted": false, "selection_value": null, "target_milestone": "M5" },
+      "D-37": { "value_accepted": false, "selection_value": null, "target_milestone": "M5" },
+      "D-39": { "value_accepted": false, "selection_value": null, "target_milestone": "M11" }
+    }
+  },
+  "accept_wp_103": {
+    "id": "ACCEPT:WP-103",
+    "status": "accepted",
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "unlocks": [
+      "WP-102"
+    ],
+    "workstation_tool_gaps_recorded": [
+      "blender",
+      "ffmpeg",
+      "sox"
+    ]
+  }
+}

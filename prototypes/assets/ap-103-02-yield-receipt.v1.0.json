@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-103",
+  "slice_id": "AP-103-02",
+  "work_id": "AP-103-02-A",
+  "review_id": "AP-103-02-B",
+  "integration_id": "AP-103-02-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "prototypes/assets/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-103-02/"
+  ],
+  "execution_baseline": "a71fcba20a3ff5be98e687d97e4f78104d637c0a",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "a71fcba20a3ff5be98e687d97e4f78104d637c0a",
+    "adapter_path": "prototypes/assets/verify-ap-103-02-yield.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/assets/verify-ap-103-02-yield.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 120000,
+    "input_hashes": {
+      "prototypes/assets/asset-yield-ledger.v1.0.json": "66b12cb831827753fbbd2e0d9bb78460dfe8b24e857b2257f7451d80bf391664",
+      "prototypes/assets/ap-103-01-import-receipt.v1.0.json": "ea051f4ed82444ba6d86a2789164f8522fe223d08e824b9976c454b42a13a1f4",
+      "evidence/gates/M1/workstation-probe-receipt.json": "990cb0d776f45ca91656a0bfe8fbad83505fca3156e727e3b1560d2dc3691e14"
+    },
+    "expected_positive": "POT-07 PASS; timed multi-family yield ledger retains defect/repair timings without throughput extrapolation; live Blender re-export verified; 8/8 negative controls rejected",
+    "expected_negative": "Omitted failure attempt, zero/invented timing, extrapolation, unreviewed AP-103-01, missing workstation tool-gap note, or premature D-01 lock fails"
+  },
+  "outputs_bound": [
+    {
+      "id": "WP-103/OUT-02",
+      "path": "prototypes/assets/asset-yield-ledger.v1.0.json",
+      "sha256": "66b12cb831827753fbbd2e0d9bb78460dfe8b24e857b2257f7451d80bf391664",
+      "status": "independently_reviewed"
+    }
+  ],
+  "case_execution": {
+    "id": "POT-07",
+    "family": "T-ASSET-QUALITY",
+    "owner_wp": "WP-103",
+    "verdict": "PASS",
+    "totals": {
+      "attempts_total": 9,
+      "accepted_total": 8,
+      "rejected_total": 1,
+      "overall_first_pass_yield_ratio": 0.8889
+    },
+    "live_reexport_node_count": 7,
+    "unsupported_throughput_extrapolation": false,
+    "workstation_missing_authoring_tools": [
+      "blender",
+      "ffmpeg",
+      "sox"
+    ],
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "independent_review": {
+    "review_id": "AP-103-02-B",
+    "reviewer_conversation_id": "d6ad06da7a4fa8ef5e49a7f0a4adaff5",
+    "verdict": "independently_reviewed"
+  }
+}
