@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "contract_id": "WP-202/COMMAND-ENVELOPE-1.0",
+  "work_package": "WP-202",
+  "slice_id": "AP-202-01",
+  "authority_model": {
+    "authoritative_side": "server_only",
+    "client_completion_authority": false,
+    "client_intent_only": true,
+    "d01_selection_locked": false,
+    "d02_selection_locked": false,
+    "d20_selection_locked": false,
+    "d21_selection_locked": false,
+    "d37_selection_locked": false,
+    "d39_selection_locked": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "protocol_limits": {
+    "supported_envelope_version": 1,
+    "max_payload_bytes": 4096,
+    "max_interaction_range_meters": 6.0,
+    "default_rate_limit_per_window": 10,
+    "rate_window_ticks": 60,
+    "idempotency_namespace": "(actor_player_id, request_id)"
+  },
+  "entities": {
+    "PlayerIdentity": {
+      "required": ["player_id", "display_name", "moderation_state", "group_ids", "reconnect_epoch", "position"],
+      "description": "Persistent server-scoped player identity decoupled from ephemeral network sessions; disconnect never destroys identity or ownership."
+    },
+    "AuthSession": {
+      "required": ["session_id", "player_id", "token_mac", "revoked", "reconnect_epoch", "rate_window_start_tick", "rate_count", "max_requests_per_window"],
+      "description": "Authenticated session carrying HMAC/SHA-256 token verification, immediate revocation flag, reconnect epoch, and rate counter."
+    },
+    "PermissionGrant": {
+      "roles": ["owner", "group_member", "visitor", "unauthorized"],
+      "capabilities": [
+        "structure.view",
+        "structure.build",
+        "structure.modify",
+        "inventory.view",
+        "inventory.withdraw",
+        "inventory.deposit",
+        "machine.configure",
+        "machine.operate"
+      ],
+      "revocation_policy": "Immediate server-side invalidation on next request; no trusted client permission cache."
+    },
+    "CommandEnvelope": {
+      "required": ["schema_version", "actor_player_id", "session_id", "session_token", "request_id", "expected_revision", "payload_bytes", "operation"],
+      "operations": [
+        "MoveIntent",
+        "TakeItem",
+        "DepositItem",
+        "PlaceStructure",
+        "ConfigureMachine",
+        "ReconnectSync"
+      ]
+    },
+    "CommandReceipt": {
+      "required": ["request_id", "actor_player_id", "accepted", "denial_reason", "replayed_idempotent", "pre_revision", "post_revision", "payload_digest", "durable_committed"]
+    }
+  },
+  "denial_codes": [
+    "UnsupportedSchemaVersion",
+    "PayloadTooLarge",
+    "UnknownPlayerOrSession",
+    "InvalidSessionToken",
+    "SessionRevoked",
+    "RateLimitExceeded",
+    "StaleReconnectEpoch",
+    "IdempotencyKeyConflict",
+    "OutOfRange",
+    "PermissionDenied",
+    "StaleRevision",
+    "InsufficientStock",
+    "InvalidQuantity",
+    "UnknownTargetEntity"
+  ]
+}

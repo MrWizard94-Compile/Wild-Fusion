@@ -1,0 +1,60 @@
+{
+  "tool": "verify-ap-202-01-envelope.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "507c52b586fc4970ff10209af9235198f9ea154c",
+    "remote_head_sha": "507c52b586fc4970ff10209af9235198f9ea154c",
+    "ancestry_verified": true
+  },
+  "probe_elapsed_ms": 21680,
+  "envelope_matrix_cases": 8,
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "real_cli_conflict_idempotency_denied",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail:conflict"
+      },
+      {
+        "id": "real_cli_unauthorized_visitor_denied",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail:visitor"
+      },
+      {
+        "id": "real_cli_out_of_range_denied",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail:range"
+      },
+      {
+        "id": "real_cli_stale_revision_denied",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail:stale_rev"
+      },
+      {
+        "id": "real_cli_forged_token_denied",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail:forged"
+      },
+      {
+        "id": "real_cli_revoked_session_denied",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail:revoked"
+      },
+      {
+        "id": "client_completion_authority_rejected",
+        "detected": true,
+        "reason": "authority_or_spend_boundary_violation"
+      },
+      {
+        "id": "premature_d02_or_d20_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-20"
+      }
+    ]
+  }
+}

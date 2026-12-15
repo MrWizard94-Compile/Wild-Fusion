@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-202",
+  "slice_id": "AP-202-01",
+  "review_id": "AP-202-01-B",
+  "integration_id": "AP-202-01-C",
+  "reviewer_conversation_id": "3167cd91e7e34de441d2efe76cd8d8b4",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-15T12:04:00Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/authority/command-envelope-schema.v1.0.json": "c04aa59fe8f059e07a5fd450990913c237f24e17604ca6c6ee9cd39600c20f9a",
+    "prototypes/authority/wf-authority-core/Cargo.toml": "edde6a412f58252a11ac8cc93e7dc9bf52fca53b54bdbec744a3e88d8f60c46b",
+    "prototypes/authority/wf-authority-core/Cargo.lock": "215fbc5c6297a0b2a948ea64720528e762330f0aad09d32787815bc0b89b0cb4",
+    "prototypes/authority/wf-authority-core/src/identity.rs": "4a4ade72b2c2b3c95202122b7122ae5fab956bdb85864d9e2b035ab31b3890c8",
+    "prototypes/authority/wf-authority-core/src/permissions.rs": "82bb50860fe3b455f351935c1df5f14befcabf2b39875af2953e4e5f0582ee73",
+    "prototypes/authority/wf-authority-core/src/envelope.rs": "2b46f4514e69c10094c14ea7548d038451b9bc2354076af003e2918c180a4196",
+    "prototypes/authority/wf-authority-core/src/lib.rs": "60c67124dd850a12796599c6de3bc56c3498c069a00b27a226377a5ddff3c690",
+    "prototypes/authority/wf-authority-core/src/bin/authority_cli.rs": "f745a8954151eec329bc09b63ce447421e0192a291b97efeca5b103f581f4b4b",
+    "prototypes/authority/verify-ap-202-01-envelope.mjs": "7a7ec72da7675be4a2f50e1ac2dda2ae1eadba6ae9f884e8527cf610d7cb441e",
+    "prototypes/authority/ap-202-01-envelope-receipt.v1.0.json": "9fe2f21e2d65a0cc789c250b72c228a60272710cbb6ba886fd1db4414c64d2be"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/authority/ap-202-01-envelope-receipt.v1.0.json": "c5f1bb38c22dc3eca420d7a7e5eadfffd5959c858c555352b3f8c813c0e82b4d"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-202-01/verifier-output.json",
+  "raw_verifier_output_sha256": "040c8256f89767f6dc582e7c0325fd07a8bc34f57d1368583852d2825d48f7eb",
+  "summary": "Strict read-only AP-202-01-B audit verified decoupled PlayerIdentity/AuthSession (keyed SHA-256 constant-time token check, immediate revocation, reconnect epoch, rate limits), PermissionRegistry, CommandEnvelope server validation, idempotent replay vs IdempotencyKeyConflict denial with zero mutation, zero render/window crates in cargo tree, 3/3 Rust unit tests and 8/8 CLI envelope-matrix cases PASS, 8/8 negative controls (incl. 6 real subprocess rejections), unselected D-01/D-02/D-20/D-21/D-37/D-39, $0 spend, 0 symlinks, 0 repo target dirs, and 0 modified prior files.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-202-01-B (conversation_id: 3167cd91e7e34de441d2efe76cd8d8b4)\nwf-authority-core offline tests & envelope matrix OK; zero render crates; 8/8 negative controls; 0 symlinks; 0 modified prior files."
+}

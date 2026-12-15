@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-202",
+  "slice_id": "AP-202-01",
+  "work_id": "AP-202-01-A",
+  "review_id": "AP-202-01-B",
+  "integration_id": "AP-202-01-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "prototypes/authority/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-202-01/"
+  ],
+  "execution_baseline": "507c52b586fc4970ff10209af9235198f9ea154c",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "507c52b586fc4970ff10209af9235198f9ea154c",
+    "adapter_path": "prototypes/authority/verify-ap-202-01-envelope.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/authority/verify-ap-202-01-envelope.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 120000,
+    "input_hashes": {
+      "prototypes/authority/command-envelope-schema.v1.0.json": "c04aa59fe8f059e07a5fd450990913c237f24e17604ca6c6ee9cd39600c20f9a",
+      "prototypes/authority/wf-authority-core/Cargo.toml": "edde6a412f58252a11ac8cc93e7dc9bf52fca53b54bdbec744a3e88d8f60c46b",
+      "prototypes/authority/wf-authority-core/Cargo.lock": "215fbc5c6297a0b2a948ea64720528e762330f0aad09d32787815bc0b89b0cb4",
+      "prototypes/authority/wf-authority-core/src/identity.rs": "4a4ade72b2c2b3c95202122b7122ae5fab956bdb85864d9e2b035ab31b3890c8",
+      "prototypes/authority/wf-authority-core/src/permissions.rs": "82bb50860fe3b455f351935c1df5f14befcabf2b39875af2953e4e5f0582ee73",
+      "prototypes/authority/wf-authority-core/src/envelope.rs": "2b46f4514e69c10094c14ea7548d038451b9bc2354076af003e2918c180a4196",
+      "evidence/gates/M1/g-m1-completion-acceptance.v1.0.json": "bddabcdb98503f48be7f52bc24a31de25c688c27b16c105cb533a2533316c61a"
+    },
+    "expected_positive": "wf-authority-core compiles & tests offline cleanly with zero render deps; duplicate same-payload replays exact receipt; reused ID with changed payload, revoked session, forged token, out-of-range, unauthorized visitor, and stale revision deny with zero mutation",
+    "expected_negative": "Idempotency conflict, unauthorized mutation, range bypass, stale revision, forged token, revoked session, client completion authority, repo target dir, or premature decision lock fails"
+  },
+  "envelope_matrix_summary": {
+    "scenario": "envelope-matrix",
+    "final_revision": 2,
+    "structures_count": 1,
+    "all_passed": true,
+    "cases": [
+      {
+        "id": "valid_owner_place",
+        "expected_accepted": true,
+        "actual_accepted": true,
+        "denial_reason": null,
+        "replayed_idempotent": false,
+        "post_revision": 2,
+        "passed": true
+      },
+      {
+        "id": "duplicate_same_payload_idempotent",
+        "expected_accepted": true,
+        "actual_accepted": true,
+        "denial_reason": null,
+        "replayed_idempotent": true,
+        "post_revision": 2,
+        "passed": true
+      },
+      {
+        "id": "reused_id_changed_payload_denied",
+        "expected_accepted": false,
+        "actual_accepted": false,
+        "denial_reason": "IdempotencyKeyConflict",
+        "replayed_idempotent": false,
+        "post_revision": 2,
+        "passed": true
+      },
+      {
+        "id": "unauthorized_visitor_denied",
+        "expected_accepted": false,
+        "actual_accepted": false,
+        "denial_reason": "PermissionDenied",
+        "replayed_idempotent": false,
+        "post_revision": 2,
+        "passed": true
+      },
+      {
+        "id": "out_of_range_denied",
+        "expected_accepted": false,
+        "actual_accepted": false,
+        "denial_reason": "OutOfRange",
+        "replayed_idempotent": false,
+        "post_revision": 2,
+        "passed": true
+      },
+      {
+        "id": "stale_revision_denied",
+        "expected_accepted": false,
+        "actual_accepted": false,
+        "denial_reason": "StaleRevision",
+        "replayed_idempotent": false,
+        "post_revision": 2,
+        "passed": true
+      },
+      {
+        "id": "forged_token_denied",
+        "expected_accepted": false,
+        "actual_accepted": false,
+        "denial_reason": "InvalidSessionToken",
+        "replayed_idempotent": false,
+        "post_revision": 2,
+        "passed": true
+      },
+      {
+        "id": "revoked_session_denied",
+        "expected_accepted": false,
+        "actual_accepted": false,
+        "denial_reason": "SessionRevoked",
+        "replayed_idempotent": false,
+        "post_revision": 2,
+        "passed": true
+      }
+    ]
+  },
+  "decision_locks": {
+    "D01_locked": false,
+    "D02_locked": false,
+    "D20_locked": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "independent_review": {
+    "review_id": "AP-202-01-B",
+    "reviewer_conversation_id": "3167cd91e7e34de441d2efe76cd8d8b4",
+    "verdict": "independently_reviewed"
+  }
+}
