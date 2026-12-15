@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-202",
+  "slice_id": "AP-202-02",
+  "review_id": "AP-202-02-B",
+  "integration_id": "AP-202-02-C",
+  "reviewer_conversation_id": "d850fdb9c318ac10b8b8a5d257e7387e",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-15T12:18:20Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/authority/transaction-journal-schema.v1.0.json": "b66db5c1be526c063d2072915fa226e0fa58b6812017045132445d32e86e7fe9",
+    "prototypes/authority/deny-replay-ledger.v1.0.json": "92a6f80412ba1d4120d97bba16b73fd8814b3ba91de79a7b22f06935f2ffb2e9",
+    "prototypes/authority/wf-authority-core/src/lib.rs": "f74a61d512b65ceb829a684dfbb4107d2a4bb078457a3c4a141052528be89281",
+    "prototypes/authority/wf-authority-core/src/ledger.rs": "1c6e711cc1b75e5fe50fe4c9ddce65bdefe4ee35f86c5751f1ed98944b67c7be",
+    "prototypes/authority/wf-authority-core/src/journal.rs": "a1f99a7ba040f52700de3a76771ddf4e1a812d4cd50f3fa10b93c7a03c117e92",
+    "prototypes/authority/wf-authority-core/src/bin/authority_cli.rs": "88968efafab4b7d0bf1ce8377bace878294d9f6210691303aa03fe395e068996",
+    "prototypes/authority/verify-ap-202-02-transactions.mjs": "41706769a7b1d4161c7c6d81b998f91a87e95ed0135ff54abb95456ed8a82fda",
+    "prototypes/authority/ap-202-02-transactions-receipt.v1.0.json": "09cf2936789ac0e62885e7ec631ea6920911b9903327819fa72849aa9687871a"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/authority/ap-202-02-transactions-receipt.v1.0.json": "9a8ed8813ea473696254b8f6425c31815826d8bd118ca2dd47a719803f24f6e8"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-202-02/verifier-output.json",
+  "raw_verifier_output_sha256": "55e308d07bf12eafaa9c2260c7c33c10a40e3fb07a5fe738e48c811895617f57",
+  "summary": "Strict read-only AP-202-02-B re-audit after remediation verified two-phase reserve/commit/rollback for both TakeItem and DepositItem (InsufficientStock on over-deposit with zero minting), duplicate active reservation guard, full SHA-256 chain coverage across all journal receipt fields rejecting accepted&&!durable_committed, competing 7+7 stock 10 conservation (7+3==10), unclamped 200-op seeded fuzz conservation, 6/6 offline Rust unit tests PASS, AP-202-01 PASS + SCHEMA_VALID, 8/8 real fault-injection negative controls, zero render crates, unselected D-01/D-02/D-20/D-21/D-37/D-39, $0 spend, 0 symlinks, 0 repo target dirs, and 0 edits outside prototypes/authority/.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-202-02-B (conversation_id: d850fdb9c318ac10b8b8a5d257e7387e)\nRemediated DepositItem conservation, rollback/duplicate guards, full journal chain hashes, and real fault-injection negative probes; 6/6 unit tests & 8/8 negative controls PASS."
+}

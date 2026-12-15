@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-202",
+  "milestone": "M2",
+  "role": "engineer",
+  "status": "accepted",
+  "activation_id": "WF-M0-ACT-88ec528c",
+  "predecessor_acceptance": {
+    "work_package": "G-M1",
+    "path": "evidence/gates/M1/g-m1-completion-acceptance.v1.0.json",
+    "commit_sha": "507c52b586fc4970ff10209af9235198f9ea154c"
+  },
+  "slice_integrations": {
+    "AP-202-01-C": {
+      "status": "accepted",
+      "commit_sha": "a7b7f80392870650de7259f7b9db6d0c59a6cc7f",
+      "work_id": "AP-202-01-A",
+      "review_id": "AP-202-01-B",
+      "reviewer_conversation_id": "3167cd91e7e34de441d2efe76cd8d8b4",
+      "receipt": "prototypes/authority/ap-202-01-envelope-receipt.v1.0.json",
+      "receipt_sha256": "c5f1bb38c22dc3eca420d7a7e5eadfffd5959c858c555352b3f8c813c0e82b4d",
+      "review_receipt": "evidence/architecture-planning/AP-202-01/review-receipt.v1.0.json"
+    },
+    "AP-202-02-C": {
+      "status": "accepted",
+      "work_id": "AP-202-02-A",
+      "review_id": "AP-202-02-B",
+      "reviewer_conversation_id": "d850fdb9c318ac10b8b8a5d257e7387e",
+      "base_commit_sha": "a7b7f80392870650de7259f7b9db6d0c59a6cc7f",
+      "receipt": "prototypes/authority/ap-202-02-transactions-receipt.v1.0.json",
+      "receipt_sha256": "9a8ed8813ea473696254b8f6425c31815826d8bd118ca2dd47a719803f24f6e8",
+      "review_receipt": "evidence/architecture-planning/AP-202-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_wp_202": {
+    "id": "CLOSE:WP-202",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "WP-202/OUT-01",
+        "statement": "Stable identity/session intent and revision/transaction interfaces",
+        "path": "prototypes/authority/transaction-journal-schema.v1.0.json",
+        "sha256": "b66db5c1be526c063d2072915fa226e0fa58b6812017045132445d32e86e7fe9",
+        "supplemental_path": "prototypes/authority/command-envelope-schema.v1.0.json",
+        "supplemental_sha256": "c04aa59fe8f059e07a5fd450990913c237f24e17604ca6c6ee9cd39600c20f9a",
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-202/OUT-02",
+        "statement": "deny/replay cases",
+        "path": "prototypes/authority/deny-replay-ledger.v1.0.json",
+        "sha256": "92a6f80412ba1d4120d97bba16b73fd8814b3ba91de79a7b22f06935f2ffb2e9",
+        "verdict": "PASS"
+      }
+    ],
+    "required_local_cases": [],
+    "negative_controls": "16/16",
+    "decision_boundaries": {
+      "D-01": { "value_accepted": false, "selection_value": null, "target_milestone": "M5" },
+      "D-02": { "value_accepted": false, "selection_value": null, "target_milestone": "M2" },
+      "D-20": { "value_accepted": false, "selection_value": null, "target_milestone": "M8" },
+      "D-21": { "value_accepted": false, "selection_value": null, "target_milestone": "M8" },
+      "D-37": { "value_accepted": false, "selection_value": null, "target_milestone": "M5" },
+      "D-39": { "value_accepted": false, "selection_value": null, "target_milestone": "M11" }
+    }
+  },
+  "accept_wp_202": {
+    "id": "ACCEPT:WP-202",
+    "status": "accepted",
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "unlocks": [
+      "WP-201",
+      "G-M2"
+    ]
+  }
+}

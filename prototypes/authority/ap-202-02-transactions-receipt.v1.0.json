@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-202",
+  "slice_id": "AP-202-02",
+  "work_id": "AP-202-02-A",
+  "review_id": "AP-202-02-B",
+  "integration_id": "AP-202-02-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "prototypes/authority/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-202-02/"
+  ],
+  "execution_baseline": "a7b7f80392870650de7259f7b9db6d0c59a6cc7f",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "a7b7f80392870650de7259f7b9db6d0c59a6cc7f",
+    "adapter_path": "prototypes/authority/verify-ap-202-02-transactions.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/authority/verify-ap-202-02-transactions.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 120000,
+    "input_hashes": {
+      "prototypes/authority/ap-202-01-envelope-receipt.v1.0.json": "c5f1bb38c22dc3eca420d7a7e5eadfffd5959c858c555352b3f8c813c0e82b4d",
+      "prototypes/authority/transaction-journal-schema.v1.0.json": "b66db5c1be526c063d2072915fa226e0fa58b6812017045132445d32e86e7fe9",
+      "prototypes/authority/deny-replay-ledger.v1.0.json": "92a6f80412ba1d4120d97bba16b73fd8814b3ba91de79a7b22f06935f2ffb2e9",
+      "prototypes/authority/wf-authority-core/Cargo.toml": "edde6a412f58252a11ac8cc93e7dc9bf52fca53b54bdbec744a3e88d8f60c46b",
+      "prototypes/authority/wf-authority-core/Cargo.lock": "215fbc5c6297a0b2a948ea64720528e762330f0aad09d32787815bc0b89b0cb4",
+      "prototypes/authority/wf-authority-core/src/lib.rs": "f74a61d512b65ceb829a684dfbb4107d2a4bb078457a3c4a141052528be89281",
+      "prototypes/authority/wf-authority-core/src/ledger.rs": "1c6e711cc1b75e5fe50fe4c9ddce65bdefe4ee35f86c5751f1ed98944b67c7be",
+      "prototypes/authority/wf-authority-core/src/journal.rs": "a1f99a7ba040f52700de3a76771ddf4e1a812d4cd50f3fa10b93c7a03c117e92",
+      "prototypes/authority/wf-authority-core/src/bin/authority_cli.rs": "88968efafab4b7d0bf1ce8377bace878294d9f6210691303aa03fe395e068996"
+    },
+    "expected_positive": "AP-202-01 validated, competing 7+7 stock 10 yields one 7 commit + remaining 3 (conserved 10), repeat/reconnect idempotent with stale state discarded, 200-op fuzz conserved, journal SHA-256 chain valid, 8/8 negative controls rejected",
+    "expected_negative": "Double-take, negative stock, unjournaled ack, non-conserved fuzz, unreviewed AP-202-01, stale ledger mismatch, or premature decision lock fails"
+  },
+  "outputs_bound": [
+    {
+      "id": "WP-202/OUT-01",
+      "path": "prototypes/authority/transaction-journal-schema.v1.0.json",
+      "sha256": "b66db5c1be526c063d2072915fa226e0fa58b6812017045132445d32e86e7fe9",
+      "status": "independently_reviewed"
+    },
+    {
+      "id": "WP-202/OUT-02",
+      "path": "prototypes/authority/deny-replay-ledger.v1.0.json",
+      "sha256": "92a6f80412ba1d4120d97bba16b73fd8814b3ba91de79a7b22f06935f2ffb2e9",
+      "status": "independently_reviewed"
+    }
+  ],
+  "transaction_summary": {
+    "initial_stock": 10,
+    "accepted_take_qty": 7,
+    "remaining_stock": 3,
+    "conserved_total": 10,
+    "fuzz_200_ops_conserved": true,
+    "journal_chain_verified": true,
+    "chain_head_digest": "4cb4b35d13df05ea37fa3ea06fbdfa25e39957c7af162ab664ffa1c8ee9aa9cc",
+    "cases_count": 9,
+    "client_completion_authority": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "independent_review": {
+    "review_id": "AP-202-02-B",
+    "reviewer_conversation_id": "d850fdb9c318ac10b8b8a5d257e7387e",
+    "verdict": "independently_reviewed"
+  }
+}

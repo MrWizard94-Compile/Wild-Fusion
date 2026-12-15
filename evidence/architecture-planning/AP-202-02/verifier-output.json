@@ -1,0 +1,72 @@
+{
+  "tool": "verify-ap-202-02-transactions.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "a7b7f80392870650de7259f7b9db6d0c59a6cc7f",
+    "remote_head_sha": "a7b7f80392870650de7259f7b9db6d0c59a6cc7f",
+    "ancestry_verified": true
+  },
+  "probe_elapsed_ms": 23591,
+  "transaction_summary": {
+    "initial_stock": 10,
+    "accepted_take_qty": 7,
+    "remaining_stock": 3,
+    "conserved_total": 10,
+    "fuzz_200_ops_conserved": true,
+    "journal_chain_verified": true,
+    "chain_head_digest": "4cb4b35d13df05ea37fa3ea06fbdfa25e39957c7af162ab664ffa1c8ee9aa9cc",
+    "cases_count": 9,
+    "client_completion_authority": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "real_cli_competing_double_take_rejected",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail:double-take"
+      },
+      {
+        "id": "real_cli_negative_or_zero_stock_rejected",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail:negative-stock"
+      },
+      {
+        "id": "real_cli_client_commit_before_journal_rejected",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail:client-commit-before-journal"
+      },
+      {
+        "id": "real_cli_non_conserved_fuzz_rejected",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail:non-conserved-fuzz"
+      },
+      {
+        "id": "unreviewed_ap202_01_rejected",
+        "detected": true,
+        "reason": "unreviewed_ap202_01"
+      },
+      {
+        "id": "stale_ledger_mismatch_rejected",
+        "detected": true,
+        "reason": "stale_ledger_mismatch"
+      },
+      {
+        "id": "client_completion_authority_rejected",
+        "detected": true,
+        "reason": "invalid_journal_schema_invariants"
+      },
+      {
+        "id": "premature_d02_or_d20_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-02"
+      }
+    ]
+  }
+}

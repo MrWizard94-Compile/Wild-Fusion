@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "contract_id": "WP-202/TRANSACTION-JOURNAL-1.0",
+  "work_package": "WP-202",
+  "slice_id": "AP-202-02",
+  "outputs_covered": ["WP-202/OUT-01", "WP-202/OUT-02"],
+  "journal_invariants": {
+    "monotonic_sequence": true,
+    "hash_chained_sha256": true,
+    "acknowledgement_requires_durable_commit": true,
+    "client_completion_authority": false,
+    "idempotency_key_namespace": "(actor_player_id, request_id)",
+    "atomic_reservation_phases": ["reserve", "commit_or_rollback"]
+  },
+  "conservation_invariants": {
+    "negative_stock_forbidden": true,
+    "denied_command_mutation_delta": 0,
+    "reconnect_stale_client_state_discarded": true
+  },
+  "journal_entry_fields": [
+    "seq",
+    "idempotency_key",
+    "actor_player_id",
+    "request_id",
+    "accepted",
+    "denial_reason",
+    "pre_revision",
+    "post_revision",
+    "pre_state_digest",
+    "post_state_digest",
+    "prev_chain_digest",
+    "entry_chain_digest",
+    "durable_committed",
+    "detail"
+  ]
+}
