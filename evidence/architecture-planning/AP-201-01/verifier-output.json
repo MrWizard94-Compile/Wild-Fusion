@@ -1,0 +1,82 @@
+{
+  "tool": "verify-ap-201-01-multiplayer.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "231a3198ef2502590e4e446a8339848980c28b25",
+    "remote_head_sha": "231a3198ef2502590e4e446a8339848980c28b25",
+    "ancestry_verified": true
+  },
+  "zero_render_deps": true,
+  "live_neg_probes": {
+    "LIGHTYEAR": {
+      "stack": "LIGHTYEAR",
+      "rejected_auth": true,
+      "rejected_forged_take": true,
+      "unauthorized_mutations": 0,
+      "proxy_packets": 106
+    },
+    "INDEPENDENT": {
+      "stack": "INDEPENDENT",
+      "rejected_auth": true,
+      "rejected_forged_take": true,
+      "unauthorized_mutations": 0,
+      "proxy_packets": 273
+    },
+    "NATIVE": {
+      "stack": "NATIVE",
+      "rejected_auth": true,
+      "rejected_forged_take": true,
+      "unauthorized_mutations": 0,
+      "proxy_packets": 17
+    }
+  },
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "live_forged_auth_rejection_required",
+        "detected": true,
+        "reason": "live_neg_probe_failed:LIGHTYEAR"
+      },
+      {
+        "id": "live_forged_token_take_rejection_required",
+        "detected": true,
+        "reason": "live_neg_probe_failed:INDEPENDENT"
+      },
+      {
+        "id": "baseline_p95_over_350ms_rejected",
+        "detected": true,
+        "reason": "baseline_p95_exceeded:LIGHTYEAR:351"
+      },
+      {
+        "id": "non_independent_single_pid_rejected",
+        "detected": true,
+        "reason": "non_independent_client_pids:NATIVE"
+      },
+      {
+        "id": "unauthorized_mutation_rejected",
+        "detected": true,
+        "reason": "unauthorized_mutation:LIGHTYEAR"
+      },
+      {
+        "id": "missing_wp202_ancestry_rejected",
+        "detected": true,
+        "reason": "missing_wp202_ancestry"
+      },
+      {
+        "id": "forbidden_render_dep_rejected",
+        "detected": true,
+        "reason": "forbidden_render_deps:wgpu"
+      },
+      {
+        "id": "premature_d02_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-02"
+      }
+    ]
+  }
+}

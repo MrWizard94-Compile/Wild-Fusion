@@ -1,0 +1,8 @@
+; Engine configuration file.
+config_version=4
+
+[application]
+config/name="WildFusionM2ENet"
+
+[rendering]
+quality/driver/driver_name="GLES2"

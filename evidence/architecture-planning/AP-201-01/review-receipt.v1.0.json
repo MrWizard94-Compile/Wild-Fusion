@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-201",
+  "slice_id": "AP-201-01",
+  "review_id": "AP-201-01-B",
+  "integration_id": "AP-201-01-C",
+  "reviewer_conversation_id": "b3d49c9e196e9ed7f2db239584e6b204",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-21T15:46:12Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/network/Cargo.toml": "413936180abd5f09abdc6e6f609a5ff667d5febab35e33dae644e5181acc5275",
+    "prototypes/network/Cargo.lock": "351755c92dcdef8868c8e8e04531a11dc751fdc12e3ad38e3c4253581e1ec736",
+    "prototypes/network/common/Cargo.toml": "fe4ed548c5b26bd61e1818e0ae4eaf6f058440fe0c6bedcacbcf984ea5898ee5",
+    "prototypes/network/common/src/lib.rs": "846b104a025952587410198031c7db22b3fd6ee8873e4540e74a651db20732bf",
+    "prototypes/network/impairment-proxy/Cargo.toml": "af10791f6e0babad00e9ba6e525a932a2f400cfbf13aaf14980df2244e1eb052",
+    "prototypes/network/impairment-proxy/src/main.rs": "eecda7deca8dfd57e1242a2161653122dab20e7647209e1dc43646ebcec11ad4",
+    "prototypes/network/lightyear-stack/Cargo.toml": "f6a5703c03d18a8e6b48943a06f4c44ed2b5f0637c972619b1f9792dc472b535",
+    "prototypes/network/lightyear-stack/src/lib.rs": "7465005f1bc346c1e576ace2a9ffa8cd95c862688e63fa1f0270958849c874fc",
+    "prototypes/network/lightyear-stack/src/bin/server.rs": "35da8b1a7234ab127e778f4bb2cc76d3a7e785949933fc2d27466b89c9c24ef8",
+    "prototypes/network/lightyear-stack/src/bin/client.rs": "f4d5af28e7e15bb759b7ea6daa4dacee18fa6512d46a505285fd528ff1287564",
+    "prototypes/network/renet-stack/Cargo.toml": "c3507e398b99d5682271bf53eaf8765b2dbc356f08571d1fc276acd94e1bfd4a",
+    "prototypes/network/renet-stack/src/bin/server.rs": "1cf2569d702cecfdf79f0b1b6b7cdc05899a9b00a30e932701f26145e00e6a49",
+    "prototypes/network/renet-stack/src/bin/client.rs": "97a90875ed3a5dbbb4ef2a028884f54ef43722253f89e826b15e1dbbccdf396b",
+    "prototypes/network/godot-enet/project.godot": "7fa67c5dc87735f9b5c8b74ce2ae8b3f4dbf748ab08d0e66c833254f6dc71415",
+    "prototypes/network/godot-enet/enet_server.gd": "6f8bb66518cf1bae0f4bf70c43dd6a9608a331cf0c46285ebf4d3165ce72c731",
+    "prototypes/network/godot-enet/enet_client.gd": "815d66ba1d08b2e3b305a5c90bf6e1268ebfb59dc2d18e00e32e2458099472f4",
+    "prototypes/network/run-pot02-sweep.mjs": "0d1851097673f7806a0ed7974820719ad4ee229df4695d0ce2606163ecdbd708",
+    "prototypes/network/pot02-network-benchmark.v1.0.json": "3264f42344cef9aa29a805704fe9c4b148d2d7754ec1d9d981a086713731fc78",
+    "prototypes/network/verify-ap-201-01-multiplayer.mjs": "9921f6ffcd635f0cdd02447c3f7e08fb400c99a9d719bb5c59e37d27448061c9",
+    "prototypes/network/ap-201-01-multiplayer-receipt.v1.0.json": "7b9b56916ac61510d7bdb240a1b9650538c3a2f90e4c73172885648c7ecb9fff"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/network/ap-201-01-multiplayer-receipt.v1.0.json": "e843a131d07313a77fa7b4b60e7e3db3fb691109d032509ad184302916272315"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-201-01/verifier-output.json",
+  "raw_verifier_output_sha256": "31fb629229cfe5830c7e23ab2ad62f3c4cabcddd5d437c3d79af06c7943dd72a",
+  "summary": "Fresh independent read-only AP-201-01-B audit verified LIGHTYEAR 0.31.0, INDEPENDENT renet 2.0.1 / renet_netcode 2.0.1, and NATIVE Godot 3.5.2 ENet across baseline 100ms (p95: 120/126/125ms <= 350ms), stress 150ms/1% loss (real packet drops observed), and 4-real-client concurrency (4/5 distinct client OS PIDs), stock=3, conserved=10, unauthorized_mutations=0, duplicate_replays=1, peak_queue_depth<=4 (cap 64), renderer_initialized=false, gpu_initialized=false, OWNER_PRIVATE_SECRET gated on receipt_accepted, zero render crates in resolved cargo tree, 8/8 negative controls (incl. live neg_reject_check on all 3 stacks), unselected D-01/D-02/D-20/D-21/D-37/D-39, $0 spend, 0 symlinks, 0 repo target dirs. Non-blocking harness-boundary notes preserved verbatim.",
+  "non_blocking_observations": [
+    "AuthHello and GetSnapshot echo owner_private_secret by client-supplied player_id in the local loopback harness; token auth required before non-harness use.",
+    "godot-enet/enet_server.gd minor parity deltas vs wf-authority-core: caches InsufficientStock, journal hash omits actor_player_id/detail, omits explicit NaN/Inf check.",
+    "run-pot02-sweep.mjs owner_privacy_ok omits p4_observer (verified false manually); verify-ap-201-01 checks reported distinct_client_pids integer and skips parity check if receipt missing without --write (receipt present and matches).",
+    "RunSyntheticScale (not exercised in Slice 1, synthetic_clients_sustained=0) uses count.min(MAX_QUEUE_DEPTH) without queuing packets and integer loop in enet_server.gd."
+  ],
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-201-01-B (conversation_id: b3d49c9e196e9ed7f2db239584e6b204)\nAll 9 POT-02 runs verified across LIGHTYEAR (p95=120ms), INDEPENDENT (p95=126ms), and NATIVE (p95=125ms); zero render deps in cargo tree; real UDP impairment drops; 4/5 distinct OS client PIDs; stock=3, conserved=10, unauth=0, dup=1, journal_chain_verified=true, owner_privacy_ok=true; 18/18 input_hashes match; live neg_reject_check PASS on all 3 stacks; 8/8 negative controls."
+}
