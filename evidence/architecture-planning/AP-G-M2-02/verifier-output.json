@@ -1,0 +1,66 @@
+{
+  "tool": "verify-ap-g-m2-02-decision.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "7ee6f0dd1b0d2f37b03b534bfa416edb8d1f0356",
+    "remote_head_sha": "7ee6f0dd1b0d2f37b03b534bfa416edb8d1f0356",
+    "anc_gm2_s1": true
+  },
+  "decision_eval": {
+    "winner": {
+      "family_id": "LIGHTYEAR",
+      "rawTotal": 470,
+      "norm": 94
+    },
+    "eligibleCount": 3
+  },
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "hard_gate_failure_disqualifies_500_score_candidate",
+        "detected": true,
+        "reason": "d02_wrong_winner:NATIVE!=LIGHTYEAR"
+      },
+      {
+        "id": "contract_hash_mismatch_rejected",
+        "detected": true,
+        "reason": "d02_contract_hash_mismatch"
+      },
+      {
+        "id": "score_arithmetic_tamper_rejected",
+        "detected": true,
+        "reason": "d02_score_arithmetic_mismatch:LIGHTYEAR"
+      },
+      {
+        "id": "missing_gm2_s1_ancestry_or_review_rejected",
+        "detected": true,
+        "reason": "missing_gm2_s1_ancestry"
+      },
+      {
+        "id": "premature_d01_final_lock_rejected",
+        "detected": true,
+        "reason": "premature_d01_final_lock"
+      },
+      {
+        "id": "conflated_real_synthetic_scale_rejected",
+        "detected": true,
+        "reason": "d02_scale_reporting_conflated"
+      },
+      {
+        "id": "unregistered_adhoc_family_rejected",
+        "detected": true,
+        "reason": "unregistered_comparator_family:CUSTOM_ADHOC"
+      },
+      {
+        "id": "premature_d37_or_d39_lock_or_spend_rejected",
+        "detected": true,
+        "reason": "nonzero_external_spend"
+      }
+    ]
+  }
+}

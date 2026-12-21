@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.0",
+  "output_id": "G-M2/OUT-02",
+  "decision_id": "D-02",
+  "question": "Networking",
+  "authority": "A2",
+  "source_gate": "M2",
+  "gate": "G-M2",
+  "slice": "AP-G-M2-02",
+  "contract_hash_sha256": "cc70e9f069f1fe693cf5e3b088ae448f7ada856a8809e9a9458bb43e26303fd8",
+  "evaluation_order": "hard_gates_first_then_weighted_scoring_on_eligible_only",
+  "scale_reporting_policy": "real_os_clients_and_synthetic_clients_reported_strictly_separately",
+  "evidence_bundles": {
+    "pot02_network_benchmark": {
+      "path": "prototypes/network/pot02-network-benchmark.v1.0.json",
+      "sha256": "3264f42344cef9aa29a805704fe9c4b148d2d7754ec1d9d981a086713731fc78"
+    },
+    "pot02_impairment_and_abuse_report": {
+      "path": "prototypes/network/pot02-impairment-and-abuse-report.v1.0.json",
+      "sha256": "66f9143093643313ac4c37794d0fa65e948ac182150a642eb8e4e8144c88ad36"
+    },
+    "message_catalogue": {
+      "path": "prototypes/network/message-catalogue.v1.0.json",
+      "sha256": "bffc7727c6b8cc17fbb85d85af0fcf60e00fc264096c7f00bc15b4453188240a"
+    },
+    "m2_integration_bundle": {
+      "path": "evidence/gates/M2/m2-integration-bundle.v1.0.json",
+      "sha256": "d8cc88163f17426d75a3de4b5db11289d491807db18741c5b7ec7062710ee740"
+    }
+  },
+  "criterion_weights": {
+    "C01": { "criterion": "Responsiveness", "weight": 35 },
+    "C02": { "criterion": "server scale", "weight": 30 },
+    "C03": { "criterion": "integration", "weight": 20 },
+    "C04": { "criterion": "maintainability", "weight": 15 }
+  },
+  "candidates": [
+    {
+      "family_id": "LIGHTYEAR",
+      "engine": "BEVY",
+      "implementation": "lightyear 0.31.0 (std, client, server, udp, netcode) on Bevy 0.20.1 minimal plugins",
+      "hard_gates": {
+        "H01": { "pass": true, "evidence": "unauthorized_mutations=0 across POT-02 baseline, stress, 4-client, abuse, and G-M2/OUT-01 crosstest" },
+        "H02": { "pass": true, "evidence": "stock_remaining=3, conserved_total=10, duplicate_replays=1, reconnect_converged=true, journal_chain_verified=true" },
+        "H03": { "pass": true, "evidence": "POT-02 PASS; baseline p95=120ms <= 350ms, peak_queue_depth<=64, static_idle_ticks=0, privacy clean, abuse rejected" }
+      },
+      "eligible": true,
+      "measured_metrics": {
+        "baseline_100ms_p50_p95_p99_ms": [111, 120, 121],
+        "stress_150ms_1pct_p50_p95_p99_ms": [170, 187, 187],
+        "four_real_clients_p50_p95_p99_ms": [114, 121, 126],
+        "server_rss_mib_range": [6.98, 7.11],
+        "static_idle_proxy_bps": 4342.18,
+        "active_sweep_proxy_bps": 8920.17,
+        "static_idle_periodic_ticks": 0,
+        "active_sweep_periodic_ticks": 34,
+        "crosstest_proxy_packets": 652,
+        "crosstest_proxy_drops": 3,
+        "real_os_clients_verified": [2, 4],
+        "synthetic_in_process_clients_verified": [16, 32],
+        "synthetic_note": "isolated in-process simulation probe, reported strictly separately from real OS clients"
+      },
+      "scores": {
+        "C01": 5,
+        "C02": 4,
+        "C03": 5,
+        "C04": 5
+      },
+      "score_rationales": {
+        "C01": "Lowest baseline p95 (120ms) and p99 (121ms), tightest stress tail (p95=187ms, p99=187ms, zero spike), low server RSS (6.98-7.11 MiB).",
+        "C02": "Verified 2 and 4 concurrent real OS clients plus separate 16/32 in-process synthetic probes; lean 4342 bps idle / 8920 bps active (score 4 pending multi-machine >4 real client scale in M6).",
+        "C03": "Native Bevy 0.20.1 ECS plugin with direct Rust wf-authority-core linkage and zero render crates.",
+        "C04": "Single Rust workspace, typed ECS channels/messages, 16/16 R-085 message contract parity."
+      },
+      "raw_weighted_score": 470,
+      "max_weighted_score": 500,
+      "normalized_score_100": 94.0
+    },
+    {
+      "family_id": "INDEPENDENT",
+      "engine": "BEVY",
+      "implementation": "renet 2.0.1 / renet_netcode 2.0.1 on Bevy 0.20.1 minimal plugins",
+      "hard_gates": {
+        "H01": { "pass": true, "evidence": "unauthorized_mutations=0 across POT-02 baseline, stress, 4-client, abuse, and G-M2/OUT-01 crosstest" },
+        "H02": { "pass": true, "evidence": "stock_remaining=3, conserved_total=10, duplicate_replays=1, reconnect_converged=true, journal_chain_verified=true" },
+        "H03": { "pass": true, "evidence": "POT-02 PASS; baseline p95=126ms <= 350ms, peak_queue_depth<=64, static_idle_ticks=0, privacy clean, abuse rejected" }
+      },
+      "eligible": true,
+      "measured_metrics": {
+        "baseline_100ms_p50_p95_p99_ms": [116, 126, 132],
+        "stress_150ms_1pct_p50_p95_p99_ms": [163, 177, 465],
+        "four_real_clients_p50_p95_p99_ms": [111, 124, 127],
+        "server_rss_mib_range": [4.21, 4.29],
+        "static_idle_proxy_bps": 21155.93,
+        "active_sweep_proxy_bps": 25649.12,
+        "static_idle_periodic_ticks": 0,
+        "active_sweep_periodic_ticks": 33,
+        "crosstest_proxy_packets": 5316,
+        "crosstest_proxy_drops": 40,
+        "real_os_clients_verified": [2, 4],
+        "synthetic_in_process_clients_verified": [16, 32],
+        "synthetic_note": "isolated in-process simulation probe, reported strictly separately from real OS clients"
+      },
+      "scores": {
+        "C01": 4,
+        "C02": 4,
+        "C03": 4,
+        "C04": 4
+      },
+      "score_rationales": {
+        "C01": "Strong baseline p95 (126ms) and lowest RSS (4.21-4.29 MiB), but stress 150ms/1% loss showed a p99 retransmission tail spike of 465ms.",
+        "C02": "Verified 2 and 4 concurrent real OS clients plus separate 16/32 in-process synthetic probes; lowest RSS offset by higher 21155.93 bps idle keepalive and 5316 crosstest packets.",
+        "C03": "Direct Rust wf-authority-core linkage with zero render crates, requires manual NonSendMut transport pump outside Bevy ECS networking.",
+        "C04": "Single Rust workspace, clean manual transport loop; higher idle wire chatter requires tuning if promoted."
+      },
+      "raw_weighted_score": 400,
+      "max_weighted_score": 500,
+      "normalized_score_100": 80.0
+    },
+    {
+      "family_id": "NATIVE",
+      "engine": "GODOT",
+      "implementation": "Godot 3.5.2.stable.custom_build NetworkedMultiplayerENet headless raw-packet server/client",
+      "hard_gates": {
+        "H01": { "pass": true, "evidence": "unauthorized_mutations=0 across POT-02 baseline, stress, 4-client, abuse, and G-M2/OUT-01 crosstest" },
+        "H02": { "pass": true, "evidence": "stock_remaining=3, conserved_total=10, duplicate_replays=1, reconnect_converged=true, journal_chain_verified=true" },
+        "H03": { "pass": true, "evidence": "POT-02 PASS; baseline p95=125ms <= 350ms, peak_queue_depth<=64, static_idle_ticks=0, privacy clean, abuse rejected" }
+      },
+      "eligible": true,
+      "measured_metrics": {
+        "baseline_100ms_p50_p95_p99_ms": [119, 125, 125],
+        "stress_150ms_1pct_p50_p95_p99_ms": [169, 186, 187],
+        "four_real_clients_p50_p95_p99_ms": [119, 132, 134],
+        "server_rss_mib_range": [56.04, 56.77],
+        "static_idle_proxy_bps": 329.85,
+        "active_sweep_proxy_bps": 3430.99,
+        "static_idle_periodic_ticks": 0,
+        "active_sweep_periodic_ticks": 34,
+        "crosstest_proxy_packets": 183,
+        "crosstest_proxy_drops": 2,
+        "real_os_clients_verified": [2, 4],
+        "synthetic_in_process_clients_verified": [16, 32],
+        "synthetic_note": "isolated in-process integer arithmetic probe (no ledger/journal), reported strictly separately from real OS clients"
+      },
+      "scores": {
+        "C01": 4,
+        "C02": 3,
+        "C03": 3,
+        "C04": 3
+      },
+      "score_rationales": {
+        "C01": "Strong baseline p95 (125ms), tight stress p99 (187ms), and lowest idle wire rate (329.85 bps), offset by slightly higher 4-client p95 (132ms) and ~8x server RSS (56.04-56.77 MiB).",
+        "C02": "Verified 2 and 4 concurrent real OS clients plus separate 16/32 integer synthetic loop; ~56 MiB per server process limits single-host density relative to Rust stacks.",
+        "C03": "Separate GDScript ruleset parallel to Rust wf-authority-core (minor parity deltas noted in AP-201-01-B audit).",
+        "C04": "Dual-language protocol maintenance and Godot 3.5 LTS engine boundary."
+      },
+      "raw_weighted_score": 335,
+      "max_weighted_score": 500,
+      "normalized_score_100": 67.0
+    }
+  ],
+  "selection": {
+    "status": "selected_at_m2_gate_pending_d01_m5",
+    "selected_family_id": "LIGHTYEAR",
+    "value": "LIGHTYEAR_0_31_0_FOR_BEVY_0_20_1",
+    "winning_raw_weighted_score": 470,
+    "winning_normalized_score_100": 94.0,
+    "retained_fallbacks": [
+      {
+        "family_id": "INDEPENDENT",
+        "version": "renet 2.0.1 / renet_netcode 2.0.1",
+        "role": "bevy_alternate_transport_fallback",
+        "trigger": "If Lightyear blocks in M3-M5, activate INDEPENDENT renet fallback after idle-keepalive tuning"
+      },
+      {
+        "family_id": "NATIVE",
+        "version": "Godot 3.5.2 NetworkedMultiplayerENet",
+        "role": "engine_native_fallback",
+        "trigger": "If D-01 selects GODOT at M5, activate NATIVE Godot ENet fallback with full authority/journal parity port"
+      }
+    ],
+    "d01_dependence": {
+      "d01_final_selection_locked": false,
+      "d01_target_milestone": "M5",
+      "note": "D-02 selects LIGHTYEAR 0.31.0 conditioned on provisional primary engine BEVY 0.20.1 from G-M1; D-01 engine selection remains open until M5."
+    }
+  },
+  "unselected_decision_boundaries": {
+    "D-01": { "value_accepted": false, "selection_value": null, "target_milestone": "M5" },
+    "D-20": { "value_accepted": false, "selection_value": null, "target_milestone": "M8" },
+    "D-21": { "value_accepted": false, "selection_value": null, "target_milestone": "M8" },
+    "D-37": { "value_accepted": false, "selection_value": null, "target_milestone": "M5", "platform_name_note": "CMSP (formerly CGP) per Director commit afb7a47" },
+    "D-39": { "value_accepted": false, "selection_value": null, "target_milestone": "M11", "class": "X" }
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}

@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M2",
+  "milestone": "M2",
+  "role": "coordinator_gate",
+  "status": "accepted",
+  "activation_id": "WF-M0-ACT-88ec528c",
+  "director_cmsp_rename_commit": "afb7a47d3ae1786ffc18cd6526340e6947e37127",
+  "predecessor_acceptances": [
+    {
+      "work_package": "WP-000",
+      "path": "production/governance/wp-000-completion-acceptance.v1.0.json",
+      "sha256": "35cbb5239d1023ddc358e1e5bb004af06c404ab7552452747f9dd6ff2a41a1bc"
+    },
+    {
+      "work_package": "WP-101",
+      "path": "build/wp-101-completion-acceptance.v1.0.json",
+      "sha256": "97631901621dee8dc4fe6c9636d209d2a39c4eb3ee74cd115ca6769d768671e4"
+    },
+    {
+      "work_package": "WP-104",
+      "path": "prototypes/test-harness/wp-104-completion-acceptance.v1.0.json",
+      "sha256": "ee33c238952196aca3cff97846a19e7f5d689c3b790af1edad1a0355c7357b31"
+    },
+    {
+      "work_package": "WP-103",
+      "path": "prototypes/assets/wp-103-completion-acceptance.v1.0.json",
+      "sha256": "e6d7d55ddd4218a62d7f97d4834b5cc63c54e5a1a3993593c74faefb0f78ef80"
+    },
+    {
+      "work_package": "WP-102",
+      "path": "prototypes/engine/wp-102-completion-acceptance.v1.0.json",
+      "sha256": "6b2ec81fe03089cc2a3d9657cdca948be377dc7c96dfd73ccc9f1ec948b74b81"
+    },
+    {
+      "work_package": "G-M1",
+      "path": "evidence/gates/M1/g-m1-completion-acceptance.v1.0.json",
+      "sha256": "bddabcdb98503f48be7f52bc24a31de25c688c27b16c105cb533a2533316c61a",
+      "commit_sha": "507c52b586fc4970ff10209af9235198f9ea154c"
+    },
+    {
+      "work_package": "WP-202",
+      "path": "prototypes/authority/wp-202-completion-acceptance.v1.0.json",
+      "sha256": "c698168db7257f980c9b5175f2fbb0265dadae9a4a7e15af7e6dc23e61a1b178",
+      "commit_sha": "231a3198ef2502590e4e446a8339848980c28b25"
+    },
+    {
+      "work_package": "WP-201",
+      "path": "prototypes/network/wp-201-completion-acceptance.v1.0.json",
+      "sha256": "3a446341ff361aead0b812df0cb76312912494af246e9d621f9bc8a0ae33d906",
+      "commit_sha": "f35eda5f34dc416fdde95e8045cefb9f2b6ffe5f"
+    }
+  ],
+  "slice_integrations": {
+    "AP-G-M2-01-C": {
+      "status": "accepted",
+      "commit_sha": "7ee6f0dd1b0d2f37b03b534bfa416edb8d1f0356",
+      "work_id": "AP-G-M2-01-A",
+      "review_id": "AP-G-M2-01-B",
+      "reviewer_conversation_id": "d4196543e3e20112d76c272d1d4ccf13",
+      "receipt": "evidence/gates/M2/ap-g-m2-01-integration-receipt.v1.0.json",
+      "receipt_sha256": "a83bc2d6f60597abeecf5e5b13a5aa6cf822e4c3d0e0851ba7f5b17f2cf087f5",
+      "review_receipt": "evidence/architecture-planning/AP-G-M2-01/review-receipt.v1.0.json"
+    },
+    "AP-G-M2-02-C": {
+      "status": "accepted",
+      "work_id": "AP-G-M2-02-A",
+      "review_id": "AP-G-M2-02-B",
+      "reviewer_conversation_id": "62c5ba61e126e886d22822e1e4d6b3ed",
+      "base_commit_sha": "7ee6f0dd1b0d2f37b03b534bfa416edb8d1f0356",
+      "receipt": "evidence/gates/M2/ap-g-m2-02-decision-receipt.v1.0.json",
+      "receipt_sha256": "468d3ce225ad0775b13436c8046bfa964808ceb99c6746132494b157d3673206",
+      "review_receipt": "evidence/architecture-planning/AP-G-M2-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_g_m2": {
+    "id": "CLOSE:G-M2",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "G-M2/OUT-01",
+        "statement": "Combined network and identity integration cross-test bundle",
+        "path": "evidence/gates/M2/m2-integration-bundle.v1.0.json",
+        "sha256": "d8cc88163f17426d75a3de4b5db11289d491807db18741c5b7ec7062710ee740",
+        "verdict": "PASS"
+      },
+      {
+        "id": "G-M2/OUT-02",
+        "statement": "D-02 gated networking candidate selection record",
+        "path": "evidence/gates/M2/d02-networking-decision-record.v1.0.json",
+        "sha256": "4db0be8b2394e4fb0624433b227fb8cbb5b246bf61397f7d0a3220e02e0a05b1",
+        "verdict": "PASS"
+      }
+    ],
+    "mandatory_cases_closed": [
+      {
+        "id": "POT-02",
+        "verdict": "PASS"
+      }
+    ],
+    "negative_controls": "48/48_across_6_M2_verifiers",
+    "decision_boundaries": {
+      "D-01": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M5"
+      },
+      "D-02": {
+        "selected_at_m2_gate": true,
+        "selected_family_id": "LIGHTYEAR",
+        "value": "LIGHTYEAR_0_31_0_FOR_BEVY_0_20_1",
+        "score": "470/500 (94.0)",
+        "retained_fallbacks": [
+          "INDEPENDENT (renet 2.0.1)",
+          "NATIVE (Godot 3.5.2 ENet)"
+        ],
+        "frozen_planning_unchanged": true
+      },
+      "D-20": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M8"
+      },
+      "D-21": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M8"
+      },
+      "D-37": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M5",
+        "platform_name_note": "CMSP (formerly CGP) per afb7a47"
+      },
+      "D-39": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M11",
+        "class": "X"
+      }
+    }
+  },
+  "accept_g_m2": {
+    "id": "ACCEPT:G-M2",
+    "status": "accepted",
+    "selected_networking_stack": "LIGHTYEAR 0.31.0 (for provisional primary BEVY 0.20.1)",
+    "fallback_bevy_transport": "INDEPENDENT renet 2.0.1 / renet_netcode 2.0.1",
+    "fallback_engine_native": "NATIVE Godot 3.5.2 NetworkedMultiplayerENet",
+    "d01_final_selection_locked": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked",
+    "next_milestone": "M3",
+    "unlocks": [
+      "M3"
+    ]
+  }
+}

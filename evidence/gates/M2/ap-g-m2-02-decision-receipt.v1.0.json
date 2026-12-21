@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M2",
+  "slice_id": "AP-G-M2-02",
+  "work_id": "AP-G-M2-02-A",
+  "review_id": "AP-G-M2-02-B",
+  "integration_id": "AP-G-M2-02-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "evidence/gates/M2/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-G-M2-02/"
+  ],
+  "execution_baseline": "7ee6f0dd1b0d2f37b03b534bfa416edb8d1f0356",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "7ee6f0dd1b0d2f37b03b534bfa416edb8d1f0356",
+    "adapter_path": "evidence/gates/M2/verify-ap-g-m2-02-decision.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "evidence/gates/M2/verify-ap-g-m2-02-decision.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 60000,
+    "input_hashes": {
+      "evidence/gates/M2/ap-g-m2-01-integration-receipt.v1.0.json": "a83bc2d6f60597abeecf5e5b13a5aa6cf822e4c3d0e0851ba7f5b17f2cf087f5",
+      "evidence/gates/M2/d02-networking-decision-record.v1.0.json": "4db0be8b2394e4fb0624433b227fb8cbb5b246bf61397f7d0a3220e02e0a05b1",
+      "prototypes/network/pot02-network-benchmark.v1.0.json": "3264f42344cef9aa29a805704fe9c4b148d2d7754ec1d9d981a086713731fc78",
+      "prototypes/network/pot02-impairment-and-abuse-report.v1.0.json": "66f9143093643313ac4c37794d0fa65e948ac182150a642eb8e4e8144c88ad36",
+      "prototypes/network/message-catalogue.v1.0.json": "bffc7727c6b8cc17fbb85d85af0fcf60e00fc264096c7f00bc15b4453188240a",
+      "evidence/gates/M2/m2-integration-bundle.v1.0.json": "d8cc88163f17426d75a3de4b5db11289d491807db18741c5b7ec7062710ee740"
+    },
+    "expected_positive": "D-02 contract hash verified, H01-H03 recomputed from raw POT-02 & G-M2/OUT-01 bundles before weighted C01-C04 scoring, LIGHTYEAR 0.31.0 selected (470/500 = 94.0) with INDEPENDENT renet (400/500) & NATIVE Godot ENet (335/500) retained fallbacks and D-01 M5 dependence preserved",
+    "expected_negative": "Hard-gate failure winning on weighted score, contract hash mismatch, score tamper, unreviewed AP-G-M2-01, premature D-01/D-37/D-39 lock, conflated scale, ad-hoc family, or nonzero spend fails"
+  },
+  "d02_decision_summary": {
+    "contract_hash_sha256": "cc70e9f069f1fe693cf5e3b088ae448f7ada856a8809e9a9458bb43e26303fd8",
+    "selected_family_id": "LIGHTYEAR",
+    "selected_value": "LIGHTYEAR_0_31_0_FOR_BEVY_0_20_1",
+    "winning_raw_weighted_score": 470,
+    "winning_normalized_score_100": 94,
+    "eligible_families_count": 3,
+    "retained_fallbacks": [
+      "INDEPENDENT",
+      "NATIVE"
+    ],
+    "d01_final_selection_locked": false
+  },
+  "decision_locks": {
+    "D01_locked": false,
+    "D02_selected_at_m2_gate": true,
+    "D02_frozen_planning_unchanged": true,
+    "D20_locked": false,
+    "D21_locked": false,
+    "D37_locked": false,
+    "D39_locked": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked"
+  },
+  "independent_review": {
+    "review_id": "AP-G-M2-02-B",
+    "reviewer_conversation_id": "62c5ba61e126e886d22822e1e4d6b3ed",
+    "verdict": "independently_reviewed"
+  }
+}

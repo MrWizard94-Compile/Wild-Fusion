@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M2",
+  "slice_id": "AP-G-M2-02",
+  "review_id": "AP-G-M2-02-B",
+  "integration_id": "AP-G-M2-02-C",
+  "reviewer_conversation_id": "62c5ba61e126e886d22822e1e4d6b3ed",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-21T15:59:24Z",
+  "pre_bind_candidate_sha256": {
+    "evidence/gates/M2/ap-g-m2-01-integration-receipt.v1.0.json": "a83bc2d6f60597abeecf5e5b13a5aa6cf822e4c3d0e0851ba7f5b17f2cf087f5",
+    "evidence/gates/M2/d02-networking-decision-record.v1.0.json": "4db0be8b2394e4fb0624433b227fb8cbb5b246bf61397f7d0a3220e02e0a05b1",
+    "prototypes/network/pot02-network-benchmark.v1.0.json": "3264f42344cef9aa29a805704fe9c4b148d2d7754ec1d9d981a086713731fc78",
+    "prototypes/network/pot02-impairment-and-abuse-report.v1.0.json": "66f9143093643313ac4c37794d0fa65e948ac182150a642eb8e4e8144c88ad36",
+    "prototypes/network/message-catalogue.v1.0.json": "bffc7727c6b8cc17fbb85d85af0fcf60e00fc264096c7f00bc15b4453188240a",
+    "evidence/gates/M2/m2-integration-bundle.v1.0.json": "d8cc88163f17426d75a3de4b5db11289d491807db18741c5b7ec7062710ee740",
+    "evidence/gates/M2/verify-ap-g-m2-02-decision.mjs": "8f5595fd13e95f2e2198581ff7eeb1a3cbdd51ea1aefe5148fb7d2e98881989b",
+    "evidence/gates/M2/ap-g-m2-02-decision-receipt.v1.0.json": "220aa2ed699f56c62ebaa1cf7268a0a8af0213febd9619102d67ebff7dce1896"
+  },
+  "post_bind_candidate_sha256": {
+    "evidence/gates/M2/ap-g-m2-02-decision-receipt.v1.0.json": "468d3ce225ad0775b13436c8046bfa964808ceb99c6746132494b157d3673206"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-G-M2-02/verifier-output.json",
+  "raw_verifier_output_sha256": "9964f6f71cbb2623f2b68590f56dda4b600160527a80d50c353622c75a3f48ce",
+  "summary": "Fresh independent read-only AP-G-M2-02-B audit verified D-02 Networking Decision Record (G-M2/OUT-02, contract_hash_sha256 cc70e9f069f1fe693cf5e3b088ae448f7ada856a8809e9a9458bb43e26303fd8), 4/4 linked evidence bundle SHA-256 digests, verbatim measured metrics across LIGHTYEAR/INDEPENDENT/NATIVE, hard-gate-first H01-H03 evaluation before weighted C01(35)/C02(30)/C03(20)/C04(15) scoring (LIGHTYEAR 470/500=94.0 selected, INDEPENDENT 400/500=80.0 retained fallback, NATIVE 335/500=67.0 retained fallback), D-01 M5 dependence preserved, frozen planning/ decisions untouched, GM2_S1_SHA ancestry, validateSliceReceipt(AP-G-M2-01), 6/6 input_hashes, 8/8 real negative controls (incl. hard-gate failure disqualifying a 500/500 candidate), /bin/bash spend, public_release_authorized=false, cap16_status=blocked, README line 3 CMSP note byte-identical to afb7a47.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-G-M2-02-B (conversation_id: 62c5ba61e126e886d22822e1e4d6b3ed)\nD-02 contract hash & 4/4 bundle SHA-256 match; 3/3 families measured metrics verbatim; H01-H03 evaluated first; LIGHTYEAR 470/500=94.0 selected, INDEPENDENT 400/500, NATIVE 335/500 retained fallbacks; D-01/D-20/D-21/D-37/D-39 unselected in frozen planning; 8/8 negative controls PASS."
+}
