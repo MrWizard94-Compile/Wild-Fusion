@@ -1,0 +1,539 @@
+{
+  "schema_version": "1.0",
+  "content_epoch": 1,
+  "catalog_id": "wild-fusion-fp-catalog",
+  "active_scope_ceiling": "M6",
+  "declared_tech_ids": [
+    "technology.starter"
+  ],
+  "units": [
+    {
+      "unit": "item",
+      "label": "Solid Item Count",
+      "domain": "discrete_solid",
+      "integral": true,
+      "convertible_to": []
+    },
+    {
+      "unit": "L",
+      "label": "Fluid Liter",
+      "domain": "fluid_volume",
+      "integral": true,
+      "convertible_to": []
+    },
+    {
+      "unit": "kW",
+      "label": "Logical Power Kilowatt",
+      "domain": "logical_power",
+      "integral": true,
+      "convertible_to": []
+    },
+    {
+      "unit": "s",
+      "label": "Duration Second",
+      "domain": "time",
+      "integral": true,
+      "convertible_to": []
+    }
+  ],
+  "aliases": [
+    {
+      "alias_id": "resource.timber",
+      "canonical_id": "resource.wood",
+      "since_version": "1.0",
+      "reason": "D-06 candidate canonical ID reconciliation (display name remains Timber)"
+    }
+  ],
+  "items": [
+    {
+      "id": "resource.wood",
+      "version": "1.0",
+      "display_name": "Timber",
+      "localization_key": "resource.wood.name",
+      "kind": "solid",
+      "unit": "item",
+      "stack_limit": 100,
+      "volume_ml": 2000,
+      "mass_g": 1200,
+      "scope": "M6",
+      "asset_id": "asset.icon.resource.wood",
+      "category": "raw"
+    },
+    {
+      "id": "resource.stone",
+      "version": "1.0",
+      "display_name": "Stone",
+      "localization_key": "resource.stone.name",
+      "kind": "solid",
+      "unit": "item",
+      "stack_limit": 100,
+      "volume_ml": 1500,
+      "mass_g": 2500,
+      "scope": "M6",
+      "asset_id": "asset.icon.resource.stone",
+      "category": "raw"
+    },
+    {
+      "id": "resource.iron_ore",
+      "version": "1.0",
+      "display_name": "Iron ore",
+      "localization_key": "resource.iron_ore.name",
+      "kind": "solid",
+      "unit": "item",
+      "stack_limit": 100,
+      "volume_ml": 1200,
+      "mass_g": 3000,
+      "scope": "M6",
+      "asset_id": "asset.icon.resource.iron_ore",
+      "category": "raw"
+    },
+    {
+      "id": "resource.copper_ore",
+      "version": "1.0",
+      "display_name": "Copper ore",
+      "localization_key": "resource.copper_ore.name",
+      "kind": "solid",
+      "unit": "item",
+      "stack_limit": 100,
+      "volume_ml": 1200,
+      "mass_g": 2800,
+      "scope": "M6",
+      "asset_id": "asset.icon.resource.copper_ore",
+      "category": "raw"
+    },
+    {
+      "id": "resource.coal",
+      "version": "1.0",
+      "display_name": "Coal",
+      "localization_key": "resource.coal.name",
+      "kind": "solid",
+      "unit": "item",
+      "stack_limit": 100,
+      "volume_ml": 1000,
+      "mass_g": 1400,
+      "scope": "M6",
+      "asset_id": "asset.icon.resource.coal",
+      "category": "raw"
+    },
+    {
+      "id": "resource.scrap",
+      "version": "1.0",
+      "display_name": "Scrap",
+      "localization_key": "resource.scrap.name",
+      "kind": "solid",
+      "unit": "item",
+      "stack_limit": 50,
+      "volume_ml": 1800,
+      "mass_g": 2000,
+      "scope": "M6",
+      "asset_id": "asset.icon.resource.scrap",
+      "category": "raw"
+    },
+    {
+      "id": "material.iron_ingot",
+      "version": "1.0",
+      "display_name": "Iron ingot",
+      "localization_key": "material.iron_ingot.name",
+      "kind": "solid",
+      "unit": "item",
+      "stack_limit": 100,
+      "volume_ml": 800,
+      "mass_g": 2600,
+      "scope": "M6",
+      "asset_id": "asset.icon.material.iron_ingot",
+      "category": "manufactured"
+    },
+    {
+      "id": "material.copper_ingot",
+      "version": "1.0",
+      "display_name": "Copper ingot",
+      "localization_key": "material.copper_ingot.name",
+      "kind": "solid",
+      "unit": "item",
+      "stack_limit": 100,
+      "volume_ml": 800,
+      "mass_g": 2500,
+      "scope": "M6",
+      "asset_id": "asset.icon.material.copper_ingot",
+      "category": "manufactured"
+    },
+    {
+      "id": "component.mechanical_parts",
+      "version": "1.0",
+      "display_name": "Mechanical parts",
+      "localization_key": "component.mechanical_parts.name",
+      "kind": "solid",
+      "unit": "item",
+      "stack_limit": 50,
+      "volume_ml": 1400,
+      "mass_g": 1800,
+      "scope": "M6",
+      "asset_id": "asset.icon.component.mechanical_parts",
+      "category": "manufactured"
+    },
+    {
+      "id": "component.wire",
+      "version": "1.0",
+      "display_name": "Wire",
+      "localization_key": "component.wire.name",
+      "kind": "solid",
+      "unit": "item",
+      "stack_limit": 100,
+      "volume_ml": 400,
+      "mass_g": 600,
+      "scope": "M6",
+      "asset_id": "asset.icon.component.wire",
+      "category": "manufactured"
+    },
+    {
+      "id": "component.basic_circuit",
+      "version": "1.0",
+      "display_name": "Basic circuit",
+      "localization_key": "component.basic_circuit.name",
+      "kind": "solid",
+      "unit": "item",
+      "stack_limit": 50,
+      "volume_ml": 300,
+      "mass_g": 350,
+      "scope": "M6",
+      "asset_id": "asset.icon.component.basic_circuit",
+      "category": "manufactured"
+    },
+    {
+      "id": "component.conveyor_segment",
+      "version": "1.0",
+      "display_name": "Conveyor segment",
+      "localization_key": "component.conveyor_segment.name",
+      "kind": "solid",
+      "unit": "item",
+      "stack_limit": 100,
+      "volume_ml": 1600,
+      "mass_g": 2200,
+      "scope": "M6",
+      "asset_id": "asset.icon.component.conveyor_segment",
+      "category": "manufactured"
+    },
+    {
+      "id": "resource.wood",
+      "version": "1.0",
+      "display_name": "Timber",
+      "localization_key": "resource.wood.name",
+      "kind": "solid",
+      "unit": "item",
+      "stack_limit": 100,
+      "volume_ml": 2000,
+      "mass_g": 1200,
+      "scope": "M6",
+      "asset_id": "asset.icon.resource.wood",
+      "category": "raw"
+    }
+  ],
+  "stations": [
+    {
+      "id": "machine.workbench",
+      "version": "1.0",
+      "localization_key": "machine.workbench.name",
+      "mode": "manual",
+      "max_demand_kw": 0,
+      "max_generation_kw": 0,
+      "input_slots": 8,
+      "output_slots": 4,
+      "scope": "M6"
+    },
+    {
+      "id": "machine.smelter",
+      "version": "1.0",
+      "localization_key": "machine.smelter.name",
+      "mode": "batch",
+      "max_demand_kw": 0,
+      "max_generation_kw": 0,
+      "input_slots": 8,
+      "output_slots": 8,
+      "scope": "M6"
+    },
+    {
+      "id": "machine.generator",
+      "version": "1.0",
+      "localization_key": "machine.generator.name",
+      "mode": "generator",
+      "max_demand_kw": 0,
+      "max_generation_kw": 10,
+      "input_slots": 0,
+      "output_slots": 0,
+      "scope": "M6"
+    },
+    {
+      "id": "machine.extractor",
+      "version": "1.0",
+      "localization_key": "machine.extractor.name",
+      "mode": "source",
+      "max_demand_kw": 2,
+      "max_generation_kw": 0,
+      "input_slots": 0,
+      "output_slots": 4,
+      "scope": "M6"
+    },
+    {
+      "id": "machine.assembler",
+      "version": "1.0",
+      "localization_key": "machine.assembler.name",
+      "mode": "batch",
+      "max_demand_kw": 4,
+      "max_generation_kw": 0,
+      "input_slots": 8,
+      "output_slots": 8,
+      "scope": "M6"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe.iron_ingot",
+      "version": "1.0",
+      "station_id": "machine.smelter",
+      "inputs": [
+        {
+          "item_id": "resource.iron_ore",
+          "qty": 4,
+          "unit": "item"
+        },
+        {
+          "item_id": "resource.coal",
+          "qty": 1,
+          "unit": "item"
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "material.iron_ingot",
+          "qty": 4,
+          "unit": "item"
+        }
+      ],
+      "byproducts": [],
+      "duration_sec": 20,
+      "energy_kw": 0,
+      "unlock_tech_id": "technology.starter",
+      "category": "smelting",
+      "scope": "M6",
+      "compatibility_range": ">=1.0 <2.0",
+      "balance_metadata": {
+        "target_rate_per_min_hint": 12,
+        "status": "proposed_candidate",
+        "source_doc": "docs/30_FIRST_PLAYABLE_BOOTSTRAP_AND_BALANCE_FIXTURE_v0.1.md"
+      }
+    },
+    {
+      "id": "recipe.copper_ingot",
+      "version": "1.0",
+      "station_id": "machine.smelter",
+      "inputs": [
+        {
+          "item_id": "resource.copper_ore",
+          "qty": 4,
+          "unit": "item"
+        },
+        {
+          "item_id": "resource.coal",
+          "qty": 1,
+          "unit": "item"
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "material.copper_ingot",
+          "qty": 4,
+          "unit": "item"
+        }
+      ],
+      "byproducts": [],
+      "duration_sec": 20,
+      "energy_kw": 0,
+      "unlock_tech_id": "technology.starter",
+      "category": "smelting",
+      "scope": "M6",
+      "compatibility_range": ">=1.0 <2.0",
+      "balance_metadata": {
+        "target_rate_per_min_hint": 12,
+        "status": "proposed_candidate",
+        "source_doc": "docs/30_FIRST_PLAYABLE_BOOTSTRAP_AND_BALANCE_FIXTURE_v0.1.md"
+      }
+    },
+    {
+      "id": "recipe.wire",
+      "version": "1.0",
+      "station_id": "machine.workbench",
+      "inputs": [
+        {
+          "item_id": "material.copper_ingot",
+          "qty": 1,
+          "unit": "item"
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "component.wire",
+          "qty": 2,
+          "unit": "item"
+        }
+      ],
+      "byproducts": [],
+      "duration_sec": 3,
+      "energy_kw": 0,
+      "unlock_tech_id": "technology.starter",
+      "category": "crafting",
+      "scope": "M6",
+      "compatibility_range": ">=1.0 <2.0",
+      "balance_metadata": {
+        "target_rate_per_min_hint": 40,
+        "status": "proposed_candidate",
+        "source_doc": "docs/30_FIRST_PLAYABLE_BOOTSTRAP_AND_BALANCE_FIXTURE_v0.1.md"
+      }
+    },
+    {
+      "id": "recipe.mechanical_parts_manual",
+      "version": "1.0",
+      "station_id": "machine.workbench",
+      "inputs": [
+        {
+          "item_id": "material.iron_ingot",
+          "qty": 2,
+          "unit": "item"
+        },
+        {
+          "item_id": "resource.scrap",
+          "qty": 1,
+          "unit": "item"
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "component.mechanical_parts",
+          "qty": 1,
+          "unit": "item"
+        }
+      ],
+      "byproducts": [],
+      "duration_sec": 12,
+      "energy_kw": 0,
+      "unlock_tech_id": "technology.starter",
+      "category": "crafting",
+      "scope": "M6",
+      "compatibility_range": ">=1.0 <2.0",
+      "balance_metadata": {
+        "target_rate_per_min_hint": 5,
+        "status": "proposed_candidate",
+        "source_doc": "docs/30_FIRST_PLAYABLE_BOOTSTRAP_AND_BALANCE_FIXTURE_v0.1.md"
+      }
+    },
+    {
+      "id": "recipe.mechanical_parts",
+      "version": "1.0",
+      "station_id": "machine.assembler",
+      "inputs": [
+        {
+          "item_id": "material.iron_ingot",
+          "qty": 2,
+          "unit": "item"
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "component.mechanical_parts",
+          "qty": 1,
+          "unit": "item"
+        }
+      ],
+      "byproducts": [],
+      "duration_sec": 6,
+      "energy_kw": 4,
+      "unlock_tech_id": "technology.starter",
+      "category": "assembly",
+      "scope": "M6",
+      "compatibility_range": ">=1.0 <2.0",
+      "balance_metadata": {
+        "target_rate_per_min_hint": 10,
+        "status": "proposed_candidate",
+        "source_doc": "docs/30_FIRST_PLAYABLE_BOOTSTRAP_AND_BALANCE_FIXTURE_v0.1.md"
+      }
+    },
+    {
+      "id": "recipe.basic_circuit",
+      "version": "1.0",
+      "station_id": "machine.assembler",
+      "inputs": [
+        {
+          "item_id": "material.iron_ingot",
+          "qty": 1,
+          "unit": "item"
+        },
+        {
+          "item_id": "component.wire",
+          "qty": 2,
+          "unit": "item"
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "component.basic_circuit",
+          "qty": 1,
+          "unit": "item"
+        }
+      ],
+      "byproducts": [],
+      "duration_sec": 8,
+      "energy_kw": 4,
+      "unlock_tech_id": "technology.starter",
+      "category": "assembly",
+      "scope": "M6",
+      "compatibility_range": ">=1.0 <2.0",
+      "balance_metadata": {
+        "target_rate_per_min_hint": 7,
+        "status": "proposed_candidate",
+        "source_doc": "docs/30_FIRST_PLAYABLE_BOOTSTRAP_AND_BALANCE_FIXTURE_v0.1.md"
+      }
+    },
+    {
+      "id": "recipe.conveyor_segment",
+      "version": "1.0",
+      "station_id": "machine.workbench",
+      "inputs": [
+        {
+          "item_id": "material.iron_ingot",
+          "qty": 1,
+          "unit": "item"
+        },
+        {
+          "item_id": "component.mechanical_parts",
+          "qty": 1,
+          "unit": "item"
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "component.conveyor_segment",
+          "qty": 2,
+          "unit": "item"
+        }
+      ],
+      "byproducts": [],
+      "duration_sec": 5,
+      "energy_kw": 0,
+      "unlock_tech_id": "technology.starter",
+      "category": "logistics",
+      "scope": "M6",
+      "compatibility_range": ">=1.0 <2.0",
+      "balance_metadata": {
+        "target_rate_per_min_hint": 24,
+        "status": "proposed_candidate",
+        "source_doc": "docs/30_FIRST_PLAYABLE_BOOTSTRAP_AND_BALANCE_FIXTURE_v0.1.md"
+      }
+    }
+  ],
+  "expected_manifest_sha256": null,
+  "extra_metadata": {
+    "d06_candidate_canonical": "resource.wood",
+    "d06_display_name": "Timber",
+    "r057_raw_count": "6",
+    "r057_manufactured_count": "6"
+  }
+}

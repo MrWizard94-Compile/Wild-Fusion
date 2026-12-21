@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "workload_catalog": "fp-catalog.v1.0.json",
+  "iterations_per_mode": 100,
+  "modes": [
+    {
+      "family_id": "JSON",
+      "valid_catalog_accepted": true,
+      "canonical_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+      "digest_repeatable": true,
+      "negative_fixtures_total": 7,
+      "negative_fixtures_rejected": 7,
+      "rejection_rate_pct": 100,
+      "roundtrip_lossless": true,
+      "serialized_bytes": 13324,
+      "median_validate_us": 2697,
+      "human_diffable_in_git": true,
+      "structured_field_diagnostics": false
+    },
+    {
+      "family_id": "TYPED",
+      "valid_catalog_accepted": true,
+      "canonical_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+      "digest_repeatable": true,
+      "negative_fixtures_total": 7,
+      "negative_fixtures_rejected": 7,
+      "rejection_rate_pct": 100,
+      "roundtrip_lossless": true,
+      "serialized_bytes": 9119,
+      "median_validate_us": 2195,
+      "human_diffable_in_git": true,
+      "structured_field_diagnostics": true
+    },
+    {
+      "family_id": "COMPILED",
+      "valid_catalog_accepted": true,
+      "canonical_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+      "digest_repeatable": true,
+      "negative_fixtures_total": 7,
+      "negative_fixtures_rejected": 7,
+      "rejection_rate_pct": 100,
+      "roundtrip_lossless": true,
+      "serialized_bytes": 9167,
+      "median_validate_us": 2937,
+      "human_diffable_in_git": false,
+      "structured_field_diagnostics": true
+    }
+  ],
+  "all_canonical_digests_match": true
+}

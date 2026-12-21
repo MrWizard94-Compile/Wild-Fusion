@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "content_epoch": 1,
+  "interface_id": "content-schema/v1.0",
+  "scope_ceiling": "M6",
+  "requirements": [
+    "R-006",
+    "R-019",
+    "R-057",
+    "R-075",
+    "R-077",
+    "R-090",
+    "R-156",
+    "R-172"
+  ],
+  "entities": {
+    "units": [
+      "item",
+      "L",
+      "kW",
+      "s"
+    ],
+    "scope_tags": [
+      "M6",
+      "M7",
+      "Later"
+    ],
+    "item_required_fields": [
+      "id",
+      "version",
+      "display_name",
+      "localization_key",
+      "kind",
+      "unit",
+      "stack_limit",
+      "volume_ml",
+      "mass_g",
+      "scope",
+      "asset_id",
+      "category"
+    ],
+    "station_required_fields": [
+      "id",
+      "version",
+      "localization_key",
+      "mode",
+      "max_demand_kw",
+      "max_generation_kw",
+      "input_slots",
+      "output_slots",
+      "scope"
+    ],
+    "recipe_required_fields": [
+      "id",
+      "version",
+      "station_id",
+      "inputs",
+      "outputs",
+      "byproducts",
+      "duration_sec",
+      "energy_kw",
+      "unlock_tech_id",
+      "category",
+      "scope",
+      "compatibility_range",
+      "balance_metadata"
+    ],
+    "alias_required_fields": [
+      "alias_id",
+      "canonical_id",
+      "since_version",
+      "reason"
+    ]
+  },
+  "invariants": [
+    "No duplicate IDs across items, stations, recipes, or units",
+    "No unresolved item, station, tech, or alias target references",
+    "Positive integer quantities only; strict engineering unit equality (no silent L/item mixing)",
+    "No M6 definition referencing M7 or Later items/stations",
+    "No alias collision, self-alias, or chained/cyclic alias",
+    "No missing or fragment-concatenated localization keys",
+    "No free positive recipe cycle (zero inputs or net non-negative closed loop)",
+    "Canonical SHA-256 digest matches identically between v1.0 canonical and v0.9 compat alias normalization"
+  ]
+}

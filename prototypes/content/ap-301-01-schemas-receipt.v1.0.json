@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-301",
+  "slice_id": "AP-301-01",
+  "work_id": "AP-301-01-A",
+  "review_id": "AP-301-01-B",
+  "integration_id": "AP-301-01-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "prototypes/content/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-301-01/"
+  ],
+  "execution_baseline": "db55f939dc6e0c316adab6014a45c30873c2f9f5",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "db55f939dc6e0c316adab6014a45c30873c2f9f5",
+    "adapter_path": "prototypes/content/verify-ap-301-01-schemas.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/content/verify-ap-301-01-schemas.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 180000,
+    "input_hashes": {
+      "prototypes/content/content-schema.v1.0.json": "4161abf1bf3cd3623dec0fef8b2edfe17fa8ff3ba6ececdf95a343a2a687623c",
+      "prototypes/content/fp-catalog.v1.0.json": "74d21dc76a1914909e5d8da49efc276bde068be748d2bf765279b6d3d13c8716",
+      "prototypes/content/fp-catalog-legacy-timber.v0.9.json": "5b69e1237aeea60f13aeb1b99c7399e5dcb5df0f04985589a7978796054b6fdb",
+      "prototypes/content/wood-timber-scan-report.v1.0.json": "52c8e164d62d8c2504cc92ef9279df4b052c4fc4e119a74ebc22a3fd5ce7bad3",
+      "prototypes/content/schema-format-benchmark.v1.0.json": "76d50958dab3ea22557251ed8d3c0d4d0371f09cda4d93d90f48c57eb8e0eb71",
+      "prototypes/content/wf-content-core/Cargo.toml": "2e82dede2b62beedef1f8010098216f3e1f81ebde4a784999ed91344a5e2d967",
+      "prototypes/content/wf-content-core/Cargo.lock": "84be2c3367a00524df573d2c425368194241022a27c1af772eb8d79049810fd6",
+      "prototypes/content/wf-content-core/src/lib.rs": "beed45c37aef05a56222a9c815bb3a4bc88c5a50852b297b00cd75b937127345",
+      "prototypes/content/wf-content-core/src/schema.rs": "3987431504e535e9b162e18d75d0cd1219dd88289bc73f4e58e0fc762f6f2d1d",
+      "prototypes/content/wf-content-core/src/catalog.rs": "397c668454a05cbd9647b40684443e731991b1e1803e89fbb2df5c3709e32a2c",
+      "prototypes/content/wf-content-core/src/migration.rs": "7b1fbe5ba5c740660ecfb20df4b1d71d8d2042f7523132bc36c717e430e73dd5",
+      "prototypes/content/wf-content-core/src/inventory.rs": "2751a7acf753d506675b1a09fe58a726f4114e00c29f14e00098fbce3bb74030",
+      "prototypes/content/wf-content-core/src/provenance.rs": "d45e3d69f3d54b24c42e8cf077a716817eb123be8460c7128b7969d0f20b11c8",
+      "prototypes/content/wf-content-core/src/main.rs": "2d9c657d36e188ee2c8fcbc0e7e08df13c7fb4226d352e61a3e2ab6ce8c0d40b",
+      "prototypes/content/negative-fixtures/duplicate-id.json": "37c8d85a6a0e2bd511c77c441ad70158a1def8eeec29ab09a721904136fc8d49",
+      "prototypes/content/negative-fixtures/unresolved-ref.json": "b9a980735617fe66326c5d2bdaa4af462b59d5f80421626de0c6a43a784ccb5b",
+      "prototypes/content/negative-fixtures/invalid-amount-unit.json": "8d2906e356c0d6a366aeb17ae19e469547895b2d3d65df53ee24cda40321495f",
+      "prototypes/content/negative-fixtures/late-scope-leak.json": "d6fc9d7533fdefab25a3ffb776b819bd7a786b12fe990611fc55301e22f94fab",
+      "prototypes/content/negative-fixtures/alias-collision.json": "597b4c7c6ccd64654ea623bff6c62339691907fba9dcb063631750d9dee008a6",
+      "prototypes/content/negative-fixtures/free-positive-cycle.json": "a9d364d164fc5a95c47ff05ba667e247cc70720369c186b2b6511fdeefeb031c",
+      "prototypes/content/negative-fixtures/destructive-migration.json": "6a8b7a653a42e56b205b7a0dca477ee51f0c000ebcbd1549ecc18675cc46bb28",
+      "evidence/gates/M2/g-m2-completion-acceptance.v1.0.json": "3689e9b384903087c0bde8984ca598fe49086e7895557432f08b598e25fe0a10"
+    },
+    "expected_positive": "wf-content-core compiles & tests offline with zero render deps; canonical v1.0 and legacy v0.9 resource.timber compat yield identical SHA-256; migration preserves valid state and rejects destructive drops; D-40 JSON/TYPED/COMPILED match canonical hash",
+    "expected_negative": "Duplicate ID, unresolved ref, invalid amount/unit, late-scope M7 leak, alias collision, free positive cycle, destructive migration, manifest digest mismatch, forbidden render dep, or premature future decision lock fails"
+  },
+  "schema_validation_summary": {
+    "canonical_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+    "raw_item_count": 6,
+    "manufactured_item_count": 6,
+    "station_count": 5,
+    "recipe_count": 7,
+    "alias_count": 1,
+    "legacy_aliases_rewritten": 1,
+    "migrations_all_passed": true,
+    "saved_scan_resource_wood_total": 4676,
+    "saved_scan_resource_timber_total": 34,
+    "d40_modes_verified": [
+      {
+        "family_id": "JSON",
+        "canonical_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+        "negative_fixtures_rejected": 7,
+        "negative_fixtures_total": 7,
+        "roundtrip_lossless": true
+      },
+      {
+        "family_id": "TYPED",
+        "canonical_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+        "negative_fixtures_rejected": 7,
+        "negative_fixtures_total": 7,
+        "roundtrip_lossless": true
+      },
+      {
+        "family_id": "COMPILED",
+        "canonical_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+        "negative_fixtures_rejected": 7,
+        "negative_fixtures_total": 7,
+        "roundtrip_lossless": true
+      }
+    ]
+  },
+  "decision_locks": {
+    "D01_locked": false,
+    "D20_locked": false,
+    "D21_locked": false,
+    "D37_locked": false,
+    "D39_locked": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "independent_review": {
+    "review_id": "AP-301-01-B",
+    "reviewer_conversation_id": "6462e36faa0366b7329ee58542b5636d",
+    "verdict": "independently_reviewed"
+  }
+}

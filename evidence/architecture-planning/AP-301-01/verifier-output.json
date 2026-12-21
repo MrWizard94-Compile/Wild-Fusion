@@ -1,0 +1,60 @@
+{
+  "tool": "verify-ap-301-01-schemas.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "db55f939dc6e0c316adab6014a45c30873c2f9f5",
+    "remote_head_sha": "db55f939dc6e0c316adab6014a45c30873c2f9f5",
+    "ancestry_verified": true
+  },
+  "probe_elapsed_ms": 26476,
+  "canonical_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "real_cli_duplicate_id_rejected",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail_as_expected:duplicate-id.json:want=DUPLICATE_ID"
+      },
+      {
+        "id": "real_cli_unresolved_ref_rejected",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail_as_expected:unresolved-ref.json:want=UNRESOLVED_REF"
+      },
+      {
+        "id": "real_cli_invalid_amount_unit_rejected",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail_as_expected:invalid-amount-unit.json:want=INVALID_UNIT"
+      },
+      {
+        "id": "real_cli_late_scope_leak_rejected",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail_as_expected:late-scope-leak.json:want=LATE_SCOPE_LEAK"
+      },
+      {
+        "id": "real_cli_alias_collision_rejected",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail_as_expected:alias-collision.json:want=ALIAS_COLLISION"
+      },
+      {
+        "id": "real_cli_free_positive_cycle_rejected",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail_as_expected:free-positive-cycle.json:want=FREE_POSITIVE_CYCLE"
+      },
+      {
+        "id": "real_cli_destructive_migration_rejected",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail_as_expected:destructive-migration.json:want=DESTRUCTIVE_ITEM_DROP"
+      },
+      {
+        "id": "real_cli_manifest_digest_mismatch_rejected",
+        "detected": true,
+        "reason": "real_negative_probe_did_not_fail_as_expected:manifest-digest-mismatch.json:want=MANIFEST_DIGEST_MISMATCH"
+      }
+    ]
+  }
+}

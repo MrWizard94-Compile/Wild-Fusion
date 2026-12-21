@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-301",
+  "slice_id": "AP-301-01",
+  "review_id": "AP-301-01-B",
+  "integration_id": "AP-301-01-C",
+  "reviewer_conversation_id": "6462e36faa0366b7329ee58542b5636d",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-21T16:52:54Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/content/content-schema.v1.0.json": "4161abf1bf3cd3623dec0fef8b2edfe17fa8ff3ba6ececdf95a343a2a687623c",
+    "prototypes/content/fp-catalog.v1.0.json": "74d21dc76a1914909e5d8da49efc276bde068be748d2bf765279b6d3d13c8716",
+    "prototypes/content/fp-catalog-legacy-timber.v0.9.json": "5b69e1237aeea60f13aeb1b99c7399e5dcb5df0f04985589a7978796054b6fdb",
+    "prototypes/content/wood-timber-scan-report.v1.0.json": "52c8e164d62d8c2504cc92ef9279df4b052c4fc4e119a74ebc22a3fd5ce7bad3",
+    "prototypes/content/schema-format-benchmark.v1.0.json": "76d50958dab3ea22557251ed8d3c0d4d0371f09cda4d93d90f48c57eb8e0eb71",
+    "prototypes/content/wf-content-core/Cargo.toml": "2e82dede2b62beedef1f8010098216f3e1f81ebde4a784999ed91344a5e2d967",
+    "prototypes/content/wf-content-core/Cargo.lock": "84be2c3367a00524df573d2c425368194241022a27c1af772eb8d79049810fd6",
+    "prototypes/content/wf-content-core/src/lib.rs": "beed45c37aef05a56222a9c815bb3a4bc88c5a50852b297b00cd75b937127345",
+    "prototypes/content/wf-content-core/src/schema.rs": "3987431504e535e9b162e18d75d0cd1219dd88289bc73f4e58e0fc762f6f2d1d",
+    "prototypes/content/wf-content-core/src/catalog.rs": "397c668454a05cbd9647b40684443e731991b1e1803e89fbb2df5c3709e32a2c",
+    "prototypes/content/wf-content-core/src/migration.rs": "7b1fbe5ba5c740660ecfb20df4b1d71d8d2042f7523132bc36c717e430e73dd5",
+    "prototypes/content/wf-content-core/src/inventory.rs": "2751a7acf753d506675b1a09fe58a726f4114e00c29f14e00098fbce3bb74030",
+    "prototypes/content/wf-content-core/src/provenance.rs": "d45e3d69f3d54b24c42e8cf077a716817eb123be8460c7128b7969d0f20b11c8",
+    "prototypes/content/wf-content-core/src/main.rs": "2d9c657d36e188ee2c8fcbc0e7e08df13c7fb4226d352e61a3e2ab6ce8c0d40b",
+    "prototypes/content/negative-fixtures/duplicate-id.json": "37c8d85a6a0e2bd511c77c441ad70158a1def8eeec29ab09a721904136fc8d49",
+    "prototypes/content/negative-fixtures/unresolved-ref.json": "b9a980735617fe66326c5d2bdaa4af462b59d5f80421626de0c6a43a784ccb5b",
+    "prototypes/content/negative-fixtures/invalid-amount-unit.json": "8d2906e356c0d6a366aeb17ae19e469547895b2d3d65df53ee24cda40321495f",
+    "prototypes/content/negative-fixtures/late-scope-leak.json": "d6fc9d7533fdefab25a3ffb776b819bd7a786b12fe990611fc55301e22f94fab",
+    "prototypes/content/negative-fixtures/alias-collision.json": "597b4c7c6ccd64654ea623bff6c62339691907fba9dcb063631750d9dee008a6",
+    "prototypes/content/negative-fixtures/free-positive-cycle.json": "a9d364d164fc5a95c47ff05ba667e247cc70720369c186b2b6511fdeefeb031c",
+    "prototypes/content/negative-fixtures/destructive-migration.json": "6a8b7a653a42e56b205b7a0dca477ee51f0c000ebcbd1549ecc18675cc46bb28",
+    "evidence/gates/M2/g-m2-completion-acceptance.v1.0.json": "3689e9b384903087c0bde8984ca598fe49086e7895557432f08b598e25fe0a10",
+    "prototypes/content/verify-ap-301-01-schemas.mjs": "c1a762bd4836a69663146762d6128dd88bb144b4f4bf1b1556c76c48c6e033ec",
+    "prototypes/content/ap-301-01-schemas-receipt.v1.0.json": "5e799b6c3e2070215e8fd4c81c6210f301e87835c72e6bd343b8b9aab3aeafba"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/content/ap-301-01-schemas-receipt.v1.0.json": "e07f0f18fa6f1143c0a4e433a1be849a96f62450ea08235cf696b9b26d32232f"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-301-01/verifier-output.json",
+  "raw_verifier_output_sha256": "ec23984d0cc5fd6838a0b3d57d9bcf8332f3b9df9b221755432863a8ed10aab3",
+  "summary": "Strict read-only AP-301-01-B audit verified versioned content schema v1.0, R-057 6-raw + 6-manufactured FP catalog & 7 docs/30 recipes, identical canonical SHA-256 (ddd4abbb...) between v1.0 resource.wood and v0.9 resource.timber compat normalization, non-mutating migration rejecting DESTRUCTIVE_ITEM_DROP, single-parse D-40 JSON/TYPED/COMPILED benchmark (7/7 rejected, real roundtrip verified), exact wood/timber repo scan (4676/34 across 633 files), 8/8 real non-zero CLI negative probes checking exact error codes, zero render/window/network deps, and all 7 initial audit findings resolved.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nRead-only re-check of AP-301-01 (WP-301 Slice 1: prototypes/content/) confirms all 7 prior findings are cleanly resolved, with zero remaining defects and zero edits to frozen/prior files."
+}

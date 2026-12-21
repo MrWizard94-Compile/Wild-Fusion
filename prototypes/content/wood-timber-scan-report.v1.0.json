@@ -1,0 +1,603 @@
+{
+  "schema_version": "1.0",
+  "scanned_roots": [
+    "docs",
+    "planning"
+  ],
+  "files_scanned": 633,
+  "files_with_hits": 118,
+  "total_resource_wood": 4676,
+  "total_resource_timber": 34,
+  "per_file": [
+    {
+      "path": "docs/00_AI_AUTONOMY_PLANNING_ADDENDUM_v0.6.md",
+      "resource_wood": 1,
+      "resource_timber": 0
+    },
+    {
+      "path": "docs/00_MASTER_PLAN_v0.4.md",
+      "resource_wood": 1,
+      "resource_timber": 1
+    },
+    {
+      "path": "docs/00_MASTER_PLAN_v0.5.md",
+      "resource_wood": 2,
+      "resource_timber": 2
+    },
+    {
+      "path": "docs/02_FIRST_PLAYABLE_SPEC_v0.1.md",
+      "resource_wood": 1,
+      "resource_timber": 0
+    },
+    {
+      "path": "docs/08_RESOURCE_ECONOMY_AND_RECIPE_CATALOG_v0.1.md",
+      "resource_wood": 2,
+      "resource_timber": 2
+    },
+    {
+      "path": "docs/13_DESIGN_DECISIONS_AND_VALIDATION_MATRIX_v0.1.md",
+      "resource_wood": 1,
+      "resource_timber": 1
+    },
+    {
+      "path": "docs/13_DESIGN_DECISIONS_AND_VALIDATION_MATRIX_v0.2.md",
+      "resource_wood": 1,
+      "resource_timber": 1
+    },
+    {
+      "path": "docs/163_BOUNDED_FREEZE_CAMPAIGN_LIVE_EVIDENCE_AND_DECISION_REVIEW_v0.1.md",
+      "resource_wood": 1,
+      "resource_timber": 0
+    },
+    {
+      "path": "docs/163_PLAN_001_GOVERNANCE_RECONCILIATION_AND_TIMING_AMENDMENTS_v1.0.md",
+      "resource_wood": 2,
+      "resource_timber": 1
+    },
+    {
+      "path": "docs/20_SYSTEMS_INTEGRATION_AND_IMPLEMENTATION_SEQUENCING_v0.1.md",
+      "resource_wood": 1,
+      "resource_timber": 1
+    },
+    {
+      "path": "docs/26_GOVERNANCE_RECONCILIATION_AND_CONFLICT_LEDGER_v0.1.md",
+      "resource_wood": 2,
+      "resource_timber": 1
+    },
+    {
+      "path": "docs/27_AUTONOMOUS_DECISION_CONTRACTS_v0.1.md",
+      "resource_wood": 2,
+      "resource_timber": 1
+    },
+    {
+      "path": "docs/30_FIRST_PLAYABLE_BOOTSTRAP_AND_BALANCE_FIXTURE_v0.1.md",
+      "resource_wood": 9,
+      "resource_timber": 0
+    },
+    {
+      "path": "docs/32_INDUSTRIAL_CONTENT_AND_RESEARCH_CATALOG_v0.1.md",
+      "resource_wood": 2,
+      "resource_timber": 0
+    },
+    {
+      "path": "docs/34_CONSTRUCTION_TRANSPORT_AND_ASSET_BRIEFS_v0.1.md",
+      "resource_wood": 6,
+      "resource_timber": 0
+    },
+    {
+      "path": "docs/35_WORLD_GENERATION_AND_ECOLOGY_CONTRACTS_v0.1.md",
+      "resource_wood": 1,
+      "resource_timber": 0
+    },
+    {
+      "path": "docs/36_PLAYER_SURVIVAL_AND_SOCIETY_CONTRACTS_v0.1.md",
+      "resource_wood": 4,
+      "resource_timber": 0
+    },
+    {
+      "path": "docs/40_QUANTITY_AWARE_PROGRESSION_MODEL_v0.1.md",
+      "resource_wood": 1,
+      "resource_timber": 0
+    },
+    {
+      "path": "docs/61_FINITE_RESERVES_AND_RESOURCE_STRESS_FIXTURE_v0.1.md",
+      "resource_wood": 1,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/adopted-decision-contracts.v1.0.json",
+      "resource_wood": 4,
+      "resource_timber": 3
+    },
+    {
+      "path": "planning/adopted-requirements.v1.0.json",
+      "resource_wood": 3,
+      "resource_timber": 2
+    },
+    {
+      "path": "planning/asset-ownership.v0.1.json",
+      "resource_wood": 5,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/batched-starter-economy-screen.v0.1.json",
+      "resource_wood": 25,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/catalog-assertions.v0.1.json",
+      "resource_wood": 19,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/catalog-assertions.v0.2.json",
+      "resource_wood": 19,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/concurrent-starter-economy-screen.v0.1.json",
+      "resource_wood": 305,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/decisions.v0.1.json",
+      "resource_wood": 2,
+      "resource_timber": 1
+    },
+    {
+      "path": "planning/economy-report.v0.1.json",
+      "resource_wood": 29,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/economy-report.v0.2.json",
+      "resource_wood": 29,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/fairness-results/rows-1.json",
+      "resource_wood": 18,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/fairness-results/rows-2.json",
+      "resource_wood": 6,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/fairness-results/sample-layouts.json",
+      "resource_wood": 144,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/first-playable-balance.v0.1.json",
+      "resource_wood": 9,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/freight-storage-report.v0.1.json",
+      "resource_wood": 1,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/freight-storage-results/rows-1.json",
+      "resource_wood": 480,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/freight-storage-results/rows-2.json",
+      "resource_wood": 480,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/freight-storage-results/rows-3.json",
+      "resource_wood": 480,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/freight-storage-results/rows-4.json",
+      "resource_wood": 480,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/industrial-catalog.v0.1.json",
+      "resource_wood": 15,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/industrial-flow-report.v0.1.json",
+      "resource_wood": 61,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/integrated-economy-screen.v0.1.json",
+      "resource_wood": 494,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/m6-acceptance-coverage.v0.1.json",
+      "resource_wood": 6,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/m6-completion-contracts.v0.1.json",
+      "resource_wood": 37,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/m6-output-dispositions.v0.1.json",
+      "resource_wood": 21,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/m6-task-packets.v0.1.json",
+      "resource_wood": 28,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/m7-acceptance-coverage.v0.1.json",
+      "resource_wood": 4,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/m7-completion-contracts.v0.1.json",
+      "resource_wood": 4,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/m7-output-dispositions.v0.1.json",
+      "resource_wood": 4,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/m8-acceptance-coverage.v0.1.json",
+      "resource_wood": 1,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/m8-completion-contracts.v0.1.json",
+      "resource_wood": 1,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/m8-output-dispositions.v0.1.json",
+      "resource_wood": 1,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/milestone-acceptance-bindings.v0.1.json",
+      "resource_wood": 2,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/milestone-acceptance-bindings.v0.2.json",
+      "resource_wood": 2,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/milestone-acceptance-bindings.v0.3.json",
+      "resource_wood": 2,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/milestone-acceptance-bindings.v0.4.json",
+      "resource_wood": 2,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/obligation-assertion-index.v0.1.json",
+      "resource_wood": 20,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/obligation-asset-slot-index.v0.1.json",
+      "resource_wood": 6,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/obligation-packet-index.v0.1.json",
+      "resource_wood": 8,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/obligation-parent-inventory.v0.1.json",
+      "resource_wood": 3,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/operating-cost-report.v0.1.json",
+      "resource_wood": 48,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/plan-001-governance-adoption.v1.0.json",
+      "resource_wood": 1,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/player-catalog.v0.1.json",
+      "resource_wood": 4,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/prefreeze-decision-execution-contracts.v0.1.json",
+      "resource_wood": 2,
+      "resource_timber": 1
+    },
+    {
+      "path": "planning/prefreeze-later-decision-procedure-drafts.v0.1.json",
+      "resource_wood": 3,
+      "resource_timber": 2
+    },
+    {
+      "path": "planning/prefreeze-legacy-decision-routing.v0.1.json",
+      "resource_wood": 1,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/production-graph-check.v0.1.json",
+      "resource_wood": 2,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/regional-infrastructure-report.v0.1.json",
+      "resource_wood": 16,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/regional-infrastructure-results/cases.json",
+      "resource_wood": 96,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/release-scope.v0.1.json",
+      "resource_wood": 7,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/release-scope.v0.2.json",
+      "resource_wood": 7,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/requirements.v0.3.json",
+      "resource_wood": 1,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/requirements.v0.4.json",
+      "resource_wood": 1,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/requirements.v0.5.json",
+      "resource_wood": 1,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/requirements.v0.6.json",
+      "resource_wood": 1,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/requirements.v0.7.json",
+      "resource_wood": 1,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/requirements.v0.8.json",
+      "resource_wood": 3,
+      "resource_timber": 2
+    },
+    {
+      "path": "planning/requirements.v0.9.json",
+      "resource_wood": 3,
+      "resource_timber": 2
+    },
+    {
+      "path": "planning/resource-sustainability-fixture.v0.1.json",
+      "resource_wood": 1,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/resource-sustainability-report.v0.1.json",
+      "resource_wood": 21,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/source-index/01-foundation.json",
+      "resource_wood": 3,
+      "resource_timber": 2
+    },
+    {
+      "path": "planning/source-index/02-economy-world-ux.json",
+      "resource_wood": 2,
+      "resource_timber": 2
+    },
+    {
+      "path": "planning/source-index/03-content-construction-conflict.json",
+      "resource_wood": 1,
+      "resource_timber": 1
+    },
+    {
+      "path": "planning/source-index/04-operations-integration.json",
+      "resource_wood": 1,
+      "resource_timber": 1
+    },
+    {
+      "path": "planning/source-index/05-autonomy-decisions.json",
+      "resource_wood": 5,
+      "resource_timber": 2
+    },
+    {
+      "path": "planning/source-index/06-navigation-history.json",
+      "resource_wood": 2,
+      "resource_timber": 2
+    },
+    {
+      "path": "planning/source-index/08-increment-content.json",
+      "resource_wood": 18,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/source-index/09-increment-integration.json",
+      "resource_wood": 5,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/spatial-access-fixture.v0.1.json",
+      "resource_wood": 9,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/spatial-access-report.v0.1.json",
+      "resource_wood": 130,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/stage-inventory-report.v0.1.json",
+      "resource_wood": 312,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/staged-demand-fixture.v0.1.json",
+      "resource_wood": 19,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/staged-demand-report.v0.1.json",
+      "resource_wood": 3,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/staged-geography-results/rows-1.json",
+      "resource_wood": 8,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/staged-geography-results/rows-2.json",
+      "resource_wood": 74,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/staged-geography-results/rows-3.json",
+      "resource_wood": 8,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/staged-geography-results/rows-4.json",
+      "resource_wood": 30,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/staged-geography-results/sample-layouts.json",
+      "resource_wood": 48,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/starter-throughput-report.v0.1.json",
+      "resource_wood": 3,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/starter-throughput-report.v0.2.json",
+      "resource_wood": 3,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/starter-throughput-results/rows-1.json",
+      "resource_wood": 72,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/starter-throughput-results/rows-2.json",
+      "resource_wood": 72,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/starter-throughput-results/rows-3.json",
+      "resource_wood": 72,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/starter-throughput-results/v0.2-rows-1.json",
+      "resource_wood": 72,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/starter-throughput-results/v0.2-rows-2.json",
+      "resource_wood": 72,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/starter-throughput-results/v0.2-rows-3.json",
+      "resource_wood": 72,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/work-package-bindings.v0.1.json",
+      "resource_wood": 3,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/work-package-bindings.v0.10.json",
+      "resource_wood": 3,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/work-package-bindings.v0.11.json",
+      "resource_wood": 3,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/work-package-bindings.v0.12.json",
+      "resource_wood": 3,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/work-package-bindings.v0.2.json",
+      "resource_wood": 3,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/work-package-bindings.v0.3.json",
+      "resource_wood": 3,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/work-package-bindings.v0.4.json",
+      "resource_wood": 3,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/work-package-bindings.v0.5.json",
+      "resource_wood": 3,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/work-package-bindings.v0.6.json",
+      "resource_wood": 3,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/work-package-bindings.v0.7.json",
+      "resource_wood": 3,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/work-package-bindings.v0.8.json",
+      "resource_wood": 3,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/work-package-bindings.v0.9.json",
+      "resource_wood": 3,
+      "resource_timber": 0
+    },
+    {
+      "path": "planning/world-catalog.v0.1.json",
+      "resource_wood": 3,
+      "resource_timber": 0
+    }
+  ]
+}
