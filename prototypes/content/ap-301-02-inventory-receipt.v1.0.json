@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-301",
+  "slice_id": "AP-301-02",
+  "work_id": "AP-301-02-A",
+  "review_id": "AP-301-02-B",
+  "integration_id": "AP-301-02-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "prototypes/content/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-301-02/"
+  ],
+  "execution_baseline": "968541d0f109388bf5484d64ad3e2ddf587074d3",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "968541d0f109388bf5484d64ad3e2ddf587074d3",
+    "adapter_path": "prototypes/content/verify-ap-301-02-inventory.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/content/verify-ap-301-02-inventory.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 180000,
+    "input_hashes": {
+      "prototypes/content/ap-301-01-schemas-receipt.v1.0.json": "e07f0f18fa6f1143c0a4e433a1be849a96f62450ea08235cf696b9b26d32232f",
+      "prototypes/content/fp-catalog.v1.0.json": "74d21dc76a1914909e5d8da49efc276bde068be748d2bf765279b6d3d13c8716",
+      "prototypes/content/wf-content-core/Cargo.toml": "2e82dede2b62beedef1f8010098216f3e1f81ebde4a784999ed91344a5e2d967",
+      "prototypes/content/wf-content-core/Cargo.lock": "84be2c3367a00524df573d2c425368194241022a27c1af772eb8d79049810fd6",
+      "prototypes/content/inventory-reservation-report.v1.0.json": "0c83c3f26a2fad6e6537bd3d768bc96f18e723146a0c64b17965d97994aa2ba7",
+      "prototypes/content/capacity-comparator-report.v1.0.json": "6d1d93482fe0ae8a2a1fe47a61130e79e6901f52123d399def8c5b6f5bcb1ded",
+      "prototypes/content/rc-r100-provenance-report.v1.0.json": "33f063fdc82eabe2b5b08dff8dad8bd4827337e296b4d39e6e63d8190d7f6a80"
+    },
+    "expected_positive": "Atomic inventory reservations, typed per-item conservation ledger, 10,000-op fuzz, D-05 SLOTS/VOLUME/MASS comparator, and RC-R-100 provenance trace PASS with zero private leakage",
+    "expected_negative": "Overflow, partial request, concurrent conflict, cancel/retry duplication, invalid unit, duplicate provenance, missing provenance event, or unauthorized audit access rejects without mutation"
+  },
+  "mandatory_cases": {
+    "RC-R-100": {
+      "verdict": "PASS",
+      "owner_phase_scope": "M3 generic transaction provenance only; actual M8 trade/theft evidence and M10 administrative privacy regression remain later gates.",
+      "later_clause_phases": [
+        "M8",
+        "M10"
+      ],
+      "private_leakage_detected": false
+    }
+  },
+  "inventory_summary": {
+    "cases_total": 8,
+    "all_cases_passed": true,
+    "all_items_conserved": true,
+    "fuzz_10k_operations": 10000,
+    "fuzz_10k_committed": 6877,
+    "fuzz_10k_cancelled": 2197,
+    "fuzz_10k_rejected": 926,
+    "fuzz_10k_conserved": true,
+    "fuzz_final_sha256": "4d62c441e9b7bd884bf28cb85d6aa9f1272c1946d96b2c9cb5ec4915af0c8777"
+  },
+  "d05_capacity_comparator": [
+    {
+      "family_id": "SLOTS",
+      "initial_limit": 3,
+      "upgraded_limit": 8,
+      "pre_upgrade_accepted": 3,
+      "pre_upgrade_rejected": 2,
+      "post_upgrade_accepted": 5,
+      "overflow_reason_code": "CAPACITY_OVERFLOW_SLOTS",
+      "overflow_ui_reason": "Storage full: needs 4 slots, limit is 3",
+      "deterministic_sha256_match": true,
+      "conserved": true,
+      "ui_fields_required": 1
+    },
+    {
+      "family_id": "VOLUME",
+      "initial_limit": 150000,
+      "upgraded_limit": 400000,
+      "pre_upgrade_accepted": 2,
+      "pre_upgrade_rejected": 3,
+      "post_upgrade_accepted": 3,
+      "overflow_reason_code": "CAPACITY_OVERFLOW_VOLUME",
+      "overflow_ui_reason": "Volume exceeded: needs 175000 mL, limit is 150000 mL",
+      "deterministic_sha256_match": true,
+      "conserved": true,
+      "ui_fields_required": 2
+    },
+    {
+      "family_id": "MASS",
+      "initial_limit": 150000,
+      "upgraded_limit": 400000,
+      "pre_upgrade_accepted": 1,
+      "pre_upgrade_rejected": 4,
+      "post_upgrade_accepted": 3,
+      "overflow_reason_code": "CAPACITY_OVERFLOW_MASS",
+      "overflow_ui_reason": "Mass limit exceeded: needs 185000 g, limit is 150000 g",
+      "deterministic_sha256_match": true,
+      "conserved": true,
+      "ui_fields_required": 2
+    }
+  ],
+  "decision_locks": {
+    "D01_locked": false,
+    "D20_locked": false,
+    "D21_locked": false,
+    "D37_locked": false,
+    "D39_locked": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "independent_review": {
+    "review_id": "AP-301-02-B",
+    "reviewer_conversation_id": "82243c38f9c5b4a53360dec9fe47cebb",
+    "verdict": "independently_reviewed"
+  }
+}

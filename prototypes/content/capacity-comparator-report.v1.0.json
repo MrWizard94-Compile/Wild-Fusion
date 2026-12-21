@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "workload_seed": 30102,
+  "modes": [
+    {
+      "family_id": "SLOTS",
+      "initial_limit": 3,
+      "upgraded_limit": 8,
+      "pre_upgrade_accepted": 3,
+      "pre_upgrade_rejected": 2,
+      "post_upgrade_accepted": 5,
+      "overflow_reason_code": "CAPACITY_OVERFLOW_SLOTS",
+      "overflow_ui_reason": "Storage full: needs 4 slots, limit is 3",
+      "deterministic_sha256_match": true,
+      "conserved": true,
+      "ui_fields_required": 1
+    },
+    {
+      "family_id": "VOLUME",
+      "initial_limit": 150000,
+      "upgraded_limit": 400000,
+      "pre_upgrade_accepted": 2,
+      "pre_upgrade_rejected": 3,
+      "post_upgrade_accepted": 3,
+      "overflow_reason_code": "CAPACITY_OVERFLOW_VOLUME",
+      "overflow_ui_reason": "Volume exceeded: needs 175000 mL, limit is 150000 mL",
+      "deterministic_sha256_match": true,
+      "conserved": true,
+      "ui_fields_required": 2
+    },
+    {
+      "family_id": "MASS",
+      "initial_limit": 150000,
+      "upgraded_limit": 400000,
+      "pre_upgrade_accepted": 1,
+      "pre_upgrade_rejected": 4,
+      "post_upgrade_accepted": 3,
+      "overflow_reason_code": "CAPACITY_OVERFLOW_MASS",
+      "overflow_ui_reason": "Mass limit exceeded: needs 185000 g, limit is 150000 g",
+      "deterministic_sha256_match": true,
+      "conserved": true,
+      "ui_fields_required": 2
+    }
+  ]
+}

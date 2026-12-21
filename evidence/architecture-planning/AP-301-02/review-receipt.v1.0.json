@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-301",
+  "slice_id": "AP-301-02",
+  "review_id": "AP-301-02-B",
+  "integration_id": "AP-301-02-C",
+  "reviewer_conversation_id": "82243c38f9c5b4a53360dec9fe47cebb",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-21T16:59:05Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/content/ap-301-01-schemas-receipt.v1.0.json": "e07f0f18fa6f1143c0a4e433a1be849a96f62450ea08235cf696b9b26d32232f",
+    "prototypes/content/fp-catalog.v1.0.json": "74d21dc76a1914909e5d8da49efc276bde068be748d2bf765279b6d3d13c8716",
+    "prototypes/content/wf-content-core/Cargo.toml": "2e82dede2b62beedef1f8010098216f3e1f81ebde4a784999ed91344a5e2d967",
+    "prototypes/content/wf-content-core/Cargo.lock": "84be2c3367a00524df573d2c425368194241022a27c1af772eb8d79049810fd6",
+    "prototypes/content/inventory-reservation-report.v1.0.json": "0c83c3f26a2fad6e6537bd3d768bc96f18e723146a0c64b17965d97994aa2ba7",
+    "prototypes/content/capacity-comparator-report.v1.0.json": "6d1d93482fe0ae8a2a1fe47a61130e79e6901f52123d399def8c5b6f5bcb1ded",
+    "prototypes/content/rc-r100-provenance-report.v1.0.json": "33f063fdc82eabe2b5b08dff8dad8bd4827337e296b4d39e6e63d8190d7f6a80",
+    "prototypes/content/verify-ap-301-02-inventory.mjs": "55514f1715ad7532edb2d018fa07dd06b9da3b6e880c93c10a2e5b27617ce1ba",
+    "prototypes/content/ap-301-02-inventory-receipt.v1.0.json": "9a646ec24aa44778487a15f5c40789230e5e8d6b316db155a95f1308494801f5"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/content/ap-301-02-inventory-receipt.v1.0.json": "3d90dece763b391eabb46375fa653be198ea88baacb707d94dec5a37a1ea024d"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-301-02/verifier-output.json",
+  "raw_verifier_output_sha256": "7b307fe4fe7d0870e6bb25b6d034fbc3b3e00444ad4adbcda26b9fd28dfe808b",
+  "summary": "Strict read-only AP-301-02-B audit verified atomic InventoryLedger reservations (8/8 matrix cases conserved, zero partial mutation), 10,000-op seeded fuzz conservation (6877 committed, 2197 cancelled, 926 rejected, sha256 4d62c441...), D-05 SLOTS/VOLUME/MASS identical-workload comparator with UI-readable overflow reasons, RC-R-100 PASS (bounded M3 generic provenance scope, 4/4 SHA-256 chain hashes verified, zero private-field leakage, duplicate/missing/unauthorized CLI rejections), 8/8 semantic negative controls firing exact guards, zero render/window/network deps, and zero edits to WP301_S1_SHA or frozen files.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nRead-only independent audit of Milestone M3 slice AP-301-02 (WP-301 Slice 2) completed with ZERO defects and ZERO file edits."
+}

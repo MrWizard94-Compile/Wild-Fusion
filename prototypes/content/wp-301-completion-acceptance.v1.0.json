@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-301",
+  "milestone": "M3",
+  "role": "engineer",
+  "status": "accepted",
+  "predecessor_acceptance": {
+    "work_package": "G-M2",
+    "path": "evidence/gates/M2/g-m2-completion-acceptance.v1.0.json",
+    "commit_sha": "db55f939dc6e0c316adab6014a45c30873c2f9f5"
+  },
+  "slice_integrations": {
+    "AP-301-01-C": {
+      "status": "accepted",
+      "commit_sha": "968541d0f109388bf5484d64ad3e2ddf587074d3",
+      "work_id": "AP-301-01-A",
+      "review_id": "AP-301-01-B",
+      "reviewer_conversation_id": "6462e36faa0366b7329ee58542b5636d",
+      "receipt": "prototypes/content/ap-301-01-schemas-receipt.v1.0.json",
+      "receipt_sha256": "e07f0f18fa6f1143c0a4e433a1be849a96f62450ea08235cf696b9b26d32232f",
+      "review_receipt": "evidence/architecture-planning/AP-301-01/review-receipt.v1.0.json"
+    },
+    "AP-301-02-C": {
+      "status": "accepted",
+      "base_commit_sha": "968541d0f109388bf5484d64ad3e2ddf587074d3",
+      "work_id": "AP-301-02-A",
+      "review_id": "AP-301-02-B",
+      "reviewer_conversation_id": "82243c38f9c5b4a53360dec9fe47cebb",
+      "receipt": "prototypes/content/ap-301-02-inventory-receipt.v1.0.json",
+      "receipt_sha256": "3d90dece763b391eabb46375fa653be198ea88baacb707d94dec5a37a1ea024d",
+      "review_receipt": "evidence/architecture-planning/AP-301-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_wp_301": {
+    "id": "CLOSE:WP-301",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "WP-301/OUT-01",
+        "statement": "Versioned definition schema, stable IDs, typed units and transaction reservations",
+        "path": "prototypes/content/content-schema.v1.0.json",
+        "sha256": "4161abf1bf3cd3623dec0fef8b2edfe17fa8ff3ba6ececdf95a343a2a687623c",
+        "supplemental_path": "prototypes/content/fp-catalog.v1.0.json",
+        "supplemental_sha256": "74d21dc76a1914909e5d8da49efc276bde068be748d2bf765279b6d3d13c8716",
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-301/OUT-02",
+        "statement": "negative fixture",
+        "path": "prototypes/content/inventory-reservation-report.v1.0.json",
+        "sha256": "0c83c3f26a2fad6e6537bd3d768bc96f18e723146a0c64b17965d97994aa2ba7",
+        "supplemental_path": "prototypes/content/rc-r100-provenance-report.v1.0.json",
+        "supplemental_sha256": "33f063fdc82eabe2b5b08dff8dad8bd4827337e296b4d39e6e63d8190d7f6a80",
+        "verdict": "PASS"
+      }
+    ],
+    "required_local_cases": [
+      {
+        "case_id": "RC-R-100",
+        "verdict": "PASS",
+        "owner_phase_scope": "M3 generic transaction provenance only; actual M8 trade/theft evidence and M10 administrative privacy regression remain later gates.",
+        "later_clause_phases": [
+          "M8",
+          "M10"
+        ],
+        "report_path": "prototypes/content/rc-r100-provenance-report.v1.0.json",
+        "report_sha256": "33f063fdc82eabe2b5b08dff8dad8bd4827337e296b4d39e6e63d8190d7f6a80"
+      }
+    ],
+    "deferred_future_cases": [
+      {
+        "case_id": "M6-026",
+        "status": "deferred_to_M6_with_M3_conservation_precheck",
+        "note": "10,000-op headless conservation fuzz pre-verified in M3 (sha256 4d62c441...); M6 gate remains open."
+      }
+    ],
+    "negative_controls": "16/16",
+    "decision_boundaries": {
+      "D-01": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M5"
+      },
+      "D-20": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M8"
+      },
+      "D-21": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M8"
+      },
+      "D-37": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M5"
+      },
+      "D-39": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M11"
+      }
+    }
+  },
+  "accept_wp_301": {
+    "id": "ACCEPT:WP-301",
+    "status": "accepted",
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0",
+  "all_cases_passed": true,
+  "all_items_conserved": true,
+  "cases": [
+    {
+      "id": "atomic_reserve_and_commit",
+      "expected_ok": true,
+      "actual_ok": true,
+      "error_code": null,
+      "ui_reason": null,
+      "conserved_after": true
+    },
+    {
+      "id": "idempotent_commit_retry",
+      "expected_ok": true,
+      "actual_ok": true,
+      "error_code": null,
+      "ui_reason": null,
+      "conserved_after": true
+    },
+    {
+      "id": "overflow_slots_rejected_atomic",
+      "expected_ok": false,
+      "actual_ok": false,
+      "error_code": "CAPACITY_OVERFLOW_SLOTS",
+      "ui_reason": "Storage full: needs 3 slots, limit is 2",
+      "conserved_after": true
+    },
+    {
+      "id": "partial_request_atomic_reject",
+      "expected_ok": false,
+      "actual_ok": false,
+      "error_code": "INSUFFICIENT_STOCK",
+      "ui_reason": "Insufficient 'resource.iron_ore' in src_box: have 100, need 150",
+      "conserved_after": true
+    },
+    {
+      "id": "concurrent_reservation_conflict",
+      "expected_ok": false,
+      "actual_ok": false,
+      "error_code": "CONCURRENT_RESERVATION_CONFLICT",
+      "ui_reason": "Stock for 'resource.wood' is reserved by another operation (10 available of 60 total, need 20)",
+      "conserved_after": true
+    },
+    {
+      "id": "cancel_and_idempotent_retry",
+      "expected_ok": true,
+      "actual_ok": true,
+      "error_code": null,
+      "ui_reason": null,
+      "conserved_after": true
+    },
+    {
+      "id": "invalid_unit_mismatch_rejected",
+      "expected_ok": false,
+      "actual_ok": false,
+      "error_code": "INVALID_UNIT_MISMATCH",
+      "ui_reason": "Item 'resource.wood' uses unit 'item', got 'L'",
+      "conserved_after": true
+    },
+    {
+      "id": "negative_quantity_rejected",
+      "expected_ok": false,
+      "actual_ok": false,
+      "error_code": "ZERO_OR_NEGATIVE_QUANTITY",
+      "ui_reason": "Quantity must be > 0 for 'resource.wood', got -5",
+      "conserved_after": true
+    }
+  ],
+  "fuzz_10k_operations": 10000,
+  "fuzz_10k_committed": 6877,
+  "fuzz_10k_cancelled": 2197,
+  "fuzz_10k_rejected": 926,
+  "fuzz_10k_conserved": true,
+  "fuzz_final_sha256": "4d62c441e9b7bd884bf28cb85d6aa9f1272c1946d96b2c9cb5ec4915af0c8777",
+  "typed_per_item_ledger": [
+    {
+      "item_id": "component.basic_circuit",
+      "unit": "item",
+      "explicit_sources": 0,
+      "explicit_sinks": 0,
+      "in_containers": 0,
+      "in_reservations_view": 0,
+      "conserved": true
+    },
+    {
+      "item_id": "component.conveyor_segment",
+      "unit": "item",
+      "explicit_sources": 0,
+      "explicit_sinks": 0,
+      "in_containers": 0,
+      "in_reservations_view": 0,
+      "conserved": true
+    },
+    {
+      "item_id": "component.mechanical_parts",
+      "unit": "item",
+      "explicit_sources": 0,
+      "explicit_sinks": 0,
+      "in_containers": 0,
+      "in_reservations_view": 0,
+      "conserved": true
+    },
+    {
+      "item_id": "component.wire",
+      "unit": "item",
+      "explicit_sources": 0,
+      "explicit_sinks": 0,
+      "in_containers": 0,
+      "in_reservations_view": 0,
+      "conserved": true
+    },
+    {
+      "item_id": "material.copper_ingot",
+      "unit": "item",
+      "explicit_sources": 0,
+      "explicit_sinks": 0,
+      "in_containers": 0,
+      "in_reservations_view": 0,
+      "conserved": true
+    },
+    {
+      "item_id": "material.iron_ingot",
+      "unit": "item",
+      "explicit_sources": 0,
+      "explicit_sinks": 0,
+      "in_containers": 0,
+      "in_reservations_view": 0,
+      "conserved": true
+    },
+    {
+      "item_id": "resource.coal",
+      "unit": "item",
+      "explicit_sources": 0,
+      "explicit_sinks": 0,
+      "in_containers": 0,
+      "in_reservations_view": 0,
+      "conserved": true
+    },
+    {
+      "item_id": "resource.copper_ore",
+      "unit": "item",
+      "explicit_sources": 0,
+      "explicit_sinks": 0,
+      "in_containers": 0,
+      "in_reservations_view": 0,
+      "conserved": true
+    },
+    {
+      "item_id": "resource.iron_ore",
+      "unit": "item",
+      "explicit_sources": 100,
+      "explicit_sinks": 0,
+      "in_containers": 100,
+      "in_reservations_view": 0,
+      "conserved": true
+    },
+    {
+      "item_id": "resource.scrap",
+      "unit": "item",
+      "explicit_sources": 0,
+      "explicit_sinks": 0,
+      "in_containers": 0,
+      "in_reservations_view": 0,
+      "conserved": true
+    },
+    {
+      "item_id": "resource.stone",
+      "unit": "item",
+      "explicit_sources": 100,
+      "explicit_sinks": 0,
+      "in_containers": 100,
+      "in_reservations_view": 0,
+      "conserved": true
+    },
+    {
+      "item_id": "resource.wood",
+      "unit": "item",
+      "explicit_sources": 100,
+      "explicit_sinks": 0,
+      "in_containers": 100,
+      "in_reservations_view": 0,
+      "conserved": true
+    }
+  ]
+}

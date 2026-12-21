@@ -1,0 +1,61 @@
+{
+  "tool": "verify-ap-301-02-inventory.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "rc_r100_verdict": "PASS",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "968541d0f109388bf5484d64ad3e2ddf587074d3",
+    "remote_head_sha": "968541d0f109388bf5484d64ad3e2ddf587074d3",
+    "ancestry_verified": true
+  },
+  "probe_elapsed_ms": 23884,
+  "fuzz_final_sha256": "4d62c441e9b7bd884bf28cb85d6aa9f1272c1946d96b2c9cb5ec4915af0c8777",
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "overflow_slots_rejected",
+        "detected": true,
+        "reason": "missing_inventory_rejection:overflow_slots_rejected_atomic:CAPACITY_OVERFLOW_SLOTS"
+      },
+      {
+        "id": "partial_request_atomic_rejected",
+        "detected": true,
+        "reason": "missing_inventory_rejection:partial_request_atomic_reject:INSUFFICIENT_STOCK"
+      },
+      {
+        "id": "concurrent_reservation_conflict_rejected",
+        "detected": true,
+        "reason": "missing_inventory_rejection:concurrent_reservation_conflict:CONCURRENT_RESERVATION_CONFLICT"
+      },
+      {
+        "id": "cancel_retry_loss_rejected",
+        "detected": true,
+        "reason": "cancel_retry_failed"
+      },
+      {
+        "id": "invalid_unit_mismatch_rejected",
+        "detected": true,
+        "reason": "missing_inventory_rejection:invalid_unit_mismatch_rejected:INVALID_UNIT_MISMATCH"
+      },
+      {
+        "id": "real_cli_rc_r100_duplicate_rejected",
+        "detected": true,
+        "reason": "rc_r100_duplicate_not_rejected"
+      },
+      {
+        "id": "real_cli_rc_r100_missing_event_rejected",
+        "detected": true,
+        "reason": "rc_r100_missing_not_rejected"
+      },
+      {
+        "id": "real_cli_rc_r100_unauthorized_rejected",
+        "detected": true,
+        "reason": "rc_r100_unauthorized_not_rejected"
+      }
+    ]
+  }
+}

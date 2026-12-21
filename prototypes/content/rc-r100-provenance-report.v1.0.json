@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "case_id": "RC-R-100",
+  "owner_wp": "WP-301",
+  "gate": "M3",
+  "owner_phase_scope": "M3 generic transaction provenance only; actual M8 trade/theft evidence and M10 administrative privacy regression remain later gates.",
+  "later_clause_phases": [
+    "M8",
+    "M10"
+  ],
+  "verdict": "PASS",
+  "private_leakage_detected": false,
+  "negative_controls_rejected": [
+    "duplicate_provenance_op",
+    "missing_provenance_event",
+    "unauthorized_audit_access"
+  ],
+  "trace": {
+    "origin_op_id": "op-craft-001",
+    "item_id": "component.basic_circuit",
+    "owner_chain": [
+      "machine.assembler.01",
+      "player.alice",
+      "storage.guild_vault",
+      "player.bob",
+      "player.eve"
+    ],
+    "operation_ids": [
+      "op-craft-001",
+      "op-transfer-002",
+      "op-trade-003",
+      "op-theft-004"
+    ],
+    "events": [
+      {
+        "seq": 1,
+        "op_id": "op-craft-001",
+        "kind": "craft",
+        "item_id": "component.basic_circuit",
+        "qty": 2,
+        "from_actor": "machine.assembler.01",
+        "to_actor": "player.alice",
+        "origin_op_id": "op-craft-001",
+        "entry_hash": "766577bf703ea5f11d9abfde28c395f8ca2fb5b2462dd17e0b5a1f7f144bc94c"
+      },
+      {
+        "seq": 2,
+        "op_id": "op-transfer-002",
+        "kind": "transfer",
+        "item_id": "component.basic_circuit",
+        "qty": 2,
+        "from_actor": "player.alice",
+        "to_actor": "storage.guild_vault",
+        "origin_op_id": "op-craft-001",
+        "entry_hash": "c6051877b12f623793bca1acdbf23bf0f6d38e36da072424233bd1b663174667"
+      },
+      {
+        "seq": 3,
+        "op_id": "op-trade-003",
+        "kind": "trade",
+        "item_id": "component.basic_circuit",
+        "qty": 2,
+        "from_actor": "storage.guild_vault",
+        "to_actor": "player.bob",
+        "origin_op_id": "op-craft-001",
+        "entry_hash": "71167a81ba4d93116161e157534c5bb3dc97f122fb65800b414ba20c67c525a4"
+      },
+      {
+        "seq": 4,
+        "op_id": "op-theft-004",
+        "kind": "theft_report",
+        "item_id": "component.basic_circuit",
+        "qty": 2,
+        "from_actor": "player.bob",
+        "to_actor": "player.eve",
+        "origin_op_id": "op-craft-001",
+        "entry_hash": "4c0f5e52569ed3674aacbd0d3b590853ec9291559e8dd057f931e3c28eec40a7"
+      }
+    ],
+    "private_fields_redacted": true,
+    "chain_verified": true
+  }
+}
