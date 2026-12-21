@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M2",
+  "slice_id": "AP-G-M2-01",
+  "work_id": "AP-G-M2-01-A",
+  "review_id": "AP-G-M2-01-B",
+  "integration_id": "AP-G-M2-01-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "evidence/gates/M2/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-G-M2-01/"
+  ],
+  "execution_baseline": "f35eda5f34dc416fdde95e8045cefb9f2b6ffe5f",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "f35eda5f34dc416fdde95e8045cefb9f2b6ffe5f",
+    "adapter_path": "evidence/gates/M2/verify-ap-g-m2-01-integration.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "evidence/gates/M2/verify-ap-g-m2-01-integration.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 480000,
+    "input_hashes": {
+      "evidence/gates/M1/g-m1-completion-acceptance.v1.0.json": "bddabcdb98503f48be7f52bc24a31de25c688c27b16c105cb533a2533316c61a",
+      "prototypes/authority/wp-202-completion-acceptance.v1.0.json": "c698168db7257f980c9b5175f2fbb0265dadae9a4a7e15af7e6dc23e61a1b178",
+      "prototypes/network/wp-201-completion-acceptance.v1.0.json": "3a446341ff361aead0b812df0cb76312912494af246e9d621f9bc8a0ae33d906",
+      "evidence/gates/M2/m2-integration-bundle.v1.0.json": "d8cc88163f17426d75a3de4b5db11289d491807db18741c5b7ec7062710ee740",
+      "prototypes/authority/ap-202-01-envelope-receipt.v1.0.json": "c5f1bb38c22dc3eca420d7a7e5eadfffd5959c858c555352b3f8c813c0e82b4d",
+      "prototypes/authority/ap-202-02-transactions-receipt.v1.0.json": "9a8ed8813ea473696254b8f6425c31815826d8bd118ca2dd47a719803f24f6e8",
+      "prototypes/network/ap-201-01-multiplayer-receipt.v1.0.json": "e843a131d07313a77fa7b4b60e7e3db3fb691109d032509ad184302916272315",
+      "prototypes/network/ap-201-02-sweep-receipt.v1.0.json": "a8ded5dc3b9703c6006de34b5310232421b52336703b84f9ea18aede0e48cc7f"
+    },
+    "expected_positive": "G-M1, WP-202, WP-201 acceptances and all 4 M2 slice receipts (incl. POT-02 PASS) validated; G-M2/OUT-01 passes across all 3 stacks under 150ms/1% loss with 8 unique OS PIDs per stack, live session revocation enforcement, competing 7+7 race (stock 3), duplicate replay, reconnect convergence, and journal chain verification",
+    "expected_negative": "Missing predecessor acceptance, unreviewed slice, non-unique PIDs, post-revocation acceptance, unauthorized mutation, broken journal chain, missing POT-02, or premature decision lock fails"
+  },
+  "predecessor_slices_verified": [
+    {
+      "slice_id": "AP-202-01",
+      "status": "independently_reviewed",
+      "reviewer": "3167cd91e7e34de441d2efe76cd8d8b4"
+    },
+    {
+      "slice_id": "AP-202-02",
+      "status": "independently_reviewed",
+      "reviewer": "d850fdb9c318ac10b8b8a5d257e7387e"
+    },
+    {
+      "slice_id": "AP-201-01",
+      "status": "independently_reviewed",
+      "reviewer": "b3d49c9e196e9ed7f2db239584e6b204"
+    },
+    {
+      "slice_id": "AP-201-02",
+      "status": "independently_reviewed",
+      "reviewer": "a459a07687a5caba9cccff6d25e14ca8"
+    }
+  ],
+  "crosstest_summary": {
+    "LIGHTYEAR": {
+      "unique_os_pids": 8,
+      "stock_remaining": 3,
+      "conserved_total": 10,
+      "unauthorized_mutations": 0,
+      "live_revocation_enforced": true,
+      "live_neg_rejected": true
+    },
+    "INDEPENDENT": {
+      "unique_os_pids": 8,
+      "stock_remaining": 3,
+      "conserved_total": 10,
+      "unauthorized_mutations": 0,
+      "live_revocation_enforced": true,
+      "live_neg_rejected": true
+    },
+    "NATIVE": {
+      "unique_os_pids": 8,
+      "stock_remaining": 3,
+      "conserved_total": 10,
+      "unauthorized_mutations": 0,
+      "live_revocation_enforced": true,
+      "live_neg_rejected": true
+    }
+  },
+  "decision_locks": {
+    "D01_locked": false,
+    "D02_locked": false,
+    "D20_locked": false,
+    "D21_locked": false,
+    "D37_locked": false,
+    "D39_locked": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked"
+  },
+  "independent_review": {
+    "review_id": "AP-G-M2-01-B",
+    "reviewer_conversation_id": "d4196543e3e20112d76c272d1d4ccf13",
+    "verdict": "independently_reviewed"
+  }
+}

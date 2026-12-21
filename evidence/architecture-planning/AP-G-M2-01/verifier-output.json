@@ -1,0 +1,93 @@
+{
+  "tool": "verify-ap-g-m2-01-integration.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "f35eda5f34dc416fdde95e8045cefb9f2b6ffe5f",
+    "remote_head_sha": "f35eda5f34dc416fdde95e8045cefb9f2b6ffe5f",
+    "ancestry_verified": true
+  },
+  "live_crosstest": {
+    "LIGHTYEAR": {
+      "stack": "LIGHTYEAR",
+      "revoked_confirmed": true,
+      "post_revoke_accepted": false,
+      "post_revoke_denial": "SessionRevoked",
+      "rejected_auth": true,
+      "rejected_forged_take": true,
+      "unauthorized_mutations": 0,
+      "journal_chain_verified": true,
+      "proxy_packets": 115
+    },
+    "INDEPENDENT": {
+      "stack": "INDEPENDENT",
+      "revoked_confirmed": true,
+      "post_revoke_accepted": false,
+      "post_revoke_denial": "SessionRevoked",
+      "rejected_auth": true,
+      "rejected_forged_take": true,
+      "unauthorized_mutations": 0,
+      "journal_chain_verified": true,
+      "proxy_packets": 792
+    },
+    "NATIVE": {
+      "stack": "NATIVE",
+      "revoked_confirmed": true,
+      "post_revoke_accepted": false,
+      "post_revoke_denial": "SessionRevoked",
+      "rejected_auth": true,
+      "rejected_forged_take": true,
+      "unauthorized_mutations": 0,
+      "journal_chain_verified": true,
+      "proxy_packets": 32
+    }
+  },
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "live_session_revocation_required",
+        "detected": true,
+        "reason": "live_revocation_failed:LIGHTYEAR"
+      },
+      {
+        "id": "live_forged_auth_rejection_required",
+        "detected": true,
+        "reason": "live_crosstest_neg_failed:INDEPENDENT"
+      },
+      {
+        "id": "missing_wp201_ancestry_rejected",
+        "detected": true,
+        "reason": "missing_predecessor_ancestry"
+      },
+      {
+        "id": "unreviewed_m2_slice_rejected",
+        "detected": true,
+        "reason": "slice_not_reviewed:AP-202-01"
+      },
+      {
+        "id": "non_unique_os_pids_rejected",
+        "detected": true,
+        "reason": "non_unique_os_pids:NATIVE:3"
+      },
+      {
+        "id": "broken_journal_chain_rejected",
+        "detected": true,
+        "reason": "authority_or_journal_failed:LIGHTYEAR"
+      },
+      {
+        "id": "unauthorized_mutation_rejected",
+        "detected": true,
+        "reason": "authority_or_journal_failed:INDEPENDENT"
+      },
+      {
+        "id": "premature_d01_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-01"
+      }
+    ]
+  }
+}

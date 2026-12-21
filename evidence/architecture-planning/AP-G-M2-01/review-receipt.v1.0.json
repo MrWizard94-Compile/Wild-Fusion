@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M2",
+  "slice_id": "AP-G-M2-01",
+  "review_id": "AP-G-M2-01-B",
+  "integration_id": "AP-G-M2-01-C",
+  "reviewer_conversation_id": "d4196543e3e20112d76c272d1d4ccf13",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-21T15:55:43Z",
+  "pre_bind_candidate_sha256": {
+    "evidence/gates/M1/g-m1-completion-acceptance.v1.0.json": "bddabcdb98503f48be7f52bc24a31de25c688c27b16c105cb533a2533316c61a",
+    "prototypes/authority/wp-202-completion-acceptance.v1.0.json": "c698168db7257f980c9b5175f2fbb0265dadae9a4a7e15af7e6dc23e61a1b178",
+    "prototypes/network/wp-201-completion-acceptance.v1.0.json": "3a446341ff361aead0b812df0cb76312912494af246e9d621f9bc8a0ae33d906",
+    "evidence/gates/M2/m2-integration-bundle.v1.0.json": "d8cc88163f17426d75a3de4b5db11289d491807db18741c5b7ec7062710ee740",
+    "prototypes/authority/ap-202-01-envelope-receipt.v1.0.json": "c5f1bb38c22dc3eca420d7a7e5eadfffd5959c858c555352b3f8c813c0e82b4d",
+    "prototypes/authority/ap-202-02-transactions-receipt.v1.0.json": "9a8ed8813ea473696254b8f6425c31815826d8bd118ca2dd47a719803f24f6e8",
+    "prototypes/network/ap-201-01-multiplayer-receipt.v1.0.json": "e843a131d07313a77fa7b4b60e7e3db3fb691109d032509ad184302916272315",
+    "prototypes/network/ap-201-02-sweep-receipt.v1.0.json": "a8ded5dc3b9703c6006de34b5310232421b52336703b84f9ea18aede0e48cc7f",
+    "evidence/gates/M2/verify-ap-g-m2-01-integration.mjs": "a379935dba1609a393307f0a8151ebe05fadea9aefd623f36ce3288622dcadc2",
+    "evidence/gates/M2/ap-g-m2-01-integration-receipt.v1.0.json": "124e5708f68f953101d25431a9cbbcfe977ae043b22786acbc260b13a73a2310"
+  },
+  "post_bind_candidate_sha256": {
+    "evidence/gates/M2/ap-g-m2-01-integration-receipt.v1.0.json": "a83bc2d6f60597abeecf5e5b13a5aa6cf822e4c3d0e0851ba7f5b17f2cf087f5"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-G-M2-01/verifier-output.json",
+  "raw_verifier_output_sha256": "15da7ffdd7db84f3736f38785dc8272c2ac89406bf8bb9b96f4d5dd161c80b7a",
+  "summary": "Fresh independent read-only AP-G-M2-01-B audit verified G-M2/OUT-01 (m2-integration-bundle.v1.0.json PASS, 150ms/10ms/1% loss, 24/24 globally unique OS PIDs across 3 stacks x 8 processes), stock=3, conserved=10, unauthorized_mutations=0, journal_chain_verified=true, peak_queue_depth<=2, duplicate_replays=1, competing race valid in both winner orders (p1 won on LIGHTYEAR/INDEPENDENT; p2 won on NATIVE), live SessionRevoked enforcement, reconnect convergence, G-M1/WP-202/WP-201 ancestry and all 4 M2 slice receipts (incl. POT-02 PASS) via validateSliceReceipt, 8/8 input_hashes, 8/8 real negative controls, zero planning/M0/M1/WP-202/WP-201/README edits, Director CMSP note on README.md line 3 intact.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-G-M2-01-B (conversation_id: d4196543e3e20112d76c272d1d4ccf13)\nG-M2/OUT-01 PASS across all 3 stacks under 150ms/10ms/1% loss; 24/24 unique OS PIDs; stock=3, conserved=10, unauth=0, journal_chain_verified=true; live revocation (SessionRevoked) & neg_reject_check PASS; 4/4 M2 slice receipts validated (POT-02 PASS); 8/8 input_hashes match; 8/8 negative controls; README line 3 CMSP note byte-identical to afb7a47."
+}
