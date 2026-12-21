@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "output_id": "WP-201/OUT-01",
+  "case_id": "POT-02",
+  "verdict": "PASS",
+  "message_catalogue_path": "prototypes/network/message-catalogue.v1.0.json",
+  "message_catalogue_sha256": "bffc7727c6b8cc17fbb85d85af0fcf60e00fc264096c7f00bc15b4453188240a",
+  "scale_reporting_policy": "real_os_clients_and_synthetic_clients_reported_strictly_separately",
+  "external_spend_usd": 0,
+  "stacks": {
+    "LIGHTYEAR": {
+      "stack": "LIGHTYEAR",
+      "static_idle": {
+        "proxy_total_bps": 4342.18,
+        "proxy_s2c_bps": 1778.06,
+        "telemetry_ticks_received": 0,
+        "elapsed_ms": 3127,
+        "server_pid": 339073,
+        "client_pid": 339075
+      },
+      "active_sweep": {
+        "proxy_total_bps": 8920.17,
+        "proxy_s2c_bps": 4933.78,
+        "telemetry_ticks_received": 34,
+        "elapsed_ms": 3307,
+        "server_pid": 339078,
+        "client_pid": 339081
+      },
+      "privacy_filter": {
+        "non_owner_secret_leaked": false,
+        "owner_secret_visible_on_reconnect": true
+      },
+      "stale_snapshot_discard": {
+        "discarded_stale_client": true,
+        "server_stock_remaining": 10
+      },
+      "abuse_matrix": {
+        "malformed_rejected": 1,
+        "oversized_rejected": 1,
+        "rate_limited": 48,
+        "queue_overflow_rejected": 42,
+        "peak_queue_depth": 64,
+        "client_accepted_during_abuse": 0,
+        "unauthorized_mutations": 0,
+        "journal_chain_verified": true,
+        "client_pid": 339088,
+        "server_pid": 339083
+      },
+      "real_os_clients_verified": [
+        2,
+        4
+      ],
+      "synthetic_clients_verified": [
+        {
+          "conserved": true,
+          "count": 16,
+          "peak_queue_depth": 16,
+          "stock_remaining": 120
+        },
+        {
+          "conserved": true,
+          "count": 32,
+          "peak_queue_depth": 32,
+          "stock_remaining": 40
+        }
+      ]
+    },
+    "INDEPENDENT": {
+      "stack": "INDEPENDENT",
+      "static_idle": {
+        "proxy_total_bps": 21155.93,
+        "proxy_s2c_bps": 11257.71,
+        "telemetry_ticks_received": 0,
+        "elapsed_ms": 2918,
+        "server_pid": 339103,
+        "client_pid": 339106
+      },
+      "active_sweep": {
+        "proxy_total_bps": 25649.12,
+        "proxy_s2c_bps": 14567.6,
+        "telemetry_ticks_received": 33,
+        "elapsed_ms": 2944,
+        "server_pid": 339112,
+        "client_pid": 339115
+      },
+      "privacy_filter": {
+        "non_owner_secret_leaked": false,
+        "owner_secret_visible_on_reconnect": true
+      },
+      "stale_snapshot_discard": {
+        "discarded_stale_client": true,
+        "server_stock_remaining": 10
+      },
+      "abuse_matrix": {
+        "malformed_rejected": 1,
+        "oversized_rejected": 1,
+        "rate_limited": 44,
+        "queue_overflow_rejected": 46,
+        "peak_queue_depth": 64,
+        "client_accepted_during_abuse": 0,
+        "unauthorized_mutations": 0,
+        "journal_chain_verified": true,
+        "client_pid": 339122,
+        "server_pid": 339117
+      },
+      "real_os_clients_verified": [
+        2,
+        4
+      ],
+      "synthetic_clients_verified": [
+        {
+          "conserved": true,
+          "count": 16,
+          "peak_queue_depth": 16,
+          "stock_remaining": 120
+        },
+        {
+          "conserved": true,
+          "count": 32,
+          "peak_queue_depth": 32,
+          "stock_remaining": 40
+        }
+      ]
+    },
+    "NATIVE": {
+      "stack": "NATIVE",
+      "static_idle": {
+        "proxy_total_bps": 329.85,
+        "proxy_s2c_bps": 201.65,
+        "telemetry_ticks_received": 0,
+        "elapsed_ms": 3159,
+        "server_pid": 339126,
+        "client_pid": 339131
+      },
+      "active_sweep": {
+        "proxy_total_bps": 3430.99,
+        "proxy_s2c_bps": 2436.2,
+        "telemetry_ticks_received": 34,
+        "elapsed_ms": 3072,
+        "server_pid": 339140,
+        "client_pid": 339145
+      },
+      "privacy_filter": {
+        "non_owner_secret_leaked": false,
+        "owner_secret_visible_on_reconnect": true
+      },
+      "stale_snapshot_discard": {
+        "discarded_stale_client": true,
+        "server_stock_remaining": 10
+      },
+      "abuse_matrix": {
+        "malformed_rejected": 1,
+        "oversized_rejected": 1,
+        "rate_limited": 49,
+        "queue_overflow_rejected": 41,
+        "peak_queue_depth": 64,
+        "client_accepted_during_abuse": 0,
+        "unauthorized_mutations": 0,
+        "journal_chain_verified": true,
+        "client_pid": 339168,
+        "server_pid": 339154
+      },
+      "real_os_clients_verified": [
+        2,
+        4
+      ],
+      "synthetic_clients_verified": [
+        {
+          "count": 16,
+          "conserved": true,
+          "peak_queue_depth": 16,
+          "stock_remaining": 120
+        },
+        {
+          "count": 32,
+          "conserved": true,
+          "peak_queue_depth": 32,
+          "stock_remaining": 40
+        }
+      ]
+    }
+  }
+}

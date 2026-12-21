@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-201",
+  "slice_id": "AP-201-02",
+  "work_id": "AP-201-02-A",
+  "review_id": "AP-201-02-B",
+  "integration_id": "AP-201-02-C",
+  "status": "independently_reviewed",
+  "case_execution": {
+    "id": "POT-02",
+    "verdict": "PASS"
+  },
+  "logical_write_set": [
+    "prototypes/network/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-201-02/"
+  ],
+  "execution_baseline": "1511c51b371a3d7ffd49af11c8561ad7ef4514bc",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "1511c51b371a3d7ffd49af11c8561ad7ef4514bc",
+    "adapter_path": "prototypes/network/verify-ap-201-02-sweep.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/network/verify-ap-201-02-sweep.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 480000,
+    "input_hashes": {
+      "prototypes/network/ap-201-01-multiplayer-receipt.v1.0.json": "e843a131d07313a77fa7b4b60e7e3db3fb691109d032509ad184302916272315",
+      "prototypes/network/message-catalogue.v1.0.json": "bffc7727c6b8cc17fbb85d85af0fcf60e00fc264096c7f00bc15b4453188240a",
+      "prototypes/network/pot02-impairment-and-abuse-report.v1.0.json": "66f9143093643313ac4c37794d0fa65e948ac182150a642eb8e4e8144c88ad36",
+      "prototypes/network/run-pot02-sweep.mjs": "0d1851097673f7806a0ed7974820719ad4ee229df4695d0ce2606163ecdbd708"
+    },
+    "expected_positive": "R-085 catalogue complete, static idle emits zero periodic growth, active sweep exceeds static bytes/sec, non-owner private secret null, stale client snapshot discarded, malformed/oversized/110-burst rejected with queue<=64, real [2,4] vs synthetic [16,32] scale reported separately, POT-02 PASS",
+    "expected_negative": "Malformed/oversized/flood acceptance, privacy leak, stale snapshot acceptance, conflated real/synthetic scale, static growth, incomplete R-085 catalogue, or unreviewed AP-201-01 fails"
+  },
+  "sweep_summary": {
+    "LIGHTYEAR": {
+      "static_idle_ticks": 0,
+      "active_sweep_ticks_gt_5": true,
+      "active_bps_gt_static_bps": true,
+      "privacy_clean": true,
+      "stale_discarded": true,
+      "live_malformed_ge_1": true,
+      "live_oversized_ge_1": true,
+      "live_rate_limited_ge_1": true,
+      "live_queue_overflow_ge_1": true,
+      "live_peak_queue_le_64": true
+    },
+    "INDEPENDENT": {
+      "static_idle_ticks": 0,
+      "active_sweep_ticks_gt_5": true,
+      "active_bps_gt_static_bps": true,
+      "privacy_clean": true,
+      "stale_discarded": true,
+      "live_malformed_ge_1": true,
+      "live_oversized_ge_1": true,
+      "live_rate_limited_ge_1": true,
+      "live_queue_overflow_ge_1": true,
+      "live_peak_queue_le_64": true
+    },
+    "NATIVE": {
+      "static_idle_ticks": 0,
+      "active_sweep_ticks_gt_5": true,
+      "active_bps_gt_static_bps": true,
+      "privacy_clean": true,
+      "stale_discarded": true,
+      "live_malformed_ge_1": true,
+      "live_oversized_ge_1": true,
+      "live_rate_limited_ge_1": true,
+      "live_queue_overflow_ge_1": true,
+      "live_peak_queue_le_64": true
+    }
+  },
+  "decision_locks": {
+    "D01_locked": false,
+    "D02_locked": false,
+    "D20_locked": false,
+    "D21_locked": false,
+    "D37_locked": false,
+    "D39_locked": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked"
+  },
+  "independent_review": {
+    "review_id": "AP-201-02-B",
+    "reviewer_conversation_id": "a459a07687a5caba9cccff6d25e14ca8",
+    "verdict": "independently_reviewed"
+  }
+}

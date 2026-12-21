@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-201",
+  "milestone": "M2",
+  "role": "network_engineer",
+  "status": "accepted",
+  "activation_id": "WF-M0-ACT-88ec528c",
+  "predecessor_acceptances": [
+    {
+      "work_package": "G-M1",
+      "path": "evidence/gates/M1/g-m1-completion-acceptance.v1.0.json",
+      "commit_sha": "507c52b586fc4970ff10209af9235198f9ea154c"
+    },
+    {
+      "work_package": "WP-202",
+      "path": "prototypes/authority/wp-202-completion-acceptance.v1.0.json",
+      "commit_sha": "231a3198ef2502590e4e446a8339848980c28b25"
+    }
+  ],
+  "slice_integrations": {
+    "AP-201-01-C": {
+      "status": "accepted",
+      "commit_sha": "1511c51b371a3d7ffd49af11c8561ad7ef4514bc",
+      "work_id": "AP-201-01-A",
+      "review_id": "AP-201-01-B",
+      "reviewer_conversation_id": "b3d49c9e196e9ed7f2db239584e6b204",
+      "receipt": "prototypes/network/ap-201-01-multiplayer-receipt.v1.0.json",
+      "receipt_sha256": "e843a131d07313a77fa7b4b60e7e3db3fb691109d032509ad184302916272315",
+      "review_receipt": "evidence/architecture-planning/AP-201-01/review-receipt.v1.0.json"
+    },
+    "AP-201-02-C": {
+      "status": "accepted",
+      "work_id": "AP-201-02-A",
+      "review_id": "AP-201-02-B",
+      "reviewer_conversation_id": "a459a07687a5caba9cccff6d25e14ca8",
+      "base_commit_sha": "1511c51b371a3d7ffd49af11c8561ad7ef4514bc",
+      "receipt": "prototypes/network/ap-201-02-sweep-receipt.v1.0.json",
+      "receipt_sha256": "a8ded5dc3b9703c6006de34b5310232421b52336703b84f9ea18aede0e48cc7f",
+      "review_receipt": "evidence/architecture-planning/AP-201-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_wp_201": {
+    "id": "CLOSE:WP-201",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "WP-201/OUT-01",
+        "statement": "Impairment, bandwidth, reconnect, and abuse matrix across all 3 networking comparator families",
+        "path": "prototypes/network/pot02-impairment-and-abuse-report.v1.0.json",
+        "sha256": "66f9143093643313ac4c37794d0fa65e948ac182150a642eb8e4e8144c88ad36",
+        "supplemental_path": "prototypes/network/pot02-network-benchmark.v1.0.json",
+        "supplemental_sha256": "3264f42344cef9aa29a805704fe9c4b148d2d7754ec1d9d981a086713731fc78",
+        "catalogue_path": "prototypes/network/message-catalogue.v1.0.json",
+        "catalogue_sha256": "bffc7727c6b8cc17fbb85d85af0fcf60e00fc264096c7f00bc15b4453188240a",
+        "verdict": "PASS"
+      }
+    ],
+    "mandatory_cases_closed": [
+      {
+        "id": "POT-02",
+        "verdict": "PASS"
+      }
+    ],
+    "negative_controls": "16/16",
+    "decision_boundaries": {
+      "D-01": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M5"
+      },
+      "D-02": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M2"
+      },
+      "D-20": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M8"
+      },
+      "D-21": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M8"
+      },
+      "D-37": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M5"
+      },
+      "D-39": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M11"
+      }
+    }
+  },
+  "accept_wp_201": {
+    "id": "ACCEPT:WP-201",
+    "status": "accepted",
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked",
+    "unlocks": [
+      "G-M2"
+    ]
+  }
+}

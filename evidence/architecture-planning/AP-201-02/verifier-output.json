@@ -1,0 +1,95 @@
+{
+  "tool": "verify-ap-201-02-sweep.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "1511c51b371a3d7ffd49af11c8561ad7ef4514bc",
+    "remote_head_sha": "1511c51b371a3d7ffd49af11c8561ad7ef4514bc"
+  },
+  "live_probes": {
+    "LIGHTYEAR": {
+      "stack": "LIGHTYEAR",
+      "malformed_rejected": 1,
+      "oversized_rejected": 1,
+      "rate_limited": 48,
+      "queue_overflow_rejected": 42,
+      "peak_queue_depth": 64,
+      "unauthorized_mutations": 0,
+      "non_owner_secret_leaked": false,
+      "discarded_stale_client": true,
+      "accepted_during_abuse": 0
+    },
+    "INDEPENDENT": {
+      "stack": "INDEPENDENT",
+      "malformed_rejected": 1,
+      "oversized_rejected": 1,
+      "rate_limited": 48,
+      "queue_overflow_rejected": 42,
+      "peak_queue_depth": 64,
+      "unauthorized_mutations": 0,
+      "non_owner_secret_leaked": false,
+      "discarded_stale_client": true,
+      "accepted_during_abuse": 0
+    },
+    "NATIVE": {
+      "stack": "NATIVE",
+      "malformed_rejected": 1,
+      "oversized_rejected": 1,
+      "rate_limited": 52,
+      "queue_overflow_rejected": 38,
+      "peak_queue_depth": 64,
+      "unauthorized_mutations": 0,
+      "non_owner_secret_leaked": false,
+      "discarded_stale_client": true,
+      "accepted_during_abuse": 0
+    }
+  },
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "live_malformed_rejection_required",
+        "detected": true,
+        "reason": "live_abuse_probe_failed:LIGHTYEAR"
+      },
+      {
+        "id": "live_oversized_5120b_rejection_required",
+        "detected": true,
+        "reason": "live_abuse_probe_failed:INDEPENDENT"
+      },
+      {
+        "id": "live_flood_rate_and_queue_required",
+        "detected": true,
+        "reason": "live_abuse_probe_failed:NATIVE"
+      },
+      {
+        "id": "live_privacy_secret_filter_required",
+        "detected": true,
+        "reason": "live_privacy_or_stale_failed:LIGHTYEAR"
+      },
+      {
+        "id": "stale_snapshot_discard_required",
+        "detected": true,
+        "reason": "live_privacy_or_stale_failed:INDEPENDENT"
+      },
+      {
+        "id": "conflated_real_synthetic_scale_rejected",
+        "detected": true,
+        "reason": "scale_reporting_conflated"
+      },
+      {
+        "id": "unbounded_static_traffic_growth_rejected",
+        "detected": true,
+        "reason": "static_factory_unbounded_growth:NATIVE"
+      },
+      {
+        "id": "incomplete_r085_catalogue_rejected",
+        "detected": true,
+        "reason": "incomplete_r085_field:ClientWireMsg::Ping.failure_disposition"
+      }
+    ]
+  }
+}

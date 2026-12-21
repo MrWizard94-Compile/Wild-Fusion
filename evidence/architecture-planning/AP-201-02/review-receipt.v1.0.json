@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-201",
+  "slice_id": "AP-201-02",
+  "review_id": "AP-201-02-B",
+  "integration_id": "AP-201-02-C",
+  "reviewer_conversation_id": "a459a07687a5caba9cccff6d25e14ca8",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-21T15:52:11Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/network/ap-201-01-multiplayer-receipt.v1.0.json": "e843a131d07313a77fa7b4b60e7e3db3fb691109d032509ad184302916272315",
+    "prototypes/network/message-catalogue.v1.0.json": "bffc7727c6b8cc17fbb85d85af0fcf60e00fc264096c7f00bc15b4453188240a",
+    "prototypes/network/pot02-impairment-and-abuse-report.v1.0.json": "66f9143093643313ac4c37794d0fa65e948ac182150a642eb8e4e8144c88ad36",
+    "prototypes/network/run-pot02-sweep.mjs": "0d1851097673f7806a0ed7974820719ad4ee229df4695d0ce2606163ecdbd708",
+    "prototypes/network/verify-ap-201-02-sweep.mjs": "22fe7ca59c47fe6d4146aa0da88346102962bcf59b80ab12e3bce297d60dab07",
+    "prototypes/network/ap-201-02-sweep-receipt.v1.0.json": "4a6c16a23ab27d1295b414c1dd41add2012a12a735033105c82b5a812601ea09"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/network/ap-201-02-sweep-receipt.v1.0.json": "a8ded5dc3b9703c6006de34b5310232421b52336703b84f9ea18aede0e48cc7f"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-201-02/verifier-output.json",
+  "raw_verifier_output_sha256": "9724f8db6fde275f61922b9bb07f51d04ab1d1ba151350206c8023b1bf4cb982",
+  "summary": "Fresh independent read-only AP-201-02-B audit verified R-085 message-catalogue.v1.0.json (16/16 messages, 12 fields each, max_wire_bytes<=4096, queue_bound=64), pot02-impairment-and-abuse-report.v1.0.json (WP-201/OUT-01, POT-02 PASS across LIGHTYEAR/INDEPENDENT/NATIVE: static_idle ticks=0 vs active_sweep ticks=33-34 with active_bps>static_bps, privacy filter clean, stale snapshot discarded, malformed=1/oversized=1/rate_limited=44-49/queue_overflow=41-46/peak_queue=64/accepted=0/unauth=0/journal_verified=true, real [2,4] OS clients strictly separated from synthetic [16,32] in-process simulation probes), WP201_S1_SHA ancestry, validateSliceReceipt(AP-201-01), scanRepoHygiene(), strict read-only parity, 8/8 real negative controls, zero modified Slice 1/planning files, unselected D-01/D-02/D-20/D-21/D-37/D-39, $0 spend.",
+  "non_blocking_observations": [
+    "RunSyntheticScale is strictly an isolated in-process simulation probe (and integer loop in enet_server.gd), not networked OS clients; [2, 4] remains sole real OS client evidence.",
+    "decision_locks tracks the 6 relevant contract keys (D01, D02, D20, D21, D37, D39).",
+    "ENet assigns peer IDs automatically for NATIVE; distinct client IDs 911-914 apply on LIGHTYEAR and INDEPENDENT.",
+    "INDEPENDENT (renet 2.0.1) static_idle keepalive measured 21155.93 bps vs active_sweep 25649.12 bps; LIGHTYEAR measured 4342.18 vs 8920.17 bps; NATIVE (Godot 3.5.2 ENet) measured 329.85 vs 3430.99 bps."
+  ],
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-201-02-B (conversation_id: a459a07687a5caba9cccff6d25e14ca8)\n16/16 R-085 messages complete; WP-201/OUT-01 POT-02 PASS across all 3 stacks; static_idle=0 ticks, active>static bps, privacy/stale/abuse PASS (peak_q=64, unauth=0, accepted_during_abuse=0); 4/4 input_hashes match; WP201_S1_SHA ancestor verified; 8/8 negative controls; zero Slice 1 or planning edits."
+}
