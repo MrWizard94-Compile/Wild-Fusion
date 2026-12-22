@@ -1,0 +1,64 @@
+{
+  "tool": "verify-ap-302-02-belts.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "pot03_verdict": "PASS",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "046e3de4bda30ed3743bd99df5a68ba1c521000d",
+    "remote_head_sha": "046e3de4bda30ed3743bd99df5a68ba1c521000d",
+    "ancestry_verified": true
+  },
+  "probe_elapsed_ms": 26837,
+  "live_wall_clock_us_1000_active_vs_idle": [
+    43953,
+    4003
+  ],
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "real_cli_overflow_queue_rejected",
+        "detected": true,
+        "reason": "real_cli_overflow_queue_not_rejected"
+      },
+      {
+        "id": "real_cli_lost_on_remove_rejected",
+        "detected": true,
+        "reason": "real_cli_removal_reconciliation_failed"
+      },
+      {
+        "id": "unequal_belt_geometry_rejected",
+        "detected": true,
+        "reason": "belt_geometry_not_equal"
+      },
+      {
+        "id": "belt_conservation_failure_rejected",
+        "detected": true,
+        "reason": "belt_conservation_failed"
+      },
+      {
+        "id": "belt_non_color_indistinct_rejected",
+        "detected": true,
+        "reason": "belt_non_color_status_not_distinct:PASSIVE"
+      },
+      {
+        "id": "pot03_merged_bench_correctness_rejected",
+        "detected": true,
+        "reason": "pot03_verdict_or_separation_failed"
+      },
+      {
+        "id": "pot03_idle_not_skipped_rejected",
+        "detected": true,
+        "reason": "pot03_idle_skip_failed:1000"
+      },
+      {
+        "id": "pot03_correctness_conservation_rejected",
+        "detected": true,
+        "reason": "pot03_correctness_invariant_failed"
+      }
+    ]
+  }
+}

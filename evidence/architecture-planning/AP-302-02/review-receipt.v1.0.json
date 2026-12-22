@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-302",
+  "slice_id": "AP-302-02",
+  "review_id": "AP-302-02-B",
+  "integration_id": "AP-302-02-C",
+  "reviewer_conversation_id": "8d60c084781a51a8f7f9a7e8eda6865a",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-22T01:29:49Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/industry/ap-302-01-machines-receipt.v1.0.json": "648982348ae46fff0ecd39cbada05759d7f495214fab2ce7184179046fb46b2d",
+    "prototypes/industry/wf-industry-core/Cargo.toml": "2f5d280f0905f02df56c834766d4c4df4bbccce916590a3d8a56773bb31b3ee9",
+    "prototypes/industry/wf-industry-core/Cargo.lock": "26021bd2d3ea3d433ca9ab11e4c7206efcdb4c21c468d87f71d30fd14152856c",
+    "prototypes/industry/belt-comparison-report.v1.0.json": "35792d31d0c42bee9fcd8b1f4eeddbc9e4fc552dfeb23817836f899676b67ca5",
+    "prototypes/industry/pot03-industry-benchmark.v1.0.json": "6d26b6f654e190ec797e93072f644adf9642813f719919a6e70a4b0eb1ccce65",
+    "prototypes/industry/verify-ap-302-02-belts.mjs": "9b6b62414181bd8c6e5a90166b4ef985d492283b61234a9046e3f8a016bb0bb0",
+    "prototypes/industry/ap-302-02-belts-receipt.v1.0.json": "8f4e3767ea2541994ef1d2c4d3ef0ecfd23139f4106e55dd1af55e8d9aa25dfd"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/industry/ap-302-02-belts-receipt.v1.0.json": "a34613465c10de32c56d0d3e6bbacdb0578b45ca3fcfa320b7290bf4949ca0af"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-302-02/verifier-output.json",
+  "raw_verifier_output_sha256": "9d0bc286bdc474fc783d044dcca5b7e407beeff532eb60ddbd1dc59c564fbf63",
+  "summary": "Strict read-only AP-302-02-B audit verified equal-geometry D-04 PASSIVE (0 kW, 3 states) vs POWERED (1 kW, 4 states) compact belt comparison with distinct non-color symbols ([EMPTY]/[FULL]/[BLT_PWR]), bounded overflow rejection, split & removal reconciliation, POT-03 PASS strictly separating deterministic correctness (sha256 5c1ba908..., 20/20 dup blocked, 20/20 stale discarded) from 100/500/1000 scaling curve (90% idle skipping ticks, 11x-15x faster), wall_clock_us excluded from strict receipt parity, 8/8 exact semantic/CLI negative controls, and zero edits to WP302_S1_SHA or frozen files.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nIndependent strict read-only audit of Milestone M3 slice AP-302-02 (WP-302 Slice 2: D-04 compact belt comparison & POT-03 scaling benchmark) completed with zero blocking defects and zero edits to any file."
+}

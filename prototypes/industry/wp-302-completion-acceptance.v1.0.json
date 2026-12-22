@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-302",
+  "milestone": "M3",
+  "role": "engineer",
+  "status": "accepted",
+  "predecessor_acceptance": {
+    "work_package": "WP-301",
+    "path": "prototypes/content/wp-301-completion-acceptance.v1.0.json",
+    "commit_sha": "d76574e158bc19ab6276e80c8977e3dfa0dea5b9"
+  },
+  "slice_integrations": {
+    "AP-302-01-C": {
+      "status": "accepted",
+      "commit_sha": "046e3de4bda30ed3743bd99df5a68ba1c521000d",
+      "work_id": "AP-302-01-A",
+      "review_id": "AP-302-01-B",
+      "reviewer_conversation_id": "8bbe7ee23e131825a6cdbed17fbc674b",
+      "receipt": "prototypes/industry/ap-302-01-machines-receipt.v1.0.json",
+      "receipt_sha256": "648982348ae46fff0ecd39cbada05759d7f495214fab2ce7184179046fb46b2d",
+      "review_receipt": "evidence/architecture-planning/AP-302-01/review-receipt.v1.0.json"
+    },
+    "AP-302-02-C": {
+      "status": "accepted",
+      "base_commit_sha": "046e3de4bda30ed3743bd99df5a68ba1c521000d",
+      "work_id": "AP-302-02-A",
+      "review_id": "AP-302-02-B",
+      "reviewer_conversation_id": "8d60c084781a51a8f7f9a7e8eda6865a",
+      "receipt": "prototypes/industry/ap-302-02-belts-receipt.v1.0.json",
+      "receipt_sha256": "a34613465c10de32c56d0d3e6bbacdb0578b45ca3fcfa320b7290bf4949ca0af",
+      "review_receipt": "evidence/architecture-planning/AP-302-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_wp_302": {
+    "id": "CLOSE:WP-302",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "WP-302/OUT-01",
+        "statement": "Deterministic extraction/smelting/assembly and transport representation",
+        "path": "prototypes/industry/batch-state-machine-report.v1.0.json",
+        "sha256": "c3e85f6deaa7748c60e3999aa68b34dcbad7d81a9a7cb7fd04429d60f1269a31",
+        "supplemental_path": "prototypes/industry/belt-comparison-report.v1.0.json",
+        "supplemental_sha256": "35792d31d0c42bee9fcd8b1f4eeddbc9e4fc552dfeb23817836f899676b67ca5",
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-302/OUT-02",
+        "statement": "throughput and invariants",
+        "path": "prototypes/industry/pot03-industry-benchmark.v1.0.json",
+        "sha256": "6d26b6f654e190ec797e93072f644adf9642813f719919a6e70a4b0eb1ccce65",
+        "verdict": "PASS"
+      }
+    ],
+    "required_local_cases": [
+      {
+        "case_id": "POT-03",
+        "verdict": "PASS",
+        "report_path": "prototypes/industry/pot03-industry-benchmark.v1.0.json",
+        "report_sha256": "6d26b6f654e190ec797e93072f644adf9642813f719919a6e70a4b0eb1ccce65"
+      }
+    ],
+    "negative_controls": "16/16",
+    "decision_boundaries": {
+      "D-01": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M5"
+      },
+      "D-20": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M8"
+      },
+      "D-21": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M8"
+      },
+      "D-37": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M5"
+      },
+      "D-39": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M11"
+      }
+    }
+  },
+  "accept_wp_302": {
+    "id": "ACCEPT:WP-302",
+    "status": "accepted",
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked"
+  }
+}

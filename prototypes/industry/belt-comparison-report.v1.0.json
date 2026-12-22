@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "geometry_equal": true,
+  "all_conserved": true,
+  "modes": [
+    {
+      "family_id": "PASSIVE",
+      "length_cells": 4,
+      "capacity_items": 6,
+      "throughput_items_per_sec": 2,
+      "power_demand_kw": 0,
+      "items_injected": 6,
+      "items_delivered_normal": 2,
+      "items_delivered_during_power_cut": 1,
+      "items_recovered_on_removal": 3,
+      "split_preserved_all_items": true,
+      "bounded_overflow_rejected": true,
+      "shortage_status_symbol": "[EMPTY]",
+      "blockage_status_symbol": "[FULL]",
+      "power_cut_status_symbol": "[RUN]",
+      "non_color_distinct": true,
+      "conserved": true,
+      "state_transition_surface": 3
+    },
+    {
+      "family_id": "POWERED",
+      "length_cells": 4,
+      "capacity_items": 6,
+      "throughput_items_per_sec": 2,
+      "power_demand_kw": 1,
+      "items_injected": 6,
+      "items_delivered_normal": 2,
+      "items_delivered_during_power_cut": 0,
+      "items_recovered_on_removal": 4,
+      "split_preserved_all_items": true,
+      "bounded_overflow_rejected": true,
+      "shortage_status_symbol": "[EMPTY]",
+      "blockage_status_symbol": "[FULL]",
+      "power_cut_status_symbol": "[BLT_PWR]",
+      "non_color_distinct": true,
+      "conserved": true,
+      "state_transition_surface": 4
+    }
+  ]
+}

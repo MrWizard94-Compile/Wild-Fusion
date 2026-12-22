@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "case_id": "POT-03",
+  "owner_wp": "WP-302",
+  "gate": "M3",
+  "verdict": "PASS",
+  "correctness_and_benchmark_strictly_separated": true,
+  "correctness": {
+    "seed": 30202,
+    "logical_machines_checked": 20,
+    "items_produced": 20,
+    "items_conserved": true,
+    "negative_stock_count": 0,
+    "duplicate_completions_blocked": 20,
+    "stale_events_discarded": 20,
+    "deterministic_ledger_sha256": "5c1ba9087bd871174041066cf109f5210f2a7d6eaf8c058506ca202f46b11f84"
+  },
+  "scaling_curve": [
+    {
+      "logical_machines": 100,
+      "profile": "all_active",
+      "ticks_simulated": 50,
+      "active_machines": 100,
+      "idle_machines": 0,
+      "events_processed": 1000,
+      "idle_machine_ticks_skipped": 0,
+      "wall_clock_us": 4504,
+      "final_output_count": 1000
+    },
+    {
+      "logical_machines": 100,
+      "profile": "90pct_idle_10pct_active",
+      "ticks_simulated": 50,
+      "active_machines": 10,
+      "idle_machines": 90,
+      "events_processed": 100,
+      "idle_machine_ticks_skipped": 4500,
+      "wall_clock_us": 408,
+      "final_output_count": 100
+    },
+    {
+      "logical_machines": 500,
+      "profile": "all_active",
+      "ticks_simulated": 50,
+      "active_machines": 500,
+      "idle_machines": 0,
+      "events_processed": 5000,
+      "idle_machine_ticks_skipped": 0,
+      "wall_clock_us": 22045,
+      "final_output_count": 5000
+    },
+    {
+      "logical_machines": 500,
+      "profile": "90pct_idle_10pct_active",
+      "ticks_simulated": 50,
+      "active_machines": 50,
+      "idle_machines": 450,
+      "events_processed": 500,
+      "idle_machine_ticks_skipped": 22500,
+      "wall_clock_us": 2036,
+      "final_output_count": 500
+    },
+    {
+      "logical_machines": 1000,
+      "profile": "all_active",
+      "ticks_simulated": 50,
+      "active_machines": 1000,
+      "idle_machines": 0,
+      "events_processed": 10000,
+      "idle_machine_ticks_skipped": 0,
+      "wall_clock_us": 61370,
+      "final_output_count": 10000
+    },
+    {
+      "logical_machines": 1000,
+      "profile": "90pct_idle_10pct_active",
+      "ticks_simulated": 50,
+      "active_machines": 100,
+      "idle_machines": 900,
+      "events_processed": 1000,
+      "idle_machine_ticks_skipped": 45000,
+      "wall_clock_us": 4051,
+      "final_output_count": 1000
+    }
+  ]
+}
