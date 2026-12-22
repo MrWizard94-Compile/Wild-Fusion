@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-403",
+  "slice_id": "AP-403-02",
+  "review_id": "AP-403-02-B",
+  "integration_id": "AP-403-02-C",
+  "reviewer_conversation_id": "285aae5f2af69af1a00ebb928d2c290e",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-22T09:09:41Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/handoff/dormant-simulation-comparison.v1.0.json": "b43e6aa4f23cfef928bd722537eab5715d2a5a849c617c97244ef6c64aabf8b6",
+    "prototypes/handoff/verify-ap-403-02-dormant.mjs": "b830d724bccc8fc24bb1baeeff9ce2310873f51d9c7009a015d1543d114bfeb3",
+    "prototypes/handoff/ap-403-02-dormant-receipt.v1.0.json": "38c13320ab7af5afeebbcde691dc58c6ddefaf1c44b646af40ea2525d1c935a6"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/handoff/ap-403-02-dormant-receipt.v1.0.json": "6347bc2f509b19280b7a49706be0869b8f1d1805492a89629deddf8e46587e7a"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-403-02/verifier-output.json",
+  "raw_verifier_output_sha256": "0f8c828e11480b5c0100d70e76486778c0f7df22fe47588beeb9d93407be2b12",
+  "summary": "Strict read-only AP-403-02-B audit verified 3/3 pre-bind hashes, Slice-5 wf-handoff-core/ immutability, all 4 D-10 families across [60, 600, 86400]s (12/12 conserved & bounded, deterministic repeat), 3 rejected negative CLI probes, accurate residual disclosures (incl. REDUCED==CAPPED cadence, escrow WAL window, Scheduled remainder omission), unselected M4/future decisions, and 8/8 negative controls.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAudit of Milestone M4 Slice 6 (AP-403-02-B: WP-403 Dormant Simulation Comparison & WP-403/OUT-01) completed strictly read-only (no files edited, no --write, no commits). Zero blocking defects found."
+}

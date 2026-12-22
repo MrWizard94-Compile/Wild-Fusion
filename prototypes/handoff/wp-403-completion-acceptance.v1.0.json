@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-403",
+  "milestone": "M4",
+  "status": "accepted",
+  "predecessor_acceptances": [
+    {
+      "work_package": "G-M3",
+      "path": "evidence/gates/M3/g-m3-completion-acceptance.v1.0.json",
+      "commit_sha": "08f8d9182ce00c1b211e4c025b3ca3f63ad3fde9"
+    },
+    {
+      "work_package": "WP-401",
+      "path": "prototypes/world/wp-401-completion-acceptance.v1.0.json",
+      "commit_sha": "111635de3c3b34ace9aa1c227faee5569f88bf3c"
+    },
+    {
+      "work_package": "WP-402",
+      "path": "prototypes/persistence/wp-402-completion-acceptance.v1.0.json",
+      "commit_sha": "3325b25dd765acb3c634c601726004bc06a99e5f"
+    }
+  ],
+  "slice_integrations": {
+    "AP-403-01-C": {
+      "status": "accepted",
+      "commit_sha": "b0f093c3963afc7278bdcb7053f819fa670e10a2",
+      "work_id": "AP-403-01-A",
+      "review_id": "AP-403-01-B",
+      "reviewer_conversation_id": "c529220fde6c98a42704181c24cc3939",
+      "receipt": "prototypes/handoff/ap-403-01-handoff-receipt.v1.0.json",
+      "receipt_sha256": "6f5a47f786fa98d56c604be8df66483440884b1958e137fd4d040a049ac8004c",
+      "review_receipt": "evidence/architecture-planning/AP-403-01/review-receipt.v1.0.json"
+    },
+    "AP-403-02-C": {
+      "status": "accepted",
+      "base_commit_sha": "b0f093c3963afc7278bdcb7053f819fa670e10a2",
+      "work_id": "AP-403-02-A",
+      "review_id": "AP-403-02-B",
+      "reviewer_conversation_id": "285aae5f2af69af1a00ebb928d2c290e",
+      "receipt": "prototypes/handoff/ap-403-02-dormant-receipt.v1.0.json",
+      "receipt_sha256": "6347bc2f509b19280b7a49706be0869b8f1d1805492a89629deddf8e46587e7a",
+      "review_receipt": "evidence/architecture-planning/AP-403-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_wp_403": {
+    "id": "CLOSE:WP-403",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "WP-403/OUT-01",
+        "statement": "Region authority lifecycle and bounded industry comparison against active oracle",
+        "path": "prototypes/handoff/dormant-simulation-comparison.v1.0.json",
+        "sha256": "b43e6aa4f23cfef928bd722537eab5715d2a5a849c617c97244ef6c64aabf8b6",
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-403/OUT-02",
+        "statement": "Recovery semantics, escrow SIGKILL recovery, and versioned handoff interface",
+        "path": "prototypes/handoff/authority-handoff-report.v1.0.json",
+        "sha256": "d4eef77571b8d9b7776750efb2a99eded5b5c699afda247e9ca24b3975833d9b",
+        "verdict": "PASS"
+      }
+    ],
+    "interface_version": "handoff-interface/v1.0",
+    "negative_controls": "16/16 (2 slices x 8 controls)"
+  },
+  "accept_wp_403": {
+    "id": "ACCEPT:WP-403",
+    "status": "accepted",
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked"
+  }
+}

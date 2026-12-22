@@ -1,0 +1,80 @@
+{
+  "tool": "verify-ap-403-02-dormant.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "b0f093c3963afc7278bdcb7053f819fa670e10a2",
+    "remote_head_sha": "b0f093c3963afc7278bdcb7053f819fa670e10a2",
+    "ancestry_verified": true
+  },
+  "matrix_rows": 12,
+  "all_conserved": true,
+  "all_within_bound": true,
+  "rust_report_digest_sha256": "0a9a5920210a7b6cbd4fea18635444da78015dda2e46821ed423fefb95654ad8",
+  "report_digest_sha256": "a64ce4e6780f4a03d3a344643ce8984685362923bfd57c49f9a19c069140e6e5",
+  "negative_cli_probes": {
+    "unknown_policy": {
+      "exit_code": 3,
+      "code": "UNKNOWN_ELAPSED_POLICY",
+      "rejected": true
+    },
+    "clock_rewind": {
+      "exit_code": 3,
+      "code": "CLOCK_REWIND_REJECTED",
+      "rejected": true
+    },
+    "unauthorized_wake": {
+      "exit_code": 3,
+      "code": "UNAUTHORIZED_TRANSITION_MUTATION",
+      "rejected": true
+    }
+  },
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "s1_unreviewed_rejected",
+        "detected": true,
+        "reason": "ap_403_01_not_independently_reviewed"
+      },
+      {
+        "id": "conservation_failure_rejected",
+        "detected": true,
+        "reason": "dormant_conservation_failed"
+      },
+      {
+        "id": "unbounded_catchup_rejected",
+        "detected": true,
+        "reason": "dormant_catchup_bound_exceeded"
+      },
+      {
+        "id": "missing_d10_family_rejected",
+        "detected": true,
+        "reason": "missing_d10_policy_family"
+      },
+      {
+        "id": "unknown_policy_accepted_rejected",
+        "detected": true,
+        "reason": "unknown_policy_not_rejected"
+      },
+      {
+        "id": "clock_rewind_accepted_rejected",
+        "detected": true,
+        "reason": "clock_rewind_not_rejected"
+      },
+      {
+        "id": "unauth_wake_accepted_rejected",
+        "detected": true,
+        "reason": "unauthorized_wake_not_rejected"
+      },
+      {
+        "id": "premature_d10_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-10"
+      }
+    ]
+  }
+}

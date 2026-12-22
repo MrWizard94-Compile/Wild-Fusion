@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-403",
+  "slice_id": "AP-403-02",
+  "work_id": "AP-403-02-A",
+  "review_id": "AP-403-02-B",
+  "integration_id": "AP-403-02-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "prototypes/handoff/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-403-02/"
+  ],
+  "execution_baseline": "b0f093c3963afc7278bdcb7053f819fa670e10a2",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "b0f093c3963afc7278bdcb7053f819fa670e10a2",
+    "adapter_path": "prototypes/handoff/verify-ap-403-02-dormant.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/handoff/verify-ap-403-02-dormant.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 180000,
+    "input_hashes": {
+      "prototypes/handoff/ap-403-01-handoff-receipt.v1.0.json": "6f5a47f786fa98d56c604be8df66483440884b1958e137fd4d040a049ac8004c",
+      "prototypes/handoff/dormant-simulation-comparison.v1.0.json": "b43e6aa4f23cfef928bd722537eab5715d2a5a849c617c97244ef6c64aabf8b6",
+      "prototypes/handoff/verify-ap-403-02-dormant.mjs": "b830d724bccc8fc24bb1baeeff9ce2310873f51d9c7009a015d1543d114bfeb3"
+    },
+    "expected_positive": "4 D-10 dormant simulation families vs active oracle across [60, 600, 86400]s (12/12 conserved & bounded, deterministic repeat), 3 negative CLI probes rejected, honest residual disclosures, D-10/D-25 unselected, 8/8 negative controls",
+    "expected_negative": "8/8 injected negative controls rejected with exact semantic reason codes"
+  },
+  "summary": {
+    "output_id": "WP-403/OUT-01",
+    "policies_compared": [
+      "PAUSE",
+      "CAPPED",
+      "REDUCED",
+      "SCHEDULED"
+    ],
+    "windows_s": [
+      60,
+      600,
+      86400
+    ],
+    "matrix_rows": 12,
+    "all_conserved": true,
+    "all_within_bound": true,
+    "rust_report_digest_sha256": "0a9a5920210a7b6cbd4fea18635444da78015dda2e46821ed423fefb95654ad8",
+    "report_digest_sha256": "a64ce4e6780f4a03d3a344643ce8984685362923bfd57c49f9a19c069140e6e5",
+    "negative_controls_passed": "8/8"
+  },
+  "independent_review": {
+    "reviewer_conversation_id": "285aae5f2af69af1a00ebb928d2c290e",
+    "review_receipt_path": "evidence/architecture-planning/AP-403-02/review-receipt.v1.0.json",
+    "verdict": "independently_reviewed"
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}
