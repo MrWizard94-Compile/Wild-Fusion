@@ -1,0 +1,90 @@
+{
+  "tool": "verify-ap-g-m3-02-decisions.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "79d1e9d3b02de4deb8f5249ad4ff8d868a1189f9",
+    "remote_head_sha": "79d1e9d3b02de4deb8f5249ad4ff8d868a1189f9",
+    "ancestry_verified": true
+  },
+  "selections": {
+    "D-04": {
+      "selected_family_id": "PASSIVE",
+      "raw_weighted_score": 465,
+      "max_weighted_score": 500,
+      "normalized_score_100": 93
+    },
+    "D-05": {
+      "selected_family_id": "SLOTS",
+      "raw_weighted_score": 440,
+      "max_weighted_score": 500,
+      "normalized_score_100": 88
+    },
+    "D-06": {
+      "selected_family_id": "WOOD",
+      "raw_weighted_score": 500,
+      "max_weighted_score": 500,
+      "normalized_score_100": 100
+    },
+    "D-11": {
+      "selected_family_id": "PRIORITY",
+      "raw_weighted_score": 470,
+      "max_weighted_score": 500,
+      "normalized_score_100": 94
+    },
+    "D-40": {
+      "selected_family_id": "TYPED",
+      "raw_weighted_score": 500,
+      "max_weighted_score": 500,
+      "normalized_score_100": 100
+    }
+  },
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "hard_gate_failure_disqualifies_winner",
+        "detected": true,
+        "reason": "hard_gate_or_winner_selection_violation:D-04"
+      },
+      {
+        "id": "missing_hard_gate_rejected",
+        "detected": true,
+        "reason": "missing_hard_gate:D-05:SLOTS:H03"
+      },
+      {
+        "id": "wrong_contract_hash_rejected",
+        "detected": true,
+        "reason": "contract_hash_mismatch:D-06"
+      },
+      {
+        "id": "tampered_weighted_score_rejected",
+        "detected": true,
+        "reason": "weighted_score_arithmetic_mismatch:D-11:PRIORITY"
+      },
+      {
+        "id": "future_scope_m7_leak_rejected",
+        "detected": true,
+        "reason": "future_scope_leak_in_fp_catalog"
+      },
+      {
+        "id": "premature_future_decision_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-20"
+      },
+      {
+        "id": "missing_evidence_bundle_hash_rejected",
+        "detected": true,
+        "reason": "missing_or_mismatched_evidence_bundle_hash"
+      },
+      {
+        "id": "incompatible_interface_version_rejected",
+        "detected": true,
+        "reason": "incompatible_interface_version"
+      }
+    ]
+  }
+}

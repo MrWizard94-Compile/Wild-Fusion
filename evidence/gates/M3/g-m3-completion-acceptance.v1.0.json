@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M3",
+  "milestone": "M3",
+  "role": "director_gate",
+  "status": "accepted",
+  "predecessor_acceptances": [
+    {
+      "work_package": "G-M2",
+      "path": "evidence/gates/M2/g-m2-completion-acceptance.v1.0.json",
+      "commit_sha": "db55f939dc6e0c316adab6014a45c30873c2f9f5"
+    },
+    {
+      "work_package": "WP-301",
+      "path": "prototypes/content/wp-301-completion-acceptance.v1.0.json",
+      "commit_sha": "d76574e158bc19ab6276e80c8977e3dfa0dea5b9"
+    },
+    {
+      "work_package": "WP-302",
+      "path": "prototypes/industry/wp-302-completion-acceptance.v1.0.json",
+      "commit_sha": "dac622d3a5515a853ddf5f0423f539fb8af0a1b7"
+    },
+    {
+      "work_package": "WP-303",
+      "path": "prototypes/power/wp-303-completion-acceptance.v1.0.json",
+      "commit_sha": "07dc0cbf33c5c177bffa08ee26a1e205fb066ae6"
+    }
+  ],
+  "slice_integrations": {
+    "AP-G-M3-01-C": {
+      "status": "accepted",
+      "commit_sha": "79d1e9d3b02de4deb8f5249ad4ff8d868a1189f9",
+      "work_id": "AP-G-M3-01-A",
+      "review_id": "AP-G-M3-01-B",
+      "reviewer_conversation_id": "4ec1baa46ad182ffe5ffb91e99808570",
+      "receipt": "evidence/gates/M3/ap-g-m3-01-integration-receipt.v1.0.json",
+      "receipt_sha256": "5230351965596fd3fe30f6fbf0c5428d466bb3eaf192848766e90159c4e2fe80",
+      "review_receipt": "evidence/architecture-planning/AP-G-M3-01/review-receipt.v1.0.json"
+    },
+    "AP-G-M3-02-C": {
+      "status": "accepted",
+      "base_commit_sha": "79d1e9d3b02de4deb8f5249ad4ff8d868a1189f9",
+      "work_id": "AP-G-M3-02-A",
+      "review_id": "AP-G-M3-02-B",
+      "reviewer_conversation_id": "3f723cf320fe460236c08d70e4113685",
+      "receipt": "evidence/gates/M3/ap-g-m3-02-decisions-receipt.v1.0.json",
+      "receipt_sha256": "be9f4c513508567c84e1c2ce68f68bb054c408192b274289b6618a8b9d2fc7ee",
+      "review_receipt": "evidence/architecture-planning/AP-G-M3-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_g_m3": {
+    "id": "CLOSE:G-M3",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "G-M3/OUT-01",
+        "statement": "M3 evidence",
+        "path": "evidence/gates/M3/m3-integrated-industry-bundle.v1.0.json",
+        "sha256": "74026b86624f535102180b05d3a8cbe1f7e4e2745e7cd62c834fbea1860a1659",
+        "verdict": "PASS"
+      },
+      {
+        "id": "G-M3/OUT-02",
+        "statement": "accepted item/schema/belt/power decisions",
+        "path": "evidence/gates/M3/m3-industrial-decisions-record.v1.0.json",
+        "sha256": "1f92d57a34581e8d68ce3adeb75cc15555811a3273c1d24c5d716feff62e1788",
+        "verdict": "PASS"
+      }
+    ],
+    "mandatory_cases": [
+      {
+        "case_id": "RC-R-100",
+        "owner_wp": "WP-301",
+        "verdict": "PASS",
+        "phase_scope": "M3 generic transaction provenance only; M8 trade/theft and M10 admin privacy remain later gates"
+      },
+      {
+        "case_id": "POT-03",
+        "owner_wp": "WP-302",
+        "verdict": "PASS"
+      }
+    ],
+    "deferred_cases": [
+      {
+        "case_id": "M6-026",
+        "owner_wp": "WP-301",
+        "target_gate": "M6",
+        "note": "10,000-op conservation fuzz pre-verified in M3 (sha256 4d62c441...); M6 gate remains open"
+      }
+    ],
+    "decision_selections": {
+      "D-04": {
+        "selected_family_id": "PASSIVE",
+        "score": "465/500 (93.0)",
+        "authority": "A1"
+      },
+      "D-05": {
+        "selected_family_id": "SLOTS",
+        "score": "440/500 (88.0)",
+        "authority": "A1"
+      },
+      "D-06": {
+        "selected_family_id": "WOOD",
+        "detail": "resource.wood (display Timber, alias resource.timber; C-005 remains candidate)",
+        "score": "500/500 (100.0)",
+        "authority": "A1"
+      },
+      "D-11": {
+        "selected_family_id": "PRIORITY",
+        "score": "470/500 (94.0)",
+        "authority": "A1"
+      },
+      "D-40": {
+        "selected_family_id": "TYPED",
+        "score": "500/500 (100.0)",
+        "authority": "A2"
+      }
+    },
+    "frozen_candidate_interfaces": {
+      "content_schema_interface": "content-schema/v1.0",
+      "belt_interface": "belt-interface/v1.0",
+      "power_interface": "power-interface/v1.0",
+      "canonical_fp_catalog_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600"
+    },
+    "negative_controls": "64/64 (8 slices x 8 controls)",
+    "unselected_future_decisions": {
+      "D-01": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M5"
+      },
+      "D-20": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M8"
+      },
+      "D-21": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M8"
+      },
+      "D-37": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M5"
+      },
+      "D-39": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M11"
+      }
+    }
+  },
+  "accept_g_m3": {
+    "id": "ACCEPT:G-M3",
+    "status": "accepted",
+    "next_milestone": "M4",
+    "next_milestone_requires_director_approval": true,
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked"
+  }
+}

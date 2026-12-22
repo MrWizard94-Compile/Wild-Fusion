@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M3",
+  "slice_id": "AP-G-M3-02",
+  "review_id": "AP-G-M3-02-B",
+  "integration_id": "AP-G-M3-02-C",
+  "reviewer_conversation_id": "3f723cf320fe460236c08d70e4113685",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-22T01:50:13Z",
+  "pre_bind_candidate_sha256": {
+    "evidence/gates/M3/ap-g-m3-01-integration-receipt.v1.0.json": "5230351965596fd3fe30f6fbf0c5428d466bb3eaf192848766e90159c4e2fe80",
+    "evidence/gates/M3/m3-industrial-decisions-record.v1.0.json": "1f92d57a34581e8d68ce3adeb75cc15555811a3273c1d24c5d716feff62e1788",
+    "prototypes/content/fp-catalog.v1.0.json": "74d21dc76a1914909e5d8da49efc276bde068be748d2bf765279b6d3d13c8716",
+    "prototypes/content/content-schema.v1.0.json": "4161abf1bf3cd3623dec0fef8b2edfe17fa8ff3ba6ececdf95a343a2a687623c",
+    "prototypes/content/wood-timber-scan-report.v1.0.json": "52c8e164d62d8c2504cc92ef9279df4b052c4fc4e119a74ebc22a3fd5ce7bad3",
+    "prototypes/content/schema-format-benchmark.v1.0.json": "76d50958dab3ea22557251ed8d3c0d4d0371f09cda4d93d90f48c57eb8e0eb71",
+    "prototypes/content/capacity-comparator-report.v1.0.json": "6d1d93482fe0ae8a2a1fe47a61130e79e6901f52123d399def8c5b6f5bcb1ded",
+    "prototypes/content/inventory-reservation-report.v1.0.json": "0c83c3f26a2fad6e6537bd3d768bc96f18e723146a0c64b17965d97994aa2ba7",
+    "prototypes/content/rc-r100-provenance-report.v1.0.json": "33f063fdc82eabe2b5b08dff8dad8bd4827337e296b4d39e6e63d8190d7f6a80",
+    "prototypes/industry/belt-comparison-report.v1.0.json": "35792d31d0c42bee9fcd8b1f4eeddbc9e4fc552dfeb23817836f899676b67ca5",
+    "prototypes/industry/pot03-industry-benchmark.v1.0.json": "6d26b6f654e190ec797e93072f644adf9642813f719919a6e70a4b0eb1ccce65",
+    "prototypes/power/power-topology-report.v1.0.json": "a906e2d42cf684b67c542600cd6284ef1a896a61f63f203a4b35ab126ef71e3b",
+    "prototypes/power/power-shedding-comparison.v1.0.json": "8e1e7eb78d946ea00d4c792d1b127f22a0db6d8a7cfc3421e83241dcbc55102d",
+    "prototypes/power/power-fuel-and-interruption-report.v1.0.json": "71e2417bc462b7f346ff32510107df5010cb7e5a683d3bfc3c1cde03c5670930",
+    "evidence/gates/M3/m3-integrated-industry-bundle.v1.0.json": "74026b86624f535102180b05d3a8cbe1f7e4e2745e7cd62c834fbea1860a1659",
+    "evidence/gates/M3/verify-ap-g-m3-02-decisions.mjs": "3df62b8bc2d0365efce9c683e3351d9640bcf03e350ac83e29432cd73fefa40b",
+    "evidence/gates/M3/ap-g-m3-02-decisions-receipt.v1.0.json": "70f5c49035aafd1eb295997014ff5f6de7859ba537b183e4daeabc25c616f51f"
+  },
+  "post_bind_candidate_sha256": {
+    "evidence/gates/M3/ap-g-m3-02-decisions-receipt.v1.0.json": "be9f4c513508567c84e1c2ce68f68bb054c408192b274289b6618a8b9d2fc7ee"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-G-M3-02/verifier-output.json",
+  "raw_verifier_output_sha256": "7a2b2533d349bb2c10ec184ef743e5f313097e96df3ff2d97522afbf5b772125",
+  "summary": "Strict read-only AP-G-M3-02-B audit verified all 5 M3 decision contract hashes, hard-gate-first evaluation (H01-H03), exact weighted arithmetic (D-04: PASSIVE 465/500, D-05: SLOTS 440/500, D-06: WOOD 500/500, D-11: PRIORITY 470/500, D-40: TYPED 500/500), 13/13 raw evidence bundle hashes, 15/15 input hashes, frozen v1.0 interfaces (content-schema/v1.0, belt-interface/v1.0, power-interface/v1.0), C-005 preserved as candidate, zero M7/Later leakage in FP catalog, D-01/D-20/D-21/D-37/D-39 unselected in untouched planning/, 8/8 exact negative controls, and zero edits to GM3_S1_SHA or frozen files.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nIndependent strict read-only audit of Milestone M3 Gate slice AP-G-M3-02 (G-M3/OUT-02) in /home/antigravity/MrWizard94-Compile/Wild-Fusion passed with zero blocking defects. No files were created, modified, or deleted."
+}

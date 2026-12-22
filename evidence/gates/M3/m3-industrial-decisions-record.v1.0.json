@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.0",
+  "output_id": "G-M3/OUT-02",
+  "gate": "G-M3",
+  "slice": "AP-G-M3-02",
+  "milestone": "M3",
+  "evaluation_order": "hard_gates_first_then_weighted_scoring_on_eligible_only",
+  "planning_contracts_untouched": true,
+  "future_scope_leakage": false,
+  "frozen_candidate_interfaces": {
+    "content_schema_interface": "content-schema/v1.0",
+    "belt_interface": "belt-interface/v1.0",
+    "power_interface": "power-interface/v1.0",
+    "canonical_fp_catalog_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+    "d06_canonical_id": "resource.wood",
+    "d06_display_name": "Timber",
+    "d06_alias_rule": "resource.timber -> resource.wood",
+    "d06_note": "C-005 remains candidate per planning contract; post-freeze selection recorded here without mutating planning/"
+  },
+  "evidence_bundles": {
+    "prototypes/content/content-schema.v1.0.json": "4161abf1bf3cd3623dec0fef8b2edfe17fa8ff3ba6ececdf95a343a2a687623c",
+    "prototypes/content/fp-catalog.v1.0.json": "74d21dc76a1914909e5d8da49efc276bde068be748d2bf765279b6d3d13c8716",
+    "prototypes/content/wood-timber-scan-report.v1.0.json": "52c8e164d62d8c2504cc92ef9279df4b052c4fc4e119a74ebc22a3fd5ce7bad3",
+    "prototypes/content/schema-format-benchmark.v1.0.json": "76d50958dab3ea22557251ed8d3c0d4d0371f09cda4d93d90f48c57eb8e0eb71",
+    "prototypes/content/capacity-comparator-report.v1.0.json": "6d1d93482fe0ae8a2a1fe47a61130e79e6901f52123d399def8c5b6f5bcb1ded",
+    "prototypes/content/inventory-reservation-report.v1.0.json": "0c83c3f26a2fad6e6537bd3d768bc96f18e723146a0c64b17965d97994aa2ba7",
+    "prototypes/content/rc-r100-provenance-report.v1.0.json": "33f063fdc82eabe2b5b08dff8dad8bd4827337e296b4d39e6e63d8190d7f6a80",
+    "prototypes/industry/belt-comparison-report.v1.0.json": "35792d31d0c42bee9fcd8b1f4eeddbc9e4fc552dfeb23817836f899676b67ca5",
+    "prototypes/industry/pot03-industry-benchmark.v1.0.json": "6d26b6f654e190ec797e93072f644adf9642813f719919a6e70a4b0eb1ccce65",
+    "prototypes/power/power-topology-report.v1.0.json": "a906e2d42cf684b67c542600cd6284ef1a896a61f63f203a4b35ab126ef71e3b",
+    "prototypes/power/power-shedding-comparison.v1.0.json": "8e1e7eb78d946ea00d4c792d1b127f22a0db6d8a7cfc3421e83241dcbc55102d",
+    "prototypes/power/power-fuel-and-interruption-report.v1.0.json": "71e2417bc462b7f346ff32510107df5010cb7e5a683d3bfc3c1cde03c5670930",
+    "evidence/gates/M3/m3-integrated-industry-bundle.v1.0.json": "74026b86624f535102180b05d3a8cbe1f7e4e2745e7cd62c834fbea1860a1659"
+  },
+  "decisions": [
+    {
+      "decision_id": "D-04",
+      "question": "Belts",
+      "authority": "A1",
+      "source_gate": "M3",
+      "contract_hash_sha256": "f4fc03038968e6187586b708c0963bc93b14f01069feb3bf8b70845a1e0e73ed",
+      "weights": { "C01": 40, "C02": 35, "C03": 25 },
+      "candidates": [
+        {
+          "family_id": "PASSIVE",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "items_injected=6 == delivered_normal(2)+power_cut(1)+recovered(3); split_preserved=true" },
+            "H02": { "pass": true, "evidence": "distinct non-color symbols [EMPTY] vs [FULL] vs [RUN]" },
+            "H03": { "pass": true, "evidence": "G-M3/OUT-01 chain completes with 2 component.mechanical_parts" }
+          },
+          "eligible": true,
+          "scores": { "C01": 5, "C02": 4, "C03": 5 },
+          "raw_weighted_score": 465,
+          "max_weighted_score": 500,
+          "normalized_score_100": 93.0,
+          "rationale": "0 kW overhead, 3-state surface (vs 4 for POWERED), cleaner shortage vs blockage readability while preserving power tradeoffs on machines."
+        },
+        {
+          "family_id": "POWERED",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "items_injected=6 == delivered_normal(2)+power_cut(0)+recovered(4); split_preserved=true" },
+            "H02": { "pass": true, "evidence": "distinct non-color symbols [EMPTY] vs [FULL] vs [BLT_PWR]" },
+            "H03": { "pass": true, "evidence": "belt_powered_conserved=true in G-M3/OUT-01 fault 5" }
+          },
+          "eligible": true,
+          "scores": { "C01": 4, "C02": 4, "C03": 3 },
+          "raw_weighted_score": 375,
+          "max_weighted_score": 500,
+          "normalized_score_100": 75.0,
+          "rationale": "1 kW/lane adds an extra failure mode ([BLT_PWR]) and 4-state transition surface; retained as compatible option if needed post-M6."
+        }
+      ],
+      "selected_family_id": "PASSIVE",
+      "selected_raw_score": 465,
+      "evidence_refs": [
+        "prototypes/industry/belt-comparison-report.v1.0.json",
+        "evidence/gates/M3/m3-integrated-industry-bundle.v1.0.json"
+      ]
+    },
+    {
+      "decision_id": "D-05",
+      "question": "Capacity",
+      "authority": "A1",
+      "source_gate": "M3",
+      "contract_hash_sha256": "7c9d34b881c9a55c176181d4b1023cff3eb672eaa6ec16cac826edf677b515b3",
+      "weights": { "C01": 45, "C02": 30, "C03": 25 },
+      "candidates": [
+        {
+          "family_id": "SLOTS",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "zero negative stock or overflow; 10k-op fuzz conserved (sha256 4d62c441...)" },
+            "H02": { "pass": true, "evidence": "deterministic_sha256_match=true across repeat run" },
+            "H03": { "pass": true, "evidence": "overflow_ui_reason='Storage full: needs 4 slots, limit is 3' (1 UI field)" }
+          },
+          "eligible": true,
+          "scores": { "C01": 5, "C02": 3, "C03": 5 },
+          "raw_weighted_score": 440,
+          "max_weighted_score": 500,
+          "normalized_score_100": 88.0,
+          "rationale": "Single-dimension UI prediction (1 field), aligns directly with stack_limit_candidate FP catalog, lowest schema complexity."
+        },
+        {
+          "family_id": "VOLUME",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "conserved=true; pre_upgrade_accepted=2 rejected=3" },
+            "H02": { "pass": true, "evidence": "deterministic_sha256_match=true" },
+            "H03": { "pass": true, "evidence": "overflow_ui_reason='Volume exceeded: needs 175000 mL, limit is 150000 mL' (2 UI fields)" }
+          },
+          "eligible": true,
+          "scores": { "C01": 3, "C02": 4, "C03": 3 },
+          "raw_weighted_score": 330,
+          "max_weighted_score": 500,
+          "normalized_score_100": 66.0,
+          "rationale": "Adds freight packing depth at cost of 2 UI fields and per-item mL mental arithmetic."
+        },
+        {
+          "family_id": "MASS",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "conserved=true; pre_upgrade_accepted=1 rejected=4" },
+            "H02": { "pass": true, "evidence": "deterministic_sha256_match=true" },
+            "H03": { "pass": true, "evidence": "overflow_ui_reason='Mass limit exceeded: needs 185000 g, limit is 150000 g' (2 UI fields)" }
+          },
+          "eligible": true,
+          "scores": { "C01": 3, "C02": 4, "C03": 3 },
+          "raw_weighted_score": 330,
+          "max_weighted_score": 500,
+          "normalized_score_100": 66.0,
+          "rationale": "Strong freight tradeoff depth but requires 2 UI fields and gram-budget calculation."
+        }
+      ],
+      "selected_family_id": "SLOTS",
+      "selected_raw_score": 440,
+      "evidence_refs": [
+        "prototypes/content/capacity-comparator-report.v1.0.json",
+        "prototypes/content/inventory-reservation-report.v1.0.json"
+      ]
+    },
+    {
+      "decision_id": "D-06",
+      "question": "Wood identifier",
+      "authority": "A1",
+      "source_gate": "M3",
+      "contract_hash_sha256": "ece0111cf8775a7ca6d12e4984c3d591c778d37b92af018b2976bf420386b672",
+      "weights": { "C01": 60, "C02": 40 },
+      "candidates": [
+        {
+          "family_id": "WOOD",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "single canonical ID resource.wood (display Timber) + explicit alias resource.timber->resource.wood" },
+            "H02": { "pass": true, "evidence": "0 duplicate items/recipes; alias-collision fixture rejected" },
+            "H03": { "pass": true, "evidence": "v0.9 resource.timber compat yields byte-identical canonical sha256 ddd4abbb...; destructive drop rejected without mutation" }
+          },
+          "eligible": true,
+          "scores": { "C01": 5, "C02": 5 },
+          "raw_weighted_score": 500,
+          "max_weighted_score": 500,
+          "normalized_score_100": 100.0,
+          "rationale": "4676 repo references to resource.wood vs only 34 to resource.timber across 633 docs/planning files; minimal migration cost."
+        },
+        {
+          "family_id": "TIMBER",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "single canonical ID feasible with reverse alias" },
+            "H02": { "pass": true, "evidence": "0 duplicates feasible after bulk rewrite" },
+            "H03": { "pass": true, "evidence": "compat import feasible with reverse mapping" }
+          },
+          "eligible": true,
+          "scores": { "C01": 3, "C02": 1 },
+          "raw_weighted_score": 220,
+          "max_weighted_score": 500,
+          "normalized_score_100": 44.0,
+          "rationale": "Would require rewriting 4676 references across 118+ frozen/normative docs/planning files."
+        }
+      ],
+      "selected_family_id": "WOOD",
+      "selected_raw_score": 500,
+      "evidence_refs": [
+        "prototypes/content/wood-timber-scan-report.v1.0.json",
+        "prototypes/content/fp-catalog.v1.0.json"
+      ]
+    },
+    {
+      "decision_id": "D-11",
+      "question": "Power shedding",
+      "authority": "A1",
+      "source_gate": "M3",
+      "contract_hash_sha256": "c9f90c8c552947d4326d4cfdb42e10180af60b4d5679538bd1e5a399ae11d897",
+      "weights": { "C01": 45, "C02": 30, "C03": 25 },
+      "candidates": [
+        {
+          "family_id": "PRIORITY",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "total_supplied_kw=10 <= generation_kw=10 across all graphs" },
+            "H02": { "pass": true, "evidence": "shed consumer asm-c tagged STARVED_PRIORITY_SHED; disconnected tagged DISCONNECTED_NO_GENERATOR" },
+            "H03": { "pass": true, "evidence": "200M delivered + 400M remaining == 600M mJ exact; restart sha256 5639bfe4... match" }
+          },
+          "eligible": true,
+          "scores": { "C01": 5, "C02": 4, "C03": 5 },
+          "raw_weighted_score": 470,
+          "max_weighted_score": 500,
+          "normalized_score_100": 94.0,
+          "rationale": "100% capacity utilization (10/10 kW vs 7/10 kW floor loss), keeps critical tier-1 extractor full, simplest 2-state (ON/OFF) integer model."
+        },
+        {
+          "family_id": "PROPORTIONAL",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "total_supplied_kw=7 <= generation_kw=10 (u128 floor)" },
+            "H02": { "pass": true, "evidence": "all 4 consumers tagged STARVED_PROPORTIONAL_DERATED" },
+            "H03": { "pass": true, "evidence": "140M delivered + 460M remaining == 600M mJ exact; jobs progress half-rate 10000ms" }
+          },
+          "eligible": true,
+          "scores": { "C01": 3, "C02": 3, "C03": 3 },
+          "raw_weighted_score": 300,
+          "max_weighted_score": 500,
+          "normalized_score_100": 60.0,
+          "rationale": "Loses 3 kW to integer floor rounding on 10/14 overload, derates critical extractor, and introduces 3-state (FULL/DERATED/OFF) progress math."
+        }
+      ],
+      "selected_family_id": "PRIORITY",
+      "selected_raw_score": 470,
+      "evidence_refs": [
+        "prototypes/power/power-topology-report.v1.0.json",
+        "prototypes/power/power-shedding-comparison.v1.0.json",
+        "prototypes/power/power-fuel-and-interruption-report.v1.0.json"
+      ]
+    },
+    {
+      "decision_id": "D-40",
+      "question": "Content schema and migration",
+      "authority": "A2",
+      "source_gate": "M3",
+      "contract_hash_sha256": "3aff08f76815a3407791be6e4f4a1397bc9f6c64de9a05152fda9f5b4ac9c973",
+      "weights": { "C01": 40, "C02": 35, "C03": 25 },
+      "candidates": [
+        {
+          "family_id": "JSON",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "7/7 negative fixtures rejected (100%)" },
+            "H02": { "pass": true, "evidence": "destructive drop rejected without mutating source" },
+            "H03": { "pass": true, "evidence": "canonical sha256 ddd4abbb... repeatable" }
+          },
+          "eligible": true,
+          "scores": { "C01": 4, "C02": 4, "C03": 4 },
+          "raw_weighted_score": 400,
+          "max_weighted_score": 500,
+          "normalized_score_100": 80.0,
+          "rationale": "13324B, median 2697 us (single-parse), human-diffable, but lacks strict typed field diagnostics."
+        },
+        {
+          "family_id": "TYPED",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "7/7 negative fixtures rejected (100%) with structured error codes" },
+            "H02": { "pass": true, "evidence": "DESTRUCTIVE_ITEM_DROP & INCOMPATIBLE_SCOPE_CEILING rejected non-mutating" },
+            "H03": { "pass": true, "evidence": "canonical sha256 ddd4abbb... repeatable, lossless roundtrip=true" }
+          },
+          "eligible": true,
+          "scores": { "C01": 5, "C02": 5, "C03": 5 },
+          "raw_weighted_score": 500,
+          "max_weighted_score": 500,
+          "normalized_score_100": 100.0,
+          "rationale": "Fastest measured median (2195 us), smallest canonical size (9119B), human-diffable in git, structured field diagnostics, and lossless migration."
+        },
+        {
+          "family_id": "COMPILED",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "7/7 negative fixtures rejected (100%)" },
+            "H02": { "pass": true, "evidence": "destructive drop rejected non-mutating" },
+            "H03": { "pass": true, "evidence": "WFCAT01 header + sha256 ddd4abbb... roundtrip_lossless=true" }
+          },
+          "eligible": true,
+          "scores": { "C01": 5, "C02": 3, "C03": 4 },
+          "raw_weighted_score": 405,
+          "max_weighted_score": 500,
+          "normalized_score_100": 81.0,
+          "rationale": "9167B, median 2937 us, non-diffable binary in git; remains supported as optional compiled runtime pack over TYPED source."
+        }
+      ],
+      "selected_family_id": "TYPED",
+      "selected_raw_score": 500,
+      "evidence_refs": [
+        "prototypes/content/content-schema.v1.0.json",
+        "prototypes/content/schema-format-benchmark.v1.0.json"
+      ]
+    }
+  ]
+}

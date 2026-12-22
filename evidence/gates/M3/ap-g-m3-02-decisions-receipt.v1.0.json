@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M3",
+  "slice_id": "AP-G-M3-02",
+  "work_id": "AP-G-M3-02-A",
+  "review_id": "AP-G-M3-02-B",
+  "integration_id": "AP-G-M3-02-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "evidence/gates/M3/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-G-M3-02/"
+  ],
+  "execution_baseline": "79d1e9d3b02de4deb8f5249ad4ff8d868a1189f9",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "79d1e9d3b02de4deb8f5249ad4ff8d868a1189f9",
+    "adapter_path": "evidence/gates/M3/verify-ap-g-m3-02-decisions.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "evidence/gates/M3/verify-ap-g-m3-02-decisions.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 120000,
+    "input_hashes": {
+      "evidence/gates/M3/ap-g-m3-01-integration-receipt.v1.0.json": "5230351965596fd3fe30f6fbf0c5428d466bb3eaf192848766e90159c4e2fe80",
+      "evidence/gates/M3/m3-industrial-decisions-record.v1.0.json": "1f92d57a34581e8d68ce3adeb75cc15555811a3273c1d24c5d716feff62e1788",
+      "prototypes/content/fp-catalog.v1.0.json": "74d21dc76a1914909e5d8da49efc276bde068be748d2bf765279b6d3d13c8716",
+      "prototypes/content/content-schema.v1.0.json": "4161abf1bf3cd3623dec0fef8b2edfe17fa8ff3ba6ececdf95a343a2a687623c",
+      "prototypes/content/wood-timber-scan-report.v1.0.json": "52c8e164d62d8c2504cc92ef9279df4b052c4fc4e119a74ebc22a3fd5ce7bad3",
+      "prototypes/content/schema-format-benchmark.v1.0.json": "76d50958dab3ea22557251ed8d3c0d4d0371f09cda4d93d90f48c57eb8e0eb71",
+      "prototypes/content/capacity-comparator-report.v1.0.json": "6d1d93482fe0ae8a2a1fe47a61130e79e6901f52123d399def8c5b6f5bcb1ded",
+      "prototypes/content/inventory-reservation-report.v1.0.json": "0c83c3f26a2fad6e6537bd3d768bc96f18e723146a0c64b17965d97994aa2ba7",
+      "prototypes/content/rc-r100-provenance-report.v1.0.json": "33f063fdc82eabe2b5b08dff8dad8bd4827337e296b4d39e6e63d8190d7f6a80",
+      "prototypes/industry/belt-comparison-report.v1.0.json": "35792d31d0c42bee9fcd8b1f4eeddbc9e4fc552dfeb23817836f899676b67ca5",
+      "prototypes/industry/pot03-industry-benchmark.v1.0.json": "6d26b6f654e190ec797e93072f644adf9642813f719919a6e70a4b0eb1ccce65",
+      "prototypes/power/power-topology-report.v1.0.json": "a906e2d42cf684b67c542600cd6284ef1a896a61f63f203a4b35ab126ef71e3b",
+      "prototypes/power/power-shedding-comparison.v1.0.json": "8e1e7eb78d946ea00d4c792d1b127f22a0db6d8a7cfc3421e83241dcbc55102d",
+      "prototypes/power/power-fuel-and-interruption-report.v1.0.json": "71e2417bc462b7f346ff32510107df5010cb7e5a683d3bfc3c1cde03c5670930",
+      "evidence/gates/M3/m3-integrated-industry-bundle.v1.0.json": "74026b86624f535102180b05d3a8cbe1f7e4e2745e7cd62c834fbea1860a1659"
+    },
+    "expected_positive": "D-04 (PASSIVE), D-05 (SLOTS), D-06 (WOOD), D-11 (PRIORITY), and D-40 (TYPED) evaluated hard-gate-first with verified contract hashes, exact weighted arithmetic, verified raw evidence digests, frozen v1.0 interfaces, and zero future-scope leakage",
+    "expected_negative": "Hard-gate failure disqualifying candidate, missing hard gate, wrong contract hash, tampered weighted score, future-scope M7 leak, premature future decision lock, missing evidence hash, or incompatible interface version fails"
+  },
+  "m3_decision_selections": {
+    "D-04": {
+      "selected_family_id": "PASSIVE",
+      "raw_weighted_score": 465,
+      "max_weighted_score": 500,
+      "normalized_score_100": 93
+    },
+    "D-05": {
+      "selected_family_id": "SLOTS",
+      "raw_weighted_score": 440,
+      "max_weighted_score": 500,
+      "normalized_score_100": 88
+    },
+    "D-06": {
+      "selected_family_id": "WOOD",
+      "raw_weighted_score": 500,
+      "max_weighted_score": 500,
+      "normalized_score_100": 100
+    },
+    "D-11": {
+      "selected_family_id": "PRIORITY",
+      "raw_weighted_score": 470,
+      "max_weighted_score": 500,
+      "normalized_score_100": 94
+    },
+    "D-40": {
+      "selected_family_id": "TYPED",
+      "raw_weighted_score": 500,
+      "max_weighted_score": 500,
+      "normalized_score_100": 100
+    }
+  },
+  "frozen_candidate_interfaces": {
+    "content_schema_interface": "content-schema/v1.0",
+    "belt_interface": "belt-interface/v1.0",
+    "power_interface": "power-interface/v1.0",
+    "canonical_fp_catalog_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+    "d06_canonical_id": "resource.wood",
+    "d06_display_name": "Timber",
+    "d06_alias_rule": "resource.timber -> resource.wood",
+    "d06_note": "C-005 remains candidate per planning contract; post-freeze selection recorded here without mutating planning/"
+  },
+  "decision_locks": {
+    "D01_locked": false,
+    "D20_locked": false,
+    "D21_locked": false,
+    "D37_locked": false,
+    "D39_locked": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "independent_review": {
+    "review_id": "AP-G-M3-02-B",
+    "reviewer_conversation_id": "3f723cf320fe460236c08d70e4113685",
+    "verdict": "independently_reviewed"
+  }
+}
