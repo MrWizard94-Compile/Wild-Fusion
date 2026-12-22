@@ -1,0 +1,62 @@
+{
+  "tool": "verify-ap-g-m4-01-integration.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "5ddc98693c5c4fa805c4a943eb45992248e5e1a4",
+    "remote_head_sha": "5ddc98693c5c4fa805c4a943eb45992248e5e1a4",
+    "ancestry_verified": true
+  },
+  "upstream_receipts_validated": 6,
+  "sigkill_probes": 2,
+  "bundle_digest_sha256": "abd3c439f7f45f7cc9d070acc1d53c7d8a9e9ea553bd71ac2012cc888efc293b",
+  "zero_render_net_deps": true,
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "upstream_unreviewed_rejected",
+        "detected": true,
+        "reason": "upstream_slice_not_reviewed"
+      },
+      {
+        "id": "wp402_case_not_pass_rejected",
+        "detected": true,
+        "reason": "wp402_cases_not_pass"
+      },
+      {
+        "id": "forbidden_dep_rejected",
+        "detected": true,
+        "reason": "forbidden_deps:tokio"
+      },
+      {
+        "id": "seam_hole_rejected",
+        "detected": true,
+        "reason": "world_boundary_invariant_failed"
+      },
+      {
+        "id": "corrupt_copy_mutation_rejected",
+        "detected": true,
+        "reason": "corrupt_or_migration_guard_failed"
+      },
+      {
+        "id": "sigkill_acked_loss_rejected",
+        "detected": true,
+        "reason": "sigkill_recovery_invariant_failed"
+      },
+      {
+        "id": "unvalidated_player_claim_rejected",
+        "detected": true,
+        "reason": "budget_or_player_claim_violation"
+      },
+      {
+        "id": "premature_d25_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-25"
+      }
+    ]
+  }
+}

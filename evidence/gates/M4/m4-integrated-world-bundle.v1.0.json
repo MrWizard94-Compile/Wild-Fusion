@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "output_id": "G-M4/OUT-01",
+  "gate": "G-M4",
+  "rendering_free": true,
+  "rust_integration_report": {
+    "schema_version": "1.0",
+    "output_id": "G-M4/OUT-01",
+    "gate": "G-M4",
+    "rendering_free": true,
+    "canonical_catalog_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+    "generator_version": "wf-worldgen/1.0",
+    "authority_role_verified": "Owner",
+    "authority_owner_allowed": true,
+    "authority_unauthorized_denied": true,
+    "fuel_coal_consumed": 1,
+    "fuel_energy_delivered_mj": "300000000",
+    "fuel_conserved": true,
+    "chain_mechanical_parts_output": 2,
+    "inventory_conserved": true,
+    "adjacent_regions_seam_holes": 0,
+    "load_order_digest_match": true,
+    "cross_region_items_conserved": true,
+    "local_edit_objectives_passed": 4,
+    "local_edit_seam_mismatches": 0,
+    "persistence_layout": "REGION_SHARDED_WAL",
+    "corrupt_copy_rejected_code": "CORRUPT_SNAPSHOT",
+    "corrupt_copy_mutated": false,
+    "failed_migration_rejected_code": "MIGRATION_INJECTED_FAILURE",
+    "failed_migration_mutated": false,
+    "authority_e1": 1,
+    "authority_e2": 2,
+    "authority_e3_after_restart": 3,
+    "duplicate_dormant_load_code": "DUPLICATE_LOAD_REJECTED",
+    "stale_epoch_code": "STALE_OWNER_EPOCH",
+    "unauthorized_wake_code": "UNAUTHORIZED_TRANSITION_MUTATION",
+    "escrow_conserved": true,
+    "escrow_orphaned": false,
+    "escrow_double_settlement": false,
+    "dormant_capped_conserved": true,
+    "dormant_capped_steps": 180,
+    "dormant_oracle_86400_ingots": 12,
+    "dormant_capped_86400_ingots": 12,
+    "hidden_parallel_budget_usd": 0,
+    "unvalidated_launch_player_claim": false,
+    "all_invariants_passed": true,
+    "report_digest_sha256": "f47e98c3a6b1aebe428fdb3718d4ad21bc55173e49d0e1332e39d29600dd81e5"
+  },
+  "sigkill_recovery_probes": [
+    {
+      "crash_point": "mid_journal_append_partial_frame",
+      "kill_signal": "SIGKILL",
+      "acked_op1": false,
+      "committed_tx_ids": [
+        "tx:op0"
+      ],
+      "torn_tail_bytes_discarded": 203,
+      "state_sha256": "e13670a14a5b2da947b341bdc8b7c239a26b5e6b16c0aac24bddb486fef8a91c",
+      "idempotent_second_recover": true,
+      "duplicate_txs": false,
+      "acked_critical_lost": false
+    },
+    {
+      "crash_point": "after_ack",
+      "kill_signal": "SIGKILL",
+      "acked_op1": true,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1"
+      ],
+      "torn_tail_bytes_discarded": 0,
+      "state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "idempotent_second_recover": true,
+      "duplicate_txs": false,
+      "acked_critical_lost": false
+    }
+  ],
+  "zero_render_net_deps": true,
+  "bundle_digest_sha256": "abd3c439f7f45f7cc9d070acc1d53c7d8a9e9ea553bd71ac2012cc888efc293b"
+}

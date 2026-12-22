@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M4",
+  "slice_id": "AP-G-M4-01",
+  "work_id": "AP-G-M4-01-A",
+  "review_id": "AP-G-M4-01-B",
+  "integration_id": "AP-G-M4-01-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "evidence/gates/M4/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-G-M4-01/"
+  ],
+  "execution_baseline": "5ddc98693c5c4fa805c4a943eb45992248e5e1a4",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "5ddc98693c5c4fa805c4a943eb45992248e5e1a4",
+    "adapter_path": "evidence/gates/M4/verify-ap-g-m4-01-integration.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "evidence/gates/M4/verify-ap-g-m4-01-integration.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 240000,
+    "input_hashes": {
+      "prototypes/world/ap-401-01-world-receipt.v1.0.json": "18b0a18573fc4bdfd51a482b6e6d869e2e6758818efb838f0470e063cb5f1494",
+      "prototypes/world/ap-401-02-terrain-receipt.v1.0.json": "aee4b7dc06b4e214ee78e0a3ef99f649150a3c7dbc8427db001fe9251098feca",
+      "prototypes/persistence/ap-402-01-crash-receipt.v1.0.json": "2e616c3fcd7961bc202f76fb80124d37cf2c46c5803e02e2f214caa8b5c28d57",
+      "prototypes/persistence/ap-402-02-migration-receipt.v1.0.json": "2b99c5244a9da03995bdbcfb58ede7e22bd01d4642d16225ba8e9a6497777c4c",
+      "prototypes/handoff/ap-403-01-handoff-receipt.v1.0.json": "6f5a47f786fa98d56c604be8df66483440884b1958e137fd4d040a049ac8004c",
+      "prototypes/handoff/ap-403-02-dormant-receipt.v1.0.json": "6347bc2f509b19280b7a49706be0869b8f1d1805492a89629deddf8e46587e7a",
+      "evidence/gates/M4/wf-m4-integration/Cargo.toml": "5a73cbe471bdf5c5ee6a32bd0fe81daf0dcdbcd8d0f656d92e8322902592304d",
+      "evidence/gates/M4/wf-m4-integration/Cargo.lock": "22ebb8be0a1439177f146c163762e19811bedf32d843059ed94897302ede434b",
+      "evidence/gates/M4/wf-m4-integration/src/main.rs": "60d621883bb49f469745a82bd83cad1a33aeedf67fab00e16fdce3d40b5c54f5",
+      "evidence/gates/M4/m4-integrated-world-bundle.v1.0.json": "e5600d5cbaa0075554b16059328bc4ae0832d9866f9caab3b065fd2dcab9ba2d",
+      "evidence/gates/M4/verify-ap-g-m4-01-integration.mjs": "bcdb36805bcbcc48b4908ecf89a50e79f8b63ebc31bb73e77acf1db89e7fe0fb"
+    },
+    "expected_positive": "7-crate offline rendering-free M4 integration PASS, 2 real OS SIGKILL crash recoveries idempotent with 0 ACKed loss & 0 dupes, corrupt-copy/failed-migration non-mutating, monotonic authority epochs, escrow & dormant conserved, 6/6 upstream M4 receipts valid, 8/8 negative controls",
+    "expected_negative": "8/8 injected negative controls rejected with exact semantic reason codes"
+  },
+  "summary": {
+    "output_id": "G-M4/OUT-01",
+    "upstream_receipts_validated": 6,
+    "sigkill_probes_passed": 2,
+    "bundle_digest_sha256": "abd3c439f7f45f7cc9d070acc1d53c7d8a9e9ea553bd71ac2012cc888efc293b",
+    "zero_render_net_deps": true,
+    "negative_controls_passed": "8/8"
+  },
+  "independent_review": {
+    "reviewer_conversation_id": "5cab8616e7b1d3044aa606a0410e6bf3",
+    "review_receipt_path": "evidence/architecture-planning/AP-G-M4-01/review-receipt.v1.0.json",
+    "verdict": "independently_reviewed"
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}

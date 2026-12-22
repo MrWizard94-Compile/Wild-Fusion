@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M4",
+  "slice_id": "AP-G-M4-01",
+  "review_id": "AP-G-M4-01-B",
+  "integration_id": "AP-G-M4-01-C",
+  "reviewer_conversation_id": "5cab8616e7b1d3044aa606a0410e6bf3",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-22T09:33:28Z",
+  "pre_bind_candidate_sha256": {
+    "evidence/gates/M4/wf-m4-integration/Cargo.toml": "5a73cbe471bdf5c5ee6a32bd0fe81daf0dcdbcd8d0f656d92e8322902592304d",
+    "evidence/gates/M4/wf-m4-integration/Cargo.lock": "22ebb8be0a1439177f146c163762e19811bedf32d843059ed94897302ede434b",
+    "evidence/gates/M4/wf-m4-integration/src/main.rs": "60d621883bb49f469745a82bd83cad1a33aeedf67fab00e16fdce3d40b5c54f5",
+    "evidence/gates/M4/m4-integrated-world-bundle.v1.0.json": "e5600d5cbaa0075554b16059328bc4ae0832d9866f9caab3b065fd2dcab9ba2d",
+    "evidence/gates/M4/verify-ap-g-m4-01-integration.mjs": "bcdb36805bcbcc48b4908ecf89a50e79f8b63ebc31bb73e77acf1db89e7fe0fb",
+    "evidence/gates/M4/ap-g-m4-01-integration-receipt.v1.0.json": "aef05af08b7a34dab02c27e41356f247246cecf0d95da8bbb29af204cce54eb9"
+  },
+  "post_bind_candidate_sha256": {
+    "evidence/gates/M4/ap-g-m4-01-integration-receipt.v1.0.json": "ef136bc275e9a193395139b0b3de2d4d9532836716193c883e57bbc573b323c8"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-G-M4-01/verifier-output.json",
+  "raw_verifier_output_sha256": "d2f0a7788df62e1333b88ca94e267314df01849178c32f273a32fb41bf68873f",
+  "summary": "First-pass AP-G-M4-01-B audit caught 3 blocking defects (invalid recipe IDs/bypassed smelting, unused InventoryLedger, unexecuted wf-authority-core PermissionRegistry). Fixed all 3 plus fuel conservation and SIGKILL torn-tail/tx:op0 assertions inside wf-m4-integration/src/main.rs and verify-ap-g-m4-01-integration.mjs. Re-audit verified 6/6 pre-bind hashes, 11/11 input hashes, offline 7-crate graph (zero render/window/net deps), 6/6 upstream M4 receipts, 2/2 real OS SIGKILL probes (203 torn bytes discarded at mid_journal_append_partial_frame, tx:op0+tx:op1 preserved at after_ack), unselected decisions, and 8/8 negative controls.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nRe-audit for Milestone M4 Slice 7 (AP-G-M4-01-B, G-M4/OUT-01) completed strictly read-only on HEAD 5ddc98693c5c4fa805c4a943eb45992248e5e1a4. All 3 blocking findings and non-blocking findings #2 and #3 from Pass 1 are resolved with zero regressions and zero remaining blocking defects."
+}
