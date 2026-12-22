@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-401",
+  "slice_id": "AP-401-01",
+  "work_id": "AP-401-01-A",
+  "review_id": "AP-401-01-B",
+  "integration_id": "AP-401-01-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "prototypes/world/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-401-01/"
+  ],
+  "execution_baseline": "08f8d9182ce00c1b211e4c025b3ca3f63ad3fde9",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "08f8d9182ce00c1b211e4c025b3ca3f63ad3fde9",
+    "adapter_path": "prototypes/world/verify-ap-401-01-world.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/world/verify-ap-401-01-world.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 180000,
+    "input_hashes": {
+      "prototypes/content/fp-catalog.v1.0.json": "74d21dc76a1914909e5d8da49efc276bde068be748d2bf765279b6d3d13c8716",
+      "prototypes/world/wf-world-core/Cargo.toml": "4e9504dc1e059984325c8998d27d88284d7da627f03b109c78f4e10c9a3256a9",
+      "prototypes/world/wf-world-core/Cargo.lock": "b7ab02e85a8d11f6b94c8d0df93edea380b9d3db0d22f7aee675b9ad1b10c6bb",
+      "prototypes/world/wf-world-core/src/lib.rs": "de070268ad020af42b3f772a7498bd18554722503120290342e45a3b186c9c71",
+      "prototypes/world/wf-world-core/src/main.rs": "dddce07466d587eea5446721b7281d94187d826f9755a2046a379d424780b149",
+      "prototypes/world/wf-world-core/src/seed.rs": "21d4ab758435266668d4aff6e4a2fde122f66fe909c7650bc44b5964513bf6d8",
+      "prototypes/world/wf-world-core/src/region.rs": "b1404be7a1e156d6a57e75bf6bbfc05b55aec78771c4f607fcf8f946cd7bff97",
+      "prototypes/world/wf-world-core/src/sweep.rs": "3a7d9c843b904cf6b554430650b2fe1d8660b77d85e37a02fa8f622eeb1cef17",
+      "prototypes/world/wf-world-core/src/terrain.rs": "9dffb2ce982bd20d362da94686ad942d0a99cbb6f6589efa9be5de3fcafd72e1",
+      "prototypes/world/wf-world-core/src/placement.rs": "6dbca399567cba980dbc122ee8bd44ce4bc3aef12a8e8fa999b9d7d8e7c53f57",
+      "prototypes/world/world-seed-manifest.v1.0.json": "87154656d6f26c4d591f9cb06de8e2c2faf24328578605a8f613df7dcafb44b9",
+      "prototypes/world/region-lifecycle-and-sweep-report.v1.0.json": "9e0534417a4e853eda54e27c1f29bc3cfd4021aa90fda2dd8a34210653e8d25f",
+      "prototypes/world/verify-ap-401-01-world.mjs": "2d5b1e1ab9dd78ef9a79ac69398c99eda227f58863f4a12b9245f6fcece469df"
+    },
+    "expected_positive": "100 preregistered seeds (zero silent reroll, load-order seam parity), RC-R-163 lifecycle & D-08 5-config sweep PASS, zero render/network deps, 8/8 negative controls",
+    "expected_negative": "8/8 injected negative controls rejected with exact semantic reason codes"
+  },
+  "summary": {
+    "output_id": "WP-401/OUT-02",
+    "total_seeds": 100,
+    "passed_seeds": 97,
+    "rejected_seeds": 3,
+    "rejected_seed_ids": [
+      28,
+      56,
+      90
+    ],
+    "seed_manifest_sha256": "6c786e61468e596fa0588ed8d697f73c5d96f9495009a03ad3a7f77903635fe9",
+    "sweep_report_digest_sha256": "d2034e50097e5a2a44a35ddeaf9884ca21fae158c7eba8c72cd34a2eb9e5c44d",
+    "sweep_configs_count": 5,
+    "launch_player_scale_proven": false,
+    "negative_controls_passed": "8/8",
+    "timing_note": "measured_gen_and_hash_us and measured_save_load_us are excluded from strict read-only parity"
+  },
+  "independent_review": {
+    "reviewer_conversation_id": "ab17ca4ea8cb8e67942e40b15b938bda",
+    "review_receipt_path": "evidence/architecture-planning/AP-401-01/review-receipt.v1.0.json",
+    "verdict": "independently_reviewed"
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}

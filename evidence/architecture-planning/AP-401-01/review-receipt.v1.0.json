@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-401",
+  "slice_id": "AP-401-01",
+  "review_id": "AP-401-01-B",
+  "integration_id": "AP-401-01-C",
+  "reviewer_conversation_id": "ab17ca4ea8cb8e67942e40b15b938bda",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-22T08:14:08Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/world/wf-world-core/Cargo.toml": "4e9504dc1e059984325c8998d27d88284d7da627f03b109c78f4e10c9a3256a9",
+    "prototypes/world/wf-world-core/Cargo.lock": "b7ab02e85a8d11f6b94c8d0df93edea380b9d3db0d22f7aee675b9ad1b10c6bb",
+    "prototypes/world/wf-world-core/src/lib.rs": "de070268ad020af42b3f772a7498bd18554722503120290342e45a3b186c9c71",
+    "prototypes/world/wf-world-core/src/main.rs": "dddce07466d587eea5446721b7281d94187d826f9755a2046a379d424780b149",
+    "prototypes/world/wf-world-core/src/seed.rs": "21d4ab758435266668d4aff6e4a2fde122f66fe909c7650bc44b5964513bf6d8",
+    "prototypes/world/wf-world-core/src/region.rs": "b1404be7a1e156d6a57e75bf6bbfc05b55aec78771c4f607fcf8f946cd7bff97",
+    "prototypes/world/wf-world-core/src/sweep.rs": "3a7d9c843b904cf6b554430650b2fe1d8660b77d85e37a02fa8f622eeb1cef17",
+    "prototypes/world/wf-world-core/src/terrain.rs": "9dffb2ce982bd20d362da94686ad942d0a99cbb6f6589efa9be5de3fcafd72e1",
+    "prototypes/world/wf-world-core/src/placement.rs": "6dbca399567cba980dbc122ee8bd44ce4bc3aef12a8e8fa999b9d7d8e7c53f57",
+    "prototypes/world/world-seed-manifest.v1.0.json": "87154656d6f26c4d591f9cb06de8e2c2faf24328578605a8f613df7dcafb44b9",
+    "prototypes/world/region-lifecycle-and-sweep-report.v1.0.json": "9e0534417a4e853eda54e27c1f29bc3cfd4021aa90fda2dd8a34210653e8d25f",
+    "prototypes/world/verify-ap-401-01-world.mjs": "2d5b1e1ab9dd78ef9a79ac69398c99eda227f58863f4a12b9245f6fcece469df",
+    "prototypes/world/ap-401-01-world-receipt.v1.0.json": "4a643bb657ebe0e4f76dd40cfc72df9aaebabf30e57fc174e8b96617d8b091de"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/world/ap-401-01-world-receipt.v1.0.json": "18b0a18573fc4bdfd51a482b6e6d869e2e6758818efb838f0470e063cb5f1494"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-401-01/verifier-output.json",
+  "raw_verifier_output_sha256": "30ed92282e2dc15a341c83663a7db8d25cb0f6f509df29a2caa95fdb0f7a2005",
+  "summary": "Strict read-only AP-401-01-B audit verified 13/13 pre-bind SHA-256 hashes, zero render/window/network deps, pure integer/SHA-256 determinism, 100 preregistered seeds (97 passed, 3 explicitly rejected [28, 56, 90], zero silent reroll), load-order seam parity, RC-R-163 single-owner lifecycle, D-08 5-config sweep (launch_player_scale_proven=false), unselected M4/future decisions, 8/8 negative controls, and noted minor non-blocking caveats for Slice 2 disclosure and WP-403 hardening.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAll checks were executed strictly read-only; no files were created, modified, or deleted in /home/antigravity/MrWizard94-Compile/Wild-Fusion."
+}

@@ -1,0 +1,3592 @@
+{
+  "schema_version": "1.0",
+  "output_id": "WP-401/OUT-02",
+  "generator_version": "wf-worldgen/1.0",
+  "biome_id": "biome.temperate_forest",
+  "scope": "M6",
+  "content_catalog_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+  "extent_m": 1024,
+  "region_edge_m": 256,
+  "max_regen_attempts": 8,
+  "silent_reroll": false,
+  "total_seeds": 100,
+  "passed_seeds": 97,
+  "rejected_seeds": 3,
+  "rejected_seed_ids": [
+    28,
+    56,
+    90
+  ],
+  "load_order_parity_all_passed": true,
+  "seed_manifest_sha256": "6c786e61468e596fa0588ed8d697f73c5d96f9495009a03ad3a7f77903635fe9",
+  "seeds": [
+    {
+      "seed": 1,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 276,
+      "spawn_y_m": 297,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 386,
+      "build_pads_count": 3,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "98dae0132f3c3ca92a58a5a2c9cf8180e6864a75790f6cc3241a2f34ecb3833c",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 276,
+          "spawn_y_m": 297,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 303,
+      "spawn_y_m": 197,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 306,
+      "build_pads_count": 3,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "a5059feef95bb2d764073a2ce89cf46dc8f0c3933039b05ee2b14581bce43dab",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 303,
+          "spawn_y_m": 197,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 252,
+      "spawn_y_m": 196,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 300,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "b31d1709844413b364e2021c6a8261e0a1203f6c6e439b2eb49fe602b1dd7026",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 252,
+          "spawn_y_m": 196,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 271,
+      "spawn_y_m": 273,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 283,
+      "build_pads_count": 3,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "41dafc82bdddb91bf6766e118cca420bb24ab6f24d4773bf8964e195d9fc3f12",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 271,
+          "spawn_y_m": 273,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 5,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 317,
+      "spawn_y_m": 201,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 339,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "1770431cb82557afbdc24acfa36dc432112fb4846261bf467003e39b2cca6c41",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 317,
+          "spawn_y_m": 201,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 6,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 269,
+      "spawn_y_m": 223,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 349,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "4f5f14f7f8d538212de127df177f6ad92903268075fd12191615585019652bdc",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 269,
+          "spawn_y_m": 223,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 226,
+      "spawn_y_m": 245,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 353,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "5145c07a835b84967f331df83d8e6d0a4d796d0c7f5cd6d1da405955b9e22f4c",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 226,
+          "spawn_y_m": 245,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 8,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 300,
+      "spawn_y_m": 304,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 349,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "ff8028fe680de1f45021e6c53f4608dd5e7ad14df071adaa8a8e1cdaa7ff133f",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 300,
+          "spawn_y_m": 304,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 9,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 4,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 281,
+      "spawn_y_m": 286,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 366,
+      "build_pads_count": 3,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "b3be877396c29c17d2f4b392764c8871fac489d55f8d9fdc8710d48ee6919bbe",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 280,
+          "spawn_y_m": 245,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 2,
+          "spawn_x_m": 221,
+          "spawn_y_m": 216,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 3,
+          "spawn_x_m": 270,
+          "spawn_y_m": 268,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 4,
+          "spawn_x_m": 281,
+          "spawn_y_m": 286,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 10,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 197,
+      "spawn_y_m": 204,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 338,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "6ce03df1c8fe999d127e835aac20591c0ad801ed549005c2cca2ee274cf1795f",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 197,
+          "spawn_y_m": 204,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 2,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 280,
+      "spawn_y_m": 274,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 364,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "ec9118a2a03efb00abffd6081125121f93914e893d8a846a95df7ee05ffa1f23",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 206,
+          "spawn_y_m": 254,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 2,
+          "spawn_x_m": 280,
+          "spawn_y_m": 274,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 12,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 243,
+      "spawn_y_m": 307,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 284,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "1c9a7b5f7ed692cc3095bef03bacf06e0b5879ff1110c882d292304d0687a46d",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 243,
+          "spawn_y_m": 307,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 13,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 224,
+      "spawn_y_m": 242,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 346,
+      "build_pads_count": 2,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "cf1b4de092c19b28ca71fab4dbe2376ddd76c01c0f542301a524789f1a3b1477",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 224,
+          "spawn_y_m": 242,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 14,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 254,
+      "spawn_y_m": 305,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 339,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "d4e400de8a7005b03c1be1a2e47de2abe83bbfb91fce2e68dd404406e227515b",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 254,
+          "spawn_y_m": 305,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 15,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 225,
+      "spawn_y_m": 258,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 383,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "41508f728438ee2edfd7b0e69c5d6598c81e59a64e20b9b461206540f9ae4636",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 225,
+          "spawn_y_m": 258,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 16,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 2,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 235,
+      "spawn_y_m": 301,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 299,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "438db99046952e3b342499b689e8b55c4cb4cd113a16caf7a4bdeb593e7ce129",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 291,
+          "spawn_y_m": 254,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 2,
+          "spawn_x_m": 235,
+          "spawn_y_m": 301,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 17,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 251,
+      "spawn_y_m": 275,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 268,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "dd313722fb41c9fba9034d57b6adfc80755eb929b701634659eaf904f533cde3",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 251,
+          "spawn_y_m": 275,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 18,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 201,
+      "spawn_y_m": 240,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 350,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "55db5b03e227fc47c4736f6f856730f3bc82f4de0a954f2d89788cb80f662010",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 201,
+          "spawn_y_m": 240,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 19,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 306,
+      "spawn_y_m": 315,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 370,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "4e8a3c602efb1fb9eb82e7ba01bbb913772e51c1db339cb3165d55de3f28bf6c",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 306,
+          "spawn_y_m": 315,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 20,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 311,
+      "spawn_y_m": 212,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 303,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "ecf369ac98d712b1f5ed0e51734099c4d296bdacee59535330fc1006253d6ed3",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 311,
+          "spawn_y_m": 212,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 21,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 295,
+      "spawn_y_m": 200,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 295,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "0a38281f3b39e658cbd78b39c363d7c9284bce9b1c08907cf6ac64543fe2fc5a",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 295,
+          "spawn_y_m": 200,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 22,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 280,
+      "spawn_y_m": 305,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 308,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "45710282ef3e32ca2ef4ec997ca24e6bf6b4769a3677c53f7606a638639d1851",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 280,
+          "spawn_y_m": 305,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 197,
+      "spawn_y_m": 204,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 330,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "abeb6ffcc1d77dfebf308c81ba4d89862f01a5fed3251d00afd35f14f9542dcf",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 197,
+          "spawn_y_m": 204,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 24,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 284,
+      "spawn_y_m": 207,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 339,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "e94cd5563de99ebe5ed8c2ac8a350c0a3d8076321d80ba9cc100a0adf9839b48",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 284,
+          "spawn_y_m": 207,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 25,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 208,
+      "spawn_y_m": 316,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 369,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "5eb07972c0699cfb4993a7e1930bad0d5ff77ce673193702c80ab4e00f526ab8",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 208,
+          "spawn_y_m": 316,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 26,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 268,
+      "spawn_y_m": 222,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 353,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "2d77e74f4c076851908b4bc04989e4dfcaecb509a0142dbe7da9b3c87b38366e",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 268,
+          "spawn_y_m": 222,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 27,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 285,
+      "spawn_y_m": 194,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 358,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "003ec8a3807f3f093c992bb6a1d6ad899c7de21687bd8fd386d8b101d7d2983a",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 285,
+          "spawn_y_m": 194,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 28,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "rejected",
+      "attempts_recorded": 8,
+      "silent_reroll": false,
+      "rejection_reason": "WET_GROUND_SPAWN_BLOCK",
+      "spawn_x_m": null,
+      "spawn_y_m": null,
+      "starter_resource_sites": {},
+      "remote_deposit_dist_m": null,
+      "build_pads_count": 0,
+      "disjoint_routes_ok": false,
+      "poi_count": 0,
+      "seam_order_match": false,
+      "combined_baseline_sha256": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 247,
+          "spawn_y_m": 235,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 2,
+          "spawn_x_m": 249,
+          "spawn_y_m": 235,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 3,
+          "spawn_x_m": 240,
+          "spawn_y_m": 295,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 4,
+          "spawn_x_m": 283,
+          "spawn_y_m": 274,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 5,
+          "spawn_x_m": 231,
+          "spawn_y_m": 211,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 6,
+          "spawn_x_m": 229,
+          "spawn_y_m": 281,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 7,
+          "spawn_x_m": 267,
+          "spawn_y_m": 275,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 8,
+          "spawn_x_m": 251,
+          "spawn_y_m": 299,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 232,
+      "spawn_y_m": 312,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 310,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "9386f19d85bb6e4638b6d72360e5251414472170dea79e86367db30159704021",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 232,
+          "spawn_y_m": 312,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 30,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 296,
+      "spawn_y_m": 199,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 312,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "31425f6613347664ea009be8b2410146ece8351a8d849029354d83e74f70cffc",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 296,
+          "spawn_y_m": 199,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 31,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 270,
+      "spawn_y_m": 192,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 355,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "9ce74e0b92c99e838bea939c2cb0eecd665e4d393ecf20af97f3b63a9bd3516b",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 270,
+          "spawn_y_m": 192,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 32,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 237,
+      "spawn_y_m": 237,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 356,
+      "build_pads_count": 3,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "40818a2067ce8a9cda81caf658955452b74baf29f2e1d9f2aa6e61bc2284307d",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 237,
+          "spawn_y_m": 237,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 33,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 295,
+      "spawn_y_m": 208,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 337,
+      "build_pads_count": 3,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "5f17402e9295e8c0d5559087f3e876df107c2cfd5df7b25aa443fdaeb659fec3",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 295,
+          "spawn_y_m": 208,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 34,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 194,
+      "spawn_y_m": 266,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 373,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "e39721b8bc344a4c32caa9a78c7e6525bfda5aca47cf7a0ea5d659e5b2b68258",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 194,
+          "spawn_y_m": 266,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 35,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 214,
+      "spawn_y_m": 220,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 306,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "8a37ab4756fdbcd398de551f5130858f6f9c61387a888ba632616eaa64fed2a7",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 214,
+          "spawn_y_m": 220,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 36,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 279,
+      "spawn_y_m": 294,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 383,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "4d274acdd0e8126ac699b6464ab42c346f3eef6d01e110438c6f84e61f331a4d",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 279,
+          "spawn_y_m": 294,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 202,
+      "spawn_y_m": 239,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 272,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "95038ac19abc427f9247404a342e0b135691982ac7a4d39dda4a624bb56e94b2",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 202,
+          "spawn_y_m": 239,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 38,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 253,
+      "spawn_y_m": 212,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 324,
+      "build_pads_count": 3,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "6e4dcc193cf5d97a0f28d3daec68ac589df01fa025863042cc095af227800801",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 253,
+          "spawn_y_m": 212,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 39,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 303,
+      "spawn_y_m": 293,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 325,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "433c3684ccc1964ff180ef10ac802111d5e961acac57a8e6023f195d96dcb413",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 303,
+          "spawn_y_m": 293,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 40,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 211,
+      "spawn_y_m": 218,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 356,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "75121f86cc99ba4a7fec1617c58273c0bc29bf87a9768fcad2df3e13f6fcfebd",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 211,
+          "spawn_y_m": 218,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 41,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 223,
+      "spawn_y_m": 196,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 308,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "4f6455b69f10448482dfb07cf5c8c99f1d108f06fef6a727f4fd68febac00631",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 223,
+          "spawn_y_m": 196,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 309,
+      "spawn_y_m": 320,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 294,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "f96c9245ce531e8d1811576de07e45f5d888ddf83349f138b7ed97b4897c503f",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 309,
+          "spawn_y_m": 320,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 2,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 217,
+      "spawn_y_m": 203,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 298,
+      "build_pads_count": 3,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "ec55a2dc83ed593bae33ef9492d7bdb68f7bddf2d11acca7b809e9f273ce92f2",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 255,
+          "spawn_y_m": 236,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 2,
+          "spawn_x_m": 217,
+          "spawn_y_m": 203,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 44,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 203,
+      "spawn_y_m": 253,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 332,
+      "build_pads_count": 2,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "4116676be8006818372800f85e8d67c386510746f38c867f94a0a0fefeba20ba",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 203,
+          "spawn_y_m": 253,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 263,
+      "spawn_y_m": 200,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 364,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "8d7be9a10616417f2d84086039ddde99dc243d9459be19927fcfcc45b73da4d8",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 263,
+          "spawn_y_m": 200,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 46,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 317,
+      "spawn_y_m": 250,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 285,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "6cda018c80f330c8457e9bf2e01572869dd11e33a0bba0d5fa50070ed7d1b45b",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 317,
+          "spawn_y_m": 250,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 47,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 297,
+      "spawn_y_m": 239,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 353,
+      "build_pads_count": 3,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "e90c42befcd77b35f515568de5c96418bdf3a067774454ee1d459933ede401bc",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 297,
+          "spawn_y_m": 239,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 48,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 243,
+      "spawn_y_m": 228,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 331,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "561391b50ff87cfa7d199c160b5ffa1b1f72d274b43818c8089a318daef72d7e",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 243,
+          "spawn_y_m": 228,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 49,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 256,
+      "spawn_y_m": 245,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 281,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "2b4e8d9f2c5856402ac78becd82e9e45216ce888be83e011d698be114e2c1f89",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 256,
+          "spawn_y_m": 245,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 50,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 278,
+      "spawn_y_m": 242,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 322,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "69a5c490cda886a66e4ac413e5a53a7710b53c7920e14fbc604f0321a1fa09d9",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 278,
+          "spawn_y_m": 242,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 51,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 307,
+      "spawn_y_m": 316,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 314,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "8924840861f6625330d6275ef4e91e2f0946ef6c90dade4706dfa65654c4f871",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 307,
+          "spawn_y_m": 316,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 52,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 283,
+      "spawn_y_m": 196,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 337,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "9ff867e57112e3715edeaa4a9cfa114573802902ca865d5f7ac6349d6e2525e1",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 283,
+          "spawn_y_m": 196,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 53,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 213,
+      "spawn_y_m": 228,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 351,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "1becd4ad433ba8a376ccc3ef58129a2ed49e89aa338f212325131363d57a959b",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 213,
+          "spawn_y_m": 228,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 54,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 303,
+      "spawn_y_m": 230,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 315,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "cf74b3f87e4bf4f1b27d1c972d7511c470f09081884ea157f3aa3d9643122be7",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 303,
+          "spawn_y_m": 230,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 55,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 311,
+      "spawn_y_m": 280,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 384,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "e618f9d54966777437693fa18e13494ecb9c1a167f00287fa59bc7dc6e788dda",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 311,
+          "spawn_y_m": 280,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 56,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "rejected",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": "INSUFFICIENT_BUILD_PADS",
+      "spawn_x_m": 309,
+      "spawn_y_m": 264,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 333,
+      "build_pads_count": 1,
+      "disjoint_routes_ok": false,
+      "poi_count": 0,
+      "seam_order_match": false,
+      "combined_baseline_sha256": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 309,
+          "spawn_y_m": 264,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 57,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 275,
+      "spawn_y_m": 305,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 377,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "3d575f9b1286bc412cf62174c1cc2918ca16d180496dc0ef1111e3fde759f2ab",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 275,
+          "spawn_y_m": 305,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 58,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 288,
+      "spawn_y_m": 207,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 382,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "800c9b11fd6c6ec2ea9a15da5d874e6225afb4ac50ff679a96217c81f35100f8",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 288,
+          "spawn_y_m": 207,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 59,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 313,
+      "spawn_y_m": 220,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 357,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "db28181abac4c5e0260ecf722c630b434664569da7e31569161b0302a9338a0e",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 313,
+          "spawn_y_m": 220,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 60,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 193,
+      "spawn_y_m": 312,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 363,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "cfaeca362dcd02b63f3a9c5e75bb7cda4cd05dbfffbb60384fd9a16be00327ef",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 193,
+          "spawn_y_m": 312,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 61,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 267,
+      "spawn_y_m": 234,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 268,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "f9bbe7b06f4c803c165bfc579432dc24872ef36ad0cc7d8cadf82d70e87a372b",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 267,
+          "spawn_y_m": 234,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 62,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 210,
+      "spawn_y_m": 270,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 384,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "eecfd089d28a84540101de442e24d41deef48780937639d93dec1be1d1136649",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 210,
+          "spawn_y_m": 270,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 63,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 193,
+      "spawn_y_m": 312,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 368,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "cd68ee0e268e92ff485b680a9bd92aa79ec00d41b2a2b643a26ccddef5c746e3",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 193,
+          "spawn_y_m": 312,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 64,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 3,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 207,
+      "spawn_y_m": 211,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 315,
+      "build_pads_count": 2,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "9cfc1e992333c92aec8c804c12a28ae3972edad9e60245c7c0c0425fdc7f7183",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 220,
+          "spawn_y_m": 262,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 2,
+          "spawn_x_m": 278,
+          "spawn_y_m": 228,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 3,
+          "spawn_x_m": 207,
+          "spawn_y_m": 211,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 65,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 297,
+      "spawn_y_m": 219,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 320,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "60d1fdeb9072479e2b76f2bdaa1b84d4732577c65789b8bcdfe22463657969d8",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 297,
+          "spawn_y_m": 219,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 66,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 216,
+      "spawn_y_m": 312,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 389,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "3d57cd0db66ac780d1eda26b656cffb20a0ae1302bf7205f04c6b4344225d9bc",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 216,
+          "spawn_y_m": 312,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 67,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 308,
+      "spawn_y_m": 298,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 301,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "b428458ee6e00f1364f1285cc9c8f7a929ba20d5301dd35c3206290380e1d275",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 308,
+          "spawn_y_m": 298,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 68,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 304,
+      "spawn_y_m": 317,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 394,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "e4f7e96908c9512ef811ec9acd2bb8a1e2587628fcfa58397e801026fbb9c52c",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 304,
+          "spawn_y_m": 317,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 69,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 241,
+      "spawn_y_m": 309,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 336,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "f3544ce800e27d1305d48e4eb26c8b4feb5bec43debd833d107e2d72b75e1265",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 241,
+          "spawn_y_m": 309,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 70,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 296,
+      "spawn_y_m": 199,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 306,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "88859b17417fb9b6cc33e2ba709a8c20cc2f10aa2b01441476441b8a2794c27a",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 296,
+          "spawn_y_m": 199,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 71,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 203,
+      "spawn_y_m": 285,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 347,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "c2e9f845ae7705017d9979ca42ac0a4d14da03d0dd90359cc155f8bb8910ddbb",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 203,
+          "spawn_y_m": 285,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 72,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 272,
+      "spawn_y_m": 197,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 287,
+      "build_pads_count": 3,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "f9fa8ea875fb3aec968d0601c9357c3193c4f119e0cf9c1257679d6f71d92d60",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 272,
+          "spawn_y_m": 197,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 73,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 2,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 310,
+      "spawn_y_m": 199,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 372,
+      "build_pads_count": 3,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "30c5a5fafd48821db827fad52a4be1e71de74127626d6a715c0949c55029efe0",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 312,
+          "spawn_y_m": 275,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 2,
+          "spawn_x_m": 310,
+          "spawn_y_m": 199,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 74,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 310,
+      "spawn_y_m": 277,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 319,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "17adf8afbf29d4d28518df6380d71b55f6d2f42ef3d155dbd5140c8473b0693d",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 310,
+          "spawn_y_m": 277,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 75,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 223,
+      "spawn_y_m": 278,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 310,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "6ea98c561795319ce690663132cbd40cb53d5317ab7d51dc425d1cc57b6135ee",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 223,
+          "spawn_y_m": 278,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 76,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 312,
+      "spawn_y_m": 303,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 312,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "d4ed23242d5519a1dcea3d572b3e7985b709739f98e3c945a9ff93db0834d104",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 312,
+          "spawn_y_m": 303,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 77,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 3,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 307,
+      "spawn_y_m": 292,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 293,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "a46f54a2c70c40b152e72263c33116b161e5a2215f6ae42e295bdc1a54bed76e",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 243,
+          "spawn_y_m": 204,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 2,
+          "spawn_x_m": 271,
+          "spawn_y_m": 200,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 3,
+          "spawn_x_m": 307,
+          "spawn_y_m": 292,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 78,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 2,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 268,
+      "spawn_y_m": 290,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 366,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "23b03aea0816a29271549b1ad2243168b9ae12747502b0deea2a283c8af51489",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 305,
+          "spawn_y_m": 200,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 2,
+          "spawn_x_m": 268,
+          "spawn_y_m": 290,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 79,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 315,
+      "spawn_y_m": 257,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 375,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "727c3dc338917ae214e4d4ce6e0d1d5aba50e213d4f39d64d2f4e3db91911c85",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 315,
+          "spawn_y_m": 257,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 80,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 243,
+      "spawn_y_m": 234,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 360,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "8377fff18de4f1cd10bb6576d26a92ace7978935ea730a13c9f9f529ee49ba74",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 243,
+          "spawn_y_m": 234,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 81,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 227,
+      "spawn_y_m": 254,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 337,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "6aa79c9897de81ed23de0efe5df5cf1cb20927e0c0bbd89d3a39990b2a4e7fc7",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 227,
+          "spawn_y_m": 254,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 82,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 3,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 194,
+      "spawn_y_m": 252,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 341,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "68b2aee545a78d0e6d7ff1abfab14ac5c83328e96aab0d9216174e313e2ce32e",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 259,
+          "spawn_y_m": 296,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 2,
+          "spawn_x_m": 291,
+          "spawn_y_m": 238,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 3,
+          "spawn_x_m": 194,
+          "spawn_y_m": 252,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 83,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 197,
+      "spawn_y_m": 231,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 285,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "f45083d24aadae4b30901672055cea9a1e1fd29b87a35c672ce0ff314124f339",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 197,
+          "spawn_y_m": 231,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 84,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 304,
+      "spawn_y_m": 260,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 376,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "5c97c27b08ff89978b79f63cacc0ca0646c9d661d74ce2b203d7bae85cf2e8f7",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 304,
+          "spawn_y_m": 260,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 85,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 2,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 254,
+      "spawn_y_m": 269,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 346,
+      "build_pads_count": 3,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "b86dab9098b359086daea9cf89330dde594121a3ec0809ebd1bc1410a469eaf9",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 267,
+          "spawn_y_m": 209,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 2,
+          "spawn_x_m": 254,
+          "spawn_y_m": 269,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 86,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 204,
+      "spawn_y_m": 235,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 363,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "eaad294561d8dc761b6007a51799c13e51638ebbf2a1ebae2a47cd5341ea6135",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 204,
+          "spawn_y_m": 235,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 87,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 196,
+      "spawn_y_m": 209,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 322,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "296d25e42c2988b5dd6e979a1921db9d58bb992efe3a461806e91e7ca593f5a7",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 196,
+          "spawn_y_m": 209,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 88,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 277,
+      "spawn_y_m": 220,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 339,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "618d13f22f6dc951f11e8e1556293b7e21f50a919b331779e9172c79c10dbb11",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 277,
+          "spawn_y_m": 220,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 89,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 2,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 295,
+      "spawn_y_m": 291,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 311,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "5bf8cc71410293e9fdf4517de2ef7e50568c6ba8f204964d4f2fdeb16f9a05fa",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 252,
+          "spawn_y_m": 201,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 2,
+          "spawn_x_m": 295,
+          "spawn_y_m": 291,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 90,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "rejected",
+      "attempts_recorded": 2,
+      "silent_reroll": false,
+      "rejection_reason": "INSUFFICIENT_BUILD_PADS",
+      "spawn_x_m": 210,
+      "spawn_y_m": 223,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 362,
+      "build_pads_count": 1,
+      "disjoint_routes_ok": false,
+      "poi_count": 0,
+      "seam_order_match": false,
+      "combined_baseline_sha256": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 225,
+          "spawn_y_m": 194,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 2,
+          "spawn_x_m": 210,
+          "spawn_y_m": 223,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 91,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 312,
+      "spawn_y_m": 194,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 276,
+      "build_pads_count": 3,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "34379fd5af93c6724a3e2723a91489e23a4f02578e3315baf8bba246c8347824",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 312,
+          "spawn_y_m": 194,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 92,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 192,
+      "spawn_y_m": 307,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 382,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "387b8f271c081e9b0fdc5c015cf000ff50388cc8c0a45db6e5f01b40f2b5b0bf",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 192,
+          "spawn_y_m": 307,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 93,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 223,
+      "spawn_y_m": 297,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 349,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "256ed2961b0d5e258802052790a432be0155dacc98c648d5771e71f0b4a03ab2",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 223,
+          "spawn_y_m": 297,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 94,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 207,
+      "spawn_y_m": 232,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 370,
+      "build_pads_count": 3,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "d58f8d08d511ef9a29cc247eb900d4504a4d8ce57b6c4b6788f66bf6c2c0965d",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 207,
+          "spawn_y_m": 232,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 95,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 283,
+      "spawn_y_m": 302,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 288,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "b99a3a9ea412618e85722d91f4f9633e76e6111712815d32130b73ee50c3bca2",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 283,
+          "spawn_y_m": 302,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 96,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 283,
+      "spawn_y_m": 262,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 377,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "27948d026fe54be4769765c421c64cd124a9b23e86e21370ba71aeccdfb5f627",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 283,
+          "spawn_y_m": 262,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 97,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 2,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 221,
+      "spawn_y_m": 193,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 289,
+      "build_pads_count": 3,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "05500ac883ee73931a1ca84d8e7af7644ef32f19e4168cb856ce696448a23207",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 235,
+          "spawn_y_m": 231,
+          "accepted": false,
+          "reason_code": "WET_GROUND_SPAWN_BLOCK"
+        },
+        {
+          "attempt": 2,
+          "spawn_x_m": 221,
+          "spawn_y_m": 193,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 98,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 206,
+      "spawn_y_m": 265,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 365,
+      "build_pads_count": 3,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "da461ff7d6522798b546838473f5aed6a92ff3ca65aaca9a46be16a19ccd3c2b",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 206,
+          "spawn_y_m": 265,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 99,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 194,
+      "spawn_y_m": 248,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 346,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "1136678d5a8e26b6fe6fddcd267895add72d27a8482fb48c8cc361b5fc96a642",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 194,
+          "spawn_y_m": 248,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    },
+    {
+      "seed": 100,
+      "generator_version": "wf-worldgen/1.0",
+      "biome_id": "biome.temperate_forest",
+      "status": "passed",
+      "attempts_recorded": 1,
+      "silent_reroll": false,
+      "rejection_reason": null,
+      "spawn_x_m": 211,
+      "spawn_y_m": 225,
+      "starter_resource_sites": {
+        "resource.coal": 2,
+        "resource.copper_ore": 2,
+        "resource.iron_ore": 2,
+        "resource.scrap": 2,
+        "resource.stone": 2,
+        "resource.wood": 2
+      },
+      "remote_deposit_dist_m": 365,
+      "build_pads_count": 4,
+      "disjoint_routes_ok": true,
+      "poi_count": 2,
+      "seam_order_match": true,
+      "combined_baseline_sha256": "c663ca69f9da431b1540b4b2631d0479cc8d5cb8b7f7f0acc7af268234618261",
+      "attempts": [
+        {
+          "attempt": 1,
+          "spawn_x_m": 211,
+          "spawn_y_m": 225,
+          "accepted": true,
+          "reason_code": null
+        }
+      ]
+    }
+  ]
+}

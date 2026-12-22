@@ -1,0 +1,71 @@
+{
+  "tool": "verify-ap-401-01-world.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "08f8d9182ce00c1b211e4c025b3ca3f63ad3fde9",
+    "remote_head_sha": "08f8d9182ce00c1b211e4c025b3ca3f63ad3fde9",
+    "ancestry_verified": true
+  },
+  "seed_summary": {
+    "total": 100,
+    "passed": 97,
+    "rejected": 3,
+    "rejected_seed_ids": [
+      28,
+      56,
+      90
+    ],
+    "seed_manifest_sha256": "6c786e61468e596fa0588ed8d697f73c5d96f9495009a03ad3a7f77903635fe9"
+  },
+  "sweep_digest_sha256": "d2034e50097e5a2a44a35ddeaf9884ca21fae158c7eba8c72cd34a2eb9e5c44d",
+  "zero_render_deps": true,
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "silent_reroll_rejected",
+        "detected": true,
+        "reason": "silent_reroll_detected"
+      },
+      {
+        "id": "load_order_seam_drift_rejected",
+        "detected": true,
+        "reason": "load_order_seam_drift"
+      },
+      {
+        "id": "dual_load_accepted_rejected",
+        "detected": true,
+        "reason": "dual_load_not_rejected"
+      },
+      {
+        "id": "silent_generator_reroll_rejected",
+        "detected": true,
+        "reason": "version_mismatch_not_rejected"
+      },
+      {
+        "id": "m7_biome_leak_rejected",
+        "detected": true,
+        "reason": "m7_biome_or_scope_leak"
+      },
+      {
+        "id": "forbidden_render_dep_rejected",
+        "detected": true,
+        "reason": "forbidden_render_deps:wgpu"
+      },
+      {
+        "id": "premature_d08_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-08"
+      },
+      {
+        "id": "repo_target_dir_pollution_rejected",
+        "detected": true,
+        "reason": "repo_target_or_symlink_pollution"
+      }
+    ]
+  }
+}
