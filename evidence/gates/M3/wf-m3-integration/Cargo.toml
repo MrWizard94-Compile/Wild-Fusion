@@ -1,0 +1,16 @@
+[package]
+name = "wf-m3-integration"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "m3_integration_cli"
+path = "src/main.rs"
+
+[dependencies]
+wf-content-core = { path = "../../../../prototypes/content/wf-content-core" }
+wf-industry-core = { path = "../../../../prototypes/industry/wf-industry-core" }
+wf-power-core = { path = "../../../../prototypes/power/wf-power-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"

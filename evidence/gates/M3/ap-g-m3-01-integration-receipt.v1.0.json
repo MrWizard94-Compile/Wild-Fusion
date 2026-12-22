@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M3",
+  "slice_id": "AP-G-M3-01",
+  "work_id": "AP-G-M3-01-A",
+  "review_id": "AP-G-M3-01-B",
+  "integration_id": "AP-G-M3-01-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "evidence/gates/M3/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-G-M3-01/"
+  ],
+  "execution_baseline": "07dc0cbf33c5c177bffa08ee26a1e205fb066ae6",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "07dc0cbf33c5c177bffa08ee26a1e205fb066ae6",
+    "adapter_path": "evidence/gates/M3/verify-ap-g-m3-01-integration.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "evidence/gates/M3/verify-ap-g-m3-01-integration.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 180000,
+    "input_hashes": {
+      "evidence/gates/M2/g-m2-completion-acceptance.v1.0.json": "3689e9b384903087c0bde8984ca598fe49086e7895557432f08b598e25fe0a10",
+      "prototypes/content/wp-301-completion-acceptance.v1.0.json": "c04266781f88b732e9c9c1cdef3b23504eb863c552ff6a02f4ce4b1e3290f227",
+      "prototypes/industry/wp-302-completion-acceptance.v1.0.json": "a95e46177e7290f266740e7f363db3a0c90649ec036d8f347a6c6ffa33219cb7",
+      "prototypes/power/wp-303-completion-acceptance.v1.0.json": "7a2c65acff83bf5dd7025e4cad857cea98d4a95f166876922c47318dc00828b2",
+      "prototypes/content/ap-301-01-schemas-receipt.v1.0.json": "e07f0f18fa6f1143c0a4e433a1be849a96f62450ea08235cf696b9b26d32232f",
+      "prototypes/content/ap-301-02-inventory-receipt.v1.0.json": "3d90dece763b391eabb46375fa653be198ea88baacb707d94dec5a37a1ea024d",
+      "prototypes/industry/ap-302-01-machines-receipt.v1.0.json": "648982348ae46fff0ecd39cbada05759d7f495214fab2ce7184179046fb46b2d",
+      "prototypes/industry/ap-302-02-belts-receipt.v1.0.json": "a34613465c10de32c56d0d3e6bbacdb0578b45ca3fcfa320b7290bf4949ca0af",
+      "prototypes/power/ap-303-01-topology-receipt.v1.0.json": "93dacbc503ba21540b875d9e53c5255d7877283dee8a2782586083c1a747ae94",
+      "prototypes/power/ap-303-02-fuel-receipt.v1.0.json": "cec50ba4d76c91dec9a4dffc16de3620fdc1e61c0bbfd49bc762ad37a5da9aab",
+      "evidence/gates/M3/wf-m3-integration/Cargo.toml": "c1521cc7dabb22d12160096cf4b116ee36cf38762f6e6f2208501e136cee849c",
+      "evidence/gates/M3/wf-m3-integration/Cargo.lock": "b8d264a649ef5d6eb2ec2c79c91cdfa927c836ba7f645e1cdb47d32c0e9649af",
+      "evidence/gates/M3/wf-m3-integration/src/main.rs": "a99277b7c05da54fe9453eb2a630066b431ce456457792ad270119c34e725d7e",
+      "evidence/gates/M3/m3-integrated-industry-bundle.v1.0.json": "74026b86624f535102180b05d3a8cbe1f7e4e2745e7cd62c834fbea1860a1659"
+    },
+    "expected_positive": "Rendering-free integrated chain linking wf-content-core, wf-industry-core, and wf-power-core yields nonzero component.mechanical_parts with zero hidden parallel budget, zero private leakage, and 5/5 conserved fault fixtures",
+    "expected_negative": "Power cut loss, storage overflow drop, duplicate completion, stale cancellation fire, belt removal loss, hidden parallel budget, unreviewed upstream receipt, or premature future decision lock fails"
+  },
+  "upstream_verified": {
+    "WP301_RC_R_100": "PASS",
+    "WP302_POT_03": "PASS",
+    "WP303_status": "accepted",
+    "upstream_receipts_validated": 6
+  },
+  "integrated_bundle_summary": {
+    "schema_version": "1.0",
+    "output_id": "G-M3/OUT-01",
+    "gate": "G-M3",
+    "rendering_free": true,
+    "canonical_catalog_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+    "legacy_compat_sha256_match": true,
+    "chain_mechanical_parts_output": 2,
+    "belt_passive_conserved": true,
+    "belt_powered_conserved": true,
+    "storage_modes_conserved": [
+      "SLOTS",
+      "VOLUME",
+      "MASS"
+    ],
+    "coal_initial": 5,
+    "coal_consumed_fuel": 1,
+    "coal_consumed_smelter": 1,
+    "coal_remaining": 4,
+    "energy_delivered_mj": "300000000",
+    "energy_remaining_mj": "300000000",
+    "provenance_events_verified": 2,
+    "provenance_private_leakage": false,
+    "hidden_parallel_budget_usd": 0,
+    "hidden_parallel_energy_mj": 0,
+    "all_items_conserved": true,
+    "bundle_digest_sha256": "581b656f29f8131818060c60c282cbedda5b7bca21f8d6889e4954f5fdd837c4",
+    "fault_fixtures": [
+      {
+        "id": "power_cut_and_reconnect",
+        "passed": true,
+        "items_conserved": true,
+        "detail": "0 energy delivered while disconnected; fuel remainder conserved"
+      },
+      {
+        "id": "storage_overflow_backpressure",
+        "passed": true,
+        "items_conserved": true,
+        "detail": "stalled with BLOCKED_OUTPUT_FULL, resumed with exact 1 pending output"
+      },
+      {
+        "id": "duplicate_completion_replay",
+        "passed": true,
+        "items_conserved": true,
+        "detail": "duplicate completion blocked idempotently; output remained 1"
+      },
+      {
+        "id": "inflight_cancel_and_replace",
+        "passed": true,
+        "items_conserved": true,
+        "detail": "stale event discarded; 2 iron_ingot restored to input_buf"
+      },
+      {
+        "id": "belt_removal_reconciliation",
+        "passed": true,
+        "items_conserved": true,
+        "detail": "powered belt halted when unpowered; all 3 in-flight items recovered on removal"
+      }
+    ]
+  },
+  "decision_locks": {
+    "D01_locked": false,
+    "D20_locked": false,
+    "D21_locked": false,
+    "D37_locked": false,
+    "D39_locked": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "independent_review": {
+    "review_id": "AP-G-M3-01-B",
+    "reviewer_conversation_id": "4ec1baa46ad182ffe5ffb91e99808570",
+    "verdict": "independently_reviewed"
+  }
+}

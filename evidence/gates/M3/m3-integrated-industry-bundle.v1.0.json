@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "output_id": "G-M3/OUT-01",
+  "gate": "G-M3",
+  "rendering_free": true,
+  "canonical_catalog_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+  "legacy_compat_sha256_match": true,
+  "chain_mechanical_parts_output": 2,
+  "belt_passive_conserved": true,
+  "belt_powered_conserved": true,
+  "storage_modes_conserved": [
+    "SLOTS",
+    "VOLUME",
+    "MASS"
+  ],
+  "coal_initial": 5,
+  "coal_consumed_fuel": 1,
+  "coal_consumed_smelter": 1,
+  "coal_remaining": 4,
+  "energy_delivered_mj": "300000000",
+  "energy_remaining_mj": "300000000",
+  "provenance_events_verified": 2,
+  "provenance_private_leakage": false,
+  "hidden_parallel_budget_usd": 0,
+  "hidden_parallel_energy_mj": 0,
+  "all_items_conserved": true,
+  "bundle_digest_sha256": "581b656f29f8131818060c60c282cbedda5b7bca21f8d6889e4954f5fdd837c4",
+  "fault_fixtures": [
+    {
+      "id": "power_cut_and_reconnect",
+      "passed": true,
+      "items_conserved": true,
+      "detail": "0 energy delivered while disconnected; fuel remainder conserved"
+    },
+    {
+      "id": "storage_overflow_backpressure",
+      "passed": true,
+      "items_conserved": true,
+      "detail": "stalled with BLOCKED_OUTPUT_FULL, resumed with exact 1 pending output"
+    },
+    {
+      "id": "duplicate_completion_replay",
+      "passed": true,
+      "items_conserved": true,
+      "detail": "duplicate completion blocked idempotently; output remained 1"
+    },
+    {
+      "id": "inflight_cancel_and_replace",
+      "passed": true,
+      "items_conserved": true,
+      "detail": "stale event discarded; 2 iron_ingot restored to input_buf"
+    },
+    {
+      "id": "belt_removal_reconciliation",
+      "passed": true,
+      "items_conserved": true,
+      "detail": "powered belt halted when unpowered; all 3 in-flight items recovered on removal"
+    }
+  ]
+}

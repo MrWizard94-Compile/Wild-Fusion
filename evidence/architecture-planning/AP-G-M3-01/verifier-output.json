@@ -1,0 +1,60 @@
+{
+  "tool": "verify-ap-g-m3-01-integration.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "07dc0cbf33c5c177bffa08ee26a1e205fb066ae6",
+    "remote_head_sha": "07dc0cbf33c5c177bffa08ee26a1e205fb066ae6",
+    "ancestry_verified": true
+  },
+  "probe_elapsed_ms": 30321,
+  "bundle_digest_sha256": "581b656f29f8131818060c60c282cbedda5b7bca21f8d6889e4954f5fdd837c4",
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "power_cut_conservation_rejected",
+        "detected": true,
+        "reason": "fault_fixture_failed:power_cut_and_reconnect"
+      },
+      {
+        "id": "overflow_backpressure_rejected",
+        "detected": true,
+        "reason": "fault_fixture_failed:storage_overflow_backpressure"
+      },
+      {
+        "id": "duplicate_completion_rejected",
+        "detected": true,
+        "reason": "fault_fixture_failed:duplicate_completion_replay"
+      },
+      {
+        "id": "cancel_stale_event_rejected",
+        "detected": true,
+        "reason": "fault_fixture_failed:inflight_cancel_and_replace"
+      },
+      {
+        "id": "belt_removal_loss_rejected",
+        "detected": true,
+        "reason": "fault_fixture_failed:belt_removal_reconciliation"
+      },
+      {
+        "id": "hidden_parallel_budget_rejected",
+        "detected": true,
+        "reason": "hidden_parallel_budget_detected"
+      },
+      {
+        "id": "unreviewed_upstream_slice_rejected",
+        "detected": true,
+        "reason": "upstream_slice_not_reviewed"
+      },
+      {
+        "id": "premature_d37_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-37"
+      }
+    ]
+  }
+}

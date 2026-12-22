@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M3",
+  "slice_id": "AP-G-M3-01",
+  "review_id": "AP-G-M3-01-B",
+  "integration_id": "AP-G-M3-01-C",
+  "reviewer_conversation_id": "4ec1baa46ad182ffe5ffb91e99808570",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-22T01:46:46Z",
+  "pre_bind_candidate_sha256": {
+    "evidence/gates/M2/g-m2-completion-acceptance.v1.0.json": "3689e9b384903087c0bde8984ca598fe49086e7895557432f08b598e25fe0a10",
+    "prototypes/content/wp-301-completion-acceptance.v1.0.json": "c04266781f88b732e9c9c1cdef3b23504eb863c552ff6a02f4ce4b1e3290f227",
+    "prototypes/industry/wp-302-completion-acceptance.v1.0.json": "a95e46177e7290f266740e7f363db3a0c90649ec036d8f347a6c6ffa33219cb7",
+    "prototypes/power/wp-303-completion-acceptance.v1.0.json": "7a2c65acff83bf5dd7025e4cad857cea98d4a95f166876922c47318dc00828b2",
+    "prototypes/content/ap-301-01-schemas-receipt.v1.0.json": "e07f0f18fa6f1143c0a4e433a1be849a96f62450ea08235cf696b9b26d32232f",
+    "prototypes/content/ap-301-02-inventory-receipt.v1.0.json": "3d90dece763b391eabb46375fa653be198ea88baacb707d94dec5a37a1ea024d",
+    "prototypes/industry/ap-302-01-machines-receipt.v1.0.json": "648982348ae46fff0ecd39cbada05759d7f495214fab2ce7184179046fb46b2d",
+    "prototypes/industry/ap-302-02-belts-receipt.v1.0.json": "a34613465c10de32c56d0d3e6bbacdb0578b45ca3fcfa320b7290bf4949ca0af",
+    "prototypes/power/ap-303-01-topology-receipt.v1.0.json": "93dacbc503ba21540b875d9e53c5255d7877283dee8a2782586083c1a747ae94",
+    "prototypes/power/ap-303-02-fuel-receipt.v1.0.json": "cec50ba4d76c91dec9a4dffc16de3620fdc1e61c0bbfd49bc762ad37a5da9aab",
+    "evidence/gates/M3/wf-m3-integration/Cargo.toml": "c1521cc7dabb22d12160096cf4b116ee36cf38762f6e6f2208501e136cee849c",
+    "evidence/gates/M3/wf-m3-integration/Cargo.lock": "b8d264a649ef5d6eb2ec2c79c91cdfa927c836ba7f645e1cdb47d32c0e9649af",
+    "evidence/gates/M3/wf-m3-integration/src/main.rs": "a99277b7c05da54fe9453eb2a630066b431ce456457792ad270119c34e725d7e",
+    "evidence/gates/M3/m3-integrated-industry-bundle.v1.0.json": "74026b86624f535102180b05d3a8cbe1f7e4e2745e7cd62c834fbea1860a1659",
+    "evidence/gates/M3/verify-ap-g-m3-01-integration.mjs": "34692543ae0406b93a4f72f22cfd7fe944d5642aecf4bd8696eb3fc706cbb9d6",
+    "evidence/gates/M3/ap-g-m3-01-integration-receipt.v1.0.json": "6be563c5d4d94106fa372e0155f78807a9c8783f900b2305f93633e41cd32d52"
+  },
+  "post_bind_candidate_sha256": {
+    "evidence/gates/M3/ap-g-m3-01-integration-receipt.v1.0.json": "5230351965596fd3fe30f6fbf0c5428d466bb3eaf192848766e90159c4e2fe80"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-G-M3-01/verifier-output.json",
+  "raw_verifier_output_sha256": "5b7b36183e878dabb5628e2d333558a6b5d0fa0923e2faa1fa50330c588cbe18",
+  "summary": "Strict read-only AP-G-M3-01-B audit verified rendering-free wf-m3-integration linking wf-content-core, wf-industry-core, and wf-power-core (zero render/window/network deps, -D warnings, 1/1 unit test), nonzero integrated output (2 component.mechanical_parts), legacy timber compat canonical digest parity (ddd4abbb...), fuel conservation (5=1+4 coal, 300M+300M=600M mJ), zero hidden parallel budget, zero provenance leakage, 5/5 conserved fault fixtures, bundle_digest_sha256 581b656f..., all 4 upstream acceptances & 6 M3 WP slice receipts (RC-R-100: PASS, POT-03: PASS), 14/14 input hashes, and 8/8 exact negative controls.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAuditor: AP-G-M3-01-B (conversation_id: 4ec1baa46ad182ffe5ffb91e99808570)\nScope: Strict read-only audit of Milestone M3 Gate slice AP-G-M3-01 (G-M3/OUT-01) — all blocking checks passed."
+}
