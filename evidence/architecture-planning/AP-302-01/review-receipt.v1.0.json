@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-302",
+  "slice_id": "AP-302-01",
+  "review_id": "AP-302-01-B",
+  "integration_id": "AP-302-01-C",
+  "reviewer_conversation_id": "8bbe7ee23e131825a6cdbed17fbc674b",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-22T01:25:05Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/content/wp-301-completion-acceptance.v1.0.json": "c04266781f88b732e9c9c1cdef3b23504eb863c552ff6a02f4ce4b1e3290f227",
+    "prototypes/content/fp-catalog.v1.0.json": "74d21dc76a1914909e5d8da49efc276bde068be748d2bf765279b6d3d13c8716",
+    "prototypes/industry/wf-industry-core/Cargo.toml": "2f5d280f0905f02df56c834766d4c4df4bbccce916590a3d8a56773bb31b3ee9",
+    "prototypes/industry/wf-industry-core/Cargo.lock": "26021bd2d3ea3d433ca9ab11e4c7206efcdb4c21c468d87f71d30fd14152856c",
+    "prototypes/industry/wf-industry-core/src/lib.rs": "43e4ddd4b0481dfff115becc0747d0c6cf2c3bde62c807744415924f43226ea7",
+    "prototypes/industry/wf-industry-core/src/scheduler.rs": "59c9ce3f1f27dc13709fa14b73c86240e81ee5578a0ef0c67120c6bec1de2368",
+    "prototypes/industry/wf-industry-core/src/machine.rs": "5b6a97dd0e68bbd3a76f3325feef378ec20853878957b65417fca3922d0bd73f",
+    "prototypes/industry/wf-industry-core/src/belt.rs": "7d572828c77f3601c2fd47d248647aff5912505eb9fb1712f36b31bb905ac986",
+    "prototypes/industry/wf-industry-core/src/benchmark.rs": "5954f955a2b4753b3763ac2206fe060261cf67b37982b3b56d4f2c74e28f4671",
+    "prototypes/industry/wf-industry-core/src/main.rs": "220fb07eca43e661949694328db743dc9d62c49b7fa655c88e7b0948ae1831da",
+    "prototypes/industry/batch-state-machine-report.v1.0.json": "c3e85f6deaa7748c60e3999aa68b34dcbad7d81a9a7cb7fd04429d60f1269a31",
+    "prototypes/industry/verify-ap-302-01-machines.mjs": "c9543daba97c78e4dcf5459cb0e4017d4f9951f7c2340a7affed8d527f3cc256",
+    "prototypes/industry/ap-302-01-machines-receipt.v1.0.json": "c83c991cd6ffa0da6c156122bfd0f3afd4a44c90927a6e5bf257f7cf4c5f5d70"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/industry/ap-302-01-machines-receipt.v1.0.json": "648982348ae46fff0ecd39cbada05759d7f495214fab2ce7184179046fb46b2d"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-302-01/verifier-output.json",
+  "raw_verifier_output_sha256": "24583462d73018c6b2b223ca70f9f666a22cff38dcd541c05388c3330adbb3e0",
+  "summary": "Strict read-only AP-302-01-B audit verified headless wf-industry-core (zero render/window/network deps, -D warnings, 2/2 unit tests), discrete-event EventScheduler, MachineInstance revision-guarded cancellation, idempotent duplicate completion block, bounded buffers, negative stock guard, blocked output stall/resume with non-color symbols, exact restart snapshot roundtrip, nonzero chain output (2 mechanical_parts conserved, sha256 49d68916...), 8/8 exact semantic/CLI negative controls, and zero edits to WP-301 or frozen files.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nIndependent strict read-only audit of Milestone M3 slice AP-302-01 (WP-302 Slice 1) completed with zero blocking defects and zero edits to the repository."
+}

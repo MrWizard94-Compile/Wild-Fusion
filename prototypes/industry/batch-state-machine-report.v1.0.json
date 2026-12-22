@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "all_passed": true,
+  "chain_mechanical_parts_produced": 2,
+  "duplicate_completions_blocked": 2,
+  "stale_events_discarded": 1,
+  "blocked_output_stalled": true,
+  "blocked_output_resumed": true,
+  "restart_snapshot_sha256_match": true,
+  "final_ledger_sha256": "49d68916a1ddf0cfb6f24dc8d775455efc7514dc373a7a5ae64d2c5e5fd46804",
+  "items_conserved": true,
+  "negative_stock_errors": 0,
+  "buffer_overflow_rejected": true,
+  "trace_events": [
+    "op-ext-1:completed",
+    "op-ext-2:completed",
+    "op-ext-3:completed",
+    "op-ext-4:completed",
+    "op-sml-cancelled:stale_discarded",
+    "op-sml-1:completed",
+    "op-sml-1:duplicate_blocked",
+    "op-asm-1:completed",
+    "op-asm-1:duplicate_blocked",
+    "op-asm-2:blocked_output",
+    "op-asm-2:resumed=true"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "tool": "verify-ap-302-01-machines.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "d76574e158bc19ab6276e80c8977e3dfa0dea5b9",
+    "remote_head_sha": "d76574e158bc19ab6276e80c8977e3dfa0dea5b9",
+    "ancestry_verified": true
+  },
+  "probe_elapsed_ms": 28631,
+  "final_ledger_sha256": "49d68916a1ddf0cfb6f24dc8d775455efc7514dc373a7a5ae64d2c5e5fd46804",
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "real_cli_dup_complete_blocked",
+        "detected": true,
+        "reason": "real_negative_probe_failed:dup-complete:want=DUPLICATE_COMPLETION_BLOCKED"
+      },
+      {
+        "id": "real_cli_stale_cancel_discarded",
+        "detected": true,
+        "reason": "real_negative_probe_failed:stale-cancel:want=STALE_CANCELLED_EVENT_DISCARDED"
+      },
+      {
+        "id": "real_cli_negative_stock_prevented",
+        "detected": true,
+        "reason": "real_negative_probe_failed:negative-stock:want=NEGATIVE_STOCK_PREVENTED"
+      },
+      {
+        "id": "real_cli_buffer_overflow_rejected",
+        "detected": true,
+        "reason": "real_negative_probe_failed:unbounded-buf:want=BUFFER_OVERFLOW"
+      },
+      {
+        "id": "zero_chain_output_rejected",
+        "detected": true,
+        "reason": "zero_chain_output"
+      },
+      {
+        "id": "blocked_output_failure_rejected",
+        "detected": true,
+        "reason": "blocked_output_check_failed"
+      },
+      {
+        "id": "restart_snapshot_mismatch_rejected",
+        "detected": true,
+        "reason": "restart_snapshot_mismatch"
+      },
+      {
+        "id": "conservation_violation_rejected",
+        "detected": true,
+        "reason": "machine_conservation_violation"
+      }
+    ]
+  }
+}
