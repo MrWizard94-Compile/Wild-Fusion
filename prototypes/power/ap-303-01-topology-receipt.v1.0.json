@@ -1,0 +1,247 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-303",
+  "slice_id": "AP-303-01",
+  "work_id": "AP-303-01-A",
+  "review_id": "AP-303-01-B",
+  "integration_id": "AP-303-01-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "prototypes/power/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-303-01/"
+  ],
+  "execution_baseline": "dac622d3a5515a853ddf5f0423f539fb8af0a1b7",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "dac622d3a5515a853ddf5f0423f539fb8af0a1b7",
+    "adapter_path": "prototypes/power/verify-ap-303-01-topology.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/power/verify-ap-303-01-topology.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 180000,
+    "input_hashes": {
+      "prototypes/content/wp-301-completion-acceptance.v1.0.json": "c04266781f88b732e9c9c1cdef3b23504eb863c552ff6a02f4ce4b1e3290f227",
+      "prototypes/power/wf-power-core/Cargo.toml": "342c4548ed37ade4a9c6f1ddc6d3f34d3eacac1a881bfb9325158f6c9a698176",
+      "prototypes/power/wf-power-core/Cargo.lock": "28918453ac45dc7ad1d529ee385a9a72193194bc83c2d1270a4db414b6f1e5f7",
+      "prototypes/power/wf-power-core/src/lib.rs": "518eef522aa1db247e9a3be74843df054b626a40ab486be74d62dfcfb85db21d",
+      "prototypes/power/wf-power-core/src/graph.rs": "7bd89d0120cdb97c39229cd0fff5c93a89a1ee95b80e8470311fecceaad4150d",
+      "prototypes/power/wf-power-core/src/allocator.rs": "2736d5ca5519d769abb1750d40f258e24b0f7214e656de45d2eb20271e755ea8",
+      "prototypes/power/wf-power-core/src/fuel.rs": "13be1060b9a5c53c0052e3a63b5f76c574e25638bf0a598e3abc2aabf01df361",
+      "prototypes/power/wf-power-core/src/main.rs": "1c77be93e00de489204ee1310cd71202a6ee5da7b7d28737c67c9b82587f7ff9",
+      "prototypes/power/power-topology-report.v1.0.json": "a906e2d42cf684b67c542600cd6284ef1a896a61f63f203a4b35ab126ef71e3b",
+      "prototypes/power/power-shedding-comparison.v1.0.json": "8e1e7eb78d946ea00d4c792d1b127f22a0db6d8a7cfc3421e83241dcbc55102d"
+    },
+    "expected_positive": "Bounded power graph enforces MAX_NODES_PER_COMPONENT=256, zero over-allocation, deterministic tie-breaking, event-only component rebuilds (0 steady-tick recomputes), split disconnect = 0 kW, and equal-graph D-11 PRIORITY vs PROPORTIONAL comparison",
+    "expected_negative": "Over-allocation above generation, disconnected load active, invalid self-loop/unknown-edge graph, non-deterministic tie-break, excessive component size, or steady-tick rebuild fails"
+  },
+  "topology_deterministic_summary": {
+    "schema_version": "1.0",
+    "all_passed": true,
+    "never_over_allocated": true,
+    "deterministic_tie_sha256_match": true,
+    "split_disconnected_load_zero_kw": true,
+    "invalid_graph_rejected": true,
+    "component_bound_rejected": true,
+    "steady_ticks_simulated": 100,
+    "recompute_count_before_steady": 1,
+    "recompute_count_after_steady": 1,
+    "recompute_count_after_split": 2,
+    "allocation_sha256": "fb34f17faa123ad71ffa775520fd43a1cbf6d638d0a7dc8febdbcb6813fc5df6",
+    "connected_allocation": [
+      {
+        "component_root": "asm-a",
+        "node_count": 6,
+        "generation_kw": 10,
+        "total_demand_kw": 14,
+        "total_supplied_kw": 10,
+        "consumers": [
+          {
+            "node_id": "asm-a",
+            "demand_kw": 4,
+            "supplied_kw": 4,
+            "priority_tier": 2,
+            "reason": "SUPPLIED_FULL"
+          },
+          {
+            "node_id": "asm-b",
+            "demand_kw": 4,
+            "supplied_kw": 4,
+            "priority_tier": 2,
+            "reason": "SUPPLIED_FULL"
+          },
+          {
+            "node_id": "asm-c",
+            "demand_kw": 4,
+            "supplied_kw": 0,
+            "priority_tier": 3,
+            "reason": "STARVED_PRIORITY_SHED"
+          },
+          {
+            "node_id": "ext-1",
+            "demand_kw": 2,
+            "supplied_kw": 2,
+            "priority_tier": 1,
+            "reason": "SUPPLIED_FULL"
+          }
+        ]
+      }
+    ],
+    "split_allocation": [
+      {
+        "component_root": "asm-a",
+        "node_count": 5,
+        "generation_kw": 10,
+        "total_demand_kw": 10,
+        "total_supplied_kw": 10,
+        "consumers": [
+          {
+            "node_id": "asm-a",
+            "demand_kw": 4,
+            "supplied_kw": 4,
+            "priority_tier": 2,
+            "reason": "SUPPLIED_FULL"
+          },
+          {
+            "node_id": "asm-b",
+            "demand_kw": 4,
+            "supplied_kw": 4,
+            "priority_tier": 2,
+            "reason": "SUPPLIED_FULL"
+          },
+          {
+            "node_id": "ext-1",
+            "demand_kw": 2,
+            "supplied_kw": 2,
+            "priority_tier": 1,
+            "reason": "SUPPLIED_FULL"
+          }
+        ]
+      },
+      {
+        "component_root": "asm-c",
+        "node_count": 1,
+        "generation_kw": 0,
+        "total_demand_kw": 4,
+        "total_supplied_kw": 0,
+        "consumers": [
+          {
+            "node_id": "asm-c",
+            "demand_kw": 4,
+            "supplied_kw": 0,
+            "priority_tier": 3,
+            "reason": "DISCONNECTED_NO_GENERATOR"
+          }
+        ]
+      }
+    ]
+  },
+  "d11_shedding_comparison_summary": {
+    "schema_version": "1.0",
+    "equal_graph_and_demand": true,
+    "modes": [
+      {
+        "family_id": "PRIORITY",
+        "generation_kw": 10,
+        "total_demand_kw": 14,
+        "total_supplied_kw": 10,
+        "never_over_allocated": true,
+        "full_powered_consumers": 3,
+        "shed_or_derated_consumers": 1,
+        "all_starved_have_observable_reason": true,
+        "keeps_critical_extractor_full": true,
+        "state_surface_count": 2,
+        "allocations": [
+          {
+            "node_id": "asm-a",
+            "demand_kw": 4,
+            "supplied_kw": 4,
+            "priority_tier": 2,
+            "reason": "SUPPLIED_FULL"
+          },
+          {
+            "node_id": "asm-b",
+            "demand_kw": 4,
+            "supplied_kw": 4,
+            "priority_tier": 2,
+            "reason": "SUPPLIED_FULL"
+          },
+          {
+            "node_id": "asm-c",
+            "demand_kw": 4,
+            "supplied_kw": 0,
+            "priority_tier": 3,
+            "reason": "STARVED_PRIORITY_SHED"
+          },
+          {
+            "node_id": "ext-1",
+            "demand_kw": 2,
+            "supplied_kw": 2,
+            "priority_tier": 1,
+            "reason": "SUPPLIED_FULL"
+          }
+        ]
+      },
+      {
+        "family_id": "PROPORTIONAL",
+        "generation_kw": 10,
+        "total_demand_kw": 14,
+        "total_supplied_kw": 7,
+        "never_over_allocated": true,
+        "full_powered_consumers": 0,
+        "shed_or_derated_consumers": 4,
+        "all_starved_have_observable_reason": true,
+        "keeps_critical_extractor_full": false,
+        "state_surface_count": 3,
+        "allocations": [
+          {
+            "node_id": "asm-a",
+            "demand_kw": 4,
+            "supplied_kw": 2,
+            "priority_tier": 2,
+            "reason": "STARVED_PROPORTIONAL_DERATED"
+          },
+          {
+            "node_id": "asm-b",
+            "demand_kw": 4,
+            "supplied_kw": 2,
+            "priority_tier": 2,
+            "reason": "STARVED_PROPORTIONAL_DERATED"
+          },
+          {
+            "node_id": "asm-c",
+            "demand_kw": 4,
+            "supplied_kw": 2,
+            "priority_tier": 3,
+            "reason": "STARVED_PROPORTIONAL_DERATED"
+          },
+          {
+            "node_id": "ext-1",
+            "demand_kw": 2,
+            "supplied_kw": 1,
+            "priority_tier": 1,
+            "reason": "STARVED_PROPORTIONAL_DERATED"
+          }
+        ]
+      }
+    ]
+  },
+  "decision_locks": {
+    "D01_locked": false,
+    "D20_locked": false,
+    "D21_locked": false,
+    "D37_locked": false,
+    "D39_locked": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "independent_review": {
+    "review_id": "AP-303-01-B",
+    "reviewer_conversation_id": "5a3e087134888ad32fb1abfea3aa8874",
+    "verdict": "independently_reviewed"
+  }
+}

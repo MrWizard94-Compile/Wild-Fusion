@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-303",
+  "slice_id": "AP-303-01",
+  "review_id": "AP-303-01-B",
+  "integration_id": "AP-303-01-C",
+  "reviewer_conversation_id": "5a3e087134888ad32fb1abfea3aa8874",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-22T01:36:00Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/content/wp-301-completion-acceptance.v1.0.json": "c04266781f88b732e9c9c1cdef3b23504eb863c552ff6a02f4ce4b1e3290f227",
+    "prototypes/power/wf-power-core/Cargo.toml": "342c4548ed37ade4a9c6f1ddc6d3f34d3eacac1a881bfb9325158f6c9a698176",
+    "prototypes/power/wf-power-core/Cargo.lock": "28918453ac45dc7ad1d529ee385a9a72193194bc83c2d1270a4db414b6f1e5f7",
+    "prototypes/power/wf-power-core/src/lib.rs": "518eef522aa1db247e9a3be74843df054b626a40ab486be74d62dfcfb85db21d",
+    "prototypes/power/wf-power-core/src/graph.rs": "7bd89d0120cdb97c39229cd0fff5c93a89a1ee95b80e8470311fecceaad4150d",
+    "prototypes/power/wf-power-core/src/allocator.rs": "2736d5ca5519d769abb1750d40f258e24b0f7214e656de45d2eb20271e755ea8",
+    "prototypes/power/wf-power-core/src/fuel.rs": "13be1060b9a5c53c0052e3a63b5f76c574e25638bf0a598e3abc2aabf01df361",
+    "prototypes/power/wf-power-core/src/main.rs": "1c77be93e00de489204ee1310cd71202a6ee5da7b7d28737c67c9b82587f7ff9",
+    "prototypes/power/power-topology-report.v1.0.json": "a906e2d42cf684b67c542600cd6284ef1a896a61f63f203a4b35ab126ef71e3b",
+    "prototypes/power/power-shedding-comparison.v1.0.json": "8e1e7eb78d946ea00d4c792d1b127f22a0db6d8a7cfc3421e83241dcbc55102d",
+    "prototypes/power/verify-ap-303-01-topology.mjs": "be04c13706991a08f1c64bd42b57cb32e5c51cd9bdb1f63aa408304e1cdbb761",
+    "prototypes/power/ap-303-01-topology-receipt.v1.0.json": "7291c49aff98e22cb91b32863baa5ab2701358be01388353a8c542ab2ec11203"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/power/ap-303-01-topology-receipt.v1.0.json": "93dacbc503ba21540b875d9e53c5255d7877283dee8a2782586083c1a747ae94"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-303-01/verifier-output.json",
+  "raw_verifier_output_sha256": "f0835a81533d802fed03b3f93412f8867ac99ff8e0d3b1b13540b182f9986de9",
+  "summary": "Strict read-only AP-303-01-B audit verified headless wf-power-core (zero render/window/network deps, zero floats, pure u64/u128 integer arithmetic, 2/2 unit tests), bounded PowerGraph (MAX_NODES_PER_COMPONENT=256, event-only rebuilds 1->1->2), zero over-allocation, disconnected load=0 kW, order-independent tie-breaking (sha256 fb34f17f...), equal-graph D-11 PRIORITY (10 kW supplied, 2 states) vs PROPORTIONAL (7 kW floor, 3 states) comparison, volatile recompute_us excluded from receipt parity, 8/8 exact semantic/CLI negative controls, and zero edits to prior WPs or frozen files.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nIndependent read-only audit of Milestone M3 slice AP-303-01 (WP-303 Slice 1: bounded power allocation topology & D-11 shedding comparison) completed with zero blocking defects and zero repository modifications."
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "all_passed": true,
+  "never_over_allocated": true,
+  "deterministic_tie_sha256_match": true,
+  "split_disconnected_load_zero_kw": true,
+  "invalid_graph_rejected": true,
+  "component_bound_rejected": true,
+  "steady_ticks_simulated": 100,
+  "recompute_count_before_steady": 1,
+  "recompute_count_after_steady": 1,
+  "recompute_count_after_split": 2,
+  "measured_recompute_us": 39,
+  "allocation_sha256": "fb34f17faa123ad71ffa775520fd43a1cbf6d638d0a7dc8febdbcb6813fc5df6",
+  "connected_allocation": [
+    {
+      "component_root": "asm-a",
+      "node_count": 6,
+      "generation_kw": 10,
+      "total_demand_kw": 14,
+      "total_supplied_kw": 10,
+      "consumers": [
+        {
+          "node_id": "asm-a",
+          "demand_kw": 4,
+          "supplied_kw": 4,
+          "priority_tier": 2,
+          "reason": "SUPPLIED_FULL"
+        },
+        {
+          "node_id": "asm-b",
+          "demand_kw": 4,
+          "supplied_kw": 4,
+          "priority_tier": 2,
+          "reason": "SUPPLIED_FULL"
+        },
+        {
+          "node_id": "asm-c",
+          "demand_kw": 4,
+          "supplied_kw": 0,
+          "priority_tier": 3,
+          "reason": "STARVED_PRIORITY_SHED"
+        },
+        {
+          "node_id": "ext-1",
+          "demand_kw": 2,
+          "supplied_kw": 2,
+          "priority_tier": 1,
+          "reason": "SUPPLIED_FULL"
+        }
+      ]
+    }
+  ],
+  "split_allocation": [
+    {
+      "component_root": "asm-a",
+      "node_count": 5,
+      "generation_kw": 10,
+      "total_demand_kw": 10,
+      "total_supplied_kw": 10,
+      "consumers": [
+        {
+          "node_id": "asm-a",
+          "demand_kw": 4,
+          "supplied_kw": 4,
+          "priority_tier": 2,
+          "reason": "SUPPLIED_FULL"
+        },
+        {
+          "node_id": "asm-b",
+          "demand_kw": 4,
+          "supplied_kw": 4,
+          "priority_tier": 2,
+          "reason": "SUPPLIED_FULL"
+        },
+        {
+          "node_id": "ext-1",
+          "demand_kw": 2,
+          "supplied_kw": 2,
+          "priority_tier": 1,
+          "reason": "SUPPLIED_FULL"
+        }
+      ]
+    },
+    {
+      "component_root": "asm-c",
+      "node_count": 1,
+      "generation_kw": 0,
+      "total_demand_kw": 4,
+      "total_supplied_kw": 0,
+      "consumers": [
+        {
+          "node_id": "asm-c",
+          "demand_kw": 4,
+          "supplied_kw": 0,
+          "priority_tier": 3,
+          "reason": "DISCONNECTED_NO_GENERATOR"
+        }
+      ]
+    }
+  ]
+}

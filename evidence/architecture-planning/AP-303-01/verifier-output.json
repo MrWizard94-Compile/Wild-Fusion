@@ -1,0 +1,61 @@
+{
+  "tool": "verify-ap-303-01-topology.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "dac622d3a5515a853ddf5f0423f539fb8af0a1b7",
+    "remote_head_sha": "dac622d3a5515a853ddf5f0423f539fb8af0a1b7",
+    "ancestry_verified": true
+  },
+  "probe_elapsed_ms": 28482,
+  "live_measured_recompute_us": 49,
+  "allocation_sha256": "fb34f17faa123ad71ffa775520fd43a1cbf6d638d0a7dc8febdbcb6813fc5df6",
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "real_cli_over_alloc_prevented",
+        "detected": true,
+        "reason": "real_negative_probe_failed:over-alloc:want=OVER_ALLOCATION_PREVENTED"
+      },
+      {
+        "id": "real_cli_disconnected_zero_kw",
+        "detected": true,
+        "reason": "real_negative_probe_failed:disconnected-active:want=DISCONNECTED_LOAD_ZERO_KW"
+      },
+      {
+        "id": "real_cli_invalid_graph_rejected",
+        "detected": true,
+        "reason": "real_negative_probe_failed:invalid-graph:want=INVALID_GRAPH"
+      },
+      {
+        "id": "real_cli_tie_break_deterministic",
+        "detected": true,
+        "reason": "real_negative_probe_failed:tie-nondet:want=TIE_BREAK_DETERMINISTIC_VERIFIED"
+      },
+      {
+        "id": "component_bound_enforcement_check",
+        "detected": true,
+        "reason": "component_bound_not_enforced"
+      },
+      {
+        "id": "steady_tick_rebuild_rejected",
+        "detected": true,
+        "reason": "event_only_rebuild_violation"
+      },
+      {
+        "id": "shedding_unequal_graph_rejected",
+        "detected": true,
+        "reason": "shedding_comparison_invalid"
+      },
+      {
+        "id": "shedding_starved_reason_required",
+        "detected": true,
+        "reason": "shedding_invariant_failed"
+      }
+    ]
+  }
+}

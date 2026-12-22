@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "equal_graph_and_demand": true,
+  "modes": [
+    {
+      "family_id": "PRIORITY",
+      "generation_kw": 10,
+      "total_demand_kw": 14,
+      "total_supplied_kw": 10,
+      "never_over_allocated": true,
+      "full_powered_consumers": 3,
+      "shed_or_derated_consumers": 1,
+      "all_starved_have_observable_reason": true,
+      "keeps_critical_extractor_full": true,
+      "state_surface_count": 2,
+      "allocations": [
+        {
+          "node_id": "asm-a",
+          "demand_kw": 4,
+          "supplied_kw": 4,
+          "priority_tier": 2,
+          "reason": "SUPPLIED_FULL"
+        },
+        {
+          "node_id": "asm-b",
+          "demand_kw": 4,
+          "supplied_kw": 4,
+          "priority_tier": 2,
+          "reason": "SUPPLIED_FULL"
+        },
+        {
+          "node_id": "asm-c",
+          "demand_kw": 4,
+          "supplied_kw": 0,
+          "priority_tier": 3,
+          "reason": "STARVED_PRIORITY_SHED"
+        },
+        {
+          "node_id": "ext-1",
+          "demand_kw": 2,
+          "supplied_kw": 2,
+          "priority_tier": 1,
+          "reason": "SUPPLIED_FULL"
+        }
+      ]
+    },
+    {
+      "family_id": "PROPORTIONAL",
+      "generation_kw": 10,
+      "total_demand_kw": 14,
+      "total_supplied_kw": 7,
+      "never_over_allocated": true,
+      "full_powered_consumers": 0,
+      "shed_or_derated_consumers": 4,
+      "all_starved_have_observable_reason": true,
+      "keeps_critical_extractor_full": false,
+      "state_surface_count": 3,
+      "allocations": [
+        {
+          "node_id": "asm-a",
+          "demand_kw": 4,
+          "supplied_kw": 2,
+          "priority_tier": 2,
+          "reason": "STARVED_PROPORTIONAL_DERATED"
+        },
+        {
+          "node_id": "asm-b",
+          "demand_kw": 4,
+          "supplied_kw": 2,
+          "priority_tier": 2,
+          "reason": "STARVED_PROPORTIONAL_DERATED"
+        },
+        {
+          "node_id": "asm-c",
+          "demand_kw": 4,
+          "supplied_kw": 2,
+          "priority_tier": 3,
+          "reason": "STARVED_PROPORTIONAL_DERATED"
+        },
+        {
+          "node_id": "ext-1",
+          "demand_kw": 2,
+          "supplied_kw": 1,
+          "priority_tier": 1,
+          "reason": "STARVED_PROPORTIONAL_DERATED"
+        }
+      ]
+    }
+  ]
+}
