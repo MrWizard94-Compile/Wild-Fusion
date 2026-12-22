@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-403",
+  "slice_id": "AP-403-01",
+  "work_id": "AP-403-01-A",
+  "review_id": "AP-403-01-B",
+  "integration_id": "AP-403-01-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "prototypes/handoff/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-403-01/"
+  ],
+  "execution_baseline": "3325b25dd765acb3c634c601726004bc06a99e5f",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "3325b25dd765acb3c634c601726004bc06a99e5f",
+    "adapter_path": "prototypes/handoff/verify-ap-403-01-handoff.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/handoff/verify-ap-403-01-handoff.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 180000,
+    "input_hashes": {
+      "prototypes/handoff/region-handoff-interface.v1.0.json": "248f3ba90ef0fb0b13bfb6d89a9081cc38a39e1199ba95d01dc1d098d0227ece",
+      "prototypes/handoff/wf-handoff-core/Cargo.toml": "e2b6e79e7dd7de071d5d1f3df0c4acde07637cfeceaf097ff42800b3c1c6b449",
+      "prototypes/handoff/wf-handoff-core/Cargo.lock": "11ac3fd4f14bb36c1ef5ee457a68a94d8455e5bd807bfff781759221b4d94349",
+      "prototypes/handoff/wf-handoff-core/src/lib.rs": "7cf1bc8ce2abc8824eefdf6a2a51688aa51e63b1ec43e4bc96fe6446b503e81c",
+      "prototypes/handoff/wf-handoff-core/src/main.rs": "c3c07ce96025dc494637a71d073204a2572acc7e0ed4198e2405d85b8d355ac2",
+      "prototypes/handoff/wf-handoff-core/src/authority.rs": "1ad02640e1895d468197afbd72dae8fac1db7a3ca24b93fa2315763d4be13ea1",
+      "prototypes/handoff/wf-handoff-core/src/escrow.rs": "c08b80aa18b48dcf54724b6e0d9866e6a7d6a7f5ec2df3fb0da28c600a1e54a1",
+      "prototypes/handoff/wf-handoff-core/src/dormant.rs": "361edf69846e554d7c17001a5ba332e9d3281e1ef470099690030a555fb337f1",
+      "prototypes/handoff/authority-handoff-report.v1.0.json": "d4eef77571b8d9b7776750efb2a99eded5b5c699afda247e9ca24b3975833d9b",
+      "prototypes/handoff/verify-ap-403-01-handoff.mjs": "e54d33c4e9a805a3f3eb044f18da87f049967f45db0004f9ae1394f1c4810cae"
+    },
+    "expected_positive": "Hardened single-owner authority (dormant dup-load, stale live e1, unauth wake, monotonic e3>e2>e1, catalog mismatch), 5 real OS SIGKILL escrow crash recoveries conserved, D-10/D-25 unselected, 8/8 negative controls",
+    "expected_negative": "8/8 injected negative controls rejected with exact semantic reason codes"
+  },
+  "summary": {
+    "output_id": "WP-403/OUT-02",
+    "interface_version": "handoff-interface/v1.0",
+    "escrow_sigkill_count": 5,
+    "report_digest_sha256": "debb4bb86c966122e138f4a843fa1d70790fd8431de8e1c5024ebd43ad976729",
+    "negative_controls_passed": "8/8"
+  },
+  "independent_review": {
+    "reviewer_conversation_id": "c529220fde6c98a42704181c24cc3939",
+    "review_receipt_path": "evidence/architecture-planning/AP-403-01/review-receipt.v1.0.json",
+    "verdict": "independently_reviewed"
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}

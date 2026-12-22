@@ -1,0 +1,22 @@
+[package]
+name = "wf-handoff-core"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "wf_handoff_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "handoff_cli"
+path = "src/main.rs"
+
+[dependencies]
+wf-content-core = { path = "../../content/wf-content-core" }
+wf-industry-core = { path = "../../industry/wf-industry-core" }
+wf-power-core = { path = "../../power/wf-power-core" }
+wf-world-core = { path = "../../world/wf-world-core" }
+wf-persistence-core = { path = "../../persistence/wf-persistence-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"

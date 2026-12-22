@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "interface_id": "IF-07",
+  "interface_version": "handoff-interface/v1.0",
+  "owner_wp": "WP-403",
+  "consumer_wps": ["G-M4", "WP-F-011", "WP-F-024", "WP-F-030"],
+  "states": ["unloaded", "loading", "active", "warm", "dormant", "handoff_in_progress", "saving"],
+  "duplicate_load_guard": "rejects all non-unloaded resident states including dormant and handoff_in_progress (DUPLICATE_LOAD_REJECTED)",
+  "epoch_monotonicity": "durable highest_issued_epoch persisted via atomic write+fsync+rename; next_epoch = max(highest_issued_epoch, record.owner_epoch) + 1",
+  "stale_epoch_code": "STALE_OWNER_EPOCH",
+  "unauthorized_transition_code": "UNAUTHORIZED_TRANSITION_MUTATION",
+  "catalog_mismatch_code": "CONTENT_CATALOG_MISMATCH",
+  "escrow_states": ["prepared", "in_transit", "settled", "aborted"],
+  "escrow_recovery_policy": {
+    "prepared": "abort_rollback_to_source",
+    "in_transit": "settle_forward_once_to_dest",
+    "settled": "idempotent_noop",
+    "aborted": "idempotent_noop"
+  },
+  "cargo_manifest_fields": [
+    "manifest_id", "version", "item_id", "qty", "owner_id",
+    "source_region", "dest_region", "owner_epoch", "tx_id", "state", "manifest_sha256"
+  ],
+  "d25_compatibility_note": "M4 verifies DURABLE 2-phase escrow alongside CENTRAL single-authority boundary behavior; D-25 remains unselected until M7."
+}

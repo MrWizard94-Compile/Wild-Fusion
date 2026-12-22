@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "output_id": "WP-403/OUT-02",
+  "interface_version": "handoff-interface/v1.0",
+  "authority_probe": {
+    "active_owner_count_after_handoff": 1,
+    "catalog_mismatch_code": "CONTENT_CATALOG_MISMATCH",
+    "duplicate_dormant_load_code": "DUPLICATE_LOAD_REJECTED",
+    "e1": 1,
+    "e2": 2,
+    "e3_after_restart": 3,
+    "monotonic_across_restart": true,
+    "stale_live_epoch_e1_code": "STALE_OWNER_EPOCH",
+    "unauthorized_wake_code": "UNAUTHORIZED_TRANSITION_MUTATION"
+  },
+  "escrow_sigkill_matrix": [
+    {
+      "crash_point": "before_prepare",
+      "signal": "SIGKILL",
+      "acked": false,
+      "final_state": "aborted",
+      "source_qty": 20,
+      "dest_qty": 0,
+      "escrow_qty": 0,
+      "conserved": true,
+      "orphaned_escrow": false,
+      "double_settlement": false,
+      "idempotent_second_recover": true,
+      "state_sha256": "56e83e4d5dc8bd1714a317983d1f67425a0bce074aba19c36171e64d3da0f061"
+    },
+    {
+      "crash_point": "after_prepare_before_transit",
+      "signal": "SIGKILL",
+      "acked": false,
+      "final_state": "aborted",
+      "source_qty": 20,
+      "dest_qty": 0,
+      "escrow_qty": 0,
+      "conserved": true,
+      "orphaned_escrow": false,
+      "double_settlement": false,
+      "idempotent_second_recover": true,
+      "state_sha256": "7406e0de438feaa12f62d88d1513534de41b98f8838c8a2e689b9813d8a1215d"
+    },
+    {
+      "crash_point": "mid_in_transit",
+      "signal": "SIGKILL",
+      "acked": false,
+      "final_state": "settled",
+      "source_qty": 14,
+      "dest_qty": 6,
+      "escrow_qty": 0,
+      "conserved": true,
+      "orphaned_escrow": false,
+      "double_settlement": false,
+      "idempotent_second_recover": true,
+      "state_sha256": "36621e1eaccfd69dbf2ce3c7dbbae704b19061f2feb511ecfd4afbd4107ddba9"
+    },
+    {
+      "crash_point": "after_settle_before_ack",
+      "signal": "SIGKILL",
+      "acked": false,
+      "final_state": "settled",
+      "source_qty": 14,
+      "dest_qty": 6,
+      "escrow_qty": 0,
+      "conserved": true,
+      "orphaned_escrow": false,
+      "double_settlement": false,
+      "idempotent_second_recover": true,
+      "state_sha256": "36621e1eaccfd69dbf2ce3c7dbbae704b19061f2feb511ecfd4afbd4107ddba9"
+    },
+    {
+      "crash_point": "after_settle_ack",
+      "signal": "SIGKILL",
+      "acked": true,
+      "final_state": "settled",
+      "source_qty": 14,
+      "dest_qty": 6,
+      "escrow_qty": 0,
+      "conserved": true,
+      "orphaned_escrow": false,
+      "double_settlement": false,
+      "idempotent_second_recover": true,
+      "state_sha256": "36621e1eaccfd69dbf2ce3c7dbbae704b19061f2feb511ecfd4afbd4107ddba9"
+    }
+  ],
+  "d25_compatibility_note": {
+    "status": "unselected_until_M7",
+    "central_single_authority": "Supported when both endpoints reside in one node.",
+    "durable_two_phase_escrow": "Verified above across 5 real OS SIGKILL crash points (0 orphaned, 0 double settlement, 100% conserved)."
+  },
+  "report_digest_sha256": "debb4bb86c966122e138f4a843fa1d70790fd8431de8e1c5024ebd43ad976729"
+}

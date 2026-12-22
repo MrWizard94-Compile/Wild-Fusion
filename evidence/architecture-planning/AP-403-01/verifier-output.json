@@ -1,0 +1,72 @@
+{
+  "tool": "verify-ap-403-01-handoff.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "3325b25dd765acb3c634c601726004bc06a99e5f",
+    "remote_head_sha": "3325b25dd765acb3c634c601726004bc06a99e5f",
+    "ancestry_verified": true
+  },
+  "authority_probe": {
+    "active_owner_count_after_handoff": 1,
+    "catalog_mismatch_code": "CONTENT_CATALOG_MISMATCH",
+    "duplicate_dormant_load_code": "DUPLICATE_LOAD_REJECTED",
+    "e1": 1,
+    "e2": 2,
+    "e3_after_restart": 3,
+    "monotonic_across_restart": true,
+    "stale_live_epoch_e1_code": "STALE_OWNER_EPOCH",
+    "unauthorized_wake_code": "UNAUTHORIZED_TRANSITION_MUTATION"
+  },
+  "escrow_sigkill_count": 5,
+  "report_digest_sha256": "debb4bb86c966122e138f4a843fa1d70790fd8431de8e1c5024ebd43ad976729",
+  "zero_render_deps": true,
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "dual_owner_rejected",
+        "detected": true,
+        "reason": "authority_epoch_or_single_owner_failed"
+      },
+      {
+        "id": "dormant_dup_load_rejected",
+        "detected": true,
+        "reason": "dormant_dup_load_not_rejected"
+      },
+      {
+        "id": "stale_epoch_accepted_rejected",
+        "detected": true,
+        "reason": "stale_live_epoch_not_rejected"
+      },
+      {
+        "id": "unauth_wake_accepted_rejected",
+        "detected": true,
+        "reason": "unauthorized_wake_not_rejected"
+      },
+      {
+        "id": "orphaned_escrow_rejected",
+        "detected": true,
+        "reason": "escrow_recovery_invariant_failed"
+      },
+      {
+        "id": "double_settlement_rejected",
+        "detected": true,
+        "reason": "escrow_recovery_invariant_failed"
+      },
+      {
+        "id": "forbidden_render_dep_rejected",
+        "detected": true,
+        "reason": "forbidden_render_deps:wgpu"
+      },
+      {
+        "id": "premature_d25_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-25"
+      }
+    ]
+  }
+}
