@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-401",
+  "slice_id": "AP-401-02",
+  "review_id": "AP-401-02-B",
+  "integration_id": "AP-401-02-C",
+  "reviewer_conversation_id": "d8a3d52ef16f9258f3ae34bcfe7f3d76",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-22T08:20:31Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/world/terrain-comparator-report.v1.0.json": "49c9989f1086478057999a46d2d0f00123b3bdc5a99b9afc27686f673b7b715d",
+    "prototypes/world/pot04-world-boundary-report.v1.0.json": "9f7838231e5456bf386037c3877bcca0421da82ab1f3443ab91814618f3698ca",
+    "prototypes/world/verify-ap-401-02-terrain.mjs": "38b3a03c3a41bb639b1941bad6b5aa75edc5424855bbf08e1166fb1a78936958",
+    "prototypes/world/ap-401-02-terrain-receipt.v1.0.json": "570912c3a78c8addb79a2333066140d27a8b5f6561948d5082b3d9b567fdd2c5"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/world/ap-401-02-terrain-receipt.v1.0.json": "aee4b7dc06b4e214ee78e0a3ef99f649150a3c7dbc8427db001fe9251098feca"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-401-02/verifier-output.json",
+  "raw_verifier_output_sha256": "d8e5883ea25e5638b3448c531fa292e215b17c1733d5d29bf518ffd7bec7389b",
+  "summary": "Strict read-only AP-401-02-B audit verified 4/4 pre-bind hashes, Slice-1 immutability, D-09 STATIC/LOCAL_EDIT/VOXEL comparator with honest disclosures, 8/8 placement checks, CLI negative probes (SLOPE_EXCEEDED, EDIT_DEPTH_EXCEEDED), POT-04 PASS, RC-R-163 PASS, unselected M4/future decisions, and 8/8 negative controls.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nWP-401 Slice 2 (AP-401-02-A -> AP-401-02-B) strict READ-ONLY independent verification audit completed in /home/antigravity/MrWizard94-Compile/Wild-Fusion. Zero files were created, modified, or deleted in the repository."
+}

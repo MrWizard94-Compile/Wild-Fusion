@@ -1,0 +1,62 @@
+{
+  "tool": "verify-ap-401-02-terrain.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "a50d673ccb56cd42b33727fd729ba89aaa81d6e0",
+    "remote_head_sha": "a50d673ccb56cd42b33727fd729ba89aaa81d6e0",
+    "ancestry_verified": true
+  },
+  "pot04_verdict": "PASS",
+  "rc_r163_verdict": "PASS",
+  "terrain_digest_sha256": "8064970ba6f77109173f138d0585a8ac097af538f5dca652302ab9dd673f745d",
+  "pot04_digest_sha256": "c713044e1554b5958c4a86e271a12a184410aff1ffaab9dea52410c8d5f3b0bd",
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "s1_unreviewed_rejected",
+        "detected": true,
+        "reason": "ap_401_01_not_independently_reviewed"
+      },
+      {
+        "id": "seam_collision_hole_rejected",
+        "detected": true,
+        "reason": "terrain_collision_or_seam_defect"
+      },
+      {
+        "id": "failed_edit_mutation_rejected",
+        "detected": true,
+        "reason": "terrain_collision_or_seam_defect"
+      },
+      {
+        "id": "invalid_slope_escape_rejected",
+        "detected": true,
+        "reason": "invalid_slope_not_rejected"
+      },
+      {
+        "id": "edit_cap_escape_rejected",
+        "detected": true,
+        "reason": "edit_cap_not_rejected"
+      },
+      {
+        "id": "pot04_lost_item_rejected",
+        "detected": true,
+        "reason": "pot04_conservation_or_seam_failed"
+      },
+      {
+        "id": "premature_d09_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-09"
+      },
+      {
+        "id": "pot04_report_drift_rejected",
+        "detected": true,
+        "reason": "pot04_report_drift"
+      }
+    ]
+  }
+}

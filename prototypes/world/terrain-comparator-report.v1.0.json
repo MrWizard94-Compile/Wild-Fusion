@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "decision_id": "D-09",
+  "workload_id": "adjacent_256m_slope_seam_edit_workload",
+  "region_edge_m": 256,
+  "sample_step_m": 4,
+  "max_local_edit_mm": 2000,
+  "modes": [
+    {
+      "family_id": "STATIC",
+      "collision_holes": 0,
+      "invalid_placement_escapes": 0,
+      "seam_vertex_mismatches": 0,
+      "edits_requested": 4,
+      "edits_applied": 0,
+      "edits_rejected_safely": 4,
+      "failed_edit_mutated_state": false,
+      "edits_persisted_after_reload": true,
+      "tunneling_supported": false,
+      "objectives_passed": 2,
+      "objectives_total": 4,
+      "region_memory_bytes": 16900,
+      "edit_delta_serialized_bytes": 0,
+      "state_sha256": "ef3ce115f04bd95119b5eff1671063298e01b2ee44d2191da8fa9aab75959199"
+    },
+    {
+      "family_id": "LOCAL_EDIT",
+      "collision_holes": 0,
+      "invalid_placement_escapes": 0,
+      "seam_vertex_mismatches": 0,
+      "edits_requested": 4,
+      "edits_applied": 3,
+      "edits_rejected_safely": 1,
+      "failed_edit_mutated_state": false,
+      "edits_persisted_after_reload": true,
+      "tunneling_supported": false,
+      "objectives_passed": 4,
+      "objectives_total": 4,
+      "region_memory_bytes": 16945,
+      "edit_delta_serialized_bytes": 45,
+      "state_sha256": "e402081d6cf54a9d1fd092c44196f86f21d6aa1d34e4bf1f5d45bc042f372574"
+    },
+    {
+      "family_id": "VOXEL",
+      "collision_holes": 0,
+      "invalid_placement_escapes": 0,
+      "seam_vertex_mismatches": 0,
+      "edits_requested": 4,
+      "edits_applied": 3,
+      "edits_rejected_safely": 1,
+      "failed_edit_mutated_state": false,
+      "edits_persisted_after_reload": true,
+      "tunneling_supported": true,
+      "objectives_passed": 4,
+      "objectives_total": 4,
+      "region_memory_bytes": 2097152,
+      "edit_delta_serialized_bytes": 8192,
+      "state_sha256": "c89853d9eb3fee91cffd8253cdc6388eb00f9b78475d971edd2f28c81fc575d6"
+    }
+  ],
+  "report_digest_sha256": "8064970ba6f77109173f138d0585a8ac097af538f5dca652302ab9dd673f745d",
+  "comparator_notes": {
+    "voxel_scope_note": "VOXEL executes a 16x16x32 vertical carve probe and models full-region 256x256x32 occupancy (2097152 bytes); cross-region voxel seam meshing was not run in M4.",
+    "static_scope_note": "STATIC rejects all 4 edits non-mutating and reports edits_persisted_after_reload vacuously (0 edits).",
+    "local_edit_scope_note": "LOCAL_EDIT validates per-edit +-2000mm bounds (cumulative coordinate cap deferred to M6 build layer) and synchronizes shared x=256m seam vertices across R(0,0) and R(1,0)."
+  }
+}

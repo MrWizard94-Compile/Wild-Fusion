@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-401",
+  "milestone": "M4",
+  "status": "accepted",
+  "predecessor_acceptances": [
+    {
+      "work_package": "G-M3",
+      "path": "evidence/gates/M3/g-m3-completion-acceptance.v1.0.json",
+      "commit_sha": "08f8d9182ce00c1b211e4c025b3ca3f63ad3fde9"
+    }
+  ],
+  "slice_integrations": {
+    "AP-401-01-C": {
+      "status": "accepted",
+      "commit_sha": "a50d673ccb56cd42b33727fd729ba89aaa81d6e0",
+      "work_id": "AP-401-01-A",
+      "review_id": "AP-401-01-B",
+      "reviewer_conversation_id": "ab17ca4ea8cb8e67942e40b15b938bda",
+      "receipt": "prototypes/world/ap-401-01-world-receipt.v1.0.json",
+      "receipt_sha256": "18b0a18573fc4bdfd51a482b6e6d869e2e6758818efb838f0470e063cb5f1494",
+      "review_receipt": "evidence/architecture-planning/AP-401-01/review-receipt.v1.0.json"
+    },
+    "AP-401-02-C": {
+      "status": "accepted",
+      "base_commit_sha": "a50d673ccb56cd42b33727fd729ba89aaa81d6e0",
+      "work_id": "AP-401-02-A",
+      "review_id": "AP-401-02-B",
+      "reviewer_conversation_id": "d8a3d52ef16f9258f3ae34bcfe7f3d76",
+      "receipt": "prototypes/world/ap-401-02-terrain-receipt.v1.0.json",
+      "receipt_sha256": "aee4b7dc06b4e214ee78e0a3ef99f649150a3c7dbc8427db001fe9251098feca",
+      "review_receipt": "evidence/architecture-planning/AP-401-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_wp_401": {
+    "id": "CLOSE:WP-401",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "WP-401/OUT-01",
+        "statement": "Deterministic generation, boundary samples and region activation",
+        "path": "prototypes/world/pot04-world-boundary-report.v1.0.json",
+        "sha256": "9f7838231e5456bf386037c3877bcca0421da82ab1f3443ab91814618f3698ca",
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-401/OUT-02",
+        "statement": "seed/config manifest",
+        "path": "prototypes/world/world-seed-manifest.v1.0.json",
+        "sha256": "87154656d6f26c4d591f9cb06de8e2c2faf24328578605a8f613df7dcafb44b9",
+        "verdict": "PASS"
+      }
+    ],
+    "mandatory_cases": [
+      {
+        "case_id": "POT-04",
+        "owner_wp": "WP-401",
+        "verdict": "PASS"
+      },
+      {
+        "case_id": "RC-R-163",
+        "owner_wp": "WP-401",
+        "verdict": "PASS"
+      }
+    ],
+    "negative_controls": "16/16 (2 slices x 8 controls)"
+  },
+  "accept_wp_401": {
+    "id": "ACCEPT:WP-401",
+    "status": "accepted",
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked"
+  }
+}

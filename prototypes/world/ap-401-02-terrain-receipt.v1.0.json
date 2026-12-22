@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-401",
+  "slice_id": "AP-401-02",
+  "work_id": "AP-401-02-A",
+  "review_id": "AP-401-02-B",
+  "integration_id": "AP-401-02-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "prototypes/world/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-401-02/"
+  ],
+  "execution_baseline": "a50d673ccb56cd42b33727fd729ba89aaa81d6e0",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "a50d673ccb56cd42b33727fd729ba89aaa81d6e0",
+    "adapter_path": "prototypes/world/verify-ap-401-02-terrain.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/world/verify-ap-401-02-terrain.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 180000,
+    "input_hashes": {
+      "prototypes/world/ap-401-01-world-receipt.v1.0.json": "18b0a18573fc4bdfd51a482b6e6d869e2e6758818efb838f0470e063cb5f1494",
+      "prototypes/content/fp-catalog.v1.0.json": "74d21dc76a1914909e5d8da49efc276bde068be748d2bf765279b6d3d13c8716",
+      "prototypes/world/terrain-comparator-report.v1.0.json": "49c9989f1086478057999a46d2d0f00123b3bdc5a99b9afc27686f673b7b715d",
+      "prototypes/world/pot04-world-boundary-report.v1.0.json": "9f7838231e5456bf386037c3877bcca0421da82ab1f3443ab91814618f3698ca",
+      "prototypes/world/verify-ap-401-02-terrain.mjs": "38b3a03c3a41bb639b1941bad6b5aa75edc5424855bbf08e1166fb1a78936958"
+    },
+    "expected_positive": "D-09 STATIC/LOCAL_EDIT/VOXEL comparator, 8/8 placement checks, POT-04 PASS, RC-R-163 PASS, 8/8 negative controls",
+    "expected_negative": "8/8 injected negative controls rejected with exact semantic reason codes"
+  },
+  "summary": {
+    "output_id": "WP-401/OUT-01",
+    "pot04_verdict": "PASS",
+    "rc_r163_verdict": "PASS",
+    "terrain_report_digest_sha256": "8064970ba6f77109173f138d0585a8ac097af538f5dca652302ab9dd673f745d",
+    "pot04_report_digest_sha256": "c713044e1554b5958c4a86e271a12a184410aff1ffaab9dea52410c8d5f3b0bd",
+    "negative_controls_passed": "8/8"
+  },
+  "independent_review": {
+    "reviewer_conversation_id": "d8a3d52ef16f9258f3ae34bcfe7f3d76",
+    "review_receipt_path": "evidence/architecture-planning/AP-401-02/review-receipt.v1.0.json",
+    "verdict": "independently_reviewed"
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}

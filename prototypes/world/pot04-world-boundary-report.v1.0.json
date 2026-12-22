@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "case_id": "POT-04",
+  "secondary_case_id": "RC-R-163",
+  "output_id": "WP-401/OUT-01",
+  "verdict": "PASS",
+  "rc_r163_verdict": "PASS",
+  "generator_version": "wf-worldgen/1.0",
+  "content_catalog_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+  "placement_checks": [
+    {
+      "case_id": "flat_0deg",
+      "slope_permille": 0,
+      "wet_ground": false,
+      "reinforced_foundation": false,
+      "straddles_seam": false,
+      "accepted": true,
+      "reason_code": "ACCEPTED"
+    },
+    {
+      "case_id": "gentle_8deg",
+      "slope_permille": 141,
+      "wet_ground": false,
+      "reinforced_foundation": false,
+      "straddles_seam": false,
+      "accepted": true,
+      "reason_code": "ACCEPTED"
+    },
+    {
+      "case_id": "limit_15deg",
+      "slope_permille": 268,
+      "wet_ground": false,
+      "reinforced_foundation": false,
+      "straddles_seam": false,
+      "accepted": true,
+      "reason_code": "ACCEPTED"
+    },
+    {
+      "case_id": "steep_32deg",
+      "slope_permille": 625,
+      "wet_ground": false,
+      "reinforced_foundation": false,
+      "straddles_seam": false,
+      "accepted": false,
+      "reason_code": "SLOPE_EXCEEDED"
+    },
+    {
+      "case_id": "cliff_55deg",
+      "slope_permille": 1428,
+      "wet_ground": false,
+      "reinforced_foundation": false,
+      "straddles_seam": false,
+      "accepted": false,
+      "reason_code": "SLOPE_EXCEEDED"
+    },
+    {
+      "case_id": "wet_unreinforced",
+      "slope_permille": 40,
+      "wet_ground": true,
+      "reinforced_foundation": false,
+      "straddles_seam": false,
+      "accepted": false,
+      "reason_code": "WET_GROUND_REQUIRES_SUPPORT"
+    },
+    {
+      "case_id": "wet_reinforced",
+      "slope_permille": 40,
+      "wet_ground": true,
+      "reinforced_foundation": true,
+      "straddles_seam": false,
+      "accepted": true,
+      "reason_code": "ACCEPTED"
+    },
+    {
+      "case_id": "seam_bridge_256m",
+      "slope_permille": 90,
+      "wet_ground": false,
+      "reinforced_foundation": true,
+      "straddles_seam": true,
+      "accepted": true,
+      "reason_code": "ACCEPTED"
+    }
+  ],
+  "seam_collision_holes": 0,
+  "cross_region_items_sent": 6,
+  "cross_region_items_received": 6,
+  "cross_region_escrow_final": 0,
+  "duplicated_structures": 0,
+  "duplicated_or_lost_items": 0,
+  "terrain_edit_preserved": true,
+  "deposit_depletion_preserved": true,
+  "forward_load_order_sha256": "f2ac8898aafbc4e4492062757a14c8c273d3aebf5dfee5b01740b9f83137fe97",
+  "reverse_load_order_sha256": "f2ac8898aafbc4e4492062757a14c8c273d3aebf5dfee5b01740b9f83137fe97",
+  "load_order_digest_match": true,
+  "cross_region_refs_valid": true,
+  "report_digest_sha256": "c713044e1554b5958c4a86e271a12a184410aff1ffaab9dea52410c8d5f3b0bd",
+  "audit_disclosures": [
+    "Both load-order passes reload R(1,0) then R(0,0) after unloading both regions to Dormant/Unloaded; belt cross-region refs are asserted live, power refs are symmetrical fixtures.",
+    "Placement cases flat_0deg, gentle_8deg, limit_15deg, wet_reinforced, seam_bridge_256m verified explicitly by AP-401-02 verifier."
+  ]
+}
