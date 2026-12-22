@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "all_passed": true,
+  "coal_energy_mj_per_unit": "600000000",
+  "admitted_10kw_2_4_4_ok": true,
+  "overload_priority_ok": true,
+  "overload_proportional_ok": true,
+  "double_debit_prevented": true,
+  "restart_exact_sha256_match": true,
+  "zero_free_energy_after_depletion": true,
+  "restart_sha256": "5639bfe408c9e1725d7cc3ba0d09f867e9844b58be61b00e4ce1bd3b3580633e",
+  "cases": [
+    {
+      "case_id": "10kw_2_4_4_admitted_and_depleted",
+      "policy": "PRIORITY",
+      "coal_initial": 2,
+      "coal_consumed": 2,
+      "coal_remaining": 0,
+      "energy_delivered_mj": "1200000000",
+      "energy_remaining_mj": "0",
+      "active_consumers_full": 3,
+      "jobs_progress_ms": {
+        "asm-a": 120000,
+        "asm-b": 120000,
+        "ext-1": 120000
+      },
+      "conserved": true
+    },
+    {
+      "case_id": "10kw_2_4_4_restarted_60s",
+      "policy": "PRIORITY",
+      "coal_initial": 2,
+      "coal_consumed": 1,
+      "coal_remaining": 1,
+      "energy_delivered_mj": "600000000",
+      "energy_remaining_mj": "0",
+      "active_consumers_full": 3,
+      "jobs_progress_ms": {
+        "asm-a": 60000,
+        "asm-b": 60000,
+        "ext-1": 60000
+      },
+      "conserved": true
+    },
+    {
+      "case_id": "14kw_overload_priority",
+      "policy": "PRIORITY",
+      "coal_initial": 1,
+      "coal_consumed": 1,
+      "coal_remaining": 0,
+      "energy_delivered_mj": "200000000",
+      "energy_remaining_mj": "400000000",
+      "active_consumers_full": 3,
+      "jobs_progress_ms": {
+        "asm-a": 20000,
+        "asm-b": 20000,
+        "asm-c": 0,
+        "ext-1": 20000
+      },
+      "conserved": true
+    },
+    {
+      "case_id": "14kw_overload_proportional",
+      "policy": "PROPORTIONAL",
+      "coal_initial": 1,
+      "coal_consumed": 1,
+      "coal_remaining": 0,
+      "energy_delivered_mj": "140000000",
+      "energy_remaining_mj": "460000000",
+      "active_consumers_full": 0,
+      "jobs_progress_ms": {
+        "asm-a": 10000,
+        "asm-b": 10000,
+        "asm-c": 10000,
+        "ext-1": 10000
+      },
+      "conserved": true
+    }
+  ]
+}

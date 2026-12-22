@@ -1,0 +1,60 @@
+{
+  "tool": "verify-ap-303-02-fuel.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "e2ba3224158667c962aca572642d33452948ac83",
+    "remote_head_sha": "e2ba3224158667c962aca572642d33452948ac83",
+    "ancestry_verified": true
+  },
+  "probe_elapsed_ms": 25963,
+  "restart_sha256": "5639bfe408c9e1725d7cc3ba0d09f867e9844b58be61b00e4ce1bd3b3580633e",
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "real_cli_double_debit_prevented",
+        "detected": true,
+        "reason": "real_negative_probe_failed:double-debit:want=DOUBLE_FUEL_DEBIT_PREVENTED"
+      },
+      {
+        "id": "real_cli_free_restart_prevented",
+        "detected": true,
+        "reason": "real_negative_probe_failed:free-restart:want=FREE_RESTART_PREVENTED"
+      },
+      {
+        "id": "real_cli_energy_overflow_rejected",
+        "detected": true,
+        "reason": "real_negative_probe_failed:energy-overflow:want=ENERGY_OVERFLOW"
+      },
+      {
+        "id": "ten_kw_2_4_4_admission_check",
+        "detected": true,
+        "reason": "ten_kw_2_4_4_admission_failed"
+      },
+      {
+        "id": "overload_priority_check",
+        "detected": true,
+        "reason": "overload_priority_failed"
+      },
+      {
+        "id": "overload_proportional_check",
+        "detected": true,
+        "reason": "overload_proportional_failed"
+      },
+      {
+        "id": "restart_sha256_match_check",
+        "detected": true,
+        "reason": "restart_sha256_mismatch"
+      },
+      {
+        "id": "zero_free_energy_check",
+        "detected": true,
+        "reason": "free_energy_detected"
+      }
+    ]
+  }
+}

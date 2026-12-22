@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-303",
+  "milestone": "M3",
+  "role": "engineer",
+  "status": "accepted",
+  "predecessor_acceptance": {
+    "work_package": "WP-301",
+    "path": "prototypes/content/wp-301-completion-acceptance.v1.0.json",
+    "commit_sha": "d76574e158bc19ab6276e80c8977e3dfa0dea5b9"
+  },
+  "slice_integrations": {
+    "AP-303-01-C": {
+      "status": "accepted",
+      "commit_sha": "e2ba3224158667c962aca572642d33452948ac83",
+      "work_id": "AP-303-01-A",
+      "review_id": "AP-303-01-B",
+      "reviewer_conversation_id": "5a3e087134888ad32fb1abfea3aa8874",
+      "receipt": "prototypes/power/ap-303-01-topology-receipt.v1.0.json",
+      "receipt_sha256": "93dacbc503ba21540b875d9e53c5255d7877283dee8a2782586083c1a747ae94",
+      "review_receipt": "evidence/architecture-planning/AP-303-01/review-receipt.v1.0.json"
+    },
+    "AP-303-02-C": {
+      "status": "accepted",
+      "base_commit_sha": "e2ba3224158667c962aca572642d33452948ac83",
+      "work_id": "AP-303-02-A",
+      "review_id": "AP-303-02-B",
+      "reviewer_conversation_id": "d18fdfd71d3b1fa554e1221c6cf40c3d",
+      "receipt": "prototypes/power/ap-303-02-fuel-receipt.v1.0.json",
+      "receipt_sha256": "cec50ba4d76c91dec9a4dffc16de3620fdc1e61c0bbfd49bc762ad37a5da9aab",
+      "review_receipt": "evidence/architecture-planning/AP-303-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_wp_303": {
+    "id": "CLOSE:WP-303",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "WP-303/OUT-01",
+        "statement": "Bounded graph allocation, generator fuel and power interruption",
+        "path": "prototypes/power/power-topology-report.v1.0.json",
+        "sha256": "a906e2d42cf684b67c542600cd6284ef1a896a61f63f203a4b35ab126ef71e3b",
+        "supplemental_path": "prototypes/power/power-shedding-comparison.v1.0.json",
+        "supplemental_sha256": "8e1e7eb78d946ea00d4c792d1b127f22a0db6d8a7cfc3421e83241dcbc55102d",
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-303/OUT-02",
+        "statement": "fixed-point accounting",
+        "path": "prototypes/power/power-fuel-and-interruption-report.v1.0.json",
+        "sha256": "71e2417bc462b7f346ff32510107df5010cb7e5a683d3bfc3c1cde03c5670930",
+        "verdict": "PASS"
+      }
+    ],
+    "required_local_cases": [],
+    "negative_controls": "16/16",
+    "decision_boundaries": {
+      "D-01": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M5"
+      },
+      "D-20": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M8"
+      },
+      "D-21": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M8"
+      },
+      "D-37": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M5"
+      },
+      "D-39": {
+        "value_accepted": false,
+        "selection_value": null,
+        "target_milestone": "M11"
+      }
+    }
+  },
+  "accept_wp_303": {
+    "id": "ACCEPT:WP-303",
+    "status": "accepted",
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked"
+  }
+}

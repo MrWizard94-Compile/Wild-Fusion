@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-303",
+  "slice_id": "AP-303-02",
+  "review_id": "AP-303-02-B",
+  "integration_id": "AP-303-02-C",
+  "reviewer_conversation_id": "d18fdfd71d3b1fa554e1221c6cf40c3d",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-22T01:40:37Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/power/ap-303-01-topology-receipt.v1.0.json": "93dacbc503ba21540b875d9e53c5255d7877283dee8a2782586083c1a747ae94",
+    "prototypes/power/wf-power-core/Cargo.toml": "342c4548ed37ade4a9c6f1ddc6d3f34d3eacac1a881bfb9325158f6c9a698176",
+    "prototypes/power/wf-power-core/Cargo.lock": "28918453ac45dc7ad1d529ee385a9a72193194bc83c2d1270a4db414b6f1e5f7",
+    "prototypes/power/power-fuel-and-interruption-report.v1.0.json": "71e2417bc462b7f346ff32510107df5010cb7e5a683d3bfc3c1cde03c5670930",
+    "prototypes/power/verify-ap-303-02-fuel.mjs": "f4bf11dda54e8e211dfdf14102200374f18bdec94b69e62686e4241e219dc98f",
+    "prototypes/power/ap-303-02-fuel-receipt.v1.0.json": "34128bdddcb20fbdfd472602f00afeddabff401bf68a54ab47046ec8875a64a9"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/power/ap-303-02-fuel-receipt.v1.0.json": "cec50ba4d76c91dec9a4dffc16de3620fdc1e61c0bbfd49bc762ad37a5da9aab"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-303-02/verifier-output.json",
+  "raw_verifier_output_sha256": "d8d9e7cd11328a0f0c82b25af75b2a0262ba06c5179a5b30e8523a68faddf6f2",
+  "summary": "Strict read-only AP-303-02-B audit verified exact fixed-point integer fuel accounting (COAL_ENERGY_MJ=600000000 mJ, zero floats), 10 kW 2+4+4 simultaneous admission, 14 kW overload under PRIORITY (200M+400M=600M, asm-c=0) and PROPORTIONAL (140M+460M=600M, 10000ms half-rate), interval coal debited once, mid-burn restart SHA-256 exact match (5639bfe4...), zero free energy after depletion, energy overflow rejection, 8/8 exact semantic/CLI negative controls, and zero edits to WP303_S1_SHA or frozen files.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nIndependent, strict read-only audit of Milestone M3 slice AP-303-02 (WP-303 Slice 2: fixed-point fuel cycle, 10 kW 2+4+4 admission, overload shedding, restart conservation) in /home/antigravity/MrWizard94-Compile/Wild-Fusion completed with zero blocking defects and zero repository modifications."
+}

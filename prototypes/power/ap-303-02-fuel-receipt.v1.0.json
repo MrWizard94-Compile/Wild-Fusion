@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-303",
+  "slice_id": "AP-303-02",
+  "work_id": "AP-303-02-A",
+  "review_id": "AP-303-02-B",
+  "integration_id": "AP-303-02-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "prototypes/power/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-303-02/"
+  ],
+  "execution_baseline": "e2ba3224158667c962aca572642d33452948ac83",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "e2ba3224158667c962aca572642d33452948ac83",
+    "adapter_path": "prototypes/power/verify-ap-303-02-fuel.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/power/verify-ap-303-02-fuel.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 180000,
+    "input_hashes": {
+      "prototypes/power/ap-303-01-topology-receipt.v1.0.json": "93dacbc503ba21540b875d9e53c5255d7877283dee8a2782586083c1a747ae94",
+      "prototypes/power/wf-power-core/Cargo.toml": "342c4548ed37ade4a9c6f1ddc6d3f34d3eacac1a881bfb9325158f6c9a698176",
+      "prototypes/power/wf-power-core/Cargo.lock": "28918453ac45dc7ad1d529ee385a9a72193194bc83c2d1270a4db414b6f1e5f7",
+      "prototypes/power/power-fuel-and-interruption-report.v1.0.json": "71e2417bc462b7f346ff32510107df5010cb7e5a683d3bfc3c1cde03c5670930"
+    },
+    "expected_positive": "Fixed-point u64/u128 fuel ledger (600,000,000 mJ/coal) admits 10 kW 2+4+4 loads simultaneously, handles 14 kW overload under PRIORITY & PROPORTIONAL, debits interval coal once, conserves fuel remainder & job progress bit-for-bit across restart, and delivers zero free energy when depleted",
+    "expected_negative": "Double fuel debit, free restart cycle, energy overflow, failed 2+4+4 admission, broken overload handling, or free energy after depletion fails"
+  },
+  "fuel_matrix_summary": {
+    "schema_version": "1.0",
+    "all_passed": true,
+    "coal_energy_mj_per_unit": "600000000",
+    "admitted_10kw_2_4_4_ok": true,
+    "overload_priority_ok": true,
+    "overload_proportional_ok": true,
+    "double_debit_prevented": true,
+    "restart_exact_sha256_match": true,
+    "zero_free_energy_after_depletion": true,
+    "restart_sha256": "5639bfe408c9e1725d7cc3ba0d09f867e9844b58be61b00e4ce1bd3b3580633e",
+    "cases": [
+      {
+        "case_id": "10kw_2_4_4_admitted_and_depleted",
+        "policy": "PRIORITY",
+        "coal_initial": 2,
+        "coal_consumed": 2,
+        "coal_remaining": 0,
+        "energy_delivered_mj": "1200000000",
+        "energy_remaining_mj": "0",
+        "active_consumers_full": 3,
+        "jobs_progress_ms": {
+          "asm-a": 120000,
+          "asm-b": 120000,
+          "ext-1": 120000
+        },
+        "conserved": true
+      },
+      {
+        "case_id": "10kw_2_4_4_restarted_60s",
+        "policy": "PRIORITY",
+        "coal_initial": 2,
+        "coal_consumed": 1,
+        "coal_remaining": 1,
+        "energy_delivered_mj": "600000000",
+        "energy_remaining_mj": "0",
+        "active_consumers_full": 3,
+        "jobs_progress_ms": {
+          "asm-a": 60000,
+          "asm-b": 60000,
+          "ext-1": 60000
+        },
+        "conserved": true
+      },
+      {
+        "case_id": "14kw_overload_priority",
+        "policy": "PRIORITY",
+        "coal_initial": 1,
+        "coal_consumed": 1,
+        "coal_remaining": 0,
+        "energy_delivered_mj": "200000000",
+        "energy_remaining_mj": "400000000",
+        "active_consumers_full": 3,
+        "jobs_progress_ms": {
+          "asm-a": 20000,
+          "asm-b": 20000,
+          "asm-c": 0,
+          "ext-1": 20000
+        },
+        "conserved": true
+      },
+      {
+        "case_id": "14kw_overload_proportional",
+        "policy": "PROPORTIONAL",
+        "coal_initial": 1,
+        "coal_consumed": 1,
+        "coal_remaining": 0,
+        "energy_delivered_mj": "140000000",
+        "energy_remaining_mj": "460000000",
+        "active_consumers_full": 0,
+        "jobs_progress_ms": {
+          "asm-a": 10000,
+          "asm-b": 10000,
+          "asm-c": 10000,
+          "ext-1": 10000
+        },
+        "conserved": true
+      }
+    ]
+  },
+  "decision_locks": {
+    "D01_locked": false,
+    "D20_locked": false,
+    "D21_locked": false,
+    "D37_locked": false,
+    "D39_locked": false,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "independent_review": {
+    "review_id": "AP-303-02-B",
+    "reviewer_conversation_id": "d18fdfd71d3b1fa554e1221c6cf40c3d",
+    "verdict": "independently_reviewed"
+  }
+}
