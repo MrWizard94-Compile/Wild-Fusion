@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-402",
+  "slice_id": "AP-402-02",
+  "work_id": "AP-402-02-A",
+  "review_id": "AP-402-02-B",
+  "integration_id": "AP-402-02-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "prototypes/persistence/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-402-02/"
+  ],
+  "execution_baseline": "adacfdb3918a84a7a8fb419cb8192345b5fbb240",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "adacfdb3918a84a7a8fb419cb8192345b5fbb240",
+    "adapter_path": "prototypes/persistence/verify-ap-402-02-migration.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/persistence/verify-ap-402-02-migration.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 180000,
+    "input_hashes": {
+      "prototypes/persistence/ap-402-01-crash-receipt.v1.0.json": "2e616c3fcd7961bc202f76fb80124d37cf2c46c5803e02e2f214caa8b5c28d57",
+      "prototypes/persistence/persistence-crash-matrix-report.v1.0.json": "1de5e758dfd7f0c8190fa5ad2414378d76624b9f19da116777605c489152b1eb",
+      "prototypes/persistence/backup-migration-report.v1.0.json": "255abce869877755ee900faff51f72593f5140fd2fc4566d7fb533a22967285b",
+      "prototypes/persistence/pot05-and-rc-r007-report.v1.0.json": "c193142974a77d206f6630d316a2ea197fbbffa8f512496cafa1631996d10dc4",
+      "prototypes/persistence/verify-ap-402-02-migration.mjs": "41cef79a5d39d6fe020e998e2ffa1454bcb1a4d0528cf050497e47886a7a4e0f"
+    },
+    "expected_positive": "Backup/restore exact v1.0 match, staged migration v1.0->v1.1 + idempotent repeat preserving backup, failed/corrupt/unsupported/downgrade refused non-mutating, POT-05 PASS, RC-R-007 PASS, M6-020 deferred, 8/8 negative controls",
+    "expected_negative": "8/8 injected negative controls rejected with exact semantic reason codes"
+  },
+  "summary": {
+    "output_id": "WP-402/OUT-01",
+    "pot05_verdict": "PASS",
+    "rc_r007_verdict": "PASS",
+    "m6_020_status": "deferred_to_M6_preverified_in_M4",
+    "recommended_if06_layout": "REGION_SHARDED_WAL",
+    "migration_report_digest_sha256": "1005233442ad4323918b4da06cc9f2ddd4c32fb0e09cd3685a768cd140761257",
+    "pot05_report_digest_sha256": "70ed3f9a5eea0ee60a5aa84f1163f70605538efa42e8c4e6a98777699211feab",
+    "negative_controls_passed": "8/8"
+  },
+  "independent_review": {
+    "reviewer_conversation_id": "5f2a5020071fc8ad375e761d973e6a0b",
+    "review_receipt_path": "evidence/architecture-planning/AP-402-02/review-receipt.v1.0.json",
+    "verdict": "independently_reviewed"
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}

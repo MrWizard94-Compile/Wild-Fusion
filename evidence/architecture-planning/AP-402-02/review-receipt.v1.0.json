@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-402",
+  "slice_id": "AP-402-02",
+  "review_id": "AP-402-02-B",
+  "integration_id": "AP-402-02-C",
+  "reviewer_conversation_id": "5f2a5020071fc8ad375e761d973e6a0b",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-22T08:48:31Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/persistence/backup-migration-report.v1.0.json": "255abce869877755ee900faff51f72593f5140fd2fc4566d7fb533a22967285b",
+    "prototypes/persistence/pot05-and-rc-r007-report.v1.0.json": "c193142974a77d206f6630d316a2ea197fbbffa8f512496cafa1631996d10dc4",
+    "prototypes/persistence/verify-ap-402-02-migration.mjs": "41cef79a5d39d6fe020e998e2ffa1454bcb1a4d0528cf050497e47886a7a4e0f",
+    "prototypes/persistence/ap-402-02-migration-receipt.v1.0.json": "886db032bcfaed9960242f108295579e082c4f2dbc3c68051219156a124c9bcc"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/persistence/ap-402-02-migration-receipt.v1.0.json": "2b99c5244a9da03995bdbcfb58ede7e22bd01d4642d16225ba8e9a6497777c4c"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-402-02/verifier-output.json",
+  "raw_verifier_output_sha256": "a7cc4a2925c165b4672ac87beef5db04f49625ad0e65c801934628e92ccd57f9",
+  "summary": "Strict read-only AP-402-02-B audit verified 4/4 pre-bind hashes, Slice-3 immutability, backup/restore exact v1.0 match, staged migration v1.0->v1.1 + idempotent repeat preserving backup, failed/corrupt/unsupported/downgrade non-mutating refusal, honest residual disclosures, POT-05 PASS, RC-R-007 PASS, M6-020 deferred to M6, unselected M4/future decisions, and 8/8 negative controls.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nIndependent read-only audit of Milestone M4 WP-402 Slice 4 (AP-402-02-A -> AP-402-02-B) in /home/antigravity/MrWizard94-Compile/Wild-Fusion complete. Zero blocking defects found."
+}

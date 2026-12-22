@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "layout": "REGION_SHARDED_WAL",
+  "source_schema": "1.0",
+  "target_schema": "1.1",
+  "original_state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+  "migrated_state_sha256": "815ef0e55176e2d3fa48fab83637045220d2be3d1cd41240999a52022e783be2",
+  "backup_manifest_sha256": "cef5537d27cc01cb336788b7892194776c579bd40cf04247be3651cf10010b84",
+  "pre_migration_backup_manifest_sha256": "67af56096e21f49671c4f38ce0fa9d79f243955454bb58e363c3d5aa19e5f5ad",
+  "failed_migration_preserved_original": true,
+  "corrupt_copy_rejected_non_mutating": true,
+  "unsupported_version_rejected_non_mutating": true,
+  "downgrade_rejected": true,
+  "repeat_migration_idempotent_noop": true,
+  "backup_preserved_on_repeat_migration": true,
+  "restore_exact_v1_0_match": true,
+  "m6_020_disposition": "deferred_to_M6_preverified_in_M4",
+  "residual_disclosures": [
+    "backup.rs verify_backup checks file SHA-256s and manifest_sha256 (manifest_sha256 covers schema_version, backup_id, and files map; state_sha256 verified on restore recovery).",
+    "journal.rs fsync_dir ignores OS errors on directories that disallow fsync.",
+    "FullSnapshotAtomic always fsyncs temp files on commit even when do_fsync=false."
+  ],
+  "report_digest_sha256": "1005233442ad4323918b4da06cc9f2ddd4c32fb0e09cd3685a768cd140761257"
+}

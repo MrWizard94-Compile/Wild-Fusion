@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "output_id": "WP-402/OUT-01",
+  "case_id": "POT-05",
+  "secondary_case_id": "RC-R-007",
+  "verdict": "PASS",
+  "rc_r007_verdict": "PASS",
+  "m6_020_status": "deferred_to_M6_preverified_in_M4",
+  "recommended_if06_layout": "REGION_SHARDED_WAL",
+  "if06_rationale": "Matches SNAPSHOT_PLUS_WAL durability (0 ACKed critical loss, 0 dupes across 9 real SIGKILLs) while isolating per-region WAL appends and compaction to active shards.",
+  "crash_matrix_report_digest_sha256": "4e68594cb155628efb83cb266cf0beaffd9e6ae7c83e2963e89a13ca5a389ca0",
+  "backup_migration_report_digest_sha256": "1005233442ad4323918b4da06cc9f2ddd4c32fb0e09cd3685a768cd140761257",
+  "total_real_sigkills": 31,
+  "all_corruption_probes_rejected": true,
+  "report_digest_sha256": "70ed3f9a5eea0ee60a5aa84f1163f70605538efa42e8c4e6a98777699211feab"
+}

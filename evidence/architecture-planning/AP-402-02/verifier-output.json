@@ -1,0 +1,63 @@
+{
+  "tool": "verify-ap-402-02-migration.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "adacfdb3918a84a7a8fb419cb8192345b5fbb240",
+    "remote_head_sha": "adacfdb3918a84a7a8fb419cb8192345b5fbb240",
+    "ancestry_verified": true
+  },
+  "pot05_verdict": "PASS",
+  "rc_r007_verdict": "PASS",
+  "m6_020_status": "deferred_to_M6_preverified_in_M4",
+  "migration_digest_sha256": "1005233442ad4323918b4da06cc9f2ddd4c32fb0e09cd3685a768cd140761257",
+  "pot05_digest_sha256": "70ed3f9a5eea0ee60a5aa84f1163f70605538efa42e8c4e6a98777699211feab",
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "s1_unreviewed_rejected",
+        "detected": true,
+        "reason": "ap_402_01_not_independently_reviewed"
+      },
+      {
+        "id": "failed_migration_mutation_rejected",
+        "detected": true,
+        "reason": "failed_migration_mutated_original"
+      },
+      {
+        "id": "corrupt_copy_accepted_rejected",
+        "detected": true,
+        "reason": "corrupt_copy_accepted_or_mutated"
+      },
+      {
+        "id": "unsupported_schema_accepted_rejected",
+        "detected": true,
+        "reason": "unsupported_version_accepted"
+      },
+      {
+        "id": "backup_overwrite_on_repeat_rejected",
+        "detected": true,
+        "reason": "repeat_migration_not_idempotent_or_overwrote_backup"
+      },
+      {
+        "id": "restore_hash_mismatch_rejected",
+        "detected": true,
+        "reason": "restore_hash_mismatch"
+      },
+      {
+        "id": "premature_m6_020_claim_rejected",
+        "detected": true,
+        "reason": "m6_020_wrong_phase_claim"
+      },
+      {
+        "id": "premature_d25_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-25"
+      }
+    ]
+  }
+}
