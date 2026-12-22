@@ -1,0 +1,639 @@
+{
+  "schema_version": "1.0",
+  "case_id": "POT-05",
+  "secondary_case_id": "RC-R-007",
+  "content_catalog_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+  "d40_schema_family": "TYPED",
+  "durability_classes": {
+    "critical": {
+      "fsync_before_ack": true,
+      "ops": [
+        "ExtractDeposit",
+        "CompleteMachine",
+        "PlaceStructure",
+        "TransferInventory",
+        "ConsumeFuel",
+        "HandoffEscrow"
+      ]
+    },
+    "periodic": {
+      "fsync_before_ack": false,
+      "max_periodic_loss_ms": 5000,
+      "max_periodic_loss_ops": 16,
+      "ops": [
+        "UpdatePositionPeriodic"
+      ]
+    },
+    "reconstructible": {
+      "persisted": false,
+      "ops": [
+        "cached_power_graph",
+        "belt_visual_interp"
+      ]
+    }
+  },
+  "total_real_sigkills": 31,
+  "prefix_sha256": {
+    "1": "e13670a14a5b2da947b341bdc8b7c239a26b5e6b16c0aac24bddb486fef8a91c",
+    "2": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+    "3": "a77bfc7081d58e2f9d6b4e4a694eb2fd056bb8dd371cb908e5389475222b97c1"
+  },
+  "layout_summary": [
+    {
+      "layout": "SNAPSHOT_PLUS_WAL",
+      "cases_tested": 9,
+      "all_sigkill": true,
+      "all_prefix_valid": true,
+      "acknowledged_critical_losses": 0,
+      "duplicate_ops": 0,
+      "after_ack_bytes": 2097,
+      "after_compaction_bytes": 1961
+    },
+    {
+      "layout": "REGION_SHARDED_WAL",
+      "cases_tested": 9,
+      "all_sigkill": true,
+      "all_prefix_valid": true,
+      "acknowledged_critical_losses": 0,
+      "duplicate_ops": 0,
+      "after_ack_bytes": 2097,
+      "after_compaction_bytes": 1961
+    },
+    {
+      "layout": "FULL_SNAPSHOT_ATOMIC",
+      "cases_tested": 9,
+      "all_sigkill": true,
+      "all_prefix_valid": true,
+      "acknowledged_critical_losses": 0,
+      "duplicate_ops": 0,
+      "after_ack_bytes": 1556,
+      "after_compaction_bytes": 1703
+    }
+  ],
+  "crash_matrix": [
+    {
+      "layout": "SNAPSHOT_PLUS_WAL",
+      "crash_point": "before_reservation",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 1,
+      "committed_tx_ids": [
+        "tx:op0"
+      ],
+      "state_sha256": "e13670a14a5b2da947b341bdc8b7c239a26b5e6b16c0aac24bddb486fef8a91c",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 1690
+    },
+    {
+      "layout": "SNAPSHOT_PLUS_WAL",
+      "crash_point": "after_reservation_before_append",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 1,
+      "committed_tx_ids": [
+        "tx:op0"
+      ],
+      "state_sha256": "e13670a14a5b2da947b341bdc8b7c239a26b5e6b16c0aac24bddb486fef8a91c",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 1922
+    },
+    {
+      "layout": "SNAPSHOT_PLUS_WAL",
+      "crash_point": "mid_journal_append_partial_frame",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 1,
+      "committed_tx_ids": [
+        "tx:op0"
+      ],
+      "state_sha256": "e13670a14a5b2da947b341bdc8b7c239a26b5e6b16c0aac24bddb486fef8a91c",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": true,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 1893
+    },
+    {
+      "layout": "SNAPSHOT_PLUS_WAL",
+      "crash_point": "after_append_before_fsync",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 2,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1"
+      ],
+      "state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 2097
+    },
+    {
+      "layout": "SNAPSHOT_PLUS_WAL",
+      "crash_point": "after_durable_commit_before_ack",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 2,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1"
+      ],
+      "state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 2097
+    },
+    {
+      "layout": "SNAPSHOT_PLUS_WAL",
+      "crash_point": "after_ack",
+      "signal": "SIGKILL",
+      "acked_op1": true,
+      "acked_op2": false,
+      "recovered_count": 2,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1"
+      ],
+      "state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 2097
+    },
+    {
+      "layout": "SNAPSHOT_PLUS_WAL",
+      "crash_point": "mid_snapshot_tmp_write",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 2,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1"
+      ],
+      "state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 2097
+    },
+    {
+      "layout": "SNAPSHOT_PLUS_WAL",
+      "crash_point": "after_snapshot_before_compaction",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 2,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1"
+      ],
+      "state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 2,
+      "on_disk_bytes": 2369
+    },
+    {
+      "layout": "SNAPSHOT_PLUS_WAL",
+      "crash_point": "after_compaction",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": true,
+      "recovered_count": 3,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1",
+        "tx:op2"
+      ],
+      "state_sha256": "a77bfc7081d58e2f9d6b4e4a694eb2fd056bb8dd371cb908e5389475222b97c1",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 1961
+    },
+    {
+      "layout": "REGION_SHARDED_WAL",
+      "crash_point": "before_reservation",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 1,
+      "committed_tx_ids": [
+        "tx:op0"
+      ],
+      "state_sha256": "e13670a14a5b2da947b341bdc8b7c239a26b5e6b16c0aac24bddb486fef8a91c",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 1690
+    },
+    {
+      "layout": "REGION_SHARDED_WAL",
+      "crash_point": "after_reservation_before_append",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 1,
+      "committed_tx_ids": [
+        "tx:op0"
+      ],
+      "state_sha256": "e13670a14a5b2da947b341bdc8b7c239a26b5e6b16c0aac24bddb486fef8a91c",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 1922
+    },
+    {
+      "layout": "REGION_SHARDED_WAL",
+      "crash_point": "mid_journal_append_partial_frame",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 1,
+      "committed_tx_ids": [
+        "tx:op0"
+      ],
+      "state_sha256": "e13670a14a5b2da947b341bdc8b7c239a26b5e6b16c0aac24bddb486fef8a91c",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": true,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 1893
+    },
+    {
+      "layout": "REGION_SHARDED_WAL",
+      "crash_point": "after_append_before_fsync",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 2,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1"
+      ],
+      "state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 2097
+    },
+    {
+      "layout": "REGION_SHARDED_WAL",
+      "crash_point": "after_durable_commit_before_ack",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 2,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1"
+      ],
+      "state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 2097
+    },
+    {
+      "layout": "REGION_SHARDED_WAL",
+      "crash_point": "after_ack",
+      "signal": "SIGKILL",
+      "acked_op1": true,
+      "acked_op2": false,
+      "recovered_count": 2,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1"
+      ],
+      "state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 2097
+    },
+    {
+      "layout": "REGION_SHARDED_WAL",
+      "crash_point": "mid_snapshot_tmp_write",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 2,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1"
+      ],
+      "state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 2097
+    },
+    {
+      "layout": "REGION_SHARDED_WAL",
+      "crash_point": "after_snapshot_before_compaction",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 2,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1"
+      ],
+      "state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 2,
+      "on_disk_bytes": 2369
+    },
+    {
+      "layout": "REGION_SHARDED_WAL",
+      "crash_point": "after_compaction",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": true,
+      "recovered_count": 3,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1",
+        "tx:op2"
+      ],
+      "state_sha256": "a77bfc7081d58e2f9d6b4e4a694eb2fd056bb8dd371cb908e5389475222b97c1",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 1961
+    },
+    {
+      "layout": "FULL_SNAPSHOT_ATOMIC",
+      "crash_point": "before_reservation",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 1,
+      "committed_tx_ids": [
+        "tx:op0"
+      ],
+      "state_sha256": "e13670a14a5b2da947b341bdc8b7c239a26b5e6b16c0aac24bddb486fef8a91c",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 1392
+    },
+    {
+      "layout": "FULL_SNAPSHOT_ATOMIC",
+      "crash_point": "after_reservation_before_append",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 1,
+      "committed_tx_ids": [
+        "tx:op0"
+      ],
+      "state_sha256": "e13670a14a5b2da947b341bdc8b7c239a26b5e6b16c0aac24bddb486fef8a91c",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 1624
+    },
+    {
+      "layout": "FULL_SNAPSHOT_ATOMIC",
+      "crash_point": "mid_journal_append_partial_frame",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 1,
+      "committed_tx_ids": [
+        "tx:op0"
+      ],
+      "state_sha256": "e13670a14a5b2da947b341bdc8b7c239a26b5e6b16c0aac24bddb486fef8a91c",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 1392
+    },
+    {
+      "layout": "FULL_SNAPSHOT_ATOMIC",
+      "crash_point": "after_append_before_fsync",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 2,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1"
+      ],
+      "state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 1556
+    },
+    {
+      "layout": "FULL_SNAPSHOT_ATOMIC",
+      "crash_point": "after_durable_commit_before_ack",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 2,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1"
+      ],
+      "state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 1556
+    },
+    {
+      "layout": "FULL_SNAPSHOT_ATOMIC",
+      "crash_point": "after_ack",
+      "signal": "SIGKILL",
+      "acked_op1": true,
+      "acked_op2": false,
+      "recovered_count": 2,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1"
+      ],
+      "state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 1556
+    },
+    {
+      "layout": "FULL_SNAPSHOT_ATOMIC",
+      "crash_point": "mid_snapshot_tmp_write",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 2,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1"
+      ],
+      "state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 1556
+    },
+    {
+      "layout": "FULL_SNAPSHOT_ATOMIC",
+      "crash_point": "after_snapshot_before_compaction",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": false,
+      "recovered_count": 2,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1"
+      ],
+      "state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 1556
+    },
+    {
+      "layout": "FULL_SNAPSHOT_ATOMIC",
+      "crash_point": "after_compaction",
+      "signal": "SIGKILL",
+      "acked_op1": false,
+      "acked_op2": true,
+      "recovered_count": 3,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1",
+        "tx:op2"
+      ],
+      "state_sha256": "a77bfc7081d58e2f9d6b4e4a694eb2fd056bb8dd371cb908e5389475222b97c1",
+      "prefix_sha_match": true,
+      "acknowledged_loss": false,
+      "duplicate_ops": false,
+      "torn_tail_discarded": false,
+      "duplicate_frames_skipped": 0,
+      "on_disk_bytes": 1703
+    }
+  ],
+  "rc_r007_boundary_kills": [
+    {
+      "boundary": "after_op1_before_op2",
+      "signal": "SIGKILL",
+      "recovered_count": 1,
+      "committed_tx_ids": [
+        "tx:op0"
+      ],
+      "state_sha256": "e13670a14a5b2da947b341bdc8b7c239a26b5e6b16c0aac24bddb486fef8a91c",
+      "expected_prefix_sha256": "e13670a14a5b2da947b341bdc8b7c239a26b5e6b16c0aac24bddb486fef8a91c",
+      "exact_prefix_match": true,
+      "torn_tail_discarded": false
+    },
+    {
+      "boundary": "mid_op2_partial",
+      "signal": "SIGKILL",
+      "recovered_count": 1,
+      "committed_tx_ids": [
+        "tx:op0"
+      ],
+      "state_sha256": "e13670a14a5b2da947b341bdc8b7c239a26b5e6b16c0aac24bddb486fef8a91c",
+      "expected_prefix_sha256": "e13670a14a5b2da947b341bdc8b7c239a26b5e6b16c0aac24bddb486fef8a91c",
+      "exact_prefix_match": true,
+      "torn_tail_discarded": true
+    },
+    {
+      "boundary": "after_op2_commit_before_ack",
+      "signal": "SIGKILL",
+      "recovered_count": 2,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1"
+      ],
+      "state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "expected_prefix_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "exact_prefix_match": true,
+      "torn_tail_discarded": false
+    },
+    {
+      "boundary": "after_op2_ack",
+      "signal": "SIGKILL",
+      "recovered_count": 2,
+      "committed_tx_ids": [
+        "tx:op0",
+        "tx:op1"
+      ],
+      "state_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "expected_prefix_sha256": "d3bc2d786266a39f340b3a1244f0d99525071ce3ab0725c6e17f2ec1da95f3e6",
+      "exact_prefix_match": true,
+      "torn_tail_discarded": false
+    }
+  ],
+  "corrupt_snapshot_rejected": true,
+  "corrupt_mid_journal_rejected": true,
+  "corrupt_wal_payload_hash_rejected": true,
+  "corrupt_wal_chain_anchor_rejected": true,
+  "report_digest_sha256": "4e68594cb155628efb83cb266cf0beaffd9e6ae7c83e2963e89a13ca5a389ca0"
+}

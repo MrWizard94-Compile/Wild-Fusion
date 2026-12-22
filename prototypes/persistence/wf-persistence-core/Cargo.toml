@@ -1,0 +1,21 @@
+[package]
+name = "wf-persistence-core"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "wf_persistence_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "persistence_cli"
+path = "src/main.rs"
+
+[dependencies]
+wf-content-core = { path = "../../content/wf-content-core" }
+wf-industry-core = { path = "../../industry/wf-industry-core" }
+wf-power-core = { path = "../../power/wf-power-core" }
+wf-authority-core = { path = "../../authority/wf-authority-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"

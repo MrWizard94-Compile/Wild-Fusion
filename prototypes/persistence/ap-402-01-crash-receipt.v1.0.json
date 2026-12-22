@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-402",
+  "slice_id": "AP-402-01",
+  "work_id": "AP-402-01-A",
+  "review_id": "AP-402-01-B",
+  "integration_id": "AP-402-01-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "prototypes/persistence/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-402-01/"
+  ],
+  "execution_baseline": "08f8d9182ce00c1b211e4c025b3ca3f63ad3fde9",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "08f8d9182ce00c1b211e4c025b3ca3f63ad3fde9",
+    "adapter_path": "prototypes/persistence/verify-ap-402-01-crash.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/persistence/verify-ap-402-01-crash.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 180000,
+    "input_hashes": {
+      "prototypes/content/fp-catalog.v1.0.json": "74d21dc76a1914909e5d8da49efc276bde068be748d2bf765279b6d3d13c8716",
+      "prototypes/persistence/wf-persistence-core/Cargo.toml": "5578ba44ac94d9b803f4e96742b5b35d94794a69376eb74850db9cb74902b464",
+      "prototypes/persistence/wf-persistence-core/Cargo.lock": "97f0182ac7cc5072380e4c44fcad884dc128c172172223da93a21e65b2107c3e",
+      "prototypes/persistence/wf-persistence-core/src/lib.rs": "e69b9f592af848e77b1cfbad3d616e23323d7b9bb2ccdeec198951f90fac96de",
+      "prototypes/persistence/wf-persistence-core/src/main.rs": "c32e310ec64c37b490ab9af1dac7b240fde6058ba835b26cdbe853c2cee27ff5",
+      "prototypes/persistence/wf-persistence-core/src/state.rs": "1804003fe8f1514d33b3da2bba645a585dd33df9073bfe5f5ab98de82d2d9bc2",
+      "prototypes/persistence/wf-persistence-core/src/journal.rs": "25869d73841a1bf4d9cca0402224e736bf8e9e01e827566c8cd149e160322a95",
+      "prototypes/persistence/wf-persistence-core/src/storage.rs": "6972965dcc787057d935187a595f53fae53357b50fdd950113be7e23eacd0c8b",
+      "prototypes/persistence/wf-persistence-core/src/backup.rs": "8ac9c9aafa9c9d6c14f33d3b7ab4f7478a3ee3f518c6204c9db6673852380c3e",
+      "prototypes/persistence/wf-persistence-core/src/migration.rs": "819d7e5a955f3caeff2a5faf6a1f83712157c58c24703208557b1b95d67bbef1",
+      "prototypes/persistence/persistence-crash-matrix-report.v1.0.json": "1de5e758dfd7f0c8190fa5ad2414378d76624b9f19da116777605c489152b1eb",
+      "prototypes/persistence/verify-ap-402-01-crash.mjs": "ca46764a5542b27e54489be24c629d4dbc2ee24e3be7c161697e7d8b25eb8c9a"
+    },
+    "expected_positive": "31 real OS SIGKILLs (3 layouts x 9 points + 4 RC-R-007 2-op boundary kills), 0 ACKed critical loss, 0 duplicate ops, corrupt snapshot/mid-journal refused, zero forbidden deps, 8/8 negative controls",
+    "expected_negative": "8/8 injected negative controls rejected with exact semantic reason codes"
+  },
+  "summary": {
+    "total_real_sigkills": 31,
+    "report_digest_sha256": "4e68594cb155628efb83cb266cf0beaffd9e6ae7c83e2963e89a13ca5a389ca0",
+    "corrupt_snapshot_rejected": true,
+    "corrupt_mid_journal_rejected": true,
+    "negative_controls_passed": "8/8"
+  },
+  "independent_review": {
+    "reviewer_conversation_id": "388b986282f2ae139ef31e15ca86639e",
+    "review_receipt_path": "evidence/architecture-planning/AP-402-01/review-receipt.v1.0.json",
+    "verdict": "independently_reviewed"
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}

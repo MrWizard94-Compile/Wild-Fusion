@@ -1,0 +1,93 @@
+{
+  "tool": "verify-ap-402-01-crash.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "111635de3c3b34ace9aa1c227faee5569f88bf3c",
+    "remote_head_sha": "111635de3c3b34ace9aa1c227faee5569f88bf3c",
+    "ancestry_verified": true
+  },
+  "total_real_sigkills": 31,
+  "report_digest_sha256": "4e68594cb155628efb83cb266cf0beaffd9e6ae7c83e2963e89a13ca5a389ca0",
+  "layout_summary": [
+    {
+      "layout": "SNAPSHOT_PLUS_WAL",
+      "cases_tested": 9,
+      "all_sigkill": true,
+      "all_prefix_valid": true,
+      "acknowledged_critical_losses": 0,
+      "duplicate_ops": 0,
+      "after_ack_bytes": 2097,
+      "after_compaction_bytes": 1961
+    },
+    {
+      "layout": "REGION_SHARDED_WAL",
+      "cases_tested": 9,
+      "all_sigkill": true,
+      "all_prefix_valid": true,
+      "acknowledged_critical_losses": 0,
+      "duplicate_ops": 0,
+      "after_ack_bytes": 2097,
+      "after_compaction_bytes": 1961
+    },
+    {
+      "layout": "FULL_SNAPSHOT_ATOMIC",
+      "cases_tested": 9,
+      "all_sigkill": true,
+      "all_prefix_valid": true,
+      "acknowledged_critical_losses": 0,
+      "duplicate_ops": 0,
+      "after_ack_bytes": 1556,
+      "after_compaction_bytes": 1703
+    }
+  ],
+  "zero_render_deps": true,
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "lost_acked_op_rejected",
+        "detected": true,
+        "reason": "acknowledged_critical_loss_detected"
+      },
+      {
+        "id": "partial_impossible_state_rejected",
+        "detected": true,
+        "reason": "partial_impossible_state_detected"
+      },
+      {
+        "id": "duplicate_replay_rejected",
+        "detected": true,
+        "reason": "duplicate_replay_detected"
+      },
+      {
+        "id": "corrupt_snapshot_accepted_rejected",
+        "detected": true,
+        "reason": "corrupt_snapshot_accepted"
+      },
+      {
+        "id": "corrupt_mid_journal_accepted_rejected",
+        "detected": true,
+        "reason": "corrupt_mid_journal_accepted"
+      },
+      {
+        "id": "periodic_envelope_exceeded_rejected",
+        "detected": true,
+        "reason": "periodic_loss_envelope_exceeded"
+      },
+      {
+        "id": "forbidden_render_dep_rejected",
+        "detected": true,
+        "reason": "forbidden_render_deps:tokio"
+      },
+      {
+        "id": "premature_d10_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-10"
+      }
+    ]
+  }
+}
