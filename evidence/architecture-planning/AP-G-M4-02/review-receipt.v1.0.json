@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M4",
+  "slice_id": "AP-G-M4-02",
+  "review_id": "AP-G-M4-02-B",
+  "integration_id": "AP-G-M4-02-C",
+  "reviewer_conversation_id": "c786dac856549e5b9e73511579487a8d",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-22T12:59:26Z",
+  "pre_bind_candidate_sha256": {
+    "evidence/gates/M4/m4-world-decisions-record.v1.0.json": "fd8bce108868698ae06c254d04db7280032d0c6f6ed52c44d5669363d01c7edb",
+    "evidence/gates/M4/verify-ap-g-m4-02-decisions.mjs": "abcfda71dcf68a13f45b53c0322b47e0ed40a23a79757ad806ef9f382be4d58b",
+    "evidence/gates/M4/ap-g-m4-02-decisions-receipt.v1.0.json": "b84047c4d78c7534cd55a2658df50f25efe0d2c34c32df13caa1393dff15780a"
+  },
+  "post_bind_candidate_sha256": {
+    "evidence/gates/M4/ap-g-m4-02-decisions-receipt.v1.0.json": "520623905c776e39caeacf83f4ae67ce0705e40a1e4f56a512599571842bb772"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-G-M4-02/verifier-output.json",
+  "raw_verifier_output_sha256": "c776f8856adeba5ef34769a3fd2441a0fb48a80f0d8830f3dd24f154e49ccff7",
+  "summary": "Strict read-only AP-G-M4-02-B audit verified 3/3 pre-bind hashes, 4/4 input hashes, 11/11 evidence_bundles hashes, upstream AP-G-M4-01 receipt, D-08/D-09/D-10 contract hashes and hard-gate-first score recomputations against raw evidence reports, unvalidated_launch_player_claim=false and launch_player_scale_proven=false across all 5 D-08 configs, ineligible STATIC/VOXEL in D-09, honest comparator_notes disclosures, IF-05/IF-06/IF-07 frozen v1.0 candidate interfaces, unselected D-08/09/10/01/17/25/20/21/37/39 in untouched planning/, and 8/8 negative controls.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nBlocking defects: 0\nNon-blocking observations: 4\nAudited HEAD: 70795772fb7e057fab48384bcd435afbceaf9474 on main (matches origin/main)\nMode: Strictly read-only (no edits, no --write, no commits; git status --short unchanged post-audit)"
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M4",
+  "slice_id": "AP-G-M4-02",
+  "work_id": "AP-G-M4-02-A",
+  "review_id": "AP-G-M4-02-B",
+  "integration_id": "AP-G-M4-02-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "evidence/gates/M4/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-G-M4-02/"
+  ],
+  "execution_baseline": "70795772fb7e057fab48384bcd435afbceaf9474",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "70795772fb7e057fab48384bcd435afbceaf9474",
+    "adapter_path": "evidence/gates/M4/verify-ap-g-m4-02-decisions.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "evidence/gates/M4/verify-ap-g-m4-02-decisions.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 60000,
+    "input_hashes": {
+      "evidence/gates/M4/ap-g-m4-01-integration-receipt.v1.0.json": "ef136bc275e9a193395139b0b3de2d4d9532836716193c883e57bbc573b323c8",
+      "evidence/gates/M4/m4-world-decisions-record.v1.0.json": "fd8bce108868698ae06c254d04db7280032d0c6f6ed52c44d5669363d01c7edb",
+      "planning/adopted-decision-contracts.v1.0.json": "c16c1041a0ffcf176cb4e903b4bc4d5e12b8bcfeaed392f5c51c44f0a4ace921",
+      "evidence/gates/M4/verify-ap-g-m4-02-decisions.mjs": "abcfda71dcf68a13f45b53c0322b47e0ed40a23a79757ad806ef9f382be4d58b"
+    },
+    "expected_positive": "Hard-gate-first selection of D-08 (REL_4096_R256 450/500), D-09 (LOCAL_EDIT 465/500), D-10 (CAPPED 470/500); 11/11 evidence bundle SHA-256s valid; IF-05/IF-06/IF-07 frozen v1.0 candidates; planning/ untouched; 8/8 negative controls",
+    "expected_negative": "8/8 injected negative controls rejected with exact semantic reason codes"
+  },
+  "summary": {
+    "output_id": "G-M4/OUT-02",
+    "evidence_bundles_verified": 11,
+    "selections": {
+      "D-08": {
+        "selected_family_id": "EXTENT_REGION_SWEEP",
+        "selected_config_id": "REL_4096_R256",
+        "fp_subset_config_id": "FP_1024_R256",
+        "raw_weighted_score": 450,
+        "max_weighted_score": 500,
+        "normalized_score_100": 90
+      },
+      "D-09": {
+        "selected_family_id": "LOCAL_EDIT",
+        "raw_weighted_score": 465,
+        "max_weighted_score": 500,
+        "normalized_score_100": 93
+      },
+      "D-10": {
+        "selected_family_id": "CAPPED",
+        "raw_weighted_score": 470,
+        "max_weighted_score": 500,
+        "normalized_score_100": 94
+      }
+    },
+    "frozen_candidate_interfaces": [
+      "IF-05",
+      "IF-06",
+      "IF-07"
+    ],
+    "unvalidated_launch_player_claim": false,
+    "negative_controls_passed": "8/8"
+  },
+  "independent_review": {
+    "reviewer_conversation_id": "c786dac856549e5b9e73511579487a8d",
+    "review_receipt_path": "evidence/architecture-planning/AP-G-M4-02/review-receipt.v1.0.json",
+    "verdict": "independently_reviewed"
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}

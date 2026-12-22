@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M4",
+  "milestone": "M4",
+  "role": "director_gate",
+  "status": "accepted",
+  "predecessor_acceptances": [
+    {
+      "work_package": "G-M3",
+      "path": "evidence/gates/M3/g-m3-completion-acceptance.v1.0.json",
+      "commit_sha": "08f8d9182ce00c1b211e4c025b3ca3f63ad3fde9"
+    },
+    {
+      "work_package": "WP-401",
+      "path": "prototypes/world/wp-401-completion-acceptance.v1.0.json",
+      "commit_sha": "111635de3c3b34ace9aa1c227faee5569f88bf3c"
+    },
+    {
+      "work_package": "WP-402",
+      "path": "prototypes/persistence/wp-402-completion-acceptance.v1.0.json",
+      "commit_sha": "3325b25dd765acb3c634c601726004bc06a99e5f"
+    },
+    {
+      "work_package": "WP-403",
+      "path": "prototypes/handoff/wp-403-completion-acceptance.v1.0.json",
+      "commit_sha": "5ddc98693c5c4fa805c4a943eb45992248e5e1a4"
+    }
+  ],
+  "slice_integrations": {
+    "AP-G-M4-01-C": {
+      "status": "accepted",
+      "commit_sha": "70795772fb7e057fab48384bcd435afbceaf9474",
+      "work_id": "AP-G-M4-01-A",
+      "review_id": "AP-G-M4-01-B",
+      "reviewer_conversation_id": "5cab8616e7b1d3044aa606a0410e6bf3",
+      "receipt": "evidence/gates/M4/ap-g-m4-01-integration-receipt.v1.0.json",
+      "receipt_sha256": "ef136bc275e9a193395139b0b3de2d4d9532836716193c883e57bbc573b323c8",
+      "review_receipt": "evidence/architecture-planning/AP-G-M4-01/review-receipt.v1.0.json"
+    },
+    "AP-G-M4-02-C": {
+      "status": "accepted",
+      "base_commit_sha": "70795772fb7e057fab48384bcd435afbceaf9474",
+      "work_id": "AP-G-M4-02-A",
+      "review_id": "AP-G-M4-02-B",
+      "reviewer_conversation_id": "c786dac856549e5b9e73511579487a8d",
+      "receipt": "evidence/gates/M4/ap-g-m4-02-decisions-receipt.v1.0.json",
+      "receipt_sha256": "520623905c776e39caeacf83f4ae67ce0705e40a1e4f56a512599571842bb772",
+      "review_receipt": "evidence/architecture-planning/AP-G-M4-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_g_m4": {
+    "id": "CLOSE:G-M4",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "G-M4/OUT-01",
+        "statement": "M4 integrated 7-crate world, persistence, SIGKILL recovery, and handoff evidence",
+        "path": "evidence/gates/M4/m4-integrated-world-bundle.v1.0.json",
+        "sha256": "e5600d5cbaa0075554b16059328bc4ae0832d9866f9caab3b065fd2dcab9ba2d",
+        "verdict": "PASS"
+      },
+      {
+        "id": "G-M4/OUT-02",
+        "statement": "M4 world architecture decisions record (D-08, D-09, D-10) and frozen v1.0 candidate interfaces",
+        "path": "evidence/gates/M4/m4-world-decisions-record.v1.0.json",
+        "sha256": "fd8bce108868698ae06c254d04db7280032d0c6f6ed52c44d5669363d01c7edb",
+        "verdict": "PASS"
+      }
+    ],
+    "mandatory_cases": [
+      {
+        "case_id": "POT-04",
+        "owner_wp": "WP-401",
+        "verdict": "PASS"
+      },
+      {
+        "case_id": "RC-R-163",
+        "owner_wp": "WP-401",
+        "verdict": "PASS",
+        "acceptance_id": "CASE:RC-R-163:M4:ACCEPT"
+      },
+      {
+        "case_id": "POT-05",
+        "owner_wp": "WP-402",
+        "verdict": "PASS"
+      },
+      {
+        "case_id": "RC-R-007",
+        "owner_wp": "WP-402",
+        "verdict": "PASS",
+        "acceptance_id": "CASE:RC-R-007:M4:ACCEPT"
+      }
+    ],
+    "deferred_cases": [
+      {
+        "case_id": "M6-020",
+        "owner_wp": "WP-402",
+        "target_gate": "M6",
+        "note": "Unsupported schema/content & failed migration backup preservation pre-verified in M4; M6 gate remains open"
+      }
+    ],
+    "decision_selections": {
+      "D-08": {
+        "selected_family_id": "EXTENT_REGION_SWEEP",
+        "selected_config_id": "REL_4096_R256",
+        "fp_subset_config_id": "FP_1024_R256",
+        "score": "450/500 (90.0)",
+        "authority": "A2",
+        "launch_player_scale_proven": false
+      },
+      "D-09": {
+        "selected_family_id": "LOCAL_EDIT",
+        "score": "465/500 (93.0)",
+        "authority": "A2"
+      },
+      "D-10": {
+        "selected_family_id": "CAPPED",
+        "score": "470/500 (94.0)",
+        "authority": "A2"
+      }
+    },
+    "frozen_candidate_interfaces": {
+      "IF-05": "world-region-interface/v1.0",
+      "IF-06": "durable-mutation-interface/v1.0 (REGION_SHARDED_WAL)",
+      "IF-07": "authority-handoff-interface/v1.0 (handoff-interface/v1.0)"
+    },
+    "negative_controls": "64/64 (8 slices x 8 controls)",
+    "unvalidated_launch_player_claim": false,
+    "unselected_future_decisions": {
+      "D-01": { "value_accepted": false, "selection_value": null, "target_milestone": "M5" },
+      "D-17": { "value_accepted": false, "selection_value": null, "target_milestone": "M5" },
+      "D-25": { "value_accepted": false, "selection_value": null, "target_milestone": "M7" },
+      "D-20": { "value_accepted": false, "selection_value": null, "target_milestone": "M8" },
+      "D-21": { "value_accepted": false, "selection_value": null, "target_milestone": "M8" },
+      "D-37": { "value_accepted": false, "selection_value": null, "target_milestone": "M5" },
+      "D-39": { "value_accepted": false, "selection_value": null, "target_milestone": "M11" }
+    }
+  },
+  "accept_g_m4": {
+    "id": "ACCEPT:G-M4",
+    "status": "accepted",
+    "next_milestone": "M5",
+    "next_milestone_requires_director_approval": true,
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked"
+  }
+}

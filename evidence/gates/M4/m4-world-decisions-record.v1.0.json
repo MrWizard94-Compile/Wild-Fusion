@@ -1,0 +1,317 @@
+{
+  "schema_version": "1.0",
+  "output_id": "G-M4/OUT-02",
+  "gate": "G-M4",
+  "slice": "AP-G-M4-02",
+  "milestone": "M4",
+  "evaluation_order": "hard_gates_first_then_weighted_scoring_on_eligible_only",
+  "planning_contracts_untouched": true,
+  "unvalidated_launch_player_claim": false,
+  "frozen_candidate_interfaces": {
+    "IF-05": {
+      "name": "world-region-interface/v1.0",
+      "generator_version": "wf-worldgen/1.0",
+      "canonical_fp_catalog_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+      "selected_config_id": "REL_4096_R256",
+      "fp_subset_config_id": "FP_1024_R256",
+      "shared_region_edge_m": 256,
+      "terrain_mode": "LOCAL_EDIT"
+    },
+    "IF-06": {
+      "name": "durable-mutation-interface/v1.0",
+      "layout": "REGION_SHARDED_WAL",
+      "schema_versions_supported": ["1.0", "1.1"],
+      "backup_restore_verified": true,
+      "sigkill_matrix_count": 31
+    },
+    "IF-07": {
+      "name": "authority-handoff-interface/v1.0",
+      "contract_id": "handoff-interface/v1.0",
+      "spec_path": "prototypes/handoff/region-handoff-interface.v1.0.json",
+      "dormant_policy": "CAPPED",
+      "escrow_sigkill_count": 5
+    }
+  },
+  "evidence_bundles": {
+    "prototypes/world/world-seed-manifest.v1.0.json": "87154656d6f26c4d591f9cb06de8e2c2faf24328578605a8f613df7dcafb44b9",
+    "prototypes/world/region-lifecycle-and-sweep-report.v1.0.json": "9e0534417a4e853eda54e27c1f29bc3cfd4021aa90fda2dd8a34210653e8d25f",
+    "prototypes/world/terrain-comparator-report.v1.0.json": "49c9989f1086478057999a46d2d0f00123b3bdc5a99b9afc27686f673b7b715d",
+    "prototypes/world/pot04-world-boundary-report.v1.0.json": "9f7838231e5456bf386037c3877bcca0421da82ab1f3443ab91814618f3698ca",
+    "prototypes/persistence/persistence-crash-matrix-report.v1.0.json": "1de5e758dfd7f0c8190fa5ad2414378d76624b9f19da116777605c489152b1eb",
+    "prototypes/persistence/backup-migration-report.v1.0.json": "255abce869877755ee900faff51f72593f5140fd2fc4566d7fb533a22967285b",
+    "prototypes/persistence/pot05-and-rc-r007-report.v1.0.json": "c193142974a77d206f6630d316a2ea197fbbffa8f512496cafa1631996d10dc4",
+    "prototypes/handoff/region-handoff-interface.v1.0.json": "248f3ba90ef0fb0b13bfb6d89a9081cc38a39e1199ba95d01dc1d098d0227ece",
+    "prototypes/handoff/authority-handoff-report.v1.0.json": "d4eef77571b8d9b7776750efb2a99eded5b5c699afda247e9ca24b3975833d9b",
+    "prototypes/handoff/dormant-simulation-comparison.v1.0.json": "b43e6aa4f23cfef928bd722537eab5715d2a5a849c617c97244ef6c64aabf8b6",
+    "evidence/gates/M4/m4-integrated-world-bundle.v1.0.json": "e5600d5cbaa0075554b16059328bc4ae0832d9866f9caab3b065fd2dcab9ba2d"
+  },
+  "decisions": [
+    {
+      "decision_id": "D-08",
+      "question": "World/regions",
+      "authority": "A2",
+      "source_gate": "M4",
+      "comparator_family": "EXTENT_REGION_SWEEP",
+      "contract_hash_sha256": "97c517d038e19ab21caa3d8c10481ab2c2f8307ade95c865b8b690337df9ec01",
+      "weights": { "C01": 35, "C02": 30, "C03": 20, "C04": 15 },
+      "candidates": [
+        {
+          "family_id": "FP_1024_R256",
+          "extent_m": 1024,
+          "region_edge_m": 256,
+          "total_regions": 16,
+          "boundary_edges_total": 24,
+          "active_window_kib": 168,
+          "measured_gen_and_hash_us": 108456,
+          "measured_save_load_us": 28445,
+          "launch_player_scale_proven": false,
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "ownership_gaps_or_dupes=0, traversal_load_order_match=true, render_tile_coupled=false" },
+            "H02": { "pass": true, "evidence": "1 MiB world baseline, 168 KiB active window, 28.4 ms save/load" }
+          },
+          "eligible": true,
+          "scores": { "C01": 2, "C02": 5, "C03": 5, "C04": 5 },
+          "raw_weighted_score": 395,
+          "max_weighted_score": 500,
+          "normalized_score_100": 79.0,
+          "rationale": "First-playable 1024 m subset only (16 regions); retained as M6 subset sharing exact 256 m region edge with REL_4096_R256."
+        },
+        {
+          "family_id": "REL_4096_R128",
+          "extent_m": 4096,
+          "region_edge_m": 128,
+          "total_regions": 1024,
+          "boundary_edges_total": 1984,
+          "active_window_kib": 58,
+          "measured_gen_and_hash_us": 41969,
+          "measured_save_load_us": 7955,
+          "launch_player_scale_proven": false,
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "ownership_gaps_or_dupes=0, traversal_load_order_match=true, render_tile_coupled=false" },
+            "H02": { "pass": true, "evidence": "3 MiB world baseline, 58 KiB active window, 8.0 ms save/load" }
+          },
+          "eligible": true,
+          "scores": { "C01": 4, "C02": 3, "C03": 3, "C04": 5 },
+          "raw_weighted_score": 365,
+          "max_weighted_score": 500,
+          "normalized_score_100": 73.0,
+          "rationale": "Fastest per-region generation/save (42 ms / 8 ms) and smallest active window (58 KiB), but 1024 regions and 1984 seam edges create 4.1x more boundary transitions than R256."
+        },
+        {
+          "family_id": "REL_4096_R256",
+          "extent_m": 4096,
+          "region_edge_m": 256,
+          "total_regions": 256,
+          "boundary_edges_total": 480,
+          "active_window_kib": 168,
+          "measured_gen_and_hash_us": 140061,
+          "measured_save_load_us": 23913,
+          "launch_player_scale_proven": false,
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "ownership_gaps_or_dupes=0, traversal_load_order_match=true, render_tile_coupled=false, POT-04 PASS" },
+            "H02": { "pass": true, "evidence": "1 MiB world baseline, 168 KiB active window, 23.9 ms save/load, 140.1 ms gen+hash" }
+          },
+          "eligible": true,
+          "scores": { "C01": 4, "C02": 5, "C03": 5, "C04": 4 },
+          "raw_weighted_score": 450,
+          "max_weighted_score": 500,
+          "normalized_score_100": 90.0,
+          "rationale": "Best balance across 4096 m candidate extent (256 regions, 480 edges, 168 KiB active window), matching M6 FP_1024_R256 256 m region edge exactly without launch player-scale claim."
+        },
+        {
+          "family_id": "REL_4096_R512",
+          "extent_m": 4096,
+          "region_edge_m": 512,
+          "total_regions": 64,
+          "boundary_edges_total": 112,
+          "active_window_kib": 604,
+          "measured_gen_and_hash_us": 431670,
+          "measured_save_load_us": 82031,
+          "launch_player_scale_proven": false,
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "ownership_gaps_or_dupes=0, traversal_load_order_match=true, render_tile_coupled=false" },
+            "H02": { "pass": true, "evidence": "1 MiB world baseline, 604 KiB active window, 82.0 ms save/load" }
+          },
+          "eligible": true,
+          "scores": { "C01": 4, "C02": 3, "C03": 4, "C04": 3 },
+          "raw_weighted_score": 355,
+          "max_weighted_score": 500,
+          "normalized_score_100": 71.0,
+          "rationale": "Fewer boundary edges (112), but 3.6x larger active window (604 KiB), 3.1x slower gen+hash (431.7 ms), and 3.4x slower save/load (82.0 ms) than R256."
+        },
+        {
+          "family_id": "REL_8192_R256",
+          "extent_m": 8192,
+          "region_edge_m": 256,
+          "total_regions": 1024,
+          "boundary_edges_total": 1984,
+          "active_window_kib": 168,
+          "measured_gen_and_hash_us": 120317,
+          "measured_save_load_us": 22930,
+          "launch_player_scale_proven": false,
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "ownership_gaps_or_dupes=0, traversal_load_order_match=true, render_tile_coupled=false" },
+            "H02": { "pass": true, "evidence": "3 MiB world baseline, 168 KiB active window, 22.9 ms save/load" }
+          },
+          "eligible": true,
+          "scores": { "C01": 5, "C02": 3, "C03": 3, "C04": 4 },
+          "raw_weighted_score": 385,
+          "max_weighted_score": 500,
+          "normalized_score_100": 77.0,
+          "rationale": "Maximum measured extent (8192 m) keeps identical 168 KiB active window, but quadruples total regions (1024) and boundary edges (1984) vs 4096 m with unvalidated launch player scale."
+        }
+      ],
+      "selected_family_id": "EXTENT_REGION_SWEEP",
+      "selected_config_id": "REL_4096_R256",
+      "fp_subset_config_id": "FP_1024_R256",
+      "selected_raw_score": 450,
+      "launch_player_scale_proven": false,
+      "evidence_refs": [
+        "prototypes/world/region-lifecycle-and-sweep-report.v1.0.json",
+        "prototypes/world/pot04-world-boundary-report.v1.0.json",
+        "evidence/gates/M4/m4-integrated-world-bundle.v1.0.json"
+      ]
+    },
+    {
+      "decision_id": "D-09",
+      "question": "Terrain",
+      "authority": "A2",
+      "source_gate": "M4",
+      "contract_hash_sha256": "072c9ef6b85efb370e68ff038e3d10e68bceab0680c2aa13f7a4c065cc9b9def",
+      "weights": { "C01": 35, "C02": 35, "C03": 30 },
+      "comparator_notes": {
+        "voxel_scope_note": "VOXEL executes a 16x16x32 vertical carve probe and models full-region 256x256x32 occupancy (2097152 bytes); cross-region voxel seam meshing was not run in M4.",
+        "static_scope_note": "STATIC rejects all 4 edits non-mutating and reports edits_persisted_after_reload vacuously (0 edits).",
+        "local_edit_scope_note": "LOCAL_EDIT validates per-edit +-2000mm bounds (cumulative coordinate cap deferred to M6 build layer) and synchronizes shared x=256m seam vertices across R(0,0) and R(1,0)."
+      },
+      "candidates": [
+        {
+          "family_id": "STATIC",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "collision_holes=0, invalid_placement_escapes=0, seam_vertex_mismatches=0" },
+            "H02": { "pass": false, "evidence": "edits_applied=0 of 4 requested (2/4 objectives); edits_persisted_after_reload holds vacuously only because zero permitted edits are allowed" },
+            "H03": { "pass": true, "evidence": "region_memory_bytes=16900, edit_delta_serialized_bytes=0" }
+          },
+          "eligible": false,
+          "scores": { "C01": 2, "C02": 4, "C03": 5 },
+          "raw_weighted_score": 360,
+          "max_weighted_score": 500,
+          "normalized_score_100": 72.0,
+          "rationale": "Ineligible on H02 (rejects all permitted grading/leveling edits, passing only 2/4 workload objectives); lowest memory retained as fallback reference."
+        },
+        {
+          "family_id": "LOCAL_EDIT",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "collision_holes=0, invalid_placement_escapes=0, seam_vertex_mismatches=0" },
+            "H02": { "pass": true, "evidence": "edits_applied=3, invalid_edit_rejected_safely=1, failed_edit_mutated_state=false, edits_persisted_after_reload=true, 4/4 objectives" },
+            "H03": { "pass": true, "evidence": "region_memory_bytes=16945, edit_delta_serialized_bytes=45" }
+          },
+          "eligible": true,
+          "scores": { "C01": 4, "C02": 5, "C03": 5 },
+          "raw_weighted_score": 465,
+          "max_weighted_score": 500,
+          "normalized_score_100": 93.0,
+          "rationale": "Sole eligible candidate passing 4/4 objectives with 45 B serialized delta, synced x=256m seam vertices, and +45 B memory overhead over STATIC. Cumulative edit cap deferred to M6 build layer."
+        },
+        {
+          "family_id": "VOXEL",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "collision_holes=0, invalid_placement_escapes=0, seam_vertex_mismatches=0 in 16x16x32 probe (cross-region voxel seam meshing not run)" },
+            "H02": { "pass": true, "evidence": "edits_applied=3, failed_edit_mutated_state=false, edits_persisted_after_reload=true, 4/4 objectives" },
+            "H03": { "pass": false, "evidence": "region_memory_bytes=2097152 (123.8x LOCAL_EDIT), edit_delta_serialized_bytes=8192 (182x LOCAL_EDIT), cross-region voxel seam meshing unrun in M4" }
+          },
+          "eligible": false,
+          "scores": { "C01": 5, "C02": 3, "C03": 1 },
+          "raw_weighted_score": 310,
+          "max_weighted_score": 500,
+          "normalized_score_100": 62.0,
+          "rationale": "Ineligible on H03 (2 MiB / 123.8x region occupancy vs LOCAL_EDIT and unrun cross-region voxel seam meshing); tunneling capability retained only as deferred option."
+        }
+      ],
+      "selected_family_id": "LOCAL_EDIT",
+      "selected_raw_score": 465,
+      "evidence_refs": [
+        "prototypes/world/terrain-comparator-report.v1.0.json",
+        "evidence/gates/M4/m4-integrated-world-bundle.v1.0.json"
+      ]
+    },
+    {
+      "decision_id": "D-10",
+      "question": "Dormant industry",
+      "authority": "A2",
+      "source_gate": "M4",
+      "contract_hash_sha256": "ec252ba9b06de381247e72f63b836f6e3889c827a6eb95007a3a931c4e8c3f47",
+      "weights": { "C01": 35, "C02": 35, "C03": 30 },
+      "comparator_notes": {
+        "reduced_equivalence_disclosure": "In immutable wf-handoff-core/src/dormant.rs, REDUCED_STEP_SECONDS=10 == CYCLE_SECONDS and REDUCED_MAX_STEPS=180 yields 1800s == MAX_CATCHUP_SECONDS, so REDUCED and CAPPED executed identical step counts (6/60/180) and outputs on [60, 600, 86400]s.",
+        "scheduled_remainder_disclosure": "DormantPolicy::Scheduled does not increment cycle_remainder_s or fauna_remainder_s in dormant.rs:171-197, producing distinct state_sha256 from CAPPED even at equal outputs.",
+        "escrow_wal_window_disclosure": "recover_escrow verifies escrow.wal hash chain integrity but WAL-frame replay into escrow-state.json for a crash strictly between append_wal_frame and atomic_write_bytes is scheduled before M7."
+      },
+      "candidates": [
+        {
+          "family_id": "PAUSE",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "ore_conserved=true, fuel_conserved=true, invented_inputs=0, duplicate_outputs=0" },
+            "H02": { "pass": true, "evidence": "sim_steps_executed=0 across [60, 600, 86400]s (within bound)" },
+            "H03": { "pass": true, "evidence": "UNAUTHORIZED_TRANSITION_MUTATION rejected on dormant->active wake" }
+          },
+          "eligible": true,
+          "scores": { "C01": 2, "C02": 4, "C03": 5 },
+          "raw_weighted_score": 360,
+          "max_weighted_score": 500,
+          "normalized_score_100": 72.0,
+          "rationale": "Zero CPU cost (0 steps), but freezes offline production completely (ingot divergence 6/12/12; fauna stuck at 9 vs oracle 12), penalizing player/group fairness."
+        },
+        {
+          "family_id": "CAPPED",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "ore_conserved=true, fuel_conserved=true, invented_inputs=0, duplicate_outputs=0" },
+            "H02": { "pass": true, "evidence": "sim_steps_executed=6/60/180 <= 500 cap, elapsed bounded at 1800s" },
+            "H03": { "pass": true, "evidence": "UNKNOWN_ELAPSED_POLICY, CLOCK_REWIND_REJECTED, UNAUTHORIZED_TRANSITION_MUTATION rejected" }
+          },
+          "eligible": true,
+          "scores": { "C01": 5, "C02": 5, "C03": 4 },
+          "raw_weighted_score": 470,
+          "max_weighted_score": 500,
+          "normalized_score_100": 94.0,
+          "rationale": "Exact oracle parity (0 ingot and 0 fauna divergence across [60, 600, 86400]s), preserves cycle_remainder_s and fauna_remainder_s cleanly, strictly bounded to <=1800s / <=500 steps with simplest deterministic stepping."
+        },
+        {
+          "family_id": "REDUCED",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "ore_conserved=true, fuel_conserved=true, invented_inputs=0, duplicate_outputs=0" },
+            "H02": { "pass": true, "evidence": "sim_steps_executed=6/60/180 <= 180 cap" },
+            "H03": { "pass": true, "evidence": "UNAUTHORIZED_TRANSITION_MUTATION rejected on dormant->active wake" }
+          },
+          "eligible": true,
+          "scores": { "C01": 4, "C02": 5, "C03": 3 },
+          "raw_weighted_score": 405,
+          "max_weighted_score": 500,
+          "normalized_score_100": 81.0,
+          "rationale": "Conserved all ore/fuel and matched CAPPED identically on M4's 10s-cycle fixture (disclosed); fixed coarse stepping risks rounding drift on non-10s recipes in M6 without event-skipping CPU savings."
+        },
+        {
+          "family_id": "SCHEDULED",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "ore_conserved=true, fuel_conserved=true, invented_inputs=0, duplicate_outputs=0" },
+            "H02": { "pass": true, "evidence": "sim_steps_executed=6/14/16 <= 256 events, elapsed bounded at 1800s" },
+            "H03": { "pass": true, "evidence": "UNAUTHORIZED_TRANSITION_MUTATION rejected on dormant->active wake" }
+          },
+          "eligible": true,
+          "scores": { "C01": 5, "C02": 4, "C03": 5 },
+          "raw_weighted_score": 465,
+          "max_weighted_score": 500,
+          "normalized_score_100": 93.0,
+          "rationale": "Fewest CPU steps (6/14/16 vs 180 for CAPPED) and 0 ingot/fauna divergence, but omits cycle_remainder_s/fauna_remainder_s updates (dormant.rs:171-197) and adds multi-machine event invalidation surface in M6."
+        }
+      ],
+      "selected_family_id": "CAPPED",
+      "selected_raw_score": 470,
+      "evidence_refs": [
+        "prototypes/handoff/dormant-simulation-comparison.v1.0.json",
+        "prototypes/handoff/authority-handoff-report.v1.0.json",
+        "evidence/gates/M4/m4-integrated-world-bundle.v1.0.json"
+      ]
+    }
+  ]
+}

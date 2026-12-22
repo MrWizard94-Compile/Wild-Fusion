@@ -1,0 +1,81 @@
+{
+  "tool": "verify-ap-g-m4-02-decisions.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "independently_reviewed",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "70795772fb7e057fab48384bcd435afbceaf9474",
+    "remote_head_sha": "70795772fb7e057fab48384bcd435afbceaf9474",
+    "ancestry_verified": true
+  },
+  "evidence_bundles_verified": 11,
+  "selections": {
+    "D-08": {
+      "selected_family_id": "EXTENT_REGION_SWEEP",
+      "selected_config_id": "REL_4096_R256",
+      "fp_subset_config_id": "FP_1024_R256",
+      "raw_weighted_score": 450,
+      "max_weighted_score": 500,
+      "normalized_score_100": 90
+    },
+    "D-09": {
+      "selected_family_id": "LOCAL_EDIT",
+      "raw_weighted_score": 465,
+      "max_weighted_score": 500,
+      "normalized_score_100": 93
+    },
+    "D-10": {
+      "selected_family_id": "CAPPED",
+      "raw_weighted_score": 470,
+      "max_weighted_score": 500,
+      "normalized_score_100": 94
+    }
+  },
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "s1_unreviewed_rejected",
+        "detected": true,
+        "reason": "ap_g_m4_01_not_independently_reviewed"
+      },
+      {
+        "id": "bundle_hash_mismatch_rejected",
+        "detected": true,
+        "reason": "missing_or_mismatched_evidence_bundle_hash"
+      },
+      {
+        "id": "contract_hash_tamper_rejected",
+        "detected": true,
+        "reason": "contract_hash_mismatch:D-09"
+      },
+      {
+        "id": "ineligible_higher_score_cannot_win",
+        "detected": true,
+        "reason": "hard_gate_or_winner_selection_violation:D-09"
+      },
+      {
+        "id": "weighted_score_tamper_rejected",
+        "detected": true,
+        "reason": "weighted_score_arithmetic_mismatch:D-10:CAPPED"
+      },
+      {
+        "id": "unvalidated_player_claim_rejected",
+        "detected": true,
+        "reason": "unvalidated_launch_player_claim"
+      },
+      {
+        "id": "incompatible_interface_rejected",
+        "detected": true,
+        "reason": "incompatible_interface_version"
+      },
+      {
+        "id": "premature_d25_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-25"
+      }
+    ]
+  }
+}
