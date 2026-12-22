@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "work_package": "GAP-CLOSURE-M4",
+  "slice_id": "GAP-CLOSURE-M4",
+  "review_id": "GAP-CLOSURE-M4-B",
+  "integration_id": "GAP-CLOSURE-M4-C",
+  "reviewer_conversation_id": "e544c70813165b7fe187a8f7bae8c803",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-22T14:32:28Z",
+  "pre_bind_candidate_sha256": {
+    "production/hardening/verify-gap-closure-m4.mjs": "6182e8d5f8454c4a445e29837947574c5e83292df43465786a45da9eb39f3b97",
+    "production/hardening/gap-closure-report.v1.0.json": "e1b802b14dd9ac0f8d6f5d7dd646657fd3f5a0eda6c19dc7321cd90b9bf2ffe6",
+    "production/hardening/gap-closure-receipt.v1.0.json": "e26330d701ff605711e078a678ce01f463c6d14ae549507d885b6b43d77742cb",
+    "production/hardening/wf-domain-hardened/Cargo.toml": "2bcce528009556eaf3d9c117bd947065a86cf494fe014499999bb9b36c33951c",
+    "production/hardening/wf-domain-hardened/Cargo.lock": "5f882bf05dc7edf9ebb67e8e631691606fe4525c2f1a2b2647e91cda5783e71c",
+    "production/hardening/wf-domain-hardened/src/authority.rs": "a466dd941e485cb84b91d63adb04cb2486bf8b33c5e9de2a667b1dfb41d48ff0",
+    "production/hardening/wf-domain-hardened/src/coupled.rs": "5d13c476865cb194169d6cee94f3f5c1689cf55f0ddfd9a1f09ea28cc9d4cdb0",
+    "production/hardening/wf-domain-hardened/src/dormant.rs": "9c7d42e84fd5e78d357e59daedb1cb43055a587297325b40b2516d575b53c491",
+    "production/hardening/wf-domain-hardened/src/escrow.rs": "f42d83c0bdc0abc71e5995481deaeab5e505e541efae1801a4a6642e1e0e76d0",
+    "production/hardening/wf-domain-hardened/src/lib.rs": "459527805281da7587c2b54b279a3a036e0ad3d118c2e5073ec4958d117ec452",
+    "production/hardening/wf-domain-hardened/src/main.rs": "8f450125b19f55bbbd29da4d1245e3f148141d944293170e9ce7553a84495a0a",
+    "production/hardening/wf-domain-hardened/src/telemetry.rs": "76f20818bc07dd11d90cd9109212f3d9c1c05fefff8d3fee7e8815b99c6d6c68",
+    "production/hardening/wf-domain-hardened/src/terrain.rs": "00edb03c183a50d89a4a613000e781ff7be623cb4d2ef0eedd3db815f8d01ceb"
+  },
+  "post_bind_candidate_sha256": {
+    "production/hardening/gap-closure-receipt.v1.0.json": "a127ba467303a61a5f9e24c70e9ec64677aa2fe44f3021ee16310a24b0adff3d"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/GAP-CLOSURE-M4/verifier-output.json",
+  "raw_verifier_output_sha256": "d332d429f17a5f6de7b2faf36b90faac363ae81e8a5085129e7b006c8c55e01b",
+  "summary": "Independent read-only audit verified HEAD == origin/main == 09c73e0722e50351b397860bb3b5bb2258e48861, isolated production/hardening/ write set, empty protected diff, 13/13 pre-bind SHA-256 matches, code quality across all 8 Rust files + verifier (real compute_session_token recomputation, length-prefixed manifest seal, WAL replay before reconciliation, explicit authority transition matrix/no p1/cross-process lock, distinct REDUCED 30s cadence & computed conservation deficits, 2000mm cumulative terrain cap, continuous 7-crate coupled chain), live read-only verifier PASS (6/6 unit tests, 3 real OS SIGKILL escrow recoveries idempotent, zero FORBIDDEN_RE deps, 11 unselected M5+ decisions, 8/8 negative controls), and 7 non-blocking follow-ups documented in docs/180.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nRead-only independent audit complete for Wild Fusion Phase 0 (GAP-CLOSURE-M4-B). Zero blocking defects. 13/13 pre-bind SHA-256 exact match. Live read-only verifier exit 0 (PASS, unit_tests_passed: 6, sigkill_probes: 3, zero_render_net_deps: true, negative_controls: 8/8, report_digest_sha256: 77e8f234824a4ab14323ba020114315e1e4d4fcff42db3d9e525f63e7a691e8c). 7 non-blocking findings recorded for M5+/M6 hardening."
+}

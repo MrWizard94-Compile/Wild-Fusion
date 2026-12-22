@@ -1,0 +1,62 @@
+{
+  "tool": "verify-gap-closure-m4.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "self_tested_candidate",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "09c73e0722e50351b397860bb3b5bb2258e48861",
+    "remote_head_sha": "09c73e0722e50351b397860bb3b5bb2258e48861",
+    "ancestry_verified": true
+  },
+  "unit_tests_passed": 6,
+  "sigkill_probes": 3,
+  "report_digest_sha256": "77e8f234824a4ab14323ba020114315e1e4d4fcff42db3d9e525f63e7a691e8c",
+  "zero_render_net_deps": true,
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "gm4_not_accepted_rejected",
+        "detected": true,
+        "reason": "gm4_not_accepted"
+      },
+      {
+        "id": "forbidden_dep_rejected",
+        "detected": true,
+        "reason": "forbidden_deps:tokio"
+      },
+      {
+        "id": "sigkill_wrong_final_state_rejected",
+        "detected": true,
+        "reason": "sigkill_wrong_final_state:between_wal_and_state_write_transit"
+      },
+      {
+        "id": "dual_recover_replayed_nonzero_rejected",
+        "detected": true,
+        "reason": "dual_recover_replayed_nonzero:missing_state_file_wal_only"
+      },
+      {
+        "id": "escrow_orphan_rejected",
+        "detected": true,
+        "reason": "escrow_invariant_failed:between_wal_and_state_write_prep"
+      },
+      {
+        "id": "coupled_wrong_qty_rejected",
+        "detected": true,
+        "reason": "coupled_chain_invariant_failed"
+      },
+      {
+        "id": "terrain_cap_bypass_rejected",
+        "detected": true,
+        "reason": "terrain_cap_invariant_failed"
+      },
+      {
+        "id": "premature_d01_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-01"
+      }
+    ]
+  }
+}

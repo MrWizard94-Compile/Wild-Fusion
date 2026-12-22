@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "work_package": "GAP-CLOSURE-M4",
+  "slice_id": "GAP-CLOSURE-M4",
+  "work_id": "GAP-CLOSURE-M4-A",
+  "review_id": "GAP-CLOSURE-M4-B",
+  "integration_id": "GAP-CLOSURE-M4-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "production/hardening/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/GAP-CLOSURE-M4/"
+  ],
+  "execution_baseline": "09c73e0722e50351b397860bb3b5bb2258e48861",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "09c73e0722e50351b397860bb3b5bb2258e48861",
+    "adapter_path": "production/hardening/verify-gap-closure-m4.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "production/hardening/verify-gap-closure-m4.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 240000,
+    "input_hashes": {
+      "production/hardening/wf-domain-hardened/Cargo.toml": "2bcce528009556eaf3d9c117bd947065a86cf494fe014499999bb9b36c33951c",
+      "production/hardening/wf-domain-hardened/Cargo.lock": "5f882bf05dc7edf9ebb67e8e631691606fe4525c2f1a2b2647e91cda5783e71c",
+      "production/hardening/wf-domain-hardened/src/lib.rs": "459527805281da7587c2b54b279a3a036e0ad3d118c2e5073ec4958d117ec452",
+      "production/hardening/wf-domain-hardened/src/main.rs": "8f450125b19f55bbbd29da4d1245e3f148141d944293170e9ce7553a84495a0a",
+      "production/hardening/wf-domain-hardened/src/escrow.rs": "f42d83c0bdc0abc71e5995481deaeab5e505e541efae1801a4a6642e1e0e76d0",
+      "production/hardening/wf-domain-hardened/src/authority.rs": "a466dd941e485cb84b91d63adb04cb2486bf8b33c5e9de2a667b1dfb41d48ff0",
+      "production/hardening/wf-domain-hardened/src/dormant.rs": "9c7d42e84fd5e78d357e59daedb1cb43055a587297325b40b2516d575b53c491",
+      "production/hardening/wf-domain-hardened/src/terrain.rs": "00edb03c183a50d89a4a613000e781ff7be623cb4d2ef0eedd3db815f8d01ceb",
+      "production/hardening/wf-domain-hardened/src/telemetry.rs": "76f20818bc07dd11d90cd9109212f3d9c1c05fefff8d3fee7e8815b99c6d6c68",
+      "production/hardening/wf-domain-hardened/src/coupled.rs": "5d13c476865cb194169d6cee94f3f5c1689cf55f0ddfd9a1f09ea28cc9d4cdb0",
+      "production/hardening/verify-gap-closure-m4.mjs": "6182e8d5f8454c4a445e29837947574c5e83292df43465786a45da9eb39f3b97",
+      "production/hardening/gap-closure-report.v1.0.json": "e1b802b14dd9ac0f8d6f5d7dd646657fd3f5a0eda6c19dc7321cd90b9bf2ffe6"
+    },
+    "expected_positive": "6/6 unit tests PASS, zero FORBIDDEN_RE deps, 3 real OS SIGKILL escrow recoveries idempotent (wal_frames_replayed=0 on 2nd), continuous 7-crate coupled chain PASS (2 mechanical parts), authority/lock/dormant/terrain checks PASS, 11 M5+ decisions unselected, 8/8 negative controls",
+    "expected_negative": "8/8 injected negative controls rejected with exact semantic reason codes"
+  },
+  "summary": {
+    "unit_tests_passed": 6,
+    "sigkill_probes_passed": 3,
+    "report_digest_sha256": "77e8f234824a4ab14323ba020114315e1e4d4fcff42db3d9e525f63e7a691e8c",
+    "zero_render_net_deps": true,
+    "negative_controls_passed": "8/8"
+  },
+  "independent_review": {
+    "reviewer_conversation_id": "e544c70813165b7fe187a8f7bae8c803",
+    "review_receipt_path": "evidence/architecture-planning/GAP-CLOSURE-M4/review-receipt.v1.0.json",
+    "verdict": "independently_reviewed"
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}
