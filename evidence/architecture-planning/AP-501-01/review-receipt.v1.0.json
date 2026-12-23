@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-501",
+  "slice_id": "AP-501-01",
+  "review_id": "AP-501-01-B",
+  "integration_id": "AP-501-01-C",
+  "reviewer_conversation_id": "58de7f276212404e35ca70ae191a6b61",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-23T01:26:41Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/benchmarks/wf-perf-bench/Cargo.toml": "b6df33eb71f92cc9d2a9aef048b79496283d5e19e66eedc162b1d593ea00f627",
+    "prototypes/benchmarks/wf-perf-bench/Cargo.lock": "baca667965f93bf77415cdd788506d21cb9f21e1e618e9f6b857f5503d618679",
+    "prototypes/benchmarks/wf-perf-bench/src/lib.rs": "bc6f2b0a96d277d3f957acde688a123f929890481f0e757c9d6783c27273b9d4",
+    "prototypes/benchmarks/wf-perf-bench/src/main.rs": "9e9d0d476c99f712c6dc05f660684869eb981cc33048682b6c240d72789ca6ee",
+    "prototypes/benchmarks/wf-perf-bench/src/placement.rs": "262f6c1ff685dcb4036f7406bf1a940cf81db3dcf910214f8101022f61d59f6b",
+    "prototypes/benchmarks/wf-perf-bench/src/soak.rs": "b2c9c2e1800b946215b37793e7783da17a723e092d77d1929a2dbd05d37d164a",
+    "prototypes/benchmarks/wf-perf-bench/src/workloads.rs": "3ba712f73f107d2a3a143945ff4a4689b639381e39ca92eecead940606037759",
+    "prototypes/benchmarks/wf-gpu-bench/Cargo.toml": "cded8d578bab42c601a3b3308ef8f16a01e5a7012230ab415919fe811ce1a12c",
+    "prototypes/benchmarks/wf-gpu-bench/Cargo.lock": "3b96e0996a28713f9c38c1565647014889215174e3027e4db5488f8e9cdf30a2",
+    "prototypes/benchmarks/wf-gpu-bench/src/main.rs": "dd11b9b75d2c87a3d8f01f55c1fc3ba1819adc1f77701b84d047d59b62dbc6cd",
+    "prototypes/benchmarks/run-workstation-gpu-bench.mjs": "943b8968cb03f515a60878e7c49daaa6c4c2fc30e41107ff2ab5b6a1273e5daa",
+    "prototypes/benchmarks/run-d37-cmsp-probe.mjs": "ffb198df666ae22513441282b5e22884056c85701a88f6a81710f58a229f9c10",
+    "prototypes/benchmarks/run-pot06-network-comparator.mjs": "01eb8f6ae82cef4eeb7ed05ea97b36a8d93b7d26c38303bddb6f8210de1bd936",
+    "prototypes/benchmarks/pot06-workload-matrix.v1.0.json": "54313438fe9bb74a6fa38652a97328008c9b1c5e859a3cfa47eee5bfe7595e68",
+    "prototypes/benchmarks/pot06-server-soak-3x600s.v1.0.json": "71feb21a7627c2ff253e823e1152d9b849fd82cdc80abfa9d62e7e2b4229482d",
+    "prototypes/benchmarks/d17-placement-comparison.v1.0.json": "f828ea6116f1e6ac969f81a36c04391bce0c3b19041d913ed9a1c46d10a673cf",
+    "prototypes/benchmarks/gpu-bench-vm-smoke.v1.0.json": "0957cc0ce06adaf265967fa6f0ac84106f806abf710ab6832a55a158574cf948",
+    "prototypes/benchmarks/gpu-bench-vm-smoke.png": "87d3d6174d8870fa5432670e60fbad8251a744beb32f518c80e85207e36d7d33",
+    "prototypes/benchmarks/d37-cmsp-comparison.v1.0.json": "c44eabe7d19fb1bfe83824a030c47cf0b5e90b5dcd75f3a08bc029220b3d497c",
+    "prototypes/benchmarks/pot06-network-comparator.v1.0.json": "a953b888a4b8681f033a0fccc6f5071bcd8b10ad51eaf7d5037c0e61ddade0b1",
+    "prototypes/benchmarks/verify-ap-501-01-workloads.mjs": "0e0e80d93ee8a23d3d274d2b220b19a06c3c0b914c50b9686754f0c23631d717",
+    "prototypes/benchmarks/ap-501-01-workloads-receipt.v1.0.json": "f63d55390dfa132a2a76ae19f24fbb51c4522b22d81a0932c8c3ac9db7fb7b7e"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/benchmarks/ap-501-01-workloads-receipt.v1.0.json": "3dce3e3f24cb89667f6f4a0d3d8cbe7545a61c9064ee8d0ab79a656b91c0b183"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-501-01/verifier-output.json",
+  "raw_verifier_output_sha256": "e4622f98ef22742f93f5fbe06552d89d2b70a4b9d0a7ffaee561dd3ea499cc92",
+  "summary": "Independent read-only audit verified HEAD == origin/main == 072003f8b47884664747b148bd3fed95ce830cfa, isolated prototypes/benchmarks/ write set, empty protected diff, 22/22 pre-bind SHA-256 matches (21/21 input_hashes + receipt), all 6 embedded report digests recomputed & matched, 15-cell POT-06 matrix (worst p95=11.835/p99=13.798 ms, 0 drops), genuine 60s + 3x600s 30 Hz server soak (worst p95=0.937/p99=8.595 ms, 1800/1800 WAL frames verified, 0 drops, steady-state RSS +1.69%/+0.82%/0.00%, peak 16.5 MiB), D-17 determinism match, PA-03 GPU VM smoke strictly quarantined (vm_software_rasterizer, hardware_gpu_verified=false, Duration::ZERO, exit-4 guard), D-37 CMSP pinned tests 3/3 PASS (38 assertions), POT-06 real 2/4 OS-client PIDs strictly separated from synthetic 16/32 sweeps, 11 unselected M5+ decisions, live read-only verifier PASS (8/8 negative controls), and 4 non-blocking findings recorded in docs/181.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nIndependent read-only audit complete for Wild Fusion Milestone M5 / WP-501 Slice 1 (AP-501-01-B). Zero blocking defects. 22/22 pre-bind SHA-256 OK, 21/21 input_hashes match, all 6 report digests recomputed and match, live read-only verifier exit 0 (PASS, soak_worst_p95_ms: 0.937, soak_worst_p99_ms: 8.595, soak_dropped: 0, gpu_vm_smoke_verified: false, negative_controls: 8/8). 4 non-blocking findings documented."
+}

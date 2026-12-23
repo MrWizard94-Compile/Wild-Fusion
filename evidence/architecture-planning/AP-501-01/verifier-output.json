@@ -1,0 +1,62 @@
+{
+  "tool": "verify-ap-501-01-workloads.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "self_tested_candidate",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "072003f8b47884664747b148bd3fed95ce830cfa",
+    "remote_head_sha": "072003f8b47884664747b148bd3fed95ce830cfa",
+    "ancestry_verified": true
+  },
+  "soak_worst_p95_ms": 0.937,
+  "soak_worst_p99_ms": 8.595,
+  "soak_dropped": 0,
+  "gpu_vm_smoke_verified": false,
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "gap_closure_unreviewed_rejected",
+        "detected": true,
+        "reason": "gap_closure_not_reviewed"
+      },
+      {
+        "id": "forbidden_dep_rejected",
+        "detected": true,
+        "reason": "forbidden_deps:tokio"
+      },
+      {
+        "id": "llvmpipe_as_gpu_rejected",
+        "detected": true,
+        "reason": "pa03_software_rasterizer_mislabeled_as_gpu"
+      },
+      {
+        "id": "soak_under_600s_rejected",
+        "detected": true,
+        "reason": "soak_run_too_short:run=2"
+      },
+      {
+        "id": "soak_dropped_critical_tx_rejected",
+        "detected": true,
+        "reason": "soak_critical_tx_or_wal_failed:run=1"
+      },
+      {
+        "id": "synthetic_as_real_os_client_rejected",
+        "detected": true,
+        "reason": "net_fake_or_collided_real_clients:LIGHTYEAR"
+      },
+      {
+        "id": "d37_cmsp_pin_mismatch_rejected",
+        "detected": true,
+        "reason": "d37_cmsp_pin_mismatch"
+      },
+      {
+        "id": "premature_d01_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-01"
+      }
+    ]
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0",
+  "case_id": "POT-06",
+  "work_package": "WP-501",
+  "slice_id": "AP-501-01",
+  "timestamp_utc": "2026-12-22T15:38:15.191Z",
+  "real_and_synthetic_strictly_separated": true,
+  "impairment_profile": {
+    "rtt_ms": 100,
+    "jitter_ms": 5,
+    "loss_pct": 0
+  },
+  "stacks": [
+    {
+      "stack": "LIGHTYEAR",
+      "real_os_client_runs": [
+        {
+          "evidence_class": "real_os_client_processes",
+          "client_count": 2,
+          "distinct_os_pids": 2,
+          "pids": [
+            667603,
+            667604
+          ],
+          "ack_samples": 18,
+          "p50_ms": 113,
+          "p95_ms": 126,
+          "p99_ms": 126,
+          "competing_race_valid": true,
+          "owner_privacy_ok": true,
+          "server_pid": 667600,
+          "proxy_total_bps": 16006.001846722069
+        },
+        {
+          "evidence_class": "real_os_client_processes",
+          "client_count": 4,
+          "distinct_os_pids": 4,
+          "pids": [
+            667608,
+            667610,
+            667611,
+            667612
+          ],
+          "ack_samples": 24,
+          "p50_ms": 113,
+          "p95_ms": 122,
+          "p99_ms": 129,
+          "competing_race_valid": true,
+          "unauthorized_accepted_total": 0,
+          "owner_privacy_ok": true,
+          "server_pid": 667606,
+          "proxy_total_bps": 23850.615114235505
+        }
+      ],
+      "synthetic_client_sweep": {
+        "evidence_class": "synthetic_sweep_not_real_os_clients",
+        "synthetic_16": {
+          "accepted_count": 0,
+          "ack_latencies_ms": [],
+          "denials_seen": 0,
+          "discarded_stale_client": false,
+          "duplicate_replayed": false,
+          "engine": "BEVY",
+          "final_stock": 10,
+          "malformed_rejections": 0,
+          "oversized_rejections": 0,
+          "owner_secret_leaked": false,
+          "owner_secret_visible": true,
+          "pid": 667617,
+          "post_revoke_accepted": false,
+          "post_revoke_denial": null,
+          "queue_overflow_rejections": 0,
+          "rate_limited_rejections": 0,
+          "reconnect_converged": false,
+          "rejected_auth": false,
+          "rejected_forged_take": false,
+          "revision": 1,
+          "revoked_confirmed": false,
+          "role": "synthetic_scale",
+          "stack": "LIGHTYEAR",
+          "state_digest": "2fc8a637a7b0d76fa9a5455510f09c9ff2694b8c7e103aaf8b7904876f66f14e",
+          "status": "ok",
+          "structures_count": 0,
+          "synthetic_ack": {
+            "conserved": true,
+            "count": 16,
+            "peak_queue_depth": 16,
+            "stock_remaining": 120
+          },
+          "take_accepted": false,
+          "take_denial_reason": null,
+          "telemetry_ticks_received": 0,
+          "unauthorized_accepted": 0
+        },
+        "synthetic_32": {
+          "accepted_count": 0,
+          "ack_latencies_ms": [],
+          "denials_seen": 0,
+          "discarded_stale_client": false,
+          "duplicate_replayed": false,
+          "engine": "BEVY",
+          "final_stock": 10,
+          "malformed_rejections": 0,
+          "oversized_rejections": 0,
+          "owner_secret_leaked": false,
+          "owner_secret_visible": true,
+          "pid": 667618,
+          "post_revoke_accepted": false,
+          "post_revoke_denial": null,
+          "queue_overflow_rejections": 0,
+          "rate_limited_rejections": 0,
+          "reconnect_converged": false,
+          "rejected_auth": false,
+          "rejected_forged_take": false,
+          "revision": 1,
+          "revoked_confirmed": false,
+          "role": "synthetic_scale",
+          "stack": "LIGHTYEAR",
+          "state_digest": "2fc8a637a7b0d76fa9a5455510f09c9ff2694b8c7e103aaf8b7904876f66f14e",
+          "status": "ok",
+          "structures_count": 0,
+          "synthetic_ack": {
+            "conserved": true,
+            "count": 32,
+            "peak_queue_depth": 32,
+            "stock_remaining": 40
+          },
+          "take_accepted": false,
+          "take_denial_reason": null,
+          "telemetry_ticks_received": 0,
+          "unauthorized_accepted": 0
+        },
+        "server_pid": 667614,
+        "proxy_total_bps": 10960.069444444445
+      }
+    },
+    {
+      "stack": "NATIVE",
+      "real_os_client_runs": [
+        {
+          "evidence_class": "real_os_client_processes",
+          "client_count": 2,
+          "distinct_os_pids": 2,
+          "pids": [
+            667625,
+            667630
+          ],
+          "ack_samples": 15,
+          "p50_ms": 124,
+          "p95_ms": 131,
+          "p99_ms": 131,
+          "competing_race_valid": true,
+          "owner_privacy_ok": true,
+          "server_pid": 667620,
+          "proxy_total_bps": 3798.6988136241866
+        },
+        {
+          "evidence_class": "real_os_client_processes",
+          "client_count": 4,
+          "distinct_os_pids": 4,
+          "pids": [
+            667643,
+            667648,
+            667650,
+            667652
+          ],
+          "ack_samples": 24,
+          "p50_ms": 118,
+          "p95_ms": 131,
+          "p99_ms": 132,
+          "competing_race_valid": true,
+          "unauthorized_accepted_total": 0,
+          "owner_privacy_ok": true,
+          "server_pid": 667638,
+          "proxy_total_bps": 6968.933669185558
+        }
+      ],
+      "synthetic_client_sweep": {
+        "evidence_class": "synthetic_sweep_not_real_os_clients",
+        "synthetic_16": {
+          "engine": "GODOT",
+          "stack": "NATIVE",
+          "role": "synthetic_scale",
+          "pid": 667694,
+          "status": "ok",
+          "ack_latencies_ms": [],
+          "owner_secret_visible": true,
+          "owner_secret_leaked": false,
+          "duplicate_replayed": false,
+          "take_accepted": false,
+          "take_denial_reason": null,
+          "unauthorized_accepted": 0,
+          "denials_seen": 0,
+          "final_stock": 10,
+          "structures_count": 0,
+          "revision": 1,
+          "state_digest": "07b9498440e01b4df5ed7a903cb0e619e1f0e3da3a67ba59f0b4862993f431df",
+          "discarded_stale_client": false,
+          "reconnect_converged": false,
+          "malformed_rejections": 0,
+          "oversized_rejections": 0,
+          "rate_limited_rejections": 0,
+          "queue_overflow_rejections": 0,
+          "accepted_count": 0,
+          "telemetry_ticks_received": 0,
+          "synthetic_ack": {
+            "count": 16,
+            "conserved": true,
+            "peak_queue_depth": 16,
+            "stock_remaining": 120
+          },
+          "revoked_confirmed": false,
+          "post_revoke_accepted": false,
+          "post_revoke_denial": null,
+          "rejected_auth": false,
+          "rejected_forged_take": false
+        },
+        "synthetic_32": {
+          "engine": "GODOT",
+          "stack": "NATIVE",
+          "role": "synthetic_scale",
+          "pid": 667698,
+          "status": "ok",
+          "ack_latencies_ms": [],
+          "owner_secret_visible": true,
+          "owner_secret_leaked": false,
+          "duplicate_replayed": false,
+          "take_accepted": false,
+          "take_denial_reason": null,
+          "unauthorized_accepted": 0,
+          "denials_seen": 0,
+          "final_stock": 10,
+          "structures_count": 0,
+          "revision": 1,
+          "state_digest": "07b9498440e01b4df5ed7a903cb0e619e1f0e3da3a67ba59f0b4862993f431df",
+          "discarded_stale_client": false,
+          "reconnect_converged": false,
+          "malformed_rejections": 0,
+          "oversized_rejections": 0,
+          "rate_limited_rejections": 0,
+          "queue_overflow_rejections": 0,
+          "accepted_count": 0,
+          "telemetry_ticks_received": 0,
+          "synthetic_ack": {
+            "count": 32,
+            "conserved": true,
+            "peak_queue_depth": 32,
+            "stock_remaining": 40
+          },
+          "revoked_confirmed": false,
+          "post_revoke_accepted": false,
+          "post_revoke_denial": null,
+          "rejected_auth": false,
+          "rejected_forged_take": false
+        },
+        "server_pid": 667688,
+        "proxy_total_bps": 932.8899637243047
+      }
+    }
+  ],
+  "external_spend_usd": 0,
+  "report_digest_sha256": "e2cc815d9b9b650562d7eb7af5fca27f3b6f3e214f4d892966288941243951ec"
+}

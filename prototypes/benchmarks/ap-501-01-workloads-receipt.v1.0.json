@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-501",
+  "slice_id": "AP-501-01",
+  "work_id": "AP-501-01-A",
+  "review_id": "AP-501-01-B",
+  "integration_id": "AP-501-01-C",
+  "status": "independently_reviewed",
+  "pa03_gpu_status": "blocked_pa03_workstation_gpu",
+  "logical_write_set": [
+    "prototypes/benchmarks/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-501-01/"
+  ],
+  "execution_baseline": "072003f8b47884664747b148bd3fed95ce830cfa",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "072003f8b47884664747b148bd3fed95ce830cfa",
+    "adapter_path": "prototypes/benchmarks/verify-ap-501-01-workloads.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/benchmarks/verify-ap-501-01-workloads.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 240000,
+    "input_hashes": {
+      "prototypes/benchmarks/wf-perf-bench/Cargo.toml": "b6df33eb71f92cc9d2a9aef048b79496283d5e19e66eedc162b1d593ea00f627",
+      "prototypes/benchmarks/wf-perf-bench/Cargo.lock": "baca667965f93bf77415cdd788506d21cb9f21e1e618e9f6b857f5503d618679",
+      "prototypes/benchmarks/wf-perf-bench/src/lib.rs": "bc6f2b0a96d277d3f957acde688a123f929890481f0e757c9d6783c27273b9d4",
+      "prototypes/benchmarks/wf-perf-bench/src/main.rs": "9e9d0d476c99f712c6dc05f660684869eb981cc33048682b6c240d72789ca6ee",
+      "prototypes/benchmarks/wf-perf-bench/src/workloads.rs": "3ba712f73f107d2a3a143945ff4a4689b639381e39ca92eecead940606037759",
+      "prototypes/benchmarks/wf-perf-bench/src/soak.rs": "b2c9c2e1800b946215b37793e7783da17a723e092d77d1929a2dbd05d37d164a",
+      "prototypes/benchmarks/wf-perf-bench/src/placement.rs": "262f6c1ff685dcb4036f7406bf1a940cf81db3dcf910214f8101022f61d59f6b",
+      "prototypes/benchmarks/wf-gpu-bench/Cargo.toml": "cded8d578bab42c601a3b3308ef8f16a01e5a7012230ab415919fe811ce1a12c",
+      "prototypes/benchmarks/wf-gpu-bench/Cargo.lock": "3b96e0996a28713f9c38c1565647014889215174e3027e4db5488f8e9cdf30a2",
+      "prototypes/benchmarks/wf-gpu-bench/src/main.rs": "dd11b9b75d2c87a3d8f01f55c1fc3ba1819adc1f77701b84d047d59b62dbc6cd",
+      "prototypes/benchmarks/run-workstation-gpu-bench.mjs": "943b8968cb03f515a60878e7c49daaa6c4c2fc30e41107ff2ab5b6a1273e5daa",
+      "prototypes/benchmarks/run-d37-cmsp-probe.mjs": "ffb198df666ae22513441282b5e22884056c85701a88f6a81710f58a229f9c10",
+      "prototypes/benchmarks/run-pot06-network-comparator.mjs": "01eb8f6ae82cef4eeb7ed05ea97b36a8d93b7d26c38303bddb6f8210de1bd936",
+      "prototypes/benchmarks/pot06-workload-matrix.v1.0.json": "54313438fe9bb74a6fa38652a97328008c9b1c5e859a3cfa47eee5bfe7595e68",
+      "prototypes/benchmarks/pot06-server-soak-3x600s.v1.0.json": "71feb21a7627c2ff253e823e1152d9b849fd82cdc80abfa9d62e7e2b4229482d",
+      "prototypes/benchmarks/d17-placement-comparison.v1.0.json": "f828ea6116f1e6ac969f81a36c04391bce0c3b19041d913ed9a1c46d10a673cf",
+      "prototypes/benchmarks/gpu-bench-vm-smoke.v1.0.json": "0957cc0ce06adaf265967fa6f0ac84106f806abf710ab6832a55a158574cf948",
+      "prototypes/benchmarks/gpu-bench-vm-smoke.png": "87d3d6174d8870fa5432670e60fbad8251a744beb32f518c80e85207e36d7d33",
+      "prototypes/benchmarks/d37-cmsp-comparison.v1.0.json": "c44eabe7d19fb1bfe83824a030c47cf0b5e90b5dcd75f3a08bc029220b3d497c",
+      "prototypes/benchmarks/pot06-network-comparator.v1.0.json": "a953b888a4b8681f033a0fccc6f5071bcd8b10ad51eaf7d5037c0e61ddade0b1",
+      "prototypes/benchmarks/verify-ap-501-01-workloads.mjs": "0e0e80d93ee8a23d3d274d2b220b19a06c3c0b914c50b9686754f0c23631d717"
+    },
+    "expected_positive": "GAP-CLOSURE-M4 valid, zero FORBIDDEN_RE in wf-perf-bench, 15-cell workload matrix + genuine 60s warmup & 3x600s soak (WAL recovery verified, 0 dropped critical txs), D-17 determinism match, PA-03 GPU VM smoke quarantined (hardware_gpu_verified=false), D-37 CMSP pinned tests 3/3 PASS, POT-06 real/synthetic network strictly separated, 11 M5+ decisions unselected, 8/8 negative controls",
+    "expected_negative": "8/8 injected negative controls rejected with exact semantic reason codes"
+  },
+  "summary": {
+    "workload_cells": 15,
+    "matrix_worst_p95_ms": 11.835,
+    "matrix_worst_p99_ms": 13.798,
+    "soak_runs": 3,
+    "soak_worst_p95_ms": 0.937,
+    "soak_worst_p99_ms": 8.595,
+    "soak_total_critical_txs_dropped": 0,
+    "gpu_vm_smoke_renderer_class": "vm_software_rasterizer",
+    "gpu_vm_smoke_hardware_verified": false,
+    "d37_cmsp_pin": "c60bb2d483738840587ca0fba80877f580516742",
+    "negative_controls_passed": "8/8"
+  },
+  "independent_review": {
+    "reviewer_conversation_id": "58de7f276212404e35ca70ae191a6b61",
+    "review_receipt_path": "evidence/architecture-planning/AP-501-01/review-receipt.v1.0.json",
+    "verdict": "independently_reviewed"
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}

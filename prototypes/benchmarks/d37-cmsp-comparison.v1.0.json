@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "decision_id": "D-37",
+  "work_package": "WP-501",
+  "slice_id": "AP-501-01",
+  "selection_status": "candidate_evidence_unselected_until_G_M5",
+  "timestamp_utc": "2026-12-22T14:40:11.703Z",
+  "cmsp_repo": "https://github.com/MrWizard94-Compile/Composable-Modularized-Software-Platform.git",
+  "cmsp_pinned_commit": "c60bb2d483738840587ca0fba80877f580516742",
+  "cmsp_observed_head": "c60bb2d483738840587ca0fba80877f580516742",
+  "node_version": "v22.23.5",
+  "cmsp_facts": {
+    "package_name": "composable-modularized-software-platform",
+    "package_version": "0.5.0",
+    "engines_node": ">=22",
+    "license_file_present": true,
+    "package_license": null,
+    "cargo_toml_count": 5,
+    "rust_source_count": 4,
+    "godot_project_count": 0,
+    "provides_3d_engine_or_udp_runtime": false
+  },
+  "unit_test_results": [
+    {
+      "test": "semver.test.ts",
+      "path": "src/foundations/semver.test.ts",
+      "found": true,
+      "passed": true,
+      "exit_code": 0,
+      "summary": "  duration_ms: 3.491573 |   type: 'suite' |   ... | 1..1 | # tests 1 | # suites 1 | # pass 1 | # fail 0 | # cancelled 0 | # skipped 0 | # todo 0 | # duration_ms 461.174955"
+    },
+    {
+      "test": "host.test.ts",
+      "path": "src/foundations/host.test.ts",
+      "found": true,
+      "passed": true,
+      "exit_code": 0,
+      "summary": "  duration_ms: 80.305003 |   type: 'suite' |   ... | 1..3 | # tests 33 | # suites 3 | # pass 33 | # fail 0 | # cancelled 0 | # skipped 0 | # todo 0 | # duration_ms 1006.016891"
+    },
+    {
+      "test": "event-replay.test.ts",
+      "path": "src/foundations/event-replay.test.ts",
+      "found": true,
+      "passed": true,
+      "exit_code": 0,
+      "summary": "  duration_ms: 0.943358 |   type: 'test' |   ... | 1..4 | # tests 4 | # suites 0 | # pass 4 | # fail 0 | # cancelled 0 | # skipped 0 | # todo 0 | # duration_ms 212.987375"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "STANDALONE",
+      "description": "Wild Fusion builds pure Rust/engine-native modular crates with zero runtime dependency on Node/TS CMSP host.",
+      "runtime_bridge_overhead": "none",
+      "windows_js_before_lease_risk": "none",
+      "unmitigated_boundary_violations": 0,
+      "dependency_coupling": "minimal"
+    },
+    {
+      "id": "ISOLATED",
+      "description": "Optional out-of-process CMSP tool/orchestration adapter isolated behind versioned JSON IPC (never in 30 Hz sim loop).",
+      "runtime_bridge_overhead": "ipc_boundary_only_outside_tick_loop",
+      "windows_js_before_lease_risk": "isolated_to_optional_tooling",
+      "unmitigated_boundary_violations": 0,
+      "dependency_coupling": "moderate"
+    },
+    {
+      "id": "FULL",
+      "description": "Embed CMSP TS/Wasm host directly inside Wild Fusion runtime for simulation/composition.",
+      "runtime_bridge_overhead": "high_cross_runtime_bridge_in_tick_loop",
+      "windows_js_before_lease_risk": "high_windows_blocks_js_before_lease_and_no_3d_udp",
+      "unmitigated_boundary_violations": 1,
+      "dependency_coupling": "high_cross_language"
+    }
+  ],
+  "external_spend_usd": 0,
+  "report_digest_sha256": "c14575c18a74e752c58b8114c6b28ae08f5f3a67c51d969c3d40fe2bf33fc5b2"
+}

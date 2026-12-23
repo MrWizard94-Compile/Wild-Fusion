@@ -1,0 +1,19 @@
+[package]
+name = "wf-gpu-bench"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[[bin]]
+name = "wf-gpu-bench"
+path = "src/main.rs"
+
+[dependencies]
+bevy = { version = "0.20.1", default-features = false, features = [
+  "3d",
+  "png",
+] }
+gltf = "1.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
