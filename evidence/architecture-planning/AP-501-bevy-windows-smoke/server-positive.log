@@ -1,0 +1,1 @@
+{"engine":"BEVY","bevy_version":"0.20.1","renderer_initialized":false,"gpu_initialized":false,"ticks":30,"bay_nodes":6,"smelter_sockets":3,"collision_blocked":true,"raycast_hit":"LOD0_smelter","status":"ok"}

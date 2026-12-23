@@ -1,0 +1,143 @@
+{
+  "exe_sha256": "6e59e6aad8178e4999ae013a03f353c740ae7dcaf834207affa02f98c3a2821e",
+  "cases": [
+    {
+      "test": "positive",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "test": "collision-negative",
+      "exit": 5,
+      "expected": 5
+    },
+    {
+      "test": "asset-negative",
+      "exit": 3,
+      "expected": 3
+    }
+  ],
+  "screenshot": {
+    "dimensions": [
+      800,
+      480
+    ],
+    "unique_rgb": 166,
+    "sha256": "3901d768f67a4b391590b896f9bf17fc498cfd72b06052f68440bb7cc2459b20"
+  },
+  "schema_version": "1.0",
+  "baseline": "7d2f76ea049e9dabe3d4f43acc32e3a21c38d1db",
+  "status": "bounded_windows_build_and_smoke_pass_with_inherited_warning",
+  "toolchain": "rustc 1.97.1",
+  "build_profile": "release locked",
+  "build_attempts": [
+    {
+      "result": "failure",
+      "cause": "incomplete extracted local cache dasp_sample 0.11.0; no source targets"
+    },
+    {
+      "result": "success",
+      "elapsed_reported": "10m 01s",
+      "cause_resolution": "used normal Cargo cache/downloads, no product/lock change"
+    }
+  ],
+  "server": {
+    "sha256": "adef1e1dbc10f0314cd5bc061d88ad1fd02ca6d171363d329aa9171ca78d5b48",
+    "cases": [
+      {
+        "case": "positive",
+        "exit": 0
+      },
+      {
+        "case": "disable collision",
+        "exit": 5
+      },
+      {
+        "case": "missing asset",
+        "exit": 3
+      }
+    ]
+  },
+  "actual_adapter": {
+    "name": "NVIDIA GeForce GTX 1660 Ti",
+    "driver": "621.47",
+    "device_type": "DiscreteGpu",
+    "backend": "Vulkan"
+  },
+  "known_limitations": [
+    "historical client stdout hardcodes software renderer; actual Bevy adapter log is authoritative for this observation",
+    "historical client can treat timeout as loaded; screenshot visibly contains greybox geometry but does not establish recursive asset readiness",
+    "existing Bevy client emits a Tonemapping::None with DebandDither enabled warning; inherited, production closure open",
+    "client camera/collision scripted; no interactive or multiplayer integration, no D-01 acceptance",
+    "only workstation build and smoke; no comparable alternative engine or clean engine CI yet"
+  ],
+  "source_sha256": {
+    "prototypes/engine/bevy-comparator/Cargo.toml": "74d6c706770d6fcabaa6cafbef1ffaac5a20bf694309359fe1fba2786d8e169d",
+    "prototypes/engine/bevy-comparator/Cargo.lock": "79476509211554c4bcf97b86ef49c0bffae6241362a71bc0ea236d21ad9ff6db",
+    "prototypes/engine/bevy-comparator/server/Cargo.toml": "97e74241a96608266a62d70ec35db8ef6467b19dc88480dfde3fd9e0a1f0e273",
+    "prototypes/engine/bevy-comparator/client/Cargo.toml": "c7a62c82dab62f706a91932abb14a23b20e7afc1da6d1fc2fc40d125cacdd7da",
+    "prototypes/engine/bevy-comparator/server/src/main.rs": "7d322dddf6e843d021c0b548fd6631e02f977d3ed03eba264d618787a11a9221",
+    "prototypes/engine/bevy-comparator/client/src/main.rs": "be96340204892936436c2b5528fce82055ecfac0b7e1760e8f7419f3c7559d57",
+    "prototypes/assets/exports/machine_smelter.glb": "de0aae4ee7b18fb3c9b5e3eadd92da0a47b6c3ff97685ae69247fd8df28cc5ab",
+    "prototypes/assets/exports/modular_bay.glb": "1eaefc58a40dbfeb57aaa941187f555ab2cb0f25d012478bead8b1e92859c78b",
+    "prototypes/assets/exports/worker_rig.glb": "ec4ee62f536ab15caed0a713f55a5dce2bcb526ac4481a878fd03bb06ea953fe"
+  },
+  "logs": {
+    "first-build.log": {
+      "raw_sha256": "e41965874dfe7977d94b1f86c3e6ed8a46dc8b8dcd4befe520288d0d6ff9a62b",
+      "published_sha256": "db0476805edd656c660ae1fbb0bc4efa412a4d16f694d639f34ba083a32e7220",
+      "transform": "private paths removed; LF"
+    },
+    "second-build.log": {
+      "raw_sha256": "42078f24ade7d16581b7c796650794127d09b2c99a51ca6db834920a2d3c4786",
+      "published_sha256": "b09ba8de9fbfe4de82e2aab58c2edc7da17a65ef6b58b4649e42d098264716a4",
+      "transform": "private paths removed; LF"
+    },
+    "server-asset-negative.log": {
+      "raw_sha256": "9d6e22bc37c509566b790002d0d70a4763e350a906633dd8f687f2780d5ce82f",
+      "published_sha256": "67ff852bb119659fce3a9c0bc1d43607a4753abed2b1e950d8259aaaaee6f911",
+      "transform": "private paths removed; LF"
+    },
+    "server-collision-negative.log": {
+      "raw_sha256": "9b43f8e8d652176a9bea773f7e1739c7bd7f3d719ad167b3ee7dbfe40c3bce25",
+      "published_sha256": "77dd64b91b7b4cb2a494801c9af4bda1c47d070f76704557caa5c6276e9c824b",
+      "transform": "private paths removed; LF"
+    },
+    "server-positive.log": {
+      "raw_sha256": "3436b125e01f1df4be2242e4ea5571e7c4fe7e7a866e1594f1b683224f707b4e",
+      "published_sha256": "e509883300191e9a1553a6eb8783ff66750f4ca841c16b377caeb0aed397f762",
+      "transform": "private paths removed; LF"
+    },
+    "client-asset-negative.stderr.log": {
+      "raw_sha256": "bc93c36b7a1c3324c56e32bc5d09eddc8ddb72317dcad956bc19f2dfedd4c895",
+      "published_sha256": "4170e3c0e4cf200d1a6c39304e4d5dbd5c68cc676da92217aab2aa3dba730b06",
+      "transform": "private paths removed; LF"
+    },
+    "client-asset-negative.stdout.log": {
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transform": "private paths removed; LF"
+    },
+    "client-collision-negative.stderr.log": {
+      "raw_sha256": "5530489292065f85b664b67ff6a332a2c944d11b6c88420a5de900d66ac3474d",
+      "published_sha256": "5530489292065f85b664b67ff6a332a2c944d11b6c88420a5de900d66ac3474d",
+      "transform": "private paths removed; LF"
+    },
+    "client-collision-negative.stdout.log": {
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transform": "private paths removed; LF"
+    },
+    "client-positive.stderr.log": {
+      "raw_sha256": "3776a05014d590ee10305fe40c8186d2b4472c09973b2d4fa7c915e9614df51b",
+      "published_sha256": "3776a05014d590ee10305fe40c8186d2b4472c09973b2d4fa7c915e9614df51b",
+      "transform": "private paths removed; LF"
+    },
+    "client-positive.stdout.log": {
+      "raw_sha256": "986d32df44848bace14db21430781237b8c9edd903adb0a81281abeef4d62da1",
+      "published_sha256": "986d32df44848bace14db21430781237b8c9edd903adb0a81281abeef4d62da1",
+      "transform": "private paths removed; LF"
+    }
+  },
+  "external_spend_usd": 0
+}
