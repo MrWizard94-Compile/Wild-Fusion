@@ -1,0 +1,323 @@
+RUN: rustc +1.97.1 -Vv
+rustc 1.97.1 (8bab26f4f 2026-07-14)
+binary: rustc
+commit-hash: 8bab26f4f68e0e26f0bb7960be334d5b520ea452
+commit-date: 2026-07-14
+host: x86_64-pc-windows-msvc
+release: 1.97.1
+LLVM version: 22.1.6
+RUN: cargo +1.97.1 test --locked --manifest-path [CHECKOUT]\prototypes\content\wf-content-core\Cargo.toml
+   Compiling version_check v0.9.5
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling typenum v1.20.1
+   Compiling unicode-ident v1.0.27
+   Compiling serde_core v1.0.230
+   Compiling zmij v1.0.23
+   Compiling serde_json v1.0.157
+   Compiling serde v1.0.230
+   Compiling generic-array v0.14.7
+   Compiling itoa v1.0.19
+   Compiling cfg-if v1.0.5
+   Compiling memchr v2.8.4
+   Compiling cpufeatures v0.2.17
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling digest v0.10.7
+   Compiling syn v3.0.10
+   Compiling sha2 v0.10.9
+   Compiling serde_derive v1.0.230
+   Compiling wf-content-core v0.1.0 ([CHECKOUT]\prototypes\content\wf-content-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 24.34s
+     Running unittests src\lib.rs ([TEMP-RUN]\target\debug\deps\wf_content_core-73519dfd2707d71c.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main.rs ([TEMP-RUN]\target\debug\deps\content_cli-83e68862922f712f.exe)
+
+running 4 tests
+test tests::rc_r100_positive_and_negative_controls ... ok
+test tests::compiled_pack_roundtrip_and_tamper_reject ... ok
+test tests::canonical_and_legacy_share_sha256 ... ok
+test tests::inventory_matrix_and_10k_fuzz_conserve ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.42s
+
+   Doc-tests wf_content_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+RUN: cargo +1.97.1 test --locked --manifest-path [CHECKOUT]\prototypes\authority\wf-authority-core\Cargo.toml
+   Compiling wf-authority-core v0.1.0 ([CHECKOUT]\prototypes\authority\wf-authority-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 6.01s
+     Running unittests src\lib.rs ([TEMP-RUN]\target\debug\deps\wf_authority_core-288055bb3929ca29.exe)
+
+running 6 tests
+test tests::competing_seven_plus_seven_on_stock_ten_and_overdeposit_denial ... ok
+test tests::duplicate_same_payload_replays_exact_receipt ... ok
+test tests::ledger_rollback_take_deposit_and_duplicate_reservation_guards ... ok
+test tests::reused_id_changed_payload_denies_without_mutation ... ok
+test tests::revoked_visitor_range_revision_and_forged_token_zero_mutation ... ok
+test tests::extended_envelope_denials_and_200_op_unclamped_fuzz_conserve_stock ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running unittests src\bin\authority_cli.rs ([TEMP-RUN]\target\debug\deps\authority_cli-716e05a965fdc711.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wf_authority_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+RUN: cargo +1.97.1 test --locked --manifest-path [CHECKOUT]\prototypes\industry\wf-industry-core\Cargo.toml
+   Compiling wf-content-core v0.1.0 ([CHECKOUT]\prototypes\content\wf-content-core)
+   Compiling wf-industry-core v0.1.0 ([CHECKOUT]\prototypes\industry\wf-industry-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 10.91s
+     Running unittests src\lib.rs ([TEMP-RUN]\target\debug\deps\wf_industry_core-d80bb614de3b4432.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main.rs ([TEMP-RUN]\target\debug\deps\industry_cli-1aa799d2ff3ecaba.exe)
+
+running 2 tests
+test tests::machine_matrix_and_negatives ... ok
+test tests::belts_and_pot03 ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+   Doc-tests wf_industry_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+RUN: cargo +1.97.1 test --locked --manifest-path [CHECKOUT]\prototypes\power\wf-power-core\Cargo.toml
+   Compiling wf-power-core v0.1.0 ([CHECKOUT]\prototypes\power\wf-power-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.36s
+     Running unittests src\lib.rs ([TEMP-RUN]\target\debug\deps\wf_power_core-9740ec7066c4884d.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main.rs ([TEMP-RUN]\target\debug\deps\power_cli-8729ac7c9484f85f.exe)
+
+running 2 tests
+test tests::fuel_matrix_and_negatives ... ok
+test tests::topology_and_shedding_invariants ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+   Doc-tests wf_power_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+RUN: cargo +1.97.1 test --locked --manifest-path [CHECKOUT]\prototypes\world\wf-world-core\Cargo.toml
+   Compiling wf-world-core v0.1.0 ([CHECKOUT]\prototypes\world\wf-world-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 8.35s
+     Running unittests src\lib.rs ([TEMP-RUN]\target\debug\deps\wf_world_core-6621438089411962.exe)
+
+running 3 tests
+test tests::lifecycle_prevents_dual_load_and_silent_reroll ... ok
+test tests::seam_heights_are_load_order_independent ... ok
+test tests::terrain_and_pot04_pass_invariants ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.81s
+
+     Running unittests src\main.rs ([TEMP-RUN]\target\debug\deps\world_cli-8d5b58063964599a.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wf_world_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+RUN: cargo +1.97.1 test --locked --manifest-path [CHECKOUT]\prototypes\persistence\wf-persistence-core\Cargo.toml
+   Compiling wf-power-core v0.1.0 ([CHECKOUT]\prototypes\power\wf-power-core)
+   Compiling wf-industry-core v0.1.0 ([CHECKOUT]\prototypes\industry\wf-industry-core)
+   Compiling wf-authority-core v0.1.0 ([CHECKOUT]\prototypes\authority\wf-authority-core)
+   Compiling wf-persistence-core v0.1.0 ([CHECKOUT]\prototypes\persistence\wf-persistence-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 11.37s
+     Running unittests src\lib.rs ([TEMP-RUN]\target\debug\deps\wf_persistence_core-41ce1e2a03d12125.exe)
+
+running 4 tests
+test tests::duplicate_tx_idempotent_and_payload_mismatch_rejected ... ok
+test tests::torn_tail_discarded_and_mid_journal_corrupt_refused ... ok
+test tests::wal_payload_value_mutation_and_deleted_first_frame_rejected ... ok
+test tests::backup_restore_and_failed_migration_preserve_original ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.28s
+
+     Running unittests src\main.rs ([TEMP-RUN]\target\debug\deps\persistence_cli-7e20cbaf8dc1bf6f.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wf_persistence_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+RUN: cargo +1.97.1 test --locked --manifest-path [CHECKOUT]\prototypes\handoff\wf-handoff-core\Cargo.toml
+   Compiling wf-persistence-core v0.1.0 ([CHECKOUT]\prototypes\persistence\wf-persistence-core)
+   Compiling wf-world-core v0.1.0 ([CHECKOUT]\prototypes\world\wf-world-core)
+   Compiling wf-handoff-core v0.1.0 ([CHECKOUT]\prototypes\handoff\wf-handoff-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 9.83s
+     Running unittests src\lib.rs ([TEMP-RUN]\target\debug\deps\wf_handoff_core-fa353194230fd985.exe)
+
+running 3 tests
+test tests::dormant_comparator_conserves_and_rejects_bad_windows ... ok
+test tests::authority_guards_dormant_and_monotonic_epoch_across_restart ... ok
+test tests::escrow_crash_recovery_conserves_items ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.56s
+
+     Running unittests src\main.rs ([TEMP-RUN]\target\debug\deps\handoff_cli-a7492b6202b5b321.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wf_handoff_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+RUN: cargo +1.97.1 test --locked --manifest-path [CHECKOUT]\evidence\gates\M3\wf-m3-integration\Cargo.toml
+   Compiling wf-m3-integration v0.1.0 ([CHECKOUT]\evidence\gates\M3\wf-m3-integration)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.95s
+     Running unittests src\main.rs ([TEMP-RUN]\target\debug\deps\m3_integration_cli-4e50c6b95a4ed5cc.exe)
+
+running 1 test
+test tests::integrated_m3_chain_and_faults_pass ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+RUN: cargo +1.97.1 test --locked --manifest-path [CHECKOUT]\evidence\gates\M4\wf-m4-integration\Cargo.toml
+   Compiling wf-handoff-core v0.1.0 ([CHECKOUT]\prototypes\handoff\wf-handoff-core)
+   Compiling wf-m4-integration v0.1.0 ([CHECKOUT]\evidence\gates\M4\wf-m4-integration)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.89s
+     Running unittests src\main.rs ([TEMP-RUN]\target\debug\deps\m4_integration_cli-bee9a79120059461.exe)
+
+running 1 test
+test tests::integrated_seven_crate_workflow_passes ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.32s
+
+RUN: cargo +1.97.1 test --locked --manifest-path [CHECKOUT]\production\hardening\wf-domain-hardened\Cargo.toml
+   Compiling wf-domain-hardened v0.1.0 ([CHECKOUT]\production\hardening\wf-domain-hardened)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 6.04s
+     Running unittests src\lib.rs ([TEMP-RUN]\target\debug\deps\wf_domain_hardened-ebba79b56d023c86.exe)
+
+running 6 tests
+test tests::telemetry_blocks_spoofed_player_id_and_revoked_session ... ok
+test tests::authority_transition_matrix_no_p1_handoff_dupload_and_lock ... ok
+test tests::dormant_distinct_reduced_scheduled_remainders_and_computed_conservation ... ok
+test tests::escrow_wal_replay_recovers_all_seven_crash_points_and_length_prefix_seal ... ok
+test tests::terrain_cumulative_edit_cap_and_seam_sync ... ok
+test tests::coupled_seven_crate_workflow_passes ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.18s
+
+     Running unittests src\main.rs ([TEMP-RUN]\target\debug\deps\hardened_cli-52050faabfa4e283.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wf_domain_hardened
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+RUN: cargo +1.97.1 test --locked --manifest-path [CHECKOUT]\prototypes\benchmarks\wf-perf-bench\Cargo.toml
+   Compiling wf-domain-hardened v0.1.0 ([CHECKOUT]\production\hardening\wf-domain-hardened)
+   Compiling wf-perf-bench v0.1.0 ([CHECKOUT]\prototypes\benchmarks\wf-perf-bench)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 8.32s
+     Running unittests src\lib.rs ([TEMP-RUN]\target\debug\deps\wf_perf_bench-724478be40bd53a7.exe)
+
+running 1 test
+test tests::matrix_and_placement_and_mini_soak_work ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.53s
+
+     Running unittests src\main.rs ([TEMP-RUN]\target\debug\deps\wf_perf_bench-5f22b368b9f6d28e.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wf_perf_bench
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+RUN: cargo +1.97.1 build --locked --manifest-path [CHECKOUT]\production\hardening\wf-domain-hardened\Cargo.toml --bin hardened_cli
+   Compiling wf-domain-hardened v0.1.0 ([CHECKOUT]\production\hardening\wf-domain-hardened)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2.55s
+RUN: [TEMP-RUN]\target\debug\hardened_cli.exe coupled [CHECKOUT]\prototypes\content\fp-catalog.v1.0.json [TEMP-RUN]\coupled
+{
+  "schema_version": "1.0",
+  "canonical_catalog_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+  "telemetry_spoof_denied": true,
+  "telemetry_owner_allowed": true,
+  "mechanical_parts_produced": 2,
+  "inventory_conserved": true,
+  "persisted_parts_recovered": 2,
+  "escrow_item_id": "component.mechanical_parts",
+  "escrow_qty_transferred": 2,
+  "escrow_conserved": true,
+  "escrow_orphaned": false,
+  "authority_e1": 1,
+  "authority_e2": 2,
+  "authority_e3_after_restart": 3,
+  "authority_p1_denied": true,
+  "authority_handoff_dupload_denied": true,
+  "cross_process_lock_denied": true,
+  "cumulative_edit_cap_rejected": true,
+  "terrain_seam_mismatches": 0,
+  "dormant_distinct_steps_at_86400": true,
+  "all_invariants_passed": true,
+  "report_digest_sha256": "bc502e3b212c36d07d365a73d53f6fcc25ead80285f798b9ce614b62730e0663"
+}
+
+CHILD: KILL_NOW
+FORCED_PROCESS_TERMINATION: between_wal_and_state_write_prep 1
+RUN: [TEMP-RUN]\target\debug\hardened_cli.exe recover-escrow [TEMP-RUN]\between_wal_and_state_write_prep 20
+{"tx_id":"tx:hardened:001","item_id":"resource.iron_ore","final_state":"aborted","source_qty":20,"dest_qty":0,"escrow_qty":0,"total_items":20,"orphaned_escrow":false,"double_settlement":false,"conserved":true,"wal_frames_verified":1,"wal_frames_replayed":1,"state_sha256":"ea1558487fce100a6ec50b8a98df85250012cc71c89327b39d0cc52d822164ec"}
+
+RUN: [TEMP-RUN]\target\debug\hardened_cli.exe recover-escrow [TEMP-RUN]\between_wal_and_state_write_prep 20
+{"tx_id":"tx:hardened:001","item_id":"resource.iron_ore","final_state":"aborted","source_qty":20,"dest_qty":0,"escrow_qty":0,"total_items":20,"orphaned_escrow":false,"double_settlement":false,"conserved":true,"wal_frames_verified":2,"wal_frames_replayed":0,"state_sha256":"ea1558487fce100a6ec50b8a98df85250012cc71c89327b39d0cc52d822164ec"}
+
+Traceback (most recent call last):
+  File "[CHECKOUT]\prototypes\test-harness\runtime-regression.py", line 127, in <module>
+    main()
+  File "[CHECKOUT]\prototypes\test-harness\runtime-regression.py", line 112, in main
+    crash_recover(binary, work, item)
+  File "[CHECKOUT]\prototypes\test-harness\runtime-regression.py", line 85, in crash_recover
+    require(row[key] == expected[key], f"{point}: {key} differs")
+  File "[CHECKOUT]\prototypes\test-harness\runtime-regression.py", line 34, in require
+    raise RuntimeError(label)
+RuntimeError: between_wal_and_state_write_prep: wal_frames_verified differs

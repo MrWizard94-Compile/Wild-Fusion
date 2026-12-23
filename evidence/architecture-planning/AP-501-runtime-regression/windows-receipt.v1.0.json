@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "baseline": "12c208b30e6ede5647fb696a44ef348abdd4cb2b",
+  "constitution": "6c4995cc6e5c786c3df5f0835832c4bac46f7868",
+  "status": "windows_domain_runtime_regression_pass",
+  "locked_manifests": 11,
+  "unit_tests_passed": 33,
+  "crash_recoveries": 3,
+  "forced_termination": "Windows process kill (not POSIX SIGKILL)",
+  "attempts": [
+    {
+      "attempt": 1,
+      "result": "harness assertion error",
+      "cause": "incorrectly expected second recovery WAL frame count to equal first; terminal recovery appends one durable frame by design; historical oracle reports first count",
+      "changed_product_or_existing_tests": false
+    },
+    {
+      "attempt": 2,
+      "result": "PASS",
+      "change": "first count exact, second count exactly first plus one, both state hashes constrained, second replay zero"
+    }
+  ],
+  "source_sha256": {
+    ".github/workflows/runtime-ci.yml": "f96c8a9485b23f8192bb27914d073e9ec4388e18e6493dbc437a6241dd483a76",
+    "prototypes/test-harness/runtime-regression.py": "d0fd2de7fde791608f78860f41ad6872eae64579e981f3c274f0f35f34e59092",
+    "prototypes/test-harness/runtime-regression.md": "7b933a12b5f7f3cedd6187acf5da07c832ef85a9be9f044b3d2cc6bbf5c51c36"
+  },
+  "raw_log_provenance": {
+    "windows-attempt-01.log": {
+      "raw_sha256": "6422f7ca37f9cccc2d74565b33098d4533d9ddc298531c05c936f87a87ed2202",
+      "published_sha256": "8c4d5878ca72760c46a069298a1cdf436f174efce323766835704dc08710f5bb",
+      "transform": "local paths redacted; UTF-8/LF"
+    },
+    "windows-attempt-02.log": {
+      "raw_sha256": "7e91d2d86112061585c4a9822ce0357d7d3f90743967a867276903525ab541b6",
+      "published_sha256": "2d54459b7ed4e2e0758a929fbcc68184ebcbb2079e1332312379acd5a23e9b18",
+      "transform": "local paths redacted; UTF-8/LF"
+    }
+  },
+  "scope": "runtime domain regression, no engine qualification, no G-M5 acceptance",
+  "github_runtime_ci": "pending publication",
+  "external_spend_usd": 0
+}
