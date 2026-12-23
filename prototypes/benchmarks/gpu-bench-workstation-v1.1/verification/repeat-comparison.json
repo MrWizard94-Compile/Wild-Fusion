@@ -1,0 +1,37 @@
+{
+  "reason": "One trailing LF normalized for git diff --check; reran to bind exact published runner bytes. Both successful datasets retained; no best-run selection. Original runner reconstructs exactly by appending one LF to current runner.",
+  "first_receipt_sha256": "4fe394e8fc41dd7d7ee3ce122ec3430d5d226f64a0a2f646cd93e92c3d9e0eb2",
+  "repeat_receipt_sha256": "ac20a707e676025b8532e8f28bef0c0be7e6187845c2012151b8e1583b9a7edc",
+  "original_runner_sha256_reconstructed": "006e46f2aa32219bb2b7707d71b987dfbd3a14ea090096675744b87fce0d7558",
+  "all_four_capture_hashes_identical": true,
+  "scene_results": [
+    {
+      "scene": "wilderness_terrace",
+      "first_p95_ms": 2.899,
+      "first_p99_ms": 3.469,
+      "repeat_p95_ms": 3.157,
+      "repeat_p99_ms": 3.464
+    },
+    {
+      "scene": "dense_factory_100",
+      "first_p95_ms": 2.874,
+      "first_p99_ms": 3.328,
+      "repeat_p95_ms": 2.892,
+      "repeat_p99_ms": 3.217
+    },
+    {
+      "scene": "dense_factory_500",
+      "first_p95_ms": 2.917,
+      "first_p99_ms": 3.652,
+      "repeat_p95_ms": 3.042,
+      "repeat_p99_ms": 3.458
+    },
+    {
+      "scene": "dense_factory_1000",
+      "first_p95_ms": 3.191,
+      "first_p99_ms": 3.327,
+      "repeat_p95_ms": 2.907,
+      "repeat_p99_ms": 3.429
+    }
+  ]
+}

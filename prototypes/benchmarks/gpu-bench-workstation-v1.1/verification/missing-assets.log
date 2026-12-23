@@ -1,0 +1,5 @@
+2026-12-23T02:07:34.397558Z  INFO bevy_diagnostic::system_information_diagnostics_plugin::internal: SystemInfo { os: "Windows 11 Home", kernel: "26300", cpu: "Intel(R) Core(TM) i7-9700 CPU @ 3.00GHz", core_count: "8", memory: "47.9 GiB" }
+2026-12-23T02:07:34.793126Z  INFO bevy_render::renderer: AdapterInfo { name: "NVIDIA GeForce GTX 1660 Ti", vendor: 4318, device: 8578, device_type: DiscreteGpu, device_pci_bus_id: "0000:01:00.0", driver: "NVIDIA", driver_info: "621.47", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }
+2026-12-23T02:07:34.893972Z  INFO bevy_pbr::cluster: GPU clustering is supported on this device.
+2026-12-23T02:07:34.894036Z  INFO bevy_render::batching::gpu_preprocessing: GPU preprocessing is fully supported on this device.
+BENCH_GLB_VALIDATION_FAILED:gltf_open_failed:"<qualification-root>\\nonexistent-assets\\machine_smelter.glb":The system cannot find the path specified. (os error 3)

@@ -1,0 +1,87 @@
+{
+  "verification/initial-original-build.log": {
+    "raw_sha256": "2283fcb829f54b9c122735e85ad3616f0eefb2a32e94d8ad0328698fc8c14292",
+    "published_sha256": "ddcbe58fc9f2ab26cfbf77dfe19e9f72c660ad5cbf69330be3071485cd5f918f",
+    "redaction": "isolated absolute workstation root and line-ending normalization only"
+  },
+  "verification/initial-original-run.log": {
+    "raw_sha256": "f8d4622c937c72730e3da8df0e8d0e0561eb1cf4dd5219a1b3f7bc5a75b41f88",
+    "published_sha256": "cc64c5c0f52074598133ce3c6d082c584595b8a1ab249357fcc86474d70618ae",
+    "redaction": "isolated absolute workstation root and line-ending normalization only"
+  },
+  "verification/initial-original-run-exit.txt": {
+    "raw_sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+    "published_sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "redaction": "isolated absolute workstation root and line-ending normalization only"
+  },
+  "verification/initial-reused-build.log": {
+    "raw_sha256": "65a7d8374ba8bcdb18c3fdb603b37b962a85516d93e9c3a57f0dd740928bd578",
+    "published_sha256": "65a7d8374ba8bcdb18c3fdb603b37b962a85516d93e9c3a57f0dd740928bd578",
+    "redaction": "isolated absolute workstation root and line-ending normalization only"
+  },
+  "verification/dependency-fetch.log": {
+    "raw_sha256": "9b03b86c34757fa97af3d0de384d2df2d18c14c7ae55e8b653fdd7612b931c26",
+    "published_sha256": "b87c8695d6c8827deb3b803d54a97ef52ea8e40d3eaf864376271b248ece3eec",
+    "redaction": "isolated absolute workstation root and line-ending normalization only"
+  },
+  "verification/corrected-run.log": {
+    "raw_sha256": "0a870c58b53905f2eca6955f09ce9761888c8ccebec7627d36eed000493187d0",
+    "published_sha256": "6e4df30091c98d3a41faa09f7ab3fa28a5dc8f60793ebe6f5eb04f31cdf9dc77",
+    "redaction": "isolated absolute workstation root and line-ending normalization only"
+  },
+  "verification/corrected-run-exit.txt": {
+    "raw_sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+    "published_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "redaction": "isolated absolute workstation root and line-ending normalization only"
+  },
+  "verification/qualified-tests.log": {
+    "raw_sha256": "188665f89e0660cfee68bd08c0b339633dce4a2ef4ab7c79c04fded4f492f62e",
+    "published_sha256": "5a1caff19893ce12e2c1e7502c2e1e86fe8d7e28a8ac5bc1ae68f10f5f4a72fe",
+    "redaction": "isolated absolute workstation root and line-ending normalization only"
+  },
+  "verification/invalid-parameters.log": {
+    "raw_sha256": "60803738d80d89a775c820db48c6afa7626f3a517574604b74301ed2c94842de",
+    "published_sha256": "f479b8cc7dceeb604327148fb927ad69c37f832ac93bdd1c4a2849a42a66d638",
+    "redaction": "isolated absolute workstation root and line-ending normalization only"
+  },
+  "verification/missing-assets.log": {
+    "raw_sha256": "b27f2e63f79ad392820757e40f4bc163eb00dc3d17f9d54747c5a1685976d4d6",
+    "published_sha256": "b641cf88b3e16cb36575d8a2a20ebdc62f64fde07ad26c42b62a7c3aa7f81049",
+    "redaction": "isolated absolute workstation root and line-ending normalization only"
+  },
+  "verification/negative-results.json": {
+    "raw_sha256": "e5cf65923258d74e2f13bcc8260037bea500d9c790513e45f604289c721ef1a4",
+    "published_sha256": "9404a060f4633504adf5e771537adbe0781cfcb4697060d313cd59e698d8b310",
+    "redaction": "isolated absolute workstation root and line-ending normalization only"
+  },
+  "verification/historical-verifier.log": {
+    "raw_sha256": "8e35f8b36b2300bffe3a5cde10012d1b2cf56f19790f03e4e9462c5e321f4529",
+    "published_sha256": "2bf4325d34be3f1bf6d09dc74f9e73d094225f738da1a0e749e87702bf84e21b",
+    "redaction": "isolated absolute workstation root and line-ending normalization only"
+  },
+  "build.log": {
+    "raw_sha256": "8616796fe25be71678c40618325e268ae37aa54786adf3af7924426fc06b39f4",
+    "published_sha256": "81d050ec3df905bf2116ee10b9e8365637336614add1359efe331b6ef45c3373",
+    "redaction": "isolated absolute workstation root and line-ending normalization only"
+  },
+  "dense_factory_100.log": {
+    "raw_sha256": "dee8b14e3de397d92a2bad5eea06c6269f5d3d4ec0360d03bb46a9bcb50310d7",
+    "published_sha256": "dee8b14e3de397d92a2bad5eea06c6269f5d3d4ec0360d03bb46a9bcb50310d7",
+    "redaction": "isolated absolute workstation root and line-ending normalization only"
+  },
+  "dense_factory_1000.log": {
+    "raw_sha256": "acd582453a1087f3977c67e1e4cabe5f84d82452d2d60a168429295857642383",
+    "published_sha256": "acd582453a1087f3977c67e1e4cabe5f84d82452d2d60a168429295857642383",
+    "redaction": "isolated absolute workstation root and line-ending normalization only"
+  },
+  "dense_factory_500.log": {
+    "raw_sha256": "035b64cea9a24b2b86ac8196ae2e570b69239fb1f4e9ae96ef22bc843d54c413",
+    "published_sha256": "035b64cea9a24b2b86ac8196ae2e570b69239fb1f4e9ae96ef22bc843d54c413",
+    "redaction": "isolated absolute workstation root and line-ending normalization only"
+  },
+  "wilderness_terrace.log": {
+    "raw_sha256": "a31548204419d63082eb8cb4d346a5d5f3487bcb1d15317aa5358059662a6e04",
+    "published_sha256": "a31548204419d63082eb8cb4d346a5d5f3487bcb1d15317aa5358059662a6e04",
+    "redaction": "isolated absolute workstation root and line-ending normalization only"
+  }
+}

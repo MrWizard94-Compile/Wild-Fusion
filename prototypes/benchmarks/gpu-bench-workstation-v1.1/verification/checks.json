@@ -1,0 +1,36 @@
+{
+  "qualification_exit": 0,
+  "unit_tests": {
+    "passed": 1,
+    "failed": 0,
+    "adapter_assertions": 6
+  },
+  "invalid_parameters_exit": 2,
+  "missing_assets_exit": 3,
+  "receipt_verifier": {
+    "status": "PASS",
+    "scenes": 4,
+    "samples": 240,
+    "negative_controls": 6
+  },
+  "historical_input_hashes": {
+    "checked": 21,
+    "mismatch": []
+  },
+  "historical_verifier_windows": {
+    "status": "inherited_not_portable",
+    "error": "cargo_tree_failed:undefined",
+    "cause": "Historical cargoEnv hard-codes Linux PATH, HOME and Cargo paths; prior Linux evidence remains unchanged."
+  },
+  "visual_review": {
+    "all_four_nonblank": true,
+    "expected_proxy_grid_visible": true,
+    "not_final_game": true
+  },
+  "initial_attempt": {
+    "exit": 1,
+    "benchmark_exit": 6,
+    "error": "GPU_BENCH_SCREENSHOT_TIMEOUT",
+    "cause": "Same Cargo package/binary identity reused original release executable; fixed by distinct package and binary name; also disabled ineffective dithering."
+  }
+}

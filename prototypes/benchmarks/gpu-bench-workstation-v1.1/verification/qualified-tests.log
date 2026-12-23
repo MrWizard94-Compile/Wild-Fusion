@@ -1,0 +1,8 @@
+   Compiling wf-gpu-bench-qualified v0.1.0 (<qualification-root>\game\prototypes\benchmarks\wf-gpu-bench-qualified)
+    Finished `release` profile [optimized] target(s) in 5.36s
+     Running unittests src\main.rs (<qualification-root>\target\release\deps\wf_gpu_bench_qualified-1a3ea95da69c569d.exe)
+
+running 1 test
+test qualification_tests::rejects_software_unknown_and_other_hardware ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

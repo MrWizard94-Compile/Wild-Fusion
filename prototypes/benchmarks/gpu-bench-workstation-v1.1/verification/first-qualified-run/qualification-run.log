@@ -1,0 +1,35 @@
+{
+  "status": "MEASURED",
+  "adapter": "NVIDIA GeForce GTX 1660 Ti",
+  "scenes": [
+    {
+      "scene": "wilderness_terrace",
+      "p50_ms": 2.722,
+      "p95_ms": 2.899,
+      "p99_ms": 3.469,
+      "max_ms": 3.469
+    },
+    {
+      "scene": "dense_factory_100",
+      "p50_ms": 2.607,
+      "p95_ms": 2.874,
+      "p99_ms": 3.328,
+      "max_ms": 3.328
+    },
+    {
+      "scene": "dense_factory_500",
+      "p50_ms": 2.68,
+      "p95_ms": 2.917,
+      "p99_ms": 3.652,
+      "max_ms": 3.652
+    },
+    {
+      "scene": "dense_factory_1000",
+      "p50_ms": 2.744,
+      "p95_ms": 3.191,
+      "p99_ms": 3.327,
+      "max_ms": 3.327
+    }
+  ],
+  "receipt_sha256": "4fe394e8fc41dd7d7ee3ce122ec3430d5d226f64a0a2f646cd93e92c3d9e0eb2"
+}

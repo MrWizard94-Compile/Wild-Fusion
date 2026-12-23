@@ -1,0 +1,12 @@
+file:///<qualification-root>/game/prototypes/benchmarks/run-workstation-gpu-bench-qualified.mjs:23
+  if (result.error || result.status !== 0) throw Error(JSON.stringify({cmd, argv, status:result.status, error:result.error?.message, stderr:result.stderr, stdout:result.stdout}));
+                                                 ^
+
+Error: {"cmd":"<qualification-root>\\target\\release\\wf-gpu-bench.exe","argv":["--assets-dir=<qualification-root>\\game\\prototypes\\assets\\exports","--scene=wilderness_terrace","--width=1920","--height=1080","--warmup=15","--frames=60","--out=<qualification-root>\\game\\prototypes\\benchmarks\\gpu-bench-workstation-v1.1\\wilderness_terrace.json","--screenshot=<qualification-root>\\game\\prototypes\\benchmarks\\gpu-bench-workstation-v1.1\\wilderness_terrace.png"],"status":6,"stderr":"2026-12-23T02:04:55.293310Z  INFO bevy_diagnostic::system_information_diagnostics_plugin::internal: SystemInfo { os: \"Windows 11 Home\", kernel: \"26300\", cpu: \"Intel(R) Core(TM) i7-9700 CPU @ 3.00GHz\", core_count: \"8\", memory: \"47.9 GiB\" }\n2026-12-23T02:04:56.026465Z  INFO bevy_render::renderer: AdapterInfo { name: \"NVIDIA GeForce GTX 1660 Ti\", vendor: 4318, device: 8578, device_type: DiscreteGpu, device_pci_bus_id: \"0000:01:00.0\", driver: \"NVIDIA\", driver_info: \"621.47\", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }\n2026-12-23T02:04:56.481842Z  INFO bevy_pbr::cluster: GPU clustering is supported on this device.\n2026-12-23T02:04:56.481888Z  INFO bevy_render::batching::gpu_preprocessing: GPU preprocessing is fully supported on this device.\n2026-12-23T02:04:56.507762Z  WARN bevy_core_pipeline::tonemapping: Camera 299v0 has `Tonemapping::None` with `DebandDither::Enabled`, so dithering has no effect. Use `Tonemapping::Linear` to keep dithering, or set `DebandDither::Disabled`.\nGPU_BENCH_SCREENSHOT_TIMEOUT\n","stdout":""}
+    at run (file:///<qualification-root>/game/prototypes/benchmarks/run-workstation-gpu-bench-qualified.mjs:23:50)
+    at file:///<qualification-root>/game/prototypes/benchmarks/run-workstation-gpu-bench-qualified.mjs:35:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:655:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v25.6.0
