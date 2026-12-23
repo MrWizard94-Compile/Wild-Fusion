@@ -1,0 +1,1 @@
+{"all_cells_within_budget":true,"cells":15,"out":"<reference-root>\\windows-pot06-matrix-01\\report.json","report_digest_sha256":"2635252058300fe9c966adfb46333521e101704202c9dfccd991d6090bc05217","status":"ok","total_critical_txs_dropped":0,"worst_p95_ms":3.677,"worst_p99_ms":5.356,"worst_workload":"1000_saveregionspike"}

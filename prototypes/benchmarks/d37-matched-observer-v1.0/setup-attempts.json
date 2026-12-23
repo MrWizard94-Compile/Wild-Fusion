@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "scope": "Pre-measurement setup failures. These are exact captured diagnostic excerpts with private absolute root replaced; no benchmark results were produced by these attempts.",
+  "attempts": [
+    {
+      "attempt": "local CMSP clone",
+      "command": "git clone --shared --no-checkout <local CMSP folder> <isolated CMSP checkout>",
+      "status": "failed",
+      "raw_excerpt": "Cloning into '<isolated CMSP checkout>'...\nfatal: '<local CMSP folder>' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists.",
+      "resolution": "Cloned canonical CMSP remote without modifying any local user checkout and detached at c60bb2d483738840587ca0fba80877f580516742."
+    },
+    {
+      "attempt": "syntax check after first file-generation normalization",
+      "command": "node --check run-d37-matched.mjs; node --check d37-cmsp-worker.mjs",
+      "status": "failed_checks",
+      "raw_excerpt": "<WF_ROOT>\\prototypes\\benchmarks\\run-d37-matched.mjs:97\n\\n\n^\n\nSyntaxError: Invalid or unexpected token\n    at checkSyntax (node:internal/main/check_syntax:72:5)\n\nNode.js v25.6.0\n<WF_ROOT>\\prototypes\\benchmarks\\d37-cmsp-worker.mjs:27\n\\n\n^\n\nSyntaxError: Invalid or unexpected token\n    at checkSyntax (node:internal/main/check_syntax:72:5)\n\nNode.js v25.6.0",
+      "resolution": "Removed literal backslash-n created by normalization; ran syntax checks with explicit exit checks, rustfmt, smoke then balanced measured trial. No executed sample discarded."
+    }
+  ],
+  "successful_runtime_attempts": [
+    "smoke.json",
+    "measured.json"
+  ],
+  "notes": "The local clone command's exact process exit was not captured separately. Both failed syntax checks and the clone failure preceded every timed trial. No executed samples omitted."
+}

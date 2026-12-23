@@ -1,0 +1,12 @@
+{
+  "perf-test.log": {
+    "raw_sha256": "0f6e03eea4376d4c7bf78b20ae1b43fb5df44d6edcd5e175dc63913dd14d47ab",
+    "published_sha256": "4a9ecca0195021a69a03a751d4a2a4803ccf2637513b851f3b5cf28dafaaf177",
+    "transform": "private root redaction and LF"
+  },
+  "perf-build.log": {
+    "raw_sha256": "618e0fd114d29e474bdfcb7b65745144d40f48096808d41084a59a24a2bb93f0",
+    "published_sha256": "944a55d4a84ecafc357ee269d2c6f34d0b0d0f720102c03601ece3ce62abddfd",
+    "transform": "private root redaction and LF"
+  }
+}

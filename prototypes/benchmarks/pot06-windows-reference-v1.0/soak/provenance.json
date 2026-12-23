@@ -1,0 +1,27 @@
+{
+  "report.json": {
+    "raw_sha256": "8380ec4c4676671c678d6b4e56dc91b026c32398ffa8136db3a49635a7132e00",
+    "published_sha256": "8380ec4c4676671c678d6b4e56dc91b026c32398ffa8136db3a49635a7132e00",
+    "transform": "none"
+  },
+  "external-telemetry.json": {
+    "raw_sha256": "39cc4aefe34ef2c7c7a70e74503b687bb1f8ecc51edacdb93f7ce338d11b8492",
+    "published_sha256": "39cc4aefe34ef2c7c7a70e74503b687bb1f8ecc51edacdb93f7ce338d11b8492",
+    "transform": "none"
+  },
+  "stdout.log": {
+    "raw_sha256": "f235090f2a3ddb3c2c3ca4913f648d75f5af85c0414f88d61be6157a60893693",
+    "published_sha256": "680317fa9893b813b9ee38e8cbb6889863485449789d64d838d5e816abdd88e8",
+    "transform": "root redaction/newline normalization"
+  },
+  "stderr.log": {
+    "raw_sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "transform": "root redaction/newline normalization"
+  },
+  "done.txt": {
+    "raw_sha256": "14504df97d6039e90af53b9144a5121b8eb45b050b7c8d26634c5acfbae9324e",
+    "published_sha256": "14504df97d6039e90af53b9144a5121b8eb45b050b7c8d26634c5acfbae9324e",
+    "transform": "none"
+  }
+}

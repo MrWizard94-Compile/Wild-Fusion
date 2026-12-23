@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-501",
+  "slice": "AP-501-02",
+  "status": "independently_reviewed_bounded_candidate_not_gate_acceptance",
+  "base_head": "15baba7d014937fa9feb4f853ddc64fbd8a64b07",
+  "work_scope": "Actual Windows reference factory matrix/soak and bounded D-37 observer comparison, not whole-world integration",
+  "review_roles": {
+    "windows_reference": "Distinct CMSP observer work agent, independent of Windows reference author",
+    "d37_observer": "Merlin integrator, distinct from D-37 observer author"
+  },
+  "recorded_timestamp_utc": "2026-12-23T14:28:28.380029+00:00",
+  "candidate_sha256": {
+    "prototypes/benchmarks/d37-cmsp-worker.mjs": "0caeb488f67b184ed10a23b3a83aa00a6c6d5cdaf8f6568d64a6d3d7a2e3b991",
+    "prototypes/benchmarks/d37-matched-observer-v1.0/README.md": "484c51724f93e8d5e89df8839289d9d82873e12a81b36a3430b69c2dcc5a4ec9",
+    "prototypes/benchmarks/d37-matched-observer-v1.0/measured.json": "daf0690680329a3adcf7c2cc5d337f60b0d9d51811ecc9370d1e9d8b7294053f",
+    "prototypes/benchmarks/d37-matched-observer-v1.0/setup-attempts.json": "1ccb6332c82adf63d7ab7f46d82b6e2f32657efdecf5e9c9e1e2bb6f2c463958",
+    "prototypes/benchmarks/d37-matched-observer-v1.0/smoke.json": "c1a57db4ad81bd9390482a69867471e8628b90045c8a53add7477e98824ee840",
+    "prototypes/benchmarks/d37-native-observer.rs": "a22bc1627abf94d68542821659cd803373c5fa33e01dd90ef8d4aebaf128cf10",
+    "prototypes/benchmarks/pot06-windows-reference-v1.0/.gitattributes": "376c3c0dc22b3b38db92b1ea3996769ee75d2fd2127c72af2150231dfee02c6b",
+    "prototypes/benchmarks/pot06-windows-reference-v1.0/README.md": "eecd632b06d55c16201aa8f25c895d2f83aab7ef30a6f8345fb2f14c0aad64a1",
+    "prototypes/benchmarks/pot06-windows-reference-v1.0/build/initial-build-failure.json": "5a28134489383be2055ccc82ee72d2b26303ff6ad86f776859d12e3f1373fd2c",
+    "prototypes/benchmarks/pot06-windows-reference-v1.0/build/perf-build.log": "944a55d4a84ecafc357ee269d2c6f34d0b0d0f720102c03601ece3ce62abddfd",
+    "prototypes/benchmarks/pot06-windows-reference-v1.0/build/perf-test.log": "4a9ecca0195021a69a03a751d4a2a4803ccf2637513b851f3b5cf28dafaaf177",
+    "prototypes/benchmarks/pot06-windows-reference-v1.0/build/provenance.json": "0acd9a7a5031c7b30ca84c1462ee120eae0eb96f6d7302cb3b5411d69a7401c9",
+    "prototypes/benchmarks/pot06-windows-reference-v1.0/consolidated-candidate.json": "fff58fee718491599dcc322c93612be265be8351c0ca0dbec66be7fa619d21da",
+    "prototypes/benchmarks/pot06-windows-reference-v1.0/matrix/external-telemetry.json": "f39694698ed2d4a2ab2e0b1a28c2066603357713f533eed92f75056b4f6b2e4c",
+    "prototypes/benchmarks/pot06-windows-reference-v1.0/matrix/provenance.json": "096f5a68062930c828f541a70cfc0b892f7777e5a56fd25664bdf19fd2c617e0",
+    "prototypes/benchmarks/pot06-windows-reference-v1.0/matrix/report.json": "0c52e5e26ffab54c89c2a3f9f3fd96012a3cfce1da8ad3a4b829c01298c2e77f",
+    "prototypes/benchmarks/pot06-windows-reference-v1.0/matrix/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prototypes/benchmarks/pot06-windows-reference-v1.0/matrix/stdout.log": "4b4166528543262e2824d640174b47ad3f9815945c236816fc8f02c852b5dfa1",
+    "prototypes/benchmarks/pot06-windows-reference-v1.0/soak/done.txt": "14504df97d6039e90af53b9144a5121b8eb45b050b7c8d26634c5acfbae9324e",
+    "prototypes/benchmarks/pot06-windows-reference-v1.0/soak/external-telemetry.json": "39cc4aefe34ef2c7c7a70e74503b687bb1f8ecc51edacdb93f7ce338d11b8492",
+    "prototypes/benchmarks/pot06-windows-reference-v1.0/soak/provenance.json": "860d3e2f7359680f62efe7b91f75f2172f9009cc38f18661730f4870cf069044",
+    "prototypes/benchmarks/pot06-windows-reference-v1.0/soak/report.json": "8380ec4c4676671c678d6b4e56dc91b026c32398ffa8136db3a49635a7132e00",
+    "prototypes/benchmarks/pot06-windows-reference-v1.0/soak/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prototypes/benchmarks/pot06-windows-reference-v1.0/soak/stdout.log": "680317fa9893b813b9ee38e8cbb6889863485449789d64d838d5e816abdd88e8",
+    "prototypes/benchmarks/run-d37-matched.mjs": "16772f83b5e201eb9c1998ce5771c899ac2b237b74854fffe1d924a32831f088",
+    "prototypes/benchmarks/run-windows-pot06-reference.ps1": "42cfe36c51db6d2ed091e10776dd55546925f5f0ff61b8cd45592dc0d98cd908",
+    "prototypes/benchmarks/verify-d37-matched-receipt.mjs": "ac3af5b693a78fda5ec92bf003faf8505fd4451e9098aa2a901b4a0f8b1aee6c",
+    "prototypes/benchmarks/verify-pot06-windows-reference.mjs": "f3eeb6d075a3d1f0628b725b59fe8ceff0e714f497218ae0e7ad205e2148809a"
+  },
+  "windows_independent_review": {
+    "verdict": "PASS for bounded existing runtime evidence only",
+    "commands": [
+      "node prototypes/benchmarks/verify-pot06-windows-reference.mjs",
+      "Read-only Python recomputed nested serde_json compact payload digests, provenance, binary and report hashes, exact cell/tick/transaction and telemetry sample coverage; compared generated JSON object against archived consolidated JSON"
+    ],
+    "review_observations": {
+      "matrix_nested_digest": "2635252058300fe9c966adfb46333521e101704202c9dfccd991d6090bc05217",
+      "soak_nested_digest": "e7942c03038ade2f520a146fcf222d57b1277023eebadb75d8d2aa0fba51afd9",
+      "raw_archive_provenance_hashes_checked": 9,
+      "consolidation_input_hashes_checked": 10,
+      "windows_matrix_cells": 15,
+      "matrix_ticks": 4500,
+      "matrix_committed_fixture_transactions": 900,
+      "matrix_worst_p95_ms": 3.677,
+      "matrix_worst_p99_ms": 5.356,
+      "warmup_seconds": 60,
+      "warmup_ticks": 1800,
+      "soak_runs": 3,
+      "measured_ticks": 54000,
+      "wal_frames_recovered": 1800,
+      "dropped": 0,
+      "overrun_ticks": 0,
+      "exact_minutes": 30,
+      "matrix_external_samples": 17,
+      "soak_external_samples": 925,
+      "soak_sample_span_seconds": 1859.509,
+      "maximum_sample_interval_s": 2.082,
+      "external_elapsed_s": 1861.593,
+      "soak_worst_p95_ms": 0.301,
+      "soak_worst_p99_ms": 4.253,
+      "peak_ws_bytes": 21811200,
+      "peak_private_bytes": 17530880,
+      "negative_controls": 13,
+      "consolidated_sha256": "fff58fee718491599dcc322c93612be265be8351c0ca0dbec66be7fa619d21da"
+    },
+    "limitations": [
+      "No new runtime replay: reviewed existing 31-minute run evidence, raw bytes, actual binary and report linkage.",
+      "Matrix write-transfer one observation, soak transfer 62 observations; not physical disk bytes.",
+      "No material defect found in actual reviewed artifact. Future verifier hardening: nested digest/provenance and per-minute/monotonic checks; runner sampling failures near process exit should preserve partial outputs."
+    ]
+  },
+  "d37_independent_review": {
+    "verdict": "PASS for bounded matched observer evidence, no game integration claim",
+    "commands": [
+      "node prototypes/benchmarks/verify-d37-matched-receipt.mjs",
+      "Read-only inspection of native/Node routes, typed journal oracle and sample aggregates; Get-FileHash for four pinned CMSP sources/license on exact clean detached c60bb2d checkout"
+    ],
+    "cmsp_pin": "c60bb2d483738840587ca0fba80877f580516742",
+    "measured_requests": 540,
+    "negative_refusals": 450,
+    "production_gameplay_gate": "open",
+    "full_integration": "unexecuted",
+    "selection": null
+  },
+  "remaining": [
+    "No WP-501 or G-M5 acceptance claimed. D-01/D-17/D-33/D-37/D-41 and all other M5+ decisions remain unselected.",
+    "Fresh production-integrated server/gameplay/renderer and network comparisons, user-facing visual/audio/UX, game save/restart and positive power-restoration evidence remain.",
+    "Historical Linux-only verifier portability gap not modified."
+  ],
+  "candidate_hash_binding": "28-file SHA-256 inventory bound by integrator after independent evidence review; reviewer checked the actual consolidated artifacts, not independent execution of every source file."
+}

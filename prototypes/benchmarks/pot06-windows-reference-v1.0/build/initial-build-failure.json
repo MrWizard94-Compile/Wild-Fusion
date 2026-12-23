@@ -1,0 +1,11 @@
+{
+  "attempt": "Original locked Windows release test/build",
+  "exit_code": 101,
+  "capture_class": "exact diagnostic excerpt from first tool output; initial full command output was not separately saved to file",
+  "diagnostic": "error[E0583]: file not found for module scan_expr; syn-3.0.10/src/lib.rs:636:1; error: could not compile syn (lib) due to 1 previous error; warning: build failed, waiting for other jobs to finish...",
+  "archive_sha256": "4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79",
+  "archive_verified_against_locked_checksum": true,
+  "archive_contained_exact_file": true,
+  "restored_file_bytes": 9440,
+  "resolution": "Restored only missing scan_expr.rs from validated pinned local crate archive, no dependency upgrades; original release test and build then succeeded."
+}

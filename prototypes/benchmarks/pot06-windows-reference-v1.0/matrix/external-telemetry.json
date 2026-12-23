@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "measurement_class": "same_original_POT06_CLI_on_windows_with_external_process_telemetry",
+  "mode": "Matrix",
+  "baseline_sha": "15baba7d014937fa9feb4f853ddc64fbd8a64b07",
+  "binary_sha256": "a3d135893e39e4ed9f293eeb32ffdff5724927a311e9b2ca12bf14fb1ca7e759",
+  "started_at_utc": "2026-12-23T13:49:12.8666280Z",
+  "ended_at_utc": "2026-12-23T13:49:16.6170119Z",
+  "elapsed_seconds": 3.752,
+  "exit_code": 0,
+  "timeout": false,
+  "host": {
+    "os": "Microsoft Windows 11 Home",
+    "os_version": "10.0.26300",
+    "cpu": "Intel(R) Core(TM) i7-9700 CPU @ 3.00GHz",
+    "logical_cores": 8,
+    "physical_memory_bytes": 51409330176,
+    "volume_fs": "NTFS",
+    "volume_free_bytes": 263431274496
+  },
+  "report_sha256": "0c52e5e26ffab54c89c2a3f9f3fd96012a3cfce1da8ad3a4b829c01298c2e77f",
+  "telemetry_scope": "External process samples; process write-transfer count is OS-accounted bytes, not physical disk bytes; no whole-system or GPU claim. Historical internal Linux /proc values on Windows are not measured.",
+  "sampling_interval_ms": 200,
+  "samples": [
+    {
+      "elapsed_s": 0.065,
+      "working_set_bytes": 5627904,
+      "peak_working_set_bytes": 5627904,
+      "private_bytes": 1212416,
+      "cpu_seconds": 0.0625,
+      "cumulative_process_write_transfer_bytes": 2568
+    },
+    {
+      "elapsed_s": 0.339,
+      "working_set_bytes": 5787648,
+      "peak_working_set_bytes": 5787648,
+      "private_bytes": 1355776,
+      "cpu_seconds": 0.125,
+      "cumulative_process_write_transfer_bytes": null
+    },
+    {
+      "elapsed_s": 0.557,
+      "working_set_bytes": 5808128,
+      "peak_working_set_bytes": 5808128,
+      "private_bytes": 1376256,
+      "cpu_seconds": 0.1875,
+      "cumulative_process_write_transfer_bytes": null
+    },
+    {
+      "elapsed_s": 0.769,
+      "working_set_bytes": 5857280,
+      "peak_working_set_bytes": 5857280,
+      "private_bytes": 1417216,
+      "cpu_seconds": 0.2344,
+      "cumulative_process_write_transfer_bytes": null
+    },
+    {
+      "elapsed_s": 0.982,
+      "working_set_bytes": 5931008,
+      "peak_working_set_bytes": 5931008,
+      "private_bytes": 1503232,
+      "cpu_seconds": 0.2969,
+      "cumulative_process_write_transfer_bytes": null
+    },
+    {
+      "elapsed_s": 1.192,
+      "working_set_bytes": 6340608,
+      "peak_working_set_bytes": 7495680,
+      "private_bytes": 1912832,
+      "cpu_seconds": 0.4531,
+      "cumulative_process_write_transfer_bytes": null
+    },
+    {
+      "elapsed_s": 1.407,
+      "working_set_bytes": 6885376,
+      "peak_working_set_bytes": 7495680,
+      "private_bytes": 2711552,
+      "cpu_seconds": 0.5781,
+      "cumulative_process_write_transfer_bytes": null
+    },
+    {
+      "elapsed_s": 1.621,
+      "working_set_bytes": 7077888,
+      "peak_working_set_bytes": 7495680,
+      "private_bytes": 2707456,
+      "cpu_seconds": 0.6562,
+      "cumulative_process_write_transfer_bytes": null
+    },
+    {
+      "elapsed_s": 1.824,
+      "working_set_bytes": 7081984,
+      "peak_working_set_bytes": 7495680,
+      "private_bytes": 2711552,
+      "cpu_seconds": 0.7188,
+      "cumulative_process_write_transfer_bytes": null
+    },
+    {
+      "elapsed_s": 2.032,
+      "working_set_bytes": 7344128,
+      "peak_working_set_bytes": 7495680,
+      "private_bytes": 3100672,
+      "cpu_seconds": 0.75,
+      "cumulative_process_write_transfer_bytes": null
+    },
+    {
+      "elapsed_s": 2.24,
+      "working_set_bytes": 6062080,
+      "peak_working_set_bytes": 7495680,
+      "private_bytes": 1880064,
+      "cpu_seconds": 0.7656,
+      "cumulative_process_write_transfer_bytes": null
+    },
+    {
+      "elapsed_s": 2.451,
+      "working_set_bytes": 6885376,
+      "peak_working_set_bytes": 9420800,
+      "private_bytes": 2465792,
+      "cpu_seconds": 0.9688,
+      "cumulative_process_write_transfer_bytes": null
+    },
+    {
+      "elapsed_s": 2.656,
+      "working_set_bytes": 6942720,
+      "peak_working_set_bytes": 9420800,
+      "private_bytes": 2523136,
+      "cpu_seconds": 1.1875,
+      "cumulative_process_write_transfer_bytes": null
+    },
+    {
+      "elapsed_s": 2.874,
+      "working_set_bytes": 8404992,
+      "peak_working_set_bytes": 9420800,
+      "private_bytes": 4059136,
+      "cpu_seconds": 1.2656,
+      "cumulative_process_write_transfer_bytes": null
+    },
+    {
+      "elapsed_s": 3.086,
+      "working_set_bytes": 8531968,
+      "peak_working_set_bytes": 9420800,
+      "private_bytes": 4194304,
+      "cpu_seconds": 1.3594,
+      "cumulative_process_write_transfer_bytes": null
+    },
+    {
+      "elapsed_s": 3.3,
+      "working_set_bytes": 8704000,
+      "peak_working_set_bytes": 9420800,
+      "private_bytes": 4370432,
+      "cpu_seconds": 1.4219,
+      "cumulative_process_write_transfer_bytes": null
+    },
+    {
+      "elapsed_s": 3.513,
+      "working_set_bytes": 9236480,
+      "peak_working_set_bytes": 9420800,
+      "private_bytes": 4931584,
+      "cpu_seconds": 1.4688,
+      "cumulative_process_write_transfer_bytes": null
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"all_runs_passed":true,"out":"<reference-root>\\windows-pot06-soak-01\\report.json","report_digest_sha256":"e7942c03038ade2f520a146fcf222d57b1277023eebadb75d8d2aa0fba51afd9","runs":3,"status":"ok","total_critical_txs_dropped":0,"worst_p95_ms":0.301,"worst_p99_ms":4.253}

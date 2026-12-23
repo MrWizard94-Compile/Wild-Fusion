@@ -1,0 +1,22 @@
+{
+  "report.json": {
+    "raw_sha256": "0c52e5e26ffab54c89c2a3f9f3fd96012a3cfce1da8ad3a4b829c01298c2e77f",
+    "published_sha256": "0c52e5e26ffab54c89c2a3f9f3fd96012a3cfce1da8ad3a4b829c01298c2e77f",
+    "transform": "none"
+  },
+  "external-telemetry.json": {
+    "raw_sha256": "f39694698ed2d4a2ab2e0b1a28c2066603357713f533eed92f75056b4f6b2e4c",
+    "published_sha256": "f39694698ed2d4a2ab2e0b1a28c2066603357713f533eed92f75056b4f6b2e4c",
+    "transform": "none"
+  },
+  "stdout.log": {
+    "raw_sha256": "1602ec200aa0865e2056709fe23005e14529e5d59ee22eaf992c1c8abc3bb6a1",
+    "published_sha256": "4b4166528543262e2824d640174b47ad3f9815945c236816fc8f02c852b5dfa1",
+    "transform": "root redaction/newline normalization"
+  },
+  "stderr.log": {
+    "raw_sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "transform": "root redaction/newline normalization"
+  }
+}
