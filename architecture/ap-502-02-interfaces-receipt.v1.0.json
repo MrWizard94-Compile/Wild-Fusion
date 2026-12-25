@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-502",
+  "slice_id": "AP-502-02",
+  "work_id": "AP-502-02-A",
+  "review_id": "AP-502-02-B",
+  "integration_id": "AP-502-02-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "architecture/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-502-02/"
+  ],
+  "execution_baseline": "3f1c94cc91e3c5ea63b6780374cb4587704eaa5e",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "3f1c94cc91e3c5ea63b6780374cb4587704eaa5e",
+    "adapter_path": "architecture/verify-ap-502-02-interfaces.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "architecture/verify-ap-502-02-interfaces.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 180000,
+    "input_hashes": {
+      "architecture/ap-502-01-adr-receipt.v1.0.json": "3d74837300db0ba989560f64fafb8dab7f57f7886fa0ba22bd3689a2cb790452",
+      "architecture/interface-registry.v1.0.json": "0809f0668aaab36845395cf9b32c09b4222a297430de8ca5580700ee88ab796a",
+      "architecture/m6-path-ownership-map.v1.0.json": "cacf293b22d2bb54bf468c91f9ad17fe19fbbefccb5398f511da9d398a1de661",
+      "architecture/wf-architecture-contracts/Cargo.toml": "e76ad5f4f5614ceec17b90c33aec9b58e767f11225f29d27a54b6d2a27863322",
+      "architecture/wf-architecture-contracts/Cargo.lock": "f7a79dbabe4426772edc169261339a30ce06b4397650b33e4a4eac56a0edf79b",
+      "architecture/wf-architecture-contracts/src/canonical.rs": "5141a270bbbc78d61a349146e47068fce156558af21ba42c9fe84e5501550e62",
+      "architecture/wf-architecture-contracts/src/projection.rs": "9b207e5f3023381e8e98733188926e52cc847afbff3221ef121f499a28f378b0",
+      "architecture/wf-architecture-contracts/src/placement.rs": "3b1e3e513bd463ebb5c87e13c043b326c2ee74541017c523a834529ed4e02808",
+      "architecture/wf-architecture-contracts/src/lib.rs": "cb4ce9ff890e3043eb8690208c237ecb0348e245545682977580c259d8c8fc19",
+      "architecture/wf-architecture-contracts/src/main.rs": "3649f3d34289db07cd0cd440cd27dbb8367d8321227e6c3de01af4c1f32570a5",
+      "architecture/verify-ap-502-02-interfaces.mjs": "65c527287af55a03ab2f66659f11c6e5c9380eec254164c31eca2b8457cee046"
+    },
+    "expected_positive": "IF-01..IF-10 acyclic registry verified, 17 disjoint M6 write sets verified, pure-Rust offline wf-architecture-contracts compiles & tests with -D warnings and 0 FORBIDDEN_RE, live IF-08 + D-17 probes pass, 11 M5+ decisions unselected, 8/8 negative controls",
+    "expected_negative": "8/8 injected negative controls rejected with exact semantic reason codes"
+  },
+  "summary": {
+    "interfaces_locked_count": 10,
+    "m6_work_packages_mapped": 17,
+    "if08_final_snapshot_sha256": "103ddbec8675597a20954b8050f085f11019d51ed7734138e19bd712334d1dfe",
+    "d17_blueprint_sha256": "99a9a40a541acaeb8bf6c7fb0afcdd87dd536510a003b145ea37cdc4535f03c2",
+    "d17_bit_exact_reload": true,
+    "forbidden_dependency_matches": 0,
+    "negative_controls_passed": "8/8"
+  },
+  "independent_review": {
+    "reviewer_conversation_id": "4b68d795df9279df1f6f5a10f380418c",
+    "review_receipt_path": "evidence/architecture-planning/AP-502-02/review-receipt.v1.0.json",
+    "verdict": "independently_reviewed"
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}

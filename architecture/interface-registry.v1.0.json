@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-502",
+  "slice_id": "AP-502-02",
+  "milestone": "M5",
+  "status": "candidate_m5_interface_registry_awaiting_G_M5",
+  "cross_os_determinism_law": "ENG-REPRO-001 / TEST-DOMAIN-001: canonical length-prefixed SHA-256 over integer/fixed-point state, zero DefaultHasher, zero engine/network dependencies in pure domain contracts",
+  "catalog_digest_clarification": {
+    "path": "prototypes/content/fp-catalog.v1.0.json",
+    "canonical_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+    "raw_file_sha256": "74d21dc76a1914909e5d8da49efc276bde068be748d2bf765279b6d3d13c8716",
+    "note": "Domain crates validate canonical_sha256 over sorted canonical JSON content; raw_file_sha256 tracks exact repository byte identity."
+  },
+  "upstream_accepted_gates": {
+    "WP-000": "production/governance/wp-000-completion-acceptance.v1.0.json",
+    "G-M1": "evidence/gates/M1/g-m1-completion-acceptance.v1.0.json",
+    "G-M2": "evidence/gates/M2/g-m2-completion-acceptance.v1.0.json",
+    "G-M3": "evidence/gates/M3/g-m3-completion-acceptance.v1.0.json",
+    "G-M4": "evidence/gates/M4/g-m4-completion-acceptance.v1.0.json",
+    "GAP-CLOSURE-M4": "production/hardening/gap-closure-receipt.v1.0.json",
+    "WP-501": "prototypes/benchmarks/wp-501-completion-acceptance.v1.0.json",
+    "AP-502-01": "architecture/ap-502-01-adr-receipt.v1.0.json"
+  },
+  "deferred_milestone_invalidation_triggers": [
+    {
+      "decision_id": "D-33",
+      "milestone": "M9",
+      "trigger": "Full-density M9 asset production exceeding M5_REFERENCE_BUDGET_v1.0 triangle/material/draw-call/VRAM limits",
+      "required_action": "Mandatory M9 full-density asset/visual/audio sweep on reference hardware before G-M9 acceptance."
+    },
+    {
+      "decision_id": "D-41",
+      "milestone": "M10",
+      "trigger": "Multi-tier Low/Mid/High hardware qualification expansion beyond MrWizard94 GTX 1660 Ti reference machine",
+      "required_action": "Collect actual raw hardware receipts across physical Low/Mid/High machines at M10; zero synthetic extrapolation."
+    },
+    {
+      "decision_id": "D-37",
+      "milestone": "M6+",
+      "trigger": "Any proposal to use optional out-of-process CMSP ISOLATED tooling inside build/runtime pipelines",
+      "required_action": "Remains strictly out-of-process with zero runtime tick/server coupling; any change requires new A2 decision."
+    }
+  ],
+  "interfaces": [
+    {
+      "id": "IF-01",
+      "name": "command envelope",
+      "schema_version": "1.0",
+      "owner_wp": "WP-202",
+      "actual_crate_or_module": "prototypes/authority/wf-authority-core/Cargo.toml",
+      "acceptance_receipt": "prototypes/authority/wp-202-completion-acceptance.v1.0.json",
+      "depends_on_interfaces": ["IF-09"],
+      "consumer_wps": ["WP-201", "WP-301", "WP-402", "WP-502", "WP-504", "WP-F-001", "WP-F-011", "WP-F-012"],
+      "invariants": [
+        "Authenticated actor/session HMAC verification",
+        "Idempotent request_id replay with conflicting-payload rejection",
+        "Server-side commit validation with zero speculative client authority"
+      ],
+      "phase": "locked_m5_candidate"
+    },
+    {
+      "id": "IF-02",
+      "name": "typed stock and escrow",
+      "schema_version": "1.0",
+      "owner_wp": "WP-301",
+      "actual_crate_or_module": "prototypes/content/wf-content-core/Cargo.toml",
+      "acceptance_receipt": "prototypes/content/wp-301-completion-acceptance.v1.0.json",
+      "depends_on_interfaces": ["IF-01"],
+      "consumer_wps": ["WP-302", "WP-402", "WP-504", "WP-F-003", "WP-F-004", "WP-F-006"],
+      "invariants": [
+        "Canonical fp-catalog.v1.0.json digest binding",
+        "Integer item conservation across atomic debit/credit/escrow",
+        "Zero reload reset or overflow creation"
+      ],
+      "phase": "locked_m5_candidate"
+    },
+    {
+      "id": "IF-03",
+      "name": "machine event lifecycle",
+      "schema_version": "1.0",
+      "owner_wp": "WP-302",
+      "actual_crate_or_module": "prototypes/industry/wf-industry-core/Cargo.toml",
+      "acceptance_receipt": "prototypes/industry/wp-302-completion-acceptance.v1.0.json",
+      "depends_on_interfaces": ["IF-01", "IF-02"],
+      "consumer_wps": ["WP-303", "WP-402", "WP-504", "WP-F-006", "WP-F-007", "WP-F-009"],
+      "invariants": [
+        "Stable recipe/job revision with explicit input/output reservations",
+        "Full buffer blocks cleanly without item loss",
+        "Stale completion events rejected"
+      ],
+      "phase": "locked_m5_candidate"
+    },
+    {
+      "id": "IF-04",
+      "name": "power allocation",
+      "schema_version": "1.0",
+      "owner_wp": "WP-303",
+      "actual_crate_or_module": "prototypes/power/wf-power-core/Cargo.toml",
+      "acceptance_receipt": "prototypes/power/wp-303-completion-acceptance.v1.0.json",
+      "depends_on_interfaces": ["IF-01", "IF-02"],
+      "consumer_wps": ["WP-302", "WP-402", "WP-504", "WP-F-006", "WP-F-008", "WP-F-009"],
+      "invariants": [
+        "Exact integer power allocation and persisted fuel debit",
+        "Deterministic overload/power-cut shedding and positive restoration",
+        "Bounded island solver (<=256 nodes per network)"
+      ],
+      "phase": "locked_m5_candidate"
+    },
+    {
+      "id": "IF-05",
+      "name": "world/region identity",
+      "schema_version": "1.0",
+      "owner_wp": "WP-401",
+      "actual_crate_or_module": "prototypes/world/wf-world-core/Cargo.toml",
+      "acceptance_receipt": "prototypes/world/wp-401-completion-acceptance.v1.0.json",
+      "depends_on_interfaces": ["IF-01", "IF-02"],
+      "consumer_wps": ["WP-403", "WP-402", "WP-502", "WP-504", "WP-F-003", "WP-F-005", "WP-F-010"],
+      "invariants": [
+        "wf-worldgen/1.0 deterministic 256 m region seams (R(0,0) <-> R(1,0) at x=256000 mm)",
+        "LOCAL_EDIT cumulative 2000 mm cap with zero seam mismatch",
+        "Zero reload reroll of resource nodes"
+      ],
+      "phase": "locked_m5_candidate"
+    },
+    {
+      "id": "IF-06",
+      "name": "durable mutation",
+      "schema_version": "1.1",
+      "owner_wp": "WP-402",
+      "actual_crate_or_module": "prototypes/persistence/wf-persistence-core/Cargo.toml",
+      "acceptance_receipt": "prototypes/persistence/wp-402-completion-acceptance.v1.0.json",
+      "depends_on_interfaces": ["IF-01", "IF-02", "IF-03", "IF-04", "IF-05"],
+      "consumer_wps": ["WP-403", "WP-504", "WP-F-011", "G-M5", "G-M6"],
+      "invariants": [
+        "REGION_SHARDED_WAL with SHA-256 framed records",
+        "Idempotent crash recovery under real OS SIGKILL with zero duplicates",
+        "Forward migration backup preservation on injected failure"
+      ],
+      "phase": "locked_m5_candidate"
+    },
+    {
+      "id": "IF-07",
+      "name": "authority handoff",
+      "schema_version": "1.0",
+      "owner_wp": "WP-403",
+      "actual_crate_or_module": "prototypes/handoff/wf-handoff-core/Cargo.toml",
+      "actual_schema_doc": "prototypes/handoff/region-handoff-interface.v1.0.json",
+      "hardened_module": "production/hardening/wf-domain-hardened/Cargo.toml",
+      "acceptance_receipt": "prototypes/handoff/wp-403-completion-acceptance.v1.0.json",
+      "depends_on_interfaces": ["IF-01", "IF-02", "IF-05", "IF-06"],
+      "consumer_wps": ["WP-504", "WP-F-011", "WP-F-012", "G-M5", "G-M6"],
+      "invariants": [
+        "Monotonic owner epoch with cross-process lock and zero dual owners",
+        "Length-prefixed SHA-256 cargo manifest escrow across region seams",
+        "Deterministic CAPPED dormant catch-up within bounded step budget"
+      ],
+      "phase": "locked_m5_candidate"
+    },
+    {
+      "id": "IF-08",
+      "name": "presentation projection",
+      "schema_version": "1.0",
+      "owner_wp": "WP-502",
+      "actual_crate_or_module": "architecture/wf-architecture-contracts/Cargo.toml",
+      "actual_source_file": "architecture/wf-architecture-contracts/src/projection.rs",
+      "d17_placement_source_file": "architecture/wf-architecture-contracts/src/placement.rs",
+      "depends_on_interfaces": ["IF-01", "IF-02", "IF-03", "IF-04", "IF-05", "IF-06", "IF-07", "IF-10"],
+      "consumer_wps": ["WP-503", "WP-504", "WP-F-009", "WP-F-013", "WP-M6-UX", "G-M5", "G-M6"],
+      "invariants": [
+        "Strictly read-only authoritative snapshot ingestion (zero mutable authority handles in UI/renderer)",
+        "Fail-closed SCHEMA_VERSION_INCOMPATIBLE, PROJECTION_DIGEST_MISMATCH, and STALE_REVISION_DISCARDED",
+        "Zero false-success client prediction commits (CLIENT_PREDICTION_CANNOT_COMMIT until authoritative ack)",
+        "D-17 HYBRID integer-mm placement with H01 overlap atomic refusal and H02 bit-exact blueprint roundtrip"
+      ],
+      "phase": "locked_m5_candidate"
+    },
+    {
+      "id": "IF-09",
+      "name": "evidence and lease",
+      "schema_version": "1.0",
+      "owner_wp": "WP-104",
+      "actual_crate_or_module": "prototypes/test-harness/evidence-schema-adapter.mjs",
+      "acceptance_receipt": "prototypes/test-harness/wp-104-completion-acceptance.v1.0.json",
+      "depends_on_interfaces": [],
+      "consumer_wps": ["WP-000", "WP-501", "WP-502", "WP-503", "WP-504", "G-M5", "G-M6"],
+      "invariants": [
+        "Distinct persisted independent reviewer verification",
+        "Git HEAD and origin/main ancestry verification",
+        "Live input_hashes SHA-256 verification and fixture-promotion prevention"
+      ],
+      "phase": "locked_m5_candidate"
+    },
+    {
+      "id": "IF-10",
+      "name": "content import and asset manifest",
+      "schema_version": "1.0",
+      "owner_wp": "WP-103",
+      "actual_crate_or_module": "prototypes/assets/wp-103-completion-acceptance.v1.0.json",
+      "acceptance_receipt": "prototypes/assets/wp-103-completion-acceptance.v1.0.json",
+      "depends_on_interfaces": ["IF-09"],
+      "consumer_wps": ["WP-503", "WP-504", "WP-M6-ART", "WP-M6-AUDIO", "WP-M6-UX", "G-M5", "G-M6"],
+      "invariants": [
+        "Editable original source (.blend / synthesis script) + GLB/WAV export SHA-256 chain",
+        "LOD/COL/socket validation and D-33 triangle/material/audio budget gates",
+        "Original $0 rights provenance and negative fixture rejection"
+      ],
+      "phase": "locked_m5_candidate"
+    }
+  ]
+}

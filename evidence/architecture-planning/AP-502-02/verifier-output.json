@@ -1,0 +1,96 @@
+{
+  "tool": "verify-ap-502-02-interfaces.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "self_tested_candidate",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "3f1c94cc91e3c5ea63b6780374cb4587704eaa5e",
+    "remote_head_sha": "3f1c94cc91e3c5ea63b6780374cb4587704eaa5e",
+    "ancestry_verified": true
+  },
+  "interfaces_verified": 10,
+  "m6_wps_verified": 17,
+  "if08_probe": {
+    "probe": "if08_read_only_projection",
+    "schema_version": "1.0",
+    "local_commit_rejected_code": "CLIENT_PREDICTION_CANNOT_COMMIT",
+    "bad_schema_rejected_code": "SCHEMA_VERSION_INCOMPATIBLE",
+    "tampered_digest_rejected_code": "PROJECTION_DIGEST_MISMATCH",
+    "stale_revision_rejected_code": "STALE_REVISION_DISCARDED",
+    "stale_discard_count": 1,
+    "predicted_rollback_reason": "POWER_CUT_OVERLOAD",
+    "final_revision": 2,
+    "final_snapshot_sha256": "103ddbec8675597a20954b8050f085f11019d51ed7734138e19bd712334d1dfe",
+    "all_passed": true
+  },
+  "d17_probe": {
+    "probe": "d17_hybrid_placement_and_blueprint",
+    "selected_mode": "HYBRID",
+    "snapped_grid_pos_mm": [
+      248000,
+      0,
+      128000
+    ],
+    "snapped_fine_pos_mm": [
+      251250,
+      0,
+      128000
+    ],
+    "idempotent_replay_verified": true,
+    "overlap_rejected_code": "CONCURRENT_OVERLAP_REJECTED",
+    "p2_balance_unchanged_after_overlap": true,
+    "blueprint_sha256": "99a9a40a541acaeb8bf6c7fb0afcdd87dd536510a003b145ea37cdc4535f03c2",
+    "pre_reload_state_sha256": "9b76cb460e6cf8211b2a2f1d48d5d3525b4cb6b27a22ce5c0151e37b570d5aa0",
+    "post_reload_state_sha256": "9b76cb460e6cf8211b2a2f1d48d5d3525b4cb6b27a22ce5c0151e37b570d5aa0",
+    "bit_exact_reload": true,
+    "atomic_blueprint_rollback_verified": true,
+    "all_passed": true
+  },
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "ap502_01_unreviewed_rejected",
+        "detected": true,
+        "reason": "ap502_01_not_independently_reviewed"
+      },
+      {
+        "id": "missing_if08_interface_rejected",
+        "detected": true,
+        "reason": "missing_interface_contract:IF-08"
+      },
+      {
+        "id": "cyclic_interface_dag_rejected",
+        "detected": true,
+        "reason": "cycle_detected:interfaces:IF-01"
+      },
+      {
+        "id": "overlapping_m6_write_set_rejected",
+        "detected": true,
+        "reason": "overlapping_m6_write_set:WP-F-002:production/features/F-001/:WP-F-001"
+      },
+      {
+        "id": "forbidden_engine_dep_in_contracts_rejected",
+        "detected": true,
+        "reason": "forbidden_dependency_detected:bevy"
+      },
+      {
+        "id": "if08_client_commit_promoted_rejected",
+        "detected": true,
+        "reason": "if08_probe_invariant_failed"
+      },
+      {
+        "id": "d17_overlap_double_debit_rejected",
+        "detected": true,
+        "reason": "d17_probe_invariant_failed"
+      },
+      {
+        "id": "premature_d01_lock_in_planning_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-01"
+      }
+    ]
+  }
+}

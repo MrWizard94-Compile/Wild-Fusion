@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-502",
+  "slice_id": "AP-502-02",
+  "review_id": "AP-502-02-B",
+  "integration_id": "AP-502-02-C",
+  "reviewer_conversation_id": "4b68d795df9279df1f6f5a10f380418c",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-25T10:48:54Z",
+  "pre_bind_candidate_sha256": {
+    "architecture/interface-registry.v1.0.json": "0809f0668aaab36845395cf9b32c09b4222a297430de8ca5580700ee88ab796a",
+    "architecture/m6-path-ownership-map.v1.0.json": "cacf293b22d2bb54bf468c91f9ad17fe19fbbefccb5398f511da9d398a1de661",
+    "architecture/verify-ap-502-02-interfaces.mjs": "65c527287af55a03ab2f66659f11c6e5c9380eec254164c31eca2b8457cee046",
+    "architecture/ap-502-02-interfaces-receipt.v1.0.json": "a9e9db6a12c4b2d12de7bd48770e4f8a9110aeedcad3c9c6f4fb06558f5e99bd",
+    "architecture/wf-architecture-contracts/Cargo.toml": "e76ad5f4f5614ceec17b90c33aec9b58e767f11225f29d27a54b6d2a27863322",
+    "architecture/wf-architecture-contracts/Cargo.lock": "f7a79dbabe4426772edc169261339a30ce06b4397650b33e4a4eac56a0edf79b",
+    "architecture/wf-architecture-contracts/src/canonical.rs": "5141a270bbbc78d61a349146e47068fce156558af21ba42c9fe84e5501550e62",
+    "architecture/wf-architecture-contracts/src/lib.rs": "cb4ce9ff890e3043eb8690208c237ecb0348e245545682977580c259d8c8fc19",
+    "architecture/wf-architecture-contracts/src/main.rs": "3649f3d34289db07cd0cd440cd27dbb8367d8321227e6c3de01af4c1f32570a5",
+    "architecture/wf-architecture-contracts/src/placement.rs": "3b1e3e513bd463ebb5c87e13c043b326c2ee74541017c523a834529ed4e02808",
+    "architecture/wf-architecture-contracts/src/projection.rs": "9b207e5f3023381e8e98733188926e52cc847afbff3221ef121f499a28f378b0"
+  },
+  "post_bind_candidate_sha256": {
+    "architecture/ap-502-02-interfaces-receipt.v1.0.json": "076978ac4e722a6a0f5fe79ea9b5260c7393065b8c9144276969be6af270c753"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-502-02/verifier-output.json",
+  "raw_verifier_output_sha256": "5be4c392ff949442073d377bbbace27fb5fc8b75a86af7f15da8329628b64ad4",
+  "summary": "Independent strictly read-only audit verified HEAD == origin/main == 3f1c94cc91e3c5ea63b6780374cb4587704eaa5e, empty tracked diff, 11/11 pre-bind SHA-256 parity, acyclic IF-01..IF-10 locked registry with verified paths & upstream M0-M4/WP-501 receipts, 17 disjoint M6 write sets matching planning/work-packages.v0.1.json, offline pure-Rust wf-architecture-contracts (0 FORBIDDEN_RE, zero floats/DefaultHasher/unsafe), live IF-08 read-only projection & D-17 HYBRID placement/blueprint probes, 11 unselected M5+ decisions in planning/, SCHEMA_VALID adapter verification, and live read-only verifier PASS (8/8 negative controls).",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nAudit ID: AP-502-02-B (strictly read-only independent audit of Wild Fusion M5 / WP-502 Slice 2 AP-502-02), Reviewer Conversation ID: 4b68d795df9279df1f6f5a10f380418c, Blocking Defects: 0. 11/11 pre-bind hashes verified, IF-01..IF-10 acyclic, 17 disjoint M6 write sets verified, pure-Rust wf-architecture-contracts compiles & tests offline with -D warnings and 0 FORBIDDEN_RE, live IF-08 and D-17 probes PASS, SCHEMA_VALID, live read-only verifier PASS (8/8 negative controls)."
+}

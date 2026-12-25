@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-502",
+  "milestone": "M5",
+  "role": "architecture",
+  "status": "accepted",
+  "predecessor_acceptances": [
+    {
+      "work_package": "WP-501",
+      "path": "prototypes/benchmarks/wp-501-completion-acceptance.v1.0.json",
+      "commit_sha": "ddba24d2cf8edb7acea9257c47173fe466cfffa0"
+    }
+  ],
+  "slice_integrations": {
+    "AP-502-01-C": {
+      "status": "accepted",
+      "commit_sha": "3f1c94cc91e3c5ea63b6780374cb4587704eaa5e",
+      "work_id": "AP-502-01-A",
+      "review_id": "AP-502-01-B",
+      "reviewer_conversation_id": "37fca9602fa3a38f6dde987fca4a0d50",
+      "receipt": "architecture/ap-502-01-adr-receipt.v1.0.json",
+      "receipt_sha256": "3d74837300db0ba989560f64fafb8dab7f57f7886fa0ba22bd3689a2cb790452",
+      "review_receipt": "evidence/architecture-planning/AP-502-01/review-receipt.v1.0.json"
+    },
+    "AP-502-02-C": {
+      "status": "accepted",
+      "base_commit_sha": "3f1c94cc91e3c5ea63b6780374cb4587704eaa5e",
+      "work_id": "AP-502-02-A",
+      "review_id": "AP-502-02-B",
+      "reviewer_conversation_id": "4b68d795df9279df1f6f5a10f380418c",
+      "receipt": "architecture/ap-502-02-interfaces-receipt.v1.0.json",
+      "receipt_sha256": "076978ac4e722a6a0f5fe79ea9b5260c7393065b8c9144276969be6af270c753",
+      "review_receipt": "evidence/architecture-planning/AP-502-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_wp_502": {
+    "id": "CLOSE:WP-502",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "WP-502/OUT-01",
+        "statement": "Evidence-backed candidate M5 ADR matrix (D-01: BEVY, D-17: HYBRID, D-33: TIER_SWEEP, D-37: STANDALONE, D-41: REFERENCE) and dependency lock & invalidation map",
+        "path": "architecture/architecture-adr-matrix.v1.0.json",
+        "sha256": "f9da53527df041b98d4f707fae57e3b925fb6fe3ec592397c3f2f293174dcf85",
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-502/OUT-02",
+        "statement": "Locked acyclic IF-01..IF-10 interface registry, reconciled M6 disjoint path ownership map (17 WPs), and offline pure-Rust wf-architecture-contracts (IF-08 + D-17)",
+        "path": "architecture/interface-registry.v1.0.json",
+        "sha256": "0809f0668aaab36845395cf9b32c09b4222a297430de8ca5580700ee88ab796a",
+        "verdict": "PASS"
+      }
+    ],
+    "recommended_m5_decisions_awaiting_g_m5": {
+      "D-01": "BEVY",
+      "D-17": "HYBRID",
+      "D-33": "TIER_SWEEP",
+      "D-37": "STANDALONE",
+      "D-41": "REFERENCE"
+    },
+    "remaining_m5_work_packages": [
+      "WP-503",
+      "WP-504",
+      "G-M5"
+    ]
+  },
+  "accept_wp_502": {
+    "id": "ACCEPT:WP-502",
+    "status": "accepted",
+    "unlocks": [
+      "WP-503",
+      "WP-504"
+    ],
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked"
+  }
+}

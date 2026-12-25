@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-502",
+  "slice_id": "AP-502-02",
+  "milestone": "M5",
+  "status": "reconciled_m6_path_ownership_map",
+  "unlock_precondition": "G-M5 acceptance + Director authorization for M6 entry",
+  "lease_policy": "Each M6 work package owns an exclusive write_set prefix; shared M5 interfaces (IF-01..IF-10) are consumed read-only; no reverse parent edges permitted.",
+  "m6_work_packages": [
+    { "id": "WP-F-001", "role": "engineer", "name": "Character movement and interaction", "write_set": ["production/features/F-001/"], "depends_on": ["G-M5"], "consumes_interfaces": ["IF-01", "IF-05", "IF-08"] },
+    { "id": "WP-F-002", "role": "engineer", "name": "Health, stamina and recovery", "write_set": ["production/features/F-002/"], "depends_on": ["G-M5", "WP-F-001"], "consumes_interfaces": ["IF-01", "IF-06", "IF-08"] },
+    { "id": "WP-F-003", "role": "engineer", "name": "Gathering and deposits", "write_set": ["production/features/F-003/"], "depends_on": ["G-M5", "WP-F-001"], "consumes_interfaces": ["IF-01", "IF-02", "IF-05", "IF-06"] },
+    { "id": "WP-F-004", "role": "engineer", "name": "Inventory, crafting and storage", "write_set": ["production/features/F-004/"], "depends_on": ["G-M5", "WP-F-003"], "consumes_interfaces": ["IF-01", "IF-02", "IF-06", "IF-08"] },
+    { "id": "WP-F-005", "role": "engineer", "name": "Starter construction", "write_set": ["production/features/F-005/"], "depends_on": ["G-M5", "WP-F-004"], "consumes_interfaces": ["IF-01", "IF-02", "IF-05", "IF-06", "IF-08"] },
+    { "id": "WP-F-006", "role": "engineer", "name": "Extraction and thermal processing", "write_set": ["production/features/F-006/"], "depends_on": ["G-M5", "WP-F-004", "WP-F-005"], "consumes_interfaces": ["IF-02", "IF-03", "IF-04", "IF-06"] },
+    { "id": "WP-F-007", "role": "engineer", "name": "Assembly and starter automation", "write_set": ["production/features/F-007/"], "depends_on": ["G-M5", "WP-F-006", "WP-F-008"], "consumes_interfaces": ["IF-02", "IF-03", "IF-04", "IF-06"] },
+    { "id": "WP-F-008", "role": "engineer", "name": "Starter electrical network", "write_set": ["production/features/F-008/"], "depends_on": ["G-M5", "WP-F-005"], "consumes_interfaces": ["IF-01", "IF-02", "IF-04", "IF-06"] },
+    { "id": "WP-F-009", "role": "ux", "name": "Machine and logistics diagnostics", "write_set": ["production/features/F-009/"], "depends_on": ["G-M5", "WP-F-006", "WP-F-008"], "consumes_interfaces": ["IF-03", "IF-04", "IF-08", "IF-10"] },
+    { "id": "WP-F-010", "role": "engineer", "name": "Starter world and exploration", "write_set": ["production/features/F-010/"], "depends_on": ["G-M5", "WP-F-003"], "consumes_interfaces": ["IF-05", "IF-06", "IF-08"] },
+    { "id": "WP-F-011", "role": "network", "name": "Authoritative multiplayer and persistence", "write_set": ["production/features/F-011/"], "depends_on": ["G-M5", "WP-F-004", "WP-F-005"], "consumes_interfaces": ["IF-01", "IF-06", "IF-07", "IF-08"] },
+    { "id": "WP-F-012", "role": "network", "name": "Starter ownership and controlled conflict", "write_set": ["production/features/F-012/"], "depends_on": ["G-M5", "WP-F-011"], "consumes_interfaces": ["IF-01", "IF-06", "IF-07"] },
+    { "id": "WP-F-013", "role": "ux", "name": "Onboarding and accessibility baseline", "write_set": ["production/features/F-013/"], "depends_on": ["G-M5", "WP-F-001", "WP-F-009"], "consumes_interfaces": ["IF-08", "IF-10"] },
+    { "id": "WP-M6-ART", "role": "art", "name": "M6 scoped art and animation production", "write_set": ["assets/M6/"], "depends_on": ["G-M5"], "consumes_interfaces": ["IF-08", "IF-10"] },
+    { "id": "WP-M6-AUDIO", "role": "audio", "name": "M6 scoped audio production", "write_set": ["audio/M6/"], "depends_on": ["G-M5"], "consumes_interfaces": ["IF-08", "IF-10"] },
+    { "id": "WP-M6-UX", "role": "ux", "name": "M6 scoped UX and localization", "write_set": ["presentation/M6/"], "depends_on": ["G-M5"], "consumes_interfaces": ["IF-08", "IF-10"] },
+    {
+      "id": "G-M6",
+      "role": "producer",
+      "name": "M6 integrated milestone gate",
+      "write_set": ["evidence/gates/M6/"],
+      "depends_on": [
+        "WP-F-001", "WP-F-002", "WP-F-003", "WP-F-004", "WP-F-005",
+        "WP-F-006", "WP-F-007", "WP-F-008", "WP-F-009", "WP-F-010",
+        "WP-F-011", "WP-F-012", "WP-F-013", "WP-M6-ART", "WP-M6-AUDIO", "WP-M6-UX"
+      ],
+      "consumes_interfaces": ["IF-01", "IF-02", "IF-03", "IF-04", "IF-05", "IF-06", "IF-07", "IF-08", "IF-09", "IF-10"]
+    }
+  ]
+}
