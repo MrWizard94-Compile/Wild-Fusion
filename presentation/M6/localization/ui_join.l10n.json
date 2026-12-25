@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.join",
+  "focus_order": [
+    "input.server_addr",
+    "btn.connect",
+    "panel.save_status_admin_only",
+    "btn.back"
+  ],
+  "keyboard_only_reachable": true,
+  "locales": {
+    "en": {
+      "title": "Server Join & Restricted Save/Restart Status",
+      "caption": "[System notification: server save status updated]"
+    },
+    "qps-ploc": {
+      "title": "[!! Sërvër Jöïn & Rëstrïctëd Sävë/Rëstärt Stätüs !!]",
+      "caption": "[!! [Systëm nötïfïcätïön: sërvër sävë stätüs üpdätëd] !!]"
+    }
+  }
+}

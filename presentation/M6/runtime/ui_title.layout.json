@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "M6A-041",
+  "bundle_id": "asset.ui.title",
+  "screen_id": "ui.title",
+  "section_02_ref": "Title & Entry",
+  "embedded_surfaces_and_variants": [],
+  "wcag_aaa_contrast": {
+    "primary_on_panel": 16.42,
+    "primary_on_card": 14.92,
+    "muted_on_panel": 11.95,
+    "ok_badge": 11.18,
+    "warn_badge": 11.06,
+    "fault_badge": 11.11,
+    "captions": 21
+  },
+  "non_color_shape_cues": true,
+  "responsive_scales_supported": [
+    75,
+    100,
+    125,
+    150,
+    200
+  ],
+  "controls": [
+    "btn.play_solo",
+    "btn.join_server",
+    "btn.settings",
+    "btn.help",
+    "btn.quit"
+  ],
+  "states": [
+    {
+      "badge": "◆ READY",
+      "tone": "ok",
+      "text": "Build M6 First Playable • Standalone Authoritative Client"
+    },
+    {
+      "badge": "▲ NOTICE",
+      "tone": "warn",
+      "text": "Offline / Local Dedicated Server Mode ($0 spend, pre-release)"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.help",
+  "focus_order": [
+    "list.objectives",
+    "btn.skip_hints",
+    "btn.replay_tutorial",
+    "btn.close"
+  ],
+  "keyboard_only_reachable": true,
+  "locales": {
+    "en": {
+      "title": "Contextual Onboarding & Controls Help",
+      "caption": "[Objective updated: connect starter power grid]"
+    },
+    "qps-ploc": {
+      "title": "[!! Cöntëxtüäl Önböärdïng & Cöntröls Hëlp !!]",
+      "caption": "[!! [Öbjëctïvë üpdätëd: cönnëct stärtër pöwër grïd] !!]"
+    }
+  }
+}

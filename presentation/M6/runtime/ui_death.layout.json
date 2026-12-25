@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "M6A-051",
+  "bundle_id": "asset.ui.death",
+  "screen_id": "ui.death",
+  "section_02_ref": "Death & Recovery Container",
+  "embedded_surfaces_and_variants": [],
+  "wcag_aaa_contrast": {
+    "primary_on_panel": 16.42,
+    "primary_on_card": 14.92,
+    "muted_on_panel": 11.95,
+    "ok_badge": 11.18,
+    "warn_badge": 11.06,
+    "fault_badge": 11.11,
+    "captions": 21
+  },
+  "non_color_shape_cues": true,
+  "responsive_scales_supported": [
+    75,
+    100,
+    125,
+    150,
+    200
+  ],
+  "controls": [
+    "summary.recovery_crate",
+    "btn.inspect_recovery_marker",
+    "btn.respawn_safe_pad"
+  ],
+  "states": [
+    {
+      "badge": "▲ RECOVERABLE",
+      "tone": "warn",
+      "text": "Carried stock sealed in Recovery Crate #1 (900s timer, 0 wipe)"
+    },
+    {
+      "badge": "◆ IDEMPOTENT",
+      "tone": "ok",
+      "text": "Single death disposition confirmed • Duplicate claim blocked"
+    }
+  ]
+}

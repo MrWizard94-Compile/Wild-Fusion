@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.hud",
+  "focus_order": [
+    "bar.health",
+    "bar.stamina",
+    "prompt.interact",
+    "hotbar.slots_8",
+    "banner.connection"
+  ],
+  "keyboard_only_reachable": true,
+  "locales": {
+    "en": {
+      "title": "Character HUD & Connection Status",
+      "caption": "[ALERT: Machine fault or power cut — Extractor #1 unpowered]"
+    },
+    "qps-ploc": {
+      "title": "[!! Chäräctër HÜD & Cönnëctïön Stätüs !!]",
+      "caption": "[!! [ÄLËRT: Mächïnë fäült ör pöwër cüt — Ëxträctör #1 ünpöwërëd] !!]"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.settings",
+  "focus_order": [
+    "slider.ui_scale",
+    "slider.fov",
+    "toggle.captions",
+    "toggle.reduced_motion",
+    "toggle.hold_sprint",
+    "btn.remap_keys"
+  ],
+  "keyboard_only_reachable": true,
+  "locales": {
+    "en": {
+      "title": "Accessibility, Keybinds & Display Settings",
+      "caption": "[Settings saved and persisted across restart]"
+    },
+    "qps-ploc": {
+      "title": "[!! Äccëssïbïlïty, Këybïnds & Dïspläy Sëttïngs !!]",
+      "caption": "[!! [Sëttïngs sävëd änd përsïstëd äcröss rëstärt] !!]"
+    }
+  }
+}

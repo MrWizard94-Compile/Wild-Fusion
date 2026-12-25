@@ -1,0 +1,29 @@
+{
+  "tool": "verify-wp-m6-ux.mjs",
+  "status": "PASS",
+  "mode": "verify_only",
+  "receipt_rel": "presentation/M6/wp-m6-ux-receipt.v1.0.json",
+  "receipt_sha256": "1f04d7f425e409ba6d5813b45d7e082e378a127cb18e91b785a7b87ffa4f1bd3",
+  "ux_kit_digest_sha256": "0dde48efbdb7af6e246f2d1182ecd4a64d1403e94e89d406b8b66b6aa8b1ba47",
+  "metrics": {
+    "bundles_verified": 12,
+    "deliverable_slots_verified": 48,
+    "embedded_variants_verified": 4,
+    "embedded_surfaces_verified": 5,
+    "qps_150_captures_zero_overflow": 4,
+    "min_wcag_aaa_contrast": 11.06,
+    "negative_overflow_detected": 1,
+    "external_spend_usd": 0
+  },
+  "negative_controls_passed": 8,
+  "adapter_summary": {
+    "work_package": "WP-M6-UX",
+    "slice_id": "M6A-UX-ALL-12",
+    "status": "self_tested_candidate",
+    "verified_reviewer": null,
+    "input_hashes_checked": 7,
+    "mandatory_cases_verified": [
+      "M6-021"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-M6-UX",
+  "milestone": "M6",
+  "role": "ux",
+  "status": "accepted",
+  "covered_packets": [
+    "M6A-041-A",
+    "M6A-042-A",
+    "M6A-043-A",
+    "M6A-044-A",
+    "M6A-045-A",
+    "M6A-046-A",
+    "M6A-047-A",
+    "M6A-048-A",
+    "M6A-049-A",
+    "M6A-050-A",
+    "M6A-051-A",
+    "M6A-052-A"
+  ],
+  "bundles_verified": 12,
+  "deliverable_slots_verified": 48,
+  "embedded_variants_verified": 4,
+  "embedded_surfaces_verified": 5,
+  "verified_cases": [
+    {
+      "id": "M6-021",
+      "verdict": "PASS",
+      "scope": "owned_case"
+    }
+  ],
+  "predecessor_acceptances": [
+    {
+      "work_package": "G-M5",
+      "path": "evidence/gates/M5/g-m5-completion-acceptance.v1.0.json",
+      "commit_sha": "7616120e4920e18056956bd42a34856143f52406"
+    }
+  ],
+  "consumed_interfaces": [
+    "IF-08",
+    "IF-10"
+  ],
+  "receipt_path": "presentation/M6/wp-m6-ux-receipt.v1.0.json",
+  "receipt_sha256": "33de9ce3a62faf40033fe55e3b1185999a7f977ca2895c41bf05d6f1a1beb786",
+  "review_receipt_path": "evidence/m6/WP-M6-UX/review-receipt.v1.0.json",
+  "review_receipt_sha256": "a7ad0827096a585fb4a1ccad9071f48e610e7de6e71ceac0c5e0e99d9cb6232c",
+  "reviewer_conversation_id": "36a19419cce4d9ad47f521d623305893",
+  "ux_kit_digest_sha256": "0dde48efbdb7af6e246f2d1182ecd4a64d1403e94e89d406b8b66b6aa8b1ba47",
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "timestamp_utc": "2026-12-25T16:45:02.749Z"
+}

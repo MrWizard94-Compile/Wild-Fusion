@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "M6A-042",
+  "bundle_id": "asset.ui.join",
+  "screen_id": "ui.join",
+  "section_02_ref": "Server Join + ui.join.save_status",
+  "embedded_surfaces_and_variants": [
+    "ui.join.save_status"
+  ],
+  "wcag_aaa_contrast": {
+    "primary_on_panel": 16.42,
+    "primary_on_card": 14.92,
+    "muted_on_panel": 11.95,
+    "ok_badge": 11.18,
+    "warn_badge": 11.06,
+    "fault_badge": 11.11,
+    "captions": 21
+  },
+  "non_color_shape_cues": true,
+  "responsive_scales_supported": [
+    75,
+    100,
+    125,
+    150,
+    200
+  ],
+  "controls": [
+    "input.server_addr",
+    "btn.connect",
+    "panel.save_status_admin_only",
+    "btn.back"
+  ],
+  "states": [
+    {
+      "badge": "◆ COMMITTED",
+      "tone": "ok",
+      "text": "Save Rev #42 committed (WAL CRC verified • Admin/Dev Read-Only)"
+    },
+    {
+      "badge": "X UNAUTHORIZED",
+      "tone": "fault",
+      "text": "Non-admin player: save/restart mutation restricted (403 READ_ONLY)"
+    },
+    {
+      "badge": "▲ RESTARTING",
+      "tone": "warn",
+      "text": "Server restart recovery: backup hash preserved on migration failure"
+    }
+  ]
+}

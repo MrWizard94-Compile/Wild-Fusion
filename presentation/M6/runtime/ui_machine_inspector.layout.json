@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "M6A-049",
+  "bundle_id": "asset.ui.machine_inspector",
+  "screen_id": "ui.machine_inspector",
+  "section_02_ref": "Machine Inspector + batch/generator/source + belt + permissions",
+  "embedded_surfaces_and_variants": [
+    "ui.machine.batch",
+    "ui.machine.generator",
+    "ui.machine.source",
+    "ui.machine_inspector.belt_status",
+    "ui.machine_inspector.permissions"
+  ],
+  "wcag_aaa_contrast": {
+    "primary_on_panel": 16.42,
+    "primary_on_card": 14.92,
+    "muted_on_panel": 11.95,
+    "ok_badge": 11.18,
+    "warn_badge": 11.06,
+    "fault_badge": 11.11,
+    "captions": 21
+  },
+  "non_color_shape_cues": true,
+  "responsive_scales_supported": [
+    75,
+    100,
+    125,
+    150,
+    200
+  ],
+  "controls": [
+    "tab.batch_smelter_assembler",
+    "tab.generator",
+    "tab.extractor_source",
+    "tab.belt_status",
+    "tab.permissions"
+  ],
+  "states": [
+    {
+      "badge": "◆ BATCH",
+      "tone": "ok",
+      "text": "Smelter (4 Ore+1 Coal->4 Ingot, 20s) • Assembler (4 kW, 2 Ingot->1 Part)"
+    },
+    {
+      "badge": "◆ SOURCE",
+      "tone": "ok",
+      "text": "Extractor (2 kW, 3s/ore) • Deposit Remaining: 142 • Generator: 10 kW (60s coal)"
+    },
+    {
+      "badge": "▲ BELT BLOCKED",
+      "tone": "warn",
+      "text": "Conveyor Belt #3: OUTPUT_BLOCKED (dest full) • Clear downstream crate"
+    },
+    {
+      "badge": "X PERMISSION",
+      "tone": "fault",
+      "text": "Role: Owner/Group/Visitor/Unauthorized • Revoked mid-action -> DENIED"
+    }
+  ]
+}

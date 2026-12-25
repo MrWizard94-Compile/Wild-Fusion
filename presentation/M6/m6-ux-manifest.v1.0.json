@@ -1,0 +1,625 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-M6-UX",
+  "milestone": "M6",
+  "case_id": "M6-021",
+  "external_spend_usd": 0,
+  "total_bundles": 12,
+  "total_deliverable_slots": 48,
+  "embedded_machine_variants_covered": [
+    "ui.machine.manual",
+    "ui.machine.batch",
+    "ui.machine.generator",
+    "ui.machine.source"
+  ],
+  "embedded_surfaces_covered": [
+    "ui.inventory.storage",
+    "ui.machine_inspector.permissions",
+    "ui.machine_inspector.belt_status",
+    "ui.hud.connection_status",
+    "ui.join.save_status"
+  ],
+  "wcag_aaa_contrast_ratios": {
+    "primary_on_panel": 16.42,
+    "primary_on_card": 14.92,
+    "muted_on_panel": 11.95,
+    "ok_badge": 11.18,
+    "warn_badge": 11.06,
+    "fault_badge": 11.11,
+    "captions": 21
+  },
+  "screens": [
+    {
+      "packet_id": "M6A-041",
+      "bundle_id": "asset.ui.title",
+      "screen_id": "ui.title",
+      "embedded": [],
+      "source_html": "presentation/M6/sources/ui_title.html",
+      "runtime_layout": "presentation/M6/runtime/ui_title.layout.json",
+      "focus_l10n_map": "presentation/M6/localization/ui_title.l10n.json",
+      "capture_100_png": "presentation/M6/captures/ui_title_1280x720_100.png",
+      "capture_100_sha256": "787383fbb4d6125c4cbeaf7f5ab2b2682dd49ea512ee4fa5e515e8753a547b32",
+      "audit_100": {
+        "screen": "ui.title",
+        "locale": "en",
+        "scalePct": 100,
+        "viewport": [
+          1280,
+          577
+        ],
+        "checkedBoxes": 9,
+        "overflowCount": 0,
+        "focusableCount": 5,
+        "details": []
+      },
+      "capture_150_qps_png": null,
+      "audit_150_qps": null
+    },
+    {
+      "packet_id": "M6A-042",
+      "bundle_id": "asset.ui.join",
+      "screen_id": "ui.join",
+      "embedded": [
+        "ui.join.save_status"
+      ],
+      "source_html": "presentation/M6/sources/ui_join.html",
+      "runtime_layout": "presentation/M6/runtime/ui_join.layout.json",
+      "focus_l10n_map": "presentation/M6/localization/ui_join.l10n.json",
+      "capture_100_png": "presentation/M6/captures/ui_join_1280x720_100.png",
+      "capture_100_sha256": "48e996446677f27157d3f22de2a641115c8cde0faffaf31a84f84fad5cb2758c",
+      "audit_100": {
+        "screen": "ui.join",
+        "locale": "en",
+        "scalePct": 100,
+        "viewport": [
+          1280,
+          577
+        ],
+        "checkedBoxes": 9,
+        "overflowCount": 0,
+        "focusableCount": 4,
+        "details": []
+      },
+      "capture_150_qps_png": "presentation/M6/captures/ui_join_qps_1280x720_150.png",
+      "audit_150_qps": {
+        "screen": "ui.join",
+        "locale": "qps-ploc",
+        "scalePct": 150,
+        "viewport": [
+          1280,
+          577
+        ],
+        "checkedBoxes": 9,
+        "overflowCount": 0,
+        "focusableCount": 4,
+        "details": []
+      }
+    },
+    {
+      "packet_id": "M6A-043",
+      "bundle_id": "asset.ui.spawn",
+      "screen_id": "ui.spawn",
+      "embedded": [],
+      "source_html": "presentation/M6/sources/ui_spawn.html",
+      "runtime_layout": "presentation/M6/runtime/ui_spawn.layout.json",
+      "focus_l10n_map": "presentation/M6/localization/ui_spawn.l10n.json",
+      "capture_100_png": "presentation/M6/captures/ui_spawn_1280x720_100.png",
+      "capture_100_sha256": "1139539678c1c79bf44ce4d2e80052e809c2614975423cb48d0746c7c444b11a",
+      "audit_100": {
+        "screen": "ui.spawn",
+        "locale": "en",
+        "scalePct": 100,
+        "viewport": [
+          1280,
+          577
+        ],
+        "checkedBoxes": 7,
+        "overflowCount": 0,
+        "focusableCount": 3,
+        "details": []
+      },
+      "capture_150_qps_png": null,
+      "audit_150_qps": null
+    },
+    {
+      "packet_id": "M6A-044",
+      "bundle_id": "asset.ui.settings",
+      "screen_id": "ui.settings",
+      "embedded": [],
+      "source_html": "presentation/M6/sources/ui_settings.html",
+      "runtime_layout": "presentation/M6/runtime/ui_settings.layout.json",
+      "focus_l10n_map": "presentation/M6/localization/ui_settings.l10n.json",
+      "capture_100_png": "presentation/M6/captures/ui_settings_1280x720_100.png",
+      "capture_100_sha256": "00460e27abf25a3611eddf6ae99df12f756f11e3c96b68f70a212e8ab018f721",
+      "audit_100": {
+        "screen": "ui.settings",
+        "locale": "en",
+        "scalePct": 100,
+        "viewport": [
+          1280,
+          577
+        ],
+        "checkedBoxes": 11,
+        "overflowCount": 0,
+        "focusableCount": 6,
+        "details": []
+      },
+      "capture_150_qps_png": null,
+      "audit_150_qps": null
+    },
+    {
+      "packet_id": "M6A-045",
+      "bundle_id": "asset.ui.hud",
+      "screen_id": "ui.hud",
+      "embedded": [
+        "ui.hud.connection_status"
+      ],
+      "source_html": "presentation/M6/sources/ui_hud.html",
+      "runtime_layout": "presentation/M6/runtime/ui_hud.layout.json",
+      "focus_l10n_map": "presentation/M6/localization/ui_hud.l10n.json",
+      "capture_100_png": "presentation/M6/captures/ui_hud_1280x720_100.png",
+      "capture_100_sha256": "9d63f305f45aebe4fcaec449f35baf880c962a92dbf29b6bdbd86f391a9a4eec",
+      "audit_100": {
+        "screen": "ui.hud",
+        "locale": "en",
+        "scalePct": 100,
+        "viewport": [
+          1280,
+          577
+        ],
+        "checkedBoxes": 10,
+        "overflowCount": 0,
+        "focusableCount": 5,
+        "details": []
+      },
+      "capture_150_qps_png": "presentation/M6/captures/ui_hud_qps_1280x720_150.png",
+      "audit_150_qps": {
+        "screen": "ui.hud",
+        "locale": "qps-ploc",
+        "scalePct": 150,
+        "viewport": [
+          1280,
+          577
+        ],
+        "checkedBoxes": 10,
+        "overflowCount": 0,
+        "focusableCount": 5,
+        "details": []
+      }
+    },
+    {
+      "packet_id": "M6A-046",
+      "bundle_id": "asset.ui.inventory",
+      "screen_id": "ui.inventory",
+      "embedded": [
+        "ui.inventory.storage"
+      ],
+      "source_html": "presentation/M6/sources/ui_inventory.html",
+      "runtime_layout": "presentation/M6/runtime/ui_inventory.layout.json",
+      "focus_l10n_map": "presentation/M6/localization/ui_inventory.l10n.json",
+      "capture_100_png": "presentation/M6/captures/ui_inventory_1280x720_100.png",
+      "capture_100_sha256": "699dc0f32ba49d0cb2d8addfc5c025ad317c4d380e8ff0f8941b3f9b3974e3ec",
+      "audit_100": {
+        "screen": "ui.inventory",
+        "locale": "en",
+        "scalePct": 100,
+        "viewport": [
+          1280,
+          577
+        ],
+        "checkedBoxes": 10,
+        "overflowCount": 0,
+        "focusableCount": 5,
+        "details": []
+      },
+      "capture_150_qps_png": "presentation/M6/captures/ui_inventory_qps_1280x720_150.png",
+      "audit_150_qps": {
+        "screen": "ui.inventory",
+        "locale": "qps-ploc",
+        "scalePct": 150,
+        "viewport": [
+          1280,
+          577
+        ],
+        "checkedBoxes": 10,
+        "overflowCount": 0,
+        "focusableCount": 5,
+        "details": []
+      }
+    },
+    {
+      "packet_id": "M6A-047",
+      "bundle_id": "asset.ui.crafting",
+      "screen_id": "ui.crafting",
+      "embedded": [
+        "ui.machine.manual"
+      ],
+      "source_html": "presentation/M6/sources/ui_crafting.html",
+      "runtime_layout": "presentation/M6/runtime/ui_crafting.layout.json",
+      "focus_l10n_map": "presentation/M6/localization/ui_crafting.l10n.json",
+      "capture_100_png": "presentation/M6/captures/ui_crafting_1280x720_100.png",
+      "capture_100_sha256": "a708086655bbb6b7bfb02ce816b76df0308c07b9923a1226b5122fcc9b7dd6bb",
+      "audit_100": {
+        "screen": "ui.crafting",
+        "locale": "en",
+        "scalePct": 100,
+        "viewport": [
+          1280,
+          577
+        ],
+        "checkedBoxes": 9,
+        "overflowCount": 0,
+        "focusableCount": 4,
+        "details": []
+      },
+      "capture_150_qps_png": null,
+      "audit_150_qps": null
+    },
+    {
+      "packet_id": "M6A-048",
+      "bundle_id": "asset.ui.build",
+      "screen_id": "ui.build",
+      "embedded": [],
+      "source_html": "presentation/M6/sources/ui_build.html",
+      "runtime_layout": "presentation/M6/runtime/ui_build.layout.json",
+      "focus_l10n_map": "presentation/M6/localization/ui_build.l10n.json",
+      "capture_100_png": "presentation/M6/captures/ui_build_1280x720_100.png",
+      "capture_100_sha256": "f4df469cf82b58494cde4aae561879dd7ec8674dc141d678dc2b6f405c1246f6",
+      "audit_100": {
+        "screen": "ui.build",
+        "locale": "en",
+        "scalePct": 100,
+        "viewport": [
+          1280,
+          577
+        ],
+        "checkedBoxes": 9,
+        "overflowCount": 0,
+        "focusableCount": 5,
+        "details": []
+      },
+      "capture_150_qps_png": null,
+      "audit_150_qps": null
+    },
+    {
+      "packet_id": "M6A-049",
+      "bundle_id": "asset.ui.machine_inspector",
+      "screen_id": "ui.machine_inspector",
+      "embedded": [
+        "ui.machine.batch",
+        "ui.machine.generator",
+        "ui.machine.source",
+        "ui.machine_inspector.belt_status",
+        "ui.machine_inspector.permissions"
+      ],
+      "source_html": "presentation/M6/sources/ui_machine_inspector.html",
+      "runtime_layout": "presentation/M6/runtime/ui_machine_inspector.layout.json",
+      "focus_l10n_map": "presentation/M6/localization/ui_machine_inspector.l10n.json",
+      "capture_100_png": "presentation/M6/captures/ui_machine_inspector_1280x720_100.png",
+      "capture_100_sha256": "c210c2454fc2035ccd06cc00a2bb8affbfc325d26516b9afdf0458732652b9c0",
+      "audit_100": {
+        "screen": "ui.machine_inspector",
+        "locale": "en",
+        "scalePct": 100,
+        "viewport": [
+          1280,
+          577
+        ],
+        "checkedBoxes": 11,
+        "overflowCount": 0,
+        "focusableCount": 5,
+        "details": []
+      },
+      "capture_150_qps_png": "presentation/M6/captures/ui_machine_inspector_qps_1280x720_150.png",
+      "audit_150_qps": {
+        "screen": "ui.machine_inspector",
+        "locale": "qps-ploc",
+        "scalePct": 150,
+        "viewport": [
+          1280,
+          577
+        ],
+        "checkedBoxes": 11,
+        "overflowCount": 0,
+        "focusableCount": 5,
+        "details": []
+      }
+    },
+    {
+      "packet_id": "M6A-050",
+      "bundle_id": "asset.ui.power_overlay",
+      "screen_id": "ui.power_overlay",
+      "embedded": [],
+      "source_html": "presentation/M6/sources/ui_power_overlay.html",
+      "runtime_layout": "presentation/M6/runtime/ui_power_overlay.layout.json",
+      "focus_l10n_map": "presentation/M6/localization/ui_power_overlay.l10n.json",
+      "capture_100_png": "presentation/M6/captures/ui_power_overlay_1280x720_100.png",
+      "capture_100_sha256": "8ecd7ccf7f4fb4a8d8a4a132454262e32748e441210ba69e8df3b5ab50eab3d2",
+      "audit_100": {
+        "screen": "ui.power_overlay",
+        "locale": "en",
+        "scalePct": 100,
+        "viewport": [
+          1280,
+          577
+        ],
+        "checkedBoxes": 8,
+        "overflowCount": 0,
+        "focusableCount": 3,
+        "details": []
+      },
+      "capture_150_qps_png": null,
+      "audit_150_qps": null
+    },
+    {
+      "packet_id": "M6A-051",
+      "bundle_id": "asset.ui.death",
+      "screen_id": "ui.death",
+      "embedded": [],
+      "source_html": "presentation/M6/sources/ui_death.html",
+      "runtime_layout": "presentation/M6/runtime/ui_death.layout.json",
+      "focus_l10n_map": "presentation/M6/localization/ui_death.l10n.json",
+      "capture_100_png": "presentation/M6/captures/ui_death_1280x720_100.png",
+      "capture_100_sha256": "8104a03e0727ce057df72c72db5345da05f37f758025efb2f1931f47c883907e",
+      "audit_100": {
+        "screen": "ui.death",
+        "locale": "en",
+        "scalePct": 100,
+        "viewport": [
+          1280,
+          577
+        ],
+        "checkedBoxes": 7,
+        "overflowCount": 0,
+        "focusableCount": 3,
+        "details": []
+      },
+      "capture_150_qps_png": null,
+      "audit_150_qps": null
+    },
+    {
+      "packet_id": "M6A-052",
+      "bundle_id": "asset.ui.help",
+      "screen_id": "ui.help",
+      "embedded": [],
+      "source_html": "presentation/M6/sources/ui_help.html",
+      "runtime_layout": "presentation/M6/runtime/ui_help.layout.json",
+      "focus_l10n_map": "presentation/M6/localization/ui_help.l10n.json",
+      "capture_100_png": "presentation/M6/captures/ui_help_1280x720_100.png",
+      "capture_100_sha256": "3e7fa85b3216c3b224fbc8009d34a4af9969ac012c014b01bae728a698adeed3",
+      "audit_100": {
+        "screen": "ui.help",
+        "locale": "en",
+        "scalePct": 100,
+        "viewport": [
+          1280,
+          577
+        ],
+        "checkedBoxes": 8,
+        "overflowCount": 0,
+        "focusableCount": 4,
+        "details": []
+      },
+      "capture_150_qps_png": null,
+      "audit_150_qps": null
+    }
+  ],
+  "negative_overflow_control": {
+    "html": "presentation/M6/negative-fixtures/neg_overflow_control.html",
+    "png": "presentation/M6/negative-fixtures/neg_overflow_control.png",
+    "audit": {
+      "screen": "ui.hud",
+      "locale": "en",
+      "scalePct": 150,
+      "viewport": [
+        1280,
+        577
+      ],
+      "checkedBoxes": 11,
+      "overflowCount": 1,
+      "focusableCount": 5,
+      "details": [
+        {
+          "id": "neg-overflow-box",
+          "overW": true,
+          "overH": false,
+          "clipped": false
+        }
+      ]
+    }
+  },
+  "deliverable_slot_bindings": [
+    {
+      "slot_id": "asset.ui.title.deliverable.01",
+      "path": "presentation/M6/sources/ui_title.html"
+    },
+    {
+      "slot_id": "asset.ui.title.deliverable.02",
+      "path": "presentation/M6/runtime/ui_title.layout.json"
+    },
+    {
+      "slot_id": "asset.ui.title.deliverable.03",
+      "path": "presentation/M6/localization/ui_title.l10n.json"
+    },
+    {
+      "slot_id": "asset.ui.title.deliverable.04",
+      "path": "presentation/M6/captures/ui_title_1280x720_100.png"
+    },
+    {
+      "slot_id": "asset.ui.join.deliverable.01",
+      "path": "presentation/M6/sources/ui_join.html"
+    },
+    {
+      "slot_id": "asset.ui.join.deliverable.02",
+      "path": "presentation/M6/runtime/ui_join.layout.json"
+    },
+    {
+      "slot_id": "asset.ui.join.deliverable.03",
+      "path": "presentation/M6/localization/ui_join.l10n.json"
+    },
+    {
+      "slot_id": "asset.ui.join.deliverable.04",
+      "path": "presentation/M6/captures/ui_join_1280x720_100.png"
+    },
+    {
+      "slot_id": "asset.ui.spawn.deliverable.01",
+      "path": "presentation/M6/sources/ui_spawn.html"
+    },
+    {
+      "slot_id": "asset.ui.spawn.deliverable.02",
+      "path": "presentation/M6/runtime/ui_spawn.layout.json"
+    },
+    {
+      "slot_id": "asset.ui.spawn.deliverable.03",
+      "path": "presentation/M6/localization/ui_spawn.l10n.json"
+    },
+    {
+      "slot_id": "asset.ui.spawn.deliverable.04",
+      "path": "presentation/M6/captures/ui_spawn_1280x720_100.png"
+    },
+    {
+      "slot_id": "asset.ui.settings.deliverable.01",
+      "path": "presentation/M6/sources/ui_settings.html"
+    },
+    {
+      "slot_id": "asset.ui.settings.deliverable.02",
+      "path": "presentation/M6/runtime/ui_settings.layout.json"
+    },
+    {
+      "slot_id": "asset.ui.settings.deliverable.03",
+      "path": "presentation/M6/localization/ui_settings.l10n.json"
+    },
+    {
+      "slot_id": "asset.ui.settings.deliverable.04",
+      "path": "presentation/M6/captures/ui_settings_1280x720_100.png"
+    },
+    {
+      "slot_id": "asset.ui.hud.deliverable.01",
+      "path": "presentation/M6/sources/ui_hud.html"
+    },
+    {
+      "slot_id": "asset.ui.hud.deliverable.02",
+      "path": "presentation/M6/runtime/ui_hud.layout.json"
+    },
+    {
+      "slot_id": "asset.ui.hud.deliverable.03",
+      "path": "presentation/M6/localization/ui_hud.l10n.json"
+    },
+    {
+      "slot_id": "asset.ui.hud.deliverable.04",
+      "path": "presentation/M6/captures/ui_hud_1280x720_100.png"
+    },
+    {
+      "slot_id": "asset.ui.inventory.deliverable.01",
+      "path": "presentation/M6/sources/ui_inventory.html"
+    },
+    {
+      "slot_id": "asset.ui.inventory.deliverable.02",
+      "path": "presentation/M6/runtime/ui_inventory.layout.json"
+    },
+    {
+      "slot_id": "asset.ui.inventory.deliverable.03",
+      "path": "presentation/M6/localization/ui_inventory.l10n.json"
+    },
+    {
+      "slot_id": "asset.ui.inventory.deliverable.04",
+      "path": "presentation/M6/captures/ui_inventory_1280x720_100.png"
+    },
+    {
+      "slot_id": "asset.ui.crafting.deliverable.01",
+      "path": "presentation/M6/sources/ui_crafting.html"
+    },
+    {
+      "slot_id": "asset.ui.crafting.deliverable.02",
+      "path": "presentation/M6/runtime/ui_crafting.layout.json"
+    },
+    {
+      "slot_id": "asset.ui.crafting.deliverable.03",
+      "path": "presentation/M6/localization/ui_crafting.l10n.json"
+    },
+    {
+      "slot_id": "asset.ui.crafting.deliverable.04",
+      "path": "presentation/M6/captures/ui_crafting_1280x720_100.png"
+    },
+    {
+      "slot_id": "asset.ui.build.deliverable.01",
+      "path": "presentation/M6/sources/ui_build.html"
+    },
+    {
+      "slot_id": "asset.ui.build.deliverable.02",
+      "path": "presentation/M6/runtime/ui_build.layout.json"
+    },
+    {
+      "slot_id": "asset.ui.build.deliverable.03",
+      "path": "presentation/M6/localization/ui_build.l10n.json"
+    },
+    {
+      "slot_id": "asset.ui.build.deliverable.04",
+      "path": "presentation/M6/captures/ui_build_1280x720_100.png"
+    },
+    {
+      "slot_id": "asset.ui.machine_inspector.deliverable.01",
+      "path": "presentation/M6/sources/ui_machine_inspector.html"
+    },
+    {
+      "slot_id": "asset.ui.machine_inspector.deliverable.02",
+      "path": "presentation/M6/runtime/ui_machine_inspector.layout.json"
+    },
+    {
+      "slot_id": "asset.ui.machine_inspector.deliverable.03",
+      "path": "presentation/M6/localization/ui_machine_inspector.l10n.json"
+    },
+    {
+      "slot_id": "asset.ui.machine_inspector.deliverable.04",
+      "path": "presentation/M6/captures/ui_machine_inspector_1280x720_100.png"
+    },
+    {
+      "slot_id": "asset.ui.power_overlay.deliverable.01",
+      "path": "presentation/M6/sources/ui_power_overlay.html"
+    },
+    {
+      "slot_id": "asset.ui.power_overlay.deliverable.02",
+      "path": "presentation/M6/runtime/ui_power_overlay.layout.json"
+    },
+    {
+      "slot_id": "asset.ui.power_overlay.deliverable.03",
+      "path": "presentation/M6/localization/ui_power_overlay.l10n.json"
+    },
+    {
+      "slot_id": "asset.ui.power_overlay.deliverable.04",
+      "path": "presentation/M6/captures/ui_power_overlay_1280x720_100.png"
+    },
+    {
+      "slot_id": "asset.ui.death.deliverable.01",
+      "path": "presentation/M6/sources/ui_death.html"
+    },
+    {
+      "slot_id": "asset.ui.death.deliverable.02",
+      "path": "presentation/M6/runtime/ui_death.layout.json"
+    },
+    {
+      "slot_id": "asset.ui.death.deliverable.03",
+      "path": "presentation/M6/localization/ui_death.l10n.json"
+    },
+    {
+      "slot_id": "asset.ui.death.deliverable.04",
+      "path": "presentation/M6/captures/ui_death_1280x720_100.png"
+    },
+    {
+      "slot_id": "asset.ui.help.deliverable.01",
+      "path": "presentation/M6/sources/ui_help.html"
+    },
+    {
+      "slot_id": "asset.ui.help.deliverable.02",
+      "path": "presentation/M6/runtime/ui_help.layout.json"
+    },
+    {
+      "slot_id": "asset.ui.help.deliverable.03",
+      "path": "presentation/M6/localization/ui_help.l10n.json"
+    },
+    {
+      "slot_id": "asset.ui.help.deliverable.04",
+      "path": "presentation/M6/captures/ui_help_1280x720_100.png"
+    }
+  ]
+}

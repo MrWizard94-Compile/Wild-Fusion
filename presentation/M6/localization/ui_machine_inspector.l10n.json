@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.machine_inspector",
+  "focus_order": [
+    "tab.batch_smelter_assembler",
+    "tab.generator",
+    "tab.extractor_source",
+    "tab.belt_status",
+    "tab.permissions"
+  ],
+  "keyboard_only_reachable": true,
+  "locales": {
+    "en": {
+      "title": "Machine Inspector, Belt Status & Permissions",
+      "caption": "[Machine inspector diagnostics updated]"
+    },
+    "qps-ploc": {
+      "title": "[!! Mächïnë Ïnspëctör, Bëlt Stätüs & Përmïssïöns !!]",
+      "caption": "[!! [Mächïnë ïnspëctör dïägnöstïcs üpdätëd] !!]"
+    }
+  }
+}

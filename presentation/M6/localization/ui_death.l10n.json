@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.death",
+  "focus_order": [
+    "summary.recovery_crate",
+    "btn.inspect_recovery_marker",
+    "btn.respawn_safe_pad"
+  ],
+  "keyboard_only_reachable": true,
+  "locales": {
+    "en": {
+      "title": "Death Disposition & Recovery Spawn",
+      "caption": "[Notification: recovery container placed at last location]"
+    },
+    "qps-ploc": {
+      "title": "[!! Dëäth Dïspösïtïön & Rëcövëry Späwn !!]",
+      "caption": "[!! [Nötïfïcätïön: rëcövëry cöntäïnër pläcëd ät läst löcätïön] !!]"
+    }
+  }
+}

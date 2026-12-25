@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.power_overlay",
+  "focus_order": [
+    "card.island_01",
+    "btn.isolate_breaker",
+    "btn.reconnect_breaker"
+  ],
+  "keyboard_only_reachable": true,
+  "locales": {
+    "en": {
+      "title": "Starter Electrical Network Overlay",
+      "caption": "[ALERT: Power shortage — breaker tripped]"
+    },
+    "qps-ploc": {
+      "title": "[!! Stärtër Ëlëctrïcäl Nëtwörk Övërläy !!]",
+      "caption": "[!! [ÄLËRT: Pöwër shörtägë — brëäkër trïppëd] !!]"
+    }
+  }
+}

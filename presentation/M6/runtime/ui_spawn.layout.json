@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "M6A-043",
+  "bundle_id": "asset.ui.spawn",
+  "screen_id": "ui.spawn",
+  "section_02_ref": "Spawn & Recovery Entry",
+  "embedded_surfaces_and_variants": [],
+  "wcag_aaa_contrast": {
+    "primary_on_panel": 16.42,
+    "primary_on_card": 14.92,
+    "muted_on_panel": 11.95,
+    "ok_badge": 11.18,
+    "warn_badge": 11.06,
+    "fault_badge": 11.11,
+    "captions": 21
+  },
+  "non_color_shape_cues": true,
+  "responsive_scales_supported": [
+    75,
+    100,
+    125,
+    150,
+    200
+  ],
+  "controls": [
+    "card.safe_pad_01",
+    "btn.deploy",
+    "btn.cancel"
+  ],
+  "states": [
+    {
+      "badge": "◆ SAFE PAD",
+      "tone": "ok",
+      "text": "Temperate Forest Pad (Seed #1001) • 30s spawn protection"
+    },
+    {
+      "badge": "▲ LANDMARK",
+      "tone": "warn",
+      "text": "Silent Relay Tower visible at 210 m NE • 6 starter resources verified"
+    }
+  ]
+}

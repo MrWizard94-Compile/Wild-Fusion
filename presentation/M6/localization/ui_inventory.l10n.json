@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.inventory",
+  "focus_order": [
+    "grid.player_24",
+    "grid.storage_shared",
+    "btn.take",
+    "btn.deposit",
+    "btn.split"
+  ],
+  "keyboard_only_reachable": true,
+  "locales": {
+    "en": {
+      "title": "Inventory, Hotbar & Shared Storage Panel",
+      "caption": "[Inventory transfer confirmed]"
+    },
+    "qps-ploc": {
+      "title": "[!! Ïnvëntöry, Hötbär & Shärëd Störägë Pänël !!]",
+      "caption": "[!! [Ïnvëntöry tränsfër cönfïrmëd] !!]"
+    }
+  }
+}

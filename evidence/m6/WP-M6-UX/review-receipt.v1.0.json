@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-M6-UX",
+  "milestone": "M6",
+  "slice_id": "M6A-UX-ALL-12",
+  "review_id": "WP-M6-UX-B",
+  "integration_id": "WP-M6-UX-C",
+  "reviewer_conversation_id": "36a19419cce4d9ad47f521d623305893",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-25T16:44:29Z",
+  "pre_bind_candidate_sha256": {
+    "presentation/M6/scripts/build_m6_ux_kit.mjs": "bb9c5912f871e3bbcc7277b9043727a3b78898667878114079c31afad16e12b3",
+    "presentation/M6/verify-wp-m6-ux.mjs": "0ec9e1d69ba58d797b5cb4057c7897d2f0b2522f6f86316cdcdd0283de71fd21",
+    "presentation/M6/m6-ux-manifest.v1.0.json": "ab48088ad5503fe667cb1877a6b7209ff7cb79adea2317942fb5e5bb566cc4c1",
+    "presentation/M6/wp-m6-ux-receipt.v1.0.json": "1f04d7f425e409ba6d5813b45d7e082e378a127cb18e91b785a7b87ffa4f1bd3",
+    "presentation/M6/captures/ui_hud_1280x720_100.png": "9d63f305f45aebe4fcaec449f35baf880c962a92dbf29b6bdbd86f391a9a4eec",
+    "presentation/M6/captures/ui_hud_qps_1280x720_150.png": "0cea1a642f4aa2269c0259d9afda98fa051c92bbe08886c632dec0436afa647a",
+    "presentation/M6/captures/ui_machine_inspector_1280x720_100.png": "c210c2454fc2035ccd06cc00a2bb8affbfc325d26516b9afdf0458732652b9c0",
+    "presentation/M6/captures/ui_join_1280x720_100.png": "48e996446677f27157d3f22de2a641115c8cde0faffaf31a84f84fad5cb2758c"
+  },
+  "raw_verifier_output_file": "evidence/m6/WP-M6-UX/verifier-output.json",
+  "raw_verifier_output_sha256": "f8174dc3687fea1780bda38414f7ed680849cdcd70b10ec66faefaf11cbd9930",
+  "summary": "Independent read-only audit verified 12/12 UI bundles, 48/48 exact unique canonical WP-M6-UX slot IDs, 4/4 embedded machine variants, 5/5 embedded surfaces (including 403 READ_ONLY ui.join.save_status), WCAG-AAA contrast >= 11.06:1, non-color shape cues, keyboard focus rings, EN + qps-ploc localization, 0 overflow across 12@100% + 4 qps@150%, negative overflow control detected (1), M6-021 PASS, 8/8 schema controls PASS, and SCHEMA_VALID.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed — Independent read-only audit of Milestone M6 WP-M6-UX (M6A-041..052, M6-021) completed with 0 blocking defects. 12/12 bundles, 48/48 canonical slots, 4/4 variants, 5/5 surfaces, WCAG-AAA >= 11.06:1, 0 overflow at 100% & 150% qps-ploc, negative overflow detected, 8/8 negative controls PASS, SCHEMA_VALID. Reviewer: 36a19419cce4d9ad47f521d623305893."
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "M6A-044",
+  "bundle_id": "asset.ui.settings",
+  "screen_id": "ui.settings",
+  "section_02_ref": "D-32 Accessibility Baseline",
+  "embedded_surfaces_and_variants": [],
+  "wcag_aaa_contrast": {
+    "primary_on_panel": 16.42,
+    "primary_on_card": 14.92,
+    "muted_on_panel": 11.95,
+    "ok_badge": 11.18,
+    "warn_badge": 11.06,
+    "fault_badge": 11.11,
+    "captions": 21
+  },
+  "non_color_shape_cues": true,
+  "responsive_scales_supported": [
+    75,
+    100,
+    125,
+    150,
+    200
+  ],
+  "controls": [
+    "slider.ui_scale",
+    "slider.fov",
+    "toggle.captions",
+    "toggle.reduced_motion",
+    "toggle.hold_sprint",
+    "btn.remap_keys"
+  ],
+  "states": [
+    {
+      "badge": "◆ SCALE",
+      "tone": "ok",
+      "text": "UI Scale: 100% / 150% • FOV: 90 deg • Captions: ON (WCAG-AAA)"
+    },
+    {
+      "badge": "◆ REMAP",
+      "tone": "ok",
+      "text": "Keyboard Remap: Interact=KeyE/KeyF • Conflict check active"
+    },
+    {
+      "badge": "◆ MOTION",
+      "tone": "ok",
+      "text": "Reduced Motion: ON (0 Hz flash) • Hold/Toggle Sprint supported"
+    }
+  ]
+}

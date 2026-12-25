@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "M6A-046",
+  "bundle_id": "asset.ui.inventory",
+  "screen_id": "ui.inventory",
+  "section_02_ref": "Inventory + ui.inventory.storage",
+  "embedded_surfaces_and_variants": [
+    "ui.inventory.storage"
+  ],
+  "wcag_aaa_contrast": {
+    "primary_on_panel": 16.42,
+    "primary_on_card": 14.92,
+    "muted_on_panel": 11.95,
+    "ok_badge": 11.18,
+    "warn_badge": 11.06,
+    "fault_badge": 11.11,
+    "captions": 21
+  },
+  "non_color_shape_cues": true,
+  "responsive_scales_supported": [
+    75,
+    100,
+    125,
+    150,
+    200
+  ],
+  "controls": [
+    "grid.player_24",
+    "grid.storage_shared",
+    "btn.take",
+    "btn.deposit",
+    "btn.split"
+  ],
+  "states": [
+    {
+      "badge": "◆ STOCK",
+      "tone": "ok",
+      "text": "Player 24 Slots • Wood 12, Stone 8, Iron Ore 8, Coal 4, Scrap 5"
+    },
+    {
+      "badge": "◆ STORAGE",
+      "tone": "ok",
+      "text": "Shared Crate (Owner: Alpha) • Rev #11 • Atomic take/deposit/split"
+    },
+    {
+      "badge": "X DENIED",
+      "tone": "fault",
+      "text": "Reason: INSUFFICIENT_STOCK / STALE_REVISION — zero local mutation"
+    }
+  ]
+}

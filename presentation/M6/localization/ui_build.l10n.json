@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.build",
+  "focus_order": [
+    "palette.m6_structures",
+    "toggle.grid_snap",
+    "btn.rotate_90",
+    "btn.place",
+    "btn.dismantle"
+  ],
+  "keyboard_only_reachable": true,
+  "locales": {
+    "en": {
+      "title": "Starter Construction Placement Preview",
+      "caption": "[Structure anchored and locked]"
+    },
+    "qps-ploc": {
+      "title": "[!! Stärtër Cönstrüctïön Pläcëmënt Prëvïëw !!]",
+      "caption": "[!! [Strüctürë änchörëd änd löckëd] !!]"
+    }
+  }
+}

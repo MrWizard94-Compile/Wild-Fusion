@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.crafting",
+  "focus_order": [
+    "list.m6_recipes",
+    "btn.craft_1",
+    "btn.cancel_job",
+    "slot.output"
+  ],
+  "keyboard_only_reachable": true,
+  "locales": {
+    "en": {
+      "title": "Workbench Manual Crafting Panel",
+      "caption": "[Workbench crafting queue active]"
+    },
+    "qps-ploc": {
+      "title": "[!! Wörkbënch Mänüäl Cräftïng Pänël !!]",
+      "caption": "[!! [Wörkbënch cräftïng qüëüë äctïvë] !!]"
+    }
+  }
+}

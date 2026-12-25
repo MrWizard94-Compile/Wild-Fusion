@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>ui.build</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 100vw; height: 100vh; overflow: hidden;
+    font-family: "DejaVu Sans", Arial, sans-serif;
+    font-size: 13px; line-height: 1.3;
+    color: #F4F2EB;
+    background: linear-gradient(rgba(12,18,22,0.82), rgba(12,18,22,0.92)), url("file:///home/antigravity/MrWizard94-Compile/Wild-Fusion/assets/M6/captures/m6_machines_kit_sheet.png") center/cover no-repeat;
+  }
+  .shell {
+    width: 100%; height: 100%; padding: 14px 18px;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+  }
+  .hdr {
+    display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    background: #0F1519; border: 2px solid #E0BE7D;
+    border-radius: 6px; padding: 8px 12px; flex-wrap: wrap;
+  }
+  .hdr-title { font-weight: 700; font-size: 1.08em; }
+  .hdr-meta { color: #D5D0C3; font-size: 0.88em; }
+  .panel {
+    background: #161F25; border: 1px solid #E0BE7D;
+    border-radius: 6px; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px;
+    flex: 1 1 auto; overflow: hidden;
+  }
+  .state-row {
+    display: flex; align-items: center; gap: 10px; padding: 7px 10px;
+    border-radius: 5px; border: 1px solid rgba(255,255,255,0.28); flex-wrap: wrap;
+  }
+  .st-ok { background: #0E4429; color: #FFFFFF; }
+  .st-warn { background: #593300; color: #FFFFFF; }
+  .st-fault { background: #7A0D0D; color: #FFFFFF; }
+  .badge { font-weight: 700; letter-spacing: 0.03em; white-space: nowrap; }
+  .st-text { flex: 1 1 240px; word-break: break-word; }
+  .ctrls { display: flex; flex-wrap: wrap; gap: 8px; }
+  .ctrl-btn {
+    background: #0F1519; color: #F4F2EB;
+    border: 2px solid #E0BE7D; border-radius: 4px;
+    padding: 5px 10px; font-size: 0.9em; font-weight: 600;
+  }
+  .ctrl-btn:focus { outline: 3px solid #FFFFFF; outline-offset: 2px; }
+  .caption-bar {
+    background: #000000; color: #FFFFFF; border: 2px solid #FFFFFF;
+    border-radius: 4px; padding: 6px 12px; text-align: center; font-weight: 600;
+  }
+</style>
+</head>
+<body>
+  <div class="shell">
+    <div class="hdr" data-audit-box="1">
+      <div class="hdr-title">Starter Construction Placement Preview</div>
+      <div class="hdr-meta">ui.build • en • 100% • Embedded: none</div>
+    </div>
+    <div class="panel">
+      <div class="state-row st-ok" data-audit-box="1">
+        <span class="badge">◆ VALID SNAP</span>
+        <span class="st-text">build.foundation (4 Wood, 2 Stone) • 2000 mm Grid Snap • Supported</span>
+      </div>
+<div class="state-row st-fault" data-audit-box="1">
+        <span class="badge">X OVERLAP</span>
+        <span class="st-text">Reason: H01_FOOTPRINT_OVERLAP / OUT_OF_RANGE — Placement Refused</span>
+      </div>
+      
+      <div class="ctrls"><button class="ctrl-btn" tabindex="1" data-audit-box="1">palette.m6_structures</button>
+<button class="ctrl-btn" tabindex="2" data-audit-box="1">toggle.grid_snap</button>
+<button class="ctrl-btn" tabindex="3" data-audit-box="1">btn.rotate_90</button>
+<button class="ctrl-btn" tabindex="4" data-audit-box="1">btn.place</button>
+<button class="ctrl-btn" tabindex="5" data-audit-box="1">btn.dismantle</button></div>
+    </div>
+    <div class="caption-bar" data-audit-box="1">[Structure anchored and locked]</div>
+  </div>
+  <pre id="audit-out" style="display:none"></pre>
+  <script>
+    (function(){
+      const boxes = [...document.querySelectorAll('[data-audit-box]')];
+      let overflowCount = 0;
+      const details = [];
+      for (const el of boxes) {
+        const r = el.getBoundingClientRect();
+        const overW = el.scrollWidth > el.clientWidth + 2;
+        const overH = el.scrollHeight > el.clientHeight + 2;
+        const clipped = r.right > window.innerWidth + 2 || r.bottom > window.innerHeight + 2;
+        if (overW || overH || clipped) {
+          overflowCount++;
+          details.push({ id: el.id || el.className, overW, overH, clipped });
+        }
+      }
+      const focusable = document.querySelectorAll('button[tabindex]').length;
+      document.getElementById('audit-out').textContent = JSON.stringify({
+        screen: "ui.build",
+        locale: "en",
+        scalePct: 100,
+        viewport: [window.innerWidth, window.innerHeight],
+        checkedBoxes: boxes.length,
+        overflowCount,
+        focusableCount: focusable,
+        details
+      });
+    })();
+  </script>
+</body>
+</html>

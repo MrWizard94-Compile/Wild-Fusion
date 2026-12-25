@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.title",
+  "focus_order": [
+    "btn.play_solo",
+    "btn.join_server",
+    "btn.settings",
+    "btn.help",
+    "btn.quit"
+  ],
+  "keyboard_only_reachable": true,
+  "locales": {
+    "en": {
+      "title": "Wild Fusion — First Playable",
+      "caption": "[Frontier arrival musical motif plays]"
+    },
+    "qps-ploc": {
+      "title": "[!! Wïld Füsïön — Fïrst Pläyäblë !!]",
+      "caption": "[!! [Fröntïër ärrïväl müsïcäl mötïf pläys] !!]"
+    }
+  }
+}

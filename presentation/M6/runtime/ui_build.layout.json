@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "M6A-048",
+  "bundle_id": "asset.ui.build",
+  "screen_id": "ui.build",
+  "section_02_ref": "Build Preview (D-17 HYBRID)",
+  "embedded_surfaces_and_variants": [],
+  "wcag_aaa_contrast": {
+    "primary_on_panel": 16.42,
+    "primary_on_card": 14.92,
+    "muted_on_panel": 11.95,
+    "ok_badge": 11.18,
+    "warn_badge": 11.06,
+    "fault_badge": 11.11,
+    "captions": 21
+  },
+  "non_color_shape_cues": true,
+  "responsive_scales_supported": [
+    75,
+    100,
+    125,
+    150,
+    200
+  ],
+  "controls": [
+    "palette.m6_structures",
+    "toggle.grid_snap",
+    "btn.rotate_90",
+    "btn.place",
+    "btn.dismantle"
+  ],
+  "states": [
+    {
+      "badge": "◆ VALID SNAP",
+      "tone": "ok",
+      "text": "build.foundation (4 Wood, 2 Stone) • 2000 mm Grid Snap • Supported"
+    },
+    {
+      "badge": "X OVERLAP",
+      "tone": "fault",
+      "text": "Reason: H01_FOOTPRINT_OVERLAP / OUT_OF_RANGE — Placement Refused"
+    }
+  ]
+}
