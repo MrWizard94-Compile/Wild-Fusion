@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-504",
+  "slice_id": "AP-504-01",
+  "renderer": "presentation/reference/scripts/render_if08_hud_captures.mjs",
+  "renderer_sha256": "187b87aeafce9f5f3fad2a0e115446ce30e08d21490e79413c56539c5bfadfdc",
+  "wcag_level": "AAA (>= 7:1)",
+  "captures": [
+    {
+      "id": "hud_active_1280x720_100",
+      "path": "presentation/reference/captures/hud_active_1280x720_100.png",
+      "sha256": "f051582987097f8ac91bc78f01b213bb817d3731341d865c43b32306d69382ea",
+      "bytes": 934973,
+      "resolution": [
+        1280,
+        720
+      ],
+      "scale_pct": 100,
+      "snapshot_revision": 1,
+      "snapshot_sha256": "ee17bd45ddcdea51ae445414dc849e53bcec39444679965a03ca422a12362fdf",
+      "dom_audit": {
+        "viewport": [
+          1280,
+          633
+        ],
+        "overflow_count": 0,
+        "overflows": [],
+        "non_color_shape_icons": 4,
+        "remap_conflict_banner_present": false,
+        "wcag_aaa_palette_min_ratio": 9.7
+      }
+    },
+    {
+      "id": "hud_fault_power_cut_1280x720_100",
+      "path": "presentation/reference/captures/hud_fault_power_cut_1280x720_100.png",
+      "sha256": "3cf907481100eeefc8965e94b4051ee23aa914241355dc5af6cf1e2b0391406e",
+      "bytes": 793393,
+      "resolution": [
+        1280,
+        720
+      ],
+      "scale_pct": 100,
+      "snapshot_revision": 2,
+      "snapshot_sha256": "cc0c7afeaf89366b97c13decb9ea78d3d55e3d01e788ad02794bb75c57ec0cd4",
+      "dom_audit": {
+        "viewport": [
+          1280,
+          633
+        ],
+        "overflow_count": 0,
+        "overflows": [],
+        "non_color_shape_icons": 4,
+        "remap_conflict_banner_present": false,
+        "wcag_aaa_palette_min_ratio": 9.7
+      }
+    },
+    {
+      "id": "hud_restored_recovered_1920x1080_100",
+      "path": "presentation/reference/captures/hud_restored_recovered_1920x1080_100.png",
+      "sha256": "fdca6456637d041fa647e4785d3337165fa398502a53e86d18eac19852f82e89",
+      "bytes": 873686,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "scale_pct": 100,
+      "snapshot_revision": 4,
+      "snapshot_sha256": "90e809d27b5c26e5412b33b43791c629f167d2dc1fb134fe1220cd28ce1b6fc2",
+      "dom_audit": {
+        "viewport": [
+          1920,
+          993
+        ],
+        "overflow_count": 0,
+        "overflows": [],
+        "non_color_shape_icons": 4,
+        "remap_conflict_banner_present": false,
+        "wcag_aaa_palette_min_ratio": 9.7
+      }
+    },
+    {
+      "id": "hud_controls_remap_1280x720_150",
+      "path": "presentation/reference/captures/hud_controls_remap_1280x720_150.png",
+      "sha256": "372ed5b63e953fdd01d18240956135d46ddb807160dc5a823e035a012939e57a",
+      "bytes": 678605,
+      "resolution": [
+        1280,
+        720
+      ],
+      "scale_pct": 150,
+      "snapshot_revision": 4,
+      "snapshot_sha256": "90e809d27b5c26e5412b33b43791c629f167d2dc1fb134fe1220cd28ce1b6fc2",
+      "dom_audit": {
+        "viewport": [
+          1280,
+          633
+        ],
+        "overflow_count": 0,
+        "overflows": [],
+        "non_color_shape_icons": 2,
+        "remap_conflict_banner_present": true,
+        "wcag_aaa_palette_min_ratio": 9.7
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-504",
+  "slice_id": "AP-504-01",
+  "review_id": "AP-504-01-B",
+  "integration_id": "AP-504-01-C",
+  "reviewer_conversation_id": "234ff5118603e16eddd63d92849eb21a",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-25T11:23:38Z",
+  "pre_bind_candidate_sha256": {
+    "presentation/reference/wf-vertical-slice/Cargo.toml": "0148d0b468cb3ee926dec394ba5e11754fe277c74615a543d7d56693119cd2f6",
+    "presentation/reference/wf-vertical-slice/Cargo.lock": "13e344aa1d676b0d0449b31afc9b13ef43c27e1f64c82c4a2963865218876e9b",
+    "presentation/reference/wf-vertical-slice/src/lib.rs": "764260c310d7d31c1a0c9db8a3b3e0d71e2c9d65aeee66e0ca6b11a1ba358007",
+    "presentation/reference/wf-vertical-slice/src/main.rs": "6a3503778feb5cc30f0de537c3201f3fbcb0f413e34dd0f117016c420a3b0168",
+    "presentation/reference/scripts/render_if08_hud_captures.mjs": "187b87aeafce9f5f3fad2a0e115446ce30e08d21490e79413c56539c5bfadfdc",
+    "presentation/reference/vertical-slice-interaction-trace.v1.0.json": "2de428643115b3da298477a986fd7102895ef30be4d7e22a5673ee9554b7b266",
+    "presentation/reference/ui-capture-manifest.v1.0.json": "2531aa32d9c2c74e478ded39294dadeecc074a9c60824798ab9ef9dda30fcb64",
+    "presentation/reference/verify-ap-504-01-interaction.mjs": "09e344f4f005000d7160acf927793b2c44df3a62ca17bd5cabc01dbffef370a5",
+    "presentation/reference/ap-504-01-interaction-receipt.v1.0.json": "4799c86a55282badded1c5925ff08d307633c209506d8ed2f11f95224ef46459",
+    "presentation/reference/captures/hud_active_1280x720_100.png": "f051582987097f8ac91bc78f01b213bb817d3731341d865c43b32306d69382ea",
+    "presentation/reference/captures/hud_controls_remap_1280x720_150.png": "372ed5b63e953fdd01d18240956135d46ddb807160dc5a823e035a012939e57a",
+    "presentation/reference/captures/hud_fault_power_cut_1280x720_100.png": "3cf907481100eeefc8965e94b4051ee23aa914241355dc5af6cf1e2b0391406e",
+    "presentation/reference/captures/hud_restored_recovered_1920x1080_100.png": "fdca6456637d041fa647e4785d3337165fa398502a53e86d18eac19852f82e89"
+  },
+  "post_bind_candidate_sha256": {
+    "presentation/reference/ap-504-01-interaction-receipt.v1.0.json": "57a2efb02b6a91f9a70eed472b8c0879e46456b7197a7617390c08be8ebb3998"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-504-01/verifier-output.json",
+  "raw_verifier_output_sha256": "61d01b26ab9da34a8a624b601636e87f3e6f28f6f252e0ed5b4a79b002532719",
+  "summary": "Independent strictly read-only technical and visual audit verified HEAD == origin/main == 476a353432a7509c6d8774351d89fafe12456004, empty tracked diff, 13/13 pre-bind SHA-256 parity (bit-exact deterministic trace & PNGs across reruns), genuine 9-crate offline coupling with 0 FORBIDDEN_RE/DefaultHasher/floats, two-player auth + Visitor denial, D-17 concurrent overlap refusal & blueprint roundtrip, real breaker-open power cut (0 kW) + p2 predicted rollback -> positive power restoration (10 kW, +2 parts = 4 total) -> real OS SIGKILL crash & dual idempotent recovery (4/4 settled across seam, 0 dupes, second_recover_wal_replayed=0), direct visual inspection PASS across all 4 Chromium HUD captures (1280x720 & 1920x1080, 100% & 150% scale, 0 overflow, verified WCAG-AAA min contrast 9.68:1, live KeyE conflict blocking), 11 unselected M5+ decisions, SCHEMA_VALID, and live verifier PASS (8/8 negative controls).",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nIndependent Technical & Visual Audit Report — AP-504-01-B (Milestone M5 / WP-504 Slice 1), Reviewer: 234ff5118603e16eddd63d92849eb21a, Blocking defects: 0. 13/13 pre-bind hashes verified, all 4 Chromium HUD captures visually inspected PASS (min WCAG contrast 9.68:1, 0 overflow at 100% and 150% scale), 9-crate offline coupling + power cut/restore + real OS SIGKILL dual idempotent recovery PASS, SCHEMA_VALID, live verifier PASS (8/8 negative controls)."
+}

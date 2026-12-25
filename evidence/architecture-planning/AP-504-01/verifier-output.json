@@ -1,0 +1,108 @@
+{
+  "tool": "verify-ap-504-01-interaction.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "self_tested_candidate",
+  "real_os_sigkill": {
+    "pid": 746850,
+    "signal": "SIGKILL",
+    "exit_code": null,
+    "marker_seen": true
+  },
+  "trace_digest_sha256": "11c23d9431a51126c3cb1eb35c736eadbbd248fcd897db778e6f1ce0e130f48a",
+  "recovered_state_sha256": "2b2690d2f3f9b461168097c3eeaf93a1a8c246402888548406ee0aabe4525eb0",
+  "parts_pre_fault": 2,
+  "power_cut_kw": 0,
+  "power_restored_kw": 10,
+  "parts_post_restore": 2,
+  "escrow_settled_qty": 4,
+  "second_recover_wal_replayed": 0,
+  "hud_captures": [
+    {
+      "id": "hud_active_1280x720_100",
+      "res": [
+        1280,
+        720
+      ],
+      "scale": 100,
+      "overflow": 0,
+      "unique_rgb": 9877
+    },
+    {
+      "id": "hud_fault_power_cut_1280x720_100",
+      "res": [
+        1280,
+        720
+      ],
+      "scale": 100,
+      "overflow": 0,
+      "unique_rgb": 7458
+    },
+    {
+      "id": "hud_restored_recovered_1920x1080_100",
+      "res": [
+        1920,
+        1080
+      ],
+      "scale": 100,
+      "overflow": 0,
+      "unique_rgb": 4422
+    },
+    {
+      "id": "hud_controls_remap_1280x720_150",
+      "res": [
+        1280,
+        720
+      ],
+      "scale": 150,
+      "overflow": 0,
+      "unique_rgb": 10869
+    }
+  ],
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "wp503_unaccepted_rejected",
+        "detected": true,
+        "reason": "predecessor_wp502_or_wp503_not_accepted"
+      },
+      {
+        "id": "forbidden_engine_dep_rejected",
+        "detected": true,
+        "reason": "forbidden_dependency_detected:bevy"
+      },
+      {
+        "id": "missing_real_sigkill_rejected",
+        "detected": true,
+        "reason": "missing_real_os_sigkill_evidence"
+      },
+      {
+        "id": "power_restoration_missing_rejected",
+        "detected": true,
+        "reason": "power_cut_or_positive_restoration_invariant_failed"
+      },
+      {
+        "id": "client_prediction_false_success_rejected",
+        "detected": true,
+        "reason": "if08_prediction_rollback_invariant_failed"
+      },
+      {
+        "id": "non_idempotent_sigkill_recovery_rejected",
+        "detected": true,
+        "reason": "sigkill_escrow_recovery_invariant_failed"
+      },
+      {
+        "id": "hud_150_scale_overflow_rejected",
+        "detected": true,
+        "reason": "hud_dom_overflow_detected:hud_controls_remap_1280x720_150:count=2"
+      },
+      {
+        "id": "premature_d32_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-32"
+      }
+    ]
+  }
+}

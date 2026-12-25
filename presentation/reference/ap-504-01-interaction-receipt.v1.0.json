@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-504",
+  "slice_id": "AP-504-01",
+  "work_id": "AP-504-01-A",
+  "review_id": "AP-504-01-B",
+  "integration_id": "AP-504-01-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "presentation/reference/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-504-01/"
+  ],
+  "execution_baseline": "476a353432a7509c6d8774351d89fafe12456004",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "476a353432a7509c6d8774351d89fafe12456004",
+    "adapter_path": "presentation/reference/verify-ap-504-01-interaction.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "presentation/reference/verify-ap-504-01-interaction.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 240000,
+    "input_hashes": {
+      "architecture/wp-502-completion-acceptance.v1.0.json": "8669bc4103d3422cf53406a57fb6fb193a1eb7dc5ced6f26a3b78e6eeb303e93",
+      "assets/reference/wp-503-completion-acceptance.v1.0.json": "e5ba91d1596cb33db4a484d882ef87ca5bc7f7d2a9f930e2c6649567d490a148",
+      "architecture/ap-502-02-interfaces-receipt.v1.0.json": "076978ac4e722a6a0f5fe79ea9b5260c7393065b8c9144276969be6af270c753",
+      "assets/reference/ap-503-02-yield-receipt.v1.0.json": "12ece768a10f6c28c1246aa9ecaf696da10a2d61eac7c408be0c6482a7dac6d1",
+      "presentation/reference/wf-vertical-slice/Cargo.toml": "0148d0b468cb3ee926dec394ba5e11754fe277c74615a543d7d56693119cd2f6",
+      "presentation/reference/wf-vertical-slice/Cargo.lock": "13e344aa1d676b0d0449b31afc9b13ef43c27e1f64c82c4a2963865218876e9b",
+      "presentation/reference/wf-vertical-slice/src/lib.rs": "764260c310d7d31c1a0c9db8a3b3e0d71e2c9d65aeee66e0ca6b11a1ba358007",
+      "presentation/reference/wf-vertical-slice/src/main.rs": "6a3503778feb5cc30f0de537c3201f3fbcb0f413e34dd0f117016c420a3b0168",
+      "presentation/reference/scripts/render_if08_hud_captures.mjs": "187b87aeafce9f5f3fad2a0e115446ce30e08d21490e79413c56539c5bfadfdc",
+      "presentation/reference/vertical-slice-interaction-trace.v1.0.json": "2de428643115b3da298477a986fd7102895ef30be4d7e22a5673ee9554b7b266",
+      "presentation/reference/ui-capture-manifest.v1.0.json": "2531aa32d9c2c74e478ded39294dadeecc074a9c60824798ab9ef9dda30fcb64",
+      "presentation/reference/verify-ap-504-01-interaction.mjs": "09e344f4f005000d7160acf927793b2c44df3a62ca17bd5cabc01dbffef370a5",
+      "presentation/reference/captures/hud_active_1280x720_100.png": "f051582987097f8ac91bc78f01b213bb817d3731341d865c43b32306d69382ea",
+      "presentation/reference/captures/hud_fault_power_cut_1280x720_100.png": "3cf907481100eeefc8965e94b4051ee23aa914241355dc5af6cf1e2b0391406e",
+      "presentation/reference/captures/hud_restored_recovered_1920x1080_100.png": "fdca6456637d041fa647e4785d3337165fa398502a53e86d18eac19852f82e89",
+      "presentation/reference/captures/hud_controls_remap_1280x720_150.png": "372ed5b63e953fdd01d18240956135d46ddb807160dc5a823e035a012939e57a"
+    },
+    "expected_positive": "Two-player cross-seam factory vertical slice compiles offline with -D warnings & 0 FORBIDDEN_RE, passes power cut + positive power restoration + real OS SIGKILL idempotent recovery (4/4 conserved, 0 dupes), read-only IF-08 projections across p1/p2, 4 live Chromium WCAG-AAA HUD captures (100% & 150% scale, 0 overflow, remap conflict blocked), 8/8 negative controls",
+    "expected_negative": "8/8 injected negative controls rejected with exact semantic reason codes"
+  },
+  "summary": {
+    "trace_digest_sha256": "11c23d9431a51126c3cb1eb35c736eadbbd248fcd897db778e6f1ce0e130f48a",
+    "recovered_state_sha256": "2b2690d2f3f9b461168097c3eeaf93a1a8c246402888548406ee0aabe4525eb0",
+    "parts_produced_and_settled_across_seam": 4,
+    "real_os_sigkill_signal": "SIGKILL",
+    "second_recover_wal_replayed": 0,
+    "hud_captures_verified": 4,
+    "forbidden_dependency_matches": 0,
+    "negative_controls_passed": "8/8"
+  },
+  "independent_review": {
+    "reviewer_conversation_id": "234ff5118603e16eddd63d92849eb21a",
+    "review_receipt_path": "evidence/architecture-planning/AP-504-01/review-receipt.v1.0.json",
+    "verdict": "independently_reviewed"
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}
