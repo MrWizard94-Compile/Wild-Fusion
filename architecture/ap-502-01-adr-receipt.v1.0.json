@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-502",
+  "slice_id": "AP-502-01",
+  "work_id": "AP-502-01-A",
+  "review_id": "AP-502-01-B",
+  "integration_id": "AP-502-01-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "architecture/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-502-01/"
+  ],
+  "execution_baseline": "ddba24d2cf8edb7acea9257c47173fe466cfffa0",
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "ddba24d2cf8edb7acea9257c47173fe466cfffa0",
+    "adapter_path": "architecture/verify-ap-502-01-adrs.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "architecture/verify-ap-502-01-adrs.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 60000,
+    "input_hashes": {
+      "prototypes/benchmarks/wp-501-completion-acceptance.v1.0.json": "4435b4b6044e3f7a77a12aaec7e5458ae2228296648af33e780bb89eb44d3ba7",
+      "prototypes/benchmarks/ap-501-02-envelope-receipt.v1.0.json": "78b3c6f40635c9642c511d9777bc6bb5c7697067050b68c2816188baa7aeafb8",
+      "architecture/architecture-adr-matrix.v1.0.json": "f9da53527df041b98d4f707fae57e3b925fb6fe3ec592397c3f2f293174dcf85",
+      "architecture/dependency-lock-and-invalidation-map.v1.0.json": "4e5988efa0aa7c01758e67446fdee16f700a320674f591523a6cf34828ed33a8",
+      "architecture/verify-ap-502-01-adrs.mjs": "4685ce4e800fc39e87853e71c3857c0fb197ab36b7293e12cbf191a606c3fc42"
+    },
+    "expected_positive": "ACCEPT:WP-501 valid, all 5 M5 ADRs (D-01/D-17/D-33/D-37/D-41) contract-hash verified & hard-gate-first scored, dependency lock & invalidation map valid ($0 spend, 0 GPL, 0 vendored CMSP), 11 M5+ decisions unselected in planning/, 8/8 negative controls",
+    "expected_negative": "8/8 injected negative controls rejected with exact semantic reason codes"
+  },
+  "summary": {
+    "recommendations_awaiting_gm5": {
+      "D-01": "BEVY",
+      "D-17": "HYBRID",
+      "D-33": "TIER_SWEEP",
+      "D-37": "STANDALONE",
+      "D-41": "REFERENCE"
+    },
+    "invalidation_triggers_count": 6,
+    "negative_controls_passed": "8/8"
+  },
+  "independent_review": {
+    "reviewer_conversation_id": "37fca9602fa3a38f6dde987fca4a0d50",
+    "review_receipt_path": "evidence/architecture-planning/AP-502-01/review-receipt.v1.0.json",
+    "verdict": "independently_reviewed"
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-502",
+  "slice_id": "AP-502-01",
+  "review_id": "AP-502-01-B",
+  "integration_id": "AP-502-01-C",
+  "reviewer_conversation_id": "37fca9602fa3a38f6dde987fca4a0d50",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-25T10:39:34Z",
+  "pre_bind_candidate_sha256": {
+    "architecture/architecture-adr-matrix.v1.0.json": "f9da53527df041b98d4f707fae57e3b925fb6fe3ec592397c3f2f293174dcf85",
+    "architecture/dependency-lock-and-invalidation-map.v1.0.json": "4e5988efa0aa7c01758e67446fdee16f700a320674f591523a6cf34828ed33a8",
+    "architecture/verify-ap-502-01-adrs.mjs": "4685ce4e800fc39e87853e71c3857c0fb197ab36b7293e12cbf191a606c3fc42",
+    "architecture/ap-502-01-adr-receipt.v1.0.json": "4b0d50e00893f99bbcf9530009f3747d2a1065f02cb7baa553a18126648f6c76"
+  },
+  "post_bind_candidate_sha256": {
+    "architecture/ap-502-01-adr-receipt.v1.0.json": "3d74837300db0ba989560f64fafb8dab7f57f7886fa0ba22bd3689a2cb790452"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-502-01/verifier-output.json",
+  "raw_verifier_output_sha256": "1b44fdadaac42cf6ebe0a28858ae6f19f2a9768829756c30a8f566df4aa91422",
+  "summary": "Independent strictly read-only audit verified HEAD == origin/main == ddba24d2cf8edb7acea9257c47173fe466cfffa0, empty tracked diff, 4/4 pre-bind SHA-256 parity, 5/5 input_hashes parity, exact contract-hash and scoring parity across D-01 (BEVY 470/500, UNREAL disqualified), D-17 (HYBRID 480/500), D-33 (TIER_SWEEP 440/500, M9 recheck open), D-37 (STANDALONE 475/500, FULL disqualified), D-41 (REFERENCE 425/500, TIER_SET disqualified), pre-G-M5 non-lock discipline (all 11 M5+ decisions unselected in planning/), dependency lock & invalidation map ($0 spend, 0 GPL, 0 vendored CMSP), and live read-only verifier PASS (8/8 negative controls).",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nIndependent strictly read-only audit (AP-502-01-B, conversation 37fca9602fa3a38f6dde987fca4a0d50) of Wild Fusion Milestone M5 / WP-502 Slice 1 (AP-502-01) candidate files completed with zero blocking defects. 4/4 pre-bind hashes + 5/5 input_hashes verified, 5/5 M5 ADR contract hashes and hard-gate-first scoring verified, 11 M5+ decisions remain unselected in planning/, live read-only verifier PASS (8/8 negative controls)."
+}

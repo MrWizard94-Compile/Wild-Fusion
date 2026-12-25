@@ -1,0 +1,270 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-502",
+  "slice_id": "AP-502-01",
+  "milestone": "M5",
+  "status": "candidate_adr_awaiting_G_M5_acceptance",
+  "evaluation_order": "hard_gates_first_then_weighted_scoring_on_eligible_only",
+  "planning_contracts_untouched": true,
+  "upstream_acceptance": {
+    "wp_501": "prototypes/benchmarks/wp-501-completion-acceptance.v1.0.json",
+    "wp_501_commit_sha": "ddba24d2cf8edb7acea9257c47173fe466cfffa0",
+    "operating_envelope": "prototypes/benchmarks/operating-envelope-and-rejected-tiers.v1.0.json",
+    "windows_gpu_receipt": "prototypes/benchmarks/gpu-bench-workstation-v1.1/receipt.v1.1.json",
+    "d37_matched_observer": "prototypes/benchmarks/d37-matched-observer-v1.0/measured.json"
+  },
+  "decisions": [
+    {
+      "decision_id": "D-01",
+      "question": "Engine",
+      "authority": "A2",
+      "source_gate": "M5",
+      "contract_hash_sha256": "dca1272290cb455fb15dd0ced1bf4f143893e7208366a03e42825fc6bd3c2e9b",
+      "default_family": "BEVY",
+      "weights": { "C01": 30, "C02": 30, "C03": 25, "C04": 15 },
+      "candidates": [
+        {
+          "family_id": "BEVY",
+          "version": "0.20.1 + Rust 2021 (1.97.1 CI / 1.100.0 Linux)",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "POT-00..POT-07 all PASS; Windows & Linux 30 Hz 3x600s soaks <= 0.937/8.595 ms (Linux) & <= 0.301/4.253 ms (Win), 0 drops; cross-OS 11-crate regression CI green; Windows GTX 1660 Ti 1920x1080 synchronized frames <= 3.157 ms p95; Windows Bevy client/server smoke PASS" },
+            "H02": { "pass": true, "evidence": "WP-103 machine_smelter.glb, modular_bay.glb, worker_rig.glb imported, socket-validated, rendered on Linux & Windows GTX 1660 Ti (unique_rgb=166 / 129)" },
+            "H03": { "pass": true, "evidence": "wf-bevy-server, wf-lightyear-server, wf-domain-hardened, wf-perf-bench all run headless with zero GPU/display and zero forbidden render crates" }
+          },
+          "eligible": true,
+          "scores": { "C01": 5, "C02": 4, "C03": 5, "C04": 5 },
+          "raw_weighted_score": 470,
+          "max_weighted_score": 500,
+          "normalized_score_100": 94.0,
+          "rationale": "Only candidate with zero-FFI native Rust integration across all 11 locked domain crates and D-02 Lightyear 0.31.0, plus verified Windows GTX 1660 Ti hardware rendering and $0 MIT/Apache-2.0 cost."
+        },
+        {
+          "family_id": "GODOT",
+          "version": "3.5.2.stable.custom_build (Linux Debian package)",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "POT-01 Linux scene + POT-02/POT-06 Linux ENet real 2/4 clients (p95=131 ms vs Lightyear 122-126 ms); no Windows GTX 1660 Ti GPU qualification binary installed on MrWizard94" },
+            "H02": { "pass": true, "evidence": "WP-103 GLBs imported and rendered via godot3 on Linux VM" },
+            "H03": { "pass": true, "evidence": "/usr/bin/godot3-server starts and serves ENet without GPU/display" }
+          },
+          "eligible": true,
+          "scores": { "C01": 3, "C02": 4, "C03": 3, "C04": 4 },
+          "raw_weighted_score": 345,
+          "max_weighted_score": 500,
+          "normalized_score_100": 69.0,
+          "rationale": "Eligible fallback candidate; loses on FFI/GDNative maintenance boundary against Rust domain crates, higher network p95 (131 ms vs 122 ms), legacy 3.5.2 package version, and absence of Windows GTX 1660 Ti binary."
+        },
+        {
+          "family_id": "UNREAL",
+          "version": "unavailable_in_connected_environment",
+          "hard_gates": {
+            "H01": { "pass": false, "evidence": "UnrealEditor/UE5Editor/RunUAT absent on Linux VM and MrWizard94 workstation; POT-00..07 unexecuted under $0 spend boundary" },
+            "H02": { "pass": false, "evidence": "Unverified — no editor/import binary available" },
+            "H03": { "pass": false, "evidence": "Unverified — no headless server binary available" }
+          },
+          "eligible": false,
+          "scores": null,
+          "raw_weighted_score": null,
+          "max_weighted_score": 500,
+          "normalized_score_100": null,
+          "rationale": "Disqualified at hard gates H01-H03; never rescued by aggregate estimation."
+        }
+      ],
+      "recommended_family": "BEVY",
+      "final_gate": "G-M5"
+    },
+    {
+      "decision_id": "D-17",
+      "question": "Placement",
+      "authority": "A1",
+      "source_gate": "M5",
+      "contract_hash_sha256": "eaa3ca97ee04f27ecf32c3beee11dc13a684b8dfd63903ca20674a794698e5c2",
+      "default_family": "GRID",
+      "weights": { "C01": 45, "C02": 35, "C03": 20 },
+      "candidates": [
+        {
+          "family_id": "GRID",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "Deterministic 1000mm lattice rejects concurrent overlaps atomically" },
+            "H02": { "pass": true, "evidence": "Bit-exact integer grid save/reload & undo verified in d17-placement-comparison.v1.0.json" }
+          },
+          "eligible": true,
+          "scores": { "C01": 4, "C02": 5, "C03": 5 },
+          "raw_weighted_score": 455,
+          "max_weighted_score": 500,
+          "normalized_score_100": 91.0,
+          "rationale": "Zero socket alignment error and lowest complexity, but rigid 90-degree-only rotation limits non-industrial prop/camp placement."
+        },
+        {
+          "family_id": "HYBRID",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "Industrial machines snap to 1000mm/90-deg sockets with atomic overlap refusal; non-socket props checked by integer AABB bounds with zero double debit" },
+            "H02": { "pass": true, "evidence": "Bit-exact save/reload, blueprint replay, and undo verified across 200 ops (integer mm + deg canonical SHA-256)" }
+          },
+          "eligible": true,
+          "scores": { "C01": 5, "C02": 5, "C03": 4 },
+          "raw_weighted_score": 480,
+          "max_weighted_score": 500,
+          "normalized_score_100": 96.0,
+          "rationale": "Preserves exact 0mm industrial belt/power socket alignment while allowing 15-degree/free non-socket prop placement with deterministic integer persistence."
+        },
+        {
+          "family_id": "FREE",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "AABB overlap rejection works but manual alignment causes frequent placement retries" },
+            "H02": { "pass": true, "evidence": "Deterministic integer mm coordinates survive save/reload" }
+          },
+          "eligible": true,
+          "scores": { "C01": 2, "C02": 2, "C03": 3 },
+          "raw_weighted_score": 220,
+          "max_weighted_score": 500,
+          "normalized_score_100": 44.0,
+          "rationale": "Measured max_socket_error_mm = 215 mm with 0% automatic socket alignment degrades factory belt/power ergonomics."
+        }
+      ],
+      "recommended_family": "HYBRID",
+      "final_gate": "G-M5"
+    },
+    {
+      "decision_id": "D-33",
+      "question": "Asset budgets",
+      "authority": "A2",
+      "source_gate": "M5/M9",
+      "contract_hash_sha256": "76c826c871b1b4a30b30ac23f478a77eb7a5e416439516f6a354db3cff72cfb5",
+      "default_family": "TIER_SWEEP",
+      "weights": { "C01": 40, "C02": 35, "C03": 25 },
+      "candidates": [
+        {
+          "family_id": "TIER_SWEEP",
+          "config_id": "M5_REFERENCE_BUDGET_v1.0",
+          "budget_envelope": {
+            "hero_machine_lod0_max_tris": 6000,
+            "hero_machine_lod1_max_tris": 1800,
+            "modular_structure_lod0_max_tris": 4000,
+            "max_materials_per_asset": 4,
+            "max_texture_resolution_px": 1024,
+            "audio_sample_rate_hz": 48000,
+            "audio_peak_ceiling_dbfs": -1.0,
+            "m9_recheck_mandatory": true
+          },
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "Windows GTX 1660 Ti 1920x1080 1000-proxy scene p95=2.907 ms, p99=3.429 ms; 30 Hz server soak <= 0.301/4.253 ms (Win) & <= 0.937/8.595 ms (Linux); WP-503 reference workshop slice validates exact triangle/material counts before G-M5" },
+            "H02": { "pass": true, "evidence": "D-35 Treatment A silhouette, non-color state icons, WCAG-AAA contrast, and distinct fault audio verified across WP-503/WP-504 before G-M5" }
+          },
+          "eligible": true,
+          "scores": { "C01": 5, "C02": 4, "C03": 4 },
+          "raw_weighted_score": 440,
+          "max_weighted_score": 500,
+          "normalized_score_100": 88.0,
+          "rationale": "Establishes enforceable M5 asset budget ceilings with mandatory M9 full-density recheck; zero unmeasured M9 visual claim."
+        }
+      ],
+      "recommended_family": "TIER_SWEEP",
+      "recommended_config_id": "M5_REFERENCE_BUDGET_v1.0",
+      "final_gate": "G-M5 (M5 baseline; M9 recheck remains open)"
+    },
+    {
+      "decision_id": "D-37",
+      "question": "CMSP (formerly CGP) reuse",
+      "authority": "A2",
+      "source_gate": "M5",
+      "contract_hash_sha256": "5c87395b1acb5dbdd9481ddf2164487a50d13e4323b33a0b673b604d3841dd87",
+      "default_family": "STANDALONE",
+      "weights": { "C01": 35, "C02": 30, "C03": 25, "C04": 10 },
+      "candidates": [
+        {
+          "family_id": "STANDALONE",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "Zero runtime dependence on CMSP or Node/TS inside 30 Hz gameplay server or Bevy client" },
+            "H02": { "pass": true, "evidence": "All 11 locked Rust domain crates pass Windows+Linux CI; matched Windows observer 180/180 oracle matches, fastest p95=0.1416 ms, cold 25.83-53.83 ms, MIT/Apache-2.0 clean" }
+          },
+          "eligible": true,
+          "scores": { "C01": 5, "C02": 5, "C03": 4, "C04": 5 },
+          "raw_weighted_score": 475,
+          "max_weighted_score": 500,
+          "normalized_score_100": 95.0,
+          "rationale": "Zero cross-runtime IPC overhead, zero Node dependency in shipping binary, fastest measured p95 (0.1416 ms vs 0.2388/0.3436 ms), and matches the frozen D-37 standalone default."
+        },
+        {
+          "family_id": "ISOLATED",
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "Pinned CMSP c60bb2d483738840587ca0fba80877f580516742 replayOrdered passes 3/3 test suites + 180/180 Windows observer oracle checks as out-of-process IPC component" },
+            "H02": { "pass": true, "evidence": "MIT license verified (Copyright 2026 MrWizard94-Compile); never enters 30 Hz tick loop" }
+          },
+          "eligible": true,
+          "scores": { "C01": 4, "C02": 3, "C03": 3, "C04": 3 },
+          "raw_weighted_score": 335,
+          "max_weighted_score": 500,
+          "normalized_score_100": 67.0,
+          "rationale": "Measured 1.69x slower IPC p95 (0.2388 ms) and 2-4x slower cold start (109-114 ms) with extra Node >=22 runtime dependency; permitted strictly as optional offline tooling outside core gameplay."
+        },
+        {
+          "family_id": "FULL",
+          "hard_gates": {
+            "H01": { "pass": false, "evidence": "Pinned CMSP c60bb2d4 has provides_3d_engine_or_udp_runtime=false (Node/TS host only, 0 Godot projects, no Bevy/UDP game loop); FULL game integration depends on unverified future CMSP capabilities" },
+            "H02": { "pass": false, "evidence": "FULL game integration unexecuted; probe only covered read-only journal observation (p95=0.3436 ms, cold 181-187 ms)" }
+          },
+          "eligible": false,
+          "scores": null,
+          "raw_weighted_score": null,
+          "max_weighted_score": 500,
+          "normalized_score_100": null,
+          "rationale": "Disqualified at H01 and H02."
+        }
+      ],
+      "recommended_family": "STANDALONE",
+      "final_gate": "G-M5"
+    },
+    {
+      "decision_id": "D-41",
+      "question": "Hardware and performance tiers",
+      "authority": "A2",
+      "source_gate": "M5/M10",
+      "contract_hash_sha256": "fc16d4b7da59be6f6455720ddb0160b735fe6edd634f8514bfa466cd1ab79c3f",
+      "default_family": "REFERENCE",
+      "weights": { "C01": 40, "C02": 35, "C03": 25 },
+      "candidates": [
+        {
+          "family_id": "REFERENCE",
+          "reference_machine": {
+            "hostname": "MrWizard94",
+            "os": "Windows 11 Home x64",
+            "cpu": "Intel Core i7-9700 (8 logical CPUs)",
+            "ram_gib": 47.9,
+            "gpu": "NVIDIA GeForce GTX 1660 Ti (Vulkan driver 621.47)",
+            "measured_resolution": "1920x1080",
+            "server_soak_worst_p95_p99_ms": [0.301, 4.253],
+            "gpu_proxy_worst_p95_p99_ms": [3.157, 3.464]
+          },
+          "hard_gates": {
+            "H01": { "pass": true, "evidence": "100% of declared M5 reference workloads pass on MrWizard94 Windows 11 + GTX 1660 Ti with raw receipts verified" },
+            "H02": { "pass": true, "evidence": "Zero claim for untested low/mid/high tiers or extrapolated capacity; M10 TIER_SET explicitly deferred" }
+          },
+          "eligible": true,
+          "scores": { "C01": 4, "C02": 4, "C03": 5 },
+          "raw_weighted_score": 425,
+          "max_weighted_score": 500,
+          "normalized_score_100": 85.0,
+          "rationale": "Only candidate satisfying H02 ('No claim for untested hardware or extrapolated capacity') at M5; TIER_SET opens at M10 with multi-machine evidence."
+        },
+        {
+          "family_id": "TIER_SET",
+          "hard_gates": {
+            "H01": { "pass": false, "evidence": "Low/Mid/High multi-GPU hardware configuration sets not physically measured at M5" },
+            "H02": { "pass": false, "evidence": "Claiming TIER_SET at M5 from a single GTX 1660 Ti workstation violates H02" }
+          },
+          "eligible": false,
+          "scores": null,
+          "raw_weighted_score": null,
+          "max_weighted_score": 500,
+          "normalized_score_100": null,
+          "rationale": "Disqualified at M5 by H01/H02; scheduled for M10 once multi-tier physical test hardware is measured."
+        }
+      ],
+      "recommended_family": "REFERENCE",
+      "final_gate": "G-M5 (M5 REFERENCE; M10 TIER_SET recheck remains open)"
+    }
+  ],
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}

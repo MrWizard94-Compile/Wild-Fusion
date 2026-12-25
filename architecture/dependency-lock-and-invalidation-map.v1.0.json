@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-502",
+  "slice_id": "AP-502-01",
+  "milestone": "M5",
+  "constitution_cross_os_determinism_law": "ENG-REPRO-001 / TEST-DOMAIN-001 (v7.19.0): platform-independent SHA-256 over canonical serialization, zero DefaultHasher, integer/fixed-point arithmetic for cross-OS domain hashes",
+  "pinned_toolchains": {
+    "rust_ci_pinned": "1.97.1",
+    "rust_edition": "2021",
+    "rustflags": "-D warnings",
+    "node_ci_pinned": "22.16.0",
+    "node_workstation_verified": "25.6.0",
+    "blender_linux_vm": "4.0.2",
+    "ffmpeg_linux_vm": "6.1.1",
+    "sox_linux_vm": "14.4.2"
+  },
+  "locked_runtime_dependencies": [
+    { "name": "bevy", "version": "0.20.1", "license": "MIT OR Apache-2.0", "scope": "client_and_renderer_only_forbidden_in_headless_domain_crates" },
+    { "name": "lightyear", "version": "0.31.0", "license": "MIT OR Apache-2.0", "scope": "network_transport_layer_only_forbidden_in_pure_domain_crates" },
+    { "name": "gltf", "version": "1.4.1", "license": "MIT OR Apache-2.0", "scope": "asset_import_and_validation" },
+    { "name": "serde", "version": "1.0.230", "license": "MIT OR Apache-2.0", "scope": "canonical_serialization" },
+    { "name": "serde_json", "version": "1.0.157", "license": "MIT OR Apache-2.0", "scope": "canonical_json_envelopes" },
+    { "name": "sha2", "version": "0.10.9", "license": "MIT OR Apache-2.0", "scope": "platform_independent_digests" }
+  ],
+  "external_reference_not_vendored": {
+    "name": "Composable-Modularized-Software-Platform (CMSP)",
+    "repo": "https://github.com/MrWizard94-Compile/Composable-Modularized-Software-Platform.git",
+    "pinned_commit": "c60bb2d483738840587ca0fba80877f580516742",
+    "license": "MIT (Copyright (c) 2026 MrWizard94-Compile)",
+    "vendored_files_count": 0,
+    "runtime_coupling": "none_under_STANDALONE_recommendation"
+  },
+  "license_and_spend_boundary": {
+    "external_spend_usd": 0,
+    "gpl_or_copyleft_runtime_crates": 0,
+    "third_party_paid_assets": 0,
+    "public_release_authorized": false
+  },
+  "invalidation_map": [
+    {
+      "trigger": "Engine major/minor upgrade (bevy != 0.20.1) or graphics backend change",
+      "invalidates": ["D-01", "D-33", "D-41", "PA-03 Windows GTX 1660 Ti receipt", "WP-503 runtime captures", "AP-501-bevy-windows-smoke"],
+      "required_action": "Re-run clean locked Windows GPU qualification, Bevy smoke, and WP-503/WP-504 captures before M6 promotion."
+    },
+    {
+      "trigger": "Content catalog mutation (fp-catalog.v1.0.json SHA != ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600)",
+      "invalidates": ["IF-02", "IF-03", "IF-05", "IF-06", "M3/M4/M5 integration digests"],
+      "required_action": "Bump schema/catalog version and re-run migration + full runtime-regression.py across Windows and Linux."
+    },
+    {
+      "trigger": "Persistence WAL/snapshot schema change (IF-06)",
+      "invalidates": ["POT-05", "RC-R-007", "GAP-CLOSURE-M4", "POT-06 soak WAL recovery", "M6-020"],
+      "required_action": "Add forward migration path, verify backup preservation on injected failure, and re-run 3x forced-kill crash recoveries on Windows and Linux."
+    },
+    {
+      "trigger": "Placement coordinate/snap contract change (D-17)",
+      "invalidates": ["IF-05", "IF-08", "D-17 blueprint roundtrip hashes", "WP-504 placement vertical slice"],
+      "required_action": "Re-verify concurrent overlap rejection (H01) and bit-exact save/reload blueprint determinism (H02)."
+    },
+    {
+      "trigger": "CMSP reuse policy shift from STANDALONE to ISOLATED/FULL (D-37)",
+      "invalidates": ["D-37 ADR", "dependency-lock-and-invalidation-map"],
+      "required_action": "Execute matched gameplay/verification parity + security/rights review under fresh A2 decision before introducing Node/IPC into any build path."
+    },
+    {
+      "trigger": "Expansion from REFERENCE hardware tier to multi-tier Low/Mid/High (D-41)",
+      "invalidates": ["D-41 M5 REFERENCE scope"],
+      "required_action": "Collect raw receipts on physical Low/Mid/High machines at M10; zero synthetic extrapolation permitted."
+    }
+  ]
+}

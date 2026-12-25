@@ -1,0 +1,65 @@
+{
+  "tool": "verify-ap-502-01-adrs.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "self_tested_candidate",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "ddba24d2cf8edb7acea9257c47173fe466cfffa0",
+    "remote_head_sha": "ddba24d2cf8edb7acea9257c47173fe466cfffa0",
+    "ancestry_verified": true
+  },
+  "recommendations": {
+    "D-01": "BEVY",
+    "D-17": "HYBRID",
+    "D-33": "TIER_SWEEP",
+    "D-37": "STANDALONE",
+    "D-41": "REFERENCE"
+  },
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "wp501_unaccepted_rejected",
+        "detected": true,
+        "reason": "wp501_not_accepted"
+      },
+      {
+        "id": "contract_hash_drift_rejected",
+        "detected": true,
+        "reason": "contract_hash_mismatch:D-01"
+      },
+      {
+        "id": "failed_hard_gate_promoted_rejected",
+        "detected": true,
+        "reason": "hard_gate_eligibility_violation:D-01:UNREAL"
+      },
+      {
+        "id": "disqualified_scored_rejected",
+        "detected": true,
+        "reason": "disqualified_candidate_scored:D-37:FULL"
+      },
+      {
+        "id": "weighted_arithmetic_tamper_rejected",
+        "detected": true,
+        "reason": "weighted_score_mismatch:D-17:HYBRID:got=499:calc=480"
+      },
+      {
+        "id": "gpl_runtime_dep_rejected",
+        "detected": true,
+        "reason": "dependency_lock_or_invalidation_map_invalid"
+      },
+      {
+        "id": "vendored_cmsp_rejected",
+        "detected": true,
+        "reason": "dependency_lock_or_invalidation_map_invalid"
+      },
+      {
+        "id": "premature_d37_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-37"
+      }
+    ]
+  }
+}
