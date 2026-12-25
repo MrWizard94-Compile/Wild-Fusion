@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-503",
+  "slice_id": "AP-503-02",
+  "work_id": "AP-503-02-A",
+  "review_id": "AP-503-02-B",
+  "integration_id": "AP-503-02-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "assets/reference/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-503-02/"
+  ],
+  "execution_baseline": "f0ba91a39bce0912041ccd0dc3911e4cf9f5504f",
+  "case_execution": {
+    "id": "RC-R-112",
+    "owner_wp": "WP-503",
+    "phase_scope": "M5_bounded_visual_PoT",
+    "m9_full_closure_open": true,
+    "verdict": "PASS"
+  },
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "f0ba91a39bce0912041ccd0dc3911e4cf9f5504f",
+    "adapter_path": "assets/reference/verify-ap-503-02-yield.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "assets/reference/verify-ap-503-02-yield.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 60000,
+    "input_hashes": {
+      "assets/reference/ap-503-01-workshop-receipt.v1.0.json": "753550caba582b04f183bbdc9d95865614e2aeea9465225b2fcc41041d8e9834",
+      "assets/reference/reference-asset-manifest.v1.0.json": "d77912b065e539010c9c1fc60b99d77ca80b89d386159fc7bfc47d84959e356f",
+      "assets/reference/build-telemetry.v1.0.json": "c6320efa6217597e6554eead84b0b526079e8b66650943942cb93f9e5b1990e0",
+      "assets/reference/asset-quality-and-yield-report.v1.0.json": "3f0309950217b5778b062ab6f6aab95f90c5d064d0b1703a31f93d6a921b6bd6",
+      "assets/reference/verify-ap-503-02-yield.mjs": "b163cdb35fee64b353cd83d491a6d70cc02a84f654e1eda02a9841d56de51783"
+    },
+    "expected_positive": "AP-503-01 independently reviewed, D-33 budget yield math verified across 4 assets (2000 combined LOD0 tris), real 3-entry rework log verified, Linux/Windows Blender tool delta documented, RC-R-112 M5 bounded PoT PASS with M9 full review preserved open, 8/8 negative controls",
+    "expected_negative": "8/8 injected negative controls rejected with exact semantic reason codes"
+  },
+  "summary": {
+    "combined_diorama_lod0_tris": 2000,
+    "rubric_mean_score": 4.8,
+    "rework_entries": 3,
+    "rc_r_112_m5_verdict": "PASS",
+    "m9_full_review_open": true,
+    "negative_controls_passed": "8/8"
+  },
+  "independent_review": {
+    "reviewer_conversation_id": "adf9a8fe710b45778205e70085634586",
+    "review_receipt_path": "evidence/architecture-planning/AP-503-02/review-receipt.v1.0.json",
+    "verdict": "independently_reviewed"
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}

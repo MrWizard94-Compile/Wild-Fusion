@@ -1,0 +1,56 @@
+{
+  "tool": "verify-ap-503-02-yield.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "self_tested_candidate",
+  "rc_r_112_m5_bounded": "PASS",
+  "m9_full_review_open": true,
+  "combined_diorama_lod0_tris": 2000,
+  "rubric_mean_score": 4.8,
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "ap503_01_unreviewed_rejected",
+        "detected": true,
+        "reason": "ap503_01_not_independently_reviewed"
+      },
+      {
+        "id": "yield_math_tamper_rejected",
+        "detected": true,
+        "reason": "yield_math_mismatch:ref_smelter_t1:util=50/9.13:red=83.94/83.94"
+      },
+      {
+        "id": "missing_rework_log_rejected",
+        "detected": true,
+        "reason": "missing_or_incomplete_rework_log"
+      },
+      {
+        "id": "hidden_tool_delta_rejected",
+        "detected": true,
+        "reason": "tool_availability_delta_missing_or_inaccurate"
+      },
+      {
+        "id": "premature_m9_rc_r_112_closure_rejected",
+        "detected": true,
+        "reason": "premature_m9_rc_r_112_closure_or_scope_drift"
+      },
+      {
+        "id": "low_visual_rubric_score_rejected",
+        "detected": true,
+        "reason": "rubric_dimension_below_threshold:2"
+      },
+      {
+        "id": "spend_boundary_violation_rejected",
+        "detected": true,
+        "reason": "spend_or_release_boundary_violation"
+      },
+      {
+        "id": "premature_d33_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-33"
+      }
+    ]
+  }
+}

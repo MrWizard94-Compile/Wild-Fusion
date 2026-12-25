@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-503",
+  "slice_id": "AP-503-02",
+  "review_id": "AP-503-02-B",
+  "integration_id": "AP-503-02-C",
+  "reviewer_conversation_id": "adf9a8fe710b45778205e70085634586",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-25T11:06:00Z",
+  "pre_bind_candidate_sha256": {
+    "assets/reference/asset-quality-and-yield-report.v1.0.json": "3f0309950217b5778b062ab6f6aab95f90c5d064d0b1703a31f93d6a921b6bd6",
+    "assets/reference/verify-ap-503-02-yield.mjs": "b163cdb35fee64b353cd83d491a6d70cc02a84f654e1eda02a9841d56de51783",
+    "assets/reference/ap-503-02-yield-receipt.v1.0.json": "425a7ef11632872c36ba149d183c566e908a6e2a27c2b7bf6048c7560f458af2"
+  },
+  "post_bind_candidate_sha256": {
+    "assets/reference/ap-503-02-yield-receipt.v1.0.json": "12ece768a10f6c28c1246aa9ecaf696da10a2d61eac7c408be0c6482a7dac6d1"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-503-02/verifier-output.json",
+  "raw_verifier_output_sha256": "a24b8e04f0f79beee2b7a2864349917388a1cf8fdc9825671a01cd473a3ff4d3",
+  "summary": "Independent strictly read-only audit verified HEAD == origin/main == f0ba91a39bce0912041ccd0dc3911e4cf9f5504f, empty tracked diff, 3/3 pre-bind SHA-256 parity, 5/5 input_hashes parity, exact cycle-time parity vs build-telemetry.v1.0.json, D-33 budget yield math (2000 combined LOD0 tris, 83.94%-92.17% LOD1 reductions), real 3-entry rework log (RW-01..RW-03), Linux-vs-Windows Blender tool delta honesty, readability rubric mean 4.8/5, RC-R-112 M5 bounded visual PoT PASS preserving m9_full_review_open=true across all 4 M9 later routes, 11 unselected M5+ decisions, SCHEMA_VALID, and live verifier PASS (8/8 negative controls).",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nIndependent Read-Only Audit Report — AP-503-02-B (Wild Fusion M5 / WP-503 Slice 2), Reviewer: adf9a8fe710b45778205e70085634586, Blocking Findings: 0. 3/3 pre-bind hashes + 5/5 input_hashes exact match, D-33 budget yield math & cycle times exact, 3-entry rework log grounded, Linux/Windows tool delta verified, RC-R-112 M5 bounded PASS with M9 full review preserved open, SCHEMA_VALID, live verifier PASS (8/8 negative controls)."
+}

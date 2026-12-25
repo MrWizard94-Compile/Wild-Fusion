@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-503",
+  "slice_id": "AP-503-02",
+  "milestone": "M5",
+  "case_id": "RC-R-112",
+  "rc_r_112_phase_scope": "M5_bounded_visual_PoT",
+  "m9_full_review_open": true,
+  "m9_required_later_routes": [
+    "M9P-F-034-018-A/B",
+    "M9P-F-034-019-A/B",
+    "M9P-F-034-020-A/B",
+    "M9P-G-M9-024-A/B"
+  ],
+  "treatment": "D-35 Treatment A (Abandoned industrial frontier)",
+  "d33_budget_profile": "M5_REFERENCE_BUDGET_v1.0",
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked",
+  "upstream_visual_audit": {
+    "slice_id": "AP-503-01",
+    "commit_sha": "f0ba91a39bce0912041ccd0dc3911e4cf9f5504f",
+    "reviewer_conversation_id": "18e4b057d9d859af5626426a471151e0",
+    "verdict": "independently_reviewed",
+    "receipt_path": "assets/reference/ap-503-01-workshop-receipt.v1.0.json"
+  },
+  "cycle_time_measurements": {
+    "iteration_1_total_wall_seconds": 111.787,
+    "iteration_2_final_total_wall_seconds": 104.542,
+    "per_asset_build_export_seconds": {
+      "ref_smelter_t1": 0.429,
+      "ref_extractor_t1": 0.115,
+      "ref_workshop_bay": 0.104,
+      "ref_terrace_environment": 0.095
+    },
+    "per_capture_cycles_16spp_seconds": {
+      "terrace_day.png": 13.241,
+      "workshop_active_night.png": 48.759,
+      "workshop_fault_power_cut.png": 41.39
+    }
+  },
+  "rework_log": [
+    {
+      "id": "RW-01",
+      "stage": "AP-503-01 Iteration 1 visual self-inspection",
+      "defect": "Silent Relay Tower microwave dish and amber tip spire clipped at top border of terrace_day.png at 30mm lens.",
+      "remediation": "Widened daylight camera lens to 24mm and backed camera position to (-12.0, -22.5, 6.8) targeting (1.5, 8.0, 8.8).",
+      "verified_in": "Iteration 2 terrace_day.png (independent visual audit 18e4b057d9d859af5626426a471151e0 PASS)"
+    },
+    {
+      "id": "RW-02",
+      "stage": "AP-503-01 Iteration 1 visual self-inspection",
+      "defect": "Front middle H-column of workshop bay partially crossed front of smelter hearth viewport, and extractor A-frame leg Euler rotation signs tilted legs outward instead of inward.",
+      "remediation": "Converted front workshop gantry to clear-span corner columns (5 columns total) and fixed right-handed Euler tilt signs on extractor A-frame legs.",
+      "verified_in": "Iteration 2 workshop_active_night.png & workshop_fault_power_cut.png (independent visual audit PASS)"
+    },
+    {
+      "id": "RW-03",
+      "stage": "AP-503-01-B independent audit F-01",
+      "defect": "Blender overwrite generated 4 stray *.blend1 backup files inside assets/reference/sources/.",
+      "remediation": "Deleted all 4 *.blend1 backups and re-verified strictly 18 clean candidate files with unchanged SHA-256 checksums.",
+      "verified_in": "AP-503-01-B final re-verification PASS"
+    }
+  ],
+  "budget_yield_table": [
+    {
+      "asset_id": "ref_smelter_t1",
+      "category": "hero_machine",
+      "lod0_tris": 548,
+      "lod0_budget_max": 6000,
+      "lod0_utilization_pct": 9.13,
+      "lod1_tris": 88,
+      "lod1_budget_max": 1800,
+      "lod1_reduction_pct": 83.94,
+      "materials": 4,
+      "materials_budget_max": 4,
+      "within_budget": true
+    },
+    {
+      "asset_id": "ref_extractor_t1",
+      "category": "hero_machine",
+      "lod0_tris": 512,
+      "lod0_budget_max": 6000,
+      "lod0_utilization_pct": 8.53,
+      "lod1_tris": 80,
+      "lod1_budget_max": 1800,
+      "lod1_reduction_pct": 84.38,
+      "materials": 4,
+      "materials_budget_max": 4,
+      "within_budget": true
+    },
+    {
+      "asset_id": "ref_workshop_bay",
+      "category": "modular_structure",
+      "lod0_tris": 480,
+      "lod0_budget_max": 4000,
+      "lod0_utilization_pct": 12.0,
+      "lod1_tris": 72,
+      "lod1_budget_max": 1800,
+      "lod1_reduction_pct": 85.0,
+      "materials": 4,
+      "materials_budget_max": 4,
+      "within_budget": true
+    },
+    {
+      "asset_id": "ref_terrace_environment",
+      "category": "modular_structure",
+      "lod0_tris": 460,
+      "lod0_budget_max": 4000,
+      "lod0_utilization_pct": 11.5,
+      "lod1_tris": 36,
+      "lod1_budget_max": 1800,
+      "lod1_reduction_pct": 92.17,
+      "materials": 4,
+      "materials_budget_max": 4,
+      "within_budget": true
+    }
+  ],
+  "combined_diorama_lod0_tris": 2000,
+  "tool_availability_delta": {
+    "linux_authoring_vm": {
+      "blender": "4.0.2 (/usr/bin/blender)",
+      "python3_pillow": "available",
+      "draco_compression_lib": "unavailable_uncompressed_glb_exported"
+    },
+    "director_windows_workstation": {
+      "hostname": "MrWizard94",
+      "gpu": "NVIDIA GeForce GTX 1660 Ti (Vulkan 621.47)",
+      "blender": "not_found",
+      "runtime_portability_note": "Standard uncompressed binary glTF 2.0 (.glb) assets load cross-OS in locked Bevy 0.20.1 without requiring Blender on runtime hosts; Windows authoring requires installing Blender 4.0.2 if local source editing is needed."
+    }
+  },
+  "readability_and_quality_rubric": {
+    "scale_max": 5,
+    "pass_threshold_min": 4,
+    "dimensions": [
+      {
+        "id": "silhouette_readability",
+        "score": 5,
+        "evidence": "Distinct silhouettes for A-frame drill extractor, squat flue smelter, clear-span gantry bay, and lattice relay tower."
+      },
+      {
+        "id": "landmark_skyline_hierarchy",
+        "score": 5,
+        "evidence": "Unobstructed Silent Relay Tower spire and dish clearly framed against pale-blue daylight sky in terrace_day.png (mean_luma=175.6)."
+      },
+      {
+        "id": "non_color_state_distinction",
+        "score": 5,
+        "evidence": "Active upright diamond beacons + glowing hearth + lit bay lamps (mean_luma=46.23, r-g=1.94) vs Fault X-crossbar hazard beacons + extinguished hearth + dark lamps (mean_luma=22.77, r-g=17.4)."
+      },
+      {
+        "id": "surface_z_fighting_hygiene",
+        "score": 5,
+        "evidence": "All proud surface ribs, grates, and curbing offset >= 0.04 m; zero visible Z-fighting or broken geometry in independent visual audit."
+      },
+      {
+        "id": "d35_treatment_a_cohesion",
+        "score": 4,
+        "evidence": "Consistent #263238 steel, #78836A weathered sage, #C6A56D amber enamel, #C9C5B8 concrete, and #626E58 terrace earth; full M9 texture/prop density deferred per D-33."
+      }
+    ],
+    "mean_score": 4.8,
+    "verdict": "PASS"
+  },
+  "first_pass_yield_pct": 100.0,
+  "post_rework_yield_pct": 100.0,
+  "notes": "First-pass GLB/budget export succeeded for 4/4 assets; 3 visual/hygiene rework items (RW-01..RW-03) executed transparently prior to AP-503-01 acceptance. Full compound RC-R-112 audio+visual production review remains open until M9 (and pairs locally in M5 with WP-504 audio evidence)."
+}

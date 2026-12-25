@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-503",
+  "milestone": "M5",
+  "role": "art",
+  "status": "accepted",
+  "predecessor_acceptances": [
+    {
+      "work_package": "WP-502",
+      "path": "architecture/wp-502-completion-acceptance.v1.0.json",
+      "commit_sha": "78965f6d1014ace764936dafc1251cbbe234a1c1"
+    },
+    {
+      "work_package": "WP-103",
+      "path": "prototypes/assets/wp-103-completion-acceptance.v1.0.json"
+    }
+  ],
+  "slice_integrations": {
+    "AP-503-01-C": {
+      "status": "accepted",
+      "commit_sha": "f0ba91a39bce0912041ccd0dc3911e4cf9f5504f",
+      "work_id": "AP-503-01-A",
+      "review_id": "AP-503-01-B",
+      "reviewer_conversation_id": "18e4b057d9d859af5626426a471151e0",
+      "receipt": "assets/reference/ap-503-01-workshop-receipt.v1.0.json",
+      "receipt_sha256": "753550caba582b04f183bbdc9d95865614e2aeea9465225b2fcc41041d8e9834",
+      "review_receipt": "evidence/architecture-planning/AP-503-01/review-receipt.v1.0.json"
+    },
+    "AP-503-02-C": {
+      "status": "accepted",
+      "base_commit_sha": "f0ba91a39bce0912041ccd0dc3911e4cf9f5504f",
+      "work_id": "AP-503-02-A",
+      "review_id": "AP-503-02-B",
+      "reviewer_conversation_id": "adf9a8fe710b45778205e70085634586",
+      "receipt": "assets/reference/ap-503-02-yield-receipt.v1.0.json",
+      "receipt_sha256": "12ece768a10f6c28c1246aa9ecaf696da10a2d61eac7c408be0c6482a7dac6d1",
+      "review_receipt": "evidence/architecture-planning/AP-503-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_wp_503": {
+    "id": "CLOSE:WP-503",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "WP-503/OUT-01",
+        "statement": "Original $0 D-35 Treatment A reference workshop assets (4 .blend sources, 4 .glb exports with LOD0/LOD1/COL/sockets, 2 negative GLB fixtures, 3 1280x720 Cycles captures)",
+        "path": "assets/reference/reference-asset-manifest.v1.0.json",
+        "sha256": "d77912b065e539010c9c1fc60b99d77ca80b89d386159fc7bfc47d84959e356f",
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-503/OUT-02",
+        "statement": "Asset quality/readability rubric (mean 4.8/5), measured cycle times, 3-entry rework log, D-33 budget yield table (2000 LOD0 tris), and Linux/Windows tool-availability delta",
+        "path": "assets/reference/asset-quality-and-yield-report.v1.0.json",
+        "sha256": "3f0309950217b5778b062ab6f6aab95f90c5d064d0b1703a31f93d6a921b6bd6",
+        "verdict": "PASS"
+      }
+    ],
+    "mandatory_cases": [
+      {
+        "case_id": "RC-R-112",
+        "owner_wp": "WP-503",
+        "phase_scope": "M5_bounded_visual_PoT",
+        "m9_full_closure_open": true,
+        "verdict": "PASS"
+      }
+    ],
+    "remaining_m5_work_packages": [
+      "WP-504",
+      "G-M5"
+    ]
+  },
+  "accept_wp_503": {
+    "id": "ACCEPT:WP-503",
+    "status": "accepted",
+    "unlocks": [
+      "G-M5 (jointly with WP-504)"
+    ],
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked"
+  }
+}
