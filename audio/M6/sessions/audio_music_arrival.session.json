@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "M6A-064",
+  "bundle_id": "asset.audio.music_arrival",
+  "target": "audio.music_arrival",
+  "generator": "audio/M6/scripts/build_m6_audio_bank.py",
+  "synth_kind": "music_arrival",
+  "duration_s": 2.0,
+  "base_hz": 146.83,
+  "sample_rate_hz": 48000,
+  "target_peak_linear": 0.78,
+  "seed": 6401,
+  "original_rights": "100% original procedural synthesis; $0 external spend; zero third-party samples"
+}

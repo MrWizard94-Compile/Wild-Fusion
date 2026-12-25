@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "M6A-061",
+  "bundle_id": "asset.audio.machine_fault",
+  "target": "audio.machine_fault",
+  "generator": "audio/M6/scripts/build_m6_audio_bank.py",
+  "synth_kind": "machine_fault",
+  "duration_s": 1.2,
+  "base_hz": 920.0,
+  "sample_rate_hz": 48000,
+  "target_peak_linear": 0.82,
+  "seed": 6101,
+  "original_rights": "100% original procedural synthesis; $0 external spend; zero third-party samples"
+}

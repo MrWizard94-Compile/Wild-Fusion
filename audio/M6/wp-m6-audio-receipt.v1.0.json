@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-M6-AUDIO",
+  "milestone": "M6",
+  "slice_id": "M6A-AUDIO-ALL-17",
+  "covered_packets": [
+    "M6A-014-A",
+    "M6A-016-A",
+    "M6A-018-A",
+    "M6A-020-A",
+    "M6A-022-A",
+    "M6A-053-A",
+    "M6A-054-A",
+    "M6A-055-A",
+    "M6A-056-A",
+    "M6A-057-A",
+    "M6A-058-A",
+    "M6A-059-A",
+    "M6A-060-A",
+    "M6A-061-A",
+    "M6A-062-A",
+    "M6A-063-A",
+    "M6A-064-A"
+  ],
+  "work_id": "WP-M6-AUDIO-A",
+  "review_id": "WP-M6-AUDIO-B",
+  "integration_id": "WP-M6-AUDIO-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m6_audio_bank",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "5aeec2a34e96bac4ac18735e0ab7a5377bfa170f",
+  "predecessor_acceptance": {
+    "work_package": "G-M5",
+    "path": "evidence/gates/M5/g-m5-completion-acceptance.v1.0.json",
+    "sha256": "56dc12e36bdedf3fd72e88d75775a9bc46dff4710a7eed89af5e20c50f1b25ef"
+  },
+  "write_set": [
+    "audio/M6/"
+  ],
+  "review_write_set": [
+    "evidence/m6/WP-M6-AUDIO/"
+  ],
+  "consumed_interfaces": [
+    "IF-08",
+    "IF-10"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "python3 audio/M6/scripts/build_m6_audio_bank.py",
+      "node audio/M6/verify-wp-m6-audio.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "audio/M6/scripts/build_m6_audio_bank.py": "4196925395d391bbe807927dbdb8ae7cebcb2a962acd78eaee1c75f0c537a77a",
+      "audio/M6/verify-wp-m6-audio.mjs": "c50218cffd21f748bbb3e7d708012fb5dae4dc7c7282a2e4c308eae4d7b7d14a",
+      "audio/M6/m6-audio-manifest.v1.0.json": "a8cf50b4f106977d1de5a65a933556051204bf546d756fa30e8d30461065dd81",
+      "audio/M6/mixes/m6_workshop_spatial_mix.wav": "3c29030c23f62132fac222c395dd59e8ef65d45c3679c550effafbe8b1cc0b63",
+      "audio/M6/mixes/m6_fault_priority_mix.wav": "c8642f5b0297acee04c3e5c3b8fa24d8eeae5c6b8c08c9807f408fef2a83387a"
+    },
+    "audio_bank_digest_sha256": "5f1cb9fe5e52c86afaa6d98d287c74a023a737a48bb6121a507f2b58f7bc1d0e",
+    "total_verified_files": 80
+  },
+  "case_execution": {
+    "id": "M6A-AUDIO-BANK",
+    "verdict": "PASS"
+  },
+  "required_local_cases": [
+    {
+      "id": "M6A-AUDIO-BANK",
+      "verdict": "PASS",
+      "bundles": 17,
+      "deliverable_slots": 65
+    }
+  ],
+  "metrics": {
+    "bundles_verified": 17,
+    "deliverable_slots_verified": 65,
+    "wavs_verified_48khz_mono16": 34,
+    "oggs_verified_vorbis": 12,
+    "foreground_fault_clarity_db": 11.878,
+    "negative_wav_fixtures_rejected": 2,
+    "external_spend_usd": 0
+  },
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "38a31afd307ab396f772bc0c55c8a296",
+    "review_receipt": "evidence/m6/WP-M6-AUDIO/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 8
+}

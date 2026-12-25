@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-M6-AUDIO",
+  "milestone": "M6",
+  "slice_id": "M6A-AUDIO-ALL-17",
+  "review_id": "WP-M6-AUDIO-B",
+  "integration_id": "WP-M6-AUDIO-C",
+  "reviewer_conversation_id": "38a31afd307ab396f772bc0c55c8a296",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-25T16:28:49Z",
+  "pre_bind_candidate_sha256": {
+    "audio/M6/scripts/build_m6_audio_bank.py": "4196925395d391bbe807927dbdb8ae7cebcb2a962acd78eaee1c75f0c537a77a",
+    "audio/M6/verify-wp-m6-audio.mjs": "c50218cffd21f748bbb3e7d708012fb5dae4dc7c7282a2e4c308eae4d7b7d14a",
+    "audio/M6/m6-audio-manifest.v1.0.json": "a8cf50b4f106977d1de5a65a933556051204bf546d756fa30e8d30461065dd81",
+    "audio/M6/wp-m6-audio-receipt.v1.0.json": "ab70aab421141855280bdd54e18fe7bca6184b9caeaad101bb012d04d93acabb",
+    "audio/M6/mixes/m6_workshop_spatial_mix.wav": "3c29030c23f62132fac222c395dd59e8ef65d45c3679c550effafbe8b1cc0b63",
+    "audio/M6/mixes/m6_fault_priority_mix.wav": "c8642f5b0297acee04c3e5c3b8fa24d8eeae5c6b8c08c9807f408fef2a83387a"
+  },
+  "raw_verifier_output_file": "evidence/m6/WP-M6-AUDIO/verifier-output.json",
+  "raw_verifier_output_sha256": "7be8a4f9d7560de22c7e7062cc1eddedf3fed3db1db967de77d0da0f10e5492c",
+  "summary": "Independent read-only re-audit closed DEF-M6-AUDIO-001/002 and OBS-M6-AUDIO-001/002, verifying 17/17 audio bundles, 65/65 exact 1-to-1 canonical WP-M6-AUDIO slot IDs (.deliverable.08 for machine audio sets), 34/34 48 kHz mono 16-bit WAVs (0 clip, <= -1 dBFS), 12/12 OGG Vorbis exports, +11.878 dB fault clarity, 2/2 negative WAV fixtures rejected, 8/8 schema adapter negative controls PASS, and SCHEMA_VALID.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed — Zero blocking defects remain. DEF-M6-AUDIO-001/002 and OBS-M6-AUDIO-001/002 closed. 17/17 bundles, 65/65 exact canonical slots, 34/34 WAVs, 12/12 OGGs, +11.878 dB fault clarity, 2/2 negative fixtures, 8/8 negative controls PASS, SCHEMA_VALID. Reviewer: 38a31afd307ab396f772bc0c55c8a296."
+}

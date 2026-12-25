@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "M6A-063",
+  "bundle_id": "asset.audio.notification",
+  "target": "audio.notification",
+  "bus": "UI",
+  "loop": false,
+  "variants": [
+    "default",
+    "pitch_minus_3pct",
+    "pitch_plus_3pct"
+  ],
+  "caption_en": "[Objective or system notification]",
+  "caption_wcag_aaa_contrast_ratio": 18.99,
+  "master_wav": "audio/M6/masters/audio_notification.wav",
+  "runtime_ogg": "audio/M6/runtime/audio_notification.ogg"
+}

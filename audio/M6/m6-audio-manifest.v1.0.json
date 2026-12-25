@@ -1,0 +1,1008 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-M6-AUDIO",
+  "milestone": "M6",
+  "original_rights": "100% original procedural audio synthesis; $0 external spend; zero third-party samples",
+  "external_spend_usd": 0,
+  "core_audio_bundle_count": 12,
+  "machine_audio_set_count": 5,
+  "total_bundles": 17,
+  "total_deliverable_slots": 65,
+  "core_bundles": [
+    {
+      "packet_id": "M6A-053",
+      "bundle_id": "asset.audio.forest",
+      "kind": "audio_bundle",
+      "session": "audio/M6/sessions/audio_forest.session.json",
+      "master_wav": "audio/M6/masters/audio_forest.wav",
+      "master_stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 57600,
+        "duration_s": 1.2,
+        "peak_dbfs": -6.936,
+        "rms_dbfs": -18.266,
+        "clipped_samples": 0,
+        "sha256": "8ce25db176345760dfde124fa239d69993eb94d1fb61df6848a9e9bede79865c",
+        "bytes": 115244
+      },
+      "runtime_ogg": {
+        "path": "audio/M6/runtime/audio_forest.ogg",
+        "codec": "vorbis",
+        "sha256": "4e337861450b3058c6ee6489eb8d6f224732521843b7989c927691a4b15e1ffc",
+        "bytes": 14906
+      },
+      "metadata": "audio/M6/metadata/audio_forest.meta.json",
+      "mix_capture": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "packet_id": "M6A-054",
+      "bundle_id": "asset.audio.footsteps",
+      "kind": "audio_bundle",
+      "session": "audio/M6/sessions/audio_footsteps.session.json",
+      "master_wav": "audio/M6/masters/audio_footsteps.wav",
+      "master_stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 48000,
+        "duration_s": 1.0,
+        "peak_dbfs": -2.158,
+        "rms_dbfs": -18.589,
+        "clipped_samples": 0,
+        "sha256": "c82b654c9605998c7f068b2d3f749520772f4ec364d92409fadbfdd5df0094d9",
+        "bytes": 96044
+      },
+      "runtime_ogg": {
+        "path": "audio/M6/runtime/audio_footsteps.ogg",
+        "codec": "vorbis",
+        "sha256": "47983c9efe8af17319f4d7ecc41fc9fb7c6c418dd149b616f5d0f454e87d640a",
+        "bytes": 7783
+      },
+      "metadata": "audio/M6/metadata/audio_footsteps.meta.json",
+      "mix_capture": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "packet_id": "M6A-055",
+      "bundle_id": "asset.audio.gather",
+      "kind": "audio_bundle",
+      "session": "audio/M6/sessions/audio_gather.session.json",
+      "master_wav": "audio/M6/masters/audio_gather.wav",
+      "master_stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 48000,
+        "duration_s": 1.0,
+        "peak_dbfs": -2.158,
+        "rms_dbfs": -20.186,
+        "clipped_samples": 0,
+        "sha256": "cfef3e89dc0235022f38de84f67d7d6c11418d32c48683c43612b4ef1ecb66a1",
+        "bytes": 96044
+      },
+      "runtime_ogg": {
+        "path": "audio/M6/runtime/audio_gather.ogg",
+        "codec": "vorbis",
+        "sha256": "600324194d59e15ff6d13d8801ec3e80037469ba418cdc7922889bcfffade600",
+        "bytes": 9491
+      },
+      "metadata": "audio/M6/metadata/audio_gather.meta.json",
+      "mix_capture": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "packet_id": "M6A-056",
+      "bundle_id": "asset.audio.build",
+      "kind": "audio_bundle",
+      "session": "audio/M6/sessions/audio_build.session.json",
+      "master_wav": "audio/M6/masters/audio_build.wav",
+      "master_stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 33600,
+        "duration_s": 0.7,
+        "peak_dbfs": -2.158,
+        "rms_dbfs": -16.598,
+        "clipped_samples": 0,
+        "sha256": "2c1699f3ccd02d29f7b887955cfcfaf6e2422abe8b1f0c718f4ac2b8c50810bf",
+        "bytes": 67244
+      },
+      "runtime_ogg": {
+        "path": "audio/M6/runtime/audio_build.ogg",
+        "codec": "vorbis",
+        "sha256": "0a1ac4995778c1638eb559221a2ee4bf3d14ade4c12eb07aa8a41409b6c7c9f7",
+        "bytes": 7167
+      },
+      "metadata": "audio/M6/metadata/audio_build.meta.json",
+      "mix_capture": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "packet_id": "M6A-057",
+      "bundle_id": "asset.audio.inventory",
+      "kind": "audio_bundle",
+      "session": "audio/M6/sessions/audio_inventory.session.json",
+      "master_wav": "audio/M6/masters/audio_inventory.wav",
+      "master_stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 24000,
+        "duration_s": 0.5,
+        "peak_dbfs": -2.158,
+        "rms_dbfs": -17.057,
+        "clipped_samples": 0,
+        "sha256": "409ca86486aac21ef97c208a2168f8a70a6fbe8418bf8735b64978571311ba50",
+        "bytes": 48044
+      },
+      "runtime_ogg": {
+        "path": "audio/M6/runtime/audio_inventory.ogg",
+        "codec": "vorbis",
+        "sha256": "f033b6150b4d52232d9806b44910e433f12b710f957481cd0413fb8ea0751118",
+        "bytes": 6078
+      },
+      "metadata": "audio/M6/metadata/audio_inventory.meta.json",
+      "mix_capture": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "packet_id": "M6A-058",
+      "bundle_id": "asset.audio.machine_start",
+      "kind": "audio_bundle",
+      "session": "audio/M6/sessions/audio_machine_start.session.json",
+      "master_wav": "audio/M6/masters/audio_machine_start.wav",
+      "master_stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 43200,
+        "duration_s": 0.9,
+        "peak_dbfs": -2.158,
+        "rms_dbfs": -8.611,
+        "clipped_samples": 0,
+        "sha256": "c2ab890e1edf11d24a17c59000cf28f270911c64e805a276f64b1a8cb2ba2eb3",
+        "bytes": 86444
+      },
+      "runtime_ogg": {
+        "path": "audio/M6/runtime/audio_machine_start.ogg",
+        "codec": "vorbis",
+        "sha256": "423ac8b3c4585d3ecc1b2839f793b4a00d70a5b68b04403cf4ee5693029ce6fb",
+        "bytes": 11465
+      },
+      "metadata": "audio/M6/metadata/audio_machine_start.meta.json",
+      "mix_capture": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "packet_id": "M6A-059",
+      "bundle_id": "asset.audio.machine_run",
+      "kind": "audio_bundle",
+      "session": "audio/M6/sessions/audio_machine_run.session.json",
+      "master_wav": "audio/M6/masters/audio_machine_run.wav",
+      "master_stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 57600,
+        "duration_s": 1.2,
+        "peak_dbfs": -6.936,
+        "rms_dbfs": -13.53,
+        "clipped_samples": 0,
+        "sha256": "f4e082f446b6e25fc80c13e32ed1077acf91232d9c9a2c943f2868441010585b",
+        "bytes": 115244
+      },
+      "runtime_ogg": {
+        "path": "audio/M6/runtime/audio_machine_run.ogg",
+        "codec": "vorbis",
+        "sha256": "39ba4f6a6ce344328909bfb923e6329ac98296f56934a477acc6dd4abb9c1066",
+        "bytes": 13912
+      },
+      "metadata": "audio/M6/metadata/audio_machine_run.meta.json",
+      "mix_capture": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "packet_id": "M6A-060",
+      "bundle_id": "asset.audio.machine_stop",
+      "kind": "audio_bundle",
+      "session": "audio/M6/sessions/audio_machine_stop.session.json",
+      "master_wav": "audio/M6/masters/audio_machine_stop.wav",
+      "master_stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 43200,
+        "duration_s": 0.9,
+        "peak_dbfs": -2.158,
+        "rms_dbfs": -7.913,
+        "clipped_samples": 0,
+        "sha256": "3dcd2608e3be23587c254891be0f26b4f0396101cb6a7d722cf2d666b6a5fe59",
+        "bytes": 86444
+      },
+      "runtime_ogg": {
+        "path": "audio/M6/runtime/audio_machine_stop.ogg",
+        "codec": "vorbis",
+        "sha256": "d00f1d63a4d02d8701cde5ecaa1733af789e539650b85f8c58e346a9decbf65c",
+        "bytes": 10734
+      },
+      "metadata": "audio/M6/metadata/audio_machine_stop.meta.json",
+      "mix_capture": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "packet_id": "M6A-061",
+      "bundle_id": "asset.audio.machine_fault",
+      "kind": "audio_bundle",
+      "session": "audio/M6/sessions/audio_machine_fault.session.json",
+      "master_wav": "audio/M6/masters/audio_machine_fault.wav",
+      "master_stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 57600,
+        "duration_s": 1.2,
+        "peak_dbfs": -1.724,
+        "rms_dbfs": -8.276,
+        "clipped_samples": 0,
+        "sha256": "624845b53099e32decaf339a4a2b81a3996de5ebd919a1709f6811aaa3aeaf8a",
+        "bytes": 115244
+      },
+      "runtime_ogg": {
+        "path": "audio/M6/runtime/audio_machine_fault.ogg",
+        "codec": "vorbis",
+        "sha256": "5caba732134f4940c31ff8192ba56443459b08f60a97396fef123d5993109919",
+        "bytes": 8465
+      },
+      "metadata": "audio/M6/metadata/audio_machine_fault.meta.json",
+      "mix_capture": "audio/M6/mixes/m6_fault_priority_mix.wav"
+    },
+    {
+      "packet_id": "M6A-062",
+      "bundle_id": "asset.audio.belt",
+      "kind": "audio_bundle",
+      "session": "audio/M6/sessions/audio_belt.session.json",
+      "master_wav": "audio/M6/masters/audio_belt.wav",
+      "master_stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 48000,
+        "duration_s": 1.0,
+        "peak_dbfs": -6.936,
+        "rms_dbfs": -12.207,
+        "clipped_samples": 0,
+        "sha256": "4c171b088d6a57374b766d2765a1c5ebe78794a73133582c814cb40ab2765ca7",
+        "bytes": 96044
+      },
+      "runtime_ogg": {
+        "path": "audio/M6/runtime/audio_belt.ogg",
+        "codec": "vorbis",
+        "sha256": "1c1e9d434d5ce0aa1fae89d0d55ab8cb5dd112bda20ccb6cb4b1f4c47817a2d7",
+        "bytes": 12562
+      },
+      "metadata": "audio/M6/metadata/audio_belt.meta.json",
+      "mix_capture": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "packet_id": "M6A-063",
+      "bundle_id": "asset.audio.notification",
+      "kind": "audio_bundle",
+      "session": "audio/M6/sessions/audio_notification.session.json",
+      "master_wav": "audio/M6/masters/audio_notification.wav",
+      "master_stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 33600,
+        "duration_s": 0.7,
+        "peak_dbfs": -2.158,
+        "rms_dbfs": -14.005,
+        "clipped_samples": 0,
+        "sha256": "3d027b0838c202038ea800e95e871766f032ebb6c1d808179659f1835072c3f3",
+        "bytes": 67244
+      },
+      "runtime_ogg": {
+        "path": "audio/M6/runtime/audio_notification.ogg",
+        "codec": "vorbis",
+        "sha256": "aa71cf688ce92389c18f807459db76e1b042cb20d34ef9bf1bd4491f00a34ca5",
+        "bytes": 5914
+      },
+      "metadata": "audio/M6/metadata/audio_notification.meta.json",
+      "mix_capture": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "packet_id": "M6A-064",
+      "bundle_id": "asset.audio.music_arrival",
+      "kind": "audio_bundle",
+      "session": "audio/M6/sessions/audio_music_arrival.session.json",
+      "master_wav": "audio/M6/masters/audio_music_arrival.wav",
+      "master_stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 96000,
+        "duration_s": 2.0,
+        "peak_dbfs": -2.158,
+        "rms_dbfs": -11.555,
+        "clipped_samples": 0,
+        "sha256": "665adb1a8cbfb595a889f357d1f9c926c4e6e88e09a0db6bc99c6d4e7f3e2dd6",
+        "bytes": 192044
+      },
+      "runtime_ogg": {
+        "path": "audio/M6/runtime/audio_music_arrival.ogg",
+        "codec": "vorbis",
+        "sha256": "3b959074723e48360c6be5e36c299f5aaf64def380de0e9a76c830eaf98ae179",
+        "bytes": 8236
+      },
+      "metadata": "audio/M6/metadata/audio_music_arrival.meta.json",
+      "mix_capture": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    }
+  ],
+  "machine_sets": [
+    {
+      "schema_version": "1.0",
+      "packet_id": "M6A-014",
+      "bundle_id": "asset.mesh.machine.workbench",
+      "target": "machine.workbench",
+      "states": {
+        "start": {
+          "path": "audio/M6/machines/machine_workbench_start.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 28800,
+            "duration_s": 0.6,
+            "peak_dbfs": -2.854,
+            "rms_dbfs": -9.799,
+            "clipped_samples": 0,
+            "sha256": "384336a3209b6248bff8b1300697b7ac2b3398ba6854b31dac391214754b6a8e",
+            "bytes": 57644
+          }
+        },
+        "run": {
+          "path": "audio/M6/machines/machine_workbench_run.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 38400,
+            "duration_s": 0.8,
+            "peak_dbfs": -6.936,
+            "rms_dbfs": -13.637,
+            "clipped_samples": 0,
+            "sha256": "6db9eff2df123ec7895b75f39edaedb709622f7dfd8c3c20c80fee09eb4ab7a0",
+            "bytes": 76844
+          }
+        },
+        "stop": {
+          "path": "audio/M6/machines/machine_workbench_stop.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 28800,
+            "duration_s": 0.6,
+            "peak_dbfs": -2.854,
+            "rms_dbfs": -8.909,
+            "clipped_samples": 0,
+            "sha256": "66c97a9675db099d895d9aae686fdd82a709db7f93c7ee25c6fc18620eb08434",
+            "bytes": 57644
+          }
+        },
+        "fault": {
+          "path": "audio/M6/machines/machine_workbench_fault.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 38400,
+            "duration_s": 0.8,
+            "peak_dbfs": -2.854,
+            "rms_dbfs": -9.42,
+            "clipped_samples": 0,
+            "sha256": "144457514e3522bf454922c1bfea32a512070a8c807e04ed1b98b5802266e4c5",
+            "bytes": 76844
+          }
+        }
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "packet_id": "M6A-016",
+      "bundle_id": "asset.mesh.machine.smelter",
+      "target": "machine.smelter",
+      "states": {
+        "start": {
+          "path": "audio/M6/machines/machine_smelter_start.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 28800,
+            "duration_s": 0.6,
+            "peak_dbfs": -2.854,
+            "rms_dbfs": -9.555,
+            "clipped_samples": 0,
+            "sha256": "b905744c8639e4b61eb17fcef985182b8aa49ebc2de989424d26ceef6c492a99",
+            "bytes": 57644
+          }
+        },
+        "run": {
+          "path": "audio/M6/machines/machine_smelter_run.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 38400,
+            "duration_s": 0.8,
+            "peak_dbfs": -6.936,
+            "rms_dbfs": -13.56,
+            "clipped_samples": 0,
+            "sha256": "0e211b4843676b0d296f59f1614d9343ea019a92c4e480ae6e0af9869dc5afa1",
+            "bytes": 76844
+          }
+        },
+        "stop": {
+          "path": "audio/M6/machines/machine_smelter_stop.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 28800,
+            "duration_s": 0.6,
+            "peak_dbfs": -2.854,
+            "rms_dbfs": -8.918,
+            "clipped_samples": 0,
+            "sha256": "0ff6de3a59ea0dd5eedce9180e02bc15b147413574ccc4233a67258339d52947",
+            "bytes": 57644
+          }
+        },
+        "fault": {
+          "path": "audio/M6/machines/machine_smelter_fault.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 38400,
+            "duration_s": 0.8,
+            "peak_dbfs": -2.854,
+            "rms_dbfs": -9.419,
+            "clipped_samples": 0,
+            "sha256": "029e7f1b31e1fb1a8401e878293e4226d09b9531910091792631e984c24db4ad",
+            "bytes": 76844
+          }
+        }
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "packet_id": "M6A-018",
+      "bundle_id": "asset.mesh.machine.generator",
+      "target": "machine.generator",
+      "states": {
+        "start": {
+          "path": "audio/M6/machines/machine_generator_start.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 28800,
+            "duration_s": 0.6,
+            "peak_dbfs": -2.854,
+            "rms_dbfs": -9.459,
+            "clipped_samples": 0,
+            "sha256": "48517bf6c87920f847d6dab1a451b8bb66389ce29ba4c4ece1df50c2ad6dd348",
+            "bytes": 57644
+          }
+        },
+        "run": {
+          "path": "audio/M6/machines/machine_generator_run.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 38400,
+            "duration_s": 0.8,
+            "peak_dbfs": -6.936,
+            "rms_dbfs": -13.519,
+            "clipped_samples": 0,
+            "sha256": "147406531824226f407342645bd140dfb030651ecee419ac05c7be5445ca09d3",
+            "bytes": 76844
+          }
+        },
+        "stop": {
+          "path": "audio/M6/machines/machine_generator_stop.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 28800,
+            "duration_s": 0.6,
+            "peak_dbfs": -2.854,
+            "rms_dbfs": -8.345,
+            "clipped_samples": 0,
+            "sha256": "99473afa0ed665d3e0ca78c247dc0433dd5ab4e284c3f3aaf87d43e45aa4cfd1",
+            "bytes": 57644
+          }
+        },
+        "fault": {
+          "path": "audio/M6/machines/machine_generator_fault.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 38400,
+            "duration_s": 0.8,
+            "peak_dbfs": -2.854,
+            "rms_dbfs": -9.42,
+            "clipped_samples": 0,
+            "sha256": "c331727afe83446f1b25777b023c39a19274127c1811651355ec04e2e03e4e58",
+            "bytes": 76844
+          }
+        }
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "packet_id": "M6A-020",
+      "bundle_id": "asset.mesh.machine.extractor",
+      "target": "machine.extractor",
+      "states": {
+        "start": {
+          "path": "audio/M6/machines/machine_extractor_start.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 28800,
+            "duration_s": 0.6,
+            "peak_dbfs": -2.854,
+            "rms_dbfs": -10.2,
+            "clipped_samples": 0,
+            "sha256": "0fa58f59b36d34597ee8f3924c5e07cee156f368bb97e2a88e2bffb93116e986",
+            "bytes": 57644
+          }
+        },
+        "run": {
+          "path": "audio/M6/machines/machine_extractor_run.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 38400,
+            "duration_s": 0.8,
+            "peak_dbfs": -6.936,
+            "rms_dbfs": -13.514,
+            "clipped_samples": 0,
+            "sha256": "69fcc20f67bd0b6356afd5ce5f9ca27bd82dcef39e4d4abc9c5703b91f910c26",
+            "bytes": 76844
+          }
+        },
+        "stop": {
+          "path": "audio/M6/machines/machine_extractor_stop.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 28800,
+            "duration_s": 0.6,
+            "peak_dbfs": -2.854,
+            "rms_dbfs": -8.39,
+            "clipped_samples": 0,
+            "sha256": "de04d3f9db6cc5fc0ff8ce470790c6e4689e33b87ae2a65a363bd95c80276752",
+            "bytes": 57644
+          }
+        },
+        "fault": {
+          "path": "audio/M6/machines/machine_extractor_fault.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 38400,
+            "duration_s": 0.8,
+            "peak_dbfs": -2.854,
+            "rms_dbfs": -9.42,
+            "clipped_samples": 0,
+            "sha256": "a485a2a4ee4aec4f4acc4da4313d5e2615167629921e6452ff1cf1bd6ca0c5e9",
+            "bytes": 76844
+          }
+        }
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "packet_id": "M6A-022",
+      "bundle_id": "asset.mesh.machine.assembler",
+      "target": "machine.assembler",
+      "states": {
+        "start": {
+          "path": "audio/M6/machines/machine_assembler_start.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 28800,
+            "duration_s": 0.6,
+            "peak_dbfs": -2.854,
+            "rms_dbfs": -10.23,
+            "clipped_samples": 0,
+            "sha256": "0b15d8dd84f852d22b6483ae26e9062390cdd1362171c9a8a25ad89d1db0e785",
+            "bytes": 57644
+          }
+        },
+        "run": {
+          "path": "audio/M6/machines/machine_assembler_run.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 38400,
+            "duration_s": 0.8,
+            "peak_dbfs": -6.936,
+            "rms_dbfs": -13.725,
+            "clipped_samples": 0,
+            "sha256": "7951c2db1f047ce08876cb52d8dd0d6f8ccd746e77937b18d4a48168dec7aa12",
+            "bytes": 76844
+          }
+        },
+        "stop": {
+          "path": "audio/M6/machines/machine_assembler_stop.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 28800,
+            "duration_s": 0.6,
+            "peak_dbfs": -2.854,
+            "rms_dbfs": -8.399,
+            "clipped_samples": 0,
+            "sha256": "2811c05615802afaa9e3fa6f836936c989d03258704a04f0b5b66050473677a5",
+            "bytes": 57644
+          }
+        },
+        "fault": {
+          "path": "audio/M6/machines/machine_assembler_fault.wav",
+          "stats": {
+            "sample_rate_hz": 48000,
+            "channels": 1,
+            "bit_depth": 16,
+            "frames": 38400,
+            "duration_s": 0.8,
+            "peak_dbfs": -2.854,
+            "rms_dbfs": -9.419,
+            "clipped_samples": 0,
+            "sha256": "8f824246054e9a771e160e89de474e20b5f1d2db34b39c1f5d2d46e5d3b09977",
+            "bytes": 76844
+          }
+        }
+      }
+    }
+  ],
+  "runtime_mixes": {
+    "workshop_spatial_mix": {
+      "path": "audio/M6/mixes/m6_workshop_spatial_mix.wav",
+      "stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 57600,
+        "duration_s": 1.2,
+        "peak_dbfs": -11.635,
+        "rms_dbfs": -21.869,
+        "clipped_samples": 0,
+        "sha256": "3c29030c23f62132fac222c395dd59e8ef65d45c3679c550effafbe8b1cc0b63",
+        "bytes": 115244
+      }
+    },
+    "fault_priority_mix": {
+      "path": "audio/M6/mixes/m6_fault_priority_mix.wav",
+      "stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 57600,
+        "duration_s": 1.2,
+        "peak_dbfs": -2.891,
+        "rms_dbfs": -9.991,
+        "clipped_samples": 0,
+        "sha256": "c8642f5b0297acee04c3e5c3b8fa24d8eeae5c6b8c08c9807f408fef2a83387a",
+        "bytes": 115244
+      }
+    },
+    "foreground_fault_clarity_db": 11.878
+  },
+  "negative_fixtures": [
+    {
+      "path": "audio/M6/negative-fixtures/bad_sample_rate_22050.wav",
+      "expected_rejection": "INVALID_SAMPLE_RATE_HZ",
+      "stats": {
+        "sample_rate_hz": 22050,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 4410,
+        "duration_s": 0.2,
+        "peak_dbfs": -6.021,
+        "rms_dbfs": -9.031,
+        "clipped_samples": 0,
+        "sha256": "e3e7b58a265fed288abfb2484bd3aad053a5f5b2e1ae2fbdb7a7e486614cdafc",
+        "bytes": 8864
+      }
+    },
+    {
+      "path": "audio/M6/negative-fixtures/clipped_peak_over_0dbfs.wav",
+      "expected_rejection": "CLIPPED_PEAK_CEILING_VIOLATION",
+      "stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 9600,
+        "duration_s": 0.2,
+        "peak_dbfs": -0.0,
+        "rms_dbfs": -0.0,
+        "clipped_samples": 9600,
+        "sha256": "8959e3d14f15705276d042afc377af3b266f270973fe3b82146936d44d5a1ae1",
+        "bytes": 19244
+      }
+    }
+  ],
+  "deliverable_slot_bindings": [
+    {
+      "slot_id": "asset.audio.forest.deliverable.01",
+      "path": "audio/M6/sessions/audio_forest.session.json"
+    },
+    {
+      "slot_id": "asset.audio.forest.deliverable.02",
+      "path": "audio/M6/masters/audio_forest.wav"
+    },
+    {
+      "slot_id": "asset.audio.forest.deliverable.03",
+      "path": "audio/M6/runtime/audio_forest.ogg"
+    },
+    {
+      "slot_id": "asset.audio.forest.deliverable.04",
+      "path": "audio/M6/metadata/audio_forest.meta.json"
+    },
+    {
+      "slot_id": "asset.audio.forest.deliverable.05",
+      "path": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "slot_id": "asset.audio.footsteps.deliverable.01",
+      "path": "audio/M6/sessions/audio_footsteps.session.json"
+    },
+    {
+      "slot_id": "asset.audio.footsteps.deliverable.02",
+      "path": "audio/M6/masters/audio_footsteps.wav"
+    },
+    {
+      "slot_id": "asset.audio.footsteps.deliverable.03",
+      "path": "audio/M6/runtime/audio_footsteps.ogg"
+    },
+    {
+      "slot_id": "asset.audio.footsteps.deliverable.04",
+      "path": "audio/M6/metadata/audio_footsteps.meta.json"
+    },
+    {
+      "slot_id": "asset.audio.footsteps.deliverable.05",
+      "path": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "slot_id": "asset.audio.gather.deliverable.01",
+      "path": "audio/M6/sessions/audio_gather.session.json"
+    },
+    {
+      "slot_id": "asset.audio.gather.deliverable.02",
+      "path": "audio/M6/masters/audio_gather.wav"
+    },
+    {
+      "slot_id": "asset.audio.gather.deliverable.03",
+      "path": "audio/M6/runtime/audio_gather.ogg"
+    },
+    {
+      "slot_id": "asset.audio.gather.deliverable.04",
+      "path": "audio/M6/metadata/audio_gather.meta.json"
+    },
+    {
+      "slot_id": "asset.audio.gather.deliverable.05",
+      "path": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "slot_id": "asset.audio.build.deliverable.01",
+      "path": "audio/M6/sessions/audio_build.session.json"
+    },
+    {
+      "slot_id": "asset.audio.build.deliverable.02",
+      "path": "audio/M6/masters/audio_build.wav"
+    },
+    {
+      "slot_id": "asset.audio.build.deliverable.03",
+      "path": "audio/M6/runtime/audio_build.ogg"
+    },
+    {
+      "slot_id": "asset.audio.build.deliverable.04",
+      "path": "audio/M6/metadata/audio_build.meta.json"
+    },
+    {
+      "slot_id": "asset.audio.build.deliverable.05",
+      "path": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "slot_id": "asset.audio.inventory.deliverable.01",
+      "path": "audio/M6/sessions/audio_inventory.session.json"
+    },
+    {
+      "slot_id": "asset.audio.inventory.deliverable.02",
+      "path": "audio/M6/masters/audio_inventory.wav"
+    },
+    {
+      "slot_id": "asset.audio.inventory.deliverable.03",
+      "path": "audio/M6/runtime/audio_inventory.ogg"
+    },
+    {
+      "slot_id": "asset.audio.inventory.deliverable.04",
+      "path": "audio/M6/metadata/audio_inventory.meta.json"
+    },
+    {
+      "slot_id": "asset.audio.inventory.deliverable.05",
+      "path": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "slot_id": "asset.audio.machine_start.deliverable.01",
+      "path": "audio/M6/sessions/audio_machine_start.session.json"
+    },
+    {
+      "slot_id": "asset.audio.machine_start.deliverable.02",
+      "path": "audio/M6/masters/audio_machine_start.wav"
+    },
+    {
+      "slot_id": "asset.audio.machine_start.deliverable.03",
+      "path": "audio/M6/runtime/audio_machine_start.ogg"
+    },
+    {
+      "slot_id": "asset.audio.machine_start.deliverable.04",
+      "path": "audio/M6/metadata/audio_machine_start.meta.json"
+    },
+    {
+      "slot_id": "asset.audio.machine_start.deliverable.05",
+      "path": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "slot_id": "asset.audio.machine_run.deliverable.01",
+      "path": "audio/M6/sessions/audio_machine_run.session.json"
+    },
+    {
+      "slot_id": "asset.audio.machine_run.deliverable.02",
+      "path": "audio/M6/masters/audio_machine_run.wav"
+    },
+    {
+      "slot_id": "asset.audio.machine_run.deliverable.03",
+      "path": "audio/M6/runtime/audio_machine_run.ogg"
+    },
+    {
+      "slot_id": "asset.audio.machine_run.deliverable.04",
+      "path": "audio/M6/metadata/audio_machine_run.meta.json"
+    },
+    {
+      "slot_id": "asset.audio.machine_run.deliverable.05",
+      "path": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "slot_id": "asset.audio.machine_stop.deliverable.01",
+      "path": "audio/M6/sessions/audio_machine_stop.session.json"
+    },
+    {
+      "slot_id": "asset.audio.machine_stop.deliverable.02",
+      "path": "audio/M6/masters/audio_machine_stop.wav"
+    },
+    {
+      "slot_id": "asset.audio.machine_stop.deliverable.03",
+      "path": "audio/M6/runtime/audio_machine_stop.ogg"
+    },
+    {
+      "slot_id": "asset.audio.machine_stop.deliverable.04",
+      "path": "audio/M6/metadata/audio_machine_stop.meta.json"
+    },
+    {
+      "slot_id": "asset.audio.machine_stop.deliverable.05",
+      "path": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "slot_id": "asset.audio.machine_fault.deliverable.01",
+      "path": "audio/M6/sessions/audio_machine_fault.session.json"
+    },
+    {
+      "slot_id": "asset.audio.machine_fault.deliverable.02",
+      "path": "audio/M6/masters/audio_machine_fault.wav"
+    },
+    {
+      "slot_id": "asset.audio.machine_fault.deliverable.03",
+      "path": "audio/M6/runtime/audio_machine_fault.ogg"
+    },
+    {
+      "slot_id": "asset.audio.machine_fault.deliverable.04",
+      "path": "audio/M6/metadata/audio_machine_fault.meta.json"
+    },
+    {
+      "slot_id": "asset.audio.machine_fault.deliverable.05",
+      "path": "audio/M6/mixes/m6_fault_priority_mix.wav"
+    },
+    {
+      "slot_id": "asset.audio.belt.deliverable.01",
+      "path": "audio/M6/sessions/audio_belt.session.json"
+    },
+    {
+      "slot_id": "asset.audio.belt.deliverable.02",
+      "path": "audio/M6/masters/audio_belt.wav"
+    },
+    {
+      "slot_id": "asset.audio.belt.deliverable.03",
+      "path": "audio/M6/runtime/audio_belt.ogg"
+    },
+    {
+      "slot_id": "asset.audio.belt.deliverable.04",
+      "path": "audio/M6/metadata/audio_belt.meta.json"
+    },
+    {
+      "slot_id": "asset.audio.belt.deliverable.05",
+      "path": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "slot_id": "asset.audio.notification.deliverable.01",
+      "path": "audio/M6/sessions/audio_notification.session.json"
+    },
+    {
+      "slot_id": "asset.audio.notification.deliverable.02",
+      "path": "audio/M6/masters/audio_notification.wav"
+    },
+    {
+      "slot_id": "asset.audio.notification.deliverable.03",
+      "path": "audio/M6/runtime/audio_notification.ogg"
+    },
+    {
+      "slot_id": "asset.audio.notification.deliverable.04",
+      "path": "audio/M6/metadata/audio_notification.meta.json"
+    },
+    {
+      "slot_id": "asset.audio.notification.deliverable.05",
+      "path": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "slot_id": "asset.audio.music_arrival.deliverable.01",
+      "path": "audio/M6/sessions/audio_music_arrival.session.json"
+    },
+    {
+      "slot_id": "asset.audio.music_arrival.deliverable.02",
+      "path": "audio/M6/masters/audio_music_arrival.wav"
+    },
+    {
+      "slot_id": "asset.audio.music_arrival.deliverable.03",
+      "path": "audio/M6/runtime/audio_music_arrival.ogg"
+    },
+    {
+      "slot_id": "asset.audio.music_arrival.deliverable.04",
+      "path": "audio/M6/metadata/audio_music_arrival.meta.json"
+    },
+    {
+      "slot_id": "asset.audio.music_arrival.deliverable.05",
+      "path": "audio/M6/mixes/m6_workshop_spatial_mix.wav"
+    },
+    {
+      "slot_id": "asset.mesh.machine.workbench.deliverable.08",
+      "path": "audio/M6/machines/machine_workbench_audio_set.v1.0.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.smelter.deliverable.08",
+      "path": "audio/M6/machines/machine_smelter_audio_set.v1.0.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.generator.deliverable.08",
+      "path": "audio/M6/machines/machine_generator_audio_set.v1.0.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.extractor.deliverable.08",
+      "path": "audio/M6/machines/machine_extractor_audio_set.v1.0.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.assembler.deliverable.08",
+      "path": "audio/M6/machines/machine_assembler_audio_set.v1.0.json"
+    }
+  ]
+}

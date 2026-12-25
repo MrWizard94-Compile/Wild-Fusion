@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "M6A-062",
+  "bundle_id": "asset.audio.belt",
+  "target": "audio.belt",
+  "generator": "audio/M6/scripts/build_m6_audio_bank.py",
+  "synth_kind": "belt_roll",
+  "duration_s": 1.0,
+  "base_hz": 96.0,
+  "sample_rate_hz": 48000,
+  "target_peak_linear": 0.45,
+  "seed": 6201,
+  "original_rights": "100% original procedural synthesis; $0 external spend; zero third-party samples"
+}

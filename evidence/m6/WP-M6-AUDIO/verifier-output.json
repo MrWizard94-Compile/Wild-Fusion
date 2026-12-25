@@ -1,0 +1,28 @@
+{
+  "tool": "verify-wp-m6-audio.mjs",
+  "status": "PASS",
+  "mode": "verify_only",
+  "receipt_rel": "audio/M6/wp-m6-audio-receipt.v1.0.json",
+  "receipt_sha256": "ab70aab421141855280bdd54e18fe7bca6184b9caeaad101bb012d04d93acabb",
+  "audio_bank_digest_sha256": "5f1cb9fe5e52c86afaa6d98d287c74a023a737a48bb6121a507f2b58f7bc1d0e",
+  "metrics": {
+    "bundles_verified": 17,
+    "deliverable_slots_verified": 65,
+    "wavs_verified_48khz_mono16": 34,
+    "oggs_verified_vorbis": 12,
+    "foreground_fault_clarity_db": 11.878,
+    "negative_wav_fixtures_rejected": 2,
+    "external_spend_usd": 0
+  },
+  "negative_controls_passed": 8,
+  "adapter_summary": {
+    "work_package": "WP-M6-AUDIO",
+    "slice_id": "M6A-AUDIO-ALL-17",
+    "status": "self_tested_candidate",
+    "verified_reviewer": null,
+    "input_hashes_checked": 5,
+    "mandatory_cases_verified": [
+      "M6A-AUDIO-BANK"
+    ]
+  }
+}

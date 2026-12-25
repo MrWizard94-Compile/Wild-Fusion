@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "M6A-018",
+  "bundle_id": "asset.mesh.machine.generator",
+  "target": "machine.generator",
+  "states": {
+    "start": {
+      "path": "audio/M6/machines/machine_generator_start.wav",
+      "stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 28800,
+        "duration_s": 0.6,
+        "peak_dbfs": -2.854,
+        "rms_dbfs": -9.459,
+        "clipped_samples": 0,
+        "sha256": "48517bf6c87920f847d6dab1a451b8bb66389ce29ba4c4ece1df50c2ad6dd348",
+        "bytes": 57644
+      }
+    },
+    "run": {
+      "path": "audio/M6/machines/machine_generator_run.wav",
+      "stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 38400,
+        "duration_s": 0.8,
+        "peak_dbfs": -6.936,
+        "rms_dbfs": -13.519,
+        "clipped_samples": 0,
+        "sha256": "147406531824226f407342645bd140dfb030651ecee419ac05c7be5445ca09d3",
+        "bytes": 76844
+      }
+    },
+    "stop": {
+      "path": "audio/M6/machines/machine_generator_stop.wav",
+      "stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 28800,
+        "duration_s": 0.6,
+        "peak_dbfs": -2.854,
+        "rms_dbfs": -8.345,
+        "clipped_samples": 0,
+        "sha256": "99473afa0ed665d3e0ca78c247dc0433dd5ab4e284c3f3aaf87d43e45aa4cfd1",
+        "bytes": 57644
+      }
+    },
+    "fault": {
+      "path": "audio/M6/machines/machine_generator_fault.wav",
+      "stats": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "frames": 38400,
+        "duration_s": 0.8,
+        "peak_dbfs": -2.854,
+        "rms_dbfs": -9.42,
+        "clipped_samples": 0,
+        "sha256": "c331727afe83446f1b25777b023c39a19274127c1811651355ec04e2e03e4e58",
+        "bytes": 76844
+      }
+    }
+  }
+}

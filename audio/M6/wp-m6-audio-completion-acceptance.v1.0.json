@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-M6-AUDIO",
+  "milestone": "M6",
+  "role": "audio",
+  "status": "accepted",
+  "covered_packets": [
+    "M6A-014-A",
+    "M6A-016-A",
+    "M6A-018-A",
+    "M6A-020-A",
+    "M6A-022-A",
+    "M6A-053-A",
+    "M6A-054-A",
+    "M6A-055-A",
+    "M6A-056-A",
+    "M6A-057-A",
+    "M6A-058-A",
+    "M6A-059-A",
+    "M6A-060-A",
+    "M6A-061-A",
+    "M6A-062-A",
+    "M6A-063-A",
+    "M6A-064-A"
+  ],
+  "bundles_verified": 17,
+  "deliverable_slots_verified": 65,
+  "predecessor_acceptances": [
+    {
+      "work_package": "G-M5",
+      "path": "evidence/gates/M5/g-m5-completion-acceptance.v1.0.json",
+      "commit_sha": "7616120e4920e18056956bd42a34856143f52406"
+    }
+  ],
+  "consumed_interfaces": [
+    "IF-08",
+    "IF-10"
+  ],
+  "receipt_path": "audio/M6/wp-m6-audio-receipt.v1.0.json",
+  "receipt_sha256": "c6e47db5b21b2b84ea8ff4871850d4a4a061f5eb1af1fa6cb367f58572595357",
+  "review_receipt_path": "evidence/m6/WP-M6-AUDIO/review-receipt.v1.0.json",
+  "review_receipt_sha256": "7315b5eaa4bd7892d99de394ca1486ab7468ec100a028991abb351ece2386987",
+  "reviewer_conversation_id": "38a31afd307ab396f772bc0c55c8a296",
+  "audio_bank_digest_sha256": "5f1cb9fe5e52c86afaa6d98d287c74a023a737a48bb6121a507f2b58f7bc1d0e",
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "timestamp_utc": "2026-12-25T16:29:11.634Z"
+}

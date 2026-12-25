@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "M6A-056",
+  "bundle_id": "asset.audio.build",
+  "target": "audio.build",
+  "bus": "SFX",
+  "loop": false,
+  "variants": [
+    "default",
+    "pitch_minus_3pct",
+    "pitch_plus_3pct"
+  ],
+  "caption_en": "[Structure anchored and locked]",
+  "caption_wcag_aaa_contrast_ratio": 18.99,
+  "master_wav": "audio/M6/masters/audio_build.wav",
+  "runtime_ogg": "audio/M6/runtime/audio_build.ogg"
+}
