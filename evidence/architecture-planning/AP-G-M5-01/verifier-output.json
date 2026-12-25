@@ -1,0 +1,78 @@
+{
+  "tool": "verify-ap-g-m5-01-integration.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "self_tested_candidate",
+  "real_os_sigkill": {
+    "pid": 764187,
+    "signal": "SIGKILL",
+    "exit_code": null,
+    "marker_seen": true
+  },
+  "gate_integration_digest_sha256": "b14267e1c464b2678755d23b948920099a32bcfd2f023c9d5fd8d3a38a6424c6",
+  "windows_verifiers": {
+    "prototypes/benchmarks/verify-workstation-gpu-receipt.mjs": {
+      "ok": true,
+      "exit_code": 0
+    },
+    "prototypes/benchmarks/verify-pot06-windows-reference.mjs": {
+      "ok": true,
+      "exit_code": 0
+    },
+    "prototypes/benchmarks/verify-d37-matched-receipt.mjs": {
+      "ok": true,
+      "exit_code": 0
+    }
+  },
+  "slice_receipts_verified": 9,
+  "mandatory_cases": {
+    "POT-06": "PASS",
+    "RC-R-112": "PASS (M5 bounded; M9 open)"
+  },
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "wp501_unaccepted_rejected",
+        "detected": true,
+        "reason": "predecessor_not_accepted:WP-501"
+      },
+      {
+        "id": "wp504_unaccepted_rejected",
+        "detected": true,
+        "reason": "predecessor_not_accepted:WP-504"
+      },
+      {
+        "id": "ap503_02_unreviewed_rejected",
+        "detected": true,
+        "reason": "slice_not_independently_reviewed:AP-503-02"
+      },
+      {
+        "id": "forbidden_engine_dep_in_m5_crate_rejected",
+        "detected": true,
+        "reason": "forbidden_dependency_detected:bevy"
+      },
+      {
+        "id": "missing_real_os_sigkill_rejected",
+        "detected": true,
+        "reason": "missing_real_os_sigkill_evidence"
+      },
+      {
+        "id": "integrated_trace_drift_rejected",
+        "detected": true,
+        "reason": "vslice_trace_digest_drift"
+      },
+      {
+        "id": "windows_gpu_verifier_failure_rejected",
+        "detected": true,
+        "reason": "windows_verifier_failed:prototypes/benchmarks/verify-workstation-gpu-receipt.mjs"
+      },
+      {
+        "id": "premature_d01_lock_in_planning_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-01"
+      }
+    ]
+  }
+}

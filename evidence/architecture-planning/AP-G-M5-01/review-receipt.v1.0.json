@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M5",
+  "slice_id": "AP-G-M5-01",
+  "review_id": "AP-G-M5-01-B",
+  "integration_id": "AP-G-M5-01-C",
+  "reviewer_conversation_id": "5196d274501cad70e9f6b45fc028cfe0",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-25T15:39:40Z",
+  "pre_bind_candidate_sha256": {
+    "evidence/gates/M5/wf-m5-integration/Cargo.toml": "3291779ee96acb300e0255b07cb6a4ecacefda6e9f0c21ff7db8b8af79257a37",
+    "evidence/gates/M5/wf-m5-integration/Cargo.lock": "f0868d226fdf578e95d43ac785959e8ed1bb27803686b651e83e0fea46ae63e9",
+    "evidence/gates/M5/wf-m5-integration/src/lib.rs": "4ad2905c54ea351fabdb3330bcda6080bb6962788c572305762ae406b3b067e9",
+    "evidence/gates/M5/wf-m5-integration/src/main.rs": "d4c4ba23d2332191a6f877c5b5c8f54b9251c2defd54ad0b6badb15e07ea8b5d",
+    "evidence/gates/M5/m5-integrated-vertical-slice-bundle.v1.0.json": "6c1c63780539b059e0c14a96545fa55406e53ce6a5e4c8847fac8b9c1cace05d",
+    "evidence/gates/M5/verify-ap-g-m5-01-integration.mjs": "33fd43eff475c64115e6d95ca5a9f56245a6b3d8d613531e93a3a8a06bcb49cd",
+    "evidence/gates/M5/ap-g-m5-01-integration-receipt.v1.0.json": "d9dd09e97aa2665f495781db38ce0d5fdc21509c5903df9531a5ba0df7dcf0c3"
+  },
+  "post_bind_candidate_sha256": {
+    "evidence/gates/M5/ap-g-m5-01-integration-receipt.v1.0.json": "c811e35b660dd869206b67cc7feffd98bfb784656656f917e7a22946b4b9ab33"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-G-M5-01/verifier-output.json",
+  "raw_verifier_output_sha256": "c488992720c0275571ca5c496fc0f637bc308c21c4ea9ea3f64f5726bfc69c0a",
+  "summary": "Independent strictly read-only audit verified HEAD == origin/main == bc2997546bbaa8185b8778505db6a82be90ef7a1, empty tracked diff, 7/7 pre-bind SHA-256 parity, offline wf-m5-integration crate coupling wf-architecture-contracts + wf-domain-hardened + wf-vertical-slice with 0 FORBIDDEN_RE/DefaultHasher/floats, 5/5 accepted predecessors (G-M4, WP-501..WP-504), 9/9 SCHEMA_VALID slice receipts with 9 distinct verified reviewers, 3/3 Windows reference verifiers PASS, real OS SIGKILL crash & dual idempotent recovery matching M4 & WP-504 digests bit-for-bit (gate_integration_digest_sha256 b14267e1...), POT-06 PASS, RC-R-112 M5 bounded PASS preserving M9 full review open, 11 unselected M5+ decisions, SCHEMA_VALID, and live verifier PASS (8/8 negative controls).",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nIndependent Audit Report — AP-G-M5-01-B (Milestone M5 Gate / G-M5 Slice 1), Reviewer: 5196d274501cad70e9f6b45fc028cfe0, Blocking Defects: 0. 7/7 pre-bind hashes verified, 5/5 predecessor acceptances + 9/9 SCHEMA_VALID slice receipts + 3/3 Windows reference verifiers PASS, offline wf-m5-integration + live OS SIGKILL recovery matches M4/WP-504 digests bit-for-bit, POT-06 PASS & RC-R-112 M5 bounded PASS (M9 open), SCHEMA_VALID, live verifier PASS (8/8 negative controls)."
+}

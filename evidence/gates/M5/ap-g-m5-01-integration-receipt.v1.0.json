@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M5",
+  "slice_id": "AP-G-M5-01",
+  "work_id": "AP-G-M5-01-A",
+  "review_id": "AP-G-M5-01-B",
+  "integration_id": "AP-G-M5-01-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "evidence/gates/M5/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-G-M5-01/"
+  ],
+  "execution_baseline": "bc2997546bbaa8185b8778505db6a82be90ef7a1",
+  "required_local_cases": [
+    {
+      "id": "POT-06",
+      "owner_wp": "WP-501",
+      "verdict": "PASS"
+    },
+    {
+      "id": "RC-R-112",
+      "owner_wp": "WP-503",
+      "phase_scope": "M5_bounded_visual_plus_wp504_audio_PoT",
+      "m9_full_closure_open": true,
+      "verdict": "PASS"
+    }
+  ],
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "bc2997546bbaa8185b8778505db6a82be90ef7a1",
+    "adapter_path": "evidence/gates/M5/verify-ap-g-m5-01-integration.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "evidence/gates/M5/verify-ap-g-m5-01-integration.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 240000,
+    "input_hashes": {
+      "evidence/gates/M4/g-m4-completion-acceptance.v1.0.json": "8c46f3e9ce54795a73403e3e750af5efe593fc2dd93835b3eaed5b001c2badfc",
+      "prototypes/benchmarks/wp-501-completion-acceptance.v1.0.json": "4435b4b6044e3f7a77a12aaec7e5458ae2228296648af33e780bb89eb44d3ba7",
+      "architecture/wp-502-completion-acceptance.v1.0.json": "8669bc4103d3422cf53406a57fb6fb193a1eb7dc5ced6f26a3b78e6eeb303e93",
+      "assets/reference/wp-503-completion-acceptance.v1.0.json": "e5ba91d1596cb33db4a484d882ef87ca5bc7f7d2a9f930e2c6649567d490a148",
+      "presentation/reference/wp-504-completion-acceptance.v1.0.json": "1d4fa5d96f04a7906d0c7a6e00cef3c2343a55cdc6b54428aa7adebe371e0e16",
+      "production/hardening/gap-closure-receipt.v1.0.json": "a127ba467303a61a5f9e24c70e9ec64677aa2fe44f3021ee16310a24b0adff3d",
+      "prototypes/benchmarks/ap-501-01-workloads-receipt.v1.0.json": "3dce3e3f24cb89667f6f4a0d3d8cbe7545a61c9064ee8d0ab79a656b91c0b183",
+      "prototypes/benchmarks/ap-501-02-envelope-receipt.v1.0.json": "78b3c6f40635c9642c511d9777bc6bb5c7697067050b68c2816188baa7aeafb8",
+      "architecture/ap-502-01-adr-receipt.v1.0.json": "3d74837300db0ba989560f64fafb8dab7f57f7886fa0ba22bd3689a2cb790452",
+      "architecture/ap-502-02-interfaces-receipt.v1.0.json": "076978ac4e722a6a0f5fe79ea9b5260c7393065b8c9144276969be6af270c753",
+      "assets/reference/ap-503-01-workshop-receipt.v1.0.json": "753550caba582b04f183bbdc9d95865614e2aeea9465225b2fcc41041d8e9834",
+      "assets/reference/ap-503-02-yield-receipt.v1.0.json": "12ece768a10f6c28c1246aa9ecaf696da10a2d61eac7c408be0c6482a7dac6d1",
+      "presentation/reference/ap-504-01-interaction-receipt.v1.0.json": "57a2efb02b6a91f9a70eed472b8c0879e46456b7197a7617390c08be8ebb3998",
+      "presentation/reference/ap-504-02-audio-receipt.v1.0.json": "826c4156c3bc9d02bea2a184bde8e6df6c6f8b8d711716b7cb42c9a73ff7ae95",
+      "evidence/gates/M5/wf-m5-integration/Cargo.toml": "3291779ee96acb300e0255b07cb6a4ecacefda6e9f0c21ff7db8b8af79257a37",
+      "evidence/gates/M5/wf-m5-integration/Cargo.lock": "f0868d226fdf578e95d43ac785959e8ed1bb27803686b651e83e0fea46ae63e9",
+      "evidence/gates/M5/wf-m5-integration/src/lib.rs": "4ad2905c54ea351fabdb3330bcda6080bb6962788c572305762ae406b3b067e9",
+      "evidence/gates/M5/wf-m5-integration/src/main.rs": "d4c4ba23d2332191a6f877c5b5c8f54b9251c2defd54ad0b6badb15e07ea8b5d",
+      "evidence/gates/M5/m5-integrated-vertical-slice-bundle.v1.0.json": "6c1c63780539b059e0c14a96545fa55406e53ce6a5e4c8847fac8b9c1cace05d",
+      "evidence/gates/M5/verify-ap-g-m5-01-integration.mjs": "33fd43eff475c64115e6d95ca5a9f56245a6b3d8d613531e93a3a8a06bcb49cd"
+    },
+    "expected_positive": "ACCEPT:G-M4 + GAP-CLOSURE-M4 + ACCEPT:WP-501..WP-504 + 9 SCHEMA_VALID slice receipts + 3 Windows reference verifiers + offline wf-m5-integration crate (0 FORBIDDEN_RE) + live OS SIGKILL recovery matching M4/WP-504 digests bit-for-bit + POT-06/RC-R-112 M5 PASS + 8/8 negative controls",
+    "expected_negative": "8/8 injected negative controls rejected with exact semantic reason codes"
+  },
+  "summary": {
+    "gate_integration_digest_sha256": "b14267e1c464b2678755d23b948920099a32bcfd2f023c9d5fd8d3a38a6424c6",
+    "coupled_seven_crate_digest_sha256": "bc502e3b212c36d07d365a73d53f6fcc25ead80285f798b9ce614b62730e0663",
+    "vslice_trace_digest_sha256": "11c23d9431a51126c3cb1eb35c736eadbbd248fcd897db778e6f1ce0e130f48a",
+    "windows_verifiers_passed": "3/3",
+    "slice_receipts_schema_valid": 9,
+    "negative_controls_passed": "8/8"
+  },
+  "independent_review": {
+    "reviewer_conversation_id": "5196d274501cad70e9f6b45fc028cfe0",
+    "review_receipt_path": "evidence/architecture-planning/AP-G-M5-01/review-receipt.v1.0.json",
+    "verdict": "independently_reviewed"
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}

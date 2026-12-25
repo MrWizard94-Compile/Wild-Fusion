@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M5",
+  "slice_id": "AP-G-M5-01",
+  "milestone": "M5",
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked",
+  "predecessor_acceptances": {
+    "G-M4": {
+      "path": "evidence/gates/M4/g-m4-completion-acceptance.v1.0.json",
+      "sha256": "8c46f3e9ce54795a73403e3e750af5efe593fc2dd93835b3eaed5b001c2badfc",
+      "status": "accepted"
+    },
+    "WP-501": {
+      "path": "prototypes/benchmarks/wp-501-completion-acceptance.v1.0.json",
+      "sha256": "4435b4b6044e3f7a77a12aaec7e5458ae2228296648af33e780bb89eb44d3ba7",
+      "status": "accepted"
+    },
+    "WP-502": {
+      "path": "architecture/wp-502-completion-acceptance.v1.0.json",
+      "sha256": "8669bc4103d3422cf53406a57fb6fb193a1eb7dc5ced6f26a3b78e6eeb303e93",
+      "status": "accepted"
+    },
+    "WP-503": {
+      "path": "assets/reference/wp-503-completion-acceptance.v1.0.json",
+      "sha256": "e5ba91d1596cb33db4a484d882ef87ca5bc7f7d2a9f930e2c6649567d490a148",
+      "status": "accepted"
+    },
+    "WP-504": {
+      "path": "presentation/reference/wp-504-completion-acceptance.v1.0.json",
+      "sha256": "1d4fa5d96f04a7906d0c7a6e00cef3c2343a55cdc6b54428aa7adebe371e0e16",
+      "status": "accepted"
+    }
+  },
+  "verified_m5_slice_receipts": {
+    "GAP-CLOSURE-M4": {
+      "path": "production/hardening/gap-closure-receipt.v1.0.json",
+      "sha256": "a127ba467303a61a5f9e24c70e9ec64677aa2fe44f3021ee16310a24b0adff3d",
+      "reviewer": "e544c70813165b7fe187a8f7bae8c803"
+    },
+    "AP-501-01": {
+      "path": "prototypes/benchmarks/ap-501-01-workloads-receipt.v1.0.json",
+      "sha256": "3dce3e3f24cb89667f6f4a0d3d8cbe7545a61c9064ee8d0ab79a656b91c0b183",
+      "reviewer": "58de7f276212404e35ca70ae191a6b61"
+    },
+    "AP-501-02": {
+      "path": "prototypes/benchmarks/ap-501-02-envelope-receipt.v1.0.json",
+      "sha256": "78b3c6f40635c9642c511d9777bc6bb5c7697067050b68c2816188baa7aeafb8",
+      "reviewer": "8b47074b04e6e7ab6acf18afb82195dd"
+    },
+    "AP-502-01": {
+      "path": "architecture/ap-502-01-adr-receipt.v1.0.json",
+      "sha256": "3d74837300db0ba989560f64fafb8dab7f57f7886fa0ba22bd3689a2cb790452",
+      "reviewer": "37fca9602fa3a38f6dde987fca4a0d50"
+    },
+    "AP-502-02": {
+      "path": "architecture/ap-502-02-interfaces-receipt.v1.0.json",
+      "sha256": "076978ac4e722a6a0f5fe79ea9b5260c7393065b8c9144276969be6af270c753",
+      "reviewer": "4b68d795df9279df1f6f5a10f380418c"
+    },
+    "AP-503-01": {
+      "path": "assets/reference/ap-503-01-workshop-receipt.v1.0.json",
+      "sha256": "753550caba582b04f183bbdc9d95865614e2aeea9465225b2fcc41041d8e9834",
+      "reviewer": "18e4b057d9d859af5626426a471151e0"
+    },
+    "AP-503-02": {
+      "path": "assets/reference/ap-503-02-yield-receipt.v1.0.json",
+      "sha256": "12ece768a10f6c28c1246aa9ecaf696da10a2d61eac7c408be0c6482a7dac6d1",
+      "reviewer": "adf9a8fe710b45778205e70085634586"
+    },
+    "AP-504-01": {
+      "path": "presentation/reference/ap-504-01-interaction-receipt.v1.0.json",
+      "sha256": "57a2efb02b6a91f9a70eed472b8c0879e46456b7197a7617390c08be8ebb3998",
+      "reviewer": "234ff5118603e16eddd63d92849eb21a"
+    },
+    "AP-504-02": {
+      "path": "presentation/reference/ap-504-02-audio-receipt.v1.0.json",
+      "sha256": "826c4156c3bc9d02bea2a184bde8e6df6c6f8b8d711716b7cb42c9a73ff7ae95",
+      "reviewer": "61fc7b081cb691839b7775f21e75a487"
+    }
+  },
+  "windows_reference_verifiers_passed": {
+    "prototypes/benchmarks/verify-workstation-gpu-receipt.mjs": {
+      "ok": true,
+      "exit_code": 0
+    },
+    "prototypes/benchmarks/verify-pot06-windows-reference.mjs": {
+      "ok": true,
+      "exit_code": 0
+    },
+    "prototypes/benchmarks/verify-d37-matched-receipt.mjs": {
+      "ok": true,
+      "exit_code": 0
+    }
+  },
+  "live_sigkill_process_proof": {
+    "signal": "SIGKILL",
+    "marker_seen": true
+  },
+  "mandatory_cases": {
+    "POT-06": {
+      "owner_wp": "WP-501",
+      "verdict": "PASS"
+    },
+    "RC-R-112": {
+      "owner_wp": "WP-503",
+      "phase_scope": "M5_bounded_visual_plus_wp504_audio_PoT",
+      "m9_full_closure_open": true,
+      "verdict": "PASS"
+    }
+  },
+  "gate_integration_digest_sha256": "b14267e1c464b2678755d23b948920099a32bcfd2f023c9d5fd8d3a38a6424c6",
+  "integrated_runtime_report": {
+    "schema_version": "1.0",
+    "milestone": "M5",
+    "gate": "G-M5",
+    "coupled_seven_crate_digest_sha256": "bc502e3b212c36d07d365a73d53f6fcc25ead80285f798b9ce614b62730e0663",
+    "coupled_all_invariants_passed": true,
+    "vslice_trace_digest_sha256": "11c23d9431a51126c3cb1eb35c736eadbbd248fcd897db778e6f1ce0e130f48a",
+    "vslice_recovered_state_sha256": "2b2690d2f3f9b461168097c3eeaf93a1a8c246402888548406ee0aabe4525eb0",
+    "vslice_parts_settled_across_seam": 4,
+    "vslice_first_recover_replayed": 1,
+    "vslice_second_recover_replayed": 0,
+    "vslice_external_second_restart_replayed": 0,
+    "if08_monotonic_four_revisions_verified": true,
+    "all_invariants_passed": true,
+    "gate_integration_digest_sha256": "b14267e1c464b2678755d23b948920099a32bcfd2f023c9d5fd8d3a38a6424c6"
+  }
+}
