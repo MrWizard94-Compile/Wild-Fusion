@@ -1,0 +1,9 @@
+{
+  "bundle": "asset.mesh.machine.extractor",
+  "vfx_hooks": [
+    "vfx.extractor",
+    "vfx.power",
+    "vfx.repair"
+  ],
+  "reduced_motion_supported": true
+}

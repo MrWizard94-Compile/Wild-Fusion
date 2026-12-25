@@ -1,0 +1,12 @@
+{
+  "bundle": "asset.equipment.repair_tool",
+  "lod0_tris": 76,
+  "lod1_tris": 12,
+  "lod2_tris": 12,
+  "collision_mesh": "equipment_repair_tool_COL",
+  "sockets": [
+    "SOCKET_ANCHOR_0",
+    "SOCKET_HAND_GRIP",
+    "SOCKET_TOOL_TIP"
+  ]
+}

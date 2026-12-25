@@ -1,0 +1,7 @@
+{
+  "bundle_id": "asset.icon.resource.iron_ore",
+  "icon_64": "assets/M6/icons/runtime/resource_iron_ore_64.png",
+  "icon_64_sha256": "591cd66275403dac4e29a0f8b7612e4bcec8324748f95f635c71858047db5e19",
+  "icon_32": "assets/M6/icons/runtime/resource_iron_ore_32.png",
+  "icon_32_sha256": "a606532fe9b4949ecf366236897695c1bb1f6d0b6c15d16d1c737a746b6cc97f"
+}

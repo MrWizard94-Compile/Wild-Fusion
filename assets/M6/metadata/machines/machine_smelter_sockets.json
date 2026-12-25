@@ -1,0 +1,9 @@
+{
+  "bundle": "asset.mesh.machine.smelter",
+  "sockets": [
+    "SOCKET_ANCHOR_0",
+    "SOCKET_INPUT_0",
+    "SOCKET_OUTPUT_0",
+    "BEACON_STATE"
+  ]
+}

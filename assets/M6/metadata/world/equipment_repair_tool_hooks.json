@@ -1,0 +1,5 @@
+{
+  "bundle": "asset.equipment.repair_tool",
+  "audio_hook": "audio.forest",
+  "vfx_hook": "vfx.placement"
+}

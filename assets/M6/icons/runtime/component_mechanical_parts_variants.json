@@ -1,0 +1,7 @@
+{
+  "bundle_id": "asset.icon.component.mechanical_parts",
+  "icon_64": "assets/M6/icons/runtime/component_mechanical_parts_64.png",
+  "icon_64_sha256": "e38f6900a39c2dd943b5435132467a0cd342f4bf773acefbf89167b9a74f785a",
+  "icon_32": "assets/M6/icons/runtime/component_mechanical_parts_32.png",
+  "icon_32_sha256": "25d027bc76b7b530995bca4259a0841877e09f02b42969f66612d5fc660fd87b"
+}

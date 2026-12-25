@@ -1,0 +1,9 @@
+{
+  "bundle": "asset.mesh.machine.workbench",
+  "vfx_hooks": [
+    "vfx.workbench",
+    "vfx.power",
+    "vfx.repair"
+  ],
+  "reduced_motion_supported": true
+}

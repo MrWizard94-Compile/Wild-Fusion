@@ -1,0 +1,11 @@
+{
+  "bundle": "asset.poi.survey_landmark",
+  "lod0_tris": 88,
+  "lod1_tris": 20,
+  "lod2_tris": 12,
+  "collision_mesh": "poi_survey_landmark_COL",
+  "sockets": [
+    "SOCKET_ANCHOR_0",
+    "LANDMARK_RELAY_TOWER"
+  ]
+}

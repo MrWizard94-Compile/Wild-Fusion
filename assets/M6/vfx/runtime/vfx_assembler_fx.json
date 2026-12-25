@@ -1,0 +1,8 @@
+{
+  "bundle": "asset.vfx.assembler",
+  "target": "vfx.assembler",
+  "max_particles": 32,
+  "duration_ms": 650,
+  "color_hex": "#C9C5B8",
+  "non_color_silhouette": "diamond_burst"
+}

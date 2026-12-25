@@ -1,0 +1,9 @@
+{
+  "bundle": "asset.mesh.build.storage",
+  "collision_mesh": "build_storage_COL",
+  "sockets": [
+    "SOCKET_ANCHOR_0",
+    "SOCKET_INPUT_0",
+    "SOCKET_OUTPUT_0"
+  ]
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="28" fill="#182024"/>
+  <circle cx="128" cy="128" r="82" fill="#263238" stroke="#C6A56D" stroke-width="14"/><circle cx="128" cy="128" r="32" fill="#182024"/>
+  <text x="128" y="246" font-family="monospace" font-size="20" text-anchor="middle" fill="#EAE6DC">machine_assembler</text>
+</svg>

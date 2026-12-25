@@ -1,0 +1,9 @@
+{
+  "bundle": "asset.mesh.machine.smelter",
+  "vfx_hooks": [
+    "vfx.smelter",
+    "vfx.power",
+    "vfx.repair"
+  ],
+  "reduced_motion_supported": true
+}

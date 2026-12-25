@@ -1,0 +1,7 @@
+{
+  "bundle": "asset.mesh.machine.extractor",
+  "collision_mesh": "machine_extractor_COL",
+  "lod0_tris": 156,
+  "lod1_tris": 12,
+  "lod2_tris": 12
+}

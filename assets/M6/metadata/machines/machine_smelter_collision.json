@@ -1,0 +1,7 @@
+{
+  "bundle": "asset.mesh.machine.smelter",
+  "collision_mesh": "machine_smelter_COL",
+  "lod0_tris": 152,
+  "lod1_tris": 28,
+  "lod2_tris": 12
+}

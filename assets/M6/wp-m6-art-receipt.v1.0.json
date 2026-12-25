@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-M6-ART",
+  "milestone": "M6",
+  "slice_id": "M6A-ART-ALL-44",
+  "covered_packets": [
+    "M6A-001-A",
+    "M6A-002-A",
+    "M6A-003-A",
+    "M6A-004-A",
+    "M6A-005-A",
+    "M6A-006-A",
+    "M6A-007-A",
+    "M6A-008-A",
+    "M6A-009-A",
+    "M6A-010-A",
+    "M6A-011-A",
+    "M6A-012-A",
+    "M6A-013-A",
+    "M6A-015-A",
+    "M6A-017-A",
+    "M6A-019-A",
+    "M6A-021-A",
+    "M6A-023-A",
+    "M6A-024-A",
+    "M6A-025-A",
+    "M6A-026-A",
+    "M6A-027-A",
+    "M6A-028-A",
+    "M6A-029-A",
+    "M6A-030-A",
+    "M6A-031-A",
+    "M6A-032-A",
+    "M6A-033-A",
+    "M6A-034-A",
+    "M6A-035-A",
+    "M6A-036-A",
+    "M6A-037-A",
+    "M6A-038-A",
+    "M6A-039-A",
+    "M6A-040-A",
+    "M6A-065-A",
+    "M6A-066-A",
+    "M6A-067-A",
+    "M6A-068-A",
+    "M6A-069-A",
+    "M6A-070-A",
+    "M6A-071-A",
+    "M6A-072-A",
+    "M6A-073-A"
+  ],
+  "work_id": "WP-M6-ART-A",
+  "review_id": "WP-M6-ART-B",
+  "integration_id": "WP-M6-ART-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m6_art_kit",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "f61ac43149bd880de4739233981ba1219c3dc310",
+  "predecessor_acceptance": {
+    "work_package": "G-M5",
+    "path": "evidence/gates/M5/g-m5-completion-acceptance.v1.0.json",
+    "sha256": "56dc12e36bdedf3fd72e88d75775a9bc46dff4710a7eed89af5e20c50f1b25ef"
+  },
+  "write_set": [
+    "assets/M6/"
+  ],
+  "review_write_set": [
+    "evidence/m6/WP-M6-ART/"
+  ],
+  "consumed_interfaces": [
+    "IF-08",
+    "IF-10"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "blender --background --python assets/M6/scripts/build_m6_art_kit.py",
+      "node assets/M6/verify-wp-m6-art.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "assets/M6/scripts/build_m6_art_kit.py": "1dad5438aade7334d341291e06878af5659171e0593bb5274d9be7eb62594a9b",
+      "assets/M6/verify-wp-m6-art.mjs": "6db8f2375610f15a810d6fd300fae97cdee6a465c049ac0fe5f5de8920ab08e1",
+      "assets/M6/m6-art-manifest.v1.0.json": "2f9a516af0a5c493ae8208367bf67e82ac436d62eae8b77f52cc37a79838c442",
+      "assets/M6/captures/m6_machines_kit_sheet.png": "52af9de0cad97db8a2da2d818ca1a6e9a0d5df0cc441487facd943d000ed51b8",
+      "assets/M6/captures/m6_structures_kit_sheet.png": "197dd28eea5de73437406ef7324b0d7691f8a9831552908787b9ba5ebdb63d2d",
+      "assets/M6/captures/m6_world_and_character_sheet.png": "df89242f61f1e86a227d6faff7aab94672cf997c7072e5c0d84e910cd603fd4a",
+      "assets/M6/captures/m6_vfx_contact_sheet.png": "b6594717e31a4433f2a9ee1460ce2d79355b086f2a63fbb9b73eab0c8c6dd9f1"
+    },
+    "art_kit_digest_sha256": "bf57ae01c9713cbe0aa959db2685bf5a46deaf1c98b2142b00f716bc9ff4608e",
+    "total_verified_files": 223
+  },
+  "case_execution": {
+    "id": "M6A-ART-KIT",
+    "verdict": "PASS"
+  },
+  "required_local_cases": [
+    {
+      "id": "M6A-ART-KIT",
+      "verdict": "PASS",
+      "bundles": 44,
+      "deliverable_slots": 222
+    }
+  ],
+  "metrics": {
+    "bundles_verified": 44,
+    "deliverable_slots_verified": 222,
+    "glb_assets_verified": 24,
+    "combined_lod0_tris": 2108,
+    "icons_verified": 12,
+    "vfx_bundles_verified": 8,
+    "captures_verified": 4,
+    "negative_glb_fixtures_rejected": 2,
+    "blend_backup_files_found": 0,
+    "external_spend_usd": 0
+  },
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "b3d47706bf503146ed36e96faa27be43",
+    "review_receipt": "evidence/m6/WP-M6-ART/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 8
+}

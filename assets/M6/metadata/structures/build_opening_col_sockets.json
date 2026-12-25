@@ -1,0 +1,9 @@
+{
+  "bundle": "asset.mesh.build.opening",
+  "collision_mesh": "build_opening_COL",
+  "sockets": [
+    "SOCKET_ANCHOR_0",
+    "SOCKET_DOOR_CENTER",
+    "SOCKET_WALL_TOP"
+  ]
+}

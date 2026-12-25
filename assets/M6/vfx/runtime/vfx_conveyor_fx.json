@@ -1,0 +1,8 @@
+{
+  "bundle": "asset.vfx.conveyor",
+  "target": "vfx.conveyor",
+  "max_particles": 32,
+  "duration_ms": 650,
+  "color_hex": "#C6A56D",
+  "non_color_silhouette": "diamond_burst"
+}

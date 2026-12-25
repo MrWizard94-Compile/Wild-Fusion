@@ -1,0 +1,7 @@
+{
+  "bundle_id": "asset.icon.resource.wood",
+  "icon_64": "assets/M6/icons/runtime/resource_wood_64.png",
+  "icon_64_sha256": "2d4e23181acfc6ebda4bed5e1db39266f0351e0ae5a335b491e178d7945d5a4b",
+  "icon_32": "assets/M6/icons/runtime/resource_wood_32.png",
+  "icon_32_sha256": "34cc375a86b13090c8d04c18447a8e426ef46adf182e259ca51e8b718d91c600"
+}

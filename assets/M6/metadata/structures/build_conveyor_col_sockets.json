@@ -1,0 +1,9 @@
+{
+  "bundle": "asset.mesh.build.conveyor",
+  "collision_mesh": "build_conveyor_COL",
+  "sockets": [
+    "SOCKET_ANCHOR_0",
+    "SOCKET_BELT_IN",
+    "SOCKET_BELT_OUT"
+  ]
+}

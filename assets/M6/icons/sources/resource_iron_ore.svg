@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="28" fill="#182024"/>
+  <polygon points="128,24 232,128 128,232 24,128" fill="#5D6970" stroke="#C9C5B8" stroke-width="10"/>
+  <text x="128" y="246" font-family="monospace" font-size="20" text-anchor="middle" fill="#EAE6DC">resource.iron_ore</text>
+</svg>

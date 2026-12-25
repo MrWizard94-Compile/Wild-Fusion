@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-M6-ART",
+  "milestone": "M6",
+  "slice_id": "M6A-ART-ALL-44",
+  "review_id": "WP-M6-ART-B",
+  "integration_id": "WP-M6-ART-C",
+  "reviewer_conversation_id": "b3d47706bf503146ed36e96faa27be43",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-25T16:37:56Z",
+  "pre_bind_candidate_sha256": {
+    "assets/M6/scripts/build_m6_art_kit.py": "1dad5438aade7334d341291e06878af5659171e0593bb5274d9be7eb62594a9b",
+    "assets/M6/verify-wp-m6-art.mjs": "6db8f2375610f15a810d6fd300fae97cdee6a465c049ac0fe5f5de8920ab08e1",
+    "assets/M6/m6-art-manifest.v1.0.json": "2f9a516af0a5c493ae8208367bf67e82ac436d62eae8b77f52cc37a79838c442",
+    "assets/M6/wp-m6-art-receipt.v1.0.json": "9624597b986e6b34a723aab033f0878450ad7c2ce0c789734b422f8f39f74c11",
+    "assets/M6/captures/m6_machines_kit_sheet.png": "52af9de0cad97db8a2da2d818ca1a6e9a0d5df0cc441487facd943d000ed51b8",
+    "assets/M6/captures/m6_structures_kit_sheet.png": "197dd28eea5de73437406ef7324b0d7691f8a9831552908787b9ba5ebdb63d2d",
+    "assets/M6/captures/m6_vfx_contact_sheet.png": "b6594717e31a4433f2a9ee1460ce2d79355b086f2a63fbb9b73eab0c8c6dd9f1",
+    "assets/M6/captures/m6_world_and_character_sheet.png": "df89242f61f1e86a227d6faff7aab94672cf997c7072e5c0d84e910cd603fd4a"
+  },
+  "raw_verifier_output_file": "evidence/m6/WP-M6-ART/verifier-output.json",
+  "raw_verifier_output_sha256": "4effa0bc4814920d02c09d22f564be225e11173f0a45e779e80e4921929db2d2",
+  "summary": "Independent read-only audit verified 44/44 art bundles, 222/222 exact unique canonical WP-M6-ART slot IDs (zero collision with WP-M6-AUDIO .08), 24 strict glTF 2.0 GLBs (2108 combined LOD0 tris under D-33 budgets, <= 4 materials), 24 zstd .blend sources (0 .blend1 backups), 12 icon sets, 8 VFX reduced-motion fallbacks, 4 visually inspected 1280x720 captures, 2/2 negative GLB fixtures rejected, 8/8 schema controls PASS, and SCHEMA_VALID.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed — Independent read-only audit of Milestone M6 WP-M6-ART completed with 0 blocking defects. 44 bundles / 222 unique canonical slots, 24 GLBs (2108 LOD0 tris), 24 .blend sources (0 .blend1), 12 icons, 8 VFX reduced-motion fallbacks, 4 captures, 2/2 negative GLBs rejected, 8/8 negative controls PASS, SCHEMA_VALID. Reviewer: b3d47706bf503146ed36e96faa27be43."
+}

@@ -1,0 +1,5 @@
+{
+  "bundle": "asset.deposit.coal",
+  "audio_hook": "audio.gather",
+  "vfx_hook": "vfx.resource_hit"
+}

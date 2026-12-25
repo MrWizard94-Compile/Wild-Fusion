@@ -1,0 +1,8 @@
+{
+  "bundle": "asset.vfx.repair",
+  "target": "vfx.repair",
+  "max_particles": 32,
+  "duration_ms": 650,
+  "color_hex": "#78836A",
+  "non_color_silhouette": "diamond_burst"
+}

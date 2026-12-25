@@ -1,0 +1,13 @@
+{
+  "bundle": "asset.mesh.machine.generator",
+  "states": [
+    "idle",
+    "running",
+    "no_input",
+    "output_blocked",
+    "no_power",
+    "disabled",
+    "faulted"
+  ],
+  "beacon_node": "BEACON_STATE"
+}

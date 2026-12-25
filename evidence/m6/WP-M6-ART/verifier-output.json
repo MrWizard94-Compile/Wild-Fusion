@@ -1,0 +1,31 @@
+{
+  "tool": "verify-wp-m6-art.mjs",
+  "status": "PASS",
+  "mode": "verify_only",
+  "receipt_rel": "assets/M6/wp-m6-art-receipt.v1.0.json",
+  "receipt_sha256": "9624597b986e6b34a723aab033f0878450ad7c2ce0c789734b422f8f39f74c11",
+  "art_kit_digest_sha256": "bf57ae01c9713cbe0aa959db2685bf5a46deaf1c98b2142b00f716bc9ff4608e",
+  "metrics": {
+    "bundles_verified": 44,
+    "deliverable_slots_verified": 222,
+    "glb_assets_verified": 24,
+    "combined_lod0_tris": 2108,
+    "icons_verified": 12,
+    "vfx_bundles_verified": 8,
+    "captures_verified": 4,
+    "negative_glb_fixtures_rejected": 2,
+    "blend_backup_files_found": 0,
+    "external_spend_usd": 0
+  },
+  "negative_controls_passed": 8,
+  "adapter_summary": {
+    "work_package": "WP-M6-ART",
+    "slice_id": "M6A-ART-ALL-44",
+    "status": "self_tested_candidate",
+    "verified_reviewer": null,
+    "input_hashes_checked": 7,
+    "mandatory_cases_verified": [
+      "M6A-ART-KIT"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "bundle": "asset.biome.temperate_forest",
+  "lod0_tris": 180,
+  "lod1_tris": 12,
+  "lod2_tris": 12,
+  "collision_mesh": "biome_temperate_forest_COL",
+  "sockets": [
+    "SOCKET_ANCHOR_0",
+    "SOCKET_SPAWN_PAD"
+  ]
+}

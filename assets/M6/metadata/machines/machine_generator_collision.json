@@ -1,0 +1,7 @@
+{
+  "bundle": "asset.mesh.machine.generator",
+  "collision_mesh": "machine_generator_COL",
+  "lod0_tris": 132,
+  "lod1_tris": 12,
+  "lod2_tris": 12
+}

@@ -1,0 +1,11 @@
+{
+  "bundle": "asset.mesh.machine.assembler",
+  "sockets": [
+    "SOCKET_ANCHOR_0",
+    "SOCKET_INPUT_0",
+    "SOCKET_INPUT_1",
+    "SOCKET_OUTPUT_0",
+    "SOCKET_POWER_0",
+    "BEACON_STATE"
+  ]
+}

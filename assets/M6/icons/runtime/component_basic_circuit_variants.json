@@ -1,0 +1,7 @@
+{
+  "bundle_id": "asset.icon.component.basic_circuit",
+  "icon_64": "assets/M6/icons/runtime/component_basic_circuit_64.png",
+  "icon_64_sha256": "c2fac2f86b84b7df3c43722fa28cb093dde2847cf86a05e671747ab26e50a07b",
+  "icon_32": "assets/M6/icons/runtime/component_basic_circuit_32.png",
+  "icon_32_sha256": "7addab11ea62398634dbe87cc194dc8f0223b7311c4dd7c3b377f5c02015d5c5"
+}

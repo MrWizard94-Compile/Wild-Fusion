@@ -1,0 +1,10 @@
+{
+  "bundle": "asset.mesh.build.foundation",
+  "collision_mesh": "build_foundation_COL",
+  "sockets": [
+    "SOCKET_ANCHOR_0",
+    "SOCKET_GRID_NORTH",
+    "SOCKET_GRID_EAST",
+    "SOCKET_TOP"
+  ]
+}

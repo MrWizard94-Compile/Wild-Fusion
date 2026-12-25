@@ -1,0 +1,8 @@
+{
+  "bundle": "asset.vfx.power",
+  "target": "vfx.power",
+  "max_particles": 32,
+  "duration_ms": 650,
+  "color_hex": "#F5A623",
+  "non_color_silhouette": "diamond_burst"
+}

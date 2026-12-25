@@ -1,0 +1,12 @@
+{
+  "bundle": "asset.deposit.copper_ore",
+  "lod0_tris": 52,
+  "lod1_tris": 20,
+  "lod2_tris": 12,
+  "collision_mesh": "deposit_copper_ore_COL",
+  "sockets": [
+    "SOCKET_ANCHOR_0",
+    "SOCKET_EXTRACTOR_MOUNT",
+    "SOCKET_GATHER_HIT"
+  ]
+}

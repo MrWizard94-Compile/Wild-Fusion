@@ -1,0 +1,8 @@
+{
+  "bundle": "asset.mesh.build.obstacle",
+  "collision_mesh": "build_obstacle_COL",
+  "sockets": [
+    "SOCKET_ANCHOR_0",
+    "SOCKET_REPAIR_0"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "asset.vfx.smelter",
+  "target": "vfx.smelter",
+  "reduced_motion": true,
+  "flash_hz_max": 0.0,
+  "static_high_contrast_badge": true,
+  "color_hex": "#F5A623"
+}

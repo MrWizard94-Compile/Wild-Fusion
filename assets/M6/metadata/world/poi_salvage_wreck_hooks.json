@@ -1,0 +1,5 @@
+{
+  "bundle": "asset.poi.salvage_wreck",
+  "audio_hook": "audio.forest",
+  "vfx_hook": "vfx.placement"
+}

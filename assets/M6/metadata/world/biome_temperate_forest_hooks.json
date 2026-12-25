@@ -1,0 +1,5 @@
+{
+  "bundle": "asset.biome.temperate_forest",
+  "audio_hook": "audio.forest",
+  "vfx_hook": "vfx.placement"
+}

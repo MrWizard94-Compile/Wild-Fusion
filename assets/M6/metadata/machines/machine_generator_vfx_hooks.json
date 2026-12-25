@@ -1,0 +1,9 @@
+{
+  "bundle": "asset.mesh.machine.generator",
+  "vfx_hooks": [
+    "vfx.generator",
+    "vfx.power",
+    "vfx.repair"
+  ],
+  "reduced_motion_supported": true
+}

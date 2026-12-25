@@ -1,0 +1,7 @@
+{
+  "bundle_id": "asset.icon.resource.stone",
+  "icon_64": "assets/M6/icons/runtime/resource_stone_64.png",
+  "icon_64_sha256": "1231473613f36240f0cc8e8050b7a9ba36c661b6a9471db2afa1a31e4392a6fe",
+  "icon_32": "assets/M6/icons/runtime/resource_stone_32.png",
+  "icon_32_sha256": "4e36628f686eea2764918bc6fe559bef7ab5b7c8c0f5013ec5a95c192a1f68ea"
+}

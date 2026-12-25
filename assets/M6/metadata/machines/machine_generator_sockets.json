@@ -1,0 +1,9 @@
+{
+  "bundle": "asset.mesh.machine.generator",
+  "sockets": [
+    "SOCKET_ANCHOR_0",
+    "SOCKET_FUEL_0",
+    "SOCKET_POWER_0",
+    "BEACON_STATE"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "bundle": "asset.poi.survey_landmark",
+  "audio_hook": "audio.forest",
+  "vfx_hook": "vfx.placement"
+}

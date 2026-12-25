@@ -1,0 +1,8 @@
+{
+  "bundle": "asset.mesh.machine.workbench",
+  "sockets": [
+    "SOCKET_ANCHOR_0",
+    "SOCKET_INTERACT_0",
+    "BEACON_STATE"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "bundle": "asset.mesh.build.opening",
+  "states": [
+    "intact",
+    "damaged_50pct",
+    "critical_15pct",
+    "repaired"
+  ],
+  "vfx_hook": "vfx.repair"
+}

@@ -1,0 +1,9 @@
+{
+  "bundle": "asset.mesh.build.power_node",
+  "collision_mesh": "build_power_node_COL",
+  "sockets": [
+    "SOCKET_ANCHOR_0",
+    "SOCKET_CABLE_0",
+    "SOCKET_CABLE_1"
+  ]
+}

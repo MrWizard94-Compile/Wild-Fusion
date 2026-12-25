@@ -1,0 +1,7 @@
+{
+  "bundle_id": "asset.icon.component.conveyor_segment",
+  "icon_64": "assets/M6/icons/runtime/component_conveyor_segment_64.png",
+  "icon_64_sha256": "2ea49bb40d34c541cadb7993f2cd4ac9ca37d187eca2eecf8e98923c91f7cd9c",
+  "icon_32": "assets/M6/icons/runtime/component_conveyor_segment_32.png",
+  "icon_32_sha256": "7fcec6e3011560ec86258067bbf1ce0cc1e0ced72c925de990b039d2378ce0e6"
+}

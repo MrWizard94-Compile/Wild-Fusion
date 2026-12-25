@@ -1,0 +1,7 @@
+{
+  "bundle": "asset.mesh.machine.workbench",
+  "collision_mesh": "machine_workbench_COL",
+  "lod0_tris": 96,
+  "lod1_tris": 12,
+  "lod2_tris": 12
+}

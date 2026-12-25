@@ -1,0 +1,7 @@
+{
+  "bundle_id": "asset.icon.resource.scrap",
+  "icon_64": "assets/M6/icons/runtime/resource_scrap_64.png",
+  "icon_64_sha256": "569ddeb5c525ca3a99aca05d759a55112b18282220e1b322709f9adf0746e105",
+  "icon_32": "assets/M6/icons/runtime/resource_scrap_32.png",
+  "icon_32_sha256": "541acaf6bf3c4565cf2220f89831708b537fc548e6436d80d7b919e041953a7e"
+}

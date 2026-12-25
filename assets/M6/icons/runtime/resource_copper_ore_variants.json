@@ -1,0 +1,7 @@
+{
+  "bundle_id": "asset.icon.resource.copper_ore",
+  "icon_64": "assets/M6/icons/runtime/resource_copper_ore_64.png",
+  "icon_64_sha256": "85b772862ed50088cd577e2aeae91b0b20449ba9a3c08971ad8bf340fd6e9c56",
+  "icon_32": "assets/M6/icons/runtime/resource_copper_ore_32.png",
+  "icon_32_sha256": "eedd9ba6e587dc073dd5f54f4963acb9a3c69dc739a1ab54c762e9d0d082566c"
+}

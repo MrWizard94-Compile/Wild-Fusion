@@ -1,0 +1,6 @@
+{
+  "bundle": "asset.mesh.build.foundation",
+  "valid_outline": "solid_diamond_cyan",
+  "invalid_outline": "dashed_crossbar_red",
+  "non_color_cue": true
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "asset.mesh.machine.assembler",
+  "collision_mesh": "machine_assembler_COL",
+  "lod0_tris": 104,
+  "lod1_tris": 12,
+  "lod2_tris": 12
+}

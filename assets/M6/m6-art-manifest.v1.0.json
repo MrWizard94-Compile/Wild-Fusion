@@ -1,0 +1,1517 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-M6-ART",
+  "milestone": "M6",
+  "tool": "Blender 4.0.2",
+  "treatment": "D-35 Treatment A (Abandoned industrial frontier)",
+  "d33_budget_profile": "M5_REFERENCE_BUDGET_v1.0",
+  "original_rights": "100% original procedural 3D meshes, icons, PBR textures, and VFX; $0 external spend; zero third-party assets",
+  "external_spend_usd": 0,
+  "total_bundles": 44,
+  "total_deliverable_slots": 222,
+  "total_wall_seconds": 48.631,
+  "glb_assets": [
+    {
+      "slug": "machine_workbench",
+      "category": "hero_machine",
+      "blend": "assets/M6/sources/machines/machine_workbench.blend",
+      "blend_sha256": "c7c48dfe0a139b9ec3762e1b6348093db4781e0a0f4522155c6763c0db0402cb",
+      "glb": "assets/M6/exports/machines/machine_workbench.glb",
+      "glb_sha256": "4639ecf06b1f0e5a1fef2793d6281f02c82e5db02d13fb76d74e5c2eb4f24b31",
+      "lod0_tris": 96,
+      "lod1_tris": 12,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_INTERACT_0",
+        "BEACON_STATE"
+      ]
+    },
+    {
+      "slug": "machine_smelter",
+      "category": "hero_machine",
+      "blend": "assets/M6/sources/machines/machine_smelter.blend",
+      "blend_sha256": "0882d623cc11d9db5a76d451027b89b410fa00b800dc47516827093b5871305b",
+      "glb": "assets/M6/exports/machines/machine_smelter.glb",
+      "glb_sha256": "f9a819450a448ca5e7391badc0939c9f61977d030b2decc05c0f4ac53ecdb62f",
+      "lod0_tris": 152,
+      "lod1_tris": 28,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_INPUT_0",
+        "SOCKET_OUTPUT_0",
+        "BEACON_STATE"
+      ]
+    },
+    {
+      "slug": "machine_generator",
+      "category": "hero_machine",
+      "blend": "assets/M6/sources/machines/machine_generator.blend",
+      "blend_sha256": "9e9c8b9d41492a92929a16de281869b35903c84e5cab5c23f6f632311c89633e",
+      "glb": "assets/M6/exports/machines/machine_generator.glb",
+      "glb_sha256": "f6495108d2153c337cecac74027be2fc2201d803cd93c70645b6c9ed7883d2cd",
+      "lod0_tris": 132,
+      "lod1_tris": 12,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_FUEL_0",
+        "SOCKET_POWER_0",
+        "BEACON_STATE"
+      ]
+    },
+    {
+      "slug": "machine_extractor",
+      "category": "hero_machine",
+      "blend": "assets/M6/sources/machines/machine_extractor.blend",
+      "blend_sha256": "655451a467ea7a84ea9d59ea763505c01e14e94e0862c62af786842490f5aacc",
+      "glb": "assets/M6/exports/machines/machine_extractor.glb",
+      "glb_sha256": "084adffb73a621b592a2e2c4f1068e1cb9caff6ce9e00f4696df39167666bbf9",
+      "lod0_tris": 156,
+      "lod1_tris": 12,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_OUTPUT_0",
+        "SOCKET_POWER_0",
+        "BEACON_STATE"
+      ]
+    },
+    {
+      "slug": "machine_assembler",
+      "category": "hero_machine",
+      "blend": "assets/M6/sources/machines/machine_assembler.blend",
+      "blend_sha256": "3ca31d9423086f56d4bb98170919b01c50fdee9e6064bf023f774c50d2402baf",
+      "glb": "assets/M6/exports/machines/machine_assembler.glb",
+      "glb_sha256": "b56a922d82408a26172f5cb89032c990104a7648a8b0f40fa070bb479c8043f0",
+      "lod0_tris": 104,
+      "lod1_tris": 12,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_INPUT_0",
+        "SOCKET_INPUT_1",
+        "SOCKET_OUTPUT_0",
+        "SOCKET_POWER_0",
+        "BEACON_STATE"
+      ]
+    },
+    {
+      "slug": "build_foundation",
+      "category": "modular_structure",
+      "blend": "assets/M6/sources/structures/build_foundation.blend",
+      "blend_sha256": "10aeaf96fa3d84ce7d26d21ffef2145312573776774b8ced7a6c70065db3f779",
+      "glb": "assets/M6/exports/structures/build_foundation.glb",
+      "glb_sha256": "21a759f82d94f16c4d3b2d5986ceebcc59de8d2785e8d351722d5fce1e50ffc1",
+      "lod0_tris": 24,
+      "lod1_tris": 12,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_GRID_NORTH",
+        "SOCKET_GRID_EAST",
+        "SOCKET_TOP"
+      ]
+    },
+    {
+      "slug": "build_wall",
+      "category": "modular_structure",
+      "blend": "assets/M6/sources/structures/build_wall.blend",
+      "blend_sha256": "e7ffac5c3f32ad8714dbc198f7325e3326475f9b5a0990dfeab5f0c36e656153",
+      "glb": "assets/M6/exports/structures/build_wall.glb",
+      "glb_sha256": "00589101389d1457825b5943975344da25796f212b718e7320b41820d563daa4",
+      "lod0_tris": 48,
+      "lod1_tris": 12,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_WALL_TOP",
+        "SOCKET_WALL_EAST"
+      ]
+    },
+    {
+      "slug": "build_opening",
+      "category": "modular_structure",
+      "blend": "assets/M6/sources/structures/build_opening.blend",
+      "blend_sha256": "923c32624fec42c4664dd2a8afcb22135930ff0783c80ca1230b18483c89e17f",
+      "glb": "assets/M6/exports/structures/build_opening.glb",
+      "glb_sha256": "6e7e0a1626b977767d1077dfdf73bcd3d08dba505e3caa0ecae12a19fe6daa90",
+      "lod0_tris": 36,
+      "lod1_tris": 12,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_DOOR_CENTER",
+        "SOCKET_WALL_TOP"
+      ]
+    },
+    {
+      "slug": "build_storage",
+      "category": "modular_structure",
+      "blend": "assets/M6/sources/structures/build_storage.blend",
+      "blend_sha256": "1d519b7b750e51ceb24cf60e96b7878391e4924f74c2a1ed13f444eb2a1ff7af",
+      "glb": "assets/M6/exports/structures/build_storage.glb",
+      "glb_sha256": "035774d7844cd218c181541f8260eabeb064b78f3950ab78b78bcef00ad439c5",
+      "lod0_tris": 36,
+      "lod1_tris": 12,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_INPUT_0",
+        "SOCKET_OUTPUT_0"
+      ]
+    },
+    {
+      "slug": "build_power_node",
+      "category": "modular_structure",
+      "blend": "assets/M6/sources/structures/build_power_node.blend",
+      "blend_sha256": "cdb1f9a41142662eeecf474eb05d82012ecfc1ebee11ad92b3e020b5c80eaeaf",
+      "glb": "assets/M6/exports/structures/build_power_node.glb",
+      "glb_sha256": "a87ffc41e7bcb68f0e8c2a1bdc82e0f3e316adc37a207860dc32df91f0211b53",
+      "lod0_tris": 116,
+      "lod1_tris": 20,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_CABLE_0",
+        "SOCKET_CABLE_1"
+      ]
+    },
+    {
+      "slug": "build_conveyor",
+      "category": "modular_structure",
+      "blend": "assets/M6/sources/structures/build_conveyor.blend",
+      "blend_sha256": "12158a882fc9e6292bf7043c350a98596967a88aeb18535f5be3ba2686256050",
+      "glb": "assets/M6/exports/structures/build_conveyor.glb",
+      "glb_sha256": "ae65b2837a50cd6fc4d4d033f72325ec858ef2de2d4ce797ae0bb6b23f8463df",
+      "lod0_tris": 172,
+      "lod1_tris": 12,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_BELT_IN",
+        "SOCKET_BELT_OUT"
+      ]
+    },
+    {
+      "slug": "build_obstacle",
+      "category": "modular_structure",
+      "blend": "assets/M6/sources/structures/build_obstacle.blend",
+      "blend_sha256": "6d13c6b558f733034929a8fe3e387057e98fa6dddbbfeaddd68f31f210e6a5db",
+      "glb": "assets/M6/exports/structures/build_obstacle.glb",
+      "glb_sha256": "c86349ef05c959a4cf801e1e59605d964111341c9a383701d06a2a6657381129",
+      "lod0_tris": 60,
+      "lod1_tris": 12,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_REPAIR_0"
+      ]
+    },
+    {
+      "slug": "biome_temperate_forest",
+      "category": "modular_structure",
+      "blend": "assets/M6/sources/world/biome_temperate_forest.blend",
+      "blend_sha256": "ab67ffdc75dbce1d20f4e4aee81760f27bce2fcaab295c3333d073360ee0a116",
+      "glb": "assets/M6/exports/world/biome_temperate_forest.glb",
+      "glb_sha256": "31feb34908334f25628ca81f7cd5c2b15aa646ce3e42eed2be3716e0fa72487f",
+      "lod0_tris": 180,
+      "lod1_tris": 12,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_SPAWN_PAD"
+      ]
+    },
+    {
+      "slug": "deposit_wood",
+      "category": "modular_structure",
+      "blend": "assets/M6/sources/world/deposit_wood.blend",
+      "blend_sha256": "1c7816f4658e5b1a8f229f3fb03eb4ddbd82aece0077e40c0274c6166865ac7d",
+      "glb": "assets/M6/exports/world/deposit_wood.glb",
+      "glb_sha256": "6ad30886fc0494b2f09a2e6fd0f25e9d573b06a70fa2935c33c1045959ecf6ac",
+      "lod0_tris": 108,
+      "lod1_tris": 20,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_EXTRACTOR_MOUNT",
+        "SOCKET_GATHER_HIT"
+      ]
+    },
+    {
+      "slug": "deposit_stone",
+      "category": "modular_structure",
+      "blend": "assets/M6/sources/world/deposit_stone.blend",
+      "blend_sha256": "3e98c69a9717e5b6b3abbb58430d8ef0f644a93227157d5fc8db6c6fdce8fd05",
+      "glb": "assets/M6/exports/world/deposit_stone.glb",
+      "glb_sha256": "cfe3e8b46d605b6459c1553587f034bf22d81f6e521828a668bc6d5bb4f709cd",
+      "lod0_tris": 52,
+      "lod1_tris": 20,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_EXTRACTOR_MOUNT",
+        "SOCKET_GATHER_HIT"
+      ]
+    },
+    {
+      "slug": "deposit_iron_ore",
+      "category": "modular_structure",
+      "blend": "assets/M6/sources/world/deposit_iron_ore.blend",
+      "blend_sha256": "25f92c25b09026b8daa069615f3e8d5e1822878a5ec16d1d80860a53db422a0b",
+      "glb": "assets/M6/exports/world/deposit_iron_ore.glb",
+      "glb_sha256": "7af14ce23f1406e42abc93e99fa59d0ee117d8b72845da0d291b604c124f43ce",
+      "lod0_tris": 52,
+      "lod1_tris": 20,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_EXTRACTOR_MOUNT",
+        "SOCKET_GATHER_HIT"
+      ]
+    },
+    {
+      "slug": "deposit_copper_ore",
+      "category": "modular_structure",
+      "blend": "assets/M6/sources/world/deposit_copper_ore.blend",
+      "blend_sha256": "e158a28d989756ff3009724b82ae187bbb2eb68a8bcfa4651779747975031fb0",
+      "glb": "assets/M6/exports/world/deposit_copper_ore.glb",
+      "glb_sha256": "8162eca6ce5c3f0e321ac67130bc393db019bde6b5b07d354b586cee64f4a8ff",
+      "lod0_tris": 52,
+      "lod1_tris": 20,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_EXTRACTOR_MOUNT",
+        "SOCKET_GATHER_HIT"
+      ]
+    },
+    {
+      "slug": "deposit_coal",
+      "category": "modular_structure",
+      "blend": "assets/M6/sources/world/deposit_coal.blend",
+      "blend_sha256": "03ed4714cb04b60eac86bed0c8500fa0e849be8ba1211aa3daea3acbd90d8497",
+      "glb": "assets/M6/exports/world/deposit_coal.glb",
+      "glb_sha256": "c7e376da7268b2483f90601004b1aebe09c27c62c0d0ed28dc2ab4d551b8e06c",
+      "lod0_tris": 52,
+      "lod1_tris": 20,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_EXTRACTOR_MOUNT",
+        "SOCKET_GATHER_HIT"
+      ]
+    },
+    {
+      "slug": "deposit_scrap",
+      "category": "modular_structure",
+      "blend": "assets/M6/sources/world/deposit_scrap.blend",
+      "blend_sha256": "7b3ce6348de3964f70595beb7c1ebaf9902ba6a91b3a81990149c3c69ccf9e59",
+      "glb": "assets/M6/exports/world/deposit_scrap.glb",
+      "glb_sha256": "9ffd9bb61545a4b868920343b69c1e17b1471d403ef3dcc33fde77b0165ae2f8",
+      "lod0_tris": 52,
+      "lod1_tris": 20,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_EXTRACTOR_MOUNT",
+        "SOCKET_GATHER_HIT"
+      ]
+    },
+    {
+      "slug": "poi_salvage_wreck",
+      "category": "hero_machine",
+      "blend": "assets/M6/sources/world/poi_salvage_wreck.blend",
+      "blend_sha256": "f8df0816f1b8bfb487836fc89659d786f981d4af43e91514a831223b5661db69",
+      "glb": "assets/M6/exports/world/poi_salvage_wreck.glb",
+      "glb_sha256": "61953e5a7432c8edb934a718167bf6d2084598f3a732855c9b9a493b4810df4f",
+      "lod0_tris": 60,
+      "lod1_tris": 12,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_SALVAGE_0"
+      ]
+    },
+    {
+      "slug": "poi_survey_landmark",
+      "category": "hero_machine",
+      "blend": "assets/M6/sources/world/poi_survey_landmark.blend",
+      "blend_sha256": "3ca179e3ed4246d5c48327751f0b51731c9db9bd0abefb77195b8387e489597e",
+      "glb": "assets/M6/exports/world/poi_survey_landmark.glb",
+      "glb_sha256": "fc871c58230dc9ec2a787a2b1fa896a62ee5e529d792ec9cde4fd5a4b4ba2263",
+      "lod0_tris": 88,
+      "lod1_tris": 20,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "LANDMARK_RELAY_TOWER"
+      ]
+    },
+    {
+      "slug": "equipment_gather_tool",
+      "category": "modular_structure",
+      "blend": "assets/M6/sources/world/equipment_gather_tool.blend",
+      "blend_sha256": "0ad538ac9f44a1a1cbab63d21bc2e46b8e7a8b91aa3a32399233aecdbf7a639c",
+      "glb": "assets/M6/exports/world/equipment_gather_tool.glb",
+      "glb_sha256": "78257b27b6fd8cc28f10a3ac4bdbbf496282b3c80e03dd076a1581942b0779e9",
+      "lod0_tris": 76,
+      "lod1_tris": 12,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_HAND_GRIP",
+        "SOCKET_TOOL_TIP"
+      ]
+    },
+    {
+      "slug": "equipment_repair_tool",
+      "category": "modular_structure",
+      "blend": "assets/M6/sources/world/equipment_repair_tool.blend",
+      "blend_sha256": "4ba0c02de9540806a42475708b5d3aa598bf07e7ba2a1efd82618cf45dcb2f9c",
+      "glb": "assets/M6/exports/world/equipment_repair_tool.glb",
+      "glb_sha256": "4d760c0cdfecca0126fdf5722548c499c2af589c49bf8fe2859132432d9681b3",
+      "lod0_tris": 76,
+      "lod1_tris": 12,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_HAND_GRIP",
+        "SOCKET_TOOL_TIP"
+      ]
+    },
+    {
+      "slug": "character_frontier_worker",
+      "category": "hero_machine",
+      "blend": "assets/M6/sources/world/character_frontier_worker.blend",
+      "blend_sha256": "c55659eb500672c6d44073a94a81c597e9f8fa2813c50a0ae6c17a7a6f75256d",
+      "glb": "assets/M6/exports/world/character_frontier_worker.glb",
+      "glb_sha256": "6b44b65c069483473ad60552f5c57e77a4d29b3e71916a756eb5640bb016d73c",
+      "lod0_tris": 128,
+      "lod1_tris": 12,
+      "lod2_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_ANCHOR_0",
+        "SOCKET_RIGHT_HAND",
+        "SOCKET_EYE_CAMERA"
+      ]
+    }
+  ],
+  "icon_assets": [
+    {
+      "packet_id": "M6A-001",
+      "bundle": "asset.icon.resource.wood",
+      "svg": "assets/M6/icons/sources/resource_wood.svg",
+      "png256": "assets/M6/icons/masters/resource_wood_256.png",
+      "variants": "assets/M6/icons/runtime/resource_wood_variants.json"
+    },
+    {
+      "packet_id": "M6A-002",
+      "bundle": "asset.icon.resource.stone",
+      "svg": "assets/M6/icons/sources/resource_stone.svg",
+      "png256": "assets/M6/icons/masters/resource_stone_256.png",
+      "variants": "assets/M6/icons/runtime/resource_stone_variants.json"
+    },
+    {
+      "packet_id": "M6A-003",
+      "bundle": "asset.icon.resource.iron_ore",
+      "svg": "assets/M6/icons/sources/resource_iron_ore.svg",
+      "png256": "assets/M6/icons/masters/resource_iron_ore_256.png",
+      "variants": "assets/M6/icons/runtime/resource_iron_ore_variants.json"
+    },
+    {
+      "packet_id": "M6A-004",
+      "bundle": "asset.icon.resource.copper_ore",
+      "svg": "assets/M6/icons/sources/resource_copper_ore.svg",
+      "png256": "assets/M6/icons/masters/resource_copper_ore_256.png",
+      "variants": "assets/M6/icons/runtime/resource_copper_ore_variants.json"
+    },
+    {
+      "packet_id": "M6A-005",
+      "bundle": "asset.icon.resource.coal",
+      "svg": "assets/M6/icons/sources/resource_coal.svg",
+      "png256": "assets/M6/icons/masters/resource_coal_256.png",
+      "variants": "assets/M6/icons/runtime/resource_coal_variants.json"
+    },
+    {
+      "packet_id": "M6A-006",
+      "bundle": "asset.icon.resource.scrap",
+      "svg": "assets/M6/icons/sources/resource_scrap.svg",
+      "png256": "assets/M6/icons/masters/resource_scrap_256.png",
+      "variants": "assets/M6/icons/runtime/resource_scrap_variants.json"
+    },
+    {
+      "packet_id": "M6A-007",
+      "bundle": "asset.icon.material.iron_ingot",
+      "svg": "assets/M6/icons/sources/material_iron_ingot.svg",
+      "png256": "assets/M6/icons/masters/material_iron_ingot_256.png",
+      "variants": "assets/M6/icons/runtime/material_iron_ingot_variants.json"
+    },
+    {
+      "packet_id": "M6A-008",
+      "bundle": "asset.icon.material.copper_ingot",
+      "svg": "assets/M6/icons/sources/material_copper_ingot.svg",
+      "png256": "assets/M6/icons/masters/material_copper_ingot_256.png",
+      "variants": "assets/M6/icons/runtime/material_copper_ingot_variants.json"
+    },
+    {
+      "packet_id": "M6A-009",
+      "bundle": "asset.icon.component.mechanical_parts",
+      "svg": "assets/M6/icons/sources/component_mechanical_parts.svg",
+      "png256": "assets/M6/icons/masters/component_mechanical_parts_256.png",
+      "variants": "assets/M6/icons/runtime/component_mechanical_parts_variants.json"
+    },
+    {
+      "packet_id": "M6A-010",
+      "bundle": "asset.icon.component.wire",
+      "svg": "assets/M6/icons/sources/component_wire.svg",
+      "png256": "assets/M6/icons/masters/component_wire_256.png",
+      "variants": "assets/M6/icons/runtime/component_wire_variants.json"
+    },
+    {
+      "packet_id": "M6A-011",
+      "bundle": "asset.icon.component.basic_circuit",
+      "svg": "assets/M6/icons/sources/component_basic_circuit.svg",
+      "png256": "assets/M6/icons/masters/component_basic_circuit_256.png",
+      "variants": "assets/M6/icons/runtime/component_basic_circuit_variants.json"
+    },
+    {
+      "packet_id": "M6A-012",
+      "bundle": "asset.icon.component.conveyor_segment",
+      "svg": "assets/M6/icons/sources/component_conveyor_segment.svg",
+      "png256": "assets/M6/icons/masters/component_conveyor_segment_256.png",
+      "variants": "assets/M6/icons/runtime/component_conveyor_segment_variants.json"
+    }
+  ],
+  "vfx_assets": [
+    {
+      "packet_id": "M6A-065",
+      "bundle": "asset.vfx.placement",
+      "source": "assets/M6/vfx/sources/vfx_placement.svg",
+      "runtime": "assets/M6/vfx/runtime/vfx_placement_fx.json",
+      "fallback": "assets/M6/vfx/fallback/vfx_placement_reduced_motion.json"
+    },
+    {
+      "packet_id": "M6A-066",
+      "bundle": "asset.vfx.resource_hit",
+      "source": "assets/M6/vfx/sources/vfx_resource_hit.svg",
+      "runtime": "assets/M6/vfx/runtime/vfx_resource_hit_fx.json",
+      "fallback": "assets/M6/vfx/fallback/vfx_resource_hit_reduced_motion.json"
+    },
+    {
+      "packet_id": "M6A-067",
+      "bundle": "asset.vfx.smelter",
+      "source": "assets/M6/vfx/sources/vfx_smelter.svg",
+      "runtime": "assets/M6/vfx/runtime/vfx_smelter_fx.json",
+      "fallback": "assets/M6/vfx/fallback/vfx_smelter_reduced_motion.json"
+    },
+    {
+      "packet_id": "M6A-068",
+      "bundle": "asset.vfx.extractor",
+      "source": "assets/M6/vfx/sources/vfx_extractor.svg",
+      "runtime": "assets/M6/vfx/runtime/vfx_extractor_fx.json",
+      "fallback": "assets/M6/vfx/fallback/vfx_extractor_reduced_motion.json"
+    },
+    {
+      "packet_id": "M6A-069",
+      "bundle": "asset.vfx.assembler",
+      "source": "assets/M6/vfx/sources/vfx_assembler.svg",
+      "runtime": "assets/M6/vfx/runtime/vfx_assembler_fx.json",
+      "fallback": "assets/M6/vfx/fallback/vfx_assembler_reduced_motion.json"
+    },
+    {
+      "packet_id": "M6A-070",
+      "bundle": "asset.vfx.power",
+      "source": "assets/M6/vfx/sources/vfx_power.svg",
+      "runtime": "assets/M6/vfx/runtime/vfx_power_fx.json",
+      "fallback": "assets/M6/vfx/fallback/vfx_power_reduced_motion.json"
+    },
+    {
+      "packet_id": "M6A-071",
+      "bundle": "asset.vfx.conveyor",
+      "source": "assets/M6/vfx/sources/vfx_conveyor.svg",
+      "runtime": "assets/M6/vfx/runtime/vfx_conveyor_fx.json",
+      "fallback": "assets/M6/vfx/fallback/vfx_conveyor_reduced_motion.json"
+    },
+    {
+      "packet_id": "M6A-072",
+      "bundle": "asset.vfx.repair",
+      "source": "assets/M6/vfx/sources/vfx_repair.svg",
+      "runtime": "assets/M6/vfx/runtime/vfx_repair_fx.json",
+      "fallback": "assets/M6/vfx/fallback/vfx_repair_reduced_motion.json"
+    }
+  ],
+  "captures": [
+    {
+      "title": "M6 Machines Kit (Treatment A)",
+      "path": "assets/M6/captures/m6_machines_kit_sheet.png",
+      "sha256": "52af9de0cad97db8a2da2d818ca1a6e9a0d5df0cc441487facd943d000ed51b8",
+      "bytes": 1345837,
+      "resolution": [
+        1280,
+        720
+      ],
+      "render_seconds": 15.507
+    },
+    {
+      "title": "M6 Structures Kit (Treatment A)",
+      "path": "assets/M6/captures/m6_structures_kit_sheet.png",
+      "sha256": "197dd28eea5de73437406ef7324b0d7691f8a9831552908787b9ba5ebdb63d2d",
+      "bytes": 1233217,
+      "resolution": [
+        1280,
+        720
+      ],
+      "render_seconds": 15.358
+    },
+    {
+      "title": "M6 Biome, Deposits, POIs, Tools & Frontier Worker",
+      "path": "assets/M6/captures/m6_world_and_character_sheet.png",
+      "sha256": "df89242f61f1e86a227d6faff7aab94672cf997c7072e5c0d84e910cd603fd4a",
+      "bytes": 1189853,
+      "resolution": [
+        1280,
+        720
+      ],
+      "render_seconds": 12.121
+    },
+    {
+      "title": "M6 VFX & Reduced-Motion Contact Sheet",
+      "path": "assets/M6/captures/m6_vfx_contact_sheet.png",
+      "sha256": "b6594717e31a4433f2a9ee1460ce2d79355b086f2a63fbb9b73eab0c8c6dd9f1",
+      "bytes": 24075,
+      "resolution": [
+        1280,
+        720
+      ]
+    }
+  ],
+  "negative_fixtures": [
+    {
+      "path": "assets/M6/negative-fixtures/missing_socket.glb",
+      "sha256": "6d9ee9740e0f6fd145fdbf57232e897d7099105aeec4db823e2ccae15a6ba27d",
+      "expected_rejection": "MISSING_REQUIRED_SOCKET"
+    },
+    {
+      "path": "assets/M6/negative-fixtures/over_budget.glb",
+      "sha256": "a56f262db59f60f81412a5d30713f9208595ffc71d88a5bb92381f05c698d246",
+      "expected_rejection": "EXCEEDS_D33_TRIANGLE_BUDGET"
+    }
+  ],
+  "deliverable_slot_bindings": [
+    {
+      "slot_id": "asset.icon.resource.wood.deliverable.01",
+      "path": "assets/M6/icons/sources/resource_wood.svg"
+    },
+    {
+      "slot_id": "asset.icon.resource.wood.deliverable.02",
+      "path": "assets/M6/icons/masters/resource_wood_256.png"
+    },
+    {
+      "slot_id": "asset.icon.resource.wood.deliverable.03",
+      "path": "assets/M6/icons/runtime/resource_wood_variants.json"
+    },
+    {
+      "slot_id": "asset.icon.resource.stone.deliverable.01",
+      "path": "assets/M6/icons/sources/resource_stone.svg"
+    },
+    {
+      "slot_id": "asset.icon.resource.stone.deliverable.02",
+      "path": "assets/M6/icons/masters/resource_stone_256.png"
+    },
+    {
+      "slot_id": "asset.icon.resource.stone.deliverable.03",
+      "path": "assets/M6/icons/runtime/resource_stone_variants.json"
+    },
+    {
+      "slot_id": "asset.icon.resource.iron_ore.deliverable.01",
+      "path": "assets/M6/icons/sources/resource_iron_ore.svg"
+    },
+    {
+      "slot_id": "asset.icon.resource.iron_ore.deliverable.02",
+      "path": "assets/M6/icons/masters/resource_iron_ore_256.png"
+    },
+    {
+      "slot_id": "asset.icon.resource.iron_ore.deliverable.03",
+      "path": "assets/M6/icons/runtime/resource_iron_ore_variants.json"
+    },
+    {
+      "slot_id": "asset.icon.resource.copper_ore.deliverable.01",
+      "path": "assets/M6/icons/sources/resource_copper_ore.svg"
+    },
+    {
+      "slot_id": "asset.icon.resource.copper_ore.deliverable.02",
+      "path": "assets/M6/icons/masters/resource_copper_ore_256.png"
+    },
+    {
+      "slot_id": "asset.icon.resource.copper_ore.deliverable.03",
+      "path": "assets/M6/icons/runtime/resource_copper_ore_variants.json"
+    },
+    {
+      "slot_id": "asset.icon.resource.coal.deliverable.01",
+      "path": "assets/M6/icons/sources/resource_coal.svg"
+    },
+    {
+      "slot_id": "asset.icon.resource.coal.deliverable.02",
+      "path": "assets/M6/icons/masters/resource_coal_256.png"
+    },
+    {
+      "slot_id": "asset.icon.resource.coal.deliverable.03",
+      "path": "assets/M6/icons/runtime/resource_coal_variants.json"
+    },
+    {
+      "slot_id": "asset.icon.resource.scrap.deliverable.01",
+      "path": "assets/M6/icons/sources/resource_scrap.svg"
+    },
+    {
+      "slot_id": "asset.icon.resource.scrap.deliverable.02",
+      "path": "assets/M6/icons/masters/resource_scrap_256.png"
+    },
+    {
+      "slot_id": "asset.icon.resource.scrap.deliverable.03",
+      "path": "assets/M6/icons/runtime/resource_scrap_variants.json"
+    },
+    {
+      "slot_id": "asset.icon.material.iron_ingot.deliverable.01",
+      "path": "assets/M6/icons/sources/material_iron_ingot.svg"
+    },
+    {
+      "slot_id": "asset.icon.material.iron_ingot.deliverable.02",
+      "path": "assets/M6/icons/masters/material_iron_ingot_256.png"
+    },
+    {
+      "slot_id": "asset.icon.material.iron_ingot.deliverable.03",
+      "path": "assets/M6/icons/runtime/material_iron_ingot_variants.json"
+    },
+    {
+      "slot_id": "asset.icon.material.copper_ingot.deliverable.01",
+      "path": "assets/M6/icons/sources/material_copper_ingot.svg"
+    },
+    {
+      "slot_id": "asset.icon.material.copper_ingot.deliverable.02",
+      "path": "assets/M6/icons/masters/material_copper_ingot_256.png"
+    },
+    {
+      "slot_id": "asset.icon.material.copper_ingot.deliverable.03",
+      "path": "assets/M6/icons/runtime/material_copper_ingot_variants.json"
+    },
+    {
+      "slot_id": "asset.icon.component.mechanical_parts.deliverable.01",
+      "path": "assets/M6/icons/sources/component_mechanical_parts.svg"
+    },
+    {
+      "slot_id": "asset.icon.component.mechanical_parts.deliverable.02",
+      "path": "assets/M6/icons/masters/component_mechanical_parts_256.png"
+    },
+    {
+      "slot_id": "asset.icon.component.mechanical_parts.deliverable.03",
+      "path": "assets/M6/icons/runtime/component_mechanical_parts_variants.json"
+    },
+    {
+      "slot_id": "asset.icon.component.wire.deliverable.01",
+      "path": "assets/M6/icons/sources/component_wire.svg"
+    },
+    {
+      "slot_id": "asset.icon.component.wire.deliverable.02",
+      "path": "assets/M6/icons/masters/component_wire_256.png"
+    },
+    {
+      "slot_id": "asset.icon.component.wire.deliverable.03",
+      "path": "assets/M6/icons/runtime/component_wire_variants.json"
+    },
+    {
+      "slot_id": "asset.icon.component.basic_circuit.deliverable.01",
+      "path": "assets/M6/icons/sources/component_basic_circuit.svg"
+    },
+    {
+      "slot_id": "asset.icon.component.basic_circuit.deliverable.02",
+      "path": "assets/M6/icons/masters/component_basic_circuit_256.png"
+    },
+    {
+      "slot_id": "asset.icon.component.basic_circuit.deliverable.03",
+      "path": "assets/M6/icons/runtime/component_basic_circuit_variants.json"
+    },
+    {
+      "slot_id": "asset.icon.component.conveyor_segment.deliverable.01",
+      "path": "assets/M6/icons/sources/component_conveyor_segment.svg"
+    },
+    {
+      "slot_id": "asset.icon.component.conveyor_segment.deliverable.02",
+      "path": "assets/M6/icons/masters/component_conveyor_segment_256.png"
+    },
+    {
+      "slot_id": "asset.icon.component.conveyor_segment.deliverable.03",
+      "path": "assets/M6/icons/runtime/component_conveyor_segment_variants.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.workbench.deliverable.01",
+      "path": "assets/M6/sources/machines/machine_workbench.blend"
+    },
+    {
+      "slot_id": "asset.mesh.machine.workbench.deliverable.02",
+      "path": "assets/M6/exports/machines/machine_workbench.glb"
+    },
+    {
+      "slot_id": "asset.mesh.machine.workbench.deliverable.03",
+      "path": "assets/M6/metadata/machines/machine_workbench_collision.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.workbench.deliverable.04",
+      "path": "assets/M6/metadata/machines/machine_workbench_sockets.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.workbench.deliverable.05",
+      "path": "assets/M6/textures/machines/machine_workbench_pbr.png"
+    },
+    {
+      "slot_id": "asset.mesh.machine.workbench.deliverable.06",
+      "path": "assets/M6/icons/machines/machine_workbench_64.png"
+    },
+    {
+      "slot_id": "asset.mesh.machine.workbench.deliverable.07",
+      "path": "assets/M6/metadata/machines/machine_workbench_state_anim.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.workbench.deliverable.09",
+      "path": "assets/M6/metadata/machines/machine_workbench_vfx_hooks.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.workbench.deliverable.10",
+      "path": "assets/M6/captures/m6_machines_kit_sheet.png"
+    },
+    {
+      "slot_id": "asset.mesh.machine.smelter.deliverable.01",
+      "path": "assets/M6/sources/machines/machine_smelter.blend"
+    },
+    {
+      "slot_id": "asset.mesh.machine.smelter.deliverable.02",
+      "path": "assets/M6/exports/machines/machine_smelter.glb"
+    },
+    {
+      "slot_id": "asset.mesh.machine.smelter.deliverable.03",
+      "path": "assets/M6/metadata/machines/machine_smelter_collision.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.smelter.deliverable.04",
+      "path": "assets/M6/metadata/machines/machine_smelter_sockets.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.smelter.deliverable.05",
+      "path": "assets/M6/textures/machines/machine_smelter_pbr.png"
+    },
+    {
+      "slot_id": "asset.mesh.machine.smelter.deliverable.06",
+      "path": "assets/M6/icons/machines/machine_smelter_64.png"
+    },
+    {
+      "slot_id": "asset.mesh.machine.smelter.deliverable.07",
+      "path": "assets/M6/metadata/machines/machine_smelter_state_anim.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.smelter.deliverable.09",
+      "path": "assets/M6/metadata/machines/machine_smelter_vfx_hooks.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.smelter.deliverable.10",
+      "path": "assets/M6/captures/m6_machines_kit_sheet.png"
+    },
+    {
+      "slot_id": "asset.mesh.machine.generator.deliverable.01",
+      "path": "assets/M6/sources/machines/machine_generator.blend"
+    },
+    {
+      "slot_id": "asset.mesh.machine.generator.deliverable.02",
+      "path": "assets/M6/exports/machines/machine_generator.glb"
+    },
+    {
+      "slot_id": "asset.mesh.machine.generator.deliverable.03",
+      "path": "assets/M6/metadata/machines/machine_generator_collision.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.generator.deliverable.04",
+      "path": "assets/M6/metadata/machines/machine_generator_sockets.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.generator.deliverable.05",
+      "path": "assets/M6/textures/machines/machine_generator_pbr.png"
+    },
+    {
+      "slot_id": "asset.mesh.machine.generator.deliverable.06",
+      "path": "assets/M6/icons/machines/machine_generator_64.png"
+    },
+    {
+      "slot_id": "asset.mesh.machine.generator.deliverable.07",
+      "path": "assets/M6/metadata/machines/machine_generator_state_anim.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.generator.deliverable.09",
+      "path": "assets/M6/metadata/machines/machine_generator_vfx_hooks.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.generator.deliverable.10",
+      "path": "assets/M6/captures/m6_machines_kit_sheet.png"
+    },
+    {
+      "slot_id": "asset.mesh.machine.extractor.deliverable.01",
+      "path": "assets/M6/sources/machines/machine_extractor.blend"
+    },
+    {
+      "slot_id": "asset.mesh.machine.extractor.deliverable.02",
+      "path": "assets/M6/exports/machines/machine_extractor.glb"
+    },
+    {
+      "slot_id": "asset.mesh.machine.extractor.deliverable.03",
+      "path": "assets/M6/metadata/machines/machine_extractor_collision.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.extractor.deliverable.04",
+      "path": "assets/M6/metadata/machines/machine_extractor_sockets.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.extractor.deliverable.05",
+      "path": "assets/M6/textures/machines/machine_extractor_pbr.png"
+    },
+    {
+      "slot_id": "asset.mesh.machine.extractor.deliverable.06",
+      "path": "assets/M6/icons/machines/machine_extractor_64.png"
+    },
+    {
+      "slot_id": "asset.mesh.machine.extractor.deliverable.07",
+      "path": "assets/M6/metadata/machines/machine_extractor_state_anim.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.extractor.deliverable.09",
+      "path": "assets/M6/metadata/machines/machine_extractor_vfx_hooks.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.extractor.deliverable.10",
+      "path": "assets/M6/captures/m6_machines_kit_sheet.png"
+    },
+    {
+      "slot_id": "asset.mesh.machine.assembler.deliverable.01",
+      "path": "assets/M6/sources/machines/machine_assembler.blend"
+    },
+    {
+      "slot_id": "asset.mesh.machine.assembler.deliverable.02",
+      "path": "assets/M6/exports/machines/machine_assembler.glb"
+    },
+    {
+      "slot_id": "asset.mesh.machine.assembler.deliverable.03",
+      "path": "assets/M6/metadata/machines/machine_assembler_collision.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.assembler.deliverable.04",
+      "path": "assets/M6/metadata/machines/machine_assembler_sockets.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.assembler.deliverable.05",
+      "path": "assets/M6/textures/machines/machine_assembler_pbr.png"
+    },
+    {
+      "slot_id": "asset.mesh.machine.assembler.deliverable.06",
+      "path": "assets/M6/icons/machines/machine_assembler_64.png"
+    },
+    {
+      "slot_id": "asset.mesh.machine.assembler.deliverable.07",
+      "path": "assets/M6/metadata/machines/machine_assembler_state_anim.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.assembler.deliverable.09",
+      "path": "assets/M6/metadata/machines/machine_assembler_vfx_hooks.json"
+    },
+    {
+      "slot_id": "asset.mesh.machine.assembler.deliverable.10",
+      "path": "assets/M6/captures/m6_machines_kit_sheet.png"
+    },
+    {
+      "slot_id": "asset.mesh.build.foundation.deliverable.01",
+      "path": "assets/M6/sources/structures/build_foundation.blend"
+    },
+    {
+      "slot_id": "asset.mesh.build.foundation.deliverable.02",
+      "path": "assets/M6/exports/structures/build_foundation.glb"
+    },
+    {
+      "slot_id": "asset.mesh.build.foundation.deliverable.03",
+      "path": "assets/M6/metadata/structures/build_foundation_col_sockets.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.foundation.deliverable.04",
+      "path": "assets/M6/icons/structures/build_foundation_64.png"
+    },
+    {
+      "slot_id": "asset.mesh.build.foundation.deliverable.05",
+      "path": "assets/M6/metadata/structures/build_foundation_preview.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.foundation.deliverable.06",
+      "path": "assets/M6/metadata/structures/build_foundation_damage_repair.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.foundation.deliverable.07",
+      "path": "assets/M6/captures/m6_structures_kit_sheet.png"
+    },
+    {
+      "slot_id": "asset.mesh.build.wall.deliverable.01",
+      "path": "assets/M6/sources/structures/build_wall.blend"
+    },
+    {
+      "slot_id": "asset.mesh.build.wall.deliverable.02",
+      "path": "assets/M6/exports/structures/build_wall.glb"
+    },
+    {
+      "slot_id": "asset.mesh.build.wall.deliverable.03",
+      "path": "assets/M6/metadata/structures/build_wall_col_sockets.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.wall.deliverable.04",
+      "path": "assets/M6/icons/structures/build_wall_64.png"
+    },
+    {
+      "slot_id": "asset.mesh.build.wall.deliverable.05",
+      "path": "assets/M6/metadata/structures/build_wall_preview.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.wall.deliverable.06",
+      "path": "assets/M6/metadata/structures/build_wall_damage_repair.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.wall.deliverable.07",
+      "path": "assets/M6/captures/m6_structures_kit_sheet.png"
+    },
+    {
+      "slot_id": "asset.mesh.build.opening.deliverable.01",
+      "path": "assets/M6/sources/structures/build_opening.blend"
+    },
+    {
+      "slot_id": "asset.mesh.build.opening.deliverable.02",
+      "path": "assets/M6/exports/structures/build_opening.glb"
+    },
+    {
+      "slot_id": "asset.mesh.build.opening.deliverable.03",
+      "path": "assets/M6/metadata/structures/build_opening_col_sockets.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.opening.deliverable.04",
+      "path": "assets/M6/icons/structures/build_opening_64.png"
+    },
+    {
+      "slot_id": "asset.mesh.build.opening.deliverable.05",
+      "path": "assets/M6/metadata/structures/build_opening_preview.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.opening.deliverable.06",
+      "path": "assets/M6/metadata/structures/build_opening_damage_repair.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.opening.deliverable.07",
+      "path": "assets/M6/captures/m6_structures_kit_sheet.png"
+    },
+    {
+      "slot_id": "asset.mesh.build.storage.deliverable.01",
+      "path": "assets/M6/sources/structures/build_storage.blend"
+    },
+    {
+      "slot_id": "asset.mesh.build.storage.deliverable.02",
+      "path": "assets/M6/exports/structures/build_storage.glb"
+    },
+    {
+      "slot_id": "asset.mesh.build.storage.deliverable.03",
+      "path": "assets/M6/metadata/structures/build_storage_col_sockets.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.storage.deliverable.04",
+      "path": "assets/M6/icons/structures/build_storage_64.png"
+    },
+    {
+      "slot_id": "asset.mesh.build.storage.deliverable.05",
+      "path": "assets/M6/metadata/structures/build_storage_preview.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.storage.deliverable.06",
+      "path": "assets/M6/metadata/structures/build_storage_damage_repair.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.storage.deliverable.07",
+      "path": "assets/M6/captures/m6_structures_kit_sheet.png"
+    },
+    {
+      "slot_id": "asset.mesh.build.power_node.deliverable.01",
+      "path": "assets/M6/sources/structures/build_power_node.blend"
+    },
+    {
+      "slot_id": "asset.mesh.build.power_node.deliverable.02",
+      "path": "assets/M6/exports/structures/build_power_node.glb"
+    },
+    {
+      "slot_id": "asset.mesh.build.power_node.deliverable.03",
+      "path": "assets/M6/metadata/structures/build_power_node_col_sockets.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.power_node.deliverable.04",
+      "path": "assets/M6/icons/structures/build_power_node_64.png"
+    },
+    {
+      "slot_id": "asset.mesh.build.power_node.deliverable.05",
+      "path": "assets/M6/metadata/structures/build_power_node_preview.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.power_node.deliverable.06",
+      "path": "assets/M6/metadata/structures/build_power_node_damage_repair.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.power_node.deliverable.07",
+      "path": "assets/M6/captures/m6_structures_kit_sheet.png"
+    },
+    {
+      "slot_id": "asset.mesh.build.conveyor.deliverable.01",
+      "path": "assets/M6/sources/structures/build_conveyor.blend"
+    },
+    {
+      "slot_id": "asset.mesh.build.conveyor.deliverable.02",
+      "path": "assets/M6/exports/structures/build_conveyor.glb"
+    },
+    {
+      "slot_id": "asset.mesh.build.conveyor.deliverable.03",
+      "path": "assets/M6/metadata/structures/build_conveyor_col_sockets.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.conveyor.deliverable.04",
+      "path": "assets/M6/icons/structures/build_conveyor_64.png"
+    },
+    {
+      "slot_id": "asset.mesh.build.conveyor.deliverable.05",
+      "path": "assets/M6/metadata/structures/build_conveyor_preview.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.conveyor.deliverable.06",
+      "path": "assets/M6/metadata/structures/build_conveyor_damage_repair.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.conveyor.deliverable.07",
+      "path": "assets/M6/captures/m6_structures_kit_sheet.png"
+    },
+    {
+      "slot_id": "asset.mesh.build.obstacle.deliverable.01",
+      "path": "assets/M6/sources/structures/build_obstacle.blend"
+    },
+    {
+      "slot_id": "asset.mesh.build.obstacle.deliverable.02",
+      "path": "assets/M6/exports/structures/build_obstacle.glb"
+    },
+    {
+      "slot_id": "asset.mesh.build.obstacle.deliverable.03",
+      "path": "assets/M6/metadata/structures/build_obstacle_col_sockets.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.obstacle.deliverable.04",
+      "path": "assets/M6/icons/structures/build_obstacle_64.png"
+    },
+    {
+      "slot_id": "asset.mesh.build.obstacle.deliverable.05",
+      "path": "assets/M6/metadata/structures/build_obstacle_preview.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.obstacle.deliverable.06",
+      "path": "assets/M6/metadata/structures/build_obstacle_damage_repair.json"
+    },
+    {
+      "slot_id": "asset.mesh.build.obstacle.deliverable.07",
+      "path": "assets/M6/captures/m6_structures_kit_sheet.png"
+    },
+    {
+      "slot_id": "asset.biome.temperate_forest.deliverable.01",
+      "path": "assets/M6/sources/world/biome_temperate_forest.blend"
+    },
+    {
+      "slot_id": "asset.biome.temperate_forest.deliverable.02",
+      "path": "assets/M6/exports/world/biome_temperate_forest.glb"
+    },
+    {
+      "slot_id": "asset.biome.temperate_forest.deliverable.03",
+      "path": "assets/M6/metadata/world/biome_temperate_forest_lod_col_rig.json"
+    },
+    {
+      "slot_id": "asset.biome.temperate_forest.deliverable.04",
+      "path": "assets/M6/metadata/world/biome_temperate_forest_hooks.json"
+    },
+    {
+      "slot_id": "asset.biome.temperate_forest.deliverable.05",
+      "path": "assets/M6/captures/m6_world_and_character_sheet.png"
+    },
+    {
+      "slot_id": "asset.deposit.wood.deliverable.01",
+      "path": "assets/M6/sources/world/deposit_wood.blend"
+    },
+    {
+      "slot_id": "asset.deposit.wood.deliverable.02",
+      "path": "assets/M6/exports/world/deposit_wood.glb"
+    },
+    {
+      "slot_id": "asset.deposit.wood.deliverable.03",
+      "path": "assets/M6/metadata/world/deposit_wood_lod_col_rig.json"
+    },
+    {
+      "slot_id": "asset.deposit.wood.deliverable.04",
+      "path": "assets/M6/metadata/world/deposit_wood_hooks.json"
+    },
+    {
+      "slot_id": "asset.deposit.wood.deliverable.05",
+      "path": "assets/M6/captures/m6_world_and_character_sheet.png"
+    },
+    {
+      "slot_id": "asset.deposit.stone.deliverable.01",
+      "path": "assets/M6/sources/world/deposit_stone.blend"
+    },
+    {
+      "slot_id": "asset.deposit.stone.deliverable.02",
+      "path": "assets/M6/exports/world/deposit_stone.glb"
+    },
+    {
+      "slot_id": "asset.deposit.stone.deliverable.03",
+      "path": "assets/M6/metadata/world/deposit_stone_lod_col_rig.json"
+    },
+    {
+      "slot_id": "asset.deposit.stone.deliverable.04",
+      "path": "assets/M6/metadata/world/deposit_stone_hooks.json"
+    },
+    {
+      "slot_id": "asset.deposit.stone.deliverable.05",
+      "path": "assets/M6/captures/m6_world_and_character_sheet.png"
+    },
+    {
+      "slot_id": "asset.deposit.iron_ore.deliverable.01",
+      "path": "assets/M6/sources/world/deposit_iron_ore.blend"
+    },
+    {
+      "slot_id": "asset.deposit.iron_ore.deliverable.02",
+      "path": "assets/M6/exports/world/deposit_iron_ore.glb"
+    },
+    {
+      "slot_id": "asset.deposit.iron_ore.deliverable.03",
+      "path": "assets/M6/metadata/world/deposit_iron_ore_lod_col_rig.json"
+    },
+    {
+      "slot_id": "asset.deposit.iron_ore.deliverable.04",
+      "path": "assets/M6/metadata/world/deposit_iron_ore_hooks.json"
+    },
+    {
+      "slot_id": "asset.deposit.iron_ore.deliverable.05",
+      "path": "assets/M6/captures/m6_world_and_character_sheet.png"
+    },
+    {
+      "slot_id": "asset.deposit.copper_ore.deliverable.01",
+      "path": "assets/M6/sources/world/deposit_copper_ore.blend"
+    },
+    {
+      "slot_id": "asset.deposit.copper_ore.deliverable.02",
+      "path": "assets/M6/exports/world/deposit_copper_ore.glb"
+    },
+    {
+      "slot_id": "asset.deposit.copper_ore.deliverable.03",
+      "path": "assets/M6/metadata/world/deposit_copper_ore_lod_col_rig.json"
+    },
+    {
+      "slot_id": "asset.deposit.copper_ore.deliverable.04",
+      "path": "assets/M6/metadata/world/deposit_copper_ore_hooks.json"
+    },
+    {
+      "slot_id": "asset.deposit.copper_ore.deliverable.05",
+      "path": "assets/M6/captures/m6_world_and_character_sheet.png"
+    },
+    {
+      "slot_id": "asset.deposit.coal.deliverable.01",
+      "path": "assets/M6/sources/world/deposit_coal.blend"
+    },
+    {
+      "slot_id": "asset.deposit.coal.deliverable.02",
+      "path": "assets/M6/exports/world/deposit_coal.glb"
+    },
+    {
+      "slot_id": "asset.deposit.coal.deliverable.03",
+      "path": "assets/M6/metadata/world/deposit_coal_lod_col_rig.json"
+    },
+    {
+      "slot_id": "asset.deposit.coal.deliverable.04",
+      "path": "assets/M6/metadata/world/deposit_coal_hooks.json"
+    },
+    {
+      "slot_id": "asset.deposit.coal.deliverable.05",
+      "path": "assets/M6/captures/m6_world_and_character_sheet.png"
+    },
+    {
+      "slot_id": "asset.deposit.scrap.deliverable.01",
+      "path": "assets/M6/sources/world/deposit_scrap.blend"
+    },
+    {
+      "slot_id": "asset.deposit.scrap.deliverable.02",
+      "path": "assets/M6/exports/world/deposit_scrap.glb"
+    },
+    {
+      "slot_id": "asset.deposit.scrap.deliverable.03",
+      "path": "assets/M6/metadata/world/deposit_scrap_lod_col_rig.json"
+    },
+    {
+      "slot_id": "asset.deposit.scrap.deliverable.04",
+      "path": "assets/M6/metadata/world/deposit_scrap_hooks.json"
+    },
+    {
+      "slot_id": "asset.deposit.scrap.deliverable.05",
+      "path": "assets/M6/captures/m6_world_and_character_sheet.png"
+    },
+    {
+      "slot_id": "asset.poi.salvage_wreck.deliverable.01",
+      "path": "assets/M6/sources/world/poi_salvage_wreck.blend"
+    },
+    {
+      "slot_id": "asset.poi.salvage_wreck.deliverable.02",
+      "path": "assets/M6/exports/world/poi_salvage_wreck.glb"
+    },
+    {
+      "slot_id": "asset.poi.salvage_wreck.deliverable.03",
+      "path": "assets/M6/metadata/world/poi_salvage_wreck_lod_col_rig.json"
+    },
+    {
+      "slot_id": "asset.poi.salvage_wreck.deliverable.04",
+      "path": "assets/M6/metadata/world/poi_salvage_wreck_hooks.json"
+    },
+    {
+      "slot_id": "asset.poi.salvage_wreck.deliverable.05",
+      "path": "assets/M6/captures/m6_world_and_character_sheet.png"
+    },
+    {
+      "slot_id": "asset.poi.survey_landmark.deliverable.01",
+      "path": "assets/M6/sources/world/poi_survey_landmark.blend"
+    },
+    {
+      "slot_id": "asset.poi.survey_landmark.deliverable.02",
+      "path": "assets/M6/exports/world/poi_survey_landmark.glb"
+    },
+    {
+      "slot_id": "asset.poi.survey_landmark.deliverable.03",
+      "path": "assets/M6/metadata/world/poi_survey_landmark_lod_col_rig.json"
+    },
+    {
+      "slot_id": "asset.poi.survey_landmark.deliverable.04",
+      "path": "assets/M6/metadata/world/poi_survey_landmark_hooks.json"
+    },
+    {
+      "slot_id": "asset.poi.survey_landmark.deliverable.05",
+      "path": "assets/M6/captures/m6_world_and_character_sheet.png"
+    },
+    {
+      "slot_id": "asset.equipment.gather_tool.deliverable.01",
+      "path": "assets/M6/sources/world/equipment_gather_tool.blend"
+    },
+    {
+      "slot_id": "asset.equipment.gather_tool.deliverable.02",
+      "path": "assets/M6/exports/world/equipment_gather_tool.glb"
+    },
+    {
+      "slot_id": "asset.equipment.gather_tool.deliverable.03",
+      "path": "assets/M6/metadata/world/equipment_gather_tool_lod_col_rig.json"
+    },
+    {
+      "slot_id": "asset.equipment.gather_tool.deliverable.04",
+      "path": "assets/M6/metadata/world/equipment_gather_tool_hooks.json"
+    },
+    {
+      "slot_id": "asset.equipment.gather_tool.deliverable.05",
+      "path": "assets/M6/captures/m6_world_and_character_sheet.png"
+    },
+    {
+      "slot_id": "asset.equipment.repair_tool.deliverable.01",
+      "path": "assets/M6/sources/world/equipment_repair_tool.blend"
+    },
+    {
+      "slot_id": "asset.equipment.repair_tool.deliverable.02",
+      "path": "assets/M6/exports/world/equipment_repair_tool.glb"
+    },
+    {
+      "slot_id": "asset.equipment.repair_tool.deliverable.03",
+      "path": "assets/M6/metadata/world/equipment_repair_tool_lod_col_rig.json"
+    },
+    {
+      "slot_id": "asset.equipment.repair_tool.deliverable.04",
+      "path": "assets/M6/metadata/world/equipment_repair_tool_hooks.json"
+    },
+    {
+      "slot_id": "asset.equipment.repair_tool.deliverable.05",
+      "path": "assets/M6/captures/m6_world_and_character_sheet.png"
+    },
+    {
+      "slot_id": "asset.character.frontier_worker.deliverable.01",
+      "path": "assets/M6/sources/world/character_frontier_worker.blend"
+    },
+    {
+      "slot_id": "asset.character.frontier_worker.deliverable.02",
+      "path": "assets/M6/exports/world/character_frontier_worker.glb"
+    },
+    {
+      "slot_id": "asset.character.frontier_worker.deliverable.03",
+      "path": "assets/M6/metadata/world/character_frontier_worker_lod_col_rig.json"
+    },
+    {
+      "slot_id": "asset.character.frontier_worker.deliverable.04",
+      "path": "assets/M6/metadata/world/character_frontier_worker_hooks.json"
+    },
+    {
+      "slot_id": "asset.character.frontier_worker.deliverable.05",
+      "path": "assets/M6/captures/m6_world_and_character_sheet.png"
+    },
+    {
+      "slot_id": "asset.vfx.placement.deliverable.01",
+      "path": "assets/M6/vfx/sources/vfx_placement.svg"
+    },
+    {
+      "slot_id": "asset.vfx.placement.deliverable.02",
+      "path": "assets/M6/vfx/runtime/vfx_placement_fx.json"
+    },
+    {
+      "slot_id": "asset.vfx.placement.deliverable.03",
+      "path": "assets/M6/vfx/fallback/vfx_placement_reduced_motion.json"
+    },
+    {
+      "slot_id": "asset.vfx.placement.deliverable.04",
+      "path": "assets/M6/captures/m6_vfx_contact_sheet.png"
+    },
+    {
+      "slot_id": "asset.vfx.resource_hit.deliverable.01",
+      "path": "assets/M6/vfx/sources/vfx_resource_hit.svg"
+    },
+    {
+      "slot_id": "asset.vfx.resource_hit.deliverable.02",
+      "path": "assets/M6/vfx/runtime/vfx_resource_hit_fx.json"
+    },
+    {
+      "slot_id": "asset.vfx.resource_hit.deliverable.03",
+      "path": "assets/M6/vfx/fallback/vfx_resource_hit_reduced_motion.json"
+    },
+    {
+      "slot_id": "asset.vfx.resource_hit.deliverable.04",
+      "path": "assets/M6/captures/m6_vfx_contact_sheet.png"
+    },
+    {
+      "slot_id": "asset.vfx.smelter.deliverable.01",
+      "path": "assets/M6/vfx/sources/vfx_smelter.svg"
+    },
+    {
+      "slot_id": "asset.vfx.smelter.deliverable.02",
+      "path": "assets/M6/vfx/runtime/vfx_smelter_fx.json"
+    },
+    {
+      "slot_id": "asset.vfx.smelter.deliverable.03",
+      "path": "assets/M6/vfx/fallback/vfx_smelter_reduced_motion.json"
+    },
+    {
+      "slot_id": "asset.vfx.smelter.deliverable.04",
+      "path": "assets/M6/captures/m6_vfx_contact_sheet.png"
+    },
+    {
+      "slot_id": "asset.vfx.extractor.deliverable.01",
+      "path": "assets/M6/vfx/sources/vfx_extractor.svg"
+    },
+    {
+      "slot_id": "asset.vfx.extractor.deliverable.02",
+      "path": "assets/M6/vfx/runtime/vfx_extractor_fx.json"
+    },
+    {
+      "slot_id": "asset.vfx.extractor.deliverable.03",
+      "path": "assets/M6/vfx/fallback/vfx_extractor_reduced_motion.json"
+    },
+    {
+      "slot_id": "asset.vfx.extractor.deliverable.04",
+      "path": "assets/M6/captures/m6_vfx_contact_sheet.png"
+    },
+    {
+      "slot_id": "asset.vfx.assembler.deliverable.01",
+      "path": "assets/M6/vfx/sources/vfx_assembler.svg"
+    },
+    {
+      "slot_id": "asset.vfx.assembler.deliverable.02",
+      "path": "assets/M6/vfx/runtime/vfx_assembler_fx.json"
+    },
+    {
+      "slot_id": "asset.vfx.assembler.deliverable.03",
+      "path": "assets/M6/vfx/fallback/vfx_assembler_reduced_motion.json"
+    },
+    {
+      "slot_id": "asset.vfx.assembler.deliverable.04",
+      "path": "assets/M6/captures/m6_vfx_contact_sheet.png"
+    },
+    {
+      "slot_id": "asset.vfx.power.deliverable.01",
+      "path": "assets/M6/vfx/sources/vfx_power.svg"
+    },
+    {
+      "slot_id": "asset.vfx.power.deliverable.02",
+      "path": "assets/M6/vfx/runtime/vfx_power_fx.json"
+    },
+    {
+      "slot_id": "asset.vfx.power.deliverable.03",
+      "path": "assets/M6/vfx/fallback/vfx_power_reduced_motion.json"
+    },
+    {
+      "slot_id": "asset.vfx.power.deliverable.04",
+      "path": "assets/M6/captures/m6_vfx_contact_sheet.png"
+    },
+    {
+      "slot_id": "asset.vfx.conveyor.deliverable.01",
+      "path": "assets/M6/vfx/sources/vfx_conveyor.svg"
+    },
+    {
+      "slot_id": "asset.vfx.conveyor.deliverable.02",
+      "path": "assets/M6/vfx/runtime/vfx_conveyor_fx.json"
+    },
+    {
+      "slot_id": "asset.vfx.conveyor.deliverable.03",
+      "path": "assets/M6/vfx/fallback/vfx_conveyor_reduced_motion.json"
+    },
+    {
+      "slot_id": "asset.vfx.conveyor.deliverable.04",
+      "path": "assets/M6/captures/m6_vfx_contact_sheet.png"
+    },
+    {
+      "slot_id": "asset.vfx.repair.deliverable.01",
+      "path": "assets/M6/vfx/sources/vfx_repair.svg"
+    },
+    {
+      "slot_id": "asset.vfx.repair.deliverable.02",
+      "path": "assets/M6/vfx/runtime/vfx_repair_fx.json"
+    },
+    {
+      "slot_id": "asset.vfx.repair.deliverable.03",
+      "path": "assets/M6/vfx/fallback/vfx_repair_reduced_motion.json"
+    },
+    {
+      "slot_id": "asset.vfx.repair.deliverable.04",
+      "path": "assets/M6/captures/m6_vfx_contact_sheet.png"
+    }
+  ]
+}

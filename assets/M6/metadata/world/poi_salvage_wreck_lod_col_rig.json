@@ -1,0 +1,11 @@
+{
+  "bundle": "asset.poi.salvage_wreck",
+  "lod0_tris": 60,
+  "lod1_tris": 12,
+  "lod2_tris": 12,
+  "collision_mesh": "poi_salvage_wreck_COL",
+  "sockets": [
+    "SOCKET_ANCHOR_0",
+    "SOCKET_SALVAGE_0"
+  ]
+}

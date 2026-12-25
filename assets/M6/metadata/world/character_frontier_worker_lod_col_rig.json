@@ -1,0 +1,36 @@
+{
+  "bundle": "asset.character.frontier_worker",
+  "lod0_tris": 128,
+  "lod1_tris": 12,
+  "lod2_tris": 12,
+  "collision_mesh": "character_frontier_worker_COL",
+  "sockets": [
+    "SOCKET_ANCHOR_0",
+    "SOCKET_RIGHT_HAND",
+    "SOCKET_EYE_CAMERA"
+  ],
+  "height_m": 1.75,
+  "m6_active_clips": [
+    "idle",
+    "walk",
+    "run",
+    "sprint",
+    "jump",
+    "fall",
+    "land",
+    "interact",
+    "gather",
+    "repair",
+    "carry",
+    "use_tool",
+    "equip",
+    "hurt",
+    "death",
+    "respawn"
+  ],
+  "appearance_variants_zero_advantage": [
+    "appearance.frontier_a",
+    "appearance.frontier_b",
+    "appearance.frontier_c"
+  ]
+}
