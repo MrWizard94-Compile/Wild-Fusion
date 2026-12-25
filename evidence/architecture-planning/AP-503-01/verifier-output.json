@@ -1,0 +1,147 @@
+{
+  "tool": "verify-ap-503-01-workshop.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "self_tested_candidate",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "78965f6d1014ace764936dafc1251cbbe234a1c1",
+    "remote_head_sha": "78965f6d1014ace764936dafc1251cbbe234a1c1",
+    "ancestry_verified": true
+  },
+  "parsed_assets": {
+    "ref_smelter_t1": {
+      "lod0_tris": 548,
+      "lod1_tris": 88,
+      "col_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_INPUT_0",
+        "SOCKET_OUTPUT_0",
+        "SOCKET_POWER_0",
+        "BEACON_STATE"
+      ]
+    },
+    "ref_extractor_t1": {
+      "lod0_tris": 512,
+      "lod1_tris": 80,
+      "col_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_OUTPUT_0",
+        "SOCKET_POWER_0",
+        "BEACON_STATE"
+      ]
+    },
+    "ref_workshop_bay": {
+      "lod0_tris": 480,
+      "lod1_tris": 72,
+      "col_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "SOCKET_GRID_ANCHOR",
+        "SOCKET_POWER_MAIN",
+        "SOCKET_CONDUIT_EAST"
+      ]
+    },
+    "ref_terrace_environment": {
+      "lod0_tris": 460,
+      "lod1_tris": 36,
+      "col_tris": 12,
+      "materials": 4,
+      "sockets": [
+        "LANDMARK_RELAY_TOWER",
+        "SEAM_MARKER_X256"
+      ]
+    }
+  },
+  "negative_glb_fixtures": {
+    "missing_socket_rejected": true,
+    "over_budget_rejected": true,
+    "over_budget_lod0_tris": 9072
+  },
+  "capture_stats": {
+    "assets/reference/captures/terrace_day.png": {
+      "width": 1280,
+      "height": 720,
+      "unique_rgb_sampled": 5729,
+      "mean_rgb": [
+        154.58,
+        179.84,
+        195.54
+      ],
+      "mean_luma": 175.6,
+      "red_minus_green": -25.26
+    },
+    "assets/reference/captures/workshop_active_night.png": {
+      "width": 1280,
+      "height": 720,
+      "unique_rgb_sampled": 16771,
+      "mean_rgb": [
+        48.53,
+        46.59,
+        35.88
+      ],
+      "mean_luma": 46.23,
+      "red_minus_green": 1.94
+    },
+    "assets/reference/captures/workshop_fault_power_cut.png": {
+      "width": 1280,
+      "height": 720,
+      "unique_rgb_sampled": 8971,
+      "mean_rgb": [
+        36.81,
+        19.41,
+        14.71
+      ],
+      "mean_luma": 22.77,
+      "red_minus_green": 17.4
+    }
+  },
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "wp502_unaccepted_rejected",
+        "detected": true,
+        "reason": "wp502_not_accepted"
+      },
+      {
+        "id": "hero_triangle_budget_exceeded_rejected",
+        "detected": true,
+        "reason": "triangle_budget_exceeded:assets/reference/exports/ref_smelter_t1.glb:lod0=6500:max=6000"
+      },
+      {
+        "id": "material_budget_exceeded_rejected",
+        "detected": true,
+        "reason": "material_budget_violation:assets/reference/exports/ref_extractor_t1.glb:mats=6"
+      },
+      {
+        "id": "missing_required_socket_rejected",
+        "detected": true,
+        "reason": "missing_required_socket:SOCKET_POWER_0"
+      },
+      {
+        "id": "lod1_not_simplified_rejected",
+        "detected": true,
+        "reason": "lod1_not_reduced:ref_workshop_bay"
+      },
+      {
+        "id": "blank_capture_rejected",
+        "detected": true,
+        "reason": "invalid_or_blank_capture:day"
+      },
+      {
+        "id": "indistinguishable_fault_state_rejected",
+        "detected": true,
+        "reason": "fault_state_visual_separation_insufficient:fault=1.94:active=1.94"
+      },
+      {
+        "id": "premature_d33_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-33"
+      }
+    ]
+  }
+}

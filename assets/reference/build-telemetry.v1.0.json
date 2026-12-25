@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-503",
+  "slice_id": "AP-503-01",
+  "tool": "Blender 4.0.2",
+  "treatment": "D-35 Treatment A (Abandoned industrial frontier)",
+  "original_rights": "100% original procedural 3D meshes and materials; $0 external spend; zero third-party assets",
+  "external_spend_usd": 0,
+  "total_wall_seconds": 104.542,
+  "assets": [
+    {
+      "asset_id": "ref_smelter_t1",
+      "category": "hero_machine",
+      "source_blend": "assets/reference/sources/ref_smelter_t1.blend",
+      "source_blend_sha256": "3566c31267b1e4a0e4dd1e8c7ed09b01cc6237b473f7b73aceeb9a37cc5da81c",
+      "export_glb": "assets/reference/exports/ref_smelter_t1.glb",
+      "export_glb_sha256": "46c392ced64c37aab7d77756c6abc3d70dd2cf07ed7920544403ce561ce858b9",
+      "export_glb_bytes": 38104,
+      "lod0_tris": 548,
+      "lod1_tris": 88,
+      "col_tris": 12,
+      "material_count": 4,
+      "sockets": [
+        "SOCKET_INPUT_0",
+        "SOCKET_OUTPUT_0",
+        "BEACON_STATE",
+        "SOCKET_POWER_0"
+      ],
+      "build_export_seconds": 0.429
+    },
+    {
+      "asset_id": "ref_extractor_t1",
+      "category": "hero_machine",
+      "source_blend": "assets/reference/sources/ref_extractor_t1.blend",
+      "source_blend_sha256": "e54d30a19c266ceb8d89a08aeb249017ac4df50846a926f5f2aebf277c45f5f1",
+      "export_glb": "assets/reference/exports/ref_extractor_t1.glb",
+      "export_glb_sha256": "b9b0065e0960d2d7e0818f0ce245ece261b535a3fcbe10b27a297a997cd5d95b",
+      "export_glb_bytes": 34752,
+      "lod0_tris": 512,
+      "lod1_tris": 80,
+      "col_tris": 12,
+      "material_count": 4,
+      "sockets": [
+        "SOCKET_OUTPUT_0",
+        "SOCKET_POWER_0",
+        "BEACON_STATE"
+      ],
+      "build_export_seconds": 0.115
+    },
+    {
+      "asset_id": "ref_workshop_bay",
+      "category": "modular_structure",
+      "source_blend": "assets/reference/sources/ref_workshop_bay.blend",
+      "source_blend_sha256": "e7d19c497ff9ba4c98a5b25dc4a5630ba878a0770f6a7d70c1a55693d91133dd",
+      "export_glb": "assets/reference/exports/ref_workshop_bay.glb",
+      "export_glb_sha256": "fe185940c0a045d02da116bbf427dd31b025a3290e8abe5d0dc9dd8d1c40fddc",
+      "export_glb_bytes": 35740,
+      "lod0_tris": 480,
+      "lod1_tris": 72,
+      "col_tris": 12,
+      "material_count": 4,
+      "sockets": [
+        "SOCKET_GRID_ANCHOR",
+        "SOCKET_POWER_MAIN",
+        "SOCKET_CONDUIT_EAST"
+      ],
+      "build_export_seconds": 0.104
+    },
+    {
+      "asset_id": "ref_terrace_environment",
+      "category": "modular_structure",
+      "source_blend": "assets/reference/sources/ref_terrace_environment.blend",
+      "source_blend_sha256": "b46e02998f1a01790d28879340a0cc700f5ddfb24961961ca2d46fbd2641f7f9",
+      "export_glb": "assets/reference/exports/ref_terrace_environment.glb",
+      "export_glb_sha256": "ea074f8de1f849db30ac799a6b3b55f9dc165b936eeeddcf3260e1b2fd32ebb6",
+      "export_glb_bytes": 32608,
+      "lod0_tris": 460,
+      "lod1_tris": 36,
+      "col_tris": 12,
+      "material_count": 4,
+      "sockets": [
+        "LANDMARK_RELAY_TOWER",
+        "SEAM_MARKER_X256"
+      ],
+      "build_export_seconds": 0.095
+    }
+  ],
+  "negative_fixtures": [
+    {
+      "fixture_id": "missing_socket",
+      "path": "assets/reference/negative-fixtures/missing_socket.glb",
+      "sha256": "71450fbe6215be428abf52f71a98d81533708c5afb04b6a47c0aefff1278c1aa",
+      "bytes": 38032,
+      "expected_failure": "missing_required_socket:SOCKET_POWER_0"
+    },
+    {
+      "fixture_id": "over_budget",
+      "path": "assets/reference/negative-fixtures/over_budget.glb",
+      "sha256": "4c91114fee3ee4f6636e4081aa00499abb6efdb0a7907e84e62a1eb2571d148c",
+      "bytes": 506452,
+      "lod0_tris": 9072,
+      "expected_failure": "triangle_budget_exceeded"
+    }
+  ],
+  "captures": [
+    {
+      "mode": "day",
+      "path": "assets/reference/captures/terrace_day.png",
+      "sha256": "b5ae785d507ddd0670fc4ec8e88b81b0f49d108aa72dbdb075dac05284565b1a",
+      "bytes": 1246263,
+      "resolution": [
+        1280,
+        720
+      ],
+      "render_seconds": 13.241
+    },
+    {
+      "mode": "active",
+      "path": "assets/reference/captures/workshop_active_night.png",
+      "sha256": "edb2cafcd8b3e827e82a7cdb8bb75b07dfe6931751474278a71836db2e196607",
+      "bytes": 1983094,
+      "resolution": [
+        1280,
+        720
+      ],
+      "render_seconds": 48.759
+    },
+    {
+      "mode": "fault",
+      "path": "assets/reference/captures/workshop_fault_power_cut.png",
+      "sha256": "42fd3c459e4b42361b14612cb6e482e53e411741e3bc2add9158d5a45571c70f",
+      "bytes": 1611164,
+      "resolution": [
+        1280,
+        720
+      ],
+      "render_seconds": 41.39
+    }
+  ]
+}

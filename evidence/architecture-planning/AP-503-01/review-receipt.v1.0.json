@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-503",
+  "slice_id": "AP-503-01",
+  "review_id": "AP-503-01-B",
+  "integration_id": "AP-503-01-C",
+  "reviewer_conversation_id": "18e4b057d9d859af5626426a471151e0",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-25T11:01:46Z",
+  "prior_finding_remediated": "F-01: removed 4 stray Blender *.blend1 backup files from assets/reference/sources/ and re-verified strictly 18 untracked files and unchanged hashes.",
+  "pre_bind_candidate_sha256": {
+    "assets/reference/scripts/build_reference_workshop.py": "a492226107bffc0f9683ef5640ae477abedd58795e35ac82e4c127b7f8a6d3c7",
+    "assets/reference/build-telemetry.v1.0.json": "c6320efa6217597e6554eead84b0b526079e8b66650943942cb93f9e5b1990e0",
+    "assets/reference/reference-asset-manifest.v1.0.json": "d77912b065e539010c9c1fc60b99d77ca80b89d386159fc7bfc47d84959e356f",
+    "assets/reference/verify-ap-503-01-workshop.mjs": "14313eff2e0e52c2c6393e91762141d9e8fc5c93bcc35cc34832feb38268f354",
+    "assets/reference/ap-503-01-workshop-receipt.v1.0.json": "7087c117997a4bd6afff93ba9c901259814beaa4046bdaaaed2bb85766c56671",
+    "assets/reference/exports/ref_extractor_t1.glb": "b9b0065e0960d2d7e0818f0ce245ece261b535a3fcbe10b27a297a997cd5d95b",
+    "assets/reference/exports/ref_smelter_t1.glb": "46c392ced64c37aab7d77756c6abc3d70dd2cf07ed7920544403ce561ce858b9",
+    "assets/reference/exports/ref_terrace_environment.glb": "ea074f8de1f849db30ac799a6b3b55f9dc165b936eeeddcf3260e1b2fd32ebb6",
+    "assets/reference/exports/ref_workshop_bay.glb": "fe185940c0a045d02da116bbf427dd31b025a3290e8abe5d0dc9dd8d1c40fddc",
+    "assets/reference/sources/ref_extractor_t1.blend": "e54d30a19c266ceb8d89a08aeb249017ac4df50846a926f5f2aebf277c45f5f1",
+    "assets/reference/sources/ref_smelter_t1.blend": "3566c31267b1e4a0e4dd1e8c7ed09b01cc6237b473f7b73aceeb9a37cc5da81c",
+    "assets/reference/sources/ref_terrace_environment.blend": "b46e02998f1a01790d28879340a0cc700f5ddfb24961961ca2d46fbd2641f7f9",
+    "assets/reference/sources/ref_workshop_bay.blend": "e7d19c497ff9ba4c98a5b25dc4a5630ba878a0770f6a7d70c1a55693d91133dd",
+    "assets/reference/negative-fixtures/missing_socket.glb": "71450fbe6215be428abf52f71a98d81533708c5afb04b6a47c0aefff1278c1aa",
+    "assets/reference/negative-fixtures/over_budget.glb": "4c91114fee3ee4f6636e4081aa00499abb6efdb0a7907e84e62a1eb2571d148c",
+    "assets/reference/captures/terrace_day.png": "b5ae785d507ddd0670fc4ec8e88b81b0f49d108aa72dbdb075dac05284565b1a",
+    "assets/reference/captures/workshop_active_night.png": "edb2cafcd8b3e827e82a7cdb8bb75b07dfe6931751474278a71836db2e196607",
+    "assets/reference/captures/workshop_fault_power_cut.png": "42fd3c459e4b42361b14612cb6e482e53e411741e3bc2add9158d5a45571c70f"
+  },
+  "post_bind_candidate_sha256": {
+    "assets/reference/ap-503-01-workshop-receipt.v1.0.json": "753550caba582b04f183bbdc9d95865614e2aeea9465225b2fcc41041d8e9834"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-503-01/verifier-output.json",
+  "raw_verifier_output_sha256": "1cd1d54e0eb644ac996598d97cba7d42d250e4dc9e7564488b1aa623d7fbd644",
+  "summary": "Independent read-only audit and direct visual inspection verified HEAD == origin/main == 78965f6d1014ace764936dafc1251cbbe234a1c1, F-01 (*.blend1 cleanup) resolved, 18/18 pre-bind SHA-256 parity, 19/19 input_hashes parity, all 4 original $0 D-35 Treatment A .blend+.glb assets passing D-33 M5_REFERENCE_BUDGET_v1.0 ceilings (LOD0/LOD1/COL/<=4 mats/sockets), 2/2 binary negative GLB fixtures rejected, direct visual inspection PASS across all 3 1280x720 Cycles PNG captures (unobstructed Silent Relay Tower skyline, clear-span workshop bay, inward A-frame extractor, zero Z-fighting, unmistakable color+non-color active-vs-fault distinction), 11 unselected M5+ decisions, SCHEMA_VALID, and live verifier PASS (8/8 negative controls).",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nIndependent Audit & Visual Inspection Final Report — AP-503-01-B (WP-503 Slice 1), Reviewer: 18e4b057d9d859af5626426a471151e0, Prior Finding F-01 (*.blend1 backups) RESOLVED & VERIFIED. 18/18 pre-bind hashes verified, all 3 1280x720 Cycles PNG captures visually inspected PASS, 4 .blend+.glb assets pass D-33 budgets, 2/2 binary negative GLB fixtures rejected, SCHEMA_VALID, live verifier PASS (8/8 negative controls)."
+}
