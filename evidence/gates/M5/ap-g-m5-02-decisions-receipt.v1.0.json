@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M5",
+  "slice_id": "AP-G-M5-02",
+  "work_id": "AP-G-M5-02-A",
+  "review_id": "AP-G-M5-02-B",
+  "integration_id": "AP-G-M5-02-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "evidence/gates/M5/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-G-M5-02/"
+  ],
+  "execution_baseline": "733687c973ba4df93432e60c9232acbf8db5bf95",
+  "required_local_cases": [
+    {
+      "id": "POT-06",
+      "owner_wp": "WP-501",
+      "verdict": "PASS"
+    },
+    {
+      "id": "RC-R-112",
+      "owner_wp": "WP-503",
+      "phase_scope": "M5_bounded_visual_plus_wp504_audio_PoT",
+      "m9_full_closure_open": true,
+      "verdict": "PASS"
+    }
+  ],
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "733687c973ba4df93432e60c9232acbf8db5bf95",
+    "adapter_path": "evidence/gates/M5/verify-ap-g-m5-02-decisions.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "evidence/gates/M5/verify-ap-g-m5-02-decisions.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 60000,
+    "input_hashes": {
+      "evidence/gates/M5/ap-g-m5-01-integration-receipt.v1.0.json": "c811e35b660dd869206b67cc7feffd98bfb784656656f917e7a22946b4b9ab33",
+      "planning/adopted-decision-contracts.v1.0.json": "c16c1041a0ffcf176cb4e903b4bc4d5e12b8bcfeaed392f5c51c44f0a4ace921",
+      "architecture/interface-registry.v1.0.json": "0809f0668aaab36845395cf9b32c09b4222a297430de8ca5580700ee88ab796a",
+      "architecture/m6-path-ownership-map.v1.0.json": "cacf293b22d2bb54bf468c91f9ad17fe19fbbefccb5398f511da9d398a1de661",
+      "evidence/gates/M5/m5-architecture-decisions-record.v1.0.json": "235955f1c898f41313147d063d7ab505ef37422337b44e6cc85ec7951ca90312",
+      "evidence/gates/M5/verify-ap-g-m5-02-decisions.mjs": "3a3907ca74dbe3e62ba0c0de8bfe6dfddd4f6b9d0e58529e19f51ad212d371a0"
+    },
+    "expected_positive": "AP-G-M5-01 SCHEMA_VALID, all 5 M5 decisions locked (D-01: BEVY 0.20.1, D-17: HYBRID, D-33: TIER_SWEEP/M5_REFERENCE_BUDGET_v1.0 w/ M9 open, D-37: STANDALONE, D-41: REFERENCE w/ M10 open) with contract-hash, authority, per-criterion weight & scoring parity, IF-01..IF-10 & M6 17-WP map locked, planning/ untouched, 8/8 negative controls",
+    "expected_negative": "8/8 injected negative controls rejected with exact semantic reason codes"
+  },
+  "summary": {
+    "locked_m5_decisions": {
+      "D-01": "BEVY",
+      "D-17": "HYBRID",
+      "D-33": "TIER_SWEEP",
+      "D-37": "STANDALONE",
+      "D-41": "REFERENCE"
+    },
+    "m9_d33_recheck_open": true,
+    "m10_d41_tier_set_open": true,
+    "planning_contracts_untouched": true,
+    "negative_controls_passed": "8/8"
+  },
+  "independent_review": {
+    "reviewer_conversation_id": "8a728262d04797569afaee40b47ca1a9",
+    "review_receipt_path": "evidence/architecture-planning/AP-G-M5-02/review-receipt.v1.0.json",
+    "verdict": "independently_reviewed"
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}

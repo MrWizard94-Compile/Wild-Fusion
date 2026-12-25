@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M5",
+  "slice_id": "AP-G-M5-02",
+  "milestone": "M5",
+  "status": "locked_m5_architecture_decisions_record",
+  "planning_contracts_untouched": true,
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked",
+  "upstream_gate_integration": {
+    "slice_id": "AP-G-M5-01",
+    "commit_sha": "733687c973ba4df93432e60c9232acbf8db5bf95",
+    "receipt_path": "evidence/gates/M5/ap-g-m5-01-integration-receipt.v1.0.json",
+    "bundle_path": "evidence/gates/M5/m5-integrated-vertical-slice-bundle.v1.0.json",
+    "gate_integration_digest_sha256": "b14267e1c464b2678755d23b948920099a32bcfd2f023c9d5fd8d3a38a6424c6"
+  },
+  "locked_m5_decisions": [
+    {
+      "decision_id": "D-01",
+      "question": "Primary runtime engine",
+      "authority": "A2",
+      "contract_hash_sha256": "dca1272290cb455fb15dd0ced1bf4f143893e7208366a03e42825fc6bd3c2e9b",
+      "weights": { "C01": 30, "C02": 30, "C03": 25, "C04": 15 },
+      "selected_family": "BEVY",
+      "selected_config": "bevy 0.20.1 (MIT OR Apache-2.0; strictly isolated from pure-Rust headless domain crates)",
+      "candidates": [
+        {
+          "family_id": "BEVY",
+          "hard_gates": { "H01": true, "H02": true, "H03": true },
+          "eligible": true,
+          "scores": { "C01": 5, "C02": 4, "C03": 5, "C04": 5 },
+          "raw_weighted_score": 470,
+          "max_weighted_score": 500,
+          "normalized_score_100": 94.0
+        },
+        {
+          "family_id": "GODOT",
+          "hard_gates": { "H01": true, "H02": true, "H03": true },
+          "eligible": true,
+          "scores": { "C01": 3, "C02": 4, "C03": 3, "C04": 4 },
+          "raw_weighted_score": 345,
+          "max_weighted_score": 500,
+          "normalized_score_100": 69.0
+        },
+        {
+          "family_id": "UNREAL",
+          "hard_gates": { "H01": false, "H02": false, "H03": false },
+          "eligible": false,
+          "scores": null,
+          "raw_weighted_score": null,
+          "max_weighted_score": 500,
+          "normalized_score_100": null
+        }
+      ],
+      "evidence_anchors": [
+        "prototypes/benchmarks/gpu-bench-workstation-v1.1/receipt.v1.1.json",
+        "evidence/architecture-planning/AP-501-bevy-windows-smoke/receipt.json",
+        "architecture/architecture-adr-matrix.v1.0.json"
+      ]
+    },
+    {
+      "decision_id": "D-17",
+      "question": "Building placement model",
+      "authority": "A1",
+      "contract_hash_sha256": "eaa3ca97ee04f27ecf32c3beee11dc13a684b8dfd63903ca20674a794698e5c2",
+      "weights": { "C01": 45, "C02": 35, "C03": 20 },
+      "selected_family": "HYBRID",
+      "selected_config": "wf-architecture-contracts::HybridPlacementEngine (integer-mm grid + 250 mm / 15 deg fine-snap, H01 atomic overlap refusal, H02 bit-exact blueprint roundtrip)",
+      "candidates": [
+        {
+          "family_id": "HYBRID",
+          "hard_gates": { "H01": true, "H02": true },
+          "eligible": true,
+          "scores": { "C01": 5, "C02": 5, "C03": 4 },
+          "raw_weighted_score": 480,
+          "max_weighted_score": 500,
+          "normalized_score_100": 96.0
+        },
+        {
+          "family_id": "GRID",
+          "hard_gates": { "H01": true, "H02": true },
+          "eligible": true,
+          "scores": { "C01": 4, "C02": 5, "C03": 5 },
+          "raw_weighted_score": 455,
+          "max_weighted_score": 500,
+          "normalized_score_100": 91.0
+        },
+        {
+          "family_id": "FREE",
+          "hard_gates": { "H01": true, "H02": true },
+          "eligible": true,
+          "scores": { "C01": 2, "C02": 2, "C03": 3 },
+          "raw_weighted_score": 220,
+          "max_weighted_score": 500,
+          "normalized_score_100": 44.0
+        }
+      ],
+      "evidence_anchors": [
+        "prototypes/benchmarks/d17-placement-comparison.v1.0.json",
+        "architecture/wf-architecture-contracts/src/placement.rs",
+        "presentation/reference/vertical-slice-interaction-trace.v1.0.json"
+      ]
+    },
+    {
+      "decision_id": "D-33",
+      "question": "Asset budgets",
+      "authority": "A2",
+      "contract_hash_sha256": "76c826c871b1b4a30b30ac23f478a77eb7a5e416439516f6a354db3cff72cfb5",
+      "weights": { "C01": 40, "C02": 35, "C03": 25 },
+      "selected_family": "TIER_SWEEP",
+      "selected_config": "M5_REFERENCE_BUDGET_v1.0 (hero <=6000/1800 tris, modular <=4000/1800 tris, <=4 mats, 48 kHz WAV <=-1.0 dBFS, 0 clipping)",
+      "m9_recheck_mandatory": true,
+      "candidates": [
+        {
+          "family_id": "TIER_SWEEP",
+          "hard_gates": { "H01": true, "H02": true },
+          "eligible": true,
+          "scores": { "C01": 5, "C02": 4, "C03": 4 },
+          "raw_weighted_score": 440,
+          "max_weighted_score": 500,
+          "normalized_score_100": 88.0
+        }
+      ],
+      "evidence_anchors": [
+        "assets/reference/reference-asset-manifest.v1.0.json",
+        "assets/reference/asset-quality-and-yield-report.v1.0.json",
+        "presentation/reference/audio-captions-and-accessibility.v1.0.json"
+      ]
+    },
+    {
+      "decision_id": "D-37",
+      "question": "CMSP (formerly CGP) reuse",
+      "authority": "A2",
+      "contract_hash_sha256": "5c87395b1acb5dbdd9481ddf2164487a50d13e4323b33a0b673b604d3841dd87",
+      "weights": { "C01": 35, "C02": 30, "C03": 25, "C04": 10 },
+      "selected_family": "STANDALONE",
+      "selected_config": "STANDALONE (zero vendored CMSP files; optional out-of-process ISOLATED tooling permitted strictly outside core tick/server loop under new review)",
+      "cmsp_pinned_commit": "c60bb2d483738840587ca0fba80877f580516742",
+      "vendored_cmsp_files": 0,
+      "candidates": [
+        {
+          "family_id": "STANDALONE",
+          "hard_gates": { "H01": true, "H02": true },
+          "eligible": true,
+          "scores": { "C01": 5, "C02": 5, "C03": 4, "C04": 5 },
+          "raw_weighted_score": 475,
+          "max_weighted_score": 500,
+          "normalized_score_100": 95.0
+        },
+        {
+          "family_id": "ISOLATED",
+          "hard_gates": { "H01": true, "H02": true },
+          "eligible": true,
+          "scores": { "C01": 4, "C02": 3, "C03": 3, "C04": 3 },
+          "raw_weighted_score": 335,
+          "max_weighted_score": 500,
+          "normalized_score_100": 67.0
+        },
+        {
+          "family_id": "FULL",
+          "hard_gates": { "H01": false, "H02": false },
+          "eligible": false,
+          "scores": null,
+          "raw_weighted_score": null,
+          "max_weighted_score": 500,
+          "normalized_score_100": null
+        }
+      ],
+      "evidence_anchors": [
+        "prototypes/benchmarks/d37-cmsp-comparison.v1.0.json",
+        "prototypes/benchmarks/d37-matched-observer-v1.0/measured.json"
+      ]
+    },
+    {
+      "decision_id": "D-41",
+      "question": "Hardware and performance tiers",
+      "authority": "A2",
+      "contract_hash_sha256": "fc16d4b7da59be6f6455720ddb0160b735fe6edd634f8514bfa466cd1ab79c3f",
+      "weights": { "C01": 40, "C02": 35, "C03": 25 },
+      "selected_family": "REFERENCE",
+      "selected_config": "MrWizard94 reference workstation (Windows 11, Intel Core i7-9700, 47.9 GiB RAM, NVIDIA GeForce GTX 1660 Ti, Vulkan 621.47)",
+      "m10_tier_set_recheck_open": true,
+      "candidates": [
+        {
+          "family_id": "REFERENCE",
+          "hard_gates": { "H01": true, "H02": true },
+          "eligible": true,
+          "scores": { "C01": 4, "C02": 4, "C03": 5 },
+          "raw_weighted_score": 425,
+          "max_weighted_score": 500,
+          "normalized_score_100": 85.0
+        },
+        {
+          "family_id": "TIER_SET",
+          "hard_gates": { "H01": false, "H02": false },
+          "eligible": false,
+          "scores": null,
+          "raw_weighted_score": null,
+          "max_weighted_score": 500,
+          "normalized_score_100": null
+        }
+      ],
+      "evidence_anchors": [
+        "prototypes/benchmarks/gpu-bench-workstation-v1.1/receipt.v1.1.json",
+        "prototypes/benchmarks/pot06-windows-reference-v1.0/consolidated-candidate.json",
+        "prototypes/benchmarks/operating-envelope-and-rejected-tiers.v1.0.json"
+      ]
+    }
+  ],
+  "locked_interfaces_v1_0": {
+    "registry_path": "architecture/interface-registry.v1.0.json",
+    "m6_path_map": "architecture/m6-path-ownership-map.v1.0.json",
+    "interfaces": ["IF-01", "IF-02", "IF-03", "IF-04", "IF-05", "IF-06", "IF-07", "IF-08", "IF-09", "IF-10"]
+  },
+  "mandatory_m5_cases": {
+    "POT-06": { "owner_wp": "WP-501", "verdict": "PASS" },
+    "RC-R-112": { "owner_wp": "WP-503", "phase_scope": "M5_bounded_visual_plus_wp504_audio_PoT", "m9_full_closure_open": true, "verdict": "PASS" }
+  },
+  "later_decisions_preserved_unselected": {
+    "M6": ["D-03", "D-14"],
+    "M6+": ["D-32"],
+    "M7": ["D-07", "D-13", "D-18", "D-24", "D-25", "D-27", "D-28", "D-29"],
+    "M8": ["D-12", "D-19", "D-20", "D-21", "D-22", "D-23"],
+    "M9_conditional": ["D-26", "D-33 (full M9 density recheck)"],
+    "M10": ["D-15", "D-30", "D-31", "D-34", "D-38", "D-41 (physical Low/Mid/High TIER_SET)"],
+    "M11_Class_X": ["D-39"],
+    "POST_1_0": ["D-16"]
+  }
+}

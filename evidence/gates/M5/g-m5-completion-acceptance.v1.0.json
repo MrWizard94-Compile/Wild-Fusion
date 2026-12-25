@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M5",
+  "milestone": "M5",
+  "role": "director_gate",
+  "status": "accepted",
+  "predecessor_acceptances": [
+    {
+      "work_package": "G-M4",
+      "path": "evidence/gates/M4/g-m4-completion-acceptance.v1.0.json",
+      "commit_sha": "09c73e0722e50351b397860bb3b5bb2258e48861"
+    },
+    {
+      "work_package": "GAP-CLOSURE-M4",
+      "path": "production/hardening/gap-closure-receipt.v1.0.json",
+      "commit_sha": "072003f8b47884664747b148bd3fed95ce830cfa"
+    },
+    {
+      "work_package": "WP-501",
+      "path": "prototypes/benchmarks/wp-501-completion-acceptance.v1.0.json",
+      "commit_sha": "ddba24d2cf8edb7acea9257c47173fe466cfffa0"
+    },
+    {
+      "work_package": "WP-502",
+      "path": "architecture/wp-502-completion-acceptance.v1.0.json",
+      "commit_sha": "78965f6d1014ace764936dafc1251cbbe234a1c1"
+    },
+    {
+      "work_package": "WP-503",
+      "path": "assets/reference/wp-503-completion-acceptance.v1.0.json",
+      "commit_sha": "476a353432a7509c6d8774351d89fafe12456004"
+    },
+    {
+      "work_package": "WP-504",
+      "path": "presentation/reference/wp-504-completion-acceptance.v1.0.json",
+      "commit_sha": "bc2997546bbaa8185b8778505db6a82be90ef7a1"
+    }
+  ],
+  "slice_integrations": {
+    "AP-G-M5-01-C": {
+      "status": "accepted",
+      "commit_sha": "733687c973ba4df93432e60c9232acbf8db5bf95",
+      "work_id": "AP-G-M5-01-A",
+      "review_id": "AP-G-M5-01-B",
+      "reviewer_conversation_id": "5196d274501cad70e9f6b45fc028cfe0",
+      "receipt": "evidence/gates/M5/ap-g-m5-01-integration-receipt.v1.0.json",
+      "receipt_sha256": "c811e35b660dd869206b67cc7feffd98bfb784656656f917e7a22946b4b9ab33",
+      "review_receipt": "evidence/architecture-planning/AP-G-M5-01/review-receipt.v1.0.json"
+    },
+    "AP-G-M5-02-C": {
+      "status": "accepted",
+      "base_commit_sha": "733687c973ba4df93432e60c9232acbf8db5bf95",
+      "work_id": "AP-G-M5-02-A",
+      "review_id": "AP-G-M5-02-B",
+      "reviewer_conversation_id": "8a728262d04797569afaee40b47ca1a9",
+      "receipt": "evidence/gates/M5/ap-g-m5-02-decisions-receipt.v1.0.json",
+      "receipt_sha256": "f5e6989461932f809e8869ac1d085608675a4dc12f6693753a4d66206b7c940e",
+      "review_receipt": "evidence/architecture-planning/AP-G-M5-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_g_m5": {
+    "id": "CLOSE:G-M5",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "G-M5/OUT-01",
+        "statement": "M5 integrated cross-OS vertical slice bundle (9 SCHEMA_VALID slice receipts, 3 Windows hardware/reference verifiers, offline wf-m5-integration crate, real OS SIGKILL dual idempotent recovery)",
+        "path": "evidence/gates/M5/m5-integrated-vertical-slice-bundle.v1.0.json",
+        "sha256": "6c1c63780539b059e0c14a96545fa55406e53ce6a5e4c8847fac8b9c1cace05d",
+        "verdict": "PASS"
+      },
+      {
+        "id": "G-M5/OUT-02",
+        "statement": "M5 locked architecture decisions record (D-01: BEVY 0.20.1, D-17: HYBRID, D-33: TIER_SWEEP/M5_REFERENCE_BUDGET_v1.0 w/ M9 open, D-37: STANDALONE, D-41: REFERENCE w/ M10 open), locked IF-01..IF-10 registry, and reconciled M6 17-WP disjoint path ownership map",
+        "path": "evidence/gates/M5/m5-architecture-decisions-record.v1.0.json",
+        "sha256": "235955f1c898f41313147d063d7ab505ef37422337b44e6cc85ec7951ca90312",
+        "verdict": "PASS"
+      }
+    ],
+    "mandatory_cases": [
+      {
+        "case_id": "POT-06",
+        "owner_wp": "WP-501",
+        "verdict": "PASS",
+        "acceptance_id": "CASE:POT-06:M5:ACCEPT"
+      },
+      {
+        "case_id": "RC-R-112",
+        "owner_wp": "WP-503",
+        "phase_scope": "M5_bounded_visual_plus_wp504_audio_PoT",
+        "m9_full_closure_open": true,
+        "verdict": "PASS",
+        "acceptance_id": "CASE:RC-R-112:M5:ACCEPT"
+      }
+    ],
+    "locked_m5_decisions": {
+      "D-01": "BEVY (bevy 0.20.1)",
+      "D-17": "HYBRID",
+      "D-33": "TIER_SWEEP (M5_REFERENCE_BUDGET_v1.0; M9 recheck open)",
+      "D-37": "STANDALONE",
+      "D-41": "REFERENCE (MrWizard94 Win11/i7-9700/47.9 GiB/GTX 1660 Ti; M10 TIER_SET open)"
+    },
+    "locked_interfaces_v1_0": [
+      "IF-01",
+      "IF-02",
+      "IF-03",
+      "IF-04",
+      "IF-05",
+      "IF-06",
+      "IF-07",
+      "IF-08",
+      "IF-09",
+      "IF-10"
+    ]
+  },
+  "accept_g_m5": {
+    "id": "ACCEPT:G-M5",
+    "status": "accepted",
+    "unlocks": [
+      "M6 (pending explicit Director approval)"
+    ],
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked"
+  }
+}

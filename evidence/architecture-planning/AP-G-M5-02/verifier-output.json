@@ -1,0 +1,61 @@
+{
+  "tool": "verify-ap-g-m5-02-decisions.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "self_tested_candidate",
+  "locked_m5_decisions": {
+    "D-01": "BEVY",
+    "D-17": "HYBRID",
+    "D-33": "TIER_SWEEP",
+    "D-37": "STANDALONE",
+    "D-41": "REFERENCE"
+  },
+  "m9_d33_recheck_open": true,
+  "m10_d41_tier_set_open": true,
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "apgm5_01_unreviewed_rejected",
+        "detected": true,
+        "reason": "apgm5_01_not_independently_reviewed"
+      },
+      {
+        "id": "contract_hash_drift_rejected",
+        "detected": true,
+        "reason": "contract_hash_mismatch:D-01"
+      },
+      {
+        "id": "per_criterion_weight_tamper_rejected",
+        "detected": true,
+        "reason": "criterion_weight_mismatch:D-01:C01:got=40:want=30"
+      },
+      {
+        "id": "disqualified_unreal_selected_rejected",
+        "detected": true,
+        "reason": "selected_family_mismatch:D-01:got=UNREAL:best=BEVY:want=BEVY"
+      },
+      {
+        "id": "normalized_score_tamper_rejected",
+        "detected": true,
+        "reason": "normalized_score_mismatch:D-17:HYBRID:got=99.9:calc=96"
+      },
+      {
+        "id": "premature_m9_d33_closure_rejected",
+        "detected": true,
+        "reason": "d33_m9_recheck_must_remain_open"
+      },
+      {
+        "id": "premature_m10_d41_tier_set_closure_rejected",
+        "detected": true,
+        "reason": "d41_m10_tier_set_recheck_must_remain_open"
+      },
+      {
+        "id": "premature_planning_file_mutation_rejected",
+        "detected": true,
+        "reason": "planning_contract_mutated:D-37"
+      }
+    ]
+  }
+}
