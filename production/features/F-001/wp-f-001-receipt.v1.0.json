@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-001",
+  "milestone": "M6",
+  "slice_id": "M6P-F-001-01_02",
+  "covered_slices": [
+    "M6P-F-001-01-A",
+    "M6P-F-001-02-A"
+  ],
+  "work_id": "WP-F-001-A",
+  "review_id": "WP-F-001-B",
+  "integration_id": "WP-F-001-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m6_feature",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "7616120e4920e18056956bd42a34856143f52406",
+  "predecessor_acceptance": {
+    "work_package": "G-M5",
+    "path": "evidence/gates/M5/g-m5-completion-acceptance.v1.0.json",
+    "sha256": "56dc12e36bdedf3fd72e88d75775a9bc46dff4710a7eed89af5e20c50f1b25ef"
+  },
+  "write_set": [
+    "production/features/F-001/"
+  ],
+  "review_write_set": [
+    "evidence/m6/WP-F-001/"
+  ],
+  "consumed_interfaces": [
+    "IF-01",
+    "IF-05",
+    "IF-08"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "CARGO_NET_OFFLINE=true RUSTFLAGS=\"-D warnings\" cargo test --locked --manifest-path production/features/F-001/wf-character-core/Cargo.toml",
+      "CARGO_NET_OFFLINE=true RUSTFLAGS=\"-D warnings\" cargo run --locked --quiet --manifest-path production/features/F-001/wf-character-core/Cargo.toml",
+      "node production/features/F-001/verify-wp-f-001.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "production/features/F-001/wf-character-core/Cargo.toml": "c41c10d2bfa07596d6bc9419c22c1b3b03bf229557375a35c990df5a9d252d24",
+      "production/features/F-001/wf-character-core/Cargo.lock": "c25f637e9aa3742d2e9fbef0339e8859756cadefd95160418cde7948175e003e",
+      "production/features/F-001/wf-character-core/src/lib.rs": "d70bf6314b66642e96168b654d42025cf01e2c08db3b6bca6138aae336f3b93c",
+      "production/features/F-001/wf-character-core/src/movement.rs": "262e12ce05dd20563981ecfc049efc09387b389cd99609b8911f8f487d885943",
+      "production/features/F-001/wf-character-core/src/interaction.rs": "e19e34002441f200f25effedfe709b615b093e9943aae313d7cdb4c633754c98",
+      "production/features/F-001/wf-character-core/src/main.rs": "48336afe70ffccc681e432e26236ba4b463d97b519d104323780bbbe0d59a3e1",
+      "production/features/F-001/verify-wp-f-001.mjs": "6734002673f7e950bf657352e2cc2b92434b2774910eb308f1864a4660ad487b"
+    },
+    "deterministic_dual_run_parity": true,
+    "scenario_digest_sha256": "eef6f1b27d19b556abd987c792a09b090344e54bd27cf5358701b38166daca6e"
+  },
+  "case_execution": {
+    "id": "M6-002",
+    "verdict": "PASS",
+    "scope": "full_m6_owned_case"
+  },
+  "required_local_cases": [
+    {
+      "id": "M6-002",
+      "verdict": "PASS",
+      "owner": "WP-F-001",
+      "role": "owned_case"
+    },
+    {
+      "id": "M6-021",
+      "verdict": "PASS",
+      "owner": "WP-M6-UX",
+      "role": "input_accessibility_adapter_rerun"
+    },
+    {
+      "id": "RC-R-093",
+      "verdict": "PASS",
+      "owner": "WP-F-001",
+      "scope": "M6 bounded (movement, tools, legal starter interaction only; M7 vehicles, M8 conflict/society, M9 full journey remain open)",
+      "full_clause_completion_phase": "M9"
+    }
+  ],
+  "runtime_report": {
+    "schema_version": "1.0",
+    "work_package": "WP-F-001",
+    "character_id": "character.frontier_worker",
+    "character_height_mm": 1750,
+    "m6_active_clips": 16,
+    "m7_disallowed_clips": 2,
+    "inventory_slots": 24,
+    "hotbar_slots": 8,
+    "interaction_range_mm": 3000,
+    "walk_ticks_accepted": 30,
+    "walk_distance_mm": 3490,
+    "sprint_ticks_accepted": 250,
+    "sprint_min_stamina_milli": 4,
+    "sprint_exhaustion_rejected": true,
+    "regen_ticks_completed": 280,
+    "regen_final_stamina_milli": 100000,
+    "jump_accepted": true,
+    "air_jump_denied": true,
+    "landed_grounded": true,
+    "speed_hack_denied": true,
+    "teleport_denied": true,
+    "out_of_bounds_denied": true,
+    "veteran_bypass_denied": true,
+    "cosmetic_advantage_denied": true,
+    "invalid_capacity_denied": true,
+    "early_m7_feature_denied": true,
+    "speculative_inventory_grant_denied": true,
+    "idempotent_replay_exact": true,
+    "prediction_misprediction_snaps": 451,
+    "reconnect_position_preserved": true,
+    "reconnect_epoch_after": 2,
+    "keybind_conflict_blocked": true,
+    "remap_primary_accepted": true,
+    "alternate_binding_accepted": true,
+    "toggle_sprint_mode_supported": true,
+    "focus_ring_cycled_all": true,
+    "legal_interaction_accepted": true,
+    "stale_target_denied": true,
+    "out_of_range_denied": true,
+    "unauthorized_denied": true,
+    "disconnected_denied": true,
+    "out_of_scope_target_denied": true,
+    "world_unchanged_across_all_denials": true,
+    "final_character_sha256": "c989b1f9115a8f2a38627a2dcbaef403a9d005a34b80d321cae9067068160e6b",
+    "final_interaction_world_sha256": "3cc29e3af733a1282b5e632dc9dc705cf9462c659cd39052f43d1e42f4dbc188",
+    "scenario_digest_sha256": "eef6f1b27d19b556abd987c792a09b090344e54bd27cf5358701b38166daca6e"
+  },
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "2be69718c7bb0cf31724793c23f27ab7",
+    "review_receipt": "evidence/m6/WP-F-001/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 8,
+  "cargo_test_log_sha256": "a7b3aaad6bc35f5ba9533e88693aba09288cea231270aa550ca2b532ae847cbc"
+}

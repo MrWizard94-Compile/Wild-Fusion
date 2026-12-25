@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-001",
+  "milestone": "M6",
+  "slice_id": "M6P-F-001-01_02",
+  "covered_review_ids": [
+    "M6P-F-001-01-B",
+    "M6P-F-001-02-B"
+  ],
+  "review_id": "WP-F-001-B",
+  "integration_id": "WP-F-001-C",
+  "reviewer_conversation_id": "2be69718c7bb0cf31724793c23f27ab7",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-25T16:20:19Z",
+  "pre_bind_candidate_sha256": {
+    "production/features/F-001/verify-wp-f-001.mjs": "6734002673f7e950bf657352e2cc2b92434b2774910eb308f1864a4660ad487b",
+    "production/features/F-001/wp-f-001-receipt.v1.0.json": "ba693bbd4500daf3c948246415f598af6cf8d6e631943394843a06a6f37206df",
+    "production/features/F-001/wf-character-core/Cargo.toml": "c41c10d2bfa07596d6bc9419c22c1b3b03bf229557375a35c990df5a9d252d24",
+    "production/features/F-001/wf-character-core/Cargo.lock": "c25f637e9aa3742d2e9fbef0339e8859756cadefd95160418cde7948175e003e",
+    "production/features/F-001/wf-character-core/src/interaction.rs": "e19e34002441f200f25effedfe709b615b093e9943aae313d7cdb4c633754c98",
+    "production/features/F-001/wf-character-core/src/lib.rs": "d70bf6314b66642e96168b654d42025cf01e2c08db3b6bca6138aae336f3b93c",
+    "production/features/F-001/wf-character-core/src/main.rs": "48336afe70ffccc681e432e26236ba4b463d97b519d104323780bbbe0d59a3e1",
+    "production/features/F-001/wf-character-core/src/movement.rs": "262e12ce05dd20563981ecfc049efc09387b389cd99609b8911f8f487d885943"
+  },
+  "raw_verifier_output_file": "evidence/m6/WP-F-001/verifier-output.json",
+  "raw_verifier_output_sha256": "19c84f03fc2c86cd9ec17bbbf29c127ba0dbcc1adc7de1392aee7a5d03c64b33",
+  "summary": "Independent read-only audit verified HEAD == origin/main == 7616120e4920e18056956bd42a34856143f52406, empty tracked diff, 8/8 pre-bind SHA-256 parity, zero FORBIDDEN_RE/DefaultHasher/floats, exact player-catalog parity, M6-002 + M6-021 input adapter + RC-R-093 M6 bounded (M7/M8/M9 open), live scenario_digest_sha256 eef6f1b27d19b556abd987c792a09b090344e54bd27cf5358701b38166daca6e, 8/8 negative controls PASS, and SCHEMA_VALID.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed — Independent read-only audit of Milestone M6 WP-F-001 (M6P-F-001-01-A & M6P-F-001-02-A: Character movement and interaction) completed with 0 blocking defects. HEAD == origin/main == 7616120e4920e18056956bd42a34856143f52406, 8/8 pre-bind SHA-256 parity, 0 forbidden tokens/floats, exact planning/player-catalog.v0.1.json parity, M6-002 + M6-021 input adapter + RC-R-093 M6 bounded PASS (M7/M8/M9 open), live verifier PASS (8/8 negative controls, scenario_digest_sha256 eef6f1b27d19b556abd987c792a09b090344e54bd27cf5358701b38166daca6e), and SCHEMA_VALID."
+}
