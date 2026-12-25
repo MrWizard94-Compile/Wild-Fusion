@@ -1,0 +1,61 @@
+{
+  "tool": "verify-ap-501-02-envelope.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "pot06_verdict": "PASS",
+  "on_disk_status": "self_tested_candidate",
+  "git_check": {
+    "branch": "main",
+    "head_sha": "ee8fe6b942dd4712c529bbb6588b87d6fcb33c86",
+    "remote_head_sha": "ee8fe6b942dd4712c529bbb6588b87d6fcb33c86",
+    "ancestry_verified": true
+  },
+  "envelope_digest_sha256": "ecb34a51434fec619ac2d99b35468d5afb6e324e47f3837e559af0afac439035",
+  "rejected_tiers": 6,
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "ap501_01_unreviewed_rejected",
+        "detected": true,
+        "reason": "ap501_01_not_reviewed"
+      },
+      {
+        "id": "upstream_gpu_fail_rejected",
+        "detected": true,
+        "reason": "upstream_gpu_or_d37_verifier_failed"
+      },
+      {
+        "id": "windows_soak_over_budget_rejected",
+        "detected": true,
+        "reason": "pot06_simulation_budget_exceeded"
+      },
+      {
+        "id": "pa03_gpu_unverified_rejected",
+        "detected": true,
+        "reason": "pa03_hardware_gpu_not_verified"
+      },
+      {
+        "id": "windows_bevy_png_tamper_rejected",
+        "detected": true,
+        "reason": "windows_bevy_smoke_invalid"
+      },
+      {
+        "id": "windows_regression_manifest_drop_rejected",
+        "detected": true,
+        "reason": "windows_runtime_regression_invalid"
+      },
+      {
+        "id": "truncated_rejected_tiers_rejected",
+        "detected": true,
+        "reason": "rejected_tier_list_incomplete"
+      },
+      {
+        "id": "premature_d01_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-01"
+      }
+    ]
+  }
+}

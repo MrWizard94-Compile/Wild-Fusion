@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-501",
+  "slice_id": "AP-501-02",
+  "work_id": "AP-501-02-A",
+  "review_id": "AP-501-02-B",
+  "integration_id": "AP-501-02-C",
+  "status": "independently_reviewed",
+  "logical_write_set": [
+    "prototypes/benchmarks/"
+  ],
+  "review_write_set": [
+    "evidence/architecture-planning/AP-501-02-ACCEPT/"
+  ],
+  "execution_baseline": "ee8fe6b942dd4712c529bbb6588b87d6fcb33c86",
+  "case_execution": {
+    "id": "POT-06",
+    "owner_wp": "WP-501",
+    "verdict": "PASS"
+  },
+  "command_binding_protocol": {
+    "type": "argv_no_shell_interpolation",
+    "pinned_execution_head": "ee8fe6b942dd4712c529bbb6588b87d6fcb33c86",
+    "adapter_path": "prototypes/benchmarks/verify-ap-501-02-envelope.mjs",
+    "tool_version": "v22.23.5",
+    "argv": [
+      "node",
+      "prototypes/benchmarks/verify-ap-501-02-envelope.mjs"
+    ],
+    "cwd": "Wild-Fusion",
+    "bounded_timeout_ms": 120000,
+    "input_hashes": {
+      "prototypes/benchmarks/ap-501-01-workloads-receipt.v1.0.json": "3dce3e3f24cb89667f6f4a0d3d8cbe7545a61c9064ee8d0ab79a656b91c0b183",
+      "evidence/architecture-planning/AP-501-02/review-receipt.v1.0.json": "9761bec37d5cd2ea12649f92e1b4f95e2f220926d10245899969e42424777e39",
+      "prototypes/benchmarks/gpu-bench-workstation-v1.1/receipt.v1.1.json": "a9e8a77fad9c405751d8b5bee1a8682dc56775bb3c455be531e6509fc5477dee",
+      "prototypes/benchmarks/pot06-windows-reference-v1.0/consolidated-candidate.json": "fff58fee718491599dcc322c93612be265be8351c0ca0dbec66be7fa619d21da",
+      "prototypes/benchmarks/d37-matched-observer-v1.0/measured.json": "daf0690680329a3adcf7c2cc5d337f60b0d9d51811ecc9370d1e9d8b7294053f",
+      "evidence/architecture-planning/AP-501-runtime-regression/windows-receipt.v1.0.json": "41c5816fc774858b6f23516ae596590402de4f8605ccb508173e490d08142a1f",
+      "evidence/architecture-planning/AP-501-bevy-windows-smoke/receipt.json": "e4ee37c6380a7e76114dc244301b28941a02a634b0e20b266cb5f127ee07193e",
+      "evidence/architecture-planning/AP-501-bevy-windows-smoke/scene.png": "3901d768f67a4b391590b896f9bf17fc498cfd72b06052f68440bb7cc2459b20",
+      "prototypes/benchmarks/operating-envelope-and-rejected-tiers.v1.0.json": "5406190a5c69a7cfc14b49aba326a56560da1d0056cd32cdfaba00fdda3e4262",
+      "prototypes/benchmarks/verify-ap-501-02-envelope.mjs": "262260d48d07b3e0f56904cfc91f08ba58db6ad764efe640b55eaa116aea28f3"
+    },
+    "expected_positive": "POT-06 PASS across paired Linux + Windows 15-cell matrices & 3x600s soaks (0 drops, 1800+1800 WAL frames verified), PA-03 GTX 1660 Ti 1920x1080 hardware GPU receipt PASS, matched D-37 CMSP observer PASS, cross-OS domain regression & Windows Bevy smoke PASS, 6 rejected/unqualified tiers documented, 11 M5+ decisions unselected, 8/8 negative controls",
+    "expected_negative": "8/8 injected negative controls rejected with exact semantic reason codes"
+  },
+  "summary": {
+    "pot06_verdict": "PASS",
+    "envelope_digest_sha256": "ecb34a51434fec619ac2d99b35468d5afb6e324e47f3837e559af0afac439035",
+    "linux_soak_worst_p95_ms": 0.937,
+    "windows_soak_worst_p95_ms": 0.301,
+    "windows_gpu_worst_p95_ms": 3.157,
+    "rejected_tiers_count": 6,
+    "negative_controls_passed": "8/8"
+  },
+  "independent_review": {
+    "reviewer_conversation_id": "8b47074b04e6e7ab6acf18afb82195dd",
+    "review_receipt_path": "evidence/architecture-planning/AP-501-02-ACCEPT/review-receipt.v1.0.json",
+    "verdict": "independently_reviewed"
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked"
+}

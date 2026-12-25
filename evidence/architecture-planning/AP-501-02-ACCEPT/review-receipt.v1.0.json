@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-501",
+  "slice_id": "AP-501-02",
+  "review_id": "AP-501-02-ACCEPT-B",
+  "integration_id": "AP-501-02-C",
+  "reviewer_conversation_id": "8b47074b04e6e7ab6acf18afb82195dd",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-25T10:30:21Z",
+  "pre_bind_candidate_sha256": {
+    "prototypes/benchmarks/verify-ap-501-02-envelope.mjs": "262260d48d07b3e0f56904cfc91f08ba58db6ad764efe640b55eaa116aea28f3",
+    "prototypes/benchmarks/operating-envelope-and-rejected-tiers.v1.0.json": "5406190a5c69a7cfc14b49aba326a56560da1d0056cd32cdfaba00fdda3e4262",
+    "prototypes/benchmarks/ap-501-02-envelope-receipt.v1.0.json": "9ad2dfdbb51d19534dc7b81e1c33adac06df62efd7a88d8f22a4bd17d6259636"
+  },
+  "post_bind_candidate_sha256": {
+    "prototypes/benchmarks/ap-501-02-envelope-receipt.v1.0.json": "78b3c6f40635c9642c511d9777bc6bb5c7697067050b68c2816188baa7aeafb8"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-501-02-ACCEPT/verifier-output.json",
+  "raw_verifier_output_sha256": "4099f5174d63b7ca4d97f997c3764e4c05552d7ef99c18fb2bf6a8bf2f6f9d08",
+  "summary": "Independent read-only audit verified HEAD == origin/main == ee8fe6b942dd4712c529bbb6588b87d6fcb33c86, zero mutations to any tracked or historical files (including AP-501-02/review-receipt.v1.0.json), 3/3 pre-bind SHA-256 parity, 10/10 input_hashes parity, recomputed envelope digest ecb34a51..., accurate separation of Linux+Windows 30 Hz simulation matrices/soaks, real 2/4 OS-client vs quarantined synthetic network sweeps, Windows GTX 1660 Ti synchronized 1920x1080 hardware GPU receipt, matched D-37 CMSP observer (540 requests / 450 refusals), cross-OS domain regression & Windows Bevy smoke, 6 explicit rejected/unqualified tiers, 11 unselected M5+ decisions, and live read-only verifier PASS (POT-06: PASS, 8/8 negative controls).",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nIndependent read-only audit complete for Wild Fusion Milestone M5 / WP-501 Slice 2 (AP-501-02-ACCEPT-B). Zero blocking defects, zero non-blocking defects. 3/3 pre-bind hashes + 10/10 input_hashes verified, envelope digest ecb34a51434fec619ac2d99b35468d5afb6e324e47f3837e559af0afac439035 recomputed, live verifier PASS (POT-06: PASS, 8/8 negative controls)."
+}

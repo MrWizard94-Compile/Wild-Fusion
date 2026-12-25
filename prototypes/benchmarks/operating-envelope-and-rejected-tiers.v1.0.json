@@ -1,0 +1,244 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-501",
+  "slice_id": "AP-501-02",
+  "case_id": "POT-06",
+  "baseline_sha": "ee8fe6b942dd4712c529bbb6588b87d6fcb33c86",
+  "separated_subsystems": {
+    "simulation_30hz_server": {
+      "provisional_budget_ms": {
+        "p95": 16.67,
+        "p99": 33.33
+      },
+      "linux_ci_vm": {
+        "matrix_cells": 15,
+        "matrix_worst_p95_ms": 11.835,
+        "matrix_worst_p99_ms": 13.798,
+        "soak_runs": 3,
+        "soak_worst_p95_ms": 0.937,
+        "soak_worst_p99_ms": 8.595,
+        "soak_wal_frames_verified": 1800,
+        "critical_txs_dropped": 0
+      },
+      "windows_reference_workstation": {
+        "host": "Windows 11 Home / Intel Core i7-9700 / 47.9 GiB RAM",
+        "matrix_cells": 15,
+        "matrix_worst_p95_ms": 3.677,
+        "matrix_worst_p99_ms": 5.356,
+        "soak_runs": 3,
+        "soak_worst_p95_ms": 0.301,
+        "soak_worst_p99_ms": 4.253,
+        "soak_overrun_ticks": 0,
+        "soak_wal_frames_verified": 1800,
+        "critical_txs_dropped": 0,
+        "external_memory_io": {
+          "matrix": {
+            "observations": 17,
+            "elapsed_seconds": 3.752,
+            "peak_observed_working_set_bytes": 9420800,
+            "peak_observed_private_bytes": 4931584,
+            "maximum_observed_process_write_transfer_bytes": 2568,
+            "write_transfer_observations": 1
+          },
+          "soak": {
+            "observations": 925,
+            "elapsed_seconds": 1861.593,
+            "peak_observed_working_set_bytes": 21811200,
+            "peak_observed_private_bytes": 17530880,
+            "maximum_observed_process_write_transfer_bytes": 805423,
+            "write_transfer_observations": 62
+          }
+        }
+      },
+      "first_observed_cost_driver": "durable_fsync_save_region_spike_writes"
+    },
+    "replication_network": {
+      "impairment_profile": {
+        "rtt_ms": 100,
+        "jitter_ms": 5,
+        "loss_pct": 0
+      },
+      "real_os_client_runs": [
+        {
+          "stack": "LIGHTYEAR",
+          "clients": 2,
+          "p95_ms": 126,
+          "p99_ms": 126,
+          "profile": {
+            "rtt_ms": 100,
+            "jitter_ms": 5,
+            "loss_pct": 0
+          },
+          "classification": "actual_processes_historical_linux"
+        },
+        {
+          "stack": "LIGHTYEAR",
+          "clients": 4,
+          "p95_ms": 122,
+          "p99_ms": 129,
+          "profile": {
+            "rtt_ms": 100,
+            "jitter_ms": 5,
+            "loss_pct": 0
+          },
+          "classification": "actual_processes_historical_linux"
+        },
+        {
+          "stack": "NATIVE",
+          "clients": 2,
+          "p95_ms": 131,
+          "p99_ms": 131,
+          "profile": {
+            "rtt_ms": 100,
+            "jitter_ms": 5,
+            "loss_pct": 0
+          },
+          "classification": "actual_processes_historical_linux"
+        },
+        {
+          "stack": "NATIVE",
+          "clients": 4,
+          "p95_ms": 131,
+          "p99_ms": 132,
+          "profile": {
+            "rtt_ms": 100,
+            "jitter_ms": 5,
+            "loss_pct": 0
+          },
+          "classification": "actual_processes_historical_linux"
+        }
+      ],
+      "synthetic_sweeps_quarantined_from_capacity": true
+    },
+    "hardware_gpu_rendering": {
+      "adapter": "NVIDIA GeForce GTX 1660 Ti",
+      "backend": "Vulkan",
+      "hardware_gpu_verified": true,
+      "timing_method": "serial_frame_wall_clock_with_gpu_queue_completion",
+      "resolution": "1920x1080",
+      "scenes": [
+        {
+          "scene": "wilderness_terrace",
+          "p95_ms": 3.157,
+          "p99_ms": 3.464
+        },
+        {
+          "scene": "dense_factory_100",
+          "p95_ms": 2.892,
+          "p99_ms": 3.217
+        },
+        {
+          "scene": "dense_factory_500",
+          "p95_ms": 3.042,
+          "p99_ms": 3.458
+        },
+        {
+          "scene": "dense_factory_1000",
+          "p95_ms": 2.907,
+          "p99_ms": 3.429
+        }
+      ],
+      "worst_p95_ms": 3.157,
+      "worst_p99_ms": 3.464,
+      "measurement_boundary": "Headless offscreen rendering with disabled shadows and AA, proxy machines; not final gameplay or GPU-only timestamp"
+    },
+    "d37_cmsp_matched_observer": {
+      "cmsp_commit": "c60bb2d483738840587ca0fba80877f580516742",
+      "measured_requests": 540,
+      "negative_refusals": 450,
+      "scope": "matched read-only authority-journal subprocess IPC, not game tick; FULL game integration unexecuted",
+      "modes": [
+        {
+          "mode": "STANDALONE",
+          "positive_p50_ms": 0.0717,
+          "positive_p95_ms": 0.1416,
+          "all_p95_ms": 0.1088,
+          "oracle_matches": 180,
+          "negative_refusals": 150
+        },
+        {
+          "mode": "ISOLATED",
+          "positive_p50_ms": 0.1405,
+          "positive_p95_ms": 0.2388,
+          "all_p95_ms": 0.2388,
+          "oracle_matches": 180,
+          "negative_refusals": 150
+        },
+        {
+          "mode": "FULL_HOST_OBSERVER_PROBE",
+          "positive_p50_ms": 0.1666,
+          "positive_p95_ms": 0.3436,
+          "all_p95_ms": 0.3434,
+          "oracle_matches": 180,
+          "negative_refusals": 150
+        }
+      ],
+      "selection": null
+    },
+    "cross_os_domain_and_bevy_smoke": {
+      "windows_domain_regression": {
+        "status": "windows_domain_runtime_regression_pass",
+        "locked_manifests": 11,
+        "unit_tests_passed": 33,
+        "crash_recoveries": 3
+      },
+      "windows_bevy_smoke": {
+        "status": "bounded_windows_build_and_smoke_pass_with_inherited_warning",
+        "adapter": {
+          "name": "NVIDIA GeForce GTX 1660 Ti",
+          "driver": "621.47",
+          "device_type": "DiscreteGpu",
+          "backend": "Vulkan"
+        },
+        "server_cases_passed": 3,
+        "client_cases_passed": 3,
+        "screenshot_sha256": "3901d768f67a4b391590b896f9bf17fc498cfd72b06052f68440bb7cc2459b20",
+        "screenshot_unique_rgb": 166
+      }
+    }
+  },
+  "rejected_and_unqualified_tiers": [
+    {
+      "tier": "machine_count_gt_1000",
+      "disposition": "REJECTED_UNMEASURED",
+      "reason": "Only 100/500/1000 logical machine counts measured; >1000 machines not advertised."
+    },
+    {
+      "tier": "synthetic_16_32_clients_as_real_capacity",
+      "disposition": "REJECTED_NOT_REAL_OS_CLIENTS",
+      "reason": "Real OS client proof covers 2-4 processes; 16/32 sweeps are synthetic serialization probes only."
+    },
+    {
+      "tier": "hardware_low_mid_high_tier_set",
+      "disposition": "REJECTED_UNMEASURED_UNTIL_M10",
+      "reason": "Only MrWizard94 reference workstation (i7-9700 / 47.9 GiB / GTX 1660 Ti) measured; D-41 TIER_SET requires M10 hardware matrix."
+    },
+    {
+      "tier": "cmsp_full_runtime_integration",
+      "disposition": "REJECTED_UNQUALIFIED",
+      "reason": "CMSP pinned at c60bb2d4 provides no 3D engine or UDP gameplay runtime; FULL gameplay integration unexecuted."
+    },
+    {
+      "tier": "final_high_fidelity_fps_and_vram_budget",
+      "disposition": "DEFERRED_TO_WP503_WP504_M9",
+      "reason": "GTX 1660 Ti v1.1 run measured 1920x1080 offscreen proxy geometry with shadows/AA disabled; visual/audio vertical slice follows in WP-503/WP-504 and full density budget in M9."
+    },
+    {
+      "tier": "production_launch_player_cap",
+      "disposition": "NOT_AUTHORIZED",
+      "reason": "POT-06 establishes bounded operating envelope only; production player cap requires M10 soak."
+    }
+  ],
+  "follow_on_m5_gates_required": [
+    "WP-502: Architecture ADRs, IF-08 read-only presentation projection contract, dependency lock & M6 path map",
+    "WP-503: Original D-35 Treatment A reference workshop assets & RC-R-112 M5 visual/audio quality rubric",
+    "WP-504: Real visible two-player cross-seam factory vertical slice (power cut & positive restoration, save/restart without dupes, read-only HUD/diagnostics, original audio & captions)",
+    "G-M5: Final integrated M5 vertical-slice gate & D-01/D-17/D-33/D-37/D-41 selections"
+  ],
+  "pot06_verdict": "PASS",
+  "decisions_locked_in_wp501": false,
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked",
+  "envelope_digest_sha256": "ecb34a51434fec619ac2d99b35468d5afb6e324e47f3837e559af0afac439035"
+}

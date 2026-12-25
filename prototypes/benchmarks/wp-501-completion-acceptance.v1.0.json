@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-501",
+  "milestone": "M5",
+  "role": "benchmark_performance",
+  "status": "accepted",
+  "predecessor_acceptances": [
+    {
+      "work_package": "G-M4",
+      "path": "evidence/gates/M4/g-m4-completion-acceptance.v1.0.json",
+      "commit_sha": "09c73e0722e50351b397860bb3b5bb2258e48861"
+    },
+    {
+      "work_package": "GAP-CLOSURE-M4",
+      "path": "production/hardening/gap-closure-receipt.v1.0.json",
+      "commit_sha": "072003f8b47884664747b148bd3fed95ce830cfa"
+    }
+  ],
+  "slice_integrations": {
+    "AP-501-01-C": {
+      "status": "accepted",
+      "commit_sha": "ccc8aa2a70c75b3380b8f7983e950a5b71dcac37",
+      "work_id": "AP-501-01-A",
+      "review_id": "AP-501-01-B",
+      "reviewer_conversation_id": "58de7f276212404e35ca70ae191a6b61",
+      "receipt": "prototypes/benchmarks/ap-501-01-workloads-receipt.v1.0.json",
+      "receipt_sha256": "3dce3e3f24cb89667f6f4a0d3d8cbe7545a61c9064ee8d0ab79a656b91c0b183",
+      "review_receipt": "evidence/architecture-planning/AP-501-01/review-receipt.v1.0.json"
+    },
+    "PA-03-WINDOWS-HARDWARE": {
+      "status": "accepted_hardware_evidence",
+      "commit_sha": "15baba7d014937fa9feb4f853ddc64fbd8a64b07",
+      "receipt": "prototypes/benchmarks/gpu-bench-workstation-v1.1/receipt.v1.1.json",
+      "receipt_sha256": "a9e8a77fad9c405751d8b5bee1a8682dc56775bb3c455be531e6509fc5477dee"
+    },
+    "AP-501-02-WINDOWS-CANDIDATE": {
+      "status": "independently_reviewed_bounded_candidate_preserved",
+      "commit_sha": "12c208b30e6ede5647fb696a44ef348abdd4cb2b",
+      "consolidated_candidate": "prototypes/benchmarks/pot06-windows-reference-v1.0/consolidated-candidate.json",
+      "consolidated_sha256": "fff58fee718491599dcc322c93612be265be8351c0ca0dbec66be7fa619d21da",
+      "review_receipt": "evidence/architecture-planning/AP-501-02/review-receipt.v1.0.json"
+    },
+    "CROSS-OS-RUNTIME-AND-BEVY-SMOKE": {
+      "status": "accepted_supporting_evidence",
+      "runtime_regression_commit_sha": "7d2f76ea049e9dabe3d4f43acc32e3a21c38d1db",
+      "bevy_windows_smoke_commit_sha": "ee8fe6b942dd4712c529bbb6588b87d6fcb33c86"
+    },
+    "AP-501-02-C": {
+      "status": "accepted",
+      "base_commit_sha": "ee8fe6b942dd4712c529bbb6588b87d6fcb33c86",
+      "work_id": "AP-501-02-A",
+      "review_id": "AP-501-02-ACCEPT-B",
+      "reviewer_conversation_id": "8b47074b04e6e7ab6acf18afb82195dd",
+      "receipt": "prototypes/benchmarks/ap-501-02-envelope-receipt.v1.0.json",
+      "receipt_sha256": "78b3c6f40635c9642c511d9777bc6bb5c7697067050b68c2816188baa7aeafb8",
+      "review_receipt": "evidence/architecture-planning/AP-501-02-ACCEPT/review-receipt.v1.0.json"
+    }
+  },
+  "close_wp_501": {
+    "id": "CLOSE:WP-501",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "WP-501/OUT-01",
+        "statement": "30 Hz workload matrix, 3x600s paced server soaks (Linux + Windows), D-17 placement, D-37 matched observer, and real 2/4 OS-client network comparator",
+        "path": "prototypes/benchmarks/ap-501-01-workloads-receipt.v1.0.json",
+        "sha256": "3dce3e3f24cb89667f6f4a0d3d8cbe7545a61c9064ee8d0ab79a656b91c0b183",
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-501/OUT-02",
+        "statement": "Separated operating envelope, PA-03 Windows GTX 1660 Ti hardware GPU evidence, and explicit rejected/unqualified tier list",
+        "path": "prototypes/benchmarks/operating-envelope-and-rejected-tiers.v1.0.json",
+        "sha256": "5406190a5c69a7cfc14b49aba326a56560da1d0056cd32cdfaba00fdda3e4262",
+        "verdict": "PASS"
+      }
+    ],
+    "mandatory_cases": [
+      {
+        "case_id": "POT-06",
+        "owner_wp": "WP-501",
+        "verdict": "PASS"
+      }
+    ],
+    "decisions_unselected_until_g_m5": [
+      "D-01",
+      "D-17",
+      "D-33",
+      "D-37",
+      "D-41"
+    ],
+    "remaining_m5_work_packages": [
+      "WP-502",
+      "WP-503",
+      "WP-504",
+      "G-M5"
+    ]
+  },
+  "accept_wp_501": {
+    "id": "ACCEPT:WP-501",
+    "status": "accepted",
+    "unlocks": [
+      "WP-502"
+    ],
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked"
+  }
+}
