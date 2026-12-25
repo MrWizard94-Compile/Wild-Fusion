@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-504",
+  "milestone": "M5",
+  "role": "ux",
+  "status": "accepted",
+  "predecessor_acceptances": [
+    {
+      "work_package": "WP-502",
+      "path": "architecture/wp-502-completion-acceptance.v1.0.json",
+      "commit_sha": "78965f6d1014ace764936dafc1251cbbe234a1c1"
+    },
+    {
+      "work_package": "WP-503",
+      "path": "assets/reference/wp-503-completion-acceptance.v1.0.json",
+      "commit_sha": "476a353432a7509c6d8774351d89fafe12456004"
+    },
+    {
+      "work_package": "WP-103",
+      "path": "prototypes/assets/wp-103-completion-acceptance.v1.0.json"
+    }
+  ],
+  "slice_integrations": {
+    "AP-504-01-C": {
+      "status": "accepted",
+      "commit_sha": "41026eda370ab64e46b5ccdc22207647c4c17711",
+      "work_id": "AP-504-01-A",
+      "review_id": "AP-504-01-B",
+      "reviewer_conversation_id": "234ff5118603e16eddd63d92849eb21a",
+      "receipt": "presentation/reference/ap-504-01-interaction-receipt.v1.0.json",
+      "receipt_sha256": "57a2efb02b6a91f9a70eed472b8c0879e46456b7197a7617390c08be8ebb3998",
+      "review_receipt": "evidence/architecture-planning/AP-504-01/review-receipt.v1.0.json"
+    },
+    "AP-504-02-C": {
+      "status": "accepted",
+      "base_commit_sha": "41026eda370ab64e46b5ccdc22207647c4c17711",
+      "work_id": "AP-504-02-A",
+      "review_id": "AP-504-02-B",
+      "reviewer_conversation_id": "61fc7b081cb691839b7775f21e75a487",
+      "receipt": "presentation/reference/ap-504-02-audio-receipt.v1.0.json",
+      "receipt_sha256": "826c4156c3bc9d02bea2a184bde8e6df6c6f8b8d711716b7cb42c9a73ff7ae95",
+      "review_receipt": "evidence/architecture-planning/AP-504-02/review-receipt.v1.0.json"
+    }
+  },
+  "close_wp_504": {
+    "id": "CLOSE:WP-504",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "WP-504/OUT-01",
+        "statement": "Two-player cross-seam factory vertical slice (wf-vertical-slice) with power cut + positive restoration, real OS SIGKILL dual idempotent recovery, read-only IF-08 projections, and 4 live Chromium WCAG-AAA HUD captures (100% & 150% scale, 0 overflow, remap conflict blocking)",
+        "path": "presentation/reference/vertical-slice-interaction-trace.v1.0.json",
+        "sha256": "2de428643115b3da298477a986fd7102895ef30be4d7e22a5673ee9554b7b266",
+        "verdict": "PASS"
+      },
+      {
+        "id": "WP-504/OUT-02",
+        "statement": "Original $0 48 kHz 16-bit WAV audio stems, SoX distant factory aggregation mix (+15.63 dB foreground fault clarity), synchronized WCAG-AAA captions (18.99:1), and 2 negative audio fixtures",
+        "path": "presentation/reference/audio-captions-and-accessibility.v1.0.json",
+        "sha256": "aed3d72b0729fa9476882a4db840307ec3496962eb9d52d34bcfb4c40ca0ffd2",
+        "verdict": "PASS"
+      }
+    ],
+    "remaining_m5_work_packages": [
+      "G-M5"
+    ]
+  },
+  "accept_wp_504": {
+    "id": "ACCEPT:WP-504",
+    "status": "accepted",
+    "unlocks": [
+      "G-M5"
+    ],
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked"
+  }
+}

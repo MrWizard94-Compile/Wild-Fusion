@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-504",
+  "slice_id": "AP-504-02",
+  "review_id": "AP-504-02-B",
+  "integration_id": "AP-504-02-C",
+  "reviewer_conversation_id": "61fc7b081cb691839b7775f21e75a487",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-25T15:31:45Z",
+  "pre_bind_candidate_sha256": {
+    "presentation/reference/scripts/build_reference_audio.py": "318edfdbe86f4d091a86c2097251e05cc0319122a930cecc84539a488258cb90",
+    "presentation/reference/audio-captions-and-accessibility.v1.0.json": "aed3d72b0729fa9476882a4db840307ec3496962eb9d52d34bcfb4c40ca0ffd2",
+    "presentation/reference/verify-ap-504-02-audio.mjs": "279de664db00bda7e723a96a64d840f8441e2cf171b4bae44cd100b89d38fa17",
+    "presentation/reference/ap-504-02-audio-receipt.v1.0.json": "506522e16214797ba163ce337ceb8c5808def5e089be5337452eca5027829aef",
+    "presentation/reference/audio/distant_factory_aggregate_mix.wav": "3c73205fa2314d11182c004e6fb95b387b0bd37607bc44c1c8688e7323f638c0",
+    "presentation/reference/audio/fault_power_cut_alarm.wav": "e91d0be732592f346f6bb9208f8dd64365a029683a19ef6e97a4ccf71538ab80",
+    "presentation/reference/audio/interaction_confirm.wav": "7d50987d440095068af239177ad90d59ee35e59e7b7298358a34ec6ff9db65eb",
+    "presentation/reference/audio/interaction_denied.wav": "21ad7f443f5e9466f8065ed89a00c101fef59bc3eef0cf02a3f7cc1e0f0942d5",
+    "presentation/reference/audio/machine_run_loop.wav": "51597b158df7295455ab056999280efd8432151bdfdf504d382c3a501cbd1abb",
+    "presentation/reference/audio/machine_start.wav": "cb26672c29e551b89d759a0e8a72ca8accf0544bd01de1af307da076503f7233",
+    "presentation/reference/audio/machine_stop.wav": "9e7c685594a37c934070ce523f7e49254b25183aa0d0482c1cfcda7e26bff959",
+    "presentation/reference/audio/power_restored_chime.wav": "e640950167c2499f54b47e0b8eb7f44de3f847e55dec851a05832771fdfad99f",
+    "presentation/reference/audio/negative-fixtures/clipped_stem.wav": "2f9e96e11ba1e634dd44f38bcee8080f1b4eedd0afc7304c3c57b2262c7455fe",
+    "presentation/reference/audio/negative-fixtures/silent_stem.wav": "0a8f76d89c709043814cb74f331a4578d17ff61256303bd0019a263d053f86e8"
+  },
+  "post_bind_candidate_sha256": {
+    "presentation/reference/ap-504-02-audio-receipt.v1.0.json": "826c4156c3bc9d02bea2a184bde8e6df6c6f8b8d711716b7cb42c9a73ff7ae95"
+  },
+  "raw_verifier_output_file": "evidence/architecture-planning/AP-504-02/verifier-output.json",
+  "raw_verifier_output_sha256": "faa1eea2183f867ddd5839fb7b5cc3cadf3abd75528cfaab13ba0240ae9c7483",
+  "summary": "Independent strictly read-only audit verified HEAD == origin/main == 41026eda370ab64e46b5ccdc22207647c4c17711, empty tracked diff, 14/14 pre-bind SHA-256 parity, original $0 Python stdlib + SoX 14.4.2 + FFmpeg 6.1.1 synthesis/mixing, all 8 positive 48 kHz 16-bit mono WAVs meeting peak <= -1.0 dBFS with 0 clipped samples, independent Goertzel spectral separation (machine_run_loop 110/165/220 Hz vs fault_power_cut_alarm 880/1175 Hz; confirm 784/1046.5 Hz vs denied 175/212 Hz), distant_factory_aggregate_mix foreground fault RMS rise +15.63 dB over distant bed, WCAG-AAA captions (18.99:1 verified) paired with non-color glyphs, 2/2 binary negative WAV fixtures genuinely silent/clipped and rejected, 11 unselected M5+ decisions, SCHEMA_VALID, and live verifier PASS (8/8 negative controls).",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed\nIndependent Audit Report — AP-504-02-B (Milestone M5 / WP-504 Slice 2), Reviewer: 61fc7b081cb691839b7775f21e75a487, Blocking Findings: 0. 14/14 pre-bind hashes matched, 8 original 48 kHz 16-bit WAV stems + SoX distant aggregation mix (+15.63 dB foreground clarity) verified peak <= -1.0 dBFS and 0 clipping, WCAG-AAA captions verified at 18.99:1, 2/2 negative WAV fixtures rejected, SCHEMA_VALID, live verifier PASS (8/8 negative controls)."
+}

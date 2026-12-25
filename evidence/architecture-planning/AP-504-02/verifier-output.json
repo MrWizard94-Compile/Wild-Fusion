@@ -1,0 +1,66 @@
+{
+  "tool": "verify-ap-504-02-audio.mjs",
+  "wrote_files": false,
+  "status": "PASS",
+  "on_disk_status": "self_tested_candidate",
+  "cues_verified": 8,
+  "run_vs_fault_freq_hz": [
+    109.8,
+    1027.2
+  ],
+  "confirm_vs_denied_freq_hz": [
+    993.3,
+    120
+  ],
+  "distant_aggregate_fg_rms_delta_db": 15.63,
+  "negative_wav_fixtures": {
+    "silent_rejected": true,
+    "clipped_rejected": true
+  },
+  "negative_controls": {
+    "total": 8,
+    "detected": 8,
+    "cases": [
+      {
+        "id": "ap504_01_unreviewed_rejected",
+        "detected": true,
+        "reason": "ap504_01_not_independently_reviewed"
+      },
+      {
+        "id": "silent_cue_rejected",
+        "detected": true,
+        "reason": "silent_or_empty_audio:presentation/reference/audio/fault_power_cut_alarm.wav"
+      },
+      {
+        "id": "clipped_peak_violation_rejected",
+        "detected": true,
+        "reason": "audio_peak_or_clipping_violation:presentation/reference/audio/machine_run_loop.wav:peak=-0.2:clip=0"
+      },
+      {
+        "id": "indistinguishable_fault_audio_rejected",
+        "detected": true,
+        "reason": "indistinguishable_fault_vs_run_audio:fault=109.8Hz:run=109.8Hz"
+      },
+      {
+        "id": "indistinguishable_ui_confirm_denied_rejected",
+        "detected": true,
+        "reason": "indistinguishable_confirm_vs_denied_audio:confirm=120Hz:denied=120Hz"
+      },
+      {
+        "id": "distant_mix_masked_fault_rejected",
+        "detected": true,
+        "reason": "distant_aggregate_foreground_clarity_insufficient:delta=0dB"
+      },
+      {
+        "id": "missing_caption_wcag_rejected",
+        "detected": true,
+        "reason": "incomplete_caption_or_glyph:machine_start"
+      },
+      {
+        "id": "premature_d32_lock_rejected",
+        "detected": true,
+        "reason": "premature_decision_lock:D-32"
+      }
+    ]
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-504",
+  "slice_id": "AP-504-02",
+  "milestone": "M5",
+  "treatment": "D-35 Treatment A (Abandoned industrial frontier)",
+  "original_rights_attestation": "100% original procedural PCM synthesis + SoX mixing; $0 external spend; zero third-party samples",
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked",
+  "tools": {
+    "python_stdlib": "3.12 (wave/struct/math, zero numpy)",
+    "sox": "sox:      SoX v14.4.2",
+    "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers"
+  },
+  "d33_audio_budgets": {
+    "sample_rate_hz": 48000,
+    "bit_depth": 16,
+    "channels": 1,
+    "peak_ceiling_dbfs": -1.0,
+    "max_clipped_samples": 0
+  },
+  "wcag_caption_policy": {
+    "level": "AAA",
+    "min_contrast_ratio": 7.0,
+    "implemented_contrast_ratio": 18.99,
+    "foreground_hex": "#FFFFFF",
+    "background_hex": "#0B1116",
+    "scalable_range_pct": [
+      100,
+      150
+    ],
+    "non_color_glyph_paired": true
+  },
+  "cues": [
+    {
+      "cue_id": "machine_start",
+      "path": "presentation/reference/audio/machine_start.wav",
+      "caption_text": "[MACHINE START] Smelter & extractor turbines spooling up",
+      "non_color_glyph": "DIAMOND_ACTIVE",
+      "priority": "NORMAL",
+      "caption_contrast_ratio": 18.99,
+      "caption_wcag_level": "AAA",
+      "analysis": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "duration_s": 2.0,
+        "peak_dbfs": -2.16,
+        "rms_dbfs": -7.08,
+        "clipped_samples": 0,
+        "est_zcr_freq_hz": 150.8,
+        "rms_first_quarter_dbfs": -7.33,
+        "rms_second_half_dbfs": -7.15,
+        "bytes": 192044,
+        "sha256": "cb26672c29e551b89d759a0e8a72ca8accf0544bd01de1af307da076503f7233"
+      }
+    },
+    {
+      "cue_id": "machine_run_loop",
+      "path": "presentation/reference/audio/machine_run_loop.wav",
+      "caption_text": "[FACTORY ACTIVE] Steady industrial processing loop across R(0,0)<->R(1,0)",
+      "non_color_glyph": "DIAMOND_ACTIVE",
+      "priority": "AMBIENT",
+      "caption_contrast_ratio": 18.99,
+      "caption_wcag_level": "AAA",
+      "analysis": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "duration_s": 3.0,
+        "peak_dbfs": -2.16,
+        "rms_dbfs": -9.96,
+        "clipped_samples": 0,
+        "est_zcr_freq_hz": 109.8,
+        "rms_first_quarter_dbfs": -9.41,
+        "rms_second_half_dbfs": -9.96,
+        "bytes": 288044,
+        "sha256": "51597b158df7295455ab056999280efd8432151bdfdf504d382c3a501cbd1abb"
+      }
+    },
+    {
+      "cue_id": "machine_stop",
+      "path": "presentation/reference/audio/machine_stop.wav",
+      "caption_text": "[MACHINE STOP] Industrial bay powering down and braking",
+      "non_color_glyph": "STOP_OCTAGON",
+      "priority": "NORMAL",
+      "caption_contrast_ratio": 18.99,
+      "caption_wcag_level": "AAA",
+      "analysis": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "duration_s": 2.0,
+        "peak_dbfs": -2.16,
+        "rms_dbfs": -13.12,
+        "clipped_samples": 0,
+        "est_zcr_freq_hz": 133.0,
+        "rms_first_quarter_dbfs": -8.58,
+        "rms_second_half_dbfs": -20.76,
+        "bytes": 192044,
+        "sha256": "9e7c685594a37c934070ce523f7e49254b25183aa0d0482c1cfcda7e26bff959"
+      }
+    },
+    {
+      "cue_id": "fault_power_cut_alarm",
+      "path": "presentation/reference/audio/fault_power_cut_alarm.wav",
+      "caption_text": "[CRITICAL FAULT \u2014 POWER CUT] Grid net:alpha offline (0/10 kW); machines halted",
+      "non_color_glyph": "X_HAZARD_CROSSBAR",
+      "priority": "CRITICAL",
+      "caption_contrast_ratio": 18.99,
+      "caption_wcag_level": "AAA",
+      "analysis": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "duration_s": 2.5,
+        "peak_dbfs": -2.16,
+        "rms_dbfs": -8.27,
+        "clipped_samples": 0,
+        "est_zcr_freq_hz": 1027.2,
+        "rms_first_quarter_dbfs": -8.04,
+        "rms_second_half_dbfs": -8.24,
+        "bytes": 240044,
+        "sha256": "e91d0be732592f346f6bb9208f8dd64365a029683a19ef6e97a4ccf71538ab80"
+      }
+    },
+    {
+      "cue_id": "power_restored_chime",
+      "path": "presentation/reference/audio/power_restored_chime.wav",
+      "caption_text": "[POWER RESTORED] Grid net:alpha online (10/10 kW); production resumed",
+      "non_color_glyph": "DIAMOND_ACTIVE",
+      "priority": "HIGH",
+      "caption_contrast_ratio": 18.99,
+      "caption_wcag_level": "AAA",
+      "analysis": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "duration_s": 2.0,
+        "peak_dbfs": -2.16,
+        "rms_dbfs": -13.59,
+        "clipped_samples": 0,
+        "est_zcr_freq_hz": 712.0,
+        "rms_first_quarter_dbfs": -11.7,
+        "rms_second_half_dbfs": -15.85,
+        "bytes": 192044,
+        "sha256": "e640950167c2499f54b47e0b8eb7f44de3f847e55dec851a05832771fdfad99f"
+      }
+    },
+    {
+      "cue_id": "interaction_confirm",
+      "path": "presentation/reference/audio/interaction_confirm.wav",
+      "caption_text": "[ACTION CONFIRMED] Authoritative placement or command accepted",
+      "non_color_glyph": "DIAMOND_ACTIVE",
+      "priority": "UI",
+      "caption_contrast_ratio": 18.99,
+      "caption_wcag_level": "AAA",
+      "analysis": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "duration_s": 0.6,
+        "peak_dbfs": -2.16,
+        "rms_dbfs": -16.24,
+        "clipped_samples": 0,
+        "est_zcr_freq_hz": 993.3,
+        "rms_first_quarter_dbfs": -11.56,
+        "rms_second_half_dbfs": -37.27,
+        "bytes": 57644,
+        "sha256": "7d50987d440095068af239177ad90d59ee35e59e7b7298358a34ec6ff9db65eb"
+      }
+    },
+    {
+      "cue_id": "interaction_denied",
+      "path": "presentation/reference/audio/interaction_denied.wav",
+      "caption_text": "[ACTION DENIED] Overlap conflict, unauthorized role, or power cut rollback",
+      "non_color_glyph": "X_HAZARD_CROSSBAR",
+      "priority": "UI",
+      "caption_contrast_ratio": 18.99,
+      "caption_wcag_level": "AAA",
+      "analysis": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "duration_s": 0.6,
+        "peak_dbfs": -2.16,
+        "rms_dbfs": -10.03,
+        "clipped_samples": 0,
+        "est_zcr_freq_hz": 120.0,
+        "rms_first_quarter_dbfs": -8.49,
+        "rms_second_half_dbfs": -10.5,
+        "bytes": 57644,
+        "sha256": "21ad7f443f5e9466f8065ed89a00c101fef59bc3eef0cf02a3f7cc1e0f0942d5"
+      }
+    },
+    {
+      "cue_id": "distant_factory_aggregate_mix",
+      "path": "presentation/reference/audio/distant_factory_aggregate_mix.wav",
+      "caption_text": "[DISTANT FACTORY BED -> CRITICAL FAULT ALARM] Foreground fault alarm overrides attenuated distant industrial loop at t=1.2s",
+      "non_color_glyph": "X_HAZARD_CROSSBAR",
+      "priority": "CRITICAL",
+      "caption_contrast_ratio": 18.99,
+      "caption_wcag_level": "AAA",
+      "mix_protocol": "SoX 14.4.2: lowpass 420 Hz -16 dB distant bed (0.0-4.0s) + foreground fault_power_cut_alarm at t=1.2s, normalized to -1.5 dBFS peak",
+      "foreground_over_bed_rms_delta_db": 15.63,
+      "analysis": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "duration_s": 4.0,
+        "peak_dbfs": -1.5,
+        "rms_dbfs": -10.99,
+        "clipped_samples": 0,
+        "est_zcr_freq_hz": 636.4,
+        "rms_first_quarter_dbfs": -25.34,
+        "rms_second_half_dbfs": -9.71,
+        "bytes": 384044,
+        "sha256": "3c73205fa2314d11182c004e6fb95b387b0bd37607bc44c1c8688e7323f638c0"
+      }
+    }
+  ],
+  "negative_fixtures": [
+    {
+      "fixture_id": "silent_stem",
+      "path": "presentation/reference/audio/negative-fixtures/silent_stem.wav",
+      "expected_failure": "silent_or_empty_audio",
+      "analysis": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "duration_s": 1.0,
+        "peak_dbfs": -120.0,
+        "rms_dbfs": -120.0,
+        "clipped_samples": 0,
+        "est_zcr_freq_hz": 0.0,
+        "rms_first_quarter_dbfs": -120.0,
+        "rms_second_half_dbfs": -120.0,
+        "bytes": 96044,
+        "sha256": "0a8f76d89c709043814cb74f331a4578d17ff61256303bd0019a263d053f86e8"
+      }
+    },
+    {
+      "fixture_id": "clipped_stem",
+      "path": "presentation/reference/audio/negative-fixtures/clipped_stem.wav",
+      "expected_failure": "audio_peak_or_clipping_violation",
+      "analysis": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "duration_s": 1.0,
+        "peak_dbfs": -0.0,
+        "rms_dbfs": -0.0,
+        "clipped_samples": 48000,
+        "est_zcr_freq_hz": 1199.5,
+        "rms_first_quarter_dbfs": -0.0,
+        "rms_second_half_dbfs": -0.0,
+        "bytes": 96044,
+        "sha256": "2f9e96e11ba1e634dd44f38bcee8080f1b4eedd0afc7304c3c57b2262c7455fe"
+      }
+    }
+  ]
+}
