@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-008",
+  "milestone": "M6",
+  "slice_id": "M6P-F-008-01_02",
+  "covered_slices": [
+    "M6P-F-008-01-A",
+    "M6P-F-008-02-A"
+  ],
+  "work_id": "WP-F-008-A",
+  "review_id": "WP-F-008-B",
+  "integration_id": "WP-F-008-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m6_feature",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "ae1dc96d04e5483a3073007b21455b6c803f195a",
+  "predecessor_acceptance": {
+    "work_package": "WP-F-005",
+    "path": "production/features/F-005/wp-f-005-completion-acceptance.v1.0.json",
+    "sha256": "4af808f70b538bb9a41550d4135545e737046efa1abb5b497ca25732ff5233f4"
+  },
+  "write_set": [
+    "production/features/F-008/"
+  ],
+  "review_write_set": [
+    "evidence/m6/WP-F-008/"
+  ],
+  "consumed_interfaces": [
+    "IF-01",
+    "IF-02",
+    "IF-04",
+    "IF-06"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "CARGO_NET_OFFLINE=true RUSTFLAGS=\"-D warnings\" cargo test --locked --manifest-path production/features/F-008/wf-electrical-core/Cargo.toml",
+      "node production/features/F-008/verify-wp-f-008.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "production/features/F-008/wf-electrical-core/Cargo.toml": "50811b328b4c27d408cfc7e5a84a09772857ff37b29b6e7eef011d9ce2a49762",
+      "production/features/F-008/wf-electrical-core/Cargo.lock": "bd5e66cb30f989bc0bd91a94b4bce0ef9be55bc9add2dc9e3e716262b37bfe65",
+      "production/features/F-008/wf-electrical-core/src/lib.rs": "6e43542765177e0f79d5f965d557f85ab1b4efdd521870f3474f97c58865bc5c",
+      "production/features/F-008/wf-electrical-core/src/main.rs": "e913c3289de4f3d00d437a2efa4ef3d28c81dfd66d3503b9761c0607cbcd91e8",
+      "production/features/F-008/verify-wp-f-008.mjs": "26e7f64f77b58574677d1262fea7c3e72b8f8ff790d124b868f300f86e6aea5f"
+    },
+    "electrical_sha256": "d9f5b8ff498f8e45d2bed8775d0657d80bee5db05f0007aac084b89380d0c1bb"
+  },
+  "case_execution": {
+    "id": "M6-012",
+    "verdict": "PASS",
+    "scope": "owned_case"
+  },
+  "required_local_cases": [
+    {
+      "id": "M6-012",
+      "verdict": "PASS",
+      "owner": "WP-F-008",
+      "role": "owned_case"
+    },
+    {
+      "id": "RC-R-104",
+      "verdict": "PASS",
+      "owner": "WP-F-008",
+      "scope": "M6 generator/starter topology only; later storage, renewable, priority, multi-generator and remote network only in M7",
+      "full_clause_completion_phase": "M7"
+    }
+  ],
+  "runtime_report": {
+    "schema_version": "1.0",
+    "work_package": "WP-F-008",
+    "generator_kw_fixture": 10,
+    "coal_cycle_seconds_fixture": 60,
+    "coal_energy_mj_fixture": "600000000",
+    "extractor_kw_fixture": 2,
+    "assembler_kw_fixture": 4,
+    "belt_kw_fixture": 0,
+    "base_load_6kw_all_supplied": true,
+    "overload_14kw_capped_at_10kw_priority_stable": true,
+    "priority_inversion_negative_control_caught": true,
+    "breaker_isolate_zeroes_target_and_feeds_tier3": true,
+    "breaker_reconnect_restores_priority_order": true,
+    "unauthorized_mutation_denied_unchanged": true,
+    "mid_cycle_30s_snapshot_and_tamper_rejected": true,
+    "snapshot_map_key_rename_tamper_rejected": true,
+    "restart_preserved_exact_remaining_fuel_mj": "300000000",
+    "restart_bit_exact_sha256_match": true,
+    "mixed_load_residual_fuel_drains_zero_free_power": true,
+    "post_depletion_zero_free_power_enforced": true,
+    "multi_generator_component_rejected": true,
+    "m7_features_rejected_count": 5,
+    "gratuitous_cable_prerequisite_rejected": true,
+    "remote_span_m7_guard_rejected": true,
+    "fuel_conserved_exact": true,
+    "final_topology_revision": 15,
+    "electrical_sha256": "d9f5b8ff498f8e45d2bed8775d0657d80bee5db05f0007aac084b89380d0c1bb"
+  },
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "0195ea015fedb74fbf0bc323e2989c02",
+    "review_receipt": "evidence/m6/WP-F-008/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 8
+}

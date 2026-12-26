@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-008",
+  "milestone": "M6",
+  "slice_id": "M6P-F-008-01_02",
+  "covered_review_ids": [
+    "M6P-F-008-01-B",
+    "M6P-F-008-02-B"
+  ],
+  "review_id": "WP-F-008-B",
+  "integration_id": "WP-F-008-C",
+  "reviewer_conversation_id": "0195ea015fedb74fbf0bc323e2989c02",
+  "prior_rejected_review_conversation_id": "7df97fa0ab83b44225f1fc36bbe12619",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-26T06:44:45Z",
+  "pre_bind_candidate_sha256": {
+    "production/features/F-008/verify-wp-f-008.mjs": "26e7f64f77b58574677d1262fea7c3e72b8f8ff790d124b868f300f86e6aea5f",
+    "production/features/F-008/wp-f-008-receipt.v1.0.json": "67c4509d86b0328a79eb81936960ae9f7b8f6a2a39458a42f483e87ca4f740ec",
+    "production/features/F-008/wf-electrical-core/Cargo.toml": "50811b328b4c27d408cfc7e5a84a09772857ff37b29b6e7eef011d9ce2a49762",
+    "production/features/F-008/wf-electrical-core/Cargo.lock": "bd5e66cb30f989bc0bd91a94b4bce0ef9be55bc9add2dc9e3e716262b37bfe65",
+    "production/features/F-008/wf-electrical-core/src/lib.rs": "6e43542765177e0f79d5f965d557f85ab1b4efdd521870f3474f97c58865bc5c",
+    "production/features/F-008/wf-electrical-core/src/main.rs": "e913c3289de4f3d00d437a2efa4ef3d28c81dfd66d3503b9761c0607cbcd91e8"
+  },
+  "raw_verifier_output_file": "evidence/m6/WP-F-008/verifier-output.json",
+  "raw_verifier_output_sha256": "6e2471c6ae71dcb90673c0034e9abe258b1d26aab7c1d977ce1a3ee257842f13",
+  "summary": "Independent read-only re-audit verified all 3 prior blocking defects and 4 hardening items remediated (complete key+identity+schema_version digest & fail-closed restore_snapshot, mixed-load residual fuel drain & sub-minimum zero free power, single-generator-per-structural-component enforcement, i128 diff guard, full PowerReason priority invariant, reconnect revision check, --verify-only full runtime_report drift check), 6/6 pre-bind hashes matched, 0 forbidden tokens/floats, M6-012 + RC-R-104 M6 bounded PASS, electrical_sha256 d9f5b8ff498f8e45d2bed8775d0657d80bee5db05f0007aac084b89380d0c1bb, 8/8 negative controls PASS, and SCHEMA_VALID.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed — Independent read-only re-audit of Milestone M6 WP-F-008 completed with 0 blocking defects. All 3 blocking defects and 4 hardening items from prior audit 7df97fa0ab83b44225f1fc36bbe12619 remediated, 6/6 hashes verified, M6-012 + RC-R-104 M6 bounded PASS, electrical_sha256 d9f5b8ff498f8e45d2bed8775d0657d80bee5db05f0007aac084b89380d0c1bb, 8/8 negative controls PASS, SCHEMA_VALID. Reviewer: 0195ea015fedb74fbf0bc323e2989c02."
+}

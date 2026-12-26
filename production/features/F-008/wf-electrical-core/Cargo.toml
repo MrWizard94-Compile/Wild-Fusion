@@ -1,0 +1,20 @@
+[package]
+name = "wf-electrical-core"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "wf_electrical_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "electrical_cli"
+path = "src/main.rs"
+
+[dependencies]
+wf-architecture-contracts = { path = "../../../../architecture/wf-architecture-contracts" }
+wf-authority-core = { path = "../../../../prototypes/authority/wf-authority-core" }
+wf-power-core = { path = "../../../../prototypes/power/wf-power-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
