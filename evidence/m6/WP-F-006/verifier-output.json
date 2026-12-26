@@ -1,0 +1,40 @@
+{
+  "tool": "verify-wp-f-006.mjs",
+  "status": "PASS",
+  "mode": "verify_only",
+  "receipt_rel": "production/features/F-006/wp-f-006-receipt.v1.0.json",
+  "receipt_sha256": "25361d53fe6a0a04ab3d4231c57ba64b2f282de4112f908ebd7342cf3b8f2b62",
+  "processing_sha256": "7f8e2285fcc6946749869de792fcd319f951b3face0e56b9cf5b5fb3c7bc194e",
+  "sigkill_boundaries_verified": [
+    {
+      "boundary": "pre_reserve",
+      "pid": 877787,
+      "signal": "SIGKILL",
+      "smelter_sha256": "7fd631550777a71d9777adcd2582652a3622aa8b98d062972a5cca4380706be3"
+    },
+    {
+      "boundary": "post_debit_pre_output",
+      "pid": 877789,
+      "signal": "SIGKILL",
+      "smelter_sha256": "a2614bf28f940ce65cbf34aa091846e92dc868e5af3269882b8a78bfd5d51281"
+    },
+    {
+      "boundary": "post_output_pre_ack",
+      "pid": 877791,
+      "signal": "SIGKILL",
+      "smelter_sha256": "a2614bf28f940ce65cbf34aa091846e92dc868e5af3269882b8a78bfd5d51281"
+    }
+  ],
+  "negative_controls_passed": 8,
+  "adapter_summary": {
+    "work_package": "WP-F-006",
+    "slice_id": "M6P-F-006-01_02",
+    "status": "self_tested_candidate",
+    "verified_reviewer": null,
+    "input_hashes_checked": 5,
+    "mandatory_cases_verified": [
+      "M6-008",
+      "M6-009"
+    ]
+  }
+}

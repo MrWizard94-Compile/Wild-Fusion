@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-006",
+  "milestone": "M6",
+  "slice_id": "M6P-F-006-01_02",
+  "covered_review_ids": [
+    "M6P-F-006-01-B",
+    "M6P-F-006-02-B"
+  ],
+  "review_id": "WP-F-006-B",
+  "integration_id": "WP-F-006-C",
+  "reviewer_conversation_id": "0168d954e48c29b4c8bccf2f3898d1db",
+  "prior_rejected_review_conversation_id": "626c6509ae434528686ca5791bb63b65",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-26T02:18:15Z",
+  "pre_bind_candidate_sha256": {
+    "production/features/F-006/verify-wp-f-006.mjs": "d7590dbbe364805c501ee3ac44a07c5326605d0aee4aa7603b69478c87f5cf5a",
+    "production/features/F-006/wp-f-006-receipt.v1.0.json": "25361d53fe6a0a04ab3d4231c57ba64b2f282de4112f908ebd7342cf3b8f2b62",
+    "production/features/F-006/wf-processing-core/Cargo.toml": "e86afff468f8cf428d6a4b37d3da7bbb7d513f761ad6cbfa35afb0b7b70c47be",
+    "production/features/F-006/wf-processing-core/Cargo.lock": "c68bc2a81a85b8f2aaebf2be6fa4f94d0fafd84d6d636265b6ed6579422e5ffd",
+    "production/features/F-006/wf-processing-core/src/lib.rs": "7175c55e31a0c638989c1902a1047610ceae7ca3c3a91fd3b7ea926d07648301",
+    "production/features/F-006/wf-processing-core/src/main.rs": "f7a40c8e510710d55e136d76706f543e13f11fb7f93227a0a9bf52144cb3140c"
+  },
+  "raw_verifier_output_file": "evidence/m6/WP-F-006/verifier-output.json",
+  "raw_verifier_output_sha256": "5a691c9b14647b993fe4a90346df39541b8a0cd32fc50c9e25c6fe1dcd68536f",
+  "summary": "Independent read-only re-audit verified all 3 blocking defects and secondary hardening items resolved (byte-accurate newline WAL framing with fail-closed CORRUPT_WAL_FRAME/HASH/CHAIN/SEQ/RECIPE_MISMATCH_IN_WAL, length-prefixed collision-free canonical_sha256, non-vacuous active powered Disabled/DEPOSIT_BINDING_MISMATCH Faulted with Faulted>Disabled precedence, 1 kW underpowered & 2999+1 ms boundary, EventScheduler 20000 ms exact timing, real non-hardcoded pre_reserve recovery assertions, line-buffered SIGKILL harness), 6/6 pre-bind hashes matched, 0 forbidden tokens/floats, M6-008 + M6-009 PASS, 3 real OS SIGKILL crash/recovery boundaries verified, processing_sha256 7f8e2285fcc6946749869de792fcd319f951b3face0e56b9cf5b5fb3c7bc194e, 8/8 negative controls PASS, and SCHEMA_VALID.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed — Independent read-only re-audit of Milestone M6 WP-F-006 completed with 0 blocking defects. All 3 blocking defects and secondary hardening items from prior audit 626c6509ae434528686ca5791bb63b65 remediated, 6/6 hashes verified, M6-008 + M6-009 PASS, 3 real OS SIGKILL WAL recovery boundaries verified, processing_sha256 7f8e2285fcc6946749869de792fcd319f951b3face0e56b9cf5b5fb3c7bc194e, 8/8 negative controls PASS, SCHEMA_VALID. Reviewer: 0168d954e48c29b4c8bccf2f3898d1db."
+}

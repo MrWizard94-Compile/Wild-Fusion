@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-006",
+  "milestone": "M6",
+  "role": "engineer",
+  "status": "accepted",
+  "covered_packets": [
+    "M6P-F-006-01-A",
+    "M6P-F-006-01-B",
+    "M6P-F-006-01-C",
+    "M6P-F-006-02-A",
+    "M6P-F-006-02-B",
+    "M6P-F-006-02-C"
+  ],
+  "predecessor_acceptances": [
+    {
+      "work_package": "WP-F-004",
+      "path": "production/features/F-004/wp-f-004-completion-acceptance.v1.0.json",
+      "commit_sha": "d0a97b8eb44da7e377675e8ad4e9ed38d687120d"
+    },
+    {
+      "work_package": "WP-F-005",
+      "path": "production/features/F-005/wp-f-005-completion-acceptance.v1.0.json",
+      "commit_sha": "92a6dc731436899f3e0f691b6bac9926d74089b9"
+    }
+  ],
+  "consumed_interfaces": [
+    "IF-02",
+    "IF-03",
+    "IF-04",
+    "IF-06"
+  ],
+  "verified_cases": [
+    {
+      "id": "M6-008",
+      "verdict": "PASS",
+      "scope": "owned_case"
+    },
+    {
+      "id": "M6-009",
+      "verdict": "PASS",
+      "scope": "owned_case"
+    }
+  ],
+  "receipt_path": "production/features/F-006/wp-f-006-receipt.v1.0.json",
+  "receipt_sha256": "a0fcc7df7e6976385c83e74dad8d384587757af1b311172e66e9a91a42c767d2",
+  "review_receipt_path": "evidence/m6/WP-F-006/review-receipt.v1.0.json",
+  "review_receipt_sha256": "24a6b701546f06da0443e395f6839a20a2264bd392c317ac32a8bfb984e75d1d",
+  "reviewer_conversation_id": "0168d954e48c29b4c8bccf2f3898d1db",
+  "processing_sha256": "7f8e2285fcc6946749869de792fcd319f951b3face0e56b9cf5b5fb3c7bc194e",
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "timestamp_utc": "2026-12-26T02:19:00Z"
+}

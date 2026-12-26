@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-006",
+  "milestone": "M6",
+  "slice_id": "M6P-F-006-01_02",
+  "covered_slices": [
+    "M6P-F-006-01-A",
+    "M6P-F-006-02-A"
+  ],
+  "work_id": "WP-F-006-A",
+  "review_id": "WP-F-006-B",
+  "integration_id": "WP-F-006-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m6_feature",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "92a6dc731436899f3e0f691b6bac9926d74089b9",
+  "predecessor_acceptances": [
+    {
+      "work_package": "WP-F-004",
+      "path": "production/features/F-004/wp-f-004-completion-acceptance.v1.0.json",
+      "sha256": "ac45a0b1a7d330d3fb8d982e84c92714a7ac6ba90f6aeb8ba4fcc84fa9362522"
+    },
+    {
+      "work_package": "WP-F-005",
+      "path": "production/features/F-005/wp-f-005-completion-acceptance.v1.0.json",
+      "sha256": "4af808f70b538bb9a41550d4135545e737046efa1abb5b497ca25732ff5233f4"
+    }
+  ],
+  "write_set": [
+    "production/features/F-006/"
+  ],
+  "review_write_set": [
+    "evidence/m6/WP-F-006/"
+  ],
+  "consumed_interfaces": [
+    "IF-02",
+    "IF-03",
+    "IF-04",
+    "IF-06"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "CARGO_NET_OFFLINE=true RUSTFLAGS=\"-D warnings\" cargo test --locked --manifest-path production/features/F-006/wf-processing-core/Cargo.toml",
+      "node production/features/F-006/verify-wp-f-006.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "production/features/F-006/wf-processing-core/Cargo.toml": "e86afff468f8cf428d6a4b37d3da7bbb7d513f761ad6cbfa35afb0b7b70c47be",
+      "production/features/F-006/wf-processing-core/Cargo.lock": "c68bc2a81a85b8f2aaebf2be6fa4f94d0fafd84d6d636265b6ed6579422e5ffd",
+      "production/features/F-006/wf-processing-core/src/lib.rs": "7175c55e31a0c638989c1902a1047610ceae7ca3c3a91fd3b7ea926d07648301",
+      "production/features/F-006/wf-processing-core/src/main.rs": "f7a40c8e510710d55e136d76706f543e13f11fb7f93227a0a9bf52144cb3140c",
+      "production/features/F-006/verify-wp-f-006.mjs": "d7590dbbe364805c501ee3ac44a07c5326605d0aee4aa7603b69478c87f5cf5a"
+    },
+    "processing_sha256": "7f8e2285fcc6946749869de792fcd319f951b3face0e56b9cf5b5fb3c7bc194e",
+    "sigkill_recovery_digests": {
+      "pre_reserve": "7fd631550777a71d9777adcd2582652a3622aa8b98d062972a5cca4380706be3",
+      "post_debit_pre_output": "a2614bf28f940ce65cbf34aa091846e92dc868e5af3269882b8a78bfd5d51281",
+      "post_output_pre_ack": "a2614bf28f940ce65cbf34aa091846e92dc868e5af3269882b8a78bfd5d51281"
+    }
+  },
+  "case_execution": {
+    "id": "M6-008",
+    "verdict": "PASS",
+    "scope": "owned_case"
+  },
+  "required_local_cases": [
+    {
+      "id": "M6-008",
+      "verdict": "PASS",
+      "owner": "WP-F-006",
+      "role": "owned_case"
+    },
+    {
+      "id": "M6-009",
+      "verdict": "PASS",
+      "owner": "WP-F-006",
+      "role": "owned_case"
+    }
+  ],
+  "runtime_report": {
+    "schema_version": "1.0",
+    "work_package": "WP-F-006",
+    "extractor_kw_fixture": 2,
+    "extractor_cycle_ms_fixture": 3000,
+    "smelter_kw_fixture": 0,
+    "smelter_cycle_ms_fixture": 20000,
+    "ineligible_wood_deposit_rejected": true,
+    "extractor_unpowered_and_underpowered_zero_output": true,
+    "extractor_active_disabled_and_faulted_zero_debit": true,
+    "extractor_exact_2999_plus_1ms_rate_boundary": true,
+    "extractor_powered_2kw_rate_exact": true,
+    "extractor_output_blocked_zero_debit": true,
+    "extractor_depletion_halts_exact": true,
+    "extractor_conserved": true,
+    "smelter_no_input_disabled_faulted_verified": true,
+    "smelter_pre_output_cancel_refund_verified": true,
+    "smelter_scheduler_20000ms_exact": true,
+    "smelter_iron_exact_4_ingots": true,
+    "smelter_copper_exact_4_ingots": true,
+    "smelter_duplicate_reserve_idempotent": true,
+    "smelter_stale_rev_discarded": true,
+    "smelter_replay_completion_blocked": true,
+    "smelter_refund_after_output_forbidden": true,
+    "smelter_refund_while_output_blocked_forbidden": true,
+    "smelter_output_blocked_then_flushed": true,
+    "smelter_conserved": true,
+    "wal_integrity_negative_controls_verified": true,
+    "all_seven_machine_states_verified": true,
+    "observed_states": [
+      "idle",
+      "running",
+      "no_input",
+      "output_blocked",
+      "no_power",
+      "disabled",
+      "faulted"
+    ],
+    "processing_sha256": "7f8e2285fcc6946749869de792fcd319f951b3face0e56b9cf5b5fb3c7bc194e"
+  },
+  "sigkill_crash_recovery": [
+    {
+      "boundary": "pre_reserve",
+      "killed_pid": 879430,
+      "signal": "SIGKILL",
+      "recovery": {
+        "boundary": "pre_reserve",
+        "frames_replayed": 0,
+        "torn_tail_discarded": 53,
+        "ore_in_buf": 4,
+        "ore_reserved": 0,
+        "coal_in_buf": 1,
+        "coal_reserved": 0,
+        "ingots_in_output": 0,
+        "completed_batches": 0,
+        "uncommitted_op_rejected": true,
+        "replay_duplicate_blocked": null,
+        "refund_after_output_forbidden": null,
+        "conserved_exact": true,
+        "smelter_sha256": "7fd631550777a71d9777adcd2582652a3622aa8b98d062972a5cca4380706be3"
+      }
+    },
+    {
+      "boundary": "post_debit_pre_output",
+      "killed_pid": 879432,
+      "signal": "SIGKILL",
+      "recovery": {
+        "boundary": "post_debit_pre_output",
+        "frames_replayed": 1,
+        "torn_tail_discarded": 0,
+        "ore_in_buf": 0,
+        "ore_reserved": 0,
+        "coal_in_buf": 0,
+        "coal_reserved": 0,
+        "ingots_in_output": 4,
+        "completed_batches": 1,
+        "uncommitted_op_rejected": null,
+        "replay_duplicate_blocked": true,
+        "refund_after_output_forbidden": true,
+        "conserved_exact": true,
+        "smelter_sha256": "a2614bf28f940ce65cbf34aa091846e92dc868e5af3269882b8a78bfd5d51281"
+      }
+    },
+    {
+      "boundary": "post_output_pre_ack",
+      "killed_pid": 879434,
+      "signal": "SIGKILL",
+      "recovery": {
+        "boundary": "post_output_pre_ack",
+        "frames_replayed": 2,
+        "torn_tail_discarded": 0,
+        "ore_in_buf": 0,
+        "ore_reserved": 0,
+        "coal_in_buf": 0,
+        "coal_reserved": 0,
+        "ingots_in_output": 4,
+        "completed_batches": 1,
+        "uncommitted_op_rejected": null,
+        "replay_duplicate_blocked": true,
+        "refund_after_output_forbidden": true,
+        "conserved_exact": true,
+        "smelter_sha256": "a2614bf28f940ce65cbf34aa091846e92dc868e5af3269882b8a78bfd5d51281"
+      }
+    }
+  ],
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "0168d954e48c29b4c8bccf2f3898d1db",
+    "review_receipt": "evidence/m6/WP-F-006/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 8
+}

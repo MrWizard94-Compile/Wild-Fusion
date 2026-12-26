@@ -1,0 +1,21 @@
+[package]
+name = "wf-processing-core"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "wf_processing_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "processing_cli"
+path = "src/main.rs"
+
+[dependencies]
+wf-architecture-contracts = { path = "../../../../architecture/wf-architecture-contracts" }
+wf-industry-core = { path = "../../../../prototypes/industry/wf-industry-core" }
+wf-power-core = { path = "../../../../prototypes/power/wf-power-core" }
+wf-persistence-core = { path = "../../../../prototypes/persistence/wf-persistence-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
