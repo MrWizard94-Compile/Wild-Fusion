@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-005",
+  "milestone": "M6",
+  "slice_id": "M6P-F-005-01_02",
+  "covered_slices": [
+    "M6P-F-005-01-A",
+    "M6P-F-005-02-A"
+  ],
+  "work_id": "WP-F-005-A",
+  "review_id": "WP-F-005-B",
+  "integration_id": "WP-F-005-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m6_feature",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "53d6944a5bd69c4a9450cc9c340e7a99e905dcb2",
+  "predecessor_acceptance": {
+    "work_package": "WP-F-004",
+    "path": "production/features/F-004/wp-f-004-completion-acceptance.v1.0.json",
+    "sha256": "ac45a0b1a7d330d3fb8d982e84c92714a7ac6ba90f6aeb8ba4fcc84fa9362522"
+  },
+  "write_set": [
+    "production/features/F-005/"
+  ],
+  "review_write_set": [
+    "evidence/m6/WP-F-005/"
+  ],
+  "consumed_interfaces": [
+    "IF-01",
+    "IF-02",
+    "IF-05",
+    "IF-06",
+    "IF-08"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "CARGO_NET_OFFLINE=true RUSTFLAGS=\"-D warnings\" cargo test --locked --manifest-path production/features/F-005/wf-construction-core/Cargo.toml",
+      "node production/features/F-005/verify-wp-f-005.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "production/features/F-005/wf-construction-core/Cargo.toml": "e6316dd4ea5c9abf3d50799e9c3414420ddaa3382b7bda457f19a529088dcfb5",
+      "production/features/F-005/wf-construction-core/Cargo.lock": "4015ab25f583d7ef4e54c30423e58e954885c4eb770340d9bcb6c40b1f172889",
+      "production/features/F-005/wf-construction-core/src/lib.rs": "af84d3ac4b46e05d75e856594c7b68517425b42c9a166d87d6cd3946ffd2d070",
+      "production/features/F-005/wf-construction-core/src/main.rs": "b559ffbe2a1cea1ffca14ddfe8b0e57d0e4728e1f47adcf7009102a4bd9e66f7",
+      "production/features/F-005/verify-wp-f-005.mjs": "567daf78e352d799e45f7888b648c8af84ea9d4448b1d4cb561ee00ba3c8b36b"
+    },
+    "world_sha256": "b9707b0ebf2a186154d6b0e18fc29c08b8f8bd7c5c00012e2732508a40b35def"
+  },
+  "case_execution": {
+    "id": "M6-007",
+    "verdict": "PASS",
+    "scope": "owned_case"
+  },
+  "required_local_cases": [
+    {
+      "id": "M6-007",
+      "verdict": "PASS",
+      "owner": "WP-F-005",
+      "role": "owned_case"
+    },
+    {
+      "id": "RC-R-115",
+      "verdict": "PASS",
+      "owner": "WP-F-005",
+      "scope": "M6 starter construction only; later snap/support/blueprint categories verified under M7",
+      "full_clause_completion_phase": "M7"
+    }
+  ],
+  "runtime_report": {
+    "schema_version": "1.0",
+    "work_package": "WP-F-005",
+    "m6_build_catalog_count": 12,
+    "valid_foundation_placed": true,
+    "duplicate_request_idempotent_single_entity_and_cost": true,
+    "idempotency_conflict_rejected": true,
+    "snap_mode_idempotency_conflict_rejected": true,
+    "yaw_rotated_workbench_placed_on_foundation": true,
+    "yaw_rotated_overlap_rejected": true,
+    "out_of_range_rejected": true,
+    "permission_denied_rejected": true,
+    "off_grid_snap_rejected": true,
+    "unsupported_floating_placement_rejected": true,
+    "requires_support_ground_placement_rejected": true,
+    "m7_features_rejected_count": 4,
+    "blueprint_valid_roundtrip_passed": true,
+    "blueprint_digest_mismatch_rejected": true,
+    "blueprint_entity_tamper_rejected": true,
+    "dismantle_foundation_with_dependent_blocked": true,
+    "dismantle_workbench_exact_refund_and_contents_preserved": true,
+    "repeat_dismantle_rejected_no_duplicate_refund": true,
+    "dismantle_foundation_exact_refund": true,
+    "final_wood_conserved": 30,
+    "final_stone_conserved": 20,
+    "final_scrap_conserved": 10,
+    "final_iron_ore_preserved_from_contents_and_res": 5,
+    "world_sha256": "b9707b0ebf2a186154d6b0e18fc29c08b8f8bd7c5c00012e2732508a40b35def"
+  },
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "9686853f38fd54fcc4587e0cc27a652e",
+    "review_receipt": "evidence/m6/WP-F-005/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 8
+}

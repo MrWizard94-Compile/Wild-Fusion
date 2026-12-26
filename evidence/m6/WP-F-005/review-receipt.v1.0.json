@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-005",
+  "milestone": "M6",
+  "slice_id": "M6P-F-005-01_02",
+  "covered_review_ids": [
+    "M6P-F-005-01-B",
+    "M6P-F-005-02-B"
+  ],
+  "review_id": "WP-F-005-B",
+  "integration_id": "WP-F-005-C",
+  "reviewer_conversation_id": "9686853f38fd54fcc4587e0cc27a652e",
+  "prior_rejected_review_conversation_id": "4d5e2d83d845abed3ed595aa506421ae",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-26T01:59:45Z",
+  "pre_bind_candidate_sha256": {
+    "production/features/F-005/verify-wp-f-005.mjs": "567daf78e352d799e45f7888b648c8af84ea9d4448b1d4cb561ee00ba3c8b36b",
+    "production/features/F-005/wp-f-005-receipt.v1.0.json": "e75c065663c2d1ccfb57aa1445416e22a682a68690b86695515d0ffe2e2660ca",
+    "production/features/F-005/wf-construction-core/Cargo.toml": "e6316dd4ea5c9abf3d50799e9c3414420ddaa3382b7bda457f19a529088dcfb5",
+    "production/features/F-005/wf-construction-core/Cargo.lock": "4015ab25f583d7ef4e54c30423e58e954885c4eb770340d9bcb6c40b1f172889",
+    "production/features/F-005/wf-construction-core/src/lib.rs": "af84d3ac4b46e05d75e856594c7b68517425b42c9a166d87d6cd3946ffd2d070",
+    "production/features/F-005/wf-construction-core/src/main.rs": "b559ffbe2a1cea1ffca14ddfe8b0e57d0e4728e1f47adcf7009102a4bd9e66f7"
+  },
+  "raw_verifier_output_file": "evidence/m6/WP-F-005/verifier-output.json",
+  "raw_verifier_output_sha256": "bc9543dc9f20e5e68a79cb53532cecb4d4c74686ccfdb1930a51edbfa8d28c02",
+  "summary": "Independent read-only re-audit verified all prior blocking and secondary findings resolved (shared compute_blueprint_digest with non-vacuous valid roundtrip + digest/entity tamper rejection, strictly discriminating yaw-90 overlap at (100000,101000), BuildDef.requires_support enforced on bare ground, snap_mode bound in place_fp), 6/6 pre-bind hashes matched, 0 forbidden tokens/floats, exact 12 M6 builds, D-17 HYBRID snap, 4 M7 rejections, exact refund + 5 iron_ore preservation, world_sha256 b9707b0ebf2a186154d6b0e18fc29c08b8f8bd7c5c00012e2732508a40b35def, 8/8 negative controls PASS, and SCHEMA_VALID.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed — Independent Re-Audit of Milestone M6 WP-F-005 completed with 0 blocking defects. All prior audit 4d5e2d83d845abed3ed595aa506421ae findings resolved, 6/6 hashes verified, M6-007 + RC-R-115 M6 bounded PASS, world_sha256 b9707b0ebf2a186154d6b0e18fc29c08b8f8bd7c5c00012e2732508a40b35def, 8/8 negative controls PASS, SCHEMA_VALID. Reviewer: 9686853f38fd54fcc4587e0cc27a652e."
+}
