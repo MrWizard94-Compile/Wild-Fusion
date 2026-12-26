@@ -1,0 +1,21 @@
+{
+  "tool": "verify-wp-f-003.mjs",
+  "status": "PASS",
+  "mode": "verify_only",
+  "receipt_rel": "production/features/F-003/wp-f-003-receipt.v1.0.json",
+  "receipt_sha256": "a1ba450525f1c6a7ba918e21c80a3f4b875fe06916040a4fa3a74e399b4df48f",
+  "world_sha256": "88e7710e1da6b632a0d36e53e942c2e6419b2838e3822e94a88b6fa04cf5e41e",
+  "negative_controls_passed": 8,
+  "adapter_summary": {
+    "work_package": "WP-F-003",
+    "slice_id": "M6P-F-003-01_02",
+    "status": "self_tested_candidate",
+    "verified_reviewer": null,
+    "input_hashes_checked": 5,
+    "mandatory_cases_verified": [
+      "M6-004",
+      "M6-029",
+      "M6-003"
+    ]
+  }
+}

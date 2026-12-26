@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-003",
+  "milestone": "M6",
+  "slice_id": "M6P-F-003-01_02",
+  "covered_slices": [
+    "M6P-F-003-01-A",
+    "M6P-F-003-02-A"
+  ],
+  "work_id": "WP-F-003-A",
+  "review_id": "WP-F-003-B",
+  "integration_id": "WP-F-003-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m6_feature",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "ffde70fd6d3c1bba48a2b6ceedfa237ba548a09c",
+  "predecessor_acceptance": {
+    "work_package": "WP-F-001",
+    "path": "production/features/F-001/wp-f-001-completion-acceptance.v1.0.json",
+    "sha256": "56346463c75f02fc2a18e1f9e65317483ddb848657cf815be488a8270a7770d2"
+  },
+  "write_set": [
+    "production/features/F-003/"
+  ],
+  "review_write_set": [
+    "evidence/m6/WP-F-003/"
+  ],
+  "consumed_interfaces": [
+    "IF-01",
+    "IF-02",
+    "IF-05",
+    "IF-06"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "CARGO_NET_OFFLINE=true RUSTFLAGS=\"-D warnings\" cargo test --locked --manifest-path production/features/F-003/wf-gathering-core/Cargo.toml",
+      "node production/features/F-003/verify-wp-f-003.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "production/features/F-003/wf-gathering-core/Cargo.toml": "48bcf6ffb8899f644cedcf1b9196b336797cd7b40bb7d58ef89f7480220086e1",
+      "production/features/F-003/wf-gathering-core/Cargo.lock": "456d20c9466d914d9158838f82d38015fff10233e4a58ba213c6ef705b44d092",
+      "production/features/F-003/wf-gathering-core/src/lib.rs": "e4d6e581aee4edecfe0479a7c402420e6e370e1f5f6bb34abf76c240aabae421",
+      "production/features/F-003/wf-gathering-core/src/main.rs": "92e52181f577504759e9b41813bf1a0067ed09c12a926dfd5912257bae80b16c",
+      "production/features/F-003/verify-wp-f-003.mjs": "2c5fc88e5d4538186d16b742f7882244d19b5a3e384553601b3738d2cede68ba"
+    },
+    "world_sha256": "88e7710e1da6b632a0d36e53e942c2e6419b2838e3822e94a88b6fa04cf5e41e"
+  },
+  "case_execution": {
+    "id": "M6-004",
+    "verdict": "PASS",
+    "scope": "owned_case"
+  },
+  "required_local_cases": [
+    {
+      "id": "M6-004",
+      "verdict": "PASS",
+      "owner": "WP-F-003",
+      "role": "owned_case"
+    },
+    {
+      "id": "M6-029",
+      "verdict": "PASS",
+      "owner": "WP-F-002",
+      "role": "hand_gather_fallback_rerun"
+    },
+    {
+      "id": "M6-003",
+      "verdict": "PASS",
+      "owner": "WP-F-010",
+      "role": "source_discovery_depletion_hook"
+    }
+  ],
+  "runtime_report": {
+    "schema_version": "1.0",
+    "work_package": "WP-F-003",
+    "m6_deposit_types_registered": 6,
+    "m7_out_of_scope_deposits_rejected": 4,
+    "all_six_resources_gathered": true,
+    "final_node_race_winner_accepted": true,
+    "final_node_race_loser_depleted": true,
+    "final_node_remaining_after_race": 0,
+    "idempotent_retry_exact": true,
+    "unauthorized_gather_denied": true,
+    "out_of_range_gather_denied": true,
+    "zero_condition_tool_denied_hand_succeeded": true,
+    "reserve_renewal_rejected": true,
+    "all_six_resources_strictly_conserved": true,
+    "discovered_resources_count": 6,
+    "reload_preserves_depletion_bit_exact": true,
+    "world_sha256": "88e7710e1da6b632a0d36e53e942c2e6419b2838e3822e94a88b6fa04cf5e41e"
+  },
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "3b219b786acba87aa8afd25a42dbd3a6",
+    "review_receipt": "evidence/m6/WP-F-003/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 8
+}

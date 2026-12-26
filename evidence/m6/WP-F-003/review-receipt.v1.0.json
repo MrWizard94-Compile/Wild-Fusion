@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-003",
+  "milestone": "M6",
+  "slice_id": "M6P-F-003-01_02",
+  "covered_review_ids": [
+    "M6P-F-003-01-B",
+    "M6P-F-003-02-B"
+  ],
+  "review_id": "WP-F-003-B",
+  "integration_id": "WP-F-003-C",
+  "reviewer_conversation_id": "3b219b786acba87aa8afd25a42dbd3a6",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-26T01:24:45Z",
+  "pre_bind_candidate_sha256": {
+    "production/features/F-003/verify-wp-f-003.mjs": "2c5fc88e5d4538186d16b742f7882244d19b5a3e384553601b3738d2cede68ba",
+    "production/features/F-003/wp-f-003-receipt.v1.0.json": "a1ba450525f1c6a7ba918e21c80a3f4b875fe06916040a4fa3a74e399b4df48f",
+    "production/features/F-003/wf-gathering-core/Cargo.toml": "48bcf6ffb8899f644cedcf1b9196b336797cd7b40bb7d58ef89f7480220086e1",
+    "production/features/F-003/wf-gathering-core/Cargo.lock": "456d20c9466d914d9158838f82d38015fff10233e4a58ba213c6ef705b44d092",
+    "production/features/F-003/wf-gathering-core/src/lib.rs": "e4d6e581aee4edecfe0479a7c402420e6e370e1f5f6bb34abf76c240aabae421",
+    "production/features/F-003/wf-gathering-core/src/main.rs": "92e52181f577504759e9b41813bf1a0067ed09c12a926dfd5912257bae80b16c"
+  },
+  "raw_verifier_output_file": "evidence/m6/WP-F-003/verifier-output.json",
+  "raw_verifier_output_sha256": "af7e02d8a60dc222f3261fa4b0a8496eb2f5f617270231b8088ec8d78757c201",
+  "summary": "Independent read-only audit verified 6/6 pre-bind hashes, 0 forbidden tokens/floats, exact 6 finite M6 starter deposits, 4/4 M7 deposits & reserve renewal rejected, simultaneous final-node contention (1 winner, 1 DepositDepleted, 0 remaining, exact conservation), hand-gather fallback, bit-exact reload preserving depletion, 8/8 negative controls PASS, and SCHEMA_VALID.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed — Independent read-only audit of Milestone M6 WP-F-003 completed with 0 blocking defects. 6/6 hashes verified, M6-004 + M6-029 + M6-003 PASS, world_sha256 88e7710e1da6b632a0d36e53e942c2e6419b2838e3822e94a88b6fa04cf5e41e, 8/8 negative controls PASS, SCHEMA_VALID. Reviewer: 3b219b786acba87aa8afd25a42dbd3a6."
+}
