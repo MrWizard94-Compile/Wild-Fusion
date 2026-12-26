@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-004",
+  "milestone": "M6",
+  "slice_id": "M6P-F-004-01_02",
+  "covered_slices": [
+    "M6P-F-004-01-A",
+    "M6P-F-004-02-A"
+  ],
+  "work_id": "WP-F-004-A",
+  "review_id": "WP-F-004-B",
+  "integration_id": "WP-F-004-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m6_feature",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "d41bb1fc4cce3d399ffb763af34550915d0d8ac3",
+  "predecessor_acceptance": {
+    "work_package": "WP-F-003",
+    "path": "production/features/F-003/wp-f-003-completion-acceptance.v1.0.json",
+    "sha256": "8f9b4d71f32e7277d51d6b8f524345a042953e6b35cf14973ccaa0578ad5a042"
+  },
+  "write_set": [
+    "production/features/F-004/"
+  ],
+  "review_write_set": [
+    "evidence/m6/WP-F-004/"
+  ],
+  "consumed_interfaces": [
+    "IF-01",
+    "IF-02",
+    "IF-06",
+    "IF-08"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "CARGO_NET_OFFLINE=true RUSTFLAGS=\"-D warnings\" cargo test --locked --manifest-path production/features/F-004/wf-inventory-core/Cargo.toml",
+      "node production/features/F-004/verify-wp-f-004.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "production/features/F-004/wf-inventory-core/Cargo.toml": "7921c253e3d469e6f0217341331e14ff05e31f794c14e293a97d27cdf27798fe",
+      "production/features/F-004/wf-inventory-core/Cargo.lock": "c94216b360dd661e6c88c416d01b4338818ddc6ce29fd2c3373c908822cdb1a4",
+      "production/features/F-004/wf-inventory-core/src/lib.rs": "80ae782c2c8e56d213ea25d38a0c3bf1b6819b3ba6fc6d83049476aad9a1f0a2",
+      "production/features/F-004/wf-inventory-core/src/main.rs": "497ce283ab16660cae2bd318d6f2761929fc2ac296b32fcfb5518a489f5b764f",
+      "production/features/F-004/verify-wp-f-004.mjs": "472d2b71353cd1885c6a31adb67214589e392c94ce496e5a52b6e221d67571b6"
+    },
+    "ledger_sha256": "5444b4aee2b2d0d0d3dde56636e0dfef70acd9baa8ee2109be2f9478a62230c0"
+  },
+  "case_execution": {
+    "id": "M6-005",
+    "verdict": "PASS",
+    "scope": "owned_case"
+  },
+  "required_local_cases": [
+    {
+      "id": "M6-005",
+      "verdict": "PASS",
+      "owner": "WP-F-004",
+      "role": "owned_case"
+    },
+    {
+      "id": "M6-006",
+      "verdict": "PASS",
+      "owner": "WP-F-004",
+      "role": "owned_case"
+    },
+    {
+      "id": "M6-026",
+      "verdict": "PASS",
+      "owner": "WP-301",
+      "role": "m6_10000_op_conservation_rerun"
+    },
+    {
+      "id": "RC-R-154",
+      "verdict": "PASS",
+      "owner": "WP-F-004",
+      "scope": "M6 exact starter catalog and canonical wood alias; later resource/manufacturing classes verified M7",
+      "full_clause_completion_phase": "M7"
+    }
+  ],
+  "runtime_report": {
+    "schema_version": "1.0",
+    "work_package": "WP-F-004",
+    "m6_item_count": 12,
+    "m6_recipe_count": 7,
+    "canonical_wood_alias_resolved": true,
+    "alias_collision_rejected": true,
+    "wrong_resource_class_rejected": true,
+    "unapproved_m7_items_rejected": 4,
+    "last_item_race_single_winner": true,
+    "last_item_replay_idempotent": true,
+    "invalid_recipe_denied_unchanged": true,
+    "wrong_station_denied_unchanged": true,
+    "insufficient_inputs_denied_unchanged": true,
+    "full_output_buffer_blocked_unchanged": true,
+    "bootstrap_craft_chain_completed": true,
+    "m6_026_seeded_ops_executed": 10000,
+    "m6_026_duplicate_replays_injected": 495,
+    "m6_026_illegal_quantities_rejected": 475,
+    "m6_026_zero_imbalance_conserved": true,
+    "ledger_sha256": "5444b4aee2b2d0d0d3dde56636e0dfef70acd9baa8ee2109be2f9478a62230c0"
+  },
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "7ff09e504c85bd5f0bf2adf10b3c86f0",
+    "review_receipt": "evidence/m6/WP-F-004/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 8
+}

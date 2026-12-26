@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-004",
+  "milestone": "M6",
+  "slice_id": "M6P-F-004-01_02",
+  "covered_review_ids": [
+    "M6P-F-004-01-B",
+    "M6P-F-004-02-B"
+  ],
+  "review_id": "WP-F-004-B",
+  "integration_id": "WP-F-004-C",
+  "reviewer_conversation_id": "7ff09e504c85bd5f0bf2adf10b3c86f0",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-26T01:37:10Z",
+  "pre_bind_candidate_sha256": {
+    "production/features/F-004/verify-wp-f-004.mjs": "472d2b71353cd1885c6a31adb67214589e392c94ce496e5a52b6e221d67571b6",
+    "production/features/F-004/wp-f-004-receipt.v1.0.json": "846b6fbca5b70a9aefaf42e238907f39285d33e0b8344fcdabee400a7dd1f585",
+    "production/features/F-004/wf-inventory-core/Cargo.toml": "7921c253e3d469e6f0217341331e14ff05e31f794c14e293a97d27cdf27798fe",
+    "production/features/F-004/wf-inventory-core/Cargo.lock": "c94216b360dd661e6c88c416d01b4338818ddc6ce29fd2c3373c908822cdb1a4",
+    "production/features/F-004/wf-inventory-core/src/lib.rs": "80ae782c2c8e56d213ea25d38a0c3bf1b6819b3ba6fc6d83049476aad9a1f0a2",
+    "production/features/F-004/wf-inventory-core/src/main.rs": "497ce283ab16660cae2bd318d6f2761929fc2ac296b32fcfb5518a489f5b764f"
+  },
+  "raw_verifier_output_file": "evidence/m6/WP-F-004/verifier-output.json",
+  "raw_verifier_output_sha256": "e97d2771701475578e7f575d451e93668fb83546ebd53eb60dab7df813b322dd",
+  "summary": "Independent read-only audit verified 6/6 pre-bind hashes, 0 forbidden tokens/floats, RC-R-154 M6 bounded (12 exact items, 7 recipes, timber->wood alias, 4 M7 items rejected, M7 open), M6-005 last-item race + replay idempotency, M6-006 bootstrap craft + denials unchanged, M6-026 10,000-op zero-imbalance conservation (495 replays, 475 illegal qty rejected), 8/8 negative controls PASS, and SCHEMA_VALID.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed — Independent read-only audit of Milestone M6 WP-F-004 completed with 0 blocking defects. 6/6 hashes verified, M6-005 + M6-006 + M6-026 + RC-R-154 M6 bounded PASS, ledger_sha256 5444b4aee2b2d0d0d3dde56636e0dfef70acd9baa8ee2109be2f9478a62230c0, 8/8 negative controls PASS, SCHEMA_VALID. Reviewer: 7ff09e504c85bd5f0bf2adf10b3c86f0."
+}
