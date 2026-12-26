@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-002",
+  "milestone": "M6",
+  "decision_id": "D-14",
+  "decision_contract_sha256": "3c99a08ca76781672b931a2e4b45b1abca7b38d0dcd311b5a86b631a11f91292",
+  "status": "candidate_m6_evidence_for_G_M6_lock",
+  "planning_contract_mutated": false,
+  "weights": {
+    "C01_pacing": 50,
+    "C02_clarity": 30,
+    "C03_depth": 20
+  },
+  "candidates": [
+    {
+      "family": "HS",
+      "label": "Health + Stamina (with tool condition & recoverable death container)",
+      "hard_gates": {
+        "H01_health_and_stamina_retained": true,
+        "H02_no_mandatory_maintenance_grind_or_unreachable_objective": true
+      },
+      "hard_gates_pass": true,
+      "scores_0_to_100": {
+        "C01_pacing": 94,
+        "C02_clarity": 96,
+        "C03_depth": 80
+      },
+      "weighted_score": 91.8,
+      "evidence_notes": "Zero mandatory hydration/hunger maintenance interruption during 15m/30m factory bootstrap; health+stamina clearly readable on HUD; tool condition 100->0 preserves hand-gather fallback."
+    },
+    {
+      "family": "HSH",
+      "label": "Health + Stamina + Hydration",
+      "hard_gates": {
+        "H01_health_and_stamina_retained": true,
+        "H02_no_mandatory_maintenance_grind_or_unreachable_objective": true
+      },
+      "hard_gates_pass": true,
+      "scores_0_to_100": {
+        "C01_pacing": 72,
+        "C02_clarity": 78,
+        "C03_depth": 88
+      },
+      "weighted_score": 77.0,
+      "evidence_notes": "Adds periodic water-source detour during M6 starter loop where industrial fluid/water deposits are explicitly deferred to M7."
+    },
+    {
+      "family": "SIMPLER",
+      "label": "Health only (no stamina)",
+      "hard_gates": {
+        "H01_health_and_stamina_retained": false,
+        "H02_no_mandatory_maintenance_grind_or_unreachable_objective": true
+      },
+      "hard_gates_pass": false,
+      "scores_0_to_100": {
+        "C01_pacing": 80,
+        "C02_clarity": 92,
+        "C03_depth": 45
+      },
+      "weighted_score": 76.6,
+      "evidence_notes": "Disqualified by hard-gate predicate H01 (drops required stamina)."
+    }
+  ],
+  "recommended_family": "HS",
+  "margin_over_runner_up": 14.8,
+  "limitations": "Evaluated via deterministic runtime execution and M6 catalog constraints; no human participant satisfaction claims inferred."
+}

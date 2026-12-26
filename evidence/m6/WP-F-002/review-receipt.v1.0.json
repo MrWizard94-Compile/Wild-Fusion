@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-002",
+  "milestone": "M6",
+  "slice_id": "M6P-F-002-01_02",
+  "covered_review_ids": [
+    "M6P-F-002-01-B",
+    "M6P-F-002-02-B"
+  ],
+  "review_id": "WP-F-002-B",
+  "integration_id": "WP-F-002-C",
+  "reviewer_conversation_id": "fd34ed75591e64a0a37a2a2bcd25b61d",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-26T01:21:20Z",
+  "pre_bind_candidate_sha256": {
+    "production/features/F-002/verify-wp-f-002.mjs": "de1b73b7c7a441d262b37814ac2d4a43c02bae8b27d04b23470f0e4c43afc843",
+    "production/features/F-002/wp-f-002-receipt.v1.0.json": "a75b96d7f8263a7397cfbb288ccc25865fc31c1acc2ddbbd14d09947f6035c23",
+    "production/features/F-002/d14-survival-comparator.v1.0.json": "51494d3ba72e16a89bd91cf5736453b9196a78ccfd83f4411ea6043235de398e",
+    "production/features/F-002/wf-survival-core/Cargo.toml": "10aff779f734e62191674815c4ffae673a3516f190717f1a5664539e2907413f",
+    "production/features/F-002/wf-survival-core/Cargo.lock": "4093c8f4899ff01e5dd94cb1c2b76da441c290d3f78f96a7c3fe382abd016e7f",
+    "production/features/F-002/wf-survival-core/src/lib.rs": "ffe8660dfc54bca8b0f5bb1f6935c07ba5502d672a5224d4e62c390a9a468b30",
+    "production/features/F-002/wf-survival-core/src/main.rs": "00a5a1e2fde0547cc314fb2cc0f9bcecfc1a510f918b31e35de48e4d98295912"
+  },
+  "raw_verifier_output_file": "evidence/m6/WP-F-002/verifier-output.json",
+  "raw_verifier_output_sha256": "eda2934c49563efcd491535774cf6bd6bb63e75a64ef4a4fa2b4afefe8d44760",
+  "summary": "Independent read-only audit verified 7/7 pre-bind hashes, 0 forbidden tokens/floats, M6-029 (100 tool uses -> 0, hand fallback, exact 2-scrap repair, idempotent retries), M6-018 (death during transfer escrow + disconnect + single recovery container + 200/200 iron ore conserved + zero duplicate claim), D-14 comparator (HS 91.8 vs HSH 77.0, SIMPLER fails H01), 8/8 negative controls PASS, and SCHEMA_VALID.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed — Independent read-only audit of Milestone M6 WP-F-002 completed with 0 blocking defects. 7/7 hashes verified, M6-018 + M6-029 + M6-002 + D-14 comparator PASS, state_sha256 40e6f575831dcfe11409a1848aa77ab65f99db456dc4e3cf156552789b56eec6, 8/8 negative controls PASS, SCHEMA_VALID. Reviewer: fd34ed75591e64a0a37a2a2bcd25b61d."
+}

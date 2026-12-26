@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-002",
+  "milestone": "M6",
+  "slice_id": "M6P-F-002-01_02",
+  "covered_slices": [
+    "M6P-F-002-01-A",
+    "M6P-F-002-02-A"
+  ],
+  "work_id": "WP-F-002-A",
+  "review_id": "WP-F-002-B",
+  "integration_id": "WP-F-002-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m6_feature",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "62deecadacdbda5e537873ab6b25cb83d8f2d62e",
+  "predecessor_acceptance": {
+    "work_package": "WP-F-001",
+    "path": "production/features/F-001/wp-f-001-completion-acceptance.v1.0.json",
+    "sha256": "56346463c75f02fc2a18e1f9e65317483ddb848657cf815be488a8270a7770d2"
+  },
+  "write_set": [
+    "production/features/F-002/"
+  ],
+  "review_write_set": [
+    "evidence/m6/WP-F-002/"
+  ],
+  "consumed_interfaces": [
+    "IF-01",
+    "IF-06",
+    "IF-08"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "CARGO_NET_OFFLINE=true RUSTFLAGS=\"-D warnings\" cargo test --locked --manifest-path production/features/F-002/wf-survival-core/Cargo.toml",
+      "node production/features/F-002/verify-wp-f-002.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "production/features/F-002/wf-survival-core/Cargo.toml": "10aff779f734e62191674815c4ffae673a3516f190717f1a5664539e2907413f",
+      "production/features/F-002/wf-survival-core/Cargo.lock": "4093c8f4899ff01e5dd94cb1c2b76da441c290d3f78f96a7c3fe382abd016e7f",
+      "production/features/F-002/wf-survival-core/src/lib.rs": "ffe8660dfc54bca8b0f5bb1f6935c07ba5502d672a5224d4e62c390a9a468b30",
+      "production/features/F-002/wf-survival-core/src/main.rs": "00a5a1e2fde0547cc314fb2cc0f9bcecfc1a510f918b31e35de48e4d98295912",
+      "production/features/F-002/d14-survival-comparator.v1.0.json": "51494d3ba72e16a89bd91cf5736453b9196a78ccfd83f4411ea6043235de398e",
+      "production/features/F-002/verify-wp-f-002.mjs": "de1b73b7c7a441d262b37814ac2d4a43c02bae8b27d04b23470f0e4c43afc843"
+    },
+    "state_sha256": "40e6f575831dcfe11409a1848aa77ab65f99db456dc4e3cf156552789b56eec6"
+  },
+  "case_execution": {
+    "id": "M6-018",
+    "verdict": "PASS",
+    "scope": "owned_case"
+  },
+  "required_local_cases": [
+    {
+      "id": "M6-018",
+      "verdict": "PASS",
+      "owner": "WP-F-002",
+      "role": "owned_case"
+    },
+    {
+      "id": "M6-029",
+      "verdict": "PASS",
+      "owner": "WP-F-002",
+      "role": "owned_case"
+    },
+    {
+      "id": "M6-002",
+      "verdict": "PASS",
+      "owner": "WP-F-001",
+      "role": "survival_bounds_rerun"
+    }
+  ],
+  "d14_evidence": {
+    "recommended_family": "HS",
+    "margin_over_runner_up": 14.8
+  },
+  "runtime_report": {
+    "schema_version": "1.0",
+    "work_package": "WP-F-002",
+    "committed_tool_uses": 100,
+    "tool_condition_after_100": 0,
+    "invalid_retry_zero_debit": true,
+    "duplicate_gather_idempotent": true,
+    "zero_condition_tool_blocked": true,
+    "hand_gather_fallback_succeeded": true,
+    "repair_insufficient_scrap_denied": true,
+    "repair_exact_scrap_consumed": 2,
+    "tool_condition_after_repair": 100,
+    "duplicate_repair_blocked": true,
+    "unapproved_hunger_hydration_denied": true,
+    "permanent_skill_tree_denied": true,
+    "permanent_wipe_denied": true,
+    "death_during_transfer_conserved_before": 200,
+    "death_during_transfer_conserved_after": 200,
+    "duplicate_recovery_spawn_single_container": true,
+    "disconnected_claim_denied": true,
+    "unauthorized_claim_denied": true,
+    "recovery_claim_once_succeeded": true,
+    "second_recovery_claim_denied": true,
+    "final_iron_ore_owned_by_player": 200,
+    "starter_tool_retained_after_death": true,
+    "state_sha256": "40e6f575831dcfe11409a1848aa77ab65f99db456dc4e3cf156552789b56eec6"
+  },
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "fd34ed75591e64a0a37a2a2bcd25b61d",
+    "review_receipt": "evidence/m6/WP-F-002/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 8
+}
