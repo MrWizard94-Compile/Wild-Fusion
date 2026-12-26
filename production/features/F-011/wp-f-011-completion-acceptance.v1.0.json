@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-011",
+  "milestone": "M6",
+  "role": "engineer",
+  "status": "accepted",
+  "covered_packets": [
+    "M6P-F-011-01-A",
+    "M6P-F-011-01-B",
+    "M6P-F-011-01-C",
+    "M6P-F-011-02-A",
+    "M6P-F-011-02-B",
+    "M6P-F-011-02-C"
+  ],
+  "predecessor_acceptances": [
+    {
+      "work_package": "WP-F-004",
+      "path": "production/features/F-004/wp-f-004-completion-acceptance.v1.0.json",
+      "commit_sha": "d0a97b8e"
+    },
+    {
+      "work_package": "WP-F-005",
+      "path": "production/features/F-005/wp-f-005-completion-acceptance.v1.0.json",
+      "commit_sha": "92a6dc73"
+    }
+  ],
+  "consumed_interfaces": [
+    "IF-01",
+    "IF-06",
+    "IF-07",
+    "IF-08"
+  ],
+  "verified_cases": [
+    {
+      "id": "M6-015",
+      "verdict": "PASS",
+      "scope": "owned_case"
+    },
+    {
+      "id": "M6-016",
+      "verdict": "PASS",
+      "scope": "owned_case"
+    },
+    {
+      "id": "M6-019",
+      "verdict": "PASS",
+      "scope": "owned_case"
+    },
+    {
+      "id": "M6-020",
+      "verdict": "PASS",
+      "scope": "m6_rerun"
+    },
+    {
+      "id": "M6-026",
+      "verdict": "PASS",
+      "scope": "m6_integration_rerun"
+    }
+  ],
+  "receipt_path": "production/features/F-011/wp-f-011-receipt.v1.0.json",
+  "receipt_sha256": "8425aef5652f934ab62e3459c80a3b12fcbc934deeb152ecd9773bdf57fbf36c",
+  "review_receipt_path": "evidence/m6/WP-F-011/review-receipt.v1.0.json",
+  "review_receipt_sha256": "2ede476f3817053ac6911355d70e3dfd341b2d92ca37ced19631d6dcf9c7fa8c",
+  "reviewer_conversation_id": "56055a167a873ac82af38bb764c886d6",
+  "deterministic_digests": {
+    "core_digest_sha256": "7abd84133319649fb0a986cee288518c3c32ec7df6d565d6481ff8f28ae698f7",
+    "m6_026_stress_sha256": "2fa624b90aa0bb4aa498fe7d159a82d1d7c307fad61c797daab0ee8923b7d300",
+    "m6_015_converged_world_sha256": "66700477514e661141b1a0f12eab0afb0f3bc9aaad387be2978b9723b4fe04c8",
+    "m6_016_converged_world_sha256": "67e426a8e237ea151358293626e0c06dbb81ec0ba0c56a25ff35259f43ddd4c9",
+    "m6_019_final_world_sha256": "6cac2371e443399f295d140e42c676908056a97e4c68ac7fa6998f5f0525864e"
+  },
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "timestamp_utc": "2026-12-26T07:37:30Z"
+}

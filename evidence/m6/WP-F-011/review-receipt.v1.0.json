@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-011",
+  "milestone": "M6",
+  "slice_id": "M6P-F-011-01_02",
+  "covered_review_ids": [
+    "M6P-F-011-01-B",
+    "M6P-F-011-02-B"
+  ],
+  "review_id": "WP-F-011-B",
+  "integration_id": "WP-F-011-C",
+  "reviewer_conversation_id": "56055a167a873ac82af38bb764c886d6",
+  "prior_rejected_review_conversation_id": "b6d3030cd52266c203fee523a6378e9f",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-26T07:34:00Z",
+  "pre_bind_candidate_sha256": {
+    "production/features/F-011/wf-multiplayer-core/Cargo.toml": "df0b2016265367e3f9802367c749d37aefc4e75abd9bed6317855121475bb246",
+    "production/features/F-011/wf-multiplayer-core/Cargo.lock": "3af201a5b83473564b43979e4736790b61546d7fc0c2347591227ff82e04107e",
+    "production/features/F-011/wf-multiplayer-core/src/lib.rs": "91b8ebe21dcc18eba27555b1b6fbb11be5bd8ebf9ffb7d25b93dc63f7a3bf068",
+    "production/features/F-011/wf-multiplayer-core/src/main.rs": "dcd51ba36aff4ad6c726dff3556214def0f080c21e5e2d58ba132c13a2bc01b7",
+    "production/features/F-011/wf-multiplayer-net/Cargo.toml": "90bbd9bfc0bbbc332cc7238f0da5d3798e9a744c3fe8ebc88cc801e4787cef5c",
+    "production/features/F-011/wf-multiplayer-net/Cargo.lock": "0292071d1cfa2a76427f5a389351f2cefde646d441d25e41097a926576502d18",
+    "production/features/F-011/wf-multiplayer-net/src/lib.rs": "bea0777ddaf823634fd89d5ebfea702f93de1a7582ee72ea01fef80c167e346e",
+    "production/features/F-011/wf-multiplayer-net/src/bin/server.rs": "e9eabbafd31d30207d3ffa4a43eb6fe791f8e85f4fd7ec274058fb6df6273f30",
+    "production/features/F-011/wf-multiplayer-net/src/bin/client.rs": "5496b154445f2983eca4487b27dee6950eab5d2322150751cd8e88c3b8478d95",
+    "production/features/F-011/verify-wp-f-011.mjs": "5f5577abfcee35b9cb2984dce9df4d06a9b147d0440e82da9a0a93328112920c",
+    "production/features/F-011/wp-f-011-receipt.v1.0.json": "a30f90303e1e9e06f09a0fb0d953cea8d566764153be75070687ccd66cce3d54"
+  },
+  "raw_verifier_output_file": "evidence/m6/WP-F-011/verifier-output.json",
+  "raw_verifier_output_sha256": "b3d9c5cc0b8721ef636d3e70d2cfc785cbd22c2d7db0a8e87615d3e0982c425d",
+  "summary": "Independent read-only re-audit verified all 4 prior blocking defects (B-1..B-4) and all secondary hardening items remediated: strict pre-idempotency session/epoch binding and WAL-journaled BumpReconnectEpoch with prior-session revocation and fail-closed AuthDenied, snapshot-anchored WAL with revision verification and torn-tail disk truncation proven live across post-torn-tail WAL append + SIGKILL recovery (3 frames replayed), real staged 1.0->1.1 migration (injected failure + approved swap + idempotent rerun) and disk-loaded unsupported schema/catalog rejection, full processed-entry snapshot_digest_sha256 with checked u128 conservation and non-hardcoded M6-026 invariants, non-zero client exit on timeout, pre-completion reconnect running verification, 3 real dropped UDP packets under 150ms/1% loss proxy, 11/11 pre-bind hashes matched, 0 forbidden tokens/floats, M6-015/M6-016/M6-019/M6-020/M6-026 PASS, 8/8 negative controls PASS, and SCHEMA_VALID.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed — Independent read-only re-audit of Milestone M6 WP-F-011 completed with 0 blocking defects. All 4 blocking defects (B-1..B-4) and secondary hardening items from prior audit b6d3030cd52266c203fee523a6378e9f remediated, 11/11 pre-bind hashes verified, M6-015/M6-016/M6-019/M6-020/M6-026 PASS with exact deterministic digests reproduced, 8/8 negative controls PASS, SCHEMA_VALID. Reviewer: 56055a167a873ac82af38bb764c886d6."
+}

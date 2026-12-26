@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-011",
+  "milestone": "M6",
+  "slice_id": "M6P-F-011-01_02",
+  "covered_slices": [
+    "M6P-F-011-01-A",
+    "M6P-F-011-02-A"
+  ],
+  "work_id": "WP-F-011-A",
+  "review_id": "WP-F-011-B",
+  "integration_id": "WP-F-011-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m6_feature",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "c545ed71ee90f76b2a54c0fb15cf929af5954fbd",
+  "predecessor_acceptances": [
+    {
+      "work_package": "WP-F-004",
+      "path": "production/features/F-004/wp-f-004-completion-acceptance.v1.0.json",
+      "sha256": "ac45a0b1a7d330d3fb8d982e84c92714a7ac6ba90f6aeb8ba4fcc84fa9362522"
+    },
+    {
+      "work_package": "WP-F-005",
+      "path": "production/features/F-005/wp-f-005-completion-acceptance.v1.0.json",
+      "sha256": "4af808f70b538bb9a41550d4135545e737046efa1abb5b497ca25732ff5233f4"
+    }
+  ],
+  "write_set": [
+    "production/features/F-011/"
+  ],
+  "review_write_set": [
+    "evidence/m6/WP-F-011/"
+  ],
+  "consumed_interfaces": [
+    "IF-01",
+    "IF-06",
+    "IF-07",
+    "IF-08"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "CARGO_NET_OFFLINE=true RUSTFLAGS=\"-D warnings\" cargo test --locked --manifest-path production/features/F-011/wf-multiplayer-core/Cargo.toml",
+      "node production/features/F-011/verify-wp-f-011.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "production/features/F-011/wf-multiplayer-core/Cargo.toml": "df0b2016265367e3f9802367c749d37aefc4e75abd9bed6317855121475bb246",
+      "production/features/F-011/wf-multiplayer-core/Cargo.lock": "3af201a5b83473564b43979e4736790b61546d7fc0c2347591227ff82e04107e",
+      "production/features/F-011/wf-multiplayer-core/src/lib.rs": "91b8ebe21dcc18eba27555b1b6fbb11be5bd8ebf9ffb7d25b93dc63f7a3bf068",
+      "production/features/F-011/wf-multiplayer-core/src/main.rs": "dcd51ba36aff4ad6c726dff3556214def0f080c21e5e2d58ba132c13a2bc01b7",
+      "production/features/F-011/wf-multiplayer-net/Cargo.toml": "90bbd9bfc0bbbc332cc7238f0da5d3798e9a744c3fe8ebc88cc801e4787cef5c",
+      "production/features/F-011/wf-multiplayer-net/Cargo.lock": "0292071d1cfa2a76427f5a389351f2cefde646d441d25e41097a926576502d18",
+      "production/features/F-011/wf-multiplayer-net/src/lib.rs": "bea0777ddaf823634fd89d5ebfea702f93de1a7582ee72ea01fef80c167e346e",
+      "production/features/F-011/wf-multiplayer-net/src/bin/server.rs": "e9eabbafd31d30207d3ffa4a43eb6fe791f8e85f4fd7ec274058fb6df6273f30",
+      "production/features/F-011/wf-multiplayer-net/src/bin/client.rs": "5496b154445f2983eca4487b27dee6950eab5d2322150751cd8e88c3b8478d95",
+      "production/features/F-011/verify-wp-f-011.mjs": "5f5577abfcee35b9cb2984dce9df4d06a9b147d0440e82da9a0a93328112920c"
+    },
+    "deterministic_digests": {
+      "core_digest_sha256": "7abd84133319649fb0a986cee288518c3c32ec7df6d565d6481ff8f28ae698f7",
+      "m6_026_stress_sha256": "2fa624b90aa0bb4aa498fe7d159a82d1d7c307fad61c797daab0ee8923b7d300",
+      "m6_015_converged_world_sha256": "66700477514e661141b1a0f12eab0afb0f3bc9aaad387be2978b9723b4fe04c8",
+      "m6_016_converged_world_sha256": "67e426a8e237ea151358293626e0c06dbb81ec0ba0c56a25ff35259f43ddd4c9",
+      "m6_019_final_world_sha256": "6cac2371e443399f295d140e42c676908056a97e4c68ac7fa6998f5f0525864e"
+    }
+  },
+  "case_execution": {
+    "id": "M6-015",
+    "verdict": "PASS",
+    "scope": "owned_case"
+  },
+  "required_local_cases": [
+    {
+      "id": "M6-015",
+      "verdict": "PASS",
+      "owner": "WP-F-011",
+      "role": "owned_case"
+    },
+    {
+      "id": "M6-016",
+      "verdict": "PASS",
+      "owner": "WP-F-011",
+      "role": "owned_case"
+    },
+    {
+      "id": "M6-019",
+      "verdict": "PASS",
+      "owner": "WP-F-011",
+      "role": "owned_case"
+    },
+    {
+      "id": "M6-020",
+      "verdict": "PASS",
+      "owner": "WP-402",
+      "role": "m6_rerun"
+    },
+    {
+      "id": "M6-026",
+      "verdict": "PASS",
+      "owner": "WP-301",
+      "role": "m6_integration_rerun"
+    }
+  ],
+  "core_report": {
+    "schema_version": "1.0",
+    "work_package": "WP-F-011",
+    "all_nine_domains_populated": true,
+    "disk_unsupported_schema_rejected": true,
+    "disk_unsupported_content_version_rejected": true,
+    "processed_detail_tamper_rejected": true,
+    "staged_failed_migration_preserves_original_and_backup_bit_exact": true,
+    "staged_approved_1_0_to_1_1_migration_succeeded_and_backup_intact": true,
+    "original_v1_0_save_sha256_manifest": {
+      "world.snap.json": "77e5a156ffcb92f3cd0603fbaeeac17d38e092238bfcc957dc2fcc6809583de5"
+    },
+    "migrated_v1_1_save_sha256_manifest": {
+      "world.snap.json": "2917ff017ff942528104299c4dd4b7bf2b29ed2f00e5ef3713dcb52bc44cf8c7"
+    },
+    "wal_corrupt_terminated_frame_rejected": true,
+    "wal_corrupt_hash_rejected": true,
+    "wal_corrupt_chain_and_anchor_rejected": true,
+    "wal_corrupt_revision_rejected": true,
+    "m6_026_stress": {
+      "seed": 1611735078,
+      "total_ops": 10000,
+      "accepted_ops": 7757,
+      "idempotent_replays": 518,
+      "illegal_qty_rejected": 494,
+      "insufficient_stock_rejected": 1231,
+      "accounted_ops_exact": true,
+      "zero_negative_stock": true,
+      "zero_duplicate_ownership": true,
+      "exact_conservation": true,
+      "stress_sha256": "2fa624b90aa0bb4aa498fe7d159a82d1d7c307fad61c797daab0ee8923b7d300"
+    },
+    "core_digest_sha256": "7abd84133319649fb0a986cee288518c3c32ec7df6d565d6481ff8f28ae698f7"
+  },
+  "network_and_persistence_evidence": {
+    "m6_015": {
+      "server_pid": 942739,
+      "proxy_pid": 942740,
+      "configured_rtt_ms": 100,
+      "unknown_player_auth_denied": true,
+      "client_pids": {
+        "alpha": 942743,
+        "beta": 942744,
+        "gamma": 942745,
+        "alpha_obs": 942746,
+        "beta_obs": 942747
+      },
+      "distinct_client_pids": 5,
+      "alpha_median_rtt_ms": 114,
+      "beta_median_rtt_ms": 111,
+      "gamma_median_rtt_ms": 108,
+      "gamma_duplicate_replays": 1,
+      "gamma_wood_final": 6,
+      "smelter_ingots_after_shared_batch": 4,
+      "all_three_clients_converged_world_sha256": true,
+      "converged_revision": 13,
+      "converged_world_sha256": "66700477514e661141b1a0f12eab0afb0f3bc9aaad387be2978b9723b4fe04c8",
+      "proxy_packets_c2s": 123,
+      "proxy_packets_s2c": 223
+    },
+    "m6_016": {
+      "proxy_pid": 942748,
+      "configured_rtt_ms": 150,
+      "configured_loss_pct": 1,
+      "pre_disconnect_client_pid": 942750,
+      "smelter_status_at_disconnect": "running",
+      "reconnected_client_pid": 942751,
+      "distinct_os_reconnect_process": true,
+      "bumped_reconnect_epoch": 2,
+      "smelter_status_on_reconnect": "running",
+      "smelter_ingots_on_reconnect": 4,
+      "revision_on_reconnect_matches_bumped": true,
+      "median_rtt_ms": 162,
+      "replayed_commands_idempotent_count": 2,
+      "replayed_last_command_idempotent": true,
+      "epoch_mismatch_denied": true,
+      "stale_session_denied": true,
+      "smelter_ingots_no_duplicate": 8,
+      "converged_world_sha256": "67e426a8e237ea151358293626e0c06dbb81ec0ba0c56a25ff35259f43ddd4c9",
+      "proxy_packets_c2s": 115,
+      "proxy_packets_s2c": 150,
+      "proxy_dropped_packets": 3
+    },
+    "m6_019": {
+      "clean_restart_populated_domains": 9,
+      "clean_restart_bit_exact_sha256": true,
+      "pre_commit_sigkill_pid": 942756,
+      "pre_commit_sigkill_signal": "SIGKILL",
+      "pre_commit_torn_tail_discarded": 53,
+      "pre_commit_preserved_sha256": true,
+      "post_torn_tail_bumped_epoch_commit_ok": true,
+      "post_commit_sigkill_pid": 942758,
+      "post_commit_sigkill_signal": "SIGKILL",
+      "post_commit_wal_frames_replayed": 3,
+      "post_commit_recovered_exact_sha256": true,
+      "post_commit_client_retry_idempotent": true,
+      "post_commit_retry_world_sha256_unchanged": true,
+      "post_commit_gamma_wood_exact": 11,
+      "post_commit_conserved": true,
+      "final_world_sha256": "6cac2371e443399f295d140e42c676908056a97e4c68ac7fa6998f5f0525864e"
+    }
+  },
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "56055a167a873ac82af38bb764c886d6",
+    "review_receipt": "evidence/m6/WP-F-011/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 8
+}

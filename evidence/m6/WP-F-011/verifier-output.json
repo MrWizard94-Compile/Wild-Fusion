@@ -1,0 +1,45 @@
+{
+  "tool": "verify-wp-f-011.mjs",
+  "status": "PASS",
+  "mode": "verify_only",
+  "receipt_rel": "production/features/F-011/wp-f-011-receipt.v1.0.json",
+  "receipt_sha256": "a30f90303e1e9e06f09a0fb0d953cea8d566764153be75070687ccd66cce3d54",
+  "deterministic_digests": {
+    "core_digest_sha256": "7abd84133319649fb0a986cee288518c3c32ec7df6d565d6481ff8f28ae698f7",
+    "m6_026_stress_sha256": "2fa624b90aa0bb4aa498fe7d159a82d1d7c307fad61c797daab0ee8923b7d300",
+    "m6_015_converged_world_sha256": "66700477514e661141b1a0f12eab0afb0f3bc9aaad387be2978b9723b4fe04c8",
+    "m6_016_converged_world_sha256": "67e426a8e237ea151358293626e0c06dbb81ec0ba0c56a25ff35259f43ddd4c9",
+    "m6_019_final_world_sha256": "6cac2371e443399f295d140e42c676908056a97e4c68ac7fa6998f5f0525864e"
+  },
+  "m6_015_pids": {
+    "alpha": 937783,
+    "beta": 937784,
+    "gamma": 937785,
+    "alpha_obs": 937786,
+    "beta_obs": 937787
+  },
+  "m6_016_reconnect_pids": {
+    "before": 937790,
+    "after": 937813
+  },
+  "m6_016_proxy_dropped_packets": 3,
+  "m6_019_sigkill_pids": {
+    "pre_commit": 937818,
+    "post_commit": 937820
+  },
+  "negative_controls_passed": 8,
+  "adapter_summary": {
+    "work_package": "WP-F-011",
+    "slice_id": "M6P-F-011-01_02",
+    "status": "self_tested_candidate",
+    "verified_reviewer": null,
+    "input_hashes_checked": 10,
+    "mandatory_cases_verified": [
+      "M6-015",
+      "M6-016",
+      "M6-019",
+      "M6-020",
+      "M6-026"
+    ]
+  }
+}
