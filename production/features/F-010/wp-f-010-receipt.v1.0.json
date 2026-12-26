@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-010",
+  "milestone": "M6",
+  "slice_id": "M6P-F-010-01_02",
+  "covered_slices": [
+    "M6P-F-010-01-A",
+    "M6P-F-010-02-A"
+  ],
+  "work_id": "WP-F-010-A",
+  "review_id": "WP-F-010-B",
+  "integration_id": "WP-F-010-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m6_feature",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "d0a97b8eb44da7e377675e8ad4e9ed38d687120d",
+  "predecessor_acceptance": {
+    "work_package": "WP-F-003",
+    "path": "production/features/F-003/wp-f-003-completion-acceptance.v1.0.json",
+    "sha256": "8f9b4d71f32e7277d51d6b8f524345a042953e6b35cf14973ccaa0578ad5a042"
+  },
+  "write_set": [
+    "production/features/F-010/"
+  ],
+  "review_write_set": [
+    "evidence/m6/WP-F-010/"
+  ],
+  "consumed_interfaces": [
+    "IF-05",
+    "IF-06",
+    "IF-08"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "CARGO_NET_OFFLINE=true RUSTFLAGS=\"-D warnings\" cargo test --locked --manifest-path production/features/F-010/wf-starter-world/Cargo.toml",
+      "node production/features/F-010/verify-wp-f-010.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "production/features/F-010/wf-starter-world/Cargo.toml": "7a52e23d1ac2ba6c882666ec15e5349c933084269f97c3e68f37012c2e47b256",
+      "production/features/F-010/wf-starter-world/Cargo.lock": "eb64d552356b1b93ba6eda781fef0887454b9e68a6047b40a7ee1ed1d92bddd0",
+      "production/features/F-010/wf-starter-world/src/lib.rs": "3c00b2533921a9dcca99e0c8c6df0a76d276b0a438cf4dff4cc6c77e6a25d575",
+      "production/features/F-010/wf-starter-world/src/main.rs": "0c1671a33cdba67c73418406d3309460460b821fd9d9e5775980a877ebbab531",
+      "production/features/F-010/verify-wp-f-010.mjs": "7618357c3e8806c2fcf4168d66b31c53fe33ef8a37a143369a825cb0107f2ed5"
+    },
+    "combined_world_digest_sha256": "cef3329b88a3b222a691ae9090cb388b1cab875888b262778e81f116c74a862f"
+  },
+  "case_execution": {
+    "id": "M6-003",
+    "verdict": "PASS",
+    "scope": "owned_case"
+  },
+  "required_local_cases": [
+    {
+      "id": "M6-003",
+      "verdict": "PASS",
+      "owner": "WP-F-010",
+      "role": "owned_case"
+    },
+    {
+      "id": "M6-001",
+      "verdict": "PASS",
+      "owner": "G-M6",
+      "role": "world_scope_manifest_guard"
+    },
+    {
+      "id": "M6-028",
+      "verdict": "PASS",
+      "owner": "G-M6",
+      "role": "world_prohibited_feature_rejection"
+    }
+  ],
+  "runtime_report": {
+    "schema_version": "1.0",
+    "work_package": "WP-F-010",
+    "batch_summary": {
+      "seed_start": 6000,
+      "seed_count": 100,
+      "extent_m": 1024,
+      "region_edge_m": 256,
+      "starter_walk_radius_m": 180,
+      "remote_deposit_range_m": [
+        250,
+        450
+      ],
+      "biome_id": "biome.temperate_forest",
+      "passed_count": 100,
+      "rejected_count": 0,
+      "rejected_seeds": [],
+      "total_attempts_recorded": 134,
+      "retried_attempt_seeds": 13,
+      "all_passed_have_6_resources_safe_spawn_sites_and_landmark": true,
+      "all_passed_seam_order_match": true,
+      "silent_reroll_count": 0,
+      "batch_digest_sha256": "2becd8c9a56e2050b2b5860181941d59c0a802701a3779d9d7e29db97a9be6c2"
+    },
+    "allowed_m6_world_entities_accepted": 9,
+    "prohibited_m7_plus_features_rejected": 8,
+    "delta_state_unchanged_after_scope_denials": true,
+    "delta_reload_preserves_depletion_structures_permissions": true,
+    "region_delta_sha256": "0b28849439eae1be1a5dd91fa180ec1fe3a8dd4a8615299866987c7741b89d6f",
+    "combined_world_digest_sha256": "cef3329b88a3b222a691ae9090cb388b1cab875888b262778e81f116c74a862f"
+  },
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "b3f569b3e4043457303c6574c7ab7340",
+    "review_receipt": "evidence/m6/WP-F-010/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 8
+}

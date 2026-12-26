@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-010",
+  "milestone": "M6",
+  "slice_id": "M6P-F-010-01_02",
+  "covered_review_ids": [
+    "M6P-F-010-01-B",
+    "M6P-F-010-02-B"
+  ],
+  "review_id": "WP-F-010-B",
+  "integration_id": "WP-F-010-C",
+  "reviewer_conversation_id": "b3f569b3e4043457303c6574c7ab7340",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-26T01:45:52Z",
+  "pre_bind_candidate_sha256": {
+    "production/features/F-010/verify-wp-f-010.mjs": "7618357c3e8806c2fcf4168d66b31c53fe33ef8a37a143369a825cb0107f2ed5",
+    "production/features/F-010/wp-f-010-receipt.v1.0.json": "ae9557440bf260bf75e9074fcee16607dc31ec3bb519b50dcad9f16dabd4d9c6",
+    "production/features/F-010/wf-starter-world/Cargo.toml": "7a52e23d1ac2ba6c882666ec15e5349c933084269f97c3e68f37012c2e47b256",
+    "production/features/F-010/wf-starter-world/Cargo.lock": "eb64d552356b1b93ba6eda781fef0887454b9e68a6047b40a7ee1ed1d92bddd0",
+    "production/features/F-010/wf-starter-world/src/lib.rs": "3c00b2533921a9dcca99e0c8c6df0a76d276b0a438cf4dff4cc6c77e6a25d575",
+    "production/features/F-010/wf-starter-world/src/main.rs": "0c1671a33cdba67c73418406d3309460460b821fd9d9e5775980a877ebbab531"
+  },
+  "raw_verifier_output_file": "evidence/m6/WP-F-010/verifier-output.json",
+  "raw_verifier_output_sha256": "d819a6d26d9b4ac4c5bf76be6608560e1d86ac90a69c0d8fb82d8d266f7ad4cc",
+  "summary": "Independent read-only audit verified 6/6 pre-bind hashes, 0 forbidden tokens/floats, M6-003 100/100 preregistered seeds (134 attempts transparently logged, 0 silent rerolls, 6 resources + safe spawn + pads + POIs + seam parity), M6-001/M6-028 world scope guards (9 allowed, 8 prohibited M7+ rejected unchanged), bit-exact region delta reload, 8/8 negative controls PASS, and SCHEMA_VALID.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed — Independent read-only audit of Milestone M6 WP-F-010 completed with 0 blocking defects. 6/6 hashes verified, M6-003 (100/100 seeds) + M6-001 + M6-028 PASS, combined_world_digest_sha256 cef3329b88a3b222a691ae9090cb388b1cab875888b262778e81f116c74a862f, 8/8 negative controls PASS, SCHEMA_VALID. Reviewer: b3f569b3e4043457303c6574c7ab7340."
+}

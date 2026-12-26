@@ -1,0 +1,17 @@
+[package]
+name = "wf-starter-world"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[[bin]]
+name = "starter_world_cli"
+path = "src/main.rs"
+
+[dependencies]
+wf-world-core = { path = "../../../../prototypes/world/wf-world-core" }
+wf-architecture-contracts = { path = "../../../../architecture/wf-architecture-contracts" }
+wf-gathering-core = { path = "../../F-003/wf-gathering-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
