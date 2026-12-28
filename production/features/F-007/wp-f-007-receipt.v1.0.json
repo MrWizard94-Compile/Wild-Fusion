@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-007",
+  "milestone": "M6",
+  "slice_id": "M6P-F-007-01_02",
+  "covered_slices": [
+    "M6P-F-007-01-A",
+    "M6P-F-007-02-A"
+  ],
+  "work_id": "WP-F-007-A",
+  "review_id": "WP-F-007-B",
+  "integration_id": "WP-F-007-C",
+  "status": "self_tested_candidate",
+  "evidence_level": "runtime_verified_m6_feature",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "a2c3329afd8926bf3f7cd5c42ebd91ff39d6a7f8",
+  "predecessor_acceptances": [
+    {
+      "work_package": "WP-F-006",
+      "path": "production/features/F-006/wp-f-006-completion-acceptance.v1.0.json",
+      "sha256": "2ad4ba385e1ae3730e7e8dd2258825ac87210296d79f3081bbd6361bfdb5d47b"
+    },
+    {
+      "work_package": "WP-F-008",
+      "path": "production/features/F-008/wp-f-008-completion-acceptance.v1.0.json",
+      "sha256": "654729da94259494284863280b4690615b561b973f969d7f3eba0a1c1d1df6f0"
+    }
+  ],
+  "write_set": [
+    "production/features/F-007/"
+  ],
+  "review_write_set": [
+    "evidence/m6/WP-F-007/"
+  ],
+  "consumed_interfaces": [
+    "IF-02",
+    "IF-03",
+    "IF-04",
+    "IF-06"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "CARGO_NET_OFFLINE=true RUSTFLAGS=\"-D warnings\" cargo test --locked --manifest-path production/features/F-007/wf-automation-core/Cargo.toml",
+      "node production/features/F-007/verify-wp-f-007.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "production/features/F-007/wf-automation-core/Cargo.toml": "296e49a5ef37e7f3044455bee86f51a8643e831328c3a13a83edf59e59662519",
+      "production/features/F-007/wf-automation-core/Cargo.lock": "f9b910b4967a0ff0483a0247aaf3fdc8513cddf5e5b5888d9ce346a49059e577",
+      "production/features/F-007/wf-automation-core/src/lib.rs": "5cb81bc32c0564c033d052183ed568a0e2c178e462bfd6a8af2f55e4b2db617d",
+      "production/features/F-007/wf-automation-core/src/main.rs": "7723286f2c5cf3c12e0c37bff58dcd6b2f8b5b55225f67b733c10a02a8df1693",
+      "production/features/F-007/verify-wp-f-007.mjs": "b40373b26dc224a8d9c5bb081694a675da5ac192c223aa3296a5b3b49f3fcd84"
+    },
+    "deterministic_digests": {
+      "automation_sha256": "430fcce68293178ca4f4be11b3b84db6fd93c4ed4ee9a98f524fb72b52e4ef95",
+      "m6_010_sha256": "9685b07934a7a12aa1072beceb9b3120939d85caf1bb81aa03b6eb8cf19cd5ca",
+      "m6_011_sha256": "45398984d62cd8281ea871e8d89977ede5b11f78375cc21f37d6fcf02ff4ed18"
+    }
+  },
+  "case_execution": {
+    "id": "M6-010",
+    "verdict": "PASS",
+    "scope": "owned_case"
+  },
+  "required_local_cases": [
+    {
+      "id": "M6-010",
+      "verdict": "PASS",
+      "owner": "WP-F-007",
+      "role": "owned_case"
+    },
+    {
+      "id": "M6-011",
+      "verdict": "PASS",
+      "owner": "WP-F-007",
+      "role": "owned_case"
+    }
+  ],
+  "runtime_report": {
+    "schema_version": "1.0",
+    "work_package": "WP-F-007",
+    "recipes_verified": 3,
+    "m6_010": {
+      "belt_items_per_sec": 2,
+      "belt_power_kw": 0,
+      "backpressure_rule": "STOP_UPSTREAM_PRESERVE_BUFFER",
+      "belt_removal_rule": "RETURN_IN_TRANSIT_AND_ESCROW_TO_OWNER_INVENTORY",
+      "wrong_direction_rejected": true,
+      "boundary_items_delivered_to_dst": 4,
+      "settled_boundary_tx_count": 4,
+      "backpressure_events": 2,
+      "in_transit_before_removal": 2,
+      "active_escrow_before_removal": 1,
+      "recovered_to_owner_inventory": 3,
+      "idempotent_removal_no_double_return": true,
+      "visual_projection_mutation_zero_effect": true,
+      "visual_as_authority_rejected": true,
+      "conserved_after_m6_010": true,
+      "m6_010_sha256": "9685b07934a7a12aa1072beceb9b3120939d85caf1bb81aa03b6eb8cf19cd5ca"
+    },
+    "m6_011": {
+      "assembler_demand_kw": 4,
+      "allocated_kw_when_powered": 4,
+      "unpowered_start_rejected": true,
+      "mid_run_outage_zero_progress_ms": 10000,
+      "mechanical_parts_exact_6000ms": true,
+      "blocked_output_zero_progress_ms": 15000,
+      "blocked_output_start_rejected": true,
+      "unblocked_emitted_once": true,
+      "basic_circuit_exact_8000ms": true,
+      "paid_conveyor_segment_crafted": true,
+      "paid_expansion_belt_operational": true,
+      "expansion_belt_delivered_items": 2,
+      "paid_circuit_expansion_unlocked": true,
+      "snapshot_roundtrip_bit_exact": true,
+      "snapshot_tamper_rejected": true,
+      "snapshot_key_identity_mismatch_rejected": true,
+      "conserved_final": true,
+      "recipe_completions": {
+        "recipe.basic_circuit": 1,
+        "recipe.mechanical_parts": 2
+      },
+      "event_log_count": 24,
+      "event_log_sample": [
+        {
+          "tick_ms": 0,
+          "kind": "belt_push",
+          "entity_id": "belt.to_asm.01",
+          "detail": "from=storage.src.01 item=material.iron_ingot qty=5"
+        },
+        {
+          "tick_ms": 0,
+          "kind": "belt_push",
+          "entity_id": "belt.to_asm.01",
+          "detail": "from=storage.src.01 item=component.wire qty=1"
+        },
+        {
+          "tick_ms": 2000,
+          "kind": "belt_delivered",
+          "entity_id": "belt.to_asm.01",
+          "detail": "item=material.iron_ingot qty=5 -> assembler.01"
+        },
+        {
+          "tick_ms": 2000,
+          "kind": "belt_delivered",
+          "entity_id": "belt.to_asm.01",
+          "detail": "item=component.wire qty=1 -> assembler.01"
+        },
+        {
+          "tick_ms": 2000,
+          "kind": "belt_push",
+          "entity_id": "belt.to_asm.01",
+          "detail": "from=storage.src.01 item=component.wire qty=1"
+        },
+        {
+          "tick_ms": 4000,
+          "kind": "belt_delivered",
+          "entity_id": "belt.to_asm.01",
+          "detail": "item=component.wire qty=1 -> assembler.01"
+        },
+        {
+          "tick_ms": 4000,
+          "kind": "power_state_changed",
+          "entity_id": "gen.01",
+          "detail": "fueled=false,breaker_closed=true"
+        },
+        {
+          "tick_ms": 4000,
+          "kind": "power_state_changed",
+          "entity_id": "gen.01",
+          "detail": "fueled=true,breaker_closed=true"
+        },
+        {
+          "tick_ms": 4000,
+          "kind": "assembler_job_started",
+          "entity_id": "assembler.01",
+          "detail": "op=op-mp-1 recipe=recipe.mechanical_parts kw=4 duration_ms=6000"
+        },
+        {
+          "tick_ms": 6000,
+          "kind": "power_state_changed",
+          "entity_id": "gen.01",
+          "detail": "fueled=true,breaker_closed=false"
+        },
+        {
+          "tick_ms": 16000,
+          "kind": "power_state_changed",
+          "entity_id": "gen.01",
+          "detail": "fueled=true,breaker_closed=true"
+        },
+        {
+          "tick_ms": 20000,
+          "kind": "assembler_job_settled",
+          "entity_id": "assembler.01",
+          "detail": "op=op-mp-1 recipe=recipe.mechanical_parts outcome=completed"
+        }
+      ],
+      "m6_011_sha256": "45398984d62cd8281ea871e8d89977ede5b11f78375cc21f37d6fcf02ff4ed18"
+    },
+    "automation_sha256": "430fcce68293178ca4f4be11b3b84db6fd93c4ed4ee9a98f524fb72b52e4ef95"
+  },
+  "independent_review": null,
+  "negative_controls_verified": 8
+}
