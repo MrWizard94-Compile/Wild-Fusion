@@ -202,7 +202,6 @@ dependencies = [
  "wf-architecture-contracts",
  "wf-handoff-core",
  "wf-industry-core",
- "wf-persistence-core",
  "wf-power-core",
 ]
 

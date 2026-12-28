@@ -290,10 +290,11 @@ pub fn run_m6_024_end_to_end(work_dir: &Path) -> M6024Report {
     gameplay.insert("M6-GAME-10_second_player_participates_shared_factory".into(), r_b_g.accepted && r_b_comp.accepted);
 
     // 3. Automation, power, conveyor backpressure, assembler output, paid expansion (M6-GAME-06,07,08,09)
+    // Exact 2 items/s pacing on length-2 belts: 1000 ms travel + (N - 1) * 500 ms departure spacing.
     let mut auto = AutomationWorld::seeded_m6_factory();
     auto.push_onto_belt("a24-1", "belt.to_asm.01", "storage.src.01", "material.iron_ingot", 4).unwrap();
     auto.push_onto_belt("a24-2", "belt.to_asm.01", "storage.src.01", "component.wire", 2).unwrap();
-    auto.advance_time(2_000);
+    auto.advance_time(3_500);
     auto.set_power_state(false, true);
     let shortage_exposed = auto.start_assembler_job("assembler.01", "op-nopwr", "recipe.mechanical_parts").is_err();
     auto.set_power_state(true, true);
@@ -304,12 +305,12 @@ pub fn run_m6_024_end_to_end(work_dir: &Path) -> M6024Report {
     auto.craft_conveyor_segments("a24-craft", "player_alpha").unwrap();
     auto.place_expansion_belt("a24-exp", "player_alpha", "belt.exp.24", "storage.src.01", "storage.exp.01", "reg:0_0", "reg:0_0", 2, 4).unwrap();
     auto.push_onto_belt("a24-exp-flow", "belt.exp.24", "storage.src.01", "material.iron_ingot", 2).unwrap();
-    auto.advance_time(2_000);
+    auto.advance_time(1_500);
     // Backpressure test on belt.cross.01 (dst cap = 4)
     for i in 0..4u64 {
         auto.push_onto_belt(&format!("a24-fill-{}", i), "belt.cross.01", "storage.src.01", "material.iron_ingot", 1).unwrap();
     }
-    auto.advance_time(2_000);
+    auto.advance_time(2_500);
     auto.push_onto_belt("a24-bp", "belt.cross.01", "storage.src.01", "material.iron_ingot", 1).unwrap();
     auto.advance_time(2_000);
 
@@ -384,12 +385,12 @@ pub fn run_m6_030_journeys(work_dir: &Path) -> M6030Report {
     // J-M6-01: Fresh solo 15m (900_000 ms simulated) run on declared seed 6030 -> save verified snapshot
     let mut w = AutomationWorld::seeded_m6_factory();
     w.push_onto_belt("j1-feed-1", "belt.to_asm.01", "storage.src.01", "material.iron_ingot", 4).unwrap();
-    w.advance_time(2_000);
+    w.advance_time(2_500);
     w.start_assembler_job("assembler.01", "j1-op-1", "recipe.mechanical_parts").unwrap();
     w.advance_time(6_000);
     // Deliberately leave output full -> next job completes into BlockedOutput bottleneck!
     w.start_assembler_job("assembler.01", "j1-op-2", "recipe.mechanical_parts").unwrap();
-    w.advance_time(892_000); // total 900_000 ms = 15 min simulated!
+    w.advance_time(891_500); // total 900_000 ms = 15 min simulated!
     assert!(matches!(w.assemblers["assembler.01"].inner.state, MachineState::BlockedOutput { .. }));
 
     let j1_dir = work_dir.join("j-m6-01-save");
@@ -473,6 +474,24 @@ fn read_rss_kib() -> u64 {
             if let Some(rest) = line.strip_prefix("VmRSS:") {
                 if let Some(tok) = rest.split_whitespace().next() {
                     if let Ok(v) = tok.parse::<u64>() {
+                        return v;
+                    }
+                }
+            }
+        }
+    }
+    #[cfg(target_os = "windows")]
+    {
+        let pid = std::process::id();
+        if let Ok(out) = std::process::Command::new("tasklist")
+            .args(["/FI", &format!("PID eq {}", pid), "/FO", "CSV", "/NH"])
+            .output()
+        {
+            if out.status.success() {
+                let text = String::from_utf8_lossy(&out.stdout);
+                if let Some(last_col) = text.trim().rsplit("\",\"").next() {
+                    let digits: String = last_col.chars().filter(|c| c.is_ascii_digit()).collect();
+                    if let Ok(v) = digits.parse::<u64>() {
                         return v;
                     }
                 }
