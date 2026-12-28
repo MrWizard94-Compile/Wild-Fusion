@@ -156,6 +156,7 @@ const receipt = {
 if (!verifyOnly) fs.writeFileSync(RECEIPT_ABS, `${JSON.stringify(receipt, null, 2)}\n`, 'utf8');
 else {
   requireCond(existing !== null, 'missing wp-f-012-receipt.v1.0.json');
+  requireCond(JSON.stringify(existing.command_binding_protocol?.input_hashes) === JSON.stringify(receipt.command_binding_protocol.input_hashes), 'input_hashes keyset/digest mismatch');
   requireCond(JSON.stringify(existing.command_binding_protocol?.deterministic_digests) === JSON.stringify(receipt.command_binding_protocol.deterministic_digests), 'deterministic digests mismatch');
   requireCond(JSON.stringify(existing.runtime_report) === JSON.stringify(rep), 'runtime_report drift');
   requireCond(JSON.stringify(existing.predecessor_acceptances) === JSON.stringify(receipt.predecessor_acceptances), 'predecessor_acceptances mismatch');

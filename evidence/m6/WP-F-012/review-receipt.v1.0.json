@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-012",
+  "milestone": "M6",
+  "slice_id": "M6P-F-012-01_02",
+  "covered_review_ids": [
+    "M6P-F-012-01-B",
+    "M6P-F-012-02-B"
+  ],
+  "review_id": "WP-F-012-B",
+  "integration_id": "WP-F-012-C",
+  "reviewer_conversation_id": "fdc41470-29f5-4025-a69f-7e3ffc1fe5a0",
+  "prior_rejected_review_conversation_id": "4a60d389-d2bb-4dcd-bd47-38dbc041a917",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-28T20:30:02Z",
+  "pre_bind_candidate_sha256": {
+    "production/features/F-012/wf-conflict-core/Cargo.toml": "92b4ad318c85e306413032c74343fa52be89651351b302e7fa8aab5ab1244ac6",
+    "production/features/F-012/wf-conflict-core/Cargo.lock": "2a015577b94d8f2d09869ec51d40df53f2f1ca02c75a8211206b46c948fc220d",
+    "production/features/F-012/wf-conflict-core/src/lib.rs": "f5fa3ddac03c1768e7011e34bcb6741e8ef7e084204d480178d75bf41a0d2586",
+    "production/features/F-012/wf-conflict-core/src/main.rs": "921270285adafb8982fa1679ab215b4db92367eb0d67ab5fa99f751e84d4fb28",
+    "production/features/F-012/verify-wp-f-012.mjs": "472baa4af9ba8e13efbda8a5b4021b06faaf6446f8ee08f3aec0ac9eafd05554",
+    "production/features/F-012/wp-f-012-receipt.v1.0.json": "71ea62e877f9b552ee977190db5658531777d634613e7169c8b672533fb52170"
+  },
+  "raw_verifier_output_file": "evidence/m6/WP-F-012/verifier-output.json",
+  "raw_verifier_output_sha256": "02e9fe68f4ad1a9a04dad79aa67e9ef60c907325c3c788133086f5009cc34972",
+  "summary": "Independent read-only re-audit verified all 4 prior blocking defects (B-1..B-4) and all 4 secondary items from audit 4a60d389-d2bb-4dcd-bd47-38dbc041a917 remediated: complete length-prefixed canonical_sha256 covering all DamageReceipt and RepairReceipt fields, strict snapshot role/max_hp/receipt-key/conservation validation, overflow-safe u128 dist_sq_mm (debug & release verified at i64::MIN/i64::MAX), u128 cooldown check, pre-validated checked sink_debits and u128 conservation, collision-free CanonicalHasher fingerprints, zero HP/revision leak on denials, authenticated Owner-only revoke_actor_grant forbidding self/Owner revocation, target existence and domain-scoped summaries, full digest zero-mutation check, TARGET_ALREADY_DESTROYED, 6/6 pre-bind hashes matched, 0 forbidden tokens/floats, M6-014 + M6-017 PASS, 8/8 negative controls PASS, and SCHEMA_VALID.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed — Independent read-only re-audit of Wild Fusion Milestone M6 work package WP-F-012 (M6P-F-012-01-B / M6P-F-012-02-B, covering M6-014 and M6-017) completed with 0 blocking defects. All 4 prior blocking defects (B-1..B-4) and all secondary items from audit 4a60d389-d2bb-4dcd-bd47-38dbc041a917 remediated, 6/6 pre-bind hashes verified, debug+release offline locked cargo test PASS (3/3, 0 warnings), conflict_sha256 d80891210c8b673f2fbbce89d8d7471a90aecadb829bc533f984f2c1edc2cfe6, 8/8 negative controls PASS, SCHEMA_VALID. Reviewer: fdc41470-29f5-4025-a69f-7e3ffc1fe5a0."
+}

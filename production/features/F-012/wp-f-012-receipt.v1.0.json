@@ -10,10 +10,10 @@
   "work_id": "WP-F-012-A",
   "review_id": "WP-F-012-B",
   "integration_id": "WP-F-012-C",
-  "status": "self_tested_candidate",
+  "status": "independently_reviewed",
   "evidence_level": "runtime_verified_m6_feature",
   "runtime_promotion_allowed": true,
-  "execution_baseline": "64a33a14f3634aa384e16ba8156d6e952426c9f8",
+  "execution_baseline": "00e866896e63b63cc210ee03cb7ea7e59ed8c7a0",
   "predecessor_acceptances": [
     {
       "work_package": "WP-F-011",
@@ -40,12 +40,12 @@
     "input_hashes": {
       "production/features/F-012/wf-conflict-core/Cargo.toml": "92b4ad318c85e306413032c74343fa52be89651351b302e7fa8aab5ab1244ac6",
       "production/features/F-012/wf-conflict-core/Cargo.lock": "2a015577b94d8f2d09869ec51d40df53f2f1ca02c75a8211206b46c948fc220d",
-      "production/features/F-012/wf-conflict-core/src/lib.rs": "30a6b0091342af93125a76f108850c2670d5c416ad20172ce588ed29ec0d9fd8",
-      "production/features/F-012/wf-conflict-core/src/main.rs": "aca78dafad68cf4f31bef11a599ddb5e31674c9343f3cf9487b02d04bff29b4e",
-      "production/features/F-012/verify-wp-f-012.mjs": "2830e20aac36ad30d4487e64a314c14ceaefaf1ee4cb73f864e3d0d99418a9e9"
+      "production/features/F-012/wf-conflict-core/src/lib.rs": "f5fa3ddac03c1768e7011e34bcb6741e8ef7e084204d480178d75bf41a0d2586",
+      "production/features/F-012/wf-conflict-core/src/main.rs": "921270285adafb8982fa1679ab215b4db92367eb0d67ab5fa99f751e84d4fb28",
+      "production/features/F-012/verify-wp-f-012.mjs": "472baa4af9ba8e13efbda8a5b4021b06faaf6446f8ee08f3aec0ac9eafd05554"
     },
     "deterministic_digests": {
-      "conflict_sha256": "3c9087cdc09bd00a8ef01bed207dd43319eccf15501eaac9de2d4fef288b206e"
+      "conflict_sha256": "d80891210c8b673f2fbbce89d8d7471a90aecadb829bc533f984f2c1edc2cfe6"
     }
   },
   "case_execution": {
@@ -345,8 +345,12 @@
       "snapshot_tamper_rejected": true,
       "conserved_final": true
     },
-    "conflict_sha256": "3c9087cdc09bd00a8ef01bed207dd43319eccf15501eaac9de2d4fef288b206e"
+    "conflict_sha256": "d80891210c8b673f2fbbce89d8d7471a90aecadb829bc533f984f2c1edc2cfe6"
   },
-  "independent_review": null,
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "fdc41470-29f5-4025-a69f-7e3ffc1fe5a0",
+    "review_receipt": "evidence/m6/WP-F-012/review-receipt.v1.0.json"
+  },
   "negative_controls_verified": 8
 }

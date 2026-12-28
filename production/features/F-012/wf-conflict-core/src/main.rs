@@ -106,24 +106,24 @@ fn main() {
         }
     }
 
+    let o_sid = "sess-player_owner";
+    let o_tok = sessions[o_sid].token_mac.clone();
     let sid_g = "sess-player_group";
     let tok_g = sessions[sid_g].token_mac.clone();
     let ticket = w
         .prepare_pending_action(&sessions, "m614-inflight-1", "player_group", sid_g, &tok_g, "workshop.core.01", TargetActionOp::StorageWithdraw)
         .unwrap();
-    w.revoke_actor_grant("player_owner", "player_group").unwrap();
-    let rev_before = w.revision;
+    w.revoke_actor_grant(&sessions, "player_owner", o_sid, &o_tok, "player_group").unwrap();
+    let digest_before = w.canonical_sha256();
     let rev_rec = w.commit_permission_action(&sessions, &ticket);
     let mid_action_revocation_denied_at_commit =
         !rev_rec.accepted && rev_rec.denial_code.as_deref() == Some("PERMISSION_REVOKED_BEFORE_COMMIT");
-    let mid_action_revocation_zero_state_mutation = w.revision == rev_before;
-    let mid_action_revocation_zero_leak = rev_rec.authorized_state_summary.is_none();
+    let mid_action_revocation_zero_state_mutation = w.canonical_sha256() == digest_before;
+    let mid_action_revocation_zero_leak = rev_rec.authorized_state_summary.is_none() && rev_rec.committed_revision == 0;
 
     // === M6-017 ===
     let r_sid = "sess-player_raider";
     let r_tok = sessions[r_sid].token_mac.clone();
-    let o_sid = "sess-player_owner";
-    let o_tok = sessions[o_sid].token_mac.clone();
     let v_sid = "sess-player_visitor";
     let v_tok = sessions[v_sid].token_mac.clone();
 
