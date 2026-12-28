@@ -76,13 +76,18 @@ requireCond(rep.recipes_verified === 3, 'expected 3 recipes verified');
 requireCond(
   m6_010.belt_items_per_sec === 2 &&
     m6_010.belt_power_kw === 0 &&
+    m6_010.belt_timing_boundary_verified &&
+    m6_010.same_tick_escrow_pacing_enforced &&
+    m6_010.backpressure_release_clamped &&
     m6_010.wrong_direction_rejected &&
     m6_010.boundary_items_delivered_to_dst === 4 &&
-    m6_010.settled_boundary_tx_count === 4 &&
+    m6_010.settled_boundary_tx_count === 6 &&
+    m6_010.upstream_full_belt_rejected_zero_debit &&
+    m6_010.escrow_settled_after_dest_drain &&
     m6_010.backpressure_events >= 1 &&
-    m6_010.in_transit_before_removal === 2 &&
+    m6_010.in_transit_before_removal === 3 &&
     m6_010.active_escrow_before_removal === 1 &&
-    m6_010.recovered_to_owner_inventory === 3 &&
+    m6_010.recovered_to_owner_inventory === 4 &&
     m6_010.idempotent_removal_no_double_return &&
     m6_010.visual_projection_mutation_zero_effect &&
     m6_010.visual_as_authority_rejected &&
@@ -144,7 +149,7 @@ const receipt = {
   ],
   write_set: ['production/features/F-007/'],
   review_write_set: ['evidence/m6/WP-F-007/'],
-  consumed_interfaces: ['IF-02', 'IF-03', 'IF-04', 'IF-06'],
+  consumed_interfaces: ['IF-02', 'IF-03', 'IF-04', 'IF-06', 'IF-07'],
   command_binding_protocol: {
     commands: [
       'CARGO_NET_OFFLINE=true RUSTFLAGS="-D warnings" cargo test --locked --manifest-path production/features/F-007/wf-automation-core/Cargo.toml',
@@ -172,6 +177,7 @@ const receipt = {
 if (!verifyOnly) fs.writeFileSync(RECEIPT_ABS, `${JSON.stringify(receipt, null, 2)}\n`, 'utf8');
 else {
   requireCond(existing !== null, 'missing wp-f-007-receipt.v1.0.json');
+  requireCond(JSON.stringify(existing.command_binding_protocol?.input_hashes) === JSON.stringify(receipt.command_binding_protocol.input_hashes), 'input_hashes keyset/digest mismatch');
   requireCond(JSON.stringify(existing.command_binding_protocol?.deterministic_digests) === JSON.stringify(receipt.command_binding_protocol.deterministic_digests), 'deterministic digests mismatch');
   requireCond(JSON.stringify(existing.runtime_report) === JSON.stringify(rep), 'runtime_report drift');
   requireCond(JSON.stringify(existing.predecessor_acceptances) === JSON.stringify(receipt.predecessor_acceptances), 'predecessor_acceptances mismatch');

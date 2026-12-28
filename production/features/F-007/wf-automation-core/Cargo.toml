@@ -17,6 +17,5 @@ wf-architecture-contracts = { path = "../../../../architecture/wf-architecture-c
 wf-industry-core = { path = "../../../../prototypes/industry/wf-industry-core" }
 wf-power-core = { path = "../../../../prototypes/power/wf-power-core" }
 wf-handoff-core = { path = "../../../../prototypes/handoff/wf-handoff-core" }
-wf-persistence-core = { path = "../../../../prototypes/persistence/wf-persistence-core" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"

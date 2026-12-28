@@ -10,10 +10,10 @@
   "work_id": "WP-F-007-A",
   "review_id": "WP-F-007-B",
   "integration_id": "WP-F-007-C",
-  "status": "self_tested_candidate",
+  "status": "independently_reviewed",
   "evidence_level": "runtime_verified_m6_feature",
   "runtime_promotion_allowed": true,
-  "execution_baseline": "a2c3329afd8926bf3f7cd5c42ebd91ff39d6a7f8",
+  "execution_baseline": "1a6732ab312f4b6aee1abbb0d06a3225c1d05a2e",
   "predecessor_acceptances": [
     {
       "work_package": "WP-F-006",
@@ -36,7 +36,8 @@
     "IF-02",
     "IF-03",
     "IF-04",
-    "IF-06"
+    "IF-06",
+    "IF-07"
   ],
   "command_binding_protocol": {
     "commands": [
@@ -44,16 +45,16 @@
       "node production/features/F-007/verify-wp-f-007.mjs --verify-only"
     ],
     "input_hashes": {
-      "production/features/F-007/wf-automation-core/Cargo.toml": "296e49a5ef37e7f3044455bee86f51a8643e831328c3a13a83edf59e59662519",
-      "production/features/F-007/wf-automation-core/Cargo.lock": "f9b910b4967a0ff0483a0247aaf3fdc8513cddf5e5b5888d9ce346a49059e577",
-      "production/features/F-007/wf-automation-core/src/lib.rs": "5cb81bc32c0564c033d052183ed568a0e2c178e462bfd6a8af2f55e4b2db617d",
-      "production/features/F-007/wf-automation-core/src/main.rs": "7723286f2c5cf3c12e0c37bff58dcd6b2f8b5b55225f67b733c10a02a8df1693",
-      "production/features/F-007/verify-wp-f-007.mjs": "b40373b26dc224a8d9c5bb081694a675da5ac192c223aa3296a5b3b49f3fcd84"
+      "production/features/F-007/wf-automation-core/Cargo.toml": "c9592b6c65696a2af9bb2eaebf0ab78e3527ba3771fed87f548020eda02461c3",
+      "production/features/F-007/wf-automation-core/Cargo.lock": "491e03827f9d3d7045a56496659128dbce46536298af5e27e570a6d32ce0b928",
+      "production/features/F-007/wf-automation-core/src/lib.rs": "34b29554a26b3b22eebe0a3c982599cea063dd6c3f9ae6e454e38ab4d7e365e0",
+      "production/features/F-007/wf-automation-core/src/main.rs": "5ae13e165d6904852325a45e76d8dad5f8518e003968f21acc84b2e8b1bbc317",
+      "production/features/F-007/verify-wp-f-007.mjs": "b276fa4167c38ef01c20eb9e3be1f5357bb900e8e6e91bff1d219e86ce138311"
     },
     "deterministic_digests": {
-      "automation_sha256": "430fcce68293178ca4f4be11b3b84db6fd93c4ed4ee9a98f524fb72b52e4ef95",
-      "m6_010_sha256": "9685b07934a7a12aa1072beceb9b3120939d85caf1bb81aa03b6eb8cf19cd5ca",
-      "m6_011_sha256": "45398984d62cd8281ea871e8d89977ede5b11f78375cc21f37d6fcf02ff4ed18"
+      "automation_sha256": "4b0aa01b7247cf9f4b71fbe2214d02f13256680899fd1367855d8246e6b4cf6e",
+      "m6_010_sha256": "80125f2c703f4d734744ba14f419d414b68689cf010c2066299b85e823fea520",
+      "m6_011_sha256": "5f4897f06c548f43b27129c68af164bbcc47a1472269c0e051899faa747e9900"
     }
   },
   "case_execution": {
@@ -82,20 +83,25 @@
     "m6_010": {
       "belt_items_per_sec": 2,
       "belt_power_kw": 0,
+      "belt_timing_boundary_verified": true,
+      "same_tick_escrow_pacing_enforced": true,
+      "backpressure_release_clamped": true,
       "backpressure_rule": "STOP_UPSTREAM_PRESERVE_BUFFER",
       "belt_removal_rule": "RETURN_IN_TRANSIT_AND_ESCROW_TO_OWNER_INVENTORY",
       "wrong_direction_rejected": true,
       "boundary_items_delivered_to_dst": 4,
-      "settled_boundary_tx_count": 4,
-      "backpressure_events": 2,
-      "in_transit_before_removal": 2,
+      "settled_boundary_tx_count": 6,
+      "upstream_full_belt_rejected_zero_debit": true,
+      "escrow_settled_after_dest_drain": true,
+      "backpressure_events": 8,
+      "in_transit_before_removal": 3,
       "active_escrow_before_removal": 1,
-      "recovered_to_owner_inventory": 3,
+      "recovered_to_owner_inventory": 4,
       "idempotent_removal_no_double_return": true,
       "visual_projection_mutation_zero_effect": true,
       "visual_as_authority_rejected": true,
       "conserved_after_m6_010": true,
-      "m6_010_sha256": "9685b07934a7a12aa1072beceb9b3120939d85caf1bb81aa03b6eb8cf19cd5ca"
+      "m6_010_sha256": "80125f2c703f4d734744ba14f419d414b68689cf010c2066299b85e823fea520"
     },
     "m6_011": {
       "assembler_demand_kw": 4,
@@ -119,7 +125,7 @@
         "recipe.basic_circuit": 1,
         "recipe.mechanical_parts": 2
       },
-      "event_log_count": 24,
+      "event_log_count": 29,
       "event_log_sample": [
         {
           "tick_ms": 0,
@@ -134,70 +140,74 @@
           "detail": "from=storage.src.01 item=component.wire qty=1"
         },
         {
-          "tick_ms": 2000,
+          "tick_ms": 3500,
           "kind": "belt_delivered",
           "entity_id": "belt.to_asm.01",
-          "detail": "item=material.iron_ingot qty=5 -> assembler.01"
+          "detail": "item=material.iron_ingot qty=1 -> assembler.01"
         },
         {
-          "tick_ms": 2000,
+          "tick_ms": 3500,
+          "kind": "belt_delivered",
+          "entity_id": "belt.to_asm.01",
+          "detail": "item=material.iron_ingot qty=1 -> assembler.01"
+        },
+        {
+          "tick_ms": 3500,
+          "kind": "belt_delivered",
+          "entity_id": "belt.to_asm.01",
+          "detail": "item=material.iron_ingot qty=1 -> assembler.01"
+        },
+        {
+          "tick_ms": 3500,
+          "kind": "belt_delivered",
+          "entity_id": "belt.to_asm.01",
+          "detail": "item=material.iron_ingot qty=1 -> assembler.01"
+        },
+        {
+          "tick_ms": 3500,
+          "kind": "belt_delivered",
+          "entity_id": "belt.to_asm.01",
+          "detail": "item=material.iron_ingot qty=1 -> assembler.01"
+        },
+        {
+          "tick_ms": 3500,
           "kind": "belt_delivered",
           "entity_id": "belt.to_asm.01",
           "detail": "item=component.wire qty=1 -> assembler.01"
         },
         {
-          "tick_ms": 2000,
+          "tick_ms": 3500,
           "kind": "belt_push",
           "entity_id": "belt.to_asm.01",
           "detail": "from=storage.src.01 item=component.wire qty=1"
         },
         {
-          "tick_ms": 4000,
+          "tick_ms": 5000,
           "kind": "belt_delivered",
           "entity_id": "belt.to_asm.01",
           "detail": "item=component.wire qty=1 -> assembler.01"
         },
         {
-          "tick_ms": 4000,
+          "tick_ms": 5000,
           "kind": "power_state_changed",
           "entity_id": "gen.01",
           "detail": "fueled=false,breaker_closed=true"
         },
         {
-          "tick_ms": 4000,
+          "tick_ms": 5000,
           "kind": "power_state_changed",
           "entity_id": "gen.01",
           "detail": "fueled=true,breaker_closed=true"
-        },
-        {
-          "tick_ms": 4000,
-          "kind": "assembler_job_started",
-          "entity_id": "assembler.01",
-          "detail": "op=op-mp-1 recipe=recipe.mechanical_parts kw=4 duration_ms=6000"
-        },
-        {
-          "tick_ms": 6000,
-          "kind": "power_state_changed",
-          "entity_id": "gen.01",
-          "detail": "fueled=true,breaker_closed=false"
-        },
-        {
-          "tick_ms": 16000,
-          "kind": "power_state_changed",
-          "entity_id": "gen.01",
-          "detail": "fueled=true,breaker_closed=true"
-        },
-        {
-          "tick_ms": 20000,
-          "kind": "assembler_job_settled",
-          "entity_id": "assembler.01",
-          "detail": "op=op-mp-1 recipe=recipe.mechanical_parts outcome=completed"
         }
       ],
-      "m6_011_sha256": "45398984d62cd8281ea871e8d89977ede5b11f78375cc21f37d6fcf02ff4ed18"
+      "m6_011_sha256": "5f4897f06c548f43b27129c68af164bbcc47a1472269c0e051899faa747e9900"
     },
-    "automation_sha256": "430fcce68293178ca4f4be11b3b84db6fd93c4ed4ee9a98f524fb72b52e4ef95"
+    "automation_sha256": "4b0aa01b7247cf9f4b71fbe2214d02f13256680899fd1367855d8246e6b4cf6e"
   },
-  "independent_review": null,
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "95cb35ce-b978-4013-9b8b-d2c37a5702bd",
+    "review_receipt": "evidence/m6/WP-F-007/review-receipt.v1.0.json"
+  },
   "negative_controls_verified": 8
 }

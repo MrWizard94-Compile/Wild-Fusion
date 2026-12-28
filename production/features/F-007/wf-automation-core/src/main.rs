@@ -2,18 +2,23 @@ use serde::Serialize;
 use std::collections::BTreeMap;
 use wf_automation_core::{
     m6_automation_recipes, AutomationEventLogEntry, AutomationWorld, MachineState,
-    BACKPRESSURE_RULE, BELT_ITEMS_PER_SEC, BELT_REMOVAL_RULE,
+    BACKPRESSURE_RULE, BELT_REMOVAL_RULE,
 };
 
 #[derive(Serialize)]
 struct M6010Report {
     belt_items_per_sec: u64,
     belt_power_kw: u64,
+    belt_timing_boundary_verified: bool,
+    same_tick_escrow_pacing_enforced: bool,
+    backpressure_release_clamped: bool,
     backpressure_rule: &'static str,
     belt_removal_rule: &'static str,
     wrong_direction_rejected: bool,
     boundary_items_delivered_to_dst: u64,
     settled_boundary_tx_count: usize,
+    upstream_full_belt_rejected_zero_debit: bool,
+    escrow_settled_after_dest_drain: bool,
     backpressure_events: u64,
     in_transit_before_removal: u64,
     active_escrow_before_removal: usize,
@@ -64,8 +69,10 @@ fn main() {
     let recipes = m6_automation_recipes();
     assert_eq!(recipes.len(), 3);
 
-    // === M6-010: Directed conveyor, cross-region boundary, full-dest backpressure, removal, visuals != authority ===
+    // === M6-010: Directed conveyor (strict 2 items/s = 500 ms/cell & 500 ms/item), backpressure release
+    //             clamping, same-tick escrow pacing, 20-digit FIFO tx IDs, removal, visuals != authority ===
     let mut w10 = AutomationWorld::seeded_m6_factory();
+    let belt_items_per_sec = w10.belts["belt.cross.01"].lane.throughput_items_per_sec;
     let belt_power_kw = w10.belts["belt.cross.01"].lane.power_demand_kw;
     let wrong_direction_rejected = w10
         .push_onto_belt("m610-wrong-dir", "belt.cross.01", "storage.dst.01", "material.iron_ingot", 1)
@@ -76,16 +83,62 @@ fn main() {
     for i in 0..4u64 {
         assert!(!w10.push_onto_belt(&format!("m610-fill-{}", i), "belt.cross.01", "storage.src.01", "material.iron_ingot", 1).unwrap());
     }
-    w10.advance_time(2_000);
+    w10.advance_time(999);
+    let t999 = w10.storage_item_qty("storage.dst.01", "material.iron_ingot") == 0;
+    w10.advance_time(1);
+    let t1000 = w10.storage_item_qty("storage.dst.01", "material.iron_ingot") == 1;
+    w10.advance_time(499);
+    let t1499 = w10.storage_item_qty("storage.dst.01", "material.iron_ingot") == 1;
+    w10.advance_time(1);
+    let t1500 = w10.storage_item_qty("storage.dst.01", "material.iron_ingot") == 2;
+    w10.advance_time(1_000);
+    let belt_timing_boundary_verified = t999 && t1000 && t1499 && t1500;
     let boundary_items_delivered_to_dst = w10.storage_item_qty("storage.dst.01", "material.iron_ingot");
-    let settled_boundary_tx_count = w10.settled_boundary_txs.len();
 
-    // Fill belt while destination is full (4/4) + stage 1 active boundary escrow
-    for i in 0..3u64 {
+    // Fill belt to full capacity (6/6) while dst is full (4/4), verify upstream push rejection with zero debit!
+    for i in 0..6u64 {
         assert!(!w10.push_onto_belt(&format!("m610-bp-{}", i), "belt.cross.01", "storage.src.01", "material.iron_ingot", 1).unwrap());
     }
+    let src_before_bp = w10.storage_item_qty("storage.src.01", "material.iron_ingot");
+    let upstream_full_belt_rejected_zero_debit = w10
+        .push_onto_belt("m610-bp-over", "belt.cross.01", "storage.src.01", "material.iron_ingot", 1)
+        .err()
+        .map(|e| e.code == "BELT_BUFFER_FULL")
+        .unwrap_or(false)
+        && w10.storage_item_qty("storage.src.01", "material.iron_ingot") == src_before_bp;
+
+    // Advance past travel time so slots are backpressured at head -> next_depart_tick_ms clamps to now_ms
+    w10.advance_time(4_000);
+    let drain_tx1 = w10.stage_boundary_escrow_from_belt("belt.cross.01").unwrap();
+    let same_tick_escrow_pacing_enforced = w10
+        .stage_boundary_escrow_from_belt("belt.cross.01")
+        .err()
+        .map(|e| e.code == "BELT_SLOT_NOT_READY")
+        .unwrap_or(false);
+    w10.advance_time(500);
+    let drain_tx2 = w10.stage_boundary_escrow_from_belt("belt.cross.01").unwrap();
+    w10.advance_time(500);
+    let held_while_full = w10.boundary_escrows.contains_key(&drain_tx1) && w10.boundary_escrows.contains_key(&drain_tx2);
+
+    // Drain 2 slots -> only drain_tx1 settles immediately (backpressure release clamped!); drain_tx2 waits 500 ms!
+    w10.withdraw_storage_to_player("storage.dst.01", "player_alpha", "material.iron_ingot", 2).unwrap();
+    w10.step_belts();
+    let only_first_settled = !w10.boundary_escrows.contains_key(&drain_tx1)
+        && w10.boundary_escrows.contains_key(&drain_tx2);
+    w10.advance_time(499);
+    let second_still_paced = w10.boundary_escrows.contains_key(&drain_tx2);
+    w10.advance_time(1);
+    let backpressure_release_clamped = only_first_settled && second_still_paced && !w10.boundary_escrows.contains_key(&drain_tx2);
+    let escrow_settled_after_dest_drain = held_while_full
+        && w10.settled_boundary_txs.contains(&drain_tx1)
+        && w10.settled_boundary_txs.contains(&drain_tx2)
+        && w10.storage_item_qty("storage.dst.01", "material.iron_ingot") == 4;
+    let settled_boundary_tx_count = w10.settled_boundary_txs.len();
+
+    // Stage 1 remaining active escrow while dst is full again (3 in-transit + 1 escrow = 4 on belt.cross.01)
+    w10.advance_time(500);
     let _esc_tx = w10.stage_boundary_escrow_from_belt("belt.cross.01").unwrap();
-    w10.advance_time(5_000);
+    w10.advance_time(2_000);
     let backpressure_events = w10.belts["belt.cross.01"].backpressure_events;
     let in_transit_before_removal = w10.belts["belt.cross.01"].lane.in_flight_count();
     let active_escrow_before_removal = w10.boundary_escrows.len();
@@ -101,23 +154,27 @@ fn main() {
         .map(|e| e.code == "VISUAL_PROJECTION_NOT_AUTHORITY")
         .unwrap_or(false);
     let visual_projection_mutation_zero_effect =
-        w10.canonical_sha256() == pre_vis_sha && w10.belts["belt.cross.01"].lane.in_flight_count() == in_transit_before_removal;
+        w10.canonical_sha256() == pre_vis_sha
+            && w10.belts["belt.cross.01"].lane.in_flight_count() == in_transit_before_removal;
 
     let rem1 = w10.remove_belt("m610-rem-1", "belt.cross.01", "player_alpha").unwrap();
-    let recovered_to_owner_inventory = w10.player_item_qty("player_alpha", "material.iron_ingot");
+    let recovered_to_owner_inventory: u64 = rem1.recovered_items.values().copied().sum();
+    let owner_total_after_rem1 = w10.player_item_qty("player_alpha", "material.iron_ingot");
     let rem2 = w10.remove_belt("m610-rem-1", "belt.cross.01", "player_alpha").unwrap();
-    let idempotent_removal_no_double_return =
-        !rem1.replayed_idempotent && rem2.replayed_idempotent && w10.player_item_qty("player_alpha", "material.iron_ingot") == 3;
+    let idempotent_removal_no_double_return = !rem1.replayed_idempotent
+        && rem2.replayed_idempotent
+        && w10.player_item_qty("player_alpha", "material.iron_ingot") == owner_total_after_rem1;
     let conserved_after_m6_010 = w10.verify_conservation();
     let m6_010_sha256 = w10.canonical_sha256();
 
     // === M6-011: Electric assembler 4 kW (6s mechanical_parts, 8s basic_circuit), NoPower & OutputBlocked, paid expansion ===
     let mut w11 = AutomationWorld::seeded_m6_factory();
+    let assembler_demand_kw = w11.assemblers["assembler.01"].demand_kw;
     w11.push_onto_belt("m611-feed-ing", "belt.to_asm.01", "storage.src.01", "material.iron_ingot", 5).unwrap();
     w11.push_onto_belt("m611-feed-w1", "belt.to_asm.01", "storage.src.01", "component.wire", 1).unwrap();
-    w11.advance_time(2_000);
+    w11.advance_time(3_500);
     w11.push_onto_belt("m611-feed-w2", "belt.to_asm.01", "storage.src.01", "component.wire", 1).unwrap();
-    w11.advance_time(2_000);
+    w11.advance_time(1_500);
 
     w11.set_power_state(false, true);
     let unpowered_start_rejected = w11
@@ -142,7 +199,6 @@ fn main() {
     let mechanical_parts_exact_6000ms =
         not_early && w11.assemblers["assembler.01"].inner.output_buf.get("component.mechanical_parts").copied() == Some(1);
 
-    // Block output with 2nd mechanical_parts batch (max_output_items == 1)
     w11.start_assembler_job("assembler.01", "op-mp-2", "recipe.mechanical_parts").unwrap();
     w11.advance_time(6_000);
     assert!(matches!(w11.assemblers["assembler.01"].inner.state, MachineState::BlockedOutput { .. }));
@@ -162,7 +218,6 @@ fn main() {
         && matches!(w11.assemblers["assembler.01"].inner.state, MachineState::Idle)
         && w11.player_item_qty("player_alpha", "component.mechanical_parts") == 2;
 
-    // Basic circuit: 1 iron_ingot + 2 wire -> 1 basic_circuit in 8_000 ms at 4 kW
     w11.start_assembler_job("assembler.01", "op-circ-1", "recipe.basic_circuit").unwrap();
     w11.advance_time(7_999);
     let circ_not_early = w11.assemblers["assembler.01"].inner.output_buf.is_empty();
@@ -171,7 +226,6 @@ fn main() {
         circ_not_early && w11.assemblers["assembler.01"].inner.output_buf.get("component.basic_circuit").copied() == Some(1);
     w11.withdraw_assembler_output_to_player("assembler.01", "player_alpha", "component.basic_circuit", 1).unwrap();
 
-    // Paid expansion: craft 2 conveyor_segment -> place belt.expansion.02 -> deliver 2 ingots + unlock circuit expansion
     w11.withdraw_storage_to_player("storage.src.01", "player_alpha", "material.iron_ingot", 1).unwrap();
     let paid_conveyor_segment_crafted =
         !w11.craft_conveyor_segments("m611-craft-seg", "player_alpha").unwrap()
@@ -196,7 +250,6 @@ fn main() {
         !w11.unlock_circuit_expansion("m611-unlock-circ", "player_alpha", "expansion.automated_routing_tier1").unwrap()
             && w11.unlocked_expansions.contains("expansion.automated_routing_tier1");
 
-    // Snapshot roundtrip & tamper negative controls
     let snap = w11.export_verified_snapshot();
     let reloaded = AutomationWorld::verify_and_load_snapshot(&snap).unwrap();
     let snapshot_roundtrip_bit_exact = w11.canonical_sha256() == reloaded.canonical_sha256();
@@ -232,13 +285,18 @@ fn main() {
         work_package: "WP-F-007",
         recipes_verified: recipes.len(),
         m6_010: M6010Report {
-            belt_items_per_sec: BELT_ITEMS_PER_SEC,
+            belt_items_per_sec,
             belt_power_kw,
+            belt_timing_boundary_verified,
+            same_tick_escrow_pacing_enforced,
+            backpressure_release_clamped,
             backpressure_rule: BACKPRESSURE_RULE,
             belt_removal_rule: BELT_REMOVAL_RULE,
             wrong_direction_rejected,
             boundary_items_delivered_to_dst,
             settled_boundary_tx_count,
+            upstream_full_belt_rejected_zero_debit,
+            escrow_settled_after_dest_drain,
             backpressure_events,
             in_transit_before_removal,
             active_escrow_before_removal,
@@ -250,7 +308,7 @@ fn main() {
             m6_010_sha256,
         },
         m6_011: M6011Report {
-            assembler_demand_kw: 4,
+            assembler_demand_kw,
             allocated_kw_when_powered,
             unpowered_start_rejected,
             mid_run_outage_zero_progress_ms,
