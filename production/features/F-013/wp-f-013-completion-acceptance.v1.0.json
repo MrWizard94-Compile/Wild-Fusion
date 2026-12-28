@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-013",
+  "milestone": "M6",
+  "role": "engineer",
+  "status": "accepted",
+  "covered_packets": [
+    "M6P-F-013-01-A",
+    "M6P-F-013-01-B",
+    "M6P-F-013-01-C",
+    "M6P-F-013-02-A",
+    "M6P-F-013-02-B",
+    "M6P-F-013-02-C"
+  ],
+  "predecessor_acceptances": [
+    {
+      "work_package": "WP-F-001",
+      "path": "production/features/F-001/wp-f-001-completion-acceptance.v1.0.json",
+      "commit_sha": "5aeec2a34e96bac4ac18735e0ab7a5377bfa170f"
+    },
+    {
+      "work_package": "WP-F-009",
+      "path": "production/features/F-009/wp-f-009-completion-acceptance.v1.0.json",
+      "commit_sha": "6afb283363484ab87a9f8c7441dcf1da75e80811"
+    },
+    {
+      "work_package": "WP-F-012",
+      "path": "production/features/F-012/wp-f-012-completion-acceptance.v1.0.json",
+      "commit_sha": "1a6732ab312f4b6aee1abbb0d06a3225c1d05a2e"
+    }
+  ],
+  "consumed_interfaces": [
+    "IF-08",
+    "IF-10"
+  ],
+  "verified_cases": [
+    {
+      "id": "M6-027",
+      "verdict": "PASS",
+      "scope": "owned_case_automated_non_human_limitation_disclosed"
+    }
+  ],
+  "decision_evidence_bundles": {
+    "D-03": {
+      "path": "production/features/F-013/d03-camera-input-comparator.v1.0.json",
+      "sha256": "0d1951160e5578eb244f28c17c499e051943e48c1af7bb5d14423b87ab6c6200",
+      "recommended_family": "FP"
+    },
+    "D-32": {
+      "path": "production/features/F-013/d32-accessibility-evidence.v1.0.json",
+      "sha256": "b0694d75efc89e198fd722e09d73cc88d9ce276328fc06727e9c69d936fe8ab9",
+      "recommended_family": "MANDATORY",
+      "human_accessibility_feedback_available": false
+    }
+  },
+  "receipt_path": "production/features/F-013/wp-f-013-receipt.v1.0.json",
+  "receipt_sha256": "a01fc35a864519e58e4ea4b921df1f54721b329aa601fa052e60bb8da0729821",
+  "review_receipt_path": "evidence/m6/WP-F-013/review-receipt.v1.0.json",
+  "review_receipt_sha256": "9c3eae1a375b658248d9b47930f3d2cc0d682508e1cff23e3c8a47ac87f827fc",
+  "reviewer_conversation_id": "c1f586e0-f155-497f-872d-f3ddee5f573a",
+  "onboarding_sha256": "87f76722ca6491844dbd17cbdfa6c945fb18985a8cf411347229e47c8e93891a",
+  "human_participants_tested": 0,
+  "human_satisfaction_inferred": false,
+  "actual_human_accessibility_feedback_available": false,
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "timestamp_utc": "2026-12-28T20:52:00Z"
+}

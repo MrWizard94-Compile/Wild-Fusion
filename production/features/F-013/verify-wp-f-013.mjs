@@ -42,12 +42,12 @@ let bindReviewer = null;
 const bi = args.indexOf('--bind-review');
 if (bi !== -1) { bindReviewer = args[bi + 1]; requireCond(bindReviewer && bindReviewer.length >= 8, 'bad reviewer'); }
 
-// Predecessor & cross-WP evidence links
+// Predecessor & cross-WP evidence links (all upstream WPs accepted!)
 const f001Acc = path.join(ROOT, 'production/features/F-001/wp-f-001-completion-acceptance.v1.0.json');
 const f003Acc = path.join(ROOT, 'production/features/F-003/wp-f-003-completion-acceptance.v1.0.json');
 const f005Acc = path.join(ROOT, 'production/features/F-005/wp-f-005-completion-acceptance.v1.0.json');
-const f009Rec = path.join(ROOT, 'production/features/F-009/wp-f-009-receipt.v1.0.json');
-const f012Rec = path.join(ROOT, 'production/features/F-012/wp-f-012-receipt.v1.0.json');
+const f009Acc = path.join(ROOT, 'production/features/F-009/wp-f-009-completion-acceptance.v1.0.json');
+const f012Acc = path.join(ROOT, 'production/features/F-012/wp-f-012-completion-acceptance.v1.0.json');
 const uxAcc = path.join(ROOT, 'evidence/m6/WP-M6-UX/review-receipt.v1.0.json');
 const audioAcc = path.join(ROOT, 'evidence/m6/WP-M6-AUDIO/review-receipt.v1.0.json');
 const artAcc = path.join(ROOT, 'assets/M6/wp-m6-art-completion-acceptance.v1.0.json');
@@ -55,16 +55,9 @@ const artAcc = path.join(ROOT, 'assets/M6/wp-m6-art-completion-acceptance.v1.0.j
 requireCond(fs.existsSync(f001Acc) && JSON.parse(fs.readFileSync(f001Acc, 'utf8')).status === 'accepted', 'WP-F-001 not accepted');
 requireCond(fs.existsSync(f003Acc) && JSON.parse(fs.readFileSync(f003Acc, 'utf8')).status === 'accepted', 'WP-F-003 not accepted');
 requireCond(fs.existsSync(f005Acc) && JSON.parse(fs.readFileSync(f005Acc, 'utf8')).status === 'accepted', 'WP-F-005 not accepted');
-requireCond(fs.existsSync(f009Rec), 'missing WP-F-009 receipt');
-requireCond(fs.existsSync(f012Rec), 'missing WP-F-012 receipt');
+requireCond(fs.existsSync(f009Acc) && JSON.parse(fs.readFileSync(f009Acc, 'utf8')).status === 'accepted', 'WP-F-009 not accepted');
+requireCond(fs.existsSync(f012Acc) && JSON.parse(fs.readFileSync(f012Acc, 'utf8')).status === 'accepted', 'WP-F-012 not accepted');
 requireCond(fs.existsSync(uxAcc) && fs.existsSync(audioAcc) && fs.existsSync(artAcc), 'missing UX/Audio/Art evidence');
-
-const f009Status = JSON.parse(fs.readFileSync(f009Rec, 'utf8')).status;
-const f012Status = JSON.parse(fs.readFileSync(f012Rec, 'utf8')).status;
-if (bindReviewer !== null) {
-  const f009Acc = path.join(ROOT, 'production/features/F-009/wp-f-009-completion-acceptance.v1.0.json');
-  requireCond(fs.existsSync(f009Acc) && JSON.parse(fs.readFileSync(f009Acc, 'utf8')).status === 'accepted', 'cannot bind WP-F-013 review until WP-F-009 is accepted');
-}
 
 // Verify D-03 & D-32 remain unselected in adopted-decision-contracts.v1.0.json (zero mutation!)
 const dc = JSON.parse(fs.readFileSync(path.join(ROOT, 'planning/adopted-decision-contracts.v1.0.json'), 'utf8'));
@@ -116,12 +109,15 @@ requireCond(
     rep.keybind_conflict_rejected &&
     rep.settings_persist_across_restart_and_1_0_to_1_1_update &&
     rep.settings_tamper_rejected &&
+    rep.invalid_settings_invariants_rejected &&
+    rep.non_empty_inventory_start_rejected &&
     rep.remapped_interact_key_used_in_playthrough &&
     rep.zero_instruction_stages_completed === 8 &&
     rep.seeded_fault_recovered &&
     rep.next_objective_id === 'obj.m6.expand_multiplayer_circuit_line' &&
     rep.fabricated_human_feedback_rejected &&
     rep.missing_disclosure_rejected &&
+    rep.contradictory_disclosure_rejected &&
     rep.human_participants_tested === 0 &&
     rep.human_satisfaction_inferred === false &&
     rep.actual_human_accessibility_feedback_available === false,
@@ -143,10 +139,10 @@ const d03Bundle = {
     { work_package: 'WP-F-001', status: 'accepted', path: 'production/features/F-001/wp-f-001-completion-acceptance.v1.0.json', sha256: sha256File(f001Acc) },
     { work_package: 'WP-F-003', status: 'accepted', path: 'production/features/F-003/wp-f-003-completion-acceptance.v1.0.json', sha256: sha256File(f003Acc) },
     { work_package: 'WP-F-005', status: 'accepted', path: 'production/features/F-005/wp-f-005-completion-acceptance.v1.0.json', sha256: sha256File(f005Acc) },
-    { work_package: 'WP-F-009', status: f009Status, path: 'production/features/F-009/wp-f-009-receipt.v1.0.json', sha256: sha256File(f009Rec) },
-    { work_package: 'WP-F-012', status: f012Status, path: 'production/features/F-012/wp-f-012-receipt.v1.0.json', sha256: sha256File(f012Rec) },
+    { work_package: 'WP-F-009', status: 'accepted', path: 'production/features/F-009/wp-f-009-completion-acceptance.v1.0.json', sha256: sha256File(f009Acc) },
+    { work_package: 'WP-F-012', status: 'accepted', path: 'production/features/F-012/wp-f-012-completion-acceptance.v1.0.json', sha256: sha256File(f012Acc) },
   ],
-  weights: { C01_task_usability: 50, C02_m6_scope_discipline: 30, C03_input_remap_maintainability: 20 },
+  weights: { C01_task_success: 50, C02_comfort: 30, C03_cost: 20 },
   family_evaluations: [
     {
       family_id: 'FP',
@@ -155,8 +151,10 @@ const d03Bundle = {
         'D-03.H01': { passed: true, detail: 'All mandatory FP gathering, construction, diagnostics, onboarding, and controlled conflict tasks passed.' },
         'D-03.H02': { passed: true, detail: 'Zero expansion of frozen M6 content, camera rigs, or required test surface.' },
       },
-      scores: { C01_task_usability: 92, C02_m6_scope_discipline: 100, C03_input_remap_maintainability: 90 },
-      weighted_total: 94.0,
+      scores_0_to_5: { C01: 5, C02: 4, C03: 5 },
+      raw_weighted_score: 470,
+      max_weighted_score: 500,
+      normalized_score_100: 94.0,
       eligible: true,
     },
     {
@@ -166,8 +164,10 @@ const d03Bundle = {
         'D-03.H01': { passed: true, detail: 'Mandatory FP tasks remain executable alongside extra modes.' },
         'D-03.H02': { passed: false, detail: 'DISQUALIFIED: introducing extra camera/input modes expands frozen M6 UI, collision, remap, and QA scope.' },
       },
-      scores: { C01_task_usability: 92, C02_m6_scope_discipline: 20, C03_input_remap_maintainability: 50 },
-      weighted_total: 62.0,
+      scores_0_to_5: null,
+      raw_weighted_score: null,
+      max_weighted_score: 500,
+      normalized_score_100: null,
       eligible: false,
     },
   ],
@@ -187,7 +187,7 @@ const d32Bundle = {
     { work_package: 'WP-M6-UX', status: 'accepted', role: '100%/150% UI scaling at 1280x720 & 1920x1080 + keyboard focus order', path: 'evidence/m6/WP-M6-UX/review-receipt.v1.0.json', sha256: sha256File(uxAcc) },
     { work_package: 'WP-M6-AUDIO', status: 'accepted', role: 'Captions and non-audio-only cues', path: 'evidence/m6/WP-M6-AUDIO/review-receipt.v1.0.json', sha256: sha256File(audioAcc) },
     { work_package: 'WP-M6-ART', status: 'accepted', role: 'Reduced-motion & non-color-only silhouette/icon assets', path: 'assets/M6/wp-m6-art-completion-acceptance.v1.0.json', sha256: sha256File(artAcc) },
-    { work_package: 'WP-F-009', status: f009Status, role: 'Redundant non-color icon + badge + text + recovery hints', path: 'production/features/F-009/wp-f-009-receipt.v1.0.json', sha256: sha256File(f009Rec) },
+    { work_package: 'WP-F-009', status: 'accepted', role: 'Redundant non-color icon + badge + text + recovery hints', path: 'production/features/F-009/wp-f-009-completion-acceptance.v1.0.json', sha256: sha256File(f009Acc) },
   ],
   predicates: {
     'D-32.H01': {
@@ -247,7 +247,8 @@ const receipt = {
   execution_baseline: verifyOnly && existing ? existing.execution_baseline : gitOut(['rev-parse', 'HEAD']),
   predecessor_acceptances: [
     { work_package: 'WP-F-001', status: 'accepted', path: 'production/features/F-001/wp-f-001-completion-acceptance.v1.0.json', sha256: sha256File(f001Acc) },
-    { work_package: 'WP-F-009', status: f009Status, path: 'production/features/F-009/wp-f-009-receipt.v1.0.json', sha256: sha256File(f009Rec) },
+    { work_package: 'WP-F-009', status: 'accepted', path: 'production/features/F-009/wp-f-009-completion-acceptance.v1.0.json', sha256: sha256File(f009Acc) },
+    { work_package: 'WP-F-012', status: 'accepted', path: 'production/features/F-012/wp-f-012-completion-acceptance.v1.0.json', sha256: sha256File(f012Acc) },
   ],
   write_set: ['production/features/F-013/'],
   review_write_set: ['evidence/m6/WP-F-013/'],
@@ -282,7 +283,16 @@ const receipt = {
 if (!verifyOnly) fs.writeFileSync(RECEIPT_ABS, `${JSON.stringify(receipt, null, 2)}\n`, 'utf8');
 else {
   requireCond(existing !== null, 'missing wp-f-013-receipt.v1.0.json');
+  const existingHashes = existing.command_binding_protocol?.input_hashes || {};
+  requireCond(
+    JSON.stringify(Object.keys(existingHashes).sort()) === JSON.stringify(Object.keys(inputHashes).sort()),
+    'input_hashes keyset mismatch',
+  );
+  for (const [k, v] of Object.entries(inputHashes)) {
+    requireCond(existingHashes[k] === v, `input_hashes value mismatch for ${k}`);
+  }
   requireCond(JSON.stringify(existing.command_binding_protocol?.deterministic_digests) === JSON.stringify(receipt.command_binding_protocol.deterministic_digests), 'deterministic digests mismatch');
+  requireCond(JSON.stringify(existing.decision_evidence_bundles) === JSON.stringify(receipt.decision_evidence_bundles), 'decision_evidence_bundles mismatch');
   requireCond(JSON.stringify(existing.runtime_report) === JSON.stringify(rep), 'runtime_report drift');
   requireCond(JSON.stringify(existing.predecessor_acceptances) === JSON.stringify(receipt.predecessor_acceptances), 'predecessor_acceptances mismatch');
 }

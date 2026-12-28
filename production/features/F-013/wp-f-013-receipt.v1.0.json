@@ -10,10 +10,10 @@
   "work_id": "WP-F-013-A",
   "review_id": "WP-F-013-B",
   "integration_id": "WP-F-013-C",
-  "status": "self_tested_candidate",
+  "status": "independently_reviewed",
   "evidence_level": "runtime_verified_m6_feature",
   "runtime_promotion_allowed": true,
-  "execution_baseline": "3b8cb9267000cb20f0847c45c136fbdd1a09e225",
+  "execution_baseline": "1a6732ab312f4b6aee1abbb0d06a3225c1d05a2e",
   "predecessor_acceptances": [
     {
       "work_package": "WP-F-001",
@@ -23,9 +23,15 @@
     },
     {
       "work_package": "WP-F-009",
-      "status": "self_tested_candidate",
-      "path": "production/features/F-009/wp-f-009-receipt.v1.0.json",
-      "sha256": "270f33642485fc1df1cfd00c67ce2fdba1687153c7fa096c18b9af96031dcda9"
+      "status": "accepted",
+      "path": "production/features/F-009/wp-f-009-completion-acceptance.v1.0.json",
+      "sha256": "cddc96b227562a2773af8cbe486560834dc9b466e17191e8aee2da335fd09508"
+    },
+    {
+      "work_package": "WP-F-012",
+      "status": "accepted",
+      "path": "production/features/F-012/wp-f-012-completion-acceptance.v1.0.json",
+      "sha256": "0efc6bd6daa293e5434ecc7d1a033f2b824970ff928aec53358c43fed384eca3"
     }
   ],
   "write_set": [
@@ -46,16 +52,16 @@
     "input_hashes": {
       "production/features/F-013/wf-onboarding-core/Cargo.toml": "fa91cc9746ee2b150f1e47fad6c7f6481f1ac803b67c0fdf121de956550b0196",
       "production/features/F-013/wf-onboarding-core/Cargo.lock": "28c8fd6c049244b9349433ab8eace7469b31b9e04239cee51995eae5bd913b75",
-      "production/features/F-013/wf-onboarding-core/src/lib.rs": "ecea0cffb439a4d6b1dee3e320aeb645719e31f6715d55a1834e56cb43d1caee",
-      "production/features/F-013/wf-onboarding-core/src/main.rs": "d3d2bbbae3b89539c061880a15d8acbcf0852391ab8c086146c85310db99e4dd",
-      "production/features/F-013/d03-camera-input-comparator.v1.0.json": "b3bc9c5ff5a0636971286358b33139d37a2b0e5a77e883fbd2541b61bd263516",
-      "production/features/F-013/d32-accessibility-evidence.v1.0.json": "47f8a568a4a6d31340700b405cb4846b020cfa561e8571168f60467f7d65a792",
-      "production/features/F-013/verify-wp-f-013.mjs": "9944c08c583cc896b4bf6be11f3761a220ef5fb936aa444ae29d887ed08ae5aa"
+      "production/features/F-013/wf-onboarding-core/src/lib.rs": "de7e05ccb4e4dcc5338c8b10a0c169f26a55c7e6437fa054f832998451ee9cc2",
+      "production/features/F-013/wf-onboarding-core/src/main.rs": "a7296f9bc805aa9f1b421ce6beb423990bb72dfa9ecdaebc1f79cfd75b611245",
+      "production/features/F-013/d03-camera-input-comparator.v1.0.json": "0d1951160e5578eb244f28c17c499e051943e48c1af7bb5d14423b87ab6c6200",
+      "production/features/F-013/d32-accessibility-evidence.v1.0.json": "b0694d75efc89e198fd722e09d73cc88d9ce276328fc06727e9c69d936fe8ab9",
+      "production/features/F-013/verify-wp-f-013.mjs": "15bfef3b943aeb6d4dce6a2e051ca540f9d04bce0f7c5bf5ddf0b26ab639173d"
     },
     "deterministic_digests": {
-      "onboarding_sha256": "efcc33855d29274596c3393f55e4945237157949b8ab496ca6d4c57d9b5e3ac4",
-      "d03_bundle_sha256": "b3bc9c5ff5a0636971286358b33139d37a2b0e5a77e883fbd2541b61bd263516",
-      "d32_bundle_sha256": "47f8a568a4a6d31340700b405cb4846b020cfa561e8571168f60467f7d65a792"
+      "onboarding_sha256": "87f76722ca6491844dbd17cbdfa6c945fb18985a8cf411347229e47c8e93891a",
+      "d03_bundle_sha256": "0d1951160e5578eb244f28c17c499e051943e48c1af7bb5d14423b87ab6c6200",
+      "d32_bundle_sha256": "b0694d75efc89e198fd722e09d73cc88d9ce276328fc06727e9c69d936fe8ab9"
     }
   },
   "case_execution": {
@@ -74,12 +80,12 @@
   "decision_evidence_bundles": {
     "D-03": {
       "path": "production/features/F-013/d03-camera-input-comparator.v1.0.json",
-      "sha256": "b3bc9c5ff5a0636971286358b33139d37a2b0e5a77e883fbd2541b61bd263516",
+      "sha256": "0d1951160e5578eb244f28c17c499e051943e48c1af7bb5d14423b87ab6c6200",
       "recommended_family": "FP"
     },
     "D-32": {
       "path": "production/features/F-013/d32-accessibility-evidence.v1.0.json",
-      "sha256": "47f8a568a4a6d31340700b405cb4846b020cfa561e8571168f60467f7d65a792",
+      "sha256": "b0694d75efc89e198fd722e09d73cc88d9ce276328fc06727e9c69d936fe8ab9",
       "recommended_family": "MANDATORY",
       "human_accessibility_feedback_available": false
     }
@@ -95,6 +101,8 @@
     "keybind_conflict_rejected": true,
     "settings_persist_across_restart_and_1_0_to_1_1_update": true,
     "settings_tamper_rejected": true,
+    "invalid_settings_invariants_rejected": true,
+    "non_empty_inventory_start_rejected": true,
     "remapped_interact_key_used_in_playthrough": true,
     "zero_instruction_stages_completed": 8,
     "seeded_fault_recovered": true,
@@ -102,6 +110,7 @@
     "next_objective_text": "Share factory permissions with a second player and automate Basic Circuits for outpost expansion.",
     "fabricated_human_feedback_rejected": true,
     "missing_disclosure_rejected": true,
+    "contradictory_disclosure_rejected": true,
     "human_participants_tested": 0,
     "human_satisfaction_inferred": false,
     "actual_human_accessibility_feedback_available": false,
@@ -194,8 +203,12 @@
         "elapsed_sim_sec": 600
       }
     ],
-    "onboarding_sha256": "efcc33855d29274596c3393f55e4945237157949b8ab496ca6d4c57d9b5e3ac4"
+    "onboarding_sha256": "87f76722ca6491844dbd17cbdfa6c945fb18985a8cf411347229e47c8e93891a"
   },
-  "independent_review": null,
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "c1f586e0-f155-497f-872d-f3ddee5f573a",
+    "review_receipt": "evidence/m6/WP-F-013/review-receipt.v1.0.json"
+  },
   "negative_controls_verified": 8
 }

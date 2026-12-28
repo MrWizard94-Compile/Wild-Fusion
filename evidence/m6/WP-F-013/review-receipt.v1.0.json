@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-013",
+  "milestone": "M6",
+  "slice_id": "M6P-F-013-01_02",
+  "covered_review_ids": [
+    "M6P-F-013-01-B",
+    "M6P-F-013-02-B"
+  ],
+  "review_id": "WP-F-013-B",
+  "integration_id": "WP-F-013-C",
+  "reviewer_conversation_id": "c1f586e0-f155-497f-872d-f3ddee5f573a",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-28T20:48:36Z",
+  "pre_bind_candidate_sha256": {
+    "production/features/F-013/wf-onboarding-core/Cargo.toml": "fa91cc9746ee2b150f1e47fad6c7f6481f1ac803b67c0fdf121de956550b0196",
+    "production/features/F-013/wf-onboarding-core/Cargo.lock": "28c8fd6c049244b9349433ab8eace7469b31b9e04239cee51995eae5bd913b75",
+    "production/features/F-013/wf-onboarding-core/src/lib.rs": "de7e05ccb4e4dcc5338c8b10a0c169f26a55c7e6437fa054f832998451ee9cc2",
+    "production/features/F-013/wf-onboarding-core/src/main.rs": "a7296f9bc805aa9f1b421ce6beb423990bb72dfa9ecdaebc1f79cfd75b611245",
+    "production/features/F-013/d03-camera-input-comparator.v1.0.json": "0d1951160e5578eb244f28c17c499e051943e48c1af7bb5d14423b87ab6c6200",
+    "production/features/F-013/d32-accessibility-evidence.v1.0.json": "b0694d75efc89e198fd722e09d73cc88d9ce276328fc06727e9c69d936fe8ab9",
+    "production/features/F-013/verify-wp-f-013.mjs": "15bfef3b943aeb6d4dce6a2e051ca540f9d04bce0f7c5bf5ddf0b26ab639173d",
+    "production/features/F-013/wp-f-013-receipt.v1.0.json": "f7f445455902b1eecb88d2cb5f9de57282a4141afea17c33921cc1c686908e39"
+  },
+  "raw_verifier_output_file": "evidence/m6/WP-F-013/verifier-output.json",
+  "raw_verifier_output_sha256": "788d94d8e440f93168c65152b10914bc76909ab0bb6d678053d4e766fedfd805",
+  "summary": "Independent read-only adversarial audit verified M6-027 fresh zero-instruction onboarding, D-03 FP vs FP_EXTRA comparator evidence, and D-32 accessibility baseline evidence with 0 blocking defects: full length-prefixed canonical hashing for AccessibilitySettings and OnboardingSession (including tagged Option fields, inventory, trace prompts, and friction notes), strict save/load validate_invariants() guards (UI scale 100/125/150, non-empty trimmed unique keybindings covering all required/prompt actions, non-empty unique focus_order), fail-closed non-panicking run_zero_instruction_playthrough, restart + 1.0->1.1 bit-exact migration + tamper rejection, skip/replay controls, honest non-human feedback disclosure guard (human_participants_tested == 0, human_satisfaction_inferred == false, actual_human_accessibility_feedback_available == false), exact D-03/D-32 contract alignment with 0 contract mutations, all 8 linked upstream acceptances (including accepted WP-F-009 and WP-F-012) hash-verified, 8/8 pre-bind hashes matched, debug+release offline locked cargo test PASS (2/2, 0 warnings), 8/8 negative controls PASS, SCHEMA_VALID.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed — Independent read-only adversarial audit of Wild Fusion Milestone M6 work package WP-F-013 (M6P-F-013-01-B / M6P-F-013-02-B, covering M6-027, D-03 comparator evidence, and D-32 accessibility baseline evidence) completed with 0 blocking defects. All 8 pre-bind hashes and 8 linked upstream acceptance hashes verified, debug+release offline locked cargo test PASS (2/2, 0 warnings) with bit-exact CLI match, onboarding_sha256 87f76722ca6491844dbd17cbdfa6c945fb18985a8cf411347229e47c8e93891a, honest non-human feedback disclosures intact, 8/8 negative controls PASS, SCHEMA_VALID. Reviewer: c1f586e0-f155-497f-872d-f3ddee5f573a."
+}

@@ -29,21 +29,21 @@
     },
     {
       "work_package": "WP-F-009",
-      "status": "self_tested_candidate",
-      "path": "production/features/F-009/wp-f-009-receipt.v1.0.json",
-      "sha256": "270f33642485fc1df1cfd00c67ce2fdba1687153c7fa096c18b9af96031dcda9"
+      "status": "accepted",
+      "path": "production/features/F-009/wp-f-009-completion-acceptance.v1.0.json",
+      "sha256": "cddc96b227562a2773af8cbe486560834dc9b466e17191e8aee2da335fd09508"
     },
     {
       "work_package": "WP-F-012",
-      "status": "self_tested_candidate",
-      "path": "production/features/F-012/wp-f-012-receipt.v1.0.json",
-      "sha256": "62a366c8556c59ef9a958a092b4e2cec80751dc9dc7fa675345976a39803f4af"
+      "status": "accepted",
+      "path": "production/features/F-012/wp-f-012-completion-acceptance.v1.0.json",
+      "sha256": "0efc6bd6daa293e5434ecc7d1a033f2b824970ff928aec53358c43fed384eca3"
     }
   ],
   "weights": {
-    "C01_task_usability": 50,
-    "C02_m6_scope_discipline": 30,
-    "C03_input_remap_maintainability": 20
+    "C01_task_success": 50,
+    "C02_comfort": 30,
+    "C03_cost": 20
   },
   "family_evaluations": [
     {
@@ -59,12 +59,14 @@
           "detail": "Zero expansion of frozen M6 content, camera rigs, or required test surface."
         }
       },
-      "scores": {
-        "C01_task_usability": 92,
-        "C02_m6_scope_discipline": 100,
-        "C03_input_remap_maintainability": 90
+      "scores_0_to_5": {
+        "C01": 5,
+        "C02": 4,
+        "C03": 5
       },
-      "weighted_total": 94,
+      "raw_weighted_score": 470,
+      "max_weighted_score": 500,
+      "normalized_score_100": 94,
       "eligible": true
     },
     {
@@ -80,12 +82,10 @@
           "detail": "DISQUALIFIED: introducing extra camera/input modes expands frozen M6 UI, collision, remap, and QA scope."
         }
       },
-      "scores": {
-        "C01_task_usability": 92,
-        "C02_m6_scope_discipline": 20,
-        "C03_input_remap_maintainability": 50
-      },
-      "weighted_total": 62,
+      "scores_0_to_5": null,
+      "raw_weighted_score": null,
+      "max_weighted_score": 500,
+      "normalized_score_100": null,
       "eligible": false
     }
   ]

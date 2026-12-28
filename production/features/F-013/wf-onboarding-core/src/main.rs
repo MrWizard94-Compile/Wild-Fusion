@@ -19,6 +19,8 @@ struct OnboardingReport {
     keybind_conflict_rejected: bool,
     settings_persist_across_restart_and_1_0_to_1_1_update: bool,
     settings_tamper_rejected: bool,
+    invalid_settings_invariants_rejected: bool,
+    non_empty_inventory_start_rejected: bool,
     remapped_interact_key_used_in_playthrough: bool,
     zero_instruction_stages_completed: usize,
     seeded_fault_recovered: bool,
@@ -26,6 +28,7 @@ struct OnboardingReport {
     next_objective_text: String,
     fabricated_human_feedback_rejected: bool,
     missing_disclosure_rejected: bool,
+    contradictory_disclosure_rejected: bool,
     human_participants_tested: u32,
     human_satisfaction_inferred: bool,
     actual_human_accessibility_feedback_available: bool,
@@ -67,6 +70,17 @@ fn main() {
         .map(|e| e.code == "SETTINGS_DIGEST_MISMATCH")
         .unwrap_or(false);
 
+    // Verify valid-digest invariant violations fail closed on load
+    let mut bad_inv = AccessibilitySettings::default_v1_0();
+    bad_inv.ui_scale_pct = 175;
+    bad_inv.settings_sha256 = bad_inv.compute_sha256();
+    let bad_inv_path = dir.join("bad-scale-settings.json");
+    fs::write(&bad_inv_path, serde_json::to_vec_pretty(&bad_inv).unwrap()).unwrap();
+    let invalid_settings_invariants_rejected = AccessibilitySettings::load_and_migrate(&bad_inv_path)
+        .err()
+        .map(|e| e.code == "UNSUPPORTED_UI_SCALE")
+        .unwrap_or(false);
+
     // Reload & migrate 1.0 -> 1.1 across restart preserving every setting bit-exact!
     let (migrated_s, did_migrate) = AccessibilitySettings::load_and_migrate(&cfg_path).unwrap();
     migrated_s.save_to_file(&cfg_path).unwrap();
@@ -86,6 +100,15 @@ fn main() {
     sess.replay_tutorial();
     let replay_tutorial_verified = sess.current_prompt().map(|p| p.stage_index) == Some(0);
 
+    // Non-empty inventory fails closed without panicking
+    let mut dirty = OnboardingSession::new_fresh_zero_instruction("agent_dirty_check");
+    dirty.inventory.insert("resource.wood".into(), 1);
+    let non_empty_inventory_start_rejected = dirty
+        .run_zero_instruction_playthrough(&reloaded_s)
+        .err()
+        .map(|e| e.code == "NON_EMPTY_START_INVENTORY")
+        .unwrap_or(false);
+
     // Zero-instruction playthrough using remapped settings
     sess.run_zero_instruction_playthrough(&reloaded_s).unwrap();
     let remapped_interact_key_used_in_playthrough = sess
@@ -103,6 +126,10 @@ fn main() {
     let missing_disclosure_rejected = validate_honest_feedback_disclosure(0, false, false)
         .err()
         .map(|e| e.code == "MISSING_UNAVAILABILITY_DISCLOSURE")
+        .unwrap_or(false);
+    let contradictory_disclosure_rejected = validate_honest_feedback_disclosure(2, false, true)
+        .err()
+        .map(|e| e.code == "CONTRADICTORY_FEEDBACK_DISCLOSURE")
         .unwrap_or(false);
     validate_honest_feedback_disclosure(0, false, true).unwrap();
 
@@ -124,6 +151,8 @@ fn main() {
         keybind_conflict_rejected,
         settings_persist_across_restart_and_1_0_to_1_1_update,
         settings_tamper_rejected,
+        invalid_settings_invariants_rejected,
+        non_empty_inventory_start_rejected,
         remapped_interact_key_used_in_playthrough,
         zero_instruction_stages_completed: sess.trace.len(),
         seeded_fault_recovered: sess.seeded_fault_encountered && sess.seeded_fault_recovered,
@@ -131,6 +160,7 @@ fn main() {
         next_objective_text: sess.next_objective_text.unwrap_or_default(),
         fabricated_human_feedback_rejected,
         missing_disclosure_rejected,
+        contradictory_disclosure_rejected,
         human_participants_tested: 0,
         human_satisfaction_inferred: false,
         actual_human_accessibility_feedback_available: false,

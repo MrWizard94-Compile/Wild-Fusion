@@ -31,10 +31,10 @@
     },
     {
       "work_package": "WP-F-009",
-      "status": "self_tested_candidate",
+      "status": "accepted",
       "role": "Redundant non-color icon + badge + text + recovery hints",
-      "path": "production/features/F-009/wp-f-009-receipt.v1.0.json",
-      "sha256": "270f33642485fc1df1cfd00c67ce2fdba1687153c7fa096c18b9af96031dcda9"
+      "path": "production/features/F-009/wp-f-009-completion-acceptance.v1.0.json",
+      "sha256": "cddc96b227562a2773af8cbe486560834dc9b466e17191e8aee2da335fd09508"
     }
   ],
   "predicates": {
