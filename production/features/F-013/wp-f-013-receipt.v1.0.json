@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-013",
+  "milestone": "M6",
+  "slice_id": "M6P-F-013-01_02",
+  "covered_slices": [
+    "M6P-F-013-01-A",
+    "M6P-F-013-02-A"
+  ],
+  "work_id": "WP-F-013-A",
+  "review_id": "WP-F-013-B",
+  "integration_id": "WP-F-013-C",
+  "status": "self_tested_candidate",
+  "evidence_level": "runtime_verified_m6_feature",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "3b8cb9267000cb20f0847c45c136fbdd1a09e225",
+  "predecessor_acceptances": [
+    {
+      "work_package": "WP-F-001",
+      "status": "accepted",
+      "path": "production/features/F-001/wp-f-001-completion-acceptance.v1.0.json",
+      "sha256": "56346463c75f02fc2a18e1f9e65317483ddb848657cf815be488a8270a7770d2"
+    },
+    {
+      "work_package": "WP-F-009",
+      "status": "self_tested_candidate",
+      "path": "production/features/F-009/wp-f-009-receipt.v1.0.json",
+      "sha256": "270f33642485fc1df1cfd00c67ce2fdba1687153c7fa096c18b9af96031dcda9"
+    }
+  ],
+  "write_set": [
+    "production/features/F-013/"
+  ],
+  "review_write_set": [
+    "evidence/m6/WP-F-013/"
+  ],
+  "consumed_interfaces": [
+    "IF-08",
+    "IF-10"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "CARGO_NET_OFFLINE=true RUSTFLAGS=\"-D warnings\" cargo test --locked --manifest-path production/features/F-013/wf-onboarding-core/Cargo.toml",
+      "node production/features/F-013/verify-wp-f-013.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "production/features/F-013/wf-onboarding-core/Cargo.toml": "fa91cc9746ee2b150f1e47fad6c7f6481f1ac803b67c0fdf121de956550b0196",
+      "production/features/F-013/wf-onboarding-core/Cargo.lock": "28c8fd6c049244b9349433ab8eace7469b31b9e04239cee51995eae5bd913b75",
+      "production/features/F-013/wf-onboarding-core/src/lib.rs": "ecea0cffb439a4d6b1dee3e320aeb645719e31f6715d55a1834e56cb43d1caee",
+      "production/features/F-013/wf-onboarding-core/src/main.rs": "d3d2bbbae3b89539c061880a15d8acbcf0852391ab8c086146c85310db99e4dd",
+      "production/features/F-013/d03-camera-input-comparator.v1.0.json": "b3bc9c5ff5a0636971286358b33139d37a2b0e5a77e883fbd2541b61bd263516",
+      "production/features/F-013/d32-accessibility-evidence.v1.0.json": "47f8a568a4a6d31340700b405cb4846b020cfa561e8571168f60467f7d65a792",
+      "production/features/F-013/verify-wp-f-013.mjs": "9944c08c583cc896b4bf6be11f3761a220ef5fb936aa444ae29d887ed08ae5aa"
+    },
+    "deterministic_digests": {
+      "onboarding_sha256": "efcc33855d29274596c3393f55e4945237157949b8ab496ca6d4c57d9b5e3ac4",
+      "d03_bundle_sha256": "b3bc9c5ff5a0636971286358b33139d37a2b0e5a77e883fbd2541b61bd263516",
+      "d32_bundle_sha256": "47f8a568a4a6d31340700b405cb4846b020cfa561e8571168f60467f7d65a792"
+    }
+  },
+  "case_execution": {
+    "id": "M6-027",
+    "verdict": "PASS",
+    "scope": "owned_case_automated_non_human_limitation_disclosed"
+  },
+  "required_local_cases": [
+    {
+      "id": "M6-027",
+      "verdict": "PASS",
+      "owner": "WP-F-013",
+      "role": "owned_case"
+    }
+  ],
+  "decision_evidence_bundles": {
+    "D-03": {
+      "path": "production/features/F-013/d03-camera-input-comparator.v1.0.json",
+      "sha256": "b3bc9c5ff5a0636971286358b33139d37a2b0e5a77e883fbd2541b61bd263516",
+      "recommended_family": "FP"
+    },
+    "D-32": {
+      "path": "production/features/F-013/d32-accessibility-evidence.v1.0.json",
+      "sha256": "47f8a568a4a6d31340700b405cb4846b020cfa561e8571168f60467f7d65a792",
+      "recommended_family": "MANDATORY",
+      "human_accessibility_feedback_available": false
+    }
+  },
+  "runtime_report": {
+    "schema_version": "1.0",
+    "work_package": "WP-F-013",
+    "total_contextual_prompts": 8,
+    "all_prompts_keyboard_only": true,
+    "all_prompts_discoverable_no_docs": true,
+    "skip_tutorial_verified": true,
+    "replay_tutorial_verified": true,
+    "keybind_conflict_rejected": true,
+    "settings_persist_across_restart_and_1_0_to_1_1_update": true,
+    "settings_tamper_rejected": true,
+    "remapped_interact_key_used_in_playthrough": true,
+    "zero_instruction_stages_completed": 8,
+    "seeded_fault_recovered": true,
+    "next_objective_id": "obj.m6.expand_multiplayer_circuit_line",
+    "next_objective_text": "Share factory permissions with a second player and automate Basic Circuits for outpost expansion.",
+    "fabricated_human_feedback_rejected": true,
+    "missing_disclosure_rejected": true,
+    "human_participants_tested": 0,
+    "human_satisfaction_inferred": false,
+    "actual_human_accessibility_feedback_available": false,
+    "reviewer_limitations": "Automated zero-instruction deterministic agent run only; zero human participants were tested. Human satisfaction, subjective fun, and lived-experience accessibility participant feedback are explicitly marked unavailable and NOT inferred.",
+    "friction_notes": [
+      {
+        "stage_id": "gather_raw",
+        "severity": "low",
+        "observation": "Distant coal deposit requires scanning compass markers beyond immediate spawn ridge.",
+        "recommended_polish": "Keep non-color distance indicator visible on HUD compass."
+      },
+      {
+        "stage_id": "diagnose_and_recover_fault",
+        "severity": "low",
+        "observation": "Zero-instruction agent relies on explicit recovery_hint text alongside [NOPWR]/[FULL] badge.",
+        "recommended_polish": "Keep concise one-line recovery_hint pinned directly under status badge."
+      }
+    ],
+    "trace": [
+      {
+        "stage_index": 0,
+        "stage_id": "spawn_and_orient",
+        "trigger_prompt_text": "Locate nearby timber, stone, and scrap markers on the compass HUD.",
+        "action_performed": "orient_to_compass_markers",
+        "keyboard_binding_used": "KeyW",
+        "outcome": "located starter deposits",
+        "elapsed_sim_sec": 25
+      },
+      {
+        "stage_index": 1,
+        "stage_id": "gather_raw",
+        "trigger_prompt_text": "Press Interact at highlighted surface deposits to gather wood, stone, scrap, iron ore, and coal.",
+        "action_performed": "gather_starter_deposits",
+        "keyboard_binding_used": "KeyG",
+        "outcome": "collected wood/stone/scrap/iron_ore/coal",
+        "elapsed_sim_sec": 135
+      },
+      {
+        "stage_index": 2,
+        "stage_id": "craft_workbench",
+        "trigger_prompt_text": "Open Inventory and craft a Starter Workbench and Copper Wire.",
+        "action_performed": "craft_workbench_and_wire",
+        "keyboard_binding_used": "Tab",
+        "outcome": "workbench ready",
+        "elapsed_sim_sec": 180
+      },
+      {
+        "stage_index": 3,
+        "stage_id": "build_workshop",
+        "trigger_prompt_text": "Open Build Menu to place foundations, storage container, and a fuel-fired smelter.",
+        "action_performed": "place_foundation_storage_smelter",
+        "keyboard_binding_used": "KeyB",
+        "outcome": "workshop footprint established",
+        "elapsed_sim_sec": 270
+      },
+      {
+        "stage_index": 4,
+        "stage_id": "power_grid",
+        "trigger_prompt_text": "Place a 10 kW Coal Generator, load coal fuel, and link it via Power Pole.",
+        "action_performed": "place_10kw_generator_and_pole",
+        "keyboard_binding_used": "KeyB",
+        "outcome": "10 kW starter grid online",
+        "elapsed_sim_sec": 350
+      },
+      {
+        "stage_index": 5,
+        "stage_id": "automate_chain",
+        "trigger_prompt_text": "Connect Extractor -> Smelter -> Conveyor -> 4 kW Electric Assembler to produce Mechanical Parts.",
+        "action_performed": "connect_extractor_smelter_belt_assembler",
+        "keyboard_binding_used": "KeyB",
+        "outcome": "produced 2 component.mechanical_parts",
+        "elapsed_sim_sec": 470
+      },
+      {
+        "stage_index": 6,
+        "stage_id": "diagnose_and_recover_fault",
+        "trigger_prompt_text": "Open Diagnostics on the halted machine ([NOPWR]/[FULL]), follow recovery hint to restore production.",
+        "action_performed": "inspect_nopwr_and_full_badges_and_recover",
+        "keyboard_binding_used": "KeyF",
+        "outcome": "fault resolved via recovery_hint",
+        "elapsed_sim_sec": 530
+      },
+      {
+        "stage_index": 7,
+        "stage_id": "expand_and_next_goal",
+        "trigger_prompt_text": "Craft Conveyor Segments from Mechanical Parts to expand your factory and unlock Basic Circuit expansion.",
+        "action_performed": "craft_and_place_expansion_conveyor",
+        "keyboard_binding_used": "Enter",
+        "outcome": "factory expanded; next objective unlocked",
+        "elapsed_sim_sec": 600
+      }
+    ],
+    "onboarding_sha256": "efcc33855d29274596c3393f55e4945237157949b8ab496ca6d4c57d9b5e3ac4"
+  },
+  "independent_review": null,
+  "negative_controls_verified": 8
+}

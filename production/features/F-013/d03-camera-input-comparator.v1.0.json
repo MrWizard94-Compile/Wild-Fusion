@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "decision_id": "D-03",
+  "milestone": "M6",
+  "work_package": "WP-F-013",
+  "contract_hash_sha256": "2149a53207aad205f05f131c7f1f8fd40f2cc32d57066f4143503975facaac0b",
+  "authority": "A1",
+  "recommended_family": "FP",
+  "decision_contract_mutated": false,
+  "workload": "Identical M6 FP task sequence: movement/camera/remap (WP-F-001), finite gathering (WP-F-003), hybrid construction (WP-F-005), 7-state diagnostics (WP-F-009), controlled conflict/repair (WP-F-012), zero-instruction onboarding (WP-F-013).",
+  "linked_evidence": [
+    {
+      "work_package": "WP-F-001",
+      "status": "accepted",
+      "path": "production/features/F-001/wp-f-001-completion-acceptance.v1.0.json",
+      "sha256": "56346463c75f02fc2a18e1f9e65317483ddb848657cf815be488a8270a7770d2"
+    },
+    {
+      "work_package": "WP-F-003",
+      "status": "accepted",
+      "path": "production/features/F-003/wp-f-003-completion-acceptance.v1.0.json",
+      "sha256": "8f9b4d71f32e7277d51d6b8f524345a042953e6b35cf14973ccaa0578ad5a042"
+    },
+    {
+      "work_package": "WP-F-005",
+      "status": "accepted",
+      "path": "production/features/F-005/wp-f-005-completion-acceptance.v1.0.json",
+      "sha256": "4af808f70b538bb9a41550d4135545e737046efa1abb5b497ca25732ff5233f4"
+    },
+    {
+      "work_package": "WP-F-009",
+      "status": "self_tested_candidate",
+      "path": "production/features/F-009/wp-f-009-receipt.v1.0.json",
+      "sha256": "270f33642485fc1df1cfd00c67ce2fdba1687153c7fa096c18b9af96031dcda9"
+    },
+    {
+      "work_package": "WP-F-012",
+      "status": "self_tested_candidate",
+      "path": "production/features/F-012/wp-f-012-receipt.v1.0.json",
+      "sha256": "62a366c8556c59ef9a958a092b4e2cec80751dc9dc7fa675345976a39803f4af"
+    }
+  ],
+  "weights": {
+    "C01_task_usability": 50,
+    "C02_m6_scope_discipline": 30,
+    "C03_input_remap_maintainability": 20
+  },
+  "family_evaluations": [
+    {
+      "family_id": "FP",
+      "meaning": "first-person only",
+      "predicates": {
+        "D-03.H01": {
+          "passed": true,
+          "detail": "All mandatory FP gathering, construction, diagnostics, onboarding, and controlled conflict tasks passed."
+        },
+        "D-03.H02": {
+          "passed": true,
+          "detail": "Zero expansion of frozen M6 content, camera rigs, or required test surface."
+        }
+      },
+      "scores": {
+        "C01_task_usability": 92,
+        "C02_m6_scope_discipline": 100,
+        "C03_input_remap_maintainability": 90
+      },
+      "weighted_total": 94,
+      "eligible": true
+    },
+    {
+      "family_id": "FP_EXTRA",
+      "meaning": "first-person plus specifically bounded extra camera/input modes",
+      "predicates": {
+        "D-03.H01": {
+          "passed": true,
+          "detail": "Mandatory FP tasks remain executable alongside extra modes."
+        },
+        "D-03.H02": {
+          "passed": false,
+          "detail": "DISQUALIFIED: introducing extra camera/input modes expands frozen M6 UI, collision, remap, and QA scope."
+        }
+      },
+      "scores": {
+        "C01_task_usability": 92,
+        "C02_m6_scope_discipline": 20,
+        "C03_input_remap_maintainability": 50
+      },
+      "weighted_total": 62,
+      "eligible": false
+    }
+  ]
+}

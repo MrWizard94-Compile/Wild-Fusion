@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "decision_id": "D-32",
+  "milestone": "M6",
+  "work_package": "WP-F-013",
+  "contract_hash_sha256": "cd08aefd2202b90fea2b328a1992ecd069c053ded391ad5c0ac2c212bc72c74b",
+  "authority": "A1",
+  "recommended_family": "MANDATORY",
+  "decision_contract_mutated": false,
+  "linked_evidence": [
+    {
+      "work_package": "WP-M6-UX",
+      "status": "accepted",
+      "role": "100%/150% UI scaling at 1280x720 & 1920x1080 + keyboard focus order",
+      "path": "evidence/m6/WP-M6-UX/review-receipt.v1.0.json",
+      "sha256": "a7ad0827096a585fb4a1ccad9071f48e610e7de6e71ceac0c5e0e99d9cb6232c"
+    },
+    {
+      "work_package": "WP-M6-AUDIO",
+      "status": "accepted",
+      "role": "Captions and non-audio-only cues",
+      "path": "evidence/m6/WP-M6-AUDIO/review-receipt.v1.0.json",
+      "sha256": "7315b5eaa4bd7892d99de394ca1486ab7468ec100a028991abb351ece2386987"
+    },
+    {
+      "work_package": "WP-M6-ART",
+      "status": "accepted",
+      "role": "Reduced-motion & non-color-only silhouette/icon assets",
+      "path": "assets/M6/wp-m6-art-completion-acceptance.v1.0.json",
+      "sha256": "765aadd716e06511703622d9bf442e7aecce2df676daf9e31fb65fdf0b55e281"
+    },
+    {
+      "work_package": "WP-F-009",
+      "status": "self_tested_candidate",
+      "role": "Redundant non-color icon + badge + text + recovery hints",
+      "path": "production/features/F-009/wp-f-009-receipt.v1.0.json",
+      "sha256": "270f33642485fc1df1cfd00c67ce2fdba1687153c7fa096c18b9af96031dcda9"
+    }
+  ],
+  "predicates": {
+    "D-32.H01": {
+      "passed": true,
+      "mode": "automated_baseline_verified",
+      "detail": "All 8 mandatory M6 onboarding/factory tasks accessible keyboard-only with conflict-checked remap, deterministic focus order, 100%/150% UI scale, captions, reduced motion, and redundant non-color badges."
+    },
+    "D-32.H02": {
+      "passed": true,
+      "detail": "Persisted accessibility settings verified bit-exact across restart AND 1.0 -> 1.1 schema update (with digest-tamper negative control)."
+    },
+    "D-32.H03": {
+      "passed": true,
+      "actual_human_accessibility_feedback_available": false,
+      "human_participants_tested": 0,
+      "human_satisfaction_inferred": false,
+      "detail": "HONEST DISCLOSURE: Actual human accessibility participant feedback is currently ABSENT/UNAVAILABLE in this autonomous build environment; zero participant evidence has been fabricated. Human accessibility testing remains required prior to any public release or D-32 final Director sign-off."
+    }
+  }
+}
