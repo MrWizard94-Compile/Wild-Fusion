@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M6",
+  "milestone": "M6",
+  "role": "director_gate",
+  "status": "accepted",
+  "predecessor_acceptances": [
+    {
+      "work_package": "G-M5",
+      "path": "evidence/gates/M5/g-m5-completion-acceptance.v1.0.json",
+      "commit_sha": "7616120e4920e18056956bd42a34856143f52406"
+    },
+    {
+      "work_package": "WP-M6-ART",
+      "path": "assets/M6/wp-m6-art-completion-acceptance.v1.0.json",
+      "commit_sha": "ad94fc3cf83b913a9dc536c0ff473ad19c512bc4"
+    },
+    {
+      "work_package": "WP-M6-AUDIO",
+      "path": "audio/M6/wp-m6-audio-completion-acceptance.v1.0.json",
+      "commit_sha": "f61ac43149bd880de4739233981ba1219c3dc310"
+    },
+    {
+      "work_package": "WP-M6-UX",
+      "path": "presentation/M6/wp-m6-ux-completion-acceptance.v1.0.json",
+      "commit_sha": "62deecadacdbda5e537873ab6b25cb83d8f2d62e"
+    },
+    {
+      "work_package": "WP-F-001",
+      "path": "production/features/F-001/wp-f-001-completion-acceptance.v1.0.json",
+      "commit_sha": "5aeec2a34e96bac4ac18735e0ab7a5377bfa170f"
+    },
+    {
+      "work_package": "WP-F-002",
+      "path": "production/features/F-002/wp-f-002-completion-acceptance.v1.0.json",
+      "commit_sha": "ffde70fd6d3c1bba48a2b6ceedfa237ba548a09c"
+    },
+    {
+      "work_package": "WP-F-003",
+      "path": "production/features/F-003/wp-f-003-completion-acceptance.v1.0.json",
+      "commit_sha": "d41bb1fc4cce3d399ffb763af34550915d0d8ac3"
+    },
+    {
+      "work_package": "WP-F-004",
+      "path": "production/features/F-004/wp-f-004-completion-acceptance.v1.0.json",
+      "commit_sha": "d0a97b8eb44da7e377675e8ad4e9ed38d687120d"
+    },
+    {
+      "work_package": "WP-F-005",
+      "path": "production/features/F-005/wp-f-005-completion-acceptance.v1.0.json",
+      "commit_sha": "92a6dc731436899f3e0f691b6bac9926d74089b9"
+    },
+    {
+      "work_package": "WP-F-006",
+      "path": "production/features/F-006/wp-f-006-completion-acceptance.v1.0.json",
+      "commit_sha": "ae1dc96d04e5483a3073007b21455b6c803f195a"
+    },
+    {
+      "work_package": "WP-F-007",
+      "path": "production/features/F-007/wp-f-007-completion-acceptance.v1.0.json",
+      "commit_sha": "ddb34a21f97dfb51033a3a88da2b6407981ba563"
+    },
+    {
+      "work_package": "WP-F-008",
+      "path": "production/features/F-008/wp-f-008-completion-acceptance.v1.0.json",
+      "commit_sha": "c545ed71ee90f76b2a54c0fb15cf929af5954fbd"
+    },
+    {
+      "work_package": "WP-F-009",
+      "path": "production/features/F-009/wp-f-009-completion-acceptance.v1.0.json",
+      "commit_sha": "6afb283363484ab87a9f8c7441dcf1da75e80811"
+    },
+    {
+      "work_package": "WP-F-010",
+      "path": "production/features/F-010/wp-f-010-completion-acceptance.v1.0.json",
+      "commit_sha": "53d6944a5bd69c4a9450cc9c340e7a99e905dcb2"
+    },
+    {
+      "work_package": "WP-F-011",
+      "path": "production/features/F-011/wp-f-011-completion-acceptance.v1.0.json",
+      "commit_sha": "a2c3329afd8926bf3f7cd5c42ebd91ff39d6a7f8"
+    },
+    {
+      "work_package": "WP-F-012",
+      "path": "production/features/F-012/wp-f-012-completion-acceptance.v1.0.json",
+      "commit_sha": "1a6732ab312f4b6aee1abbb0d06a3225c1d05a2e"
+    },
+    {
+      "work_package": "WP-F-013",
+      "path": "production/features/F-013/wp-f-013-completion-acceptance.v1.0.json",
+      "commit_sha": "1e4b7efcaa43b41438f35f7a937967af62d3d7b6"
+    }
+  ],
+  "gate_integration": {
+    "slice_id": "G-M6-GATE",
+    "work_id": "G-M6-A",
+    "review_id": "G-M6-B",
+    "integration_id": "G-M6-C",
+    "reviewer_conversation_id": "b4661f85-cd8a-4380-bd60-ef8770403ae0",
+    "prior_rejected_review_conversation_id": "60554493-6a4b-4137-a539-f50cc03b8417",
+    "status": "accepted",
+    "receipt_path": "evidence/gates/M6/g-m6-gate-status-report.v1.0.json",
+    "receipt_sha256": "4b8028e99b553120e503e244377f1fe670e1d9e5abaae89c10df0c25490713f6",
+    "review_receipt_path": "evidence/m6/G-M6/review-receipt.v1.0.json",
+    "review_receipt_sha256": "cec37d9d7ac55adacd8deed482a0b27c97c3277a8b362b59d187aff5392d1856",
+    "deterministic_gameplay_digest_sha256": "2b87d9e15a8136d51f2b7a172d35ebf6d707ac866118093828e09f1bde0d3921"
+  },
+  "close_g_m6": {
+    "id": "CLOSE:G-M6",
+    "status": "accepted",
+    "required_outputs": [
+      {
+        "id": "G-M6/OUT-01",
+        "statement": "M6 integrated gate verification & 35/35 case matrix rollup (16/16 accepted WPs, live catalog/scope guards, real-domain 30 Hz server scaling & CPU/RSS/WAL soak, live 13 gameplay + 9 correctness + 3 journeys, 14/14 negative controls, SCHEMA_VALID)",
+        "path": "evidence/gates/M6/g-m6-gate-status-report.v1.0.json",
+        "sha256": "4b8028e99b553120e503e244377f1fe670e1d9e5abaae89c10df0c25490713f6",
+        "verdict": "PASS"
+      },
+      {
+        "id": "G-M6/OUT-02",
+        "statement": "Physical PA-03 / M6-023 workstation hardware GPU soak on MrWizard94 (Windows 11, NVIDIA GeForce GTX 1660 Ti, Vulkan, 3x600s m6_workshop + 3x600s m6_wilderness @ 1920x1080, worst p95=4.895ms <= 16.7ms, worst p99=5.976ms <= 33.3ms, 6 visually verified non-blank PNG captures)",
+        "path": "evidence/gates/M6/m6-023-workstation-gpu-receipt.v1.0.json",
+        "sha256": "b8c2db0dfdf4a4a45930bf352c442e603eba975d573c8a3bf7338c750dee6c3d",
+        "verdict": "PASS"
+      },
+      {
+        "id": "G-M6/OUT-03",
+        "statement": "Locked M6 decisions record (D-03: FP, D-14: HS, D-32: MANDATORY M6 baseline with H03 honest disclosure and M7+ regressions explicitly open; frozen planning/ contracts untouched)",
+        "path": "evidence/gates/M6/m6-decisions-record.v1.0.json",
+        "sha256": "145193662f51844cc47dc931aad7fcd06a46305418e68db0a22b0e5b062e085c",
+        "verdict": "PASS"
+      }
+    ],
+    "mandatory_m6_cases_summary": {
+      "total": 35,
+      "passed": 35,
+      "gate_owned_cases": [
+        "M6-001",
+        "M6-022",
+        "M6-023",
+        "M6-024",
+        "M6-025",
+        "M6-028",
+        "M6-030"
+      ],
+      "wp_owned_cases_count": 28
+    },
+    "locked_m6_decisions": {
+      "D-03": "FP (first-person only; 470/500 = 94.0; FP_EXTRA disqualified H02)",
+      "D-14": "HS (health and stamina; 480/500 = 96.0 / WP-F-002 91.8 vs HSH 77.0; SIMPLER disqualified H01)",
+      "D-32": "MANDATORY (M6 accessibility baseline accepted; H03 honest unavailable-human-feedback disclosure; M7+ regressions open)"
+    }
+  },
+  "honest_non_human_disclosures": {
+    "human_participants_tested": 0,
+    "human_enjoyment_claimed": false,
+    "actual_human_accessibility_feedback_available": false,
+    "statement": "All M6 verification, playthroughs (M6-027, M6-030), and accessibility baseline checks (D-32) were executed deterministically by autonomous agents/tooling. Subjective human enjoyment (docs/02 §16) and lived-experience human accessibility feedback (D-32.H03) are explicitly marked unavailable and remain mandatory before public release or final Director sign-off."
+  },
+  "accept_g_m6": {
+    "id": "ACCEPT:G-M6",
+    "status": "accepted",
+    "unlocks": [
+      "M7 (pending explicit Director approval)"
+    ],
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked"
+  },
+  "timestamp_utc": "2026-12-28T23:01:00Z"
+}

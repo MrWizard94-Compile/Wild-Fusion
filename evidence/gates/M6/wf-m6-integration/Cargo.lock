@@ -270,9 +270,14 @@ dependencies = [
  "wf-authority-core",
  "wf-automation-core",
  "wf-conflict-core",
+ "wf-content-core",
  "wf-diagnostics-core",
+ "wf-industry-core",
  "wf-multiplayer-core",
  "wf-onboarding-core",
+ "wf-persistence-core",
+ "wf-power-core",
+ "wf-processing-core",
  "wf-world-core",
 ]
 
@@ -317,6 +322,18 @@ dependencies = [
  "serde_json",
  "sha2",
  "wf-content-core",
+]
+
+[[package]]
+name = "wf-processing-core"
+version = "0.1.0"
+dependencies = [
+ "serde",
+ "serde_json",
+ "wf-architecture-contracts",
+ "wf-industry-core",
+ "wf-persistence-core",
+ "wf-power-core",
 ]
 
 [[package]]

@@ -1,17 +1,33 @@
 {
   "schema_version": "1.0",
+  "work_package": "G-M6",
   "milestone": "M6",
   "gate": "G-M6",
-  "g_m6_closed": false,
-  "m6_gate_accepted": false,
-  "status": "pre_pa03_and_review_gate_candidate",
+  "slice_id": "G-M6-GATE",
+  "work_id": "G-M6-A",
+  "review_id": "G-M6-B",
+  "integration_id": "G-M6-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m6_gate",
+  "runtime_promotion_allowed": true,
+  "g_m6_closed": true,
+  "m6_gate_accepted": true,
   "external_spend_usd": 0,
   "public_release_authorized": false,
   "cap16_status": "blocked",
-  "execution_baseline": "a35b0103879bb842cd572712147f3699f3cdaaad",
+  "human_participants_tested": 0,
+  "human_enjoyment_claimed": false,
+  "actual_human_accessibility_feedback_available": false,
+  "execution_baseline": "4a5cac4c5f47b6473e4c7fea58d49a3ce08a2864",
+  "write_set": [
+    "evidence/gates/M6/"
+  ],
+  "review_write_set": [
+    "evidence/m6/G-M6/"
+  ],
   "work_packages_summary": {
     "total_feature_and_asset_wps": 16,
-    "accepted_count": 12,
+    "accepted_count": 16,
     "accepted_wps": [
       "WP-F-001",
       "WP-F-002",
@@ -19,20 +35,19 @@
       "WP-F-004",
       "WP-F-005",
       "WP-F-006",
+      "WP-F-007",
       "WP-F-008",
+      "WP-F-009",
       "WP-F-010",
       "WP-F-011",
+      "WP-F-012",
+      "WP-F-013",
       "WP-M6-ART",
       "WP-M6-AUDIO",
       "WP-M6-UX"
     ],
-    "self_tested_candidate_pending_review_count": 4,
-    "self_tested_candidate_pending_review_wps": [
-      "WP-F-007",
-      "WP-F-009",
-      "WP-F-012",
-      "WP-F-013"
-    ]
+    "self_tested_candidate_pending_review_count": 0,
+    "self_tested_candidate_pending_review_wps": []
   },
   "work_packages": [
     {
@@ -41,6 +56,8 @@
       "receipt_path": "production/features/F-001/wp-f-001-receipt.v1.0.json",
       "receipt_sha256": "fd804225f28d527d9c236fb547944d5ee7a989e34ea1e97bafa881f87c792d48",
       "acceptance_path": "production/features/F-001/wp-f-001-completion-acceptance.v1.0.json",
+      "acceptance_sha256": "56346463c75f02fc2a18e1f9e65317483ddb848657cf815be488a8270a7770d2",
+      "reviewer_conversation_id": "2be69718c7bb0cf31724793c23f27ab7",
       "cases": [
         "M6-002",
         "RC-R-093"
@@ -52,6 +69,8 @@
       "receipt_path": "production/features/F-002/wp-f-002-receipt.v1.0.json",
       "receipt_sha256": "150546798c836a21663d9e8821025cf069ae2cebadbb5d22bf82267c71f40ed3",
       "acceptance_path": "production/features/F-002/wp-f-002-completion-acceptance.v1.0.json",
+      "acceptance_sha256": "78275a88941b8d565e4ea639fc81e9d5291dbe7f2778aa00d829a14cde21db88",
+      "reviewer_conversation_id": "fd34ed75591e64a0a37a2a2bcd25b61d",
       "cases": [
         "M6-018",
         "M6-029"
@@ -63,6 +82,8 @@
       "receipt_path": "production/features/F-003/wp-f-003-receipt.v1.0.json",
       "receipt_sha256": "860b44f417836e18164510285440c20c72ef5657911b57be709f93524cf03c74",
       "acceptance_path": "production/features/F-003/wp-f-003-completion-acceptance.v1.0.json",
+      "acceptance_sha256": "8f9b4d71f32e7277d51d6b8f524345a042953e6b35cf14973ccaa0578ad5a042",
+      "reviewer_conversation_id": "3b219b786acba87aa8afd25a42dbd3a6",
       "cases": [
         "M6-004"
       ]
@@ -73,6 +94,8 @@
       "receipt_path": "production/features/F-004/wp-f-004-receipt.v1.0.json",
       "receipt_sha256": "99187a80548895db20617ac79301e50ea73a9b1e7824756dd7b0108c12821b25",
       "acceptance_path": "production/features/F-004/wp-f-004-completion-acceptance.v1.0.json",
+      "acceptance_sha256": "ac45a0b1a7d330d3fb8d982e84c92714a7ac6ba90f6aeb8ba4fcc84fa9362522",
+      "reviewer_conversation_id": "7ff09e504c85bd5f0bf2adf10b3c86f0",
       "cases": [
         "M6-005",
         "M6-006",
@@ -85,6 +108,8 @@
       "receipt_path": "production/features/F-005/wp-f-005-receipt.v1.0.json",
       "receipt_sha256": "9f79503d300b1842751a9b47e7f981c90d67b86395a7b00b3eaaee2c39d39505",
       "acceptance_path": "production/features/F-005/wp-f-005-completion-acceptance.v1.0.json",
+      "acceptance_sha256": "4af808f70b538bb9a41550d4135545e737046efa1abb5b497ca25732ff5233f4",
+      "reviewer_conversation_id": "9686853f38fd54fcc4587e0cc27a652e",
       "cases": [
         "M6-007",
         "RC-R-115"
@@ -96,6 +121,8 @@
       "receipt_path": "production/features/F-006/wp-f-006-receipt.v1.0.json",
       "receipt_sha256": "a0fcc7df7e6976385c83e74dad8d384587757af1b311172e66e9a91a42c767d2",
       "acceptance_path": "production/features/F-006/wp-f-006-completion-acceptance.v1.0.json",
+      "acceptance_sha256": "2ad4ba385e1ae3730e7e8dd2258825ac87210296d79f3081bbd6361bfdb5d47b",
+      "reviewer_conversation_id": "0168d954e48c29b4c8bccf2f3898d1db",
       "cases": [
         "M6-008",
         "M6-009"
@@ -103,10 +130,12 @@
     },
     {
       "work_package": "WP-F-007",
-      "status": "self_tested_candidate_pending_independent_review",
+      "status": "accepted",
       "receipt_path": "production/features/F-007/wp-f-007-receipt.v1.0.json",
-      "receipt_sha256": "824721c9ffce7c54219b4b8b0bba094a099ce9fb1b53aa9d10f7488b797059fe",
-      "acceptance_path": null,
+      "receipt_sha256": "5cb93836059ae9819e4c5f74836d2a8963bc380c82a882abfaeba343cea026db",
+      "acceptance_path": "production/features/F-007/wp-f-007-completion-acceptance.v1.0.json",
+      "acceptance_sha256": "d7f480aa00db9c6f5ec5e58f34ce05321cf645e7d848d86d5d38ca5fa0c1a42f",
+      "reviewer_conversation_id": "95cb35ce-b978-4013-9b8b-d2c37a5702bd",
       "cases": [
         "M6-010",
         "M6-011"
@@ -118,6 +147,8 @@
       "receipt_path": "production/features/F-008/wp-f-008-receipt.v1.0.json",
       "receipt_sha256": "740f7f1aef6955b107ad327d97cae02ecba5da5a20d445eb44a558c6ea309939",
       "acceptance_path": "production/features/F-008/wp-f-008-completion-acceptance.v1.0.json",
+      "acceptance_sha256": "654729da94259494284863280b4690615b561b973f969d7f3eba0a1c1d1df6f0",
+      "reviewer_conversation_id": "0195ea015fedb74fbf0bc323e2989c02",
       "cases": [
         "M6-012",
         "RC-R-104"
@@ -125,10 +156,12 @@
     },
     {
       "work_package": "WP-F-009",
-      "status": "self_tested_candidate_pending_independent_review",
+      "status": "accepted",
       "receipt_path": "production/features/F-009/wp-f-009-receipt.v1.0.json",
-      "receipt_sha256": "270f33642485fc1df1cfd00c67ce2fdba1687153c7fa096c18b9af96031dcda9",
-      "acceptance_path": null,
+      "receipt_sha256": "63492876abef551df67b125d4553a8ed423313ded289aa8b3ee18c6a78f33efc",
+      "acceptance_path": "production/features/F-009/wp-f-009-completion-acceptance.v1.0.json",
+      "acceptance_sha256": "cddc96b227562a2773af8cbe486560834dc9b466e17191e8aee2da335fd09508",
+      "reviewer_conversation_id": "9b3dad93-ff9b-4b4f-811a-8bfefd9586fb",
       "cases": [
         "M6-013",
         "RC-R-102"
@@ -140,6 +173,8 @@
       "receipt_path": "production/features/F-010/wp-f-010-receipt.v1.0.json",
       "receipt_sha256": "b653833b48af88dda923482d9fa1e9bd7d1f4eb44702259f7cc99d997631584f",
       "acceptance_path": "production/features/F-010/wp-f-010-completion-acceptance.v1.0.json",
+      "acceptance_sha256": "4c5549c3b71d2f10803980c6f4e868818fc8aad29fbe937c140ca73aba75c087",
+      "reviewer_conversation_id": "b3f569b3e4043457303c6574c7ab7340",
       "cases": [
         "M6-003"
       ]
@@ -150,6 +185,8 @@
       "receipt_path": "production/features/F-011/wp-f-011-receipt.v1.0.json",
       "receipt_sha256": "8425aef5652f934ab62e3459c80a3b12fcbc934deeb152ecd9773bdf57fbf36c",
       "acceptance_path": "production/features/F-011/wp-f-011-completion-acceptance.v1.0.json",
+      "acceptance_sha256": "65fb8281858d1dc786255af7ee6306bb1727b6be57b17743365e63f7458ae7dd",
+      "reviewer_conversation_id": "56055a167a873ac82af38bb764c886d6",
       "cases": [
         "M6-015",
         "M6-016",
@@ -160,10 +197,12 @@
     },
     {
       "work_package": "WP-F-012",
-      "status": "self_tested_candidate_pending_independent_review",
+      "status": "accepted",
       "receipt_path": "production/features/F-012/wp-f-012-receipt.v1.0.json",
-      "receipt_sha256": "62a366c8556c59ef9a958a092b4e2cec80751dc9dc7fa675345976a39803f4af",
-      "acceptance_path": null,
+      "receipt_sha256": "cae8e0716d1b5872f500f13308b4c126a5e58e6d4f77bddd0086eabc801b1f12",
+      "acceptance_path": "production/features/F-012/wp-f-012-completion-acceptance.v1.0.json",
+      "acceptance_sha256": "0efc6bd6daa293e5434ecc7d1a033f2b824970ff928aec53358c43fed384eca3",
+      "reviewer_conversation_id": "fdc41470-29f5-4025-a69f-7e3ffc1fe5a0",
       "cases": [
         "M6-014",
         "M6-017"
@@ -171,10 +210,12 @@
     },
     {
       "work_package": "WP-F-013",
-      "status": "self_tested_candidate_pending_independent_review",
+      "status": "accepted",
       "receipt_path": "production/features/F-013/wp-f-013-receipt.v1.0.json",
-      "receipt_sha256": "440b5ac5b0547bb74c280aabad993fc8de1ee9bcdd7b38d42356023f6fb5dd8e",
-      "acceptance_path": null,
+      "receipt_sha256": "a01fc35a864519e58e4ea4b921df1f54721b329aa601fa052e60bb8da0729821",
+      "acceptance_path": "production/features/F-013/wp-f-013-completion-acceptance.v1.0.json",
+      "acceptance_sha256": "76889158cf9f0f89a45ef66c34bbe8561711d3a146a592f0baa079237ef2b59d",
+      "reviewer_conversation_id": "c1f586e0-f155-497f-872d-f3ddee5f573a",
       "cases": [
         "M6-027"
       ]
@@ -185,22 +226,28 @@
       "receipt_path": "assets/M6/wp-m6-art-receipt.v1.0.json",
       "receipt_sha256": "661b8247a60beb20b1c3cf5752a61313541eae70de60b0fda7614c0bb8ede499",
       "acceptance_path": "assets/M6/wp-m6-art-completion-acceptance.v1.0.json",
+      "acceptance_sha256": "765aadd716e06511703622d9bf442e7aecce2df676daf9e31fb65fdf0b55e281",
+      "reviewer_conversation_id": "b3d47706bf503146ed36e96faa27be43",
       "cases": []
     },
     {
       "work_package": "WP-M6-AUDIO",
       "status": "accepted",
-      "receipt_path": "evidence/m6/WP-M6-AUDIO/review-receipt.v1.0.json",
-      "receipt_sha256": "7315b5eaa4bd7892d99de394ca1486ab7468ec100a028991abb351ece2386987",
-      "acceptance_path": "evidence/m6/WP-M6-AUDIO/review-receipt.v1.0.json",
+      "receipt_path": "audio/M6/wp-m6-audio-receipt.v1.0.json",
+      "receipt_sha256": "c6e47db5b21b2b84ea8ff4871850d4a4a061f5eb1af1fa6cb367f58572595357",
+      "acceptance_path": "audio/M6/wp-m6-audio-completion-acceptance.v1.0.json",
+      "acceptance_sha256": "1ca80c62ce6b71b55a72b6575fb9628e68d09622d93c0cb7796359ae08701eb1",
+      "reviewer_conversation_id": "38a31afd307ab396f772bc0c55c8a296",
       "cases": []
     },
     {
       "work_package": "WP-M6-UX",
       "status": "accepted",
-      "receipt_path": "evidence/m6/WP-M6-UX/review-receipt.v1.0.json",
-      "receipt_sha256": "a7ad0827096a585fb4a1ccad9071f48e610e7de6e71ceac0c5e0e99d9cb6232c",
-      "acceptance_path": "evidence/m6/WP-M6-UX/review-receipt.v1.0.json",
+      "receipt_path": "presentation/M6/wp-m6-ux-receipt.v1.0.json",
+      "receipt_sha256": "33de9ce3a62faf40033fe55e3b1185999a7f977ca2895c41bf05d6f1a1beb786",
+      "acceptance_path": "presentation/M6/wp-m6-ux-completion-acceptance.v1.0.json",
+      "acceptance_sha256": "0a8303db80c6242ed6cf78bb3142b834ba197c5a77cb8ec843d472afb1120e53",
+      "reviewer_conversation_id": "36a19419cce4d9ad47f521d623305893",
       "cases": [
         "M6-021"
       ]
@@ -208,227 +255,346 @@
   ],
   "verification_cases_summary": {
     "total_gate_m6_cases": 35,
-    "linux_verified_count": 34,
-    "pending_workstation_gpu_count": 1
+    "verified_count": 35,
+    "pending_workstation_gpu_count": 0,
+    "hardware_gpu_verified_count": 1
   },
   "verification_cases_35": [
     {
       "id": "M6-001",
-      "owner_wp": "G-M6",
-      "status": "PASS_SELF_TESTED_CANDIDATE",
+      "contract_owner_wp": "G-M6",
+      "verified_by_wp": "G-M6",
+      "status": "PASS_INDEPENDENTLY_REVIEWED",
       "verified_by": "evidence/gates/M6/verify-g-m6.mjs"
     },
     {
       "id": "M6-002",
-      "owner_wp": "WP-F-001",
+      "contract_owner_wp": "WP-F-001",
+      "verified_by_wp": "WP-F-001",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-003",
-      "owner_wp": "WP-F-010",
+      "contract_owner_wp": "WP-F-010",
+      "verified_by_wp": "WP-F-010",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-004",
-      "owner_wp": "WP-F-003",
+      "contract_owner_wp": "WP-F-003",
+      "verified_by_wp": "WP-F-003",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-005",
-      "owner_wp": "WP-F-004",
+      "contract_owner_wp": "WP-F-004",
+      "verified_by_wp": "WP-F-004",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-006",
-      "owner_wp": "WP-F-004",
+      "contract_owner_wp": "WP-F-004",
+      "verified_by_wp": "WP-F-004",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-007",
-      "owner_wp": "WP-F-005",
+      "contract_owner_wp": "WP-F-005",
+      "verified_by_wp": "WP-F-005",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-008",
-      "owner_wp": "WP-F-006",
+      "contract_owner_wp": "WP-F-006",
+      "verified_by_wp": "WP-F-006",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-009",
-      "owner_wp": "WP-F-006",
+      "contract_owner_wp": "WP-F-006",
+      "verified_by_wp": "WP-F-006",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-010",
-      "owner_wp": "WP-F-007",
-      "status": "PASS_SELF_TESTED_CANDIDATE"
+      "contract_owner_wp": "WP-F-007",
+      "verified_by_wp": "WP-F-007",
+      "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-011",
-      "owner_wp": "WP-F-007",
-      "status": "PASS_SELF_TESTED_CANDIDATE"
+      "contract_owner_wp": "WP-F-007",
+      "verified_by_wp": "WP-F-007",
+      "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-012",
-      "owner_wp": "WP-F-008",
+      "contract_owner_wp": "WP-F-008",
+      "verified_by_wp": "WP-F-008",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-013",
-      "owner_wp": "WP-F-009",
-      "status": "PASS_SELF_TESTED_CANDIDATE"
+      "contract_owner_wp": "WP-F-009",
+      "verified_by_wp": "WP-F-009",
+      "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-014",
-      "owner_wp": "WP-F-012",
-      "status": "PASS_SELF_TESTED_CANDIDATE"
+      "contract_owner_wp": "WP-F-012",
+      "verified_by_wp": "WP-F-012",
+      "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-015",
-      "owner_wp": "WP-F-011",
+      "contract_owner_wp": "WP-F-011",
+      "verified_by_wp": "WP-F-011",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-016",
-      "owner_wp": "WP-F-011",
+      "contract_owner_wp": "WP-F-011",
+      "verified_by_wp": "WP-F-011",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-017",
-      "owner_wp": "WP-F-012",
-      "status": "PASS_SELF_TESTED_CANDIDATE"
+      "contract_owner_wp": "WP-F-012",
+      "verified_by_wp": "WP-F-012",
+      "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-018",
-      "owner_wp": "WP-F-002",
+      "contract_owner_wp": "WP-F-002",
+      "verified_by_wp": "WP-F-002",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-019",
-      "owner_wp": "WP-F-011",
+      "contract_owner_wp": "WP-F-011",
+      "verified_by_wp": "WP-F-011",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-020",
-      "owner_wp": "WP-F-011",
+      "contract_owner_wp": "WP-402",
+      "verified_by_wp": "WP-F-011",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-021",
-      "owner_wp": "WP-M6-UX",
+      "contract_owner_wp": "WP-M6-UX",
+      "verified_by_wp": "WP-M6-UX",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-022",
-      "owner_wp": "G-M6",
-      "status": "PASS_SELF_TESTED_CANDIDATE",
+      "contract_owner_wp": "G-M6",
+      "verified_by_wp": "G-M6",
+      "status": "PASS_INDEPENDENTLY_REVIEWED",
       "verified_by": "evidence/gates/M6/verify-g-m6.mjs"
     },
     {
       "id": "M6-023",
-      "owner_wp": "G-M6",
-      "status": "PENDING_DIRECTOR_WORKSTATION_GPU_SOAK_PA03",
-      "hardware_gpu_verified": false
+      "contract_owner_wp": "G-M6",
+      "verified_by_wp": "G-M6",
+      "status": "PASS_HARDWARE_GPU_VERIFIED",
+      "hardware_gpu_verified": true
     },
     {
       "id": "M6-024",
-      "owner_wp": "G-M6",
-      "status": "PASS_SELF_TESTED_CANDIDATE",
+      "contract_owner_wp": "G-M6",
+      "verified_by_wp": "G-M6",
+      "status": "PASS_INDEPENDENTLY_REVIEWED",
       "verified_by": "evidence/gates/M6/verify-g-m6.mjs"
     },
     {
       "id": "M6-025",
-      "owner_wp": "G-M6",
-      "status": "PASS_SELF_TESTED_CANDIDATE",
+      "contract_owner_wp": "G-M6",
+      "verified_by_wp": "G-M6",
+      "status": "PASS_INDEPENDENTLY_REVIEWED",
       "verified_by": "evidence/gates/M6/verify-g-m6.mjs"
     },
     {
       "id": "M6-026",
-      "owner_wp": "WP-F-011",
+      "contract_owner_wp": "WP-301",
+      "verified_by_wp": "WP-F-011",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-027",
-      "owner_wp": "WP-F-013",
-      "status": "PASS_SELF_TESTED_CANDIDATE"
+      "contract_owner_wp": "WP-F-013",
+      "verified_by_wp": "WP-F-013",
+      "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-028",
-      "owner_wp": "G-M6",
-      "status": "PASS_SELF_TESTED_CANDIDATE",
+      "contract_owner_wp": "G-M6",
+      "verified_by_wp": "G-M6",
+      "status": "PASS_INDEPENDENTLY_REVIEWED",
       "verified_by": "evidence/gates/M6/verify-g-m6.mjs"
     },
     {
       "id": "M6-029",
-      "owner_wp": "WP-F-002",
+      "contract_owner_wp": "WP-F-002",
+      "verified_by_wp": "WP-F-002",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "M6-030",
-      "owner_wp": "G-M6",
-      "status": "PASS_SELF_TESTED_CANDIDATE",
+      "contract_owner_wp": "G-M6",
+      "verified_by_wp": "G-M6",
+      "status": "PASS_INDEPENDENTLY_REVIEWED",
       "verified_by": "evidence/gates/M6/verify-g-m6.mjs"
     },
     {
       "id": "RC-R-093",
-      "owner_wp": "WP-F-001",
+      "contract_owner_wp": "WP-F-001",
+      "verified_by_wp": "WP-F-001",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "RC-R-102",
-      "owner_wp": "WP-F-009",
-      "status": "PASS_SELF_TESTED_CANDIDATE"
+      "contract_owner_wp": "WP-F-009",
+      "verified_by_wp": "WP-F-009",
+      "status": "PASS_ACCEPTED"
     },
     {
       "id": "RC-R-104",
-      "owner_wp": "WP-F-008",
+      "contract_owner_wp": "WP-F-008",
+      "verified_by_wp": "WP-F-008",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "RC-R-115",
-      "owner_wp": "WP-F-005",
+      "contract_owner_wp": "WP-F-005",
+      "verified_by_wp": "WP-F-005",
       "status": "PASS_ACCEPTED"
     },
     {
       "id": "RC-R-154",
-      "owner_wp": "WP-F-004",
+      "contract_owner_wp": "WP-F-004",
+      "verified_by_wp": "WP-F-004",
       "status": "PASS_ACCEPTED"
     }
   ],
-  "m6_023_client_bench_locked_build_and_qualification_tests_passed": true,
-  "m6_023_workstation_gpu_receipt_sha256": null,
-  "m6_025_negative_controls_passed": 8,
-  "m6_025_adapter_summary": {
-    "work_package": "G-M6",
-    "slice_id": "G-M6-PRE_PA03_CANDIDATE",
-    "status": "self_tested_candidate",
-    "verified_reviewer": null,
-    "input_hashes_checked": 10,
-    "mandatory_cases_verified": [
-      "M6-001",
-      "M6-022",
-      "M6-024",
-      "M6-025",
-      "M6-028",
-      "M6-030"
-    ]
+  "case_execution": {
+    "id": "M6-025",
+    "verdict": "PASS",
+    "scope": "gate_reproducibility_and_mandatory_case_rollup"
   },
-  "deterministic_gameplay_digest_sha256": "ce3b83bbdd756b6701bbec31491a4af9b7f902ae5871932c874b085d39d03455",
+  "required_local_cases": [
+    {
+      "id": "M6-001",
+      "verdict": "PASS"
+    },
+    {
+      "id": "M6-022",
+      "verdict": "PASS"
+    },
+    {
+      "id": "M6-023",
+      "verdict": "PASS"
+    },
+    {
+      "id": "M6-024",
+      "verdict": "PASS"
+    },
+    {
+      "id": "M6-025",
+      "verdict": "PASS"
+    },
+    {
+      "id": "M6-028",
+      "verdict": "PASS"
+    },
+    {
+      "id": "M6-030",
+      "verdict": "PASS"
+    }
+  ],
+  "m6_decisions_record_path": "evidence/gates/M6/m6-decisions-record.v1.0.json",
+  "m6_decisions_record_sha256": "145193662f51844cc47dc931aad7fcd06a46305418e68db0a22b0e5b062e085c",
+  "m6_022_paired_reference_receipts": {
+    "linux_wallclock_3x600s": {
+      "path": "prototypes/benchmarks/pot06-server-soak-3x600s.v1.0.json",
+      "sha256": "71feb21a7627c2ff253e823e1152d9b849fd82cdc80abfa9d62e7e2b4229482d",
+      "worst_p95_ms": 0.937,
+      "worst_p99_ms": 8.595,
+      "all_runs_passed": true
+    },
+    "windows_wallclock_3x600s": {
+      "path": "prototypes/benchmarks/pot06-windows-reference-v1.0/soak/report.json",
+      "sha256": "8380ec4c4676671c678d6b4e56dc91b026c32398ffa8136db3a49635a7132e00",
+      "worst_p95_ms": 0.301,
+      "worst_p99_ms": 4.253,
+      "all_runs_passed": true
+    },
+    "wp_f011_live_3client_tcp": {
+      "path": "production/features/F-011/wp-f-011-receipt.v1.0.json",
+      "sha256": "8425aef5652f934ab62e3459c80a3b12fcbc934deeb152ecd9773bdf57fbf36c",
+      "status": "independently_reviewed"
+    }
+  },
+  "m6_023_client_bench_locked_build_and_qualification_tests_passed": true,
+  "m6_023_workstation_gpu_receipt_path": "evidence/gates/M6/m6-023-workstation-gpu-receipt.v1.0.json",
+  "m6_023_workstation_gpu_receipt_sha256": "b8c2db0dfdf4a4a45930bf352c442e603eba975d573c8a3bf7338c750dee6c3d",
+  "m6_023_hardware_summary": {
+    "hostname": "MrWizard94",
+    "adapter": "NVIDIA GeForce GTX 1660 Ti",
+    "backend": "Vulkan",
+    "driver": "NVIDIA",
+    "baseline_sha": "258124bf0182f049826619ba2bddb739b2befefc",
+    "timestamp_utc": "2026-12-28T22:05:45.723Z",
+    "duration_secs_per_run": 600,
+    "runs_per_scene": 3,
+    "total_runs": 6,
+    "worst_p95_ms": 4.895,
+    "worst_p99_ms": 5.976,
+    "thresholds_passed": true,
+    "internal_receipt_sha256": "116a8a6e324da328721090f4d64914771210ce673f571965a45d1646da4f0e71",
+    "file_sha256": "b8c2db0dfdf4a4a45930bf352c442e603eba975d573c8a3bf7338c750dee6c3d"
+  },
+  "deterministic_gameplay_digest_sha256": "2b87d9e15a8136d51f2b7a172d35ebf6d707ac866118093828e09f1bde0d3921",
   "command_binding_protocol": {
     "commands": [
+      "CARGO_NET_OFFLINE=true RUSTFLAGS=\"-D warnings\" cargo test --release --locked --manifest-path evidence/gates/M6/wf-m6-integration/Cargo.toml",
+      "CARGO_NET_OFFLINE=true cargo test --locked --manifest-path evidence/gates/M6/wf-m6-client-bench/Cargo.toml --bin wf-m6-client-bench",
       "node evidence/gates/M6/verify-g-m6.mjs --verify-only"
     ],
     "input_hashes": {
-      "evidence/gates/M6/wf-m6-integration/Cargo.toml": "552fff2c291c92812626b0894d7f7b5d639a91b0eef140d8a29085eb5a66940c",
-      "evidence/gates/M6/wf-m6-integration/Cargo.lock": "5f58e8dd836c7f460d295cb48d52acb5548cd794a81831edd9dd880644c90c9a",
-      "evidence/gates/M6/wf-m6-integration/src/lib.rs": "646c1d419794bdca4b248985b69598441ea95c17d8db501683418524a35f4959",
-      "evidence/gates/M6/wf-m6-integration/src/main.rs": "5e9dd1025bc7121565b82896c42deaad25fae515bbfdfa2c788d70517927a847",
+      "evidence/gates/M6/wf-m6-integration/Cargo.toml": "7b8f086d54f91fe4a7ad4f937980beeca0a4f5625c67f238c163b87100dcf625",
+      "evidence/gates/M6/wf-m6-integration/Cargo.lock": "6c1833e05f740e417370337aa95b8efdc46a363d960f8d1ca81ee6d76c8e64ae",
+      "evidence/gates/M6/wf-m6-integration/src/lib.rs": "7500415a524153b58f66ca5cc0a7de9cbe16f1e1986e85df6661412c343ab721",
+      "evidence/gates/M6/wf-m6-integration/src/main.rs": "1e19648f66dd7e6bfbcd9d6a0c36db5a709cf923effd0513a3202eb88eb2ec45",
       "evidence/gates/M6/wf-m6-client-bench/Cargo.toml": "40638a5486078f4aa2fa98f3bf3d13b0656d4064d18793a436f130e7f14dbe77",
       "evidence/gates/M6/wf-m6-client-bench/Cargo.lock": "1e784f953ab454a8f328c58b8f7dd74f362a53950448d20aed37018bac9637bf",
       "evidence/gates/M6/wf-m6-client-bench/src/main.rs": "5c1981520db7568fc224d88126b59826859a5f8ae04039f866153e49f2baa817",
       "evidence/gates/M6/run-m6-023-workstation-gpu-soak.mjs": "6ca8318bf40b63baaa66daca4f019b831dd9407e759e27ad1159f03193a905c7",
       "evidence/gates/M6/run-m6-023-workstation-gpu-soak.ps1": "aeb21d63209ba3e605fcb7ae17338749012895ebc2edbd5a8189464fdc32712f",
-      "evidence/gates/M6/verify-g-m6.mjs": "59b64592196321fd495fb790fb328845493a2a28c9e8f50f30a84c9fd73155e6"
+      "evidence/gates/M6/verify-g-m6.mjs": "b35914f86d7a5152fb7c4d222dddc7a278f479823bd64cd2e41fa0c916771f20",
+      "evidence/gates/M6/m6-decisions-record.v1.0.json": "145193662f51844cc47dc931aad7fcd06a46305418e68db0a22b0e5b062e085c",
+      "evidence/gates/M6/m6-023-workstation-gpu-receipt.v1.0.json": "b8c2db0dfdf4a4a45930bf352c442e603eba975d573c8a3bf7338c750dee6c3d",
+      "evidence/gates/M6/m6-023-workstation-runs/m6_workshop_run1.json": "1a0a70bd2538918c848d574dced8d451b9a678334663881d6179653bb684a48d",
+      "evidence/gates/M6/m6-023-workstation-runs/m6_workshop_run1.png": "955d057d741387ef0a3601e6ea5b4bfbc142aaa20a22221f75531de14532f7b6",
+      "evidence/gates/M6/m6-023-workstation-runs/m6_workshop_run2.json": "97f04646f17788da2307915e1f1fcc5193d3bb8c2300cbe32c0c69c173308c3e",
+      "evidence/gates/M6/m6-023-workstation-runs/m6_workshop_run2.png": "955d057d741387ef0a3601e6ea5b4bfbc142aaa20a22221f75531de14532f7b6",
+      "evidence/gates/M6/m6-023-workstation-runs/m6_workshop_run3.json": "2ac2124e7162adc1ef6616b4a733362609245f5065d360c68a17ac7647c0d458",
+      "evidence/gates/M6/m6-023-workstation-runs/m6_workshop_run3.png": "955d057d741387ef0a3601e6ea5b4bfbc142aaa20a22221f75531de14532f7b6",
+      "evidence/gates/M6/m6-023-workstation-runs/m6_wilderness_run1.json": "2475c252712d9dc3b93e441634e199d1bafe59b7bae9ea06c209f31953bd4ec7",
+      "evidence/gates/M6/m6-023-workstation-runs/m6_wilderness_run1.png": "3b92369e5377c0df35800a393c9fb3a45af50cf0473a505f9d7bcb09233a4f0d",
+      "evidence/gates/M6/m6-023-workstation-runs/m6_wilderness_run2.json": "c08c42f3da6c032b46c7635e14b8d2596f17f5ae89d7a1a35b467b89ef0f5457",
+      "evidence/gates/M6/m6-023-workstation-runs/m6_wilderness_run2.png": "3b92369e5377c0df35800a393c9fb3a45af50cf0473a505f9d7bcb09233a4f0d",
+      "evidence/gates/M6/m6-023-workstation-runs/m6_wilderness_run3.json": "d9766963ad61d28b7e0cfc6a5926d3ca9601e1682436a214c43da0019c9ba3a7",
+      "evidence/gates/M6/m6-023-workstation-runs/m6_wilderness_run3.png": "3b92369e5377c0df35800a393c9fb3a45af50cf0473a505f9d7bcb09233a4f0d",
+      "prototypes/benchmarks/pot06-server-soak-3x600s.v1.0.json": "71feb21a7627c2ff253e823e1152d9b849fd82cdc80abfa9d62e7e2b4229482d",
+      "prototypes/benchmarks/pot06-windows-reference-v1.0/soak/report.json": "8380ec4c4676671c678d6b4e56dc91b026c32398ffa8136db3a49635a7132e00",
+      "production/features/F-011/wp-f-011-receipt.v1.0.json": "8425aef5652f934ab62e3459c80a3b12fcbc934deeb152ecd9773bdf57fbf36c"
+    },
+    "deterministic_digests": {
+      "deterministic_gameplay_digest_sha256": "2b87d9e15a8136d51f2b7a172d35ebf6d707ac866118093828e09f1bde0d3921",
+      "m6_023_workstation_gpu_receipt_sha256": "b8c2db0dfdf4a4a45930bf352c442e603eba975d573c8a3bf7338c750dee6c3d",
+      "m6_decisions_record_sha256": "145193662f51844cc47dc931aad7fcd06a46305418e68db0a22b0e5b062e085c"
     }
   },
   "integrated_gate_results": {
@@ -436,128 +602,139 @@
     "milestone": "M6",
     "work_package": "G-M6",
     "m6_001_and_028": {
+      "catalog_path": "prototypes/content/fp-catalog.v1.0.json",
+      "catalog_canonical_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
+      "active_scope_ceiling": "M6",
+      "all_catalog_entries_m6_only": true,
+      "injected_m7_catalog_entry_rejected": true,
       "frozen_raw_materials": [
-        "resource.wood",
-        "resource.stone",
-        "resource.iron_ore",
-        "resource.copper_ore",
         "resource.coal",
-        "resource.scrap"
+        "resource.copper_ore",
+        "resource.iron_ore",
+        "resource.scrap",
+        "resource.stone",
+        "resource.wood"
       ],
       "frozen_intermediates": [
-        "material.iron_ingot",
-        "material.copper_ingot",
+        "component.basic_circuit",
+        "component.conveyor_segment",
         "component.mechanical_parts",
         "component.wire",
-        "component.basic_circuit",
-        "component.conveyor_segment"
+        "material.copper_ingot",
+        "material.iron_ingot"
       ],
-      "frozen_machines": [
-        "build.extractor",
-        "build.smelter",
-        "build.assembler",
-        "build.generator"
-      ],
-      "frozen_builds": [
-        "build.foundation",
-        "build.wall",
-        "build.opening",
-        "build.storage",
-        "build.workbench",
-        "build.smelter",
-        "build.generator",
-        "build.extractor",
-        "build.assembler",
-        "build.power_node",
-        "build.conveyor",
-        "build.obstacle"
+      "frozen_stations": [
+        "machine.assembler",
+        "machine.extractor",
+        "machine.generator",
+        "machine.smelter",
+        "machine.workbench"
       ],
       "frozen_recipes": [
-        "recipe.iron_ingot",
-        "recipe.copper_ingot",
-        "recipe.wire",
-        "recipe.mechanical_parts_manual",
-        "recipe.mechanical_parts",
         "recipe.basic_circuit",
-        "recipe.conveyor_segment"
+        "recipe.conveyor_segment",
+        "recipe.copper_ingot",
+        "recipe.iron_ingot",
+        "recipe.mechanical_parts",
+        "recipe.mechanical_parts_manual",
+        "recipe.wire"
       ],
       "excluded_attempts": [
         {
-          "attempted_id": "rail",
-          "category": "M6-028_prohibited",
+          "attempted_id": "build.rail_track",
+          "category": "M6-028_prohibited_rail",
+          "handler_subsystem": "M6PersistedWorld::apply_action",
           "rejected": true,
-          "denial_code": "EXCLUDED_M7_RAIL_DISALLOWED_IN_M6",
+          "denial_code": "UNSUPPORTED_BUILD_IN_F011",
           "state_unchanged": true
         },
         {
-          "attempted_id": "fluids",
-          "category": "M6-028_prohibited",
+          "attempted_id": "build.fluid_pipe",
+          "category": "M6-028_prohibited_fluids",
+          "handler_subsystem": "M6PersistedWorld::apply_action",
           "rejected": true,
-          "denial_code": "EXCLUDED_M7_FLUIDS_DISALLOWED_IN_M6",
+          "denial_code": "UNSUPPORTED_BUILD_IN_F011",
           "state_unchanged": true
         },
         {
-          "attempted_id": "fauna",
-          "category": "M6-028_prohibited",
+          "attempted_id": "entity.wild_fauna",
+          "category": "M6-028_prohibited_fauna",
+          "handler_subsystem": "M6PersistedWorld::apply_action",
           "rejected": true,
-          "denial_code": "EXCLUDED_M7_FAUNA_DISALLOWED_IN_M6",
+          "denial_code": "UNSUPPORTED_BUILD_IN_F011",
           "state_unchanged": true
         },
         {
-          "attempted_id": "full_research",
-          "category": "M6-028_prohibited",
+          "attempted_id": "tech.late_era_tree",
+          "category": "M6-028_prohibited_full_research",
+          "handler_subsystem": "M6PersistedWorld::apply_action",
           "rejected": true,
-          "denial_code": "EXCLUDED_M7_FULL_RESEARCH_DISALLOWED_IN_M6",
+          "denial_code": "UNSUPPORTED_BUILD_IN_F011",
           "state_unchanged": true
         },
         {
-          "attempted_id": "executable_mod",
-          "category": "M6-028_prohibited",
+          "attempted_id": "mod.wasm_plugin",
+          "category": "M6-028_prohibited_executable_mod",
+          "handler_subsystem": "M6PersistedWorld::apply_action",
           "rejected": true,
-          "denial_code": "EXCLUDED_M10_EXECUTABLE_MOD_DISALLOWED_IN_M6",
+          "denial_code": "UNSUPPORTED_BUILD_IN_F011",
           "state_unchanged": true
         },
         {
-          "attempted_id": "unrestricted_core_destruction",
-          "category": "M6-028_prohibited",
+          "attempted_id": "build.voxel_editor",
+          "category": "M6-001_excluded_voxel_terrain",
+          "handler_subsystem": "M6PersistedWorld::apply_action",
           "rejected": true,
-          "denial_code": "PROTECTED_CORE_IMMUTABLE",
+          "denial_code": "UNSUPPORTED_BUILD_IN_F011",
           "state_unchanged": true
         },
         {
-          "attempted_id": "m8_role_hierarchy",
-          "category": "M6-001_excluded_m7plus",
+          "attempted_id": "build.global_market",
+          "category": "M6-001_excluded_global_market",
+          "handler_subsystem": "M6PersistedWorld::apply_action",
+          "rejected": true,
+          "denial_code": "UNSUPPORTED_BUILD_IN_F011",
+          "state_unchanged": true
+        },
+        {
+          "attempted_id": "recipe.m7_fluid_pump",
+          "category": "M6-028_prohibited_fluids_recipe",
+          "handler_subsystem": "AutomationWorld::start_assembler_job",
+          "rejected": true,
+          "denial_code": "UNKNOWN_RECIPE",
+          "state_unchanged": true
+        },
+        {
+          "attempted_id": "recipe.m7_rail_locomotive",
+          "category": "M6-028_prohibited_rail_recipe",
+          "handler_subsystem": "AutomationWorld::start_assembler_job",
+          "rejected": true,
+          "denial_code": "UNKNOWN_RECIPE",
+          "state_unchanged": true
+        },
+        {
+          "attempted_id": "m8_role_hierarchy:clan_officer",
+          "category": "M6-001_excluded_m8_roles",
+          "handler_subsystem": "ConflictWorld::create_custom_subrole_m8_guard",
           "rejected": true,
           "denial_code": "M8_ROLE_HIERARCHY_DISALLOWED_IN_M6",
           "state_unchanged": true
         },
         {
-          "attempted_id": "m7_custom_power_priority",
-          "category": "M6-001_excluded_m7plus",
+          "attempted_id": "unrestricted_core_destruction:workshop.core.01",
+          "category": "M6-028_prohibited_core_destruction",
+          "handler_subsystem": "ConflictWorld::submit_damage",
           "rejected": true,
-          "denial_code": "M7_POWER_FEATURE_DISALLOWED_IN_M6",
-          "state_unchanged": true
-        },
-        {
-          "attempted_id": "voxel_terrain_edit",
-          "category": "M6-001_excluded_m7plus",
-          "rejected": true,
-          "denial_code": "EXCLUDED_VOXEL_TERRAIN_DISALLOWED_IN_M6",
-          "state_unchanged": true
-        },
-        {
-          "attempted_id": "global_auction_market",
-          "category": "M6-001_excluded_m7plus",
-          "rejected": true,
-          "denial_code": "EXCLUDED_GLOBAL_MARKET_DISALLOWED_IN_M6",
+          "denial_code": "PROTECTED_CORE_IMMUTABLE",
           "state_unchanged": true
         }
       ],
       "all_excluded_rejected_zero_mutation": true,
       "minimal_controlled_conflict_succeeded": true,
       "protected_core_unchanged": true,
-      "before_sha256": "0568ec12c34375cf3a23a3fbe8fd9e2d885cce5d07c62ad9790db46bc4e02257",
-      "after_excluded_sha256": "0568ec12c34375cf3a23a3fbe8fd9e2d885cce5d07c62ad9790db46bc4e02257"
+      "before_sha256": "385c306afee58e117583eb2fee8fc3ba136080aa6426acd81712e55909cf3892",
+      "after_excluded_sha256": "385c306afee58e117583eb2fee8fc3ba136080aa6426acd81712e55909cf3892",
+      "post_conflict_sha256": "f40f9a018c7d1215d15ec1c3e8db6db705c134d1afa4ed1d4d3001ff50355b8d"
     },
     "m6_024": {
       "fresh_world_seed": 6024,
@@ -591,31 +768,44 @@
       },
       "all_13_gameplay_passed": true,
       "all_9_correctness_passed": true,
+      "extractor_units_produced_at_2kw_12s": 4,
+      "diagnostic_fault_code_verified": "MACHINE_NO_POWER",
+      "reconnect_epoch_after_bump": 2,
+      "crash_recovery_wal_frames_replayed": 1,
+      "crash_recovery_torn_tail_bytes_discarded": 53,
       "next_objective_id": "obj.m6.expand_multiplayer_circuit_line",
-      "integrated_sha256": "3a5207d1b8fbbe632533d3e69e14b48dce788ba49f81e758ebf48a470d9704b8"
+      "integrated_sha256": "cc1588752293f2cbd4437b2d35f0dc141d51f382ecc86a482e2eb6551d5915d2"
     },
     "m6_030": {
       "world_seed": 6030,
       "generator_version": "wf-worldgen/1.0",
+      "world_baseline_sha256": "9c82b0f45a2144c5ef86b046e79b2f198340bd156d5cb16b2202ae4ac62f08fe",
+      "seed_manifest_catalog_sha256": "ddd4abbb51ae480a7f85b1d9aaee7e6169da0a88f62f69b1576cd29b319af600",
       "benchmark_region_dimensions_m": [
         256,
         256
       ],
       "j_m6_01_fresh_solo_sim_sec": 900,
-      "j_m6_01_saved_sha256": "2a320d586c5d89fe6df4f7a736ce69fa9683108071ef419e249644943659776c",
+      "j_m6_01_saved_sha256": "037225433757fe0654eb2bf5033d9d9bc34d74f4c4dff6f97d001881d2699bbf",
       "j_m6_02_return_sim_sec": 1800,
       "j_m6_02_reload_bit_exact": true,
       "j_m6_02_bottleneck_identified": "MACHINE_OUTPUT_BLOCKED",
       "j_m6_02_bottleneck_resolved": true,
+      "j_m6_02_blocked_window_ms": 60000,
+      "j_m6_02_blocked_units_produced": 0,
       "j_m6_02_throughput_before_per_min": 0,
-      "j_m6_02_throughput_after_per_min": 6,
+      "j_m6_02_active_window_ms": 14000,
+      "j_m6_02_active_units_produced": 2,
+      "j_m6_02_throughput_after_per_min": 8,
       "j_m6_02_durable_improvement": true,
+      "j_m6_02_final_sha256": "d30dc756ad96f56a5ff71419afef4b6e30212b9df8cd8d2c4ad45b0e4489003e",
       "j_m6_02_next_goal": "Expand multiplayer circuit production line across reg:0_0 -> reg:1_0 with protected outpost perimeter.",
-      "j_m6_03_multiplayer_verified_via_wp_f_011_and_f_012": true,
-      "actual_active_wall_ms": 3,
+      "j_m6_03_multiplayer_live_verified": true,
+      "j_m6_03_sha256": "65b71aec65acc48189175685b62eb5f7f001743f53f1fad152d0e3a962dfe529",
+      "actual_active_wall_ms": 4083,
       "misses_and_friction": [
-        "OutputBlocked state pauses all downstream progress until player drains or belts output; clear [FULL] badge + hint resolved bottleneck.",
-        "Simulated 15m+30m journey executed deterministically by automated agent; zero human playtest participants."
+        "OutputBlocked state pauses all downstream progress until player drains or belts output; live [FULL] badge + hint derived from assembler state resolved bottleneck.",
+        "Simulated 15m+30m journey executed deterministically on live seed-6030 region by automated agent; zero human playtest participants."
       ],
       "human_participants_tested": 0,
       "human_enjoyment_claimed": false,
@@ -626,19 +816,25 @@
       "step_budget_ms": 33.33,
       "p95_threshold_ms": 16.67,
       "p99_threshold_ms": 33.33,
-      "pacing_mode": "unpaced_3x18000_ticks_600s_sim_window_plus_m5_wallclock_3x600s_reference",
-      "hardware_host_os": "linux",
+      "domain_crates_exercised": [
+        "wf-industry-core",
+        "wf-power-core",
+        "wf-persistence-core"
+      ],
+      "pacing_mode": "unpaced_3x18000_real_domain_ticks_paired_with_hash_verified_m5_wallclock_3x600s_and_f011_3client_tcp",
+      "hardware_host_os": "windows",
       "hardware_host_arch": "x86_64",
       "machine_scaling_matrix": [
         {
           "label": "idle_100",
           "machine_count": 100,
           "active_mode": false,
-          "ticks_measured": 600,
-          "p50_ms": 0.001,
-          "p95_ms": 0.001,
-          "p99_ms": 0.001,
-          "max_ms": 0.061,
+          "ticks_measured": 300,
+          "events_processed": 0,
+          "p50_ms": 0,
+          "p95_ms": 0,
+          "p99_ms": 0,
+          "max_ms": 0,
           "p95_under_16_67ms": true,
           "p99_under_33_33ms": true
         },
@@ -646,11 +842,12 @@
           "label": "active_100",
           "machine_count": 100,
           "active_mode": true,
-          "ticks_measured": 600,
-          "p50_ms": 0.001,
-          "p95_ms": 0.001,
-          "p99_ms": 0.001,
-          "max_ms": 0.051,
+          "ticks_measured": 300,
+          "events_processed": 1500,
+          "p50_ms": 0.007,
+          "p95_ms": 0.01,
+          "p99_ms": 0.035,
+          "max_ms": 0.13,
           "p95_under_16_67ms": true,
           "p99_under_33_33ms": true
         },
@@ -658,11 +855,12 @@
           "label": "idle_500",
           "machine_count": 500,
           "active_mode": false,
-          "ticks_measured": 600,
-          "p50_ms": 0.003,
-          "p95_ms": 0.003,
-          "p99_ms": 0.007,
-          "max_ms": 0.049,
+          "ticks_measured": 300,
+          "events_processed": 0,
+          "p50_ms": 0,
+          "p95_ms": 0,
+          "p99_ms": 0,
+          "max_ms": 0,
           "p95_under_16_67ms": true,
           "p99_under_33_33ms": true
         },
@@ -670,11 +868,12 @@
           "label": "active_500",
           "machine_count": 500,
           "active_mode": true,
-          "ticks_measured": 600,
-          "p50_ms": 0.005,
-          "p95_ms": 0.005,
-          "p99_ms": 0.01,
-          "max_ms": 0.058,
+          "ticks_measured": 300,
+          "events_processed": 7500,
+          "p50_ms": 0.034,
+          "p95_ms": 0.041,
+          "p99_ms": 0.065,
+          "max_ms": 0.09,
           "p95_under_16_67ms": true,
           "p99_under_33_33ms": true
         },
@@ -682,11 +881,12 @@
           "label": "idle_1000",
           "machine_count": 1000,
           "active_mode": false,
-          "ticks_measured": 600,
-          "p50_ms": 0.006,
-          "p95_ms": 0.006,
-          "p99_ms": 0.011,
-          "max_ms": 0.067,
+          "ticks_measured": 300,
+          "events_processed": 0,
+          "p50_ms": 0,
+          "p95_ms": 0,
+          "p99_ms": 0,
+          "max_ms": 0,
           "p95_under_16_67ms": true,
           "p99_under_33_33ms": true
         },
@@ -694,11 +894,12 @@
           "label": "active_1000",
           "machine_count": 1000,
           "active_mode": true,
-          "ticks_measured": 600,
-          "p50_ms": 0.01,
-          "p95_ms": 0.01,
-          "p99_ms": 0.034,
-          "max_ms": 0.068,
+          "ticks_measured": 300,
+          "events_processed": 15000,
+          "p50_ms": 0.068,
+          "p95_ms": 0.086,
+          "p99_ms": 0.107,
+          "max_ms": 0.132,
           "p95_under_16_67ms": true,
           "p99_under_33_33ms": true
         }
@@ -706,35 +907,43 @@
       "client_scaling_curve": [
         {
           "synthetic_clients": 4,
-          "ticks_measured": 300,
-          "p95_ms": 0.374,
-          "p99_ms": 0.63,
-          "replication_bytes_per_tick_per_client": 3425,
-          "total_bandwidth_kbps_at_30hz": 3288
+          "ticks_measured": 180,
+          "p50_ms": 0.08,
+          "p95_ms": 0.087,
+          "p99_ms": 0.118,
+          "replication_bytes_per_tick_per_client": 1928,
+          "total_replication_bytes_per_tick": 7712,
+          "total_bandwidth_kbps_at_30hz": 1850.88
         },
         {
           "synthetic_clients": 8,
-          "ticks_measured": 300,
-          "p95_ms": 0.374,
-          "p99_ms": 0.494,
-          "replication_bytes_per_tick_per_client": 3425,
-          "total_bandwidth_kbps_at_30hz": 6576
+          "ticks_measured": 180,
+          "p50_ms": 0.093,
+          "p95_ms": 0.112,
+          "p99_ms": 0.151,
+          "replication_bytes_per_tick_per_client": 1928,
+          "total_replication_bytes_per_tick": 15424,
+          "total_bandwidth_kbps_at_30hz": 3701.76
         },
         {
           "synthetic_clients": 16,
-          "ticks_measured": 300,
-          "p95_ms": 0.506,
-          "p99_ms": 0.937,
-          "replication_bytes_per_tick_per_client": 3425,
-          "total_bandwidth_kbps_at_30hz": 13152
+          "ticks_measured": 180,
+          "p50_ms": 0.118,
+          "p95_ms": 0.143,
+          "p99_ms": 0.163,
+          "replication_bytes_per_tick_per_client": 1929,
+          "total_replication_bytes_per_tick": 30854,
+          "total_bandwidth_kbps_at_30hz": 7404.96
         },
         {
           "synthetic_clients": 32,
-          "ticks_measured": 300,
-          "p95_ms": 0.365,
-          "p99_ms": 0.48,
-          "replication_bytes_per_tick_per_client": 3425,
-          "total_bandwidth_kbps_at_30hz": 26304
+          "ticks_measured": 180,
+          "p50_ms": 0.169,
+          "p95_ms": 0.205,
+          "p99_ms": 0.243,
+          "replication_bytes_per_tick_per_client": 1929,
+          "total_replication_bytes_per_tick": 61718,
+          "total_bandwidth_kbps_at_30hz": 14812.32
         }
       ],
       "three_soak_runs_1000_active": [
@@ -742,53 +951,80 @@
           "run_index": 1,
           "simulated_window_secs": 600,
           "ticks_executed": 18000,
-          "actual_wall_ms": 197,
-          "p50_ms": 0.01,
-          "p95_ms": 0.01,
-          "p99_ms": 0.037,
-          "max_ms": 0.398,
-          "rss_kib": 5840,
-          "save_ms": 9.892,
-          "load_ms": 5.333
+          "events_processed": 900000,
+          "wal_frames_committed": 30,
+          "actual_wall_ms": 1387,
+          "cpu_user_ms": 1375,
+          "cpu_kernel_ms": 15.625,
+          "cpu_total_ms": 1390.625,
+          "cpu_utilization_pct": 100.261,
+          "p50_ms": 0.077,
+          "p95_ms": 0.094,
+          "p99_ms": 0.138,
+          "max_ms": 1.206,
+          "rss_kib": 15864,
+          "save_ms": 4.366,
+          "load_ms": 0.883
         },
         {
           "run_index": 2,
           "simulated_window_secs": 600,
           "ticks_executed": 18000,
-          "actual_wall_ms": 199,
-          "p50_ms": 0.01,
-          "p95_ms": 0.01,
-          "p99_ms": 0.037,
-          "max_ms": 2.223,
-          "rss_kib": 5976,
-          "save_ms": 9.161,
-          "load_ms": 4.763
+          "events_processed": 900000,
+          "wal_frames_committed": 30,
+          "actual_wall_ms": 1406,
+          "cpu_user_ms": 1390.625,
+          "cpu_kernel_ms": 15.625,
+          "cpu_total_ms": 1406.25,
+          "cpu_utilization_pct": 100.018,
+          "p50_ms": 0.078,
+          "p95_ms": 0.095,
+          "p99_ms": 0.143,
+          "max_ms": 1.18,
+          "rss_kib": 16104,
+          "save_ms": 4.126,
+          "load_ms": 0.844
         },
         {
           "run_index": 3,
           "simulated_window_secs": 600,
           "ticks_executed": 18000,
-          "actual_wall_ms": 191,
-          "p50_ms": 0.01,
-          "p95_ms": 0.01,
-          "p99_ms": 0.036,
-          "max_ms": 0.343,
-          "rss_kib": 5976,
-          "save_ms": 8.927,
-          "load_ms": 4.718
+          "events_processed": 900000,
+          "wal_frames_committed": 30,
+          "actual_wall_ms": 1379,
+          "cpu_user_ms": 1375,
+          "cpu_kernel_ms": 15.625,
+          "cpu_total_ms": 1390.625,
+          "cpu_utilization_pct": 100.843,
+          "p50_ms": 0.077,
+          "p95_ms": 0.089,
+          "p99_ms": 0.13,
+          "max_ms": 1.148,
+          "rss_kib": 16120,
+          "save_ms": 4.173,
+          "load_ms": 1.258
         }
       ],
-      "worst_run_p95_ms": 0.01,
-      "worst_run_p99_ms": 0.037,
-      "worst_run_max_ms": 2.223,
-      "peak_rss_kib": 5976,
+      "worst_run_p95_ms": 0.095,
+      "worst_run_p99_ms": 0.143,
+      "worst_run_max_ms": 1.206,
+      "total_soak_cpu_ms": 4187.5,
+      "peak_cpu_utilization_pct": 100.843,
+      "peak_rss_kib": 16120,
       "all_thresholds_passed": true
     },
-    "deterministic_gameplay_digest_sha256": "ce3b83bbdd756b6701bbec31491a4af9b7f902ae5871932c874b085d39d03455"
+    "deterministic_gameplay_digest_sha256": "2b87d9e15a8136d51f2b7a172d35ebf6d707ac866118093828e09f1bde0d3921"
   },
-  "open_closeout_blockers": [
-    "PA-03 / M6-023: Requires physical 3x600s 1080p hardware GPU soak on reference workstation MrWizard94 (Windows 11 + NVIDIA GeForce GTX 1660 Ti) via evidence/gates/M6/run-m6-023-workstation-gpu-soak.ps1.",
-    "Independent read-only reviews pending for WP-F-007, WP-F-009, WP-F-012, WP-F-013 and G-M6 (blocked by research subagent Individual quota reached; zero self-certification performed).",
-    "Human playtest & accessibility participant feedback (D-32.H03 & docs/02 §16): explicitly marked unavailable; zero human satisfaction fabricated."
-  ]
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "b4661f85-cd8a-4380-bd60-ef8770403ae0",
+    "review_receipt": "evidence/m6/G-M6/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 14,
+  "disclosed_non_human_boundaries": [
+    "Human playtest & enjoyment (docs/02 §16, M6-027, M6-030): human_participants_tested = 0, human_enjoyment_claimed = false; subjective fun, pacing feel, and desire to continue remain unverified and require real human playtesting.",
+    "Human accessibility participant feedback (D-32.H03): actual_human_accessibility_feedback_available = false, human_participants_tested = 0; automated M6 baseline verified only, human accessibility evaluation remains mandatory prior to public release or final D-32 Director sign-off.",
+    "Downstream milestone regressions preserved open: RC-R-102 (WP-F-017 M7+), RC-R-104 (M7+ power variants), D-32 (M7+ milestone regressions), D-33 (M9 full density recheck), D-41 (M10 physical Low/Mid/High TIER_SET)."
+  ],
+  "open_closeout_blockers": []
 }

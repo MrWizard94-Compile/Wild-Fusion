@@ -1,0 +1,330 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M6",
+  "milestone": "M6",
+  "status": "locked_m6_decisions_record",
+  "planning_contracts_untouched": true,
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "cap16_status": "blocked",
+  "human_participants_tested": 0,
+  "human_enjoyment_claimed": false,
+  "actual_human_accessibility_feedback_available": false,
+  "locked_m6_decisions": [
+    {
+      "decision_id": "D-03",
+      "question": "Camera/input",
+      "authority": "A1",
+      "source_gate": "M6",
+      "value_gates": [
+        "M6"
+      ],
+      "contract_hash_sha256": "2149a53207aad205f05f131c7f1f8fd40f2cc32d57066f4143503975facaac0b",
+      "weights": {
+        "C01": 50,
+        "C02": 30,
+        "C03": 20
+      },
+      "selected_family": "FP",
+      "selected_config": "First-person only (M6 starter movement, gathering, hybrid placement, diagnostics, controlled conflict, and keyboard-remappable onboarding with zero extra camera/input modes)",
+      "candidates": [
+        {
+          "family_id": "FP",
+          "hard_gates": {
+            "H01": true,
+            "H02": true
+          },
+          "eligible": true,
+          "scores": {
+            "C01": 5,
+            "C02": 4,
+            "C03": 5
+          },
+          "raw_weighted_score": 470,
+          "max_weighted_score": 500,
+          "normalized_score_100": 94.0
+        },
+        {
+          "family_id": "FP_EXTRA",
+          "hard_gates": {
+            "H01": true,
+            "H02": false
+          },
+          "eligible": false,
+          "scores": null,
+          "raw_weighted_score": null,
+          "max_weighted_score": 500,
+          "normalized_score_100": null
+        }
+      ],
+      "evidence_anchors": [
+        {
+          "path": "production/features/F-013/d03-camera-input-comparator.v1.0.json",
+          "sha256": "0d1951160e5578eb244f28c17c499e051943e48c1af7bb5d14423b87ab6c6200",
+          "owner_wp": "WP-F-013",
+          "kind": "comparator_bundle"
+        },
+        {
+          "path": "production/features/F-001/wp-f-001-completion-acceptance.v1.0.json",
+          "sha256": "56346463c75f02fc2a18e1f9e65317483ddb848657cf815be488a8270a7770d2",
+          "owner_wp": "WP-F-001",
+          "kind": "wp_acceptance"
+        },
+        {
+          "path": "production/features/F-003/wp-f-003-completion-acceptance.v1.0.json",
+          "sha256": "8f9b4d71f32e7277d51d6b8f524345a042953e6b35cf14973ccaa0578ad5a042",
+          "owner_wp": "WP-F-003",
+          "kind": "wp_acceptance"
+        },
+        {
+          "path": "production/features/F-005/wp-f-005-completion-acceptance.v1.0.json",
+          "sha256": "4af808f70b538bb9a41550d4135545e737046efa1abb5b497ca25732ff5233f4",
+          "owner_wp": "WP-F-005",
+          "kind": "wp_acceptance"
+        },
+        {
+          "path": "production/features/F-009/wp-f-009-completion-acceptance.v1.0.json",
+          "sha256": "cddc96b227562a2773af8cbe486560834dc9b466e17191e8aee2da335fd09508",
+          "owner_wp": "WP-F-009",
+          "kind": "wp_acceptance"
+        },
+        {
+          "path": "production/features/F-012/wp-f-012-completion-acceptance.v1.0.json",
+          "sha256": "0efc6bd6daa293e5434ecc7d1a033f2b824970ff928aec53358c43fed384eca3",
+          "owner_wp": "WP-F-012",
+          "kind": "wp_acceptance"
+        },
+        {
+          "path": "production/features/F-013/wp-f-013-completion-acceptance.v1.0.json",
+          "sha256": "76889158cf9f0f89a45ef66c34bbe8561711d3a146a592f0baa079237ef2b59d",
+          "owner_wp": "WP-F-013",
+          "kind": "wp_acceptance"
+        }
+      ]
+    },
+    {
+      "decision_id": "D-14",
+      "question": "Survival",
+      "authority": "A1",
+      "source_gate": "M6",
+      "value_gates": [
+        "M6"
+      ],
+      "contract_hash_sha256": "3c99a08ca76781672b931a2e4b45b1abca7b38d0dcd311b5a86b631a11f91292",
+      "weights": {
+        "C01": 50,
+        "C02": 30,
+        "C03": 20
+      },
+      "selected_family": "HS",
+      "selected_config": "Health + Stamina with starter tool condition (100->0 hand-gather fallback + scrap repair) and authoritative recoverable death container; unapproved hunger/hydration/skill-tree/permanent-wipe rejected",
+      "candidates": [
+        {
+          "family_id": "HS",
+          "hard_gates": {
+            "H01": true,
+            "H02": true
+          },
+          "eligible": true,
+          "scores": {
+            "C01": 5,
+            "C02": 5,
+            "C03": 4
+          },
+          "raw_weighted_score": 480,
+          "max_weighted_score": 500,
+          "normalized_score_100": 96.0,
+          "wp_f002_comparator_0_to_100_provenance": {
+            "C01_pacing": 94,
+            "C02_clarity": 96,
+            "C03_depth": 80,
+            "weighted_score": 91.8
+          }
+        },
+        {
+          "family_id": "HSH",
+          "hard_gates": {
+            "H01": true,
+            "H02": true
+          },
+          "eligible": true,
+          "scores": {
+            "C01": 4,
+            "C02": 4,
+            "C03": 4
+          },
+          "raw_weighted_score": 400,
+          "max_weighted_score": 500,
+          "normalized_score_100": 80.0,
+          "wp_f002_comparator_0_to_100_provenance": {
+            "C01_pacing": 72,
+            "C02_clarity": 78,
+            "C03_depth": 88,
+            "weighted_score": 77.0
+          }
+        },
+        {
+          "family_id": "SIMPLER",
+          "hard_gates": {
+            "H01": false,
+            "H02": true
+          },
+          "eligible": false,
+          "scores": null,
+          "raw_weighted_score": null,
+          "max_weighted_score": 500,
+          "normalized_score_100": null
+        }
+      ],
+      "margin_over_runner_up": 16.0,
+      "wp_f002_comparator_margin_0_to_100": 14.8,
+      "evidence_anchors": [
+        {
+          "path": "production/features/F-002/d14-survival-comparator.v1.0.json",
+          "sha256": "51494d3ba72e16a89bd91cf5736453b9196a78ccfd83f4411ea6043235de398e",
+          "owner_wp": "WP-F-002",
+          "kind": "comparator_bundle"
+        },
+        {
+          "path": "production/features/F-002/wp-f-002-completion-acceptance.v1.0.json",
+          "sha256": "78275a88941b8d565e4ea639fc81e9d5291dbe7f2778aa00d829a14cde21db88",
+          "owner_wp": "WP-F-002",
+          "kind": "wp_acceptance"
+        }
+      ]
+    },
+    {
+      "decision_id": "D-32",
+      "question": "Accessibility",
+      "authority": "A1",
+      "source_gate": "M6+",
+      "value_gates": [
+        "M6",
+        "each_later_applicable_milestone"
+      ],
+      "contract_hash_sha256": "cd08aefd2202b90fea2b328a1992ecd069c053ded391ad5c0ac2c212bc72c74b",
+      "weights": {
+        "C01": 50,
+        "C02": 30,
+        "C03": 20
+      },
+      "selected_family": "MANDATORY",
+      "selected_config": "M6 baseline accepted (keyboard-only navigation across all mandatory tasks, conflict-checked remapping, deterministic focus order, 100%/125%/150% UI scaling, captions, reduced motion, redundant non-color shapes/badges/text, restart + 1.0->1.1 settings migration). M7+ milestone regressions and human accessibility participant validation remain explicitly open.",
+      "m7_plus_regression_mandatory_open": true,
+      "human_accessibility_feedback_disclosure": {
+        "predicate": "D-32.H03",
+        "passed": true,
+        "actual_human_accessibility_feedback_available": false,
+        "human_participants_tested": 0,
+        "human_satisfaction_inferred": false,
+        "statement": "Actual human accessibility participant feedback is absent/unavailable in this autonomous environment; zero participant evidence has been fabricated. Human accessibility testing remains mandatory prior to any public release or D-32 final Director sign-off."
+      },
+      "candidates": [
+        {
+          "family_id": "MANDATORY",
+          "hard_gates": {
+            "H01": true,
+            "H02": true,
+            "H03": true
+          },
+          "eligible": true,
+          "scores": {
+            "C01": 4,
+            "C02": 4,
+            "C03": 5
+          },
+          "raw_weighted_score": 420,
+          "max_weighted_score": 500,
+          "normalized_score_100": 84.0,
+          "mode": "automated_m6_baseline_with_explicit_h03_disclosure"
+        }
+      ],
+      "evidence_anchors": [
+        {
+          "path": "production/features/F-013/d32-accessibility-evidence.v1.0.json",
+          "sha256": "b0694d75efc89e198fd722e09d73cc88d9ce276328fc06727e9c69d936fe8ab9",
+          "owner_wp": "WP-F-013",
+          "kind": "evidence_bundle"
+        },
+        {
+          "path": "production/features/F-009/wp-f-009-completion-acceptance.v1.0.json",
+          "sha256": "cddc96b227562a2773af8cbe486560834dc9b466e17191e8aee2da335fd09508",
+          "owner_wp": "WP-F-009",
+          "kind": "wp_acceptance"
+        },
+        {
+          "path": "production/features/F-013/wp-f-013-completion-acceptance.v1.0.json",
+          "sha256": "76889158cf9f0f89a45ef66c34bbe8561711d3a146a592f0baa079237ef2b59d",
+          "owner_wp": "WP-F-013",
+          "kind": "wp_acceptance"
+        },
+        {
+          "path": "presentation/M6/wp-m6-ux-completion-acceptance.v1.0.json",
+          "sha256": "0a8303db80c6242ed6cf78bb3142b834ba197c5a77cb8ec843d472afb1120e53",
+          "owner_wp": "WP-M6-UX",
+          "kind": "wp_acceptance"
+        },
+        {
+          "path": "audio/M6/wp-m6-audio-completion-acceptance.v1.0.json",
+          "sha256": "1ca80c62ce6b71b55a72b6575fb9628e68d09622d93c0cb7796359ae08701eb1",
+          "owner_wp": "WP-M6-AUDIO",
+          "kind": "wp_acceptance"
+        },
+        {
+          "path": "assets/M6/wp-m6-art-completion-acceptance.v1.0.json",
+          "sha256": "765aadd716e06511703622d9bf442e7aecce2df676daf9e31fb65fdf0b55e281",
+          "owner_wp": "WP-M6-ART",
+          "kind": "wp_acceptance"
+        }
+      ]
+    }
+  ],
+  "open_m6_bounded_followups": [
+    "RC-R-102: M6 scoped machine and logistics diagnostics closed; M7+ variants remain open under WP-F-017.",
+    "RC-R-104: M6 starter electrical grid closed; M7+ grid variants remain open under owning milestones.",
+    "D-32: M6 accessibility baseline accepted with honest H03 disclosure (0 human participants); M7+ milestone regressions and human accessibility participant evaluation remain open.",
+    "docs/02 §16 / M6-027 / M6-030: Automated deterministic playthroughs verified; human enjoyment, subjective pacing feel, and lived-experience playtesting remain explicitly unavailable and unverified."
+  ],
+  "later_decisions_preserved_unselected": {
+    "M7": [
+      "D-07",
+      "D-13",
+      "D-18",
+      "D-24",
+      "D-25",
+      "D-27",
+      "D-28",
+      "D-29",
+      "D-32 (M7 regression)"
+    ],
+    "M8": [
+      "D-12",
+      "D-19",
+      "D-20",
+      "D-21",
+      "D-22",
+      "D-23",
+      "D-32 (M8 regression)"
+    ],
+    "M9_conditional": [
+      "D-26",
+      "D-33 (full M9 density recheck)",
+      "D-32 (M9 regression)"
+    ],
+    "M10": [
+      "D-15",
+      "D-30",
+      "D-31",
+      "D-34",
+      "D-38",
+      "D-41 (physical Low/Mid/High TIER_SET)",
+      "D-32 (M10 regression)"
+    ],
+    "M11_Class_X": [
+      "D-39"
+    ],
+    "POST_1_0": [
+      "D-16"
+    ]
+  }
+}

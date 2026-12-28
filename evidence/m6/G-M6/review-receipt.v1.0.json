@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "work_package": "G-M6",
+  "milestone": "M6",
+  "slice_id": "G-M6-GATE",
+  "review_id": "G-M6-B",
+  "integration_id": "G-M6-C",
+  "reviewer_conversation_id": "b4661f85-cd8a-4380-bd60-ef8770403ae0",
+  "prior_rejected_review_conversation_id": "60554493-6a4b-4137-a539-f50cc03b8417",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-28T22:49:41Z",
+  "pre_bind_candidate_sha256": {
+    "evidence/gates/M6/wf-m6-integration/Cargo.toml": "7b8f086d54f91fe4a7ad4f937980beeca0a4f5625c67f238c163b87100dcf625",
+    "evidence/gates/M6/wf-m6-integration/Cargo.lock": "6c1833e05f740e417370337aa95b8efdc46a363d960f8d1ca81ee6d76c8e64ae",
+    "evidence/gates/M6/wf-m6-integration/src/lib.rs": "7500415a524153b58f66ca5cc0a7de9cbe16f1e1986e85df6661412c343ab721",
+    "evidence/gates/M6/wf-m6-integration/src/main.rs": "1e19648f66dd7e6bfbcd9d6a0c36db5a709cf923effd0513a3202eb88eb2ec45",
+    "evidence/gates/M6/wf-m6-client-bench/Cargo.toml": "40638a5486078f4aa2fa98f3bf3d13b0656d4064d18793a436f130e7f14dbe77",
+    "evidence/gates/M6/wf-m6-client-bench/Cargo.lock": "1e784f953ab454a8f328c58b8f7dd74f362a53950448d20aed37018bac9637bf",
+    "evidence/gates/M6/wf-m6-client-bench/src/main.rs": "5c1981520db7568fc224d88126b59826859a5f8ae04039f866153e49f2baa817",
+    "evidence/gates/M6/run-m6-023-workstation-gpu-soak.mjs": "6ca8318bf40b63baaa66daca4f019b831dd9407e759e27ad1159f03193a905c7",
+    "evidence/gates/M6/run-m6-023-workstation-gpu-soak.ps1": "aeb21d63209ba3e605fcb7ae17338749012895ebc2edbd5a8189464fdc32712f",
+    "evidence/gates/M6/verify-g-m6.mjs": "b35914f86d7a5152fb7c4d222dddc7a278f479823bd64cd2e41fa0c916771f20",
+    "evidence/gates/M6/m6-decisions-record.v1.0.json": "145193662f51844cc47dc931aad7fcd06a46305418e68db0a22b0e5b062e085c",
+    "evidence/gates/M6/m6-023-workstation-gpu-receipt.v1.0.json": "b8c2db0dfdf4a4a45930bf352c442e603eba975d573c8a3bf7338c750dee6c3d",
+    "evidence/gates/M6/g-m6-gate-status-report.v1.0.json": "a2b534e97b7d7a88a57ffdda1ada38415be75a024c889cfb0810d970249fa466"
+  },
+  "raw_verifier_output_file": "evidence/m6/G-M6/verifier-output.json",
+  "raw_verifier_output_sha256": "75a10059aeadce4d5b48404503fc7c69794b79376ee9b93c44bcd0fa687d68f9",
+  "summary": "Independent read-only adversarial re-audit (Round 2) of Milestone M6 Gate G-M6 completed with 0 blocking defects; all 4 Round 1 blocking defects (B-1..B-4 from 60554493-6a4b-4137-a539-f50cc03b8417) and both non-blocking notes resolved: live frozen catalog validation + M7 injection denial + stateful M6PersistedWorld/AutomationWorld/ConflictWorld scope rejections (M6-001/M6-028); real-domain wf-industry-core/wf-power-core/wf-persistence-core 100/500/1000 scaling, genuine 4/8/16/32 per-client delta serialization, OS CPU/RSS/WAL/save/load telemetry, and hash-verified paired wall-clock 3x600s + F-011 3-client TCP receipts (M6-022); live ExtractorUnit, live Diagnostics MACHINE_NO_POWER, live reconnect-epoch bump/replay, live WAL+torn-tail crash recovery (M6-024); live seed-6030 region generation, live derived OutputBlocked diagnostics, live before/after throughput delta (0 -> 8 items/min), live J-M6-03 multiplayer/conflict, 9-digest deterministic_gameplay_digest_sha256 (M6-030); G-M5-grade D-03/D-14/D-32 decisions validation with 0 planning/ mutations; physical PA-03/M6-023 GTX 1660 Ti 3x600s 1080p soak verified (p95=4.895ms, p99=5.976ms, 6 JSONs + 6 PNGs); 16/16 accepted WPs, 35/35 M6 cases with contract_owner_wp + verified_by_wp provenance, 14/14 negative controls, cargo tree hygiene, debug+release cargo test PASS (0 warnings), honest non-human disclosures intact, SCHEMA_VALID.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed — Independent Read-Only Adversarial Re-Audit (Round 2) of Wild Fusion Milestone M6 Gate G-M6 completed with 0 blocking defects (all 4 Round 1 blocking defects B-1..B-4 from 60554493-6a4b-4137-a539-f50cc03b8417 and both non-blocking notes resolved). All 13 core pre-bind hashes and 27/27 input_hashes matched, debug+release offline locked cargo test PASS (0 warnings), deterministic_gameplay_digest_sha256 2b87d9e15a8136d51f2b7a172d35ebf6d707ac866118093828e09f1bde0d3921, physical GTX 1660 Ti M6-023 worst p95=4.895ms / p99=5.976ms verified, 16/16 accepted WPs, 35/35 M6 cases, 14/14 negative controls PASS, honest non-human disclosures intact, SCHEMA_VALID. Reviewer: b4661f85-cd8a-4380-bd60-ef8770403ae0."
+}

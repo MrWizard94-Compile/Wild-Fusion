@@ -15,11 +15,16 @@ path = "src/main.rs"
 [dependencies]
 wf-architecture-contracts = { path = "../../../../architecture/wf-architecture-contracts" }
 wf-authority-core = { path = "../../../../prototypes/authority/wf-authority-core" }
+wf-content-core = { path = "../../../../prototypes/content/wf-content-core" }
+wf-industry-core = { path = "../../../../prototypes/industry/wf-industry-core" }
+wf-persistence-core = { path = "../../../../prototypes/persistence/wf-persistence-core" }
+wf-power-core = { path = "../../../../prototypes/power/wf-power-core" }
 wf-world-core = { path = "../../../../prototypes/world/wf-world-core" }
+wf-processing-core = { path = "../../../../production/features/F-006/wf-processing-core" }
 wf-automation-core = { path = "../../../../production/features/F-007/wf-automation-core" }
 wf-diagnostics-core = { path = "../../../../production/features/F-009/wf-diagnostics-core" }
+wf-multiplayer-core = { path = "../../../../production/features/F-011/wf-multiplayer-core" }
 wf-conflict-core = { path = "../../../../production/features/F-012/wf-conflict-core" }
 wf-onboarding-core = { path = "../../../../production/features/F-013/wf-onboarding-core" }
-wf-multiplayer-core = { path = "../../../../production/features/F-011/wf-multiplayer-core" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"

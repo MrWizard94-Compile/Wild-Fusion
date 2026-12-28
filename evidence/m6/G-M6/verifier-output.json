@@ -1,0 +1,41 @@
+{
+  "tool": "verify-g-m6.mjs",
+  "status": "PASS_CANDIDATE_READY_FOR_INDEPENDENT_AUDIT",
+  "mode": "verify_only",
+  "g_m6_closed": false,
+  "m6_gate_accepted": false,
+  "wps_accepted": 16,
+  "wps_pending_review": 0,
+  "cases_verified": 35,
+  "cases_total": 35,
+  "m6_023_status": "PASS_HARDWARE_GPU_VERIFIED",
+  "m6_023_worst_p95_ms": 4.895,
+  "m6_023_worst_p99_ms": 5.976,
+  "m6_022_worst_p95_ms": 0.153,
+  "m6_022_worst_p99_ms": 0.219,
+  "m6_022_total_soak_cpu_ms": 4484.375,
+  "m6_022_peak_rss_kib": 16068,
+  "m6_025_negative_controls_passed": 14,
+  "human_participants_tested": 0,
+  "human_enjoyment_claimed": false,
+  "actual_human_accessibility_feedback_available": false,
+  "deterministic_gameplay_digest_sha256": "2b87d9e15a8136d51f2b7a172d35ebf6d707ac866118093828e09f1bde0d3921",
+  "report_rel": "evidence/gates/M6/g-m6-gate-status-report.v1.0.json",
+  "report_sha256": "a2b534e97b7d7a88a57ffdda1ada38415be75a024c889cfb0810d970249fa466",
+  "adapter_summary": {
+    "work_package": "G-M6",
+    "slice_id": "G-M6-GATE",
+    "status": "self_tested_candidate",
+    "verified_reviewer": null,
+    "input_hashes_checked": 27,
+    "mandatory_cases_verified": [
+      "M6-001",
+      "M6-022",
+      "M6-023",
+      "M6-024",
+      "M6-025",
+      "M6-028",
+      "M6-030"
+    ]
+  }
+}
