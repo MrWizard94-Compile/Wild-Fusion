@@ -1,0 +1,19 @@
+[package]
+name = "wf-conflict-core"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "wf_conflict_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "conflict_cli"
+path = "src/main.rs"
+
+[dependencies]
+wf-architecture-contracts = { path = "../../../../architecture/wf-architecture-contracts" }
+wf-authority-core = { path = "../../../../prototypes/authority/wf-authority-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

@@ -1,0 +1,352 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-012",
+  "milestone": "M6",
+  "slice_id": "M6P-F-012-01_02",
+  "covered_slices": [
+    "M6P-F-012-01-A",
+    "M6P-F-012-02-A"
+  ],
+  "work_id": "WP-F-012-A",
+  "review_id": "WP-F-012-B",
+  "integration_id": "WP-F-012-C",
+  "status": "self_tested_candidate",
+  "evidence_level": "runtime_verified_m6_feature",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "64a33a14f3634aa384e16ba8156d6e952426c9f8",
+  "predecessor_acceptances": [
+    {
+      "work_package": "WP-F-011",
+      "path": "production/features/F-011/wp-f-011-completion-acceptance.v1.0.json",
+      "sha256": "65fb8281858d1dc786255af7ee6306bb1727b6be57b17743365e63f7458ae7dd"
+    }
+  ],
+  "write_set": [
+    "production/features/F-012/"
+  ],
+  "review_write_set": [
+    "evidence/m6/WP-F-012/"
+  ],
+  "consumed_interfaces": [
+    "IF-01",
+    "IF-06",
+    "IF-07"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "CARGO_NET_OFFLINE=true RUSTFLAGS=\"-D warnings\" cargo test --locked --manifest-path production/features/F-012/wf-conflict-core/Cargo.toml",
+      "node production/features/F-012/verify-wp-f-012.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "production/features/F-012/wf-conflict-core/Cargo.toml": "92b4ad318c85e306413032c74343fa52be89651351b302e7fa8aab5ab1244ac6",
+      "production/features/F-012/wf-conflict-core/Cargo.lock": "2a015577b94d8f2d09869ec51d40df53f2f1ca02c75a8211206b46c948fc220d",
+      "production/features/F-012/wf-conflict-core/src/lib.rs": "30a6b0091342af93125a76f108850c2670d5c416ad20172ce588ed29ec0d9fd8",
+      "production/features/F-012/wf-conflict-core/src/main.rs": "aca78dafad68cf4f31bef11a599ddb5e31674c9343f3cf9487b02d04bff29b4e",
+      "production/features/F-012/verify-wp-f-012.mjs": "2830e20aac36ad30d4487e64a314c14ceaefaf1ee4cb73f864e3d0d99418a9e9"
+    },
+    "deterministic_digests": {
+      "conflict_sha256": "3c9087cdc09bd00a8ef01bed207dd43319eccf15501eaac9de2d4fef288b206e"
+    }
+  },
+  "case_execution": {
+    "id": "M6-014",
+    "verdict": "PASS",
+    "scope": "owned_case"
+  },
+  "required_local_cases": [
+    {
+      "id": "M6-014",
+      "verdict": "PASS",
+      "owner": "WP-F-012",
+      "role": "owned_case"
+    },
+    {
+      "id": "M6-017",
+      "verdict": "PASS",
+      "owner": "WP-F-012",
+      "role": "owned_case"
+    }
+  ],
+  "runtime_report": {
+    "schema_version": "1.0",
+    "work_package": "WP-F-012",
+    "m6_014": {
+      "m8_role_hierarchy_rejected": true,
+      "matrix_cells_checked": 32,
+      "all_matrix_cells_exact": true,
+      "zero_leaked_private_state": true,
+      "mid_action_revocation_denied_at_commit": true,
+      "mid_action_revocation_zero_state_mutation": true,
+      "mid_action_revocation_zero_leak": true,
+      "matrix_sample": [
+        {
+          "role": "Owner",
+          "op": "storage.view",
+          "expected_allow": true,
+          "actual_allow": true,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Owner",
+          "op": "storage.deposit",
+          "expected_allow": true,
+          "actual_allow": true,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Owner",
+          "op": "storage.withdraw",
+          "expected_allow": true,
+          "actual_allow": true,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Owner",
+          "op": "machine.view",
+          "expected_allow": true,
+          "actual_allow": true,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Owner",
+          "op": "machine.operate",
+          "expected_allow": true,
+          "actual_allow": true,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Owner",
+          "op": "machine.configure",
+          "expected_allow": true,
+          "actual_allow": true,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Owner",
+          "op": "placement.build",
+          "expected_allow": true,
+          "actual_allow": true,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Owner",
+          "op": "placement.modify",
+          "expected_allow": true,
+          "actual_allow": true,
+          "leaked_private_state": false
+        },
+        {
+          "role": "GroupMember",
+          "op": "storage.view",
+          "expected_allow": true,
+          "actual_allow": true,
+          "leaked_private_state": false
+        },
+        {
+          "role": "GroupMember",
+          "op": "storage.deposit",
+          "expected_allow": true,
+          "actual_allow": true,
+          "leaked_private_state": false
+        },
+        {
+          "role": "GroupMember",
+          "op": "storage.withdraw",
+          "expected_allow": true,
+          "actual_allow": true,
+          "leaked_private_state": false
+        },
+        {
+          "role": "GroupMember",
+          "op": "machine.view",
+          "expected_allow": true,
+          "actual_allow": true,
+          "leaked_private_state": false
+        },
+        {
+          "role": "GroupMember",
+          "op": "machine.operate",
+          "expected_allow": true,
+          "actual_allow": true,
+          "leaked_private_state": false
+        },
+        {
+          "role": "GroupMember",
+          "op": "machine.configure",
+          "expected_allow": false,
+          "actual_allow": false,
+          "leaked_private_state": false
+        },
+        {
+          "role": "GroupMember",
+          "op": "placement.build",
+          "expected_allow": true,
+          "actual_allow": true,
+          "leaked_private_state": false
+        },
+        {
+          "role": "GroupMember",
+          "op": "placement.modify",
+          "expected_allow": false,
+          "actual_allow": false,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Visitor",
+          "op": "storage.view",
+          "expected_allow": true,
+          "actual_allow": true,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Visitor",
+          "op": "storage.deposit",
+          "expected_allow": false,
+          "actual_allow": false,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Visitor",
+          "op": "storage.withdraw",
+          "expected_allow": false,
+          "actual_allow": false,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Visitor",
+          "op": "machine.view",
+          "expected_allow": true,
+          "actual_allow": true,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Visitor",
+          "op": "machine.operate",
+          "expected_allow": false,
+          "actual_allow": false,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Visitor",
+          "op": "machine.configure",
+          "expected_allow": false,
+          "actual_allow": false,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Visitor",
+          "op": "placement.build",
+          "expected_allow": false,
+          "actual_allow": false,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Visitor",
+          "op": "placement.modify",
+          "expected_allow": false,
+          "actual_allow": false,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Unauthorized",
+          "op": "storage.view",
+          "expected_allow": false,
+          "actual_allow": false,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Unauthorized",
+          "op": "storage.deposit",
+          "expected_allow": false,
+          "actual_allow": false,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Unauthorized",
+          "op": "storage.withdraw",
+          "expected_allow": false,
+          "actual_allow": false,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Unauthorized",
+          "op": "machine.view",
+          "expected_allow": false,
+          "actual_allow": false,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Unauthorized",
+          "op": "machine.operate",
+          "expected_allow": false,
+          "actual_allow": false,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Unauthorized",
+          "op": "machine.configure",
+          "expected_allow": false,
+          "actual_allow": false,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Unauthorized",
+          "op": "placement.build",
+          "expected_allow": false,
+          "actual_allow": false,
+          "leaked_private_state": false
+        },
+        {
+          "role": "Unauthorized",
+          "op": "placement.modify",
+          "expected_allow": false,
+          "actual_allow": false,
+          "leaked_private_state": false
+        }
+      ]
+    },
+    "m6_017": {
+      "protected_core_attack_denied": true,
+      "protected_core_hp_unchanged": true,
+      "unauthorized_attacker_denied": true,
+      "out_of_range_attack_denied": true,
+      "legal_damage_applied": true,
+      "idempotent_damage_replay_zero_double_hit": true,
+      "cooldown_attack_denied": true,
+      "unauthorized_repair_denied": true,
+      "paid_repair_succeeded": true,
+      "idempotent_repair_zero_double_charge": true,
+      "repair_cost_consumed_once_wood": 2,
+      "repair_cost_consumed_once_scrap": 1,
+      "feedback_events_count": 2,
+      "feedback_journal": [
+        {
+          "tick_ms": 2000,
+          "kind": "damage_applied",
+          "non_color_badge": "[DAMAGED]",
+          "actor_id": "player_raider",
+          "target_id": "outpost.obstacle.01",
+          "before_hp": 200,
+          "after_hp": 150,
+          "message": "player_raider dealt 50 HP to outpost.obstacle.01 (200 -> 150/200)"
+        },
+        {
+          "tick_ms": 4000,
+          "kind": "repair_applied",
+          "non_color_badge": "[REPAIRED]",
+          "actor_id": "player_owner",
+          "target_id": "outpost.obstacle.01",
+          "before_hp": 150,
+          "after_hp": 200,
+          "message": "player_owner repaired outpost.obstacle.01 (+50 HP -> 200/200)"
+        }
+      ],
+      "snapshot_roundtrip_bit_exact": true,
+      "snapshot_tamper_rejected": true,
+      "conserved_final": true
+    },
+    "conflict_sha256": "3c9087cdc09bd00a8ef01bed207dd43319eccf15501eaac9de2d4fef288b206e"
+  },
+  "independent_review": null,
+  "negative_controls_verified": 8
+}
