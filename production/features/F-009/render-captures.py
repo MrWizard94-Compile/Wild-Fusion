@@ -1,9 +1,27 @@
 #!/usr/bin/env python3
-"""Deterministic PNG capture renderer for M6-013 six diagnostic state captures."""
+"""Deterministic PNG capture renderer and cross-OS canonical RGB pixel hasher for M6-013."""
+import hashlib
 import json
 import os
 import sys
 from PIL import Image, ImageDraw, ImageFont
+
+
+def canonical_rgb_pixel_sha256(img_or_path):
+    img = Image.open(img_or_path).convert("RGB") if isinstance(img_or_path, (str, os.PathLike)) else img_or_path.convert("RGB")
+    h = hashlib.sha256()
+    h.update(f"wf-m6-013-rgb-v1:{img.width}x{img.height}:".encode("ascii"))
+    h.update(img.tobytes())
+    return h.hexdigest(), [img.width, img.height]
+
+
+if len(sys.argv) >= 2 and sys.argv[1] == "--hash-pixels":
+    out = {}
+    for p in sys.argv[2:]:
+        digest, dims = canonical_rgb_pixel_sha256(p)
+        out[os.path.basename(p)] = {"pixel_sha256": digest, "dimensions": dims}
+    print(json.dumps(out, sort_keys=True))
+    sys.exit(0)
 
 OUT_DIR = sys.argv[1]
 os.makedirs(OUT_DIR, exist_ok=True)
@@ -22,6 +40,7 @@ ACCENT = {
     "TRIANGLE_EXCLAMATION": (235, 65, 65),
     "SHIELD_X": (210, 90, 175),
 }
+
 
 def draw_shape(draw, shape, cx, cy, r, color):
     if shape == "DIAMOND_EMPTY":
@@ -56,8 +75,10 @@ def draw_shape(draw, shape, cx, cy, r, color):
         draw.line([(cx - 14, cy - 14), (cx + 14, cy + 14)], fill=color, width=5)
         draw.line([(cx + 14, cy - 14), (cx - 14, cy + 14)], fill=color, width=5)
 
+
 font = ImageFont.load_default()
 written = []
+pixel_hashes = {}
 for cap in data["six_captures"]:
     img = Image.new("RGB", (960, 540), BG)
     draw = ImageDraw.Draw(img)
@@ -85,6 +106,8 @@ for cap in data["six_captures"]:
 
     out_path = os.path.join(OUT_DIR, cap["filename"])
     img.save(out_path, format="PNG", optimize=False)
+    digest, dims = canonical_rgb_pixel_sha256(img)
+    pixel_hashes[cap["filename"]] = {"pixel_sha256": digest, "dimensions": dims}
     written.append(out_path)
 
-print(json.dumps({"rendered": len(written), "files": [os.path.basename(p) for p in written]}))
+print(json.dumps({"rendered": len(written), "files": [os.path.basename(p) for p in written], "pixel_hashes": pixel_hashes}, sort_keys=True))

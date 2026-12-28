@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-009",
+  "milestone": "M6",
+  "slice_id": "M6P-F-009-01_02",
+  "covered_review_ids": [
+    "M6P-F-009-01-B",
+    "M6P-F-009-02-B"
+  ],
+  "review_id": "WP-F-009-B",
+  "integration_id": "WP-F-009-C",
+  "reviewer_conversation_id": "9b3dad93-ff9b-4b4f-811a-8bfefd9586fb",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-28T20:35:26Z",
+  "pre_bind_candidate_sha256": {
+    "production/features/F-009/wf-diagnostics-core/Cargo.toml": "c27fc622b60c9ecebe96fd78a0797f2923970ed363cd0eb2498914e058d93bfc",
+    "production/features/F-009/wf-diagnostics-core/Cargo.lock": "36a956790d46b8a93d7f8f5c887bd524e9b28d26cad3cfa4e936fba9baed896c",
+    "production/features/F-009/wf-diagnostics-core/src/lib.rs": "6c999fcaf95999f1816979d7460332fc3db9d69df57b403c61e77b315190a25d",
+    "production/features/F-009/wf-diagnostics-core/src/main.rs": "44fe0ff9341df07cd71a5b9d68bf3996537950013c8d22133efc6b64944e7f05",
+    "production/features/F-009/render-captures.py": "b6fb3631f65d2c33a0dba5f96e45d2d0302d23ee7da76ba279b3fe11b0062e9d",
+    "production/features/F-009/verify-wp-f-009.mjs": "b856bbb6f6d2e70fadc4d75edd0be34488fba2562659c0c1bd9411fa99b991c2",
+    "production/features/F-009/captures/cap01_input_starvation.png": "b54d09b39aa7725ec73b219e1c24f96cc688cac1740fb3d508d5020e687e9050",
+    "production/features/F-009/captures/cap02_output_blockage.png": "db8aaa9ef50c5152a93748a0d090051b6127409854e3de4efafcffabe7ef9df3",
+    "production/features/F-009/captures/cap03_missing_power.png": "1c7fdeceecd27f826ba1d33c2d24c9ca18e7db9a07182039c4421d1490848886",
+    "production/features/F-009/captures/cap04_disabled.png": "fbb832375811ddcede44bb50abf131e31a7f34bb943080477d9c65a249aa7de6",
+    "production/features/F-009/captures/cap05_faulted.png": "537a47db193a1f4786b7b700243911982f82097008f036979dd5f6764df90de3",
+    "production/features/F-009/captures/cap06_denied_action.png": "6d4f6f4f7e4451c9a564aa9d659859b148f7374e878729c98f27e56872ced19d",
+    "production/features/F-009/wp-f-009-receipt.v1.0.json": "c0cb667fd5c54d714b9b384e8a731ddc36d0a7656f97ae9381f497842e97ae8b"
+  },
+  "raw_verifier_output_file": "evidence/m6/WP-F-009/verifier-output.json",
+  "raw_verifier_output_sha256": "c70226ad2b2841cf4085718bb80e32a6e748ceb855841ae5681eddb18b987086",
+  "summary": "Independent read-only adversarial audit verified all 7 docs/02 §8.2 machine states + denied action with distinct non-color shapes/badges/explanations/recovery hints, non-vacuous recovery transitions (including Capture 6 owner-actor recovery), all 5 RC-R-102 M6-bounded infrastructure faults with live non-hardcoded capacity-vs-ledger parity (M7 WP-F-017 open), complete length-prefixed bundle hashing, fail-closed truthfulness and IF-08 receiver guards (VIEWER_MISMATCH, ACTIVE_FAULTS_PARITY_MISMATCH, DUPLICATE_DIAGNOSTIC_CARD, 8/8 negative controls), cross-OS bit-exact 960x540 RGB pixel digests + visual inspection of all 6 PNG captures, 13/13 pre-bind hashes matched, 0 forbidden tokens/floats, offline locked cargo test PASS with -D warnings, and SCHEMA_VALID.",
+  "verbatim_reviewer_report": "VERDICT: independently_reviewed — Independent read-only adversarial audit of Wild Fusion Milestone M6 WP-F-009 (M6P-F-009-01-B / M6P-F-009-02-B, covering M6-013 and RC-R-102 M6 bounded) completed with 0 blocking defects. All 13 pre-bind hashes and 6/6 decoded 960x540 RGB pixel digests verified, all 6 PNG captures visually inspected at high resolution, offline locked cargo test PASS (0 warnings), diagnostics_sha256 5d926008e065f009132cb1559dc9ce17072d0652947637badcb19fcf071c1671, 8/8 negative controls PASS, SCHEMA_VALID. Reviewer: 9b3dad93-ff9b-4b4f-811a-8bfefd9586fb."
+}

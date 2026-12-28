@@ -277,7 +277,7 @@ fn main() {
         None,
     ));
 
-    // Capture 6: denied_action (Visitor attempts CONFIGURE_ASSEMBLER -> PERMISSION_DENIED rolled back cleanly)
+    // Capture 6: denied_action (Visitor attempts CONFIGURE_ASSEMBLER -> PERMISSION_DENIED rolled back cleanly, then Owner executes cleanly)
     let mut s6 = AuthoritativeFactoryState::seeded_m6_baseline();
     s6.revision = 60;
     s6.recent_intent_outcomes.push(IntentOutcomeView {
@@ -290,11 +290,33 @@ fn main() {
     });
     let b6 = s6.build_diagnostic_projection(&perms, "player_visitor").unwrap();
     s6.validate_projection_truthfulness(&b6).unwrap();
+    let mut s6_rec = s6.clone();
+    s6_rec.revision = 61;
+    s6_rec.recent_intent_outcomes.push(IntentOutcomeView {
+        request_id: "req-owner-01".to_string(),
+        actor_id: "player_owner".to_string(),
+        operation: "CONFIGURE_ASSEMBLER".to_string(),
+        authoritative_accepted: true,
+        reason_code: "OK".to_string(),
+        committed_revision: 61,
+    });
+    let b6_rec = s6_rec.build_diagnostic_projection(&perms, "player_owner").unwrap();
+    s6_rec.validate_projection_truthfulness(&b6_rec).unwrap();
+    let owner_recovered = b6_rec
+        .if08_snapshot
+        .intent_outcomes
+        .iter()
+        .any(|o| o.actor_id == "player_owner" && o.operation == "CONFIGURE_ASSEMBLER" && o.authoritative_accepted);
+    let cap6_recovered_status = if owner_recovered {
+        "accepted_for_owner_actor"
+    } else {
+        "recovery_failed"
+    };
     captures.push(make_capture_spec(
         "M6-013-CAP-06",
         "cap06_denied_action.png",
         "denied_action",
-        "accepted_for_owner_actor",
+        cap6_recovered_status,
         &b6,
         Some("SHIELD_X"),
         Some("[DENIED]"),
@@ -337,6 +359,27 @@ fn main() {
     let storage_full_detected = codes.contains("STORAGE_CAPACITY_FULL");
     let connection_degraded_detected = codes.contains("CONNECTION_DEGRADED_RECONNECTING");
     let permission_denied_detected = codes.contains("PERMISSION_DENIED");
+    let visible_capacity_matches_ledger_exact = b_infra.machine_cards.iter().all(|c| {
+        s_infra.machines.get(&c.machine_id).map(|m| {
+            c.visible_input_used == m.input_used
+                && c.visible_input_max == m.input_max
+                && c.visible_output_used == m.output_used
+                && c.visible_output_max == m.output_max
+                && c.visible_power_allocated_kw == m.power_allocated_kw
+                && c.visible_power_demand_kw == m.power_demand_kw
+        }).unwrap_or(false)
+    }) && b_infra.storage_cards.iter().all(|c| {
+        s_infra.storages.get(&c.storage_id).map(|st| {
+            c.visible_used_items == st.used_items && c.visible_max_items == st.max_items
+        }).unwrap_or(false)
+    }) && b_infra.route_cards.iter().all(|c| {
+        s_infra.routes.get(&c.route_id).map(|r| {
+            c.visible_buffered == r.buffered_items
+                && c.visible_capacity == r.capacity_items
+                && c.connected == r.connected
+                && c.backpressured == r.backpressured
+        }).unwrap_or(false)
+    });
 
     // 4. Negative controls (all 8 fail-closed checks!)
     let negative_unauthorized_inspection_rejected = s_infra
@@ -408,7 +451,7 @@ fn main() {
             storage_full_detected,
             connection_degraded_detected,
             permission_denied_detected,
-            visible_capacity_matches_ledger_exact: true,
+            visible_capacity_matches_ledger_exact,
             negative_misleading_healthy_rejected,
             negative_unauthorized_inspection_rejected,
             negative_stale_revision_rejected,

@@ -731,14 +731,31 @@ impl AuthoritativeFactoryState {
         {
             return Err(DiagnosticError::new("REVISION_MISMATCH", "projection revision != authoritative revision"));
         }
+        if bundle.if08_snapshot.viewer_player_id != bundle.viewer_player_id
+            || bundle.if08_snapshot.viewer_role != bundle.viewer_role
+        {
+            return Err(DiagnosticError::new("VIEWER_MISMATCH", "bundle viewer identity != IF-08 snapshot viewer"));
+        }
+        if bundle.active_faults != bundle.if08_snapshot.active_faults {
+            return Err(DiagnosticError::new("ACTIVE_FAULTS_PARITY_MISMATCH", "bundle active_faults != IF-08 snapshot active_faults"));
+        }
         if bundle.connection_healthy != self.network_connected {
             return Err(DiagnosticError::new("MISLEADING_HEALTHY_PROJECTION", "connection state disagrees with authority"));
+        }
+        if !self.network_connected
+            && !bundle.active_faults.iter().any(|f| f.code == "CONNECTION_DEGRADED_RECONNECTING")
+        {
+            return Err(DiagnosticError::new("MISLEADING_HEALTHY_PROJECTION", "disconnected link omitted from active_faults"));
         }
 
         if bundle.machine_cards.len() != self.machines.len() {
             return Err(DiagnosticError::new("MISSING_MACHINE_DIAGNOSTIC", "machine count mismatch"));
         }
+        let mut seen_machines = std::collections::BTreeSet::new();
         for card in &bundle.machine_cards {
+            if !seen_machines.insert(card.machine_id.as_str()) {
+                return Err(DiagnosticError::new("DUPLICATE_DIAGNOSTIC_CARD", &card.machine_id));
+            }
             let auth = self
                 .machines
                 .get(&card.machine_id)
@@ -784,7 +801,11 @@ impl AuthoritativeFactoryState {
         if bundle.storage_cards.len() != self.storages.len() {
             return Err(DiagnosticError::new("MISSING_STORAGE_DIAGNOSTIC", "storage count mismatch"));
         }
+        let mut seen_storages = std::collections::BTreeSet::new();
         for sc in &bundle.storage_cards {
+            if !seen_storages.insert(sc.storage_id.as_str()) {
+                return Err(DiagnosticError::new("DUPLICATE_DIAGNOSTIC_CARD", &sc.storage_id));
+            }
             let auth = self
                 .storages
                 .get(&sc.storage_id)
@@ -792,7 +813,10 @@ impl AuthoritativeFactoryState {
             if sc.visible_used_items != auth.used_items || sc.visible_max_items != auth.max_items {
                 return Err(DiagnosticError::new("CAPACITY_LEDGER_MISMATCH", "storage capacity mismatch"));
             }
-            if auth.used_items >= auth.max_items && !sc.full_fault_active {
+            if auth.used_items >= auth.max_items
+                && (!sc.full_fault_active
+                    || !bundle.active_faults.iter().any(|f| f.code == "STORAGE_CAPACITY_FULL"))
+            {
                 return Err(DiagnosticError::new("MISLEADING_HEALTHY_PROJECTION", "full storage reported healthy"));
             }
         }
@@ -800,7 +824,11 @@ impl AuthoritativeFactoryState {
         if bundle.route_cards.len() != self.routes.len() {
             return Err(DiagnosticError::new("MISSING_ROUTE_DIAGNOSTIC", "route count mismatch"));
         }
+        let mut seen_routes = std::collections::BTreeSet::new();
         for rc in &bundle.route_cards {
+            if !seen_routes.insert(rc.route_id.as_str()) {
+                return Err(DiagnosticError::new("DUPLICATE_DIAGNOSTIC_CARD", &rc.route_id));
+            }
             let auth = self
                 .routes
                 .get(&rc.route_id)
@@ -811,6 +839,24 @@ impl AuthoritativeFactoryState {
                 || rc.backpressured != auth.backpressured
             {
                 return Err(DiagnosticError::new("CAPACITY_LEDGER_MISMATCH", "route state/buffer mismatch"));
+            }
+            if !auth.connected
+                && !bundle.active_faults.iter().any(|f| f.code == "ROUTE_DISCONNECTED")
+            {
+                return Err(DiagnosticError::new("MISLEADING_HEALTHY_PROJECTION", "disconnected route omitted from active_faults"));
+            }
+            if auth.connected
+                && (auth.backpressured || auth.buffered_items >= auth.capacity_items)
+                && !bundle.active_faults.iter().any(|f| f.code == "BUFFER_OVERFLOW_BACKPRESSURE")
+            {
+                return Err(DiagnosticError::new("MISLEADING_HEALTHY_PROJECTION", "backpressured route omitted from active_faults"));
+            }
+        }
+        for out in &self.recent_intent_outcomes {
+            if !out.authoritative_accepted
+                && !bundle.active_faults.iter().any(|f| f.code == out.reason_code)
+            {
+                return Err(DiagnosticError::new("MISLEADING_HEALTHY_PROJECTION", "denied action omitted from active_faults"));
             }
         }
         Ok(())
@@ -950,5 +996,25 @@ mod tests {
         let b2 = st2.build_diagnostic_projection(&perms, "player_owner").unwrap();
         let (no_opt, no_stale, no_tamper, rolled_back) = verify_if08_receiver_guards(&b_nopwr, &b2).unwrap();
         assert!(no_opt && no_stale && no_tamper && rolled_back);
+
+        // 5. Hardening negative controls: viewer mismatch, active_faults parity mismatch, duplicate card
+        let mut bad_viewer = b2.clone();
+        bad_viewer.viewer_player_id = "player_spoof".to_string();
+        bad_viewer.bundle_sha256 = bad_viewer.compute_sha256();
+        assert_eq!(st2.validate_projection_truthfulness(&bad_viewer).unwrap_err().code, "VIEWER_MISMATCH");
+
+        let mut bad_fault_parity = b2.clone();
+        bad_fault_parity.active_faults.clear();
+        bad_fault_parity.bundle_sha256 = bad_fault_parity.compute_sha256();
+        assert_eq!(st2.validate_projection_truthfulness(&bad_fault_parity).unwrap_err().code, "ACTIVE_FAULTS_PARITY_MISMATCH");
+
+        let mut st_two = st2.clone();
+        let mut m2 = st_two.machines["assembler.01"].clone();
+        m2.machine_id = "assembler.02".to_string();
+        st_two.machines.insert("assembler.02".to_string(), m2);
+        let mut bad_dup = st_two.build_diagnostic_projection(&perms, "player_owner").unwrap();
+        bad_dup.machine_cards[1] = bad_dup.machine_cards[0].clone();
+        bad_dup.bundle_sha256 = bad_dup.compute_sha256();
+        assert_eq!(st_two.validate_projection_truthfulness(&bad_dup).unwrap_err().code, "DUPLICATE_DIAGNOSTIC_CARD");
     }
 }

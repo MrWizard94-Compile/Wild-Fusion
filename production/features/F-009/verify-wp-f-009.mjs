@@ -29,6 +29,16 @@ const sha256File = (abs) => createHash('sha256').update(fs.readFileSync(abs)).di
 const gitOut = (args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8' }).trim();
 const requireCond = (c, m) => { if (!c) { console.error('FAIL:', m); process.exit(1); } };
 
+function resolvePythonWithPil() {
+  const candidates = process.platform === 'win32' ? ['python', 'python3'] : ['python3', 'python'];
+  for (const bin of candidates) {
+    const probe = spawnSync(bin, ['-B', '-c', 'import PIL'], { cwd: ROOT, encoding: 'utf8', timeout: 10_000 });
+    if (probe.status === 0) return bin;
+  }
+  requireCond(false, 'No Python interpreter with Pillow (PIL) available');
+}
+const PYTHON_BIN = resolvePythonWithPil();
+
 const args = process.argv.slice(2);
 const verifyOnly = args.includes('--verify-only');
 let bindReviewer = null;
@@ -49,7 +59,8 @@ requireCond(fs.existsSync(path.join(CRATE_DIR, 'Cargo.lock')), 'missing wf-diagn
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'wf-f009-verify-'));
 let out1 = '';
 let out2 = '';
-let renderedCaptureHashes = {};
+let renderedPixelHashes = {};
+let committedCaptureFileHashes = {};
 try {
   const env = { ...process.env, CARGO_NET_OFFLINE: 'true', RUSTFLAGS: '-D warnings', CARGO_TARGET_DIR: tmp };
   delete env.DISPLAY; delete env.WAYLAND_DISPLAY;
@@ -69,19 +80,30 @@ try {
   out2 = r2.stdout;
 
   const targetCapDir = verifyOnly ? path.join(tmp, 'captures-check') : CAPTURES_DIR;
-  const py = spawnSync('python3', [RENDERER, targetCapDir], { cwd: ROOT, input: out1, encoding: 'utf8', timeout: 30_000 });
+  const py = spawnSync(PYTHON_BIN, ['-B', RENDERER, targetCapDir], { cwd: ROOT, input: out1, encoding: 'utf8', timeout: 30_000 });
   requireCond(py.status === 0, `render-captures.py failed: ${py.stderr}`);
+  const renderMeta = JSON.parse(py.stdout);
   const parsed = JSON.parse(out1);
+  const committedPaths = parsed.six_captures.map((cap) => path.join(CAPTURES_DIR, cap.filename));
+  const pyHash = spawnSync(PYTHON_BIN, ['-B', RENDERER, '--hash-pixels', ...committedPaths], { cwd: ROOT, encoding: 'utf8', timeout: 30_000 });
+  requireCond(pyHash.status === 0, `render-captures.py --hash-pixels failed: ${pyHash.stderr}`);
+  const committedPixels = JSON.parse(pyHash.stdout);
+
   for (const cap of parsed.six_captures) {
     const abs = path.join(targetCapDir, cap.filename);
     requireCond(fs.existsSync(abs) && fs.statSync(abs).size > 2000, `missing/tiny capture ${cap.filename}`);
     const rel = `production/features/F-009/captures/${cap.filename}`;
-    renderedCaptureHashes[rel] = sha256File(abs);
-    if (verifyOnly) {
-      const committedAbs = path.join(CAPTURES_DIR, cap.filename);
-      requireCond(fs.existsSync(committedAbs), `missing committed capture ${rel}`);
-      requireCond(sha256File(committedAbs) === renderedCaptureHashes[rel], `capture byte drift on ${rel}`);
-    }
+    const renPix = renderMeta.pixel_hashes?.[cap.filename];
+    requireCond(Boolean(renPix?.pixel_sha256) && renPix.dimensions?.[0] === 960 && renPix.dimensions?.[1] === 540, `bad rendered pixel digest for ${cap.filename}`);
+    renderedPixelHashes[rel] = renPix.pixel_sha256;
+    const committedAbs = path.join(CAPTURES_DIR, cap.filename);
+    requireCond(fs.existsSync(committedAbs), `missing committed capture ${rel}`);
+    committedCaptureFileHashes[rel] = sha256File(committedAbs);
+    const comPix = committedPixels[cap.filename];
+    requireCond(
+      comPix?.pixel_sha256 === renPix.pixel_sha256 && comPix.dimensions?.[0] === 960 && comPix.dimensions?.[1] === 540,
+      `capture decoded RGB pixel drift on ${rel}: committed=${comPix?.pixel_sha256} vs rendered=${renPix.pixel_sha256}`,
+    );
   }
 } finally {
   fs.rmSync(tmp, { recursive: true, force: true });
@@ -158,7 +180,8 @@ const receipt = {
     input_hashes: inputHashes,
     deterministic_digests: {
       diagnostics_sha256: rep.diagnostics_sha256,
-      capture_png_sha256s: renderedCaptureHashes,
+      capture_pixel_sha256s: renderedPixelHashes,
+      capture_png_sha256s: committedCaptureFileHashes,
     },
   },
   case_execution: { id: 'M6-013', verdict: 'PASS', scope: 'owned_case' },
@@ -176,6 +199,7 @@ const receipt = {
 if (!verifyOnly) fs.writeFileSync(RECEIPT_ABS, `${JSON.stringify(receipt, null, 2)}\n`, 'utf8');
 else {
   requireCond(existing !== null, 'missing wp-f-009-receipt.v1.0.json');
+  requireCond(JSON.stringify(existing.command_binding_protocol?.input_hashes) === JSON.stringify(receipt.command_binding_protocol.input_hashes), 'input_hashes keyset/digest mismatch');
   requireCond(JSON.stringify(existing.command_binding_protocol?.deterministic_digests) === JSON.stringify(receipt.command_binding_protocol.deterministic_digests), 'deterministic digests mismatch');
   requireCond(JSON.stringify(existing.runtime_report) === JSON.stringify(rep), 'runtime_report drift');
   requireCond(JSON.stringify(existing.predecessor_acceptances) === JSON.stringify(receipt.predecessor_acceptances), 'predecessor_acceptances mismatch');
@@ -201,7 +225,7 @@ console.log(JSON.stringify({
   receipt_rel: RECEIPT_REL,
   receipt_sha256: sha256File(RECEIPT_ABS),
   diagnostics_sha256: rep.diagnostics_sha256,
-  captures_verified: Object.keys(renderedCaptureHashes).length,
+  captures_verified: Object.keys(renderedPixelHashes).length,
   negative_controls_passed: negPassed,
   adapter_summary: summary,
 }, null, 2));
