@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.mesh.machine.precision_assembler",
+  "slot_id": "asset.mesh.machine.precision_assembler.deliverable.08",
+  "states": [
+    "idle",
+    "working",
+    "blocked",
+    "unpowered",
+    "faulted"
+  ],
+  "voice_limit_candidate": 4,
+  "caption_en": "[machine.precision_assembler operating cycle and state cues]",
+  "wav": "audio/M7/machines/mesh_machine_precision_assembler_states.wav",
+  "ogg": "audio/M7/machines/mesh_machine_precision_assembler_states.ogg"
+}

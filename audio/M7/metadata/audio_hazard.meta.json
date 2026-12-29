@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.audio.hazard",
+  "bus": "warning",
+  "priority": 10,
+  "loop": false,
+  "voice_limit_candidate": 6,
+  "caption_key": "caption.hazard",
+  "spatial_max_distance_m": 45,
+  "caption_en": "[HAZARD ALARM: Heat, toxic pocket, fire, or flood threshold]",
+  "reduced_intensity_gain_db": -6.0,
+  "variants": [
+    "default",
+    "sheltered_or_muffled"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.mesh.machine.alloy_furnace",
+  "slot_id": "asset.mesh.machine.alloy_furnace.deliverable.08",
+  "states": [
+    "idle",
+    "working",
+    "blocked",
+    "unpowered",
+    "faulted"
+  ],
+  "voice_limit_candidate": 4,
+  "caption_en": "[machine.alloy_furnace operating cycle and state cues]",
+  "wav": "audio/M7/machines/mesh_machine_alloy_furnace_states.wav",
+  "ogg": "audio/M7/machines/mesh_machine_alloy_furnace_states.ogg"
+}

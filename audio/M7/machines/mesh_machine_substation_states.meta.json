@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.mesh.machine.substation",
+  "slot_id": "asset.mesh.machine.substation.deliverable.08",
+  "states": [
+    "idle",
+    "working",
+    "blocked",
+    "unpowered",
+    "faulted"
+  ],
+  "voice_limit_candidate": 4,
+  "caption_en": "[machine.substation operating cycle and state cues]",
+  "wav": "audio/M7/machines/mesh_machine_substation_states.wav",
+  "ogg": "audio/M7/machines/mesh_machine_substation_states.ogg"
+}

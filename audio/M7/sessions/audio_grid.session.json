@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.audio.grid",
+  "target": "audio.grid",
+  "brief": "Generator hum and breaker trip",
+  "provenance": "original_procedural_synthesis_zero_third_party_samples",
+  "synth_kind": "grid_electric",
+  "duration_s": 2.0,
+  "base_hz": 60.0,
+  "seed": 707,
+  "sample_rate_hz": 48000,
+  "bit_depth": 16,
+  "channels": 1
+}

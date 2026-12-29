@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.mesh.machine.refinery",
+  "slot_id": "asset.mesh.machine.refinery.deliverable.08",
+  "states": [
+    "idle",
+    "working",
+    "blocked",
+    "unpowered",
+    "faulted"
+  ],
+  "voice_limit_candidate": 4,
+  "caption_en": "[machine.refinery operating cycle and state cues]",
+  "wav": "audio/M7/machines/mesh_machine_refinery_states.wav",
+  "ogg": "audio/M7/machines/mesh_machine_refinery_states.ogg"
+}

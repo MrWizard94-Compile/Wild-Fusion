@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.mesh.machine.deep_drill",
+  "slot_id": "asset.mesh.machine.deep_drill.deliverable.08",
+  "states": [
+    "idle",
+    "working",
+    "blocked",
+    "unpowered",
+    "faulted"
+  ],
+  "voice_limit_candidate": 4,
+  "caption_en": "[machine.deep_drill operating cycle and state cues]",
+  "wav": "audio/M7/machines/mesh_machine_deep_drill_states.wav",
+  "ogg": "audio/M7/machines/mesh_machine_deep_drill_states.ogg"
+}

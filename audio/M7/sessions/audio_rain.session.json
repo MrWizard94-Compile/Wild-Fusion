@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.audio.rain",
+  "target": "audio.rain",
+  "brief": "Rain/wind and sheltered variant",
+  "provenance": "original_procedural_synthesis_zero_third_party_samples",
+  "synth_kind": "water_steam",
+  "duration_s": 2.0,
+  "base_hz": 160.0,
+  "seed": 705,
+  "sample_rate_hz": 48000,
+  "bit_depth": 16,
+  "channels": 1
+}

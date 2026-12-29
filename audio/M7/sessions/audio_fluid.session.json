@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.audio.fluid",
+  "target": "audio.fluid",
+  "brief": "Pump, valve and flow",
+  "provenance": "original_procedural_synthesis_zero_third_party_samples",
+  "synth_kind": "fluid_pump",
+  "duration_s": 2.0,
+  "base_hz": 118.0,
+  "seed": 708,
+  "sample_rate_hz": 48000,
+  "bit_depth": 16,
+  "channels": 1
+}

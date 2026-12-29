@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.audio.storm_warning",
+  "bus": "warning",
+  "priority": 10,
+  "loop": false,
+  "voice_limit_candidate": 3,
+  "caption_key": "caption.storm_warning",
+  "spatial_max_distance_m": 45,
+  "caption_en": "[ALERT: Incoming electrical storm warning]",
+  "reduced_intensity_gain_db": -6.0,
+  "variants": [
+    "default",
+    "sheltered_or_muffled"
+  ]
+}

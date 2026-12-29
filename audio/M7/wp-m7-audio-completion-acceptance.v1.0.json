@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-M7-AUDIO",
+  "milestone": "M7",
+  "role": "audio",
+  "status": "accepted",
+  "receipt_path": "audio/M7/wp-m7-audio-receipt.v1.0.json",
+  "receipt_sha256": "34dd185a0bb3720651c523d43e8631ee4bda2c9f6a2157e7d1e4eb7a8966e028",
+  "review_receipt_path": "evidence/M7/WP-M7-AUDIO/review-receipt.v1.0.json",
+  "review_receipt_sha256": "1b238a2afd5dba4a49302dc73497aad9cce93dfe3c97f8ea83986d2a25f9a4c7",
+  "reviewer_conversation_id": "5f382a23-ba2e-4f56-9c92-12088d31dac1",
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "timestamp_utc": "2026-12-29T04:56:27.505Z",
+  "bundles": 36,
+  "deliverable_slots": 84,
+  "foreground_alarm_clarity_db": 10.373
+}

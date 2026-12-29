@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.mesh.machine.quarry",
+  "slot_id": "asset.mesh.machine.quarry.deliverable.08",
+  "states": [
+    "idle",
+    "working",
+    "blocked",
+    "unpowered",
+    "faulted"
+  ],
+  "voice_limit_candidate": 4,
+  "caption_en": "[machine.quarry operating cycle and state cues]",
+  "wav": "audio/M7/machines/mesh_machine_quarry_states.wav",
+  "ogg": "audio/M7/machines/mesh_machine_quarry_states.ogg"
+}

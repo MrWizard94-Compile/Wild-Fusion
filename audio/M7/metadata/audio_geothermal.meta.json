@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.audio.geothermal",
+  "bus": "ambience",
+  "priority": 3,
+  "loop": true,
+  "voice_limit_candidate": 4,
+  "caption_key": null,
+  "spatial_max_distance_m": 45,
+  "caption_en": "[Geothermal steam vents hiss steadily]",
+  "reduced_intensity_gain_db": -6.0,
+  "variants": [
+    "default",
+    "sheltered_or_muffled"
+  ]
+}

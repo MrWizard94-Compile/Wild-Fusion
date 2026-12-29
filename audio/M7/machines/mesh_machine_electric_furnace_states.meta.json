@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.mesh.machine.electric_furnace",
+  "slot_id": "asset.mesh.machine.electric_furnace.deliverable.08",
+  "states": [
+    "idle",
+    "working",
+    "blocked",
+    "unpowered",
+    "faulted"
+  ],
+  "voice_limit_candidate": 4,
+  "caption_en": "[machine.electric_furnace operating cycle and state cues]",
+  "wav": "audio/M7/machines/mesh_machine_electric_furnace_states.wav",
+  "ogg": "audio/M7/machines/mesh_machine_electric_furnace_states.ogg"
+}

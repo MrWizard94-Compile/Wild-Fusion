@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.mesh.machine.survey_station",
+  "slot_id": "asset.mesh.machine.survey_station.deliverable.08",
+  "states": [
+    "idle",
+    "working",
+    "blocked",
+    "unpowered",
+    "faulted"
+  ],
+  "voice_limit_candidate": 4,
+  "caption_en": "[machine.survey_station operating cycle and state cues]",
+  "wav": "audio/M7/machines/mesh_machine_survey_station_states.wav",
+  "ogg": "audio/M7/machines/mesh_machine_survey_station_states.ogg"
+}

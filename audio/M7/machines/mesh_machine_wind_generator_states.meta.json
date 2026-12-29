@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.mesh.machine.wind_generator",
+  "slot_id": "asset.mesh.machine.wind_generator.deliverable.08",
+  "states": [
+    "idle",
+    "working",
+    "blocked",
+    "unpowered",
+    "faulted"
+  ],
+  "voice_limit_candidate": 4,
+  "caption_en": "[machine.wind_generator operating cycle and state cues]",
+  "wav": "audio/M7/machines/mesh_machine_wind_generator_states.wav",
+  "ogg": "audio/M7/machines/mesh_machine_wind_generator_states.ogg"
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.audio.uplands",
+  "target": "audio.uplands",
+  "brief": "Wind gust and rock echoes",
+  "provenance": "original_procedural_synthesis_zero_third_party_samples",
+  "synth_kind": "wind_biome",
+  "duration_s": 2.0,
+  "base_hz": 92.0,
+  "seed": 701,
+  "sample_rate_hz": 48000,
+  "bit_depth": 16,
+  "channels": 1
+}

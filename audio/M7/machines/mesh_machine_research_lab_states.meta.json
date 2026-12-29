@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.mesh.machine.research_lab",
+  "slot_id": "asset.mesh.machine.research_lab.deliverable.08",
+  "states": [
+    "idle",
+    "working",
+    "blocked",
+    "unpowered",
+    "faulted"
+  ],
+  "voice_limit_candidate": 4,
+  "caption_en": "[machine.research_lab operating cycle and state cues]",
+  "wav": "audio/M7/machines/mesh_machine_research_lab_states.wav",
+  "ogg": "audio/M7/machines/mesh_machine_research_lab_states.ogg"
+}

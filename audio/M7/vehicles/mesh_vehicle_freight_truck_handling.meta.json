@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.mesh.vehicle.freight_truck",
+  "slot_id": "asset.mesh.vehicle.freight_truck.deliverable.06",
+  "states": [
+    "idle",
+    "accelerate",
+    "cruise",
+    "brake",
+    "cargo_lock",
+    "fuel_empty_stop"
+  ],
+  "voice_limit_candidate": 4,
+  "caption_en": "[vehicle.freight_truck engine, cargo lock, and braking cues]",
+  "wav": "audio/M7/vehicles/mesh_vehicle_freight_truck_handling.wav",
+  "ogg": "audio/M7/vehicles/mesh_vehicle_freight_truck_handling.ogg"
+}

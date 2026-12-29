@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.audio.wetlands",
+  "target": "audio.wetlands",
+  "brief": "Water and reeds",
+  "provenance": "original_procedural_synthesis_zero_third_party_samples",
+  "synth_kind": "water_steam",
+  "duration_s": 2.0,
+  "base_hz": 128.0,
+  "seed": 703,
+  "sample_rate_hz": 48000,
+  "bit_depth": 16,
+  "channels": 1
+}

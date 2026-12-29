@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.audio.fauna",
+  "target": "audio.fauna",
+  "brief": "Idle, alert, warning, retreat",
+  "provenance": "original_procedural_synthesis_zero_third_party_samples",
+  "synth_kind": "fauna_call",
+  "duration_s": 1.5,
+  "base_hz": 340.0,
+  "seed": 710,
+  "sample_rate_hz": 48000,
+  "bit_depth": 16,
+  "channels": 1
+}

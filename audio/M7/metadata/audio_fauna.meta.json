@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.audio.fauna",
+  "bus": "wildlife",
+  "priority": 8,
+  "loop": false,
+  "voice_limit_candidate": 6,
+  "caption_key": "caption.fauna",
+  "spatial_max_distance_m": 45,
+  "caption_en": "[Territorial fauna emits clear warning call before disengage]",
+  "reduced_intensity_gain_db": -6.0,
+  "variants": [
+    "default",
+    "sheltered_or_muffled"
+  ]
+}

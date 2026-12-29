@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "asset.audio.hazard",
+  "target": "audio.hazard",
+  "brief": "Heat, toxin, fire and flood warning",
+  "provenance": "original_procedural_synthesis_zero_third_party_samples",
+  "synth_kind": "alarm_cue",
+  "duration_s": 1.5,
+  "base_hz": 880.0,
+  "seed": 711,
+  "sample_rate_hz": 48000,
+  "bit_depth": 16,
+  "channels": 1
+}
