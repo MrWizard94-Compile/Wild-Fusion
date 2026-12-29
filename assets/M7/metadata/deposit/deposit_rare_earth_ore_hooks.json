@@ -1,0 +1,5 @@
+{
+  "bundle": "asset.deposit.rare_earth_ore",
+  "audio_hook": "audio.uplands",
+  "vfx_hook": "vfx.weather"
+}

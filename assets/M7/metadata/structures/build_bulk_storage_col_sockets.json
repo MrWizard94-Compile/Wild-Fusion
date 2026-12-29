@@ -1,0 +1,12 @@
+{
+  "bundle": "asset.mesh.build.bulk_storage",
+  "collision_mesh": "build_bulk_storage_COL",
+  "lod0_tris": 60,
+  "lod1_tris": 24,
+  "lod2_tris": 12,
+  "col_tris": 12,
+  "sockets": [
+    "SOCKET_SNAP_BASE",
+    "SOCKET_SNAP_TOP"
+  ]
+}

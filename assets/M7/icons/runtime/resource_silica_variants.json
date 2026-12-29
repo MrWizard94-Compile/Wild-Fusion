@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.resource.silica",
+  "shape": "diamond",
+  "motif": 1,
+  "icon_64": "assets/M7/icons/runtime/resource_silica_64.png",
+  "icon_64_sha256": "99c1c5bd45943ebf8cddb6894198123590fc62fe2bcd7106b1bb9cf090c57877",
+  "icon_32": "assets/M7/icons/runtime/resource_silica_32.png",
+  "icon_32_sha256": "9244e60e5961e2157e9f57ec186d635e7395d71c4415d326aed641ec45c06a05"
+}

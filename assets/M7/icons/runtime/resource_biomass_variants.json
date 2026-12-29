@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.resource.biomass",
+  "shape": "diamond",
+  "motif": 5,
+  "icon_64": "assets/M7/icons/runtime/resource_biomass_64.png",
+  "icon_64_sha256": "d956eb8fb0c3574f68ef02f929c8528b93ed870b63e1d2db9c72b397f0d0968a",
+  "icon_32": "assets/M7/icons/runtime/resource_biomass_32.png",
+  "icon_32_sha256": "da7523a10129512fc529acaae06b3b32c9083a9fec6a08150d0b5d1536d9afa5"
+}

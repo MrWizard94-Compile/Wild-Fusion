@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.component.advanced_circuit",
+  "shape": "diamond",
+  "motif": 4,
+  "icon_64": "assets/M7/icons/runtime/component_advanced_circuit_64.png",
+  "icon_64_sha256": "64fbc2a7cae8f7e359f9d69035bb41388db5e83809d298cb06c10aa994d429b3",
+  "icon_32": "assets/M7/icons/runtime/component_advanced_circuit_32.png",
+  "icon_32_sha256": "bd273b69055d26494dfc611e8ee570940828782734ffa580a564e378d6c11a34"
+}

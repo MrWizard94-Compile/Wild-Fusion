@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.material.iron_plate",
+  "shape": "hex",
+  "motif": 1,
+  "icon_64": "assets/M7/icons/runtime/material_iron_plate_64.png",
+  "icon_64_sha256": "72a33da811f35bf61eed1918442fe72acc7d9e7b0ebbdc606ac832cfd646ec7f",
+  "icon_32": "assets/M7/icons/runtime/material_iron_plate_32.png",
+  "icon_32_sha256": "21360673628e16b81950e7c6ff94f215f61ea99565a24ce3f2bff5756b869465"
+}

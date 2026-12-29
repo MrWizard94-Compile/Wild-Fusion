@@ -1,0 +1,8 @@
+{
+  "bundle": "asset.mesh.vehicle.utility_cart",
+  "collision_mesh": "vehicle_utility_cart_COL",
+  "lod0_tris": 212,
+  "lod1_tris": 24,
+  "lod2_tris": 12,
+  "col_tris": 12
+}

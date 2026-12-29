@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.component.motor",
+  "shape": "bar",
+  "motif": 1,
+  "icon_64": "assets/M7/icons/runtime/component_motor_64.png",
+  "icon_64_sha256": "e92bee6c3095b610db7d1f20b58930b6dc54908b3f206651152cd489a454701f",
+  "icon_32": "assets/M7/icons/runtime/component_motor_32.png",
+  "icon_32_sha256": "1a190c251b1db5e859030b1e44251cad903a2480d7a48a6a3d729961a8b29a79"
+}

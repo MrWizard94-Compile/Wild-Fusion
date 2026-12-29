@@ -1,0 +1,12 @@
+{
+  "bundle": "asset.equipment.signal_marker",
+  "kind": "equipment_bundle",
+  "lod0_tris": 60,
+  "lod1_tris": 24,
+  "lod2_tris": 12,
+  "col_tris": 12,
+  "collision_mesh": "equipment_signal_marker_COL",
+  "sockets": [
+    "SOCKET_HAND_GRIP"
+  ]
+}

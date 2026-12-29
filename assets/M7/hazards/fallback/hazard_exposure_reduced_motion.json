@@ -1,0 +1,9 @@
+{
+  "bundle": "asset.hazard.exposure",
+  "target": "hazard.exposure",
+  "reduced_motion": true,
+  "flash_hz_max": 0.0,
+  "static_high_contrast_badge": true,
+  "non_color_silhouette": "droplet_acid",
+  "color_hex": "#D99B38"
+}

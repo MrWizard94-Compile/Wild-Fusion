@@ -1,0 +1,13 @@
+{
+  "bundle": "asset.fauna.ridge_burrower",
+  "kind": "fauna_bundle",
+  "lod0_tris": 84,
+  "lod1_tris": 24,
+  "lod2_tris": 12,
+  "col_tris": 12,
+  "collision_mesh": "fauna_ridge_burrower_COL",
+  "sockets": [
+    "SOCKET_RIG_ROOT",
+    "BEACON_WARNING"
+  ]
+}

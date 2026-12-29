@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.component.cable",
+  "shape": "diamond",
+  "motif": 0,
+  "icon_64": "assets/M7/icons/runtime/component_cable_64.png",
+  "icon_64_sha256": "384ff69ed576868958ebe1a29c5f62e4d9cc8cf8ff311e099426630d56b3cc67",
+  "icon_32": "assets/M7/icons/runtime/component_cable_32.png",
+  "icon_32_sha256": "21f0447c0266c91c7992ceb0b0c4e87ed5aa507d139bd3747972f89fe4184e41"
+}

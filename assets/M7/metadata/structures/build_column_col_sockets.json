@@ -1,0 +1,12 @@
+{
+  "bundle": "asset.mesh.build.column",
+  "collision_mesh": "build_column_COL",
+  "lod0_tris": 92,
+  "lod1_tris": 24,
+  "lod2_tris": 12,
+  "col_tris": 12,
+  "sockets": [
+    "SOCKET_SNAP_BASE",
+    "SOCKET_SNAP_TOP"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "bundle": "asset.deposit.sulfur",
+  "audio_hook": "audio.uplands",
+  "vfx_hook": "vfx.weather"
+}

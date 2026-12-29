@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.material.plank",
+  "shape": "bar",
+  "motif": 3,
+  "icon_64": "assets/M7/icons/runtime/material_plank_64.png",
+  "icon_64_sha256": "d396d3551389aefbae0b94884a63b604e99db4777efec5e7da07824f45e591f0",
+  "icon_32": "assets/M7/icons/runtime/material_plank_32.png",
+  "icon_32_sha256": "73b15bfc87d2fbf0c496310b86552177ac1a5bc26d3066cbc21c570739f872ae"
+}

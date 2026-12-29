@@ -1,0 +1,5 @@
+{
+  "bundle": "asset.fauna.ridge_burrower",
+  "audio_hook": "audio.fauna",
+  "vfx_hook": "vfx.weather"
+}

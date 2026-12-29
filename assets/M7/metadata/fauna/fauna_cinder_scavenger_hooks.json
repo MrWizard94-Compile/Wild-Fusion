@@ -1,0 +1,5 @@
+{
+  "bundle": "asset.fauna.cinder_scavenger",
+  "audio_hook": "audio.fauna",
+  "vfx_hook": "vfx.weather"
+}

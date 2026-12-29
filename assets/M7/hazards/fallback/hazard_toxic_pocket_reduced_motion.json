@@ -1,0 +1,9 @@
+{
+  "bundle": "asset.hazard.toxic_pocket",
+  "target": "hazard.toxic_pocket",
+  "reduced_motion": true,
+  "flash_hz_max": 0.0,
+  "static_high_contrast_badge": true,
+  "non_color_silhouette": "cracks_quake",
+  "color_hex": "#D94436"
+}

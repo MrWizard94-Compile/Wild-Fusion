@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.resource.bauxite",
+  "shape": "bar",
+  "motif": 6,
+  "icon_64": "assets/M7/icons/runtime/resource_bauxite_64.png",
+  "icon_64_sha256": "d202273a906002e24ef346ef160e76fa57568defb7b9db72627e30f0a17083de",
+  "icon_32": "assets/M7/icons/runtime/resource_bauxite_32.png",
+  "icon_32_sha256": "a12dc09fc3018b925a83046015ccf8b612478cbcc92a1c468107bee8a37404ba"
+}

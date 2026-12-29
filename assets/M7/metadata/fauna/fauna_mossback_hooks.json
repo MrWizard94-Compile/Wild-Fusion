@@ -1,0 +1,5 @@
+{
+  "bundle": "asset.fauna.mossback",
+  "audio_hook": "audio.fauna",
+  "vfx_hook": "vfx.weather"
+}

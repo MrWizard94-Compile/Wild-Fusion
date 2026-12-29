@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.material.cement",
+  "shape": "bar",
+  "motif": 4,
+  "icon_64": "assets/M7/icons/runtime/material_cement_64.png",
+  "icon_64_sha256": "d4c7682bd11312bd1a00f06e728276785d5edb4414bb8ae08ccff6ca4edd7712",
+  "icon_32": "assets/M7/icons/runtime/material_cement_32.png",
+  "icon_32_sha256": "8bf4051f092e26e77e0c2a60da8fdd3b3106522646fdefcbfda97b44cca9a68d"
+}

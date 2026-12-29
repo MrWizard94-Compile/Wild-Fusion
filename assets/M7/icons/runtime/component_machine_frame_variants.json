@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.component.machine_frame",
+  "shape": "gear",
+  "motif": 2,
+  "icon_64": "assets/M7/icons/runtime/component_machine_frame_64.png",
+  "icon_64_sha256": "6f4c1817d9199a232f76ac9d366d15e0110d76d7168fb41c02a82f6ba04268b8",
+  "icon_32": "assets/M7/icons/runtime/component_machine_frame_32.png",
+  "icon_32_sha256": "901b1e87a89a3c828adc3a179ec617d4d6745abf6885461bdafa57c28dc7f725"
+}

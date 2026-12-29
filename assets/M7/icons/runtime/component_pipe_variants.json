@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.component.pipe",
+  "shape": "hex",
+  "motif": 3,
+  "icon_64": "assets/M7/icons/runtime/component_pipe_64.png",
+  "icon_64_sha256": "375c90d38ac79fd4a24b960a6155e6129690afe80ad85382a914fb28052d501a",
+  "icon_32": "assets/M7/icons/runtime/component_pipe_32.png",
+  "icon_32_sha256": "253a42d4e0558e7eda9d513286a4089d79402dd02aa58a5593c6feb03fe7b4a7"
+}

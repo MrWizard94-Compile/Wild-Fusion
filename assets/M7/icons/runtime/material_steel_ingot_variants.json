@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.material.steel_ingot",
+  "shape": "gear",
+  "motif": 4,
+  "icon_64": "assets/M7/icons/runtime/material_steel_ingot_64.png",
+  "icon_64_sha256": "932b506fd1bcd2743267d096af53b90e6c8fc0989d2a145e357e2166615855c1",
+  "icon_32": "assets/M7/icons/runtime/material_steel_ingot_32.png",
+  "icon_32_sha256": "f870f5bab6c052f430d383851f8a73771c9a3c61c471289ba5e8dee46062b22d"
+}

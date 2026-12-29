@@ -1,0 +1,8 @@
+{
+  "bundle": "asset.mesh.machine.survey_station",
+  "collision_mesh": "machine_survey_station_COL",
+  "lod0_tris": 132,
+  "lod1_tris": 24,
+  "lod2_tris": 12,
+  "col_tris": 12
+}

@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.material.rubber",
+  "shape": "bar",
+  "motif": 0,
+  "icon_64": "assets/M7/icons/runtime/material_rubber_64.png",
+  "icon_64_sha256": "f7ba8649555524270a863265c670de013a30edac2c0a3d247eaa72b2fc054542",
+  "icon_32": "assets/M7/icons/runtime/material_rubber_32.png",
+  "icon_32_sha256": "56194de540a0324fd7ae55389937e67704ccf5f004475ed3cdbd5df206bdc6a6"
+}

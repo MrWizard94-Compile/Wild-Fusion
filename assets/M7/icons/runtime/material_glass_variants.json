@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.material.glass",
+  "shape": "hex",
+  "motif": 5,
+  "icon_64": "assets/M7/icons/runtime/material_glass_64.png",
+  "icon_64_sha256": "e91e01a934291a3fe67d87ada3e0a6ed697ed60e9106ac1417e90348f1210dde",
+  "icon_32": "assets/M7/icons/runtime/material_glass_32.png",
+  "icon_32_sha256": "5d251dd2546d3233f92392ba75d75aa0ceb3a70b8f940776f3f2ffaedffd0baa"
+}

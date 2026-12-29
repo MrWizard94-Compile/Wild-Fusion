@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.material.plastic",
+  "shape": "gear",
+  "motif": 1,
+  "icon_64": "assets/M7/icons/runtime/material_plastic_64.png",
+  "icon_64_sha256": "188ba891e6c0b155cd578297b9def6464ada69c4c2d277d74e57391e5c8b4aa7",
+  "icon_32": "assets/M7/icons/runtime/material_plastic_32.png",
+  "icon_32_sha256": "1dc5d6e877acf80bf9da144e04cdc7d1534fe48f8e159f790a72cb06deedce0d"
+}

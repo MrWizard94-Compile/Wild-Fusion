@@ -1,0 +1,5 @@
+{
+  "bundle": "asset.poi.abandoned_mine",
+  "audio_hook": "audio.uplands",
+  "vfx_hook": "vfx.weather"
+}

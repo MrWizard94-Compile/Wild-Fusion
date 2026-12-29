@@ -1,0 +1,33 @@
+{
+  "bundle": "asset.equipment.sample_canister",
+  "target": "equipment.sample_canister",
+  "localization_key": "equipment.sample_canister.name",
+  "capacity_liters": 10,
+  "fill_states": {
+    "empty": {
+      "localization_key": "equipment.sample_canister.state.empty",
+      "color_hex": "#7F898E",
+      "badge": "EMPTY"
+    },
+    "water": {
+      "localization_key": "equipment.sample_canister.state.water",
+      "color_hex": "#3688B8",
+      "badge": "H2O"
+    },
+    "crude_oil": {
+      "localization_key": "equipment.sample_canister.state.crude_oil",
+      "color_hex": "#1E2226",
+      "badge": "OIL"
+    }
+  },
+  "lod_collision": {
+    "collision_mesh": "equipment_sample_canister_COL",
+    "lod0_tris": 60,
+    "lod1_tris": 24,
+    "lod2_tris": 12,
+    "col_tris": 12,
+    "sockets": [
+      "SOCKET_HAND_GRIP"
+    ]
+  }
+}

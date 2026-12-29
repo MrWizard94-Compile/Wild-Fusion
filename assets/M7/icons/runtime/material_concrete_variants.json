@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.material.concrete",
+  "shape": "diamond",
+  "motif": 6,
+  "icon_64": "assets/M7/icons/runtime/material_concrete_64.png",
+  "icon_64_sha256": "4b16f07397a85d600752ba49fb80ffdcec40810415d3e565166aef02415e8e49",
+  "icon_32": "assets/M7/icons/runtime/material_concrete_32.png",
+  "icon_32_sha256": "fe3b2397eb5981fed90ebff2bcdc6c167ad9d78b2e81f8c6d0113a659b07562a"
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "asset.mesh.machine.tank",
+  "vfx_hooks": [
+    "vfx.fluid",
+    "vfx.weather"
+  ],
+  "reduced_motion_supported": true
+}

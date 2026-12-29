@@ -1,0 +1,10 @@
+{
+  "bundle": "asset.mesh.vehicle.utility_cart",
+  "clips": [
+    "wheel_spin",
+    "steer_lr",
+    "door_open",
+    "cargo_gate_open",
+    "emergency_stop"
+  ]
+}

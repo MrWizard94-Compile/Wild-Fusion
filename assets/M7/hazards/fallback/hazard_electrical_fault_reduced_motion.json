@@ -1,0 +1,9 @@
+{
+  "bundle": "asset.hazard.electrical_fault",
+  "target": "hazard.electrical_fault",
+  "reduced_motion": true,
+  "flash_hz_max": 0.0,
+  "static_high_contrast_badge": true,
+  "non_color_silhouette": "bars_radiation",
+  "color_hex": "#D99B38"
+}

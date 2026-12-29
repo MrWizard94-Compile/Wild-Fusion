@@ -1,0 +1,8 @@
+{
+  "bundle": "asset.hazard.flood",
+  "target": "hazard.flood",
+  "max_particles": 40,
+  "duration_ms": 800,
+  "color_hex": "#D99B38",
+  "non_color_silhouette": "diamond_cold"
+}

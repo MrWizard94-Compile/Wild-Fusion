@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.component.gear",
+  "shape": "hex",
+  "motif": 6,
+  "icon_64": "assets/M7/icons/runtime/component_gear_64.png",
+  "icon_64_sha256": "9495f80960dc93fd68f34836669fa7683f45b025195baed3e5fe9dee4abbb5ae",
+  "icon_32": "assets/M7/icons/runtime/component_gear_32.png",
+  "icon_32_sha256": "2ec92df4ef0b569eaadd4002fefd5569a34ae680a37005cae153f7e90d6fc07c"
+}

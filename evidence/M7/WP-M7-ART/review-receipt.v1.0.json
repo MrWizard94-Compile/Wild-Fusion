@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-M7-ART",
+  "milestone": "M7",
+  "slice_id": "M7A-ART-ALL-117",
+  "review_id": "WP-M7-ART-B",
+  "integration_id": "WP-M7-ART-C",
+  "reviewer_conversation_id": "e2423e0d-5876-4558-bfa2-fb590929dac0",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-29T05:05:51.072Z",
+  "pre_bind_receipt_sha256": "9c483e4b83a0ea834149ed144adef5b8f6db4da965cf8145934e01fc43597ac6",
+  "raw_verifier_output_file": "evidence/M7/WP-M7-ART/verifier-output.json",
+  "raw_verifier_output_sha256": "cb953e2fd4480bde5d14486b4419122f8ebc1abf6f47b8e9363937167ed30a23",
+  "summary": "Independent read-only re-audit v2 PASS: all 117 bundles (652/652 canonical slots), 76 grounded Blender 5.3 GLBs (strict LOD0>LOD1>LOD2>0, vertical tyres, COL-vs-LOD0 parity), 27 unique item icons (SVG+256/64/32), 46 64px icons, 22 256px PBR sheets, 14 unique non-color reduced-motion hazards/VFX, sample_canister l10n/status mapping, 0 orphan files, 5 verified 1280x720 captures, 8/8 adapter controls.",
+  "verbatim_reviewer_report": "VERDICT: PASS — Independent read-only re-audit (v2) of WP-M7-ART completed with zero critical or major defects. All 4 round-1 blocking defects and all 3 minor items are remediated and verified directly on disk (117 bundles, 652 slots, 626 verified files, 0 orphans, $0 spend, public_release_authorized=false)."
+}

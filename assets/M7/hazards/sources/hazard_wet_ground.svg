@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" data-silhouette="triangle_flame">
+  <rect width="256" height="256" fill="#12181C"/>
+  <polygon points="128,28 214,204 42,204" fill="#D99B38"/><polygon points="128,84 166,184 90,184" fill="#E8EEF0"/>
+</svg>

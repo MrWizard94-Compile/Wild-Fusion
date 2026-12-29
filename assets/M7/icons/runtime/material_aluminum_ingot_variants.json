@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.material.aluminum_ingot",
+  "shape": "hex",
+  "motif": 2,
+  "icon_64": "assets/M7/icons/runtime/material_aluminum_ingot_64.png",
+  "icon_64_sha256": "148adc7cafcf889c44f37b8556f250836861c4ac98caf55065f136a486be2fcb",
+  "icon_32": "assets/M7/icons/runtime/material_aluminum_ingot_32.png",
+  "icon_32_sha256": "30dc471fd3da0b5e251daede49e09fd0bb8f049d62c40e4255f8bcc644fc16a4"
+}

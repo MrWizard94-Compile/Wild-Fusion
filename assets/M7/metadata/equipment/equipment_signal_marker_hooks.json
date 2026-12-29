@@ -1,0 +1,5 @@
+{
+  "bundle": "asset.equipment.signal_marker",
+  "audio_hook": "audio.uplands",
+  "vfx_hook": "vfx.weather"
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "asset.hazard.heat",
+  "target": "hazard.heat",
+  "max_particles": 40,
+  "duration_ms": 800,
+  "color_hex": "#D94436",
+  "non_color_silhouette": "burst_spores"
+}

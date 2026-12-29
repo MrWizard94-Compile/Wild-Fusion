@@ -1,0 +1,9 @@
+{
+  "bundle": "asset.mesh.machine.press",
+  "sockets": [
+    "SOCKET_IN_0",
+    "SOCKET_OUT_0",
+    "SOCKET_POWER_0",
+    "BEACON_STATE"
+  ]
+}

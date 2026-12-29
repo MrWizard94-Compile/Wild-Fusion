@@ -1,0 +1,13 @@
+{
+  "bundle": "asset.poi.vent_survey",
+  "kind": "poi_bundle",
+  "lod0_tris": 72,
+  "lod1_tris": 24,
+  "lod2_tris": 12,
+  "col_tris": 12,
+  "collision_mesh": "poi_vent_survey_COL",
+  "sockets": [
+    "LANDMARK_ANCHOR",
+    "SOCKET_SURVEY_0"
+  ]
+}

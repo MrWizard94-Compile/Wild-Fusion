@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.resource.sulfur",
+  "shape": "gear",
+  "motif": 3,
+  "icon_64": "assets/M7/icons/runtime/resource_sulfur_64.png",
+  "icon_64_sha256": "4bf46e921462e1e22572d77c7e6809c071538c4dbf789f1448883872f59ca27f",
+  "icon_32": "assets/M7/icons/runtime/resource_sulfur_32.png",
+  "icon_32_sha256": "b0ab720135f056829d0f80c8c4ca6112c5c8ebd4b52f5a2d0e444382c29ceb11"
+}

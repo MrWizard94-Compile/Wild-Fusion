@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.resource.limestone",
+  "shape": "bar",
+  "motif": 2,
+  "icon_64": "assets/M7/icons/runtime/resource_limestone_64.png",
+  "icon_64_sha256": "ec22d09566b355fe8730e50d63e35e2008d0aa97e022c14caf65c273fe0ac71a",
+  "icon_32": "assets/M7/icons/runtime/resource_limestone_32.png",
+  "icon_32_sha256": "921ee769740d055ba884740dbea3c8780fdc265a957d8f3c9be2a1e354cefa40"
+}

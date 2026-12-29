@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.material.refinery_residue",
+  "shape": "gear",
+  "motif": 5,
+  "icon_64": "assets/M7/icons/runtime/material_refinery_residue_64.png",
+  "icon_64_sha256": "6b1c2f62810e7499db00813de433fb38a3a4940591ebda4b6d833c83da464654",
+  "icon_32": "assets/M7/icons/runtime/material_refinery_residue_32.png",
+  "icon_32_sha256": "0d6626f874a95297bd9d5b140a7df991cefdeaa01a741d8933d7d7ca9108c519"
+}

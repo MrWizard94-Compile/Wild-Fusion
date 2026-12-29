@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.resource.water",
+  "shape": "hex",
+  "motif": 0,
+  "icon_64": "assets/M7/icons/runtime/resource_water_64.png",
+  "icon_64_sha256": "64b1dcaecba8d733b31dd278ecf457f295e81cd8dbae8d343a172033f2fb6037",
+  "icon_32": "assets/M7/icons/runtime/resource_water_32.png",
+  "icon_32_sha256": "10dceecade22d17bd47836a18841da31e97e36e2aef28f6d3120495db43c98bc"
+}

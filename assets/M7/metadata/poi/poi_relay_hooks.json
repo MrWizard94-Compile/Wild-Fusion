@@ -1,0 +1,5 @@
+{
+  "bundle": "asset.poi.relay",
+  "audio_hook": "audio.uplands",
+  "vfx_hook": "vfx.weather"
+}

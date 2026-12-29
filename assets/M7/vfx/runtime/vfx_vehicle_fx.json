@@ -1,0 +1,8 @@
+{
+  "bundle": "asset.vfx.vehicle",
+  "target": "vfx.vehicle",
+  "max_particles": 40,
+  "duration_ms": 800,
+  "color_hex": "#3CD39E",
+  "non_color_silhouette": "chevrons_weather"
+}

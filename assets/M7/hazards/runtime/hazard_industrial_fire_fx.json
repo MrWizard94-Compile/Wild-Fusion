@@ -1,0 +1,8 @@
+{
+  "bundle": "asset.hazard.industrial_fire",
+  "target": "hazard.industrial_fire",
+  "max_particles": 40,
+  "duration_ms": 800,
+  "color_hex": "#D94436",
+  "non_color_silhouette": "vent_geyser"
+}

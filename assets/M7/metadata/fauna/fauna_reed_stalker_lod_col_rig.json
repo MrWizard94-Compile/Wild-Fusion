@@ -1,0 +1,13 @@
+{
+  "bundle": "asset.fauna.reed_stalker",
+  "kind": "fauna_bundle",
+  "lod0_tris": 84,
+  "lod1_tris": 24,
+  "lod2_tris": 12,
+  "col_tris": 12,
+  "collision_mesh": "fauna_reed_stalker_COL",
+  "sockets": [
+    "SOCKET_RIG_ROOT",
+    "BEACON_WARNING"
+  ]
+}

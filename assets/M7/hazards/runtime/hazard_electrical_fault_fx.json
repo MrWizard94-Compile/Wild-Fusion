@@ -1,0 +1,8 @@
+{
+  "bundle": "asset.hazard.electrical_fault",
+  "target": "hazard.electrical_fault",
+  "max_particles": 40,
+  "duration_ms": 800,
+  "color_hex": "#D99B38",
+  "non_color_silhouette": "bars_radiation"
+}

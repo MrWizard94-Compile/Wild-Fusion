@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.component.servo",
+  "shape": "bar",
+  "motif": 5,
+  "icon_64": "assets/M7/icons/runtime/component_servo_64.png",
+  "icon_64_sha256": "16ebc6c987edd6da7b47f8da7184f5ecb2a099be8ec2d94ce4bbda408f9526a1",
+  "icon_32": "assets/M7/icons/runtime/component_servo_32.png",
+  "icon_32_sha256": "8dbfcb0272368fd51ff33baca2c8d77bf9ae619ece0193a23209a3828b71caf9"
+}

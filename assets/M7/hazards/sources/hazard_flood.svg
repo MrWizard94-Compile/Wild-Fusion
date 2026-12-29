@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" data-silhouette="diamond_cold">
+  <rect width="256" height="256" fill="#12181C"/>
+  <polygon points="128,24 216,128 128,232 40,128" fill="#D99B38"/><rect x="74" y="120" width="108" height="16" fill="#12181C"/><rect x="120" y="74" width="16" height="108" fill="#12181C"/>
+</svg>

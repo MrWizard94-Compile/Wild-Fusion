@@ -1,0 +1,9 @@
+{
+  "bundle": "asset.vfx.research",
+  "target": "vfx.research",
+  "reduced_motion": true,
+  "flash_hz_max": 0.0,
+  "static_high_contrast_badge": true,
+  "non_color_silhouette": "star_hazard",
+  "color_hex": "#3CD39E"
+}

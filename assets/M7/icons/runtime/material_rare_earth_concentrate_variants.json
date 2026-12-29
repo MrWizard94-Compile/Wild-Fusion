@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.material.rare_earth_concentrate",
+  "shape": "diamond",
+  "motif": 3,
+  "icon_64": "assets/M7/icons/runtime/material_rare_earth_concentrate_64.png",
+  "icon_64_sha256": "a6b3868a6082b45b5f833841e68273a6975353d9a7c52e99e16fe1c28cdcad96",
+  "icon_32": "assets/M7/icons/runtime/material_rare_earth_concentrate_32.png",
+  "icon_32_sha256": "4f036d772c5f7238ed5169e9085b2f7b400cd8a1bc61240ba22a557e44841064"
+}

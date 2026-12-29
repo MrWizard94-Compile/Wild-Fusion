@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.resource.rare_earth_ore",
+  "shape": "gear",
+  "motif": 0,
+  "icon_64": "assets/M7/icons/runtime/resource_rare_earth_ore_64.png",
+  "icon_64_sha256": "0874e4cf5b809d0ea28a6e0aff98195a7283ae6549dec4e074db1a2fe62f7c46",
+  "icon_32": "assets/M7/icons/runtime/resource_rare_earth_ore_32.png",
+  "icon_32_sha256": "ef7b35f71dbe8a26ebf67f80d6f75c9221e67acdaabd1c0abc8e305a78a73c03"
+}

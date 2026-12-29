@@ -1,0 +1,8 @@
+{
+  "bundle": "asset.mesh.machine.substation",
+  "vfx_hooks": [
+    "vfx.research",
+    "vfx.weather"
+  ],
+  "reduced_motion_supported": true
+}

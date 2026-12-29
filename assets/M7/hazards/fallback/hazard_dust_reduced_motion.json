@@ -1,0 +1,9 @@
+{
+  "bundle": "asset.hazard.dust",
+  "target": "hazard.dust",
+  "reduced_motion": true,
+  "flash_hz_max": 0.0,
+  "static_high_contrast_badge": true,
+  "non_color_silhouette": "cloud_toxic",
+  "color_hex": "#D99B38"
+}

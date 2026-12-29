@@ -1,0 +1,9 @@
+{
+  "bundle": "asset.vfx.vehicle",
+  "target": "vfx.vehicle",
+  "reduced_motion": true,
+  "flash_hz_max": 0.0,
+  "static_high_contrast_badge": true,
+  "non_color_silhouette": "chevrons_weather",
+  "color_hex": "#3CD39E"
+}

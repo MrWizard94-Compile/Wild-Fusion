@@ -1,0 +1,12 @@
+{
+  "bundle": "asset.mesh.build.reinforced_foundation",
+  "collision_mesh": "build_reinforced_foundation_COL",
+  "lod0_tris": 72,
+  "lod1_tris": 24,
+  "lod2_tris": 12,
+  "col_tris": 12,
+  "sockets": [
+    "SOCKET_SNAP_BASE",
+    "SOCKET_SNAP_TOP"
+  ]
+}

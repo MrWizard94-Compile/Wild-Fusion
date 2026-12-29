@@ -1,0 +1,10 @@
+{
+  "bundle": "asset.mesh.build.light",
+  "states": [
+    "intact",
+    "stressed",
+    "damaged_50pct",
+    "critical_15pct",
+    "repaired"
+  ]
+}

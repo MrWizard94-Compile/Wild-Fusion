@@ -1,0 +1,34 @@
+{
+  "tool": "verify-wp-m7-art.mjs",
+  "status": "PASS",
+  "mode": "verify_only",
+  "receipt_rel": "assets/M7/wp-m7-art-receipt.v1.0.json",
+  "receipt_sha256": "9c483e4b83a0ea834149ed144adef5b8f6db4da965cf8145934e01fc43597ac6",
+  "art_kit_digest_sha256": "00bf6152cd3b7f320d579fc419c97fa0b2108d1c958b605ca3aed5943ad425ab",
+  "metrics": {
+    "bundles_verified": 117,
+    "deliverable_slots_verified": 652,
+    "glb_assets_verified": 76,
+    "item_icons_unique_256_64_32": 27,
+    "single_slot_64px_icons_verified": 46,
+    "pbr_sheets_256px_verified": 22,
+    "vfx_hazard_reduced_motion_verified": 14,
+    "max_lod0_tris_observed": 212,
+    "captures_verified_1280x720": 5,
+    "orphan_files_count": 0,
+    "negative_glb_fixtures_rejected": 2,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "negative_controls_passed": 8,
+  "adapter_summary": {
+    "work_package": "WP-M7-ART",
+    "slice_id": "M7A-ART-ALL-117",
+    "status": "self_tested_candidate",
+    "verified_reviewer": null,
+    "input_hashes_checked": 8,
+    "mandatory_cases_verified": [
+      "M7A-ART-KIT"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "bundle": "asset.vfx.weather",
+  "target": "vfx.weather",
+  "reduced_motion": true,
+  "flash_hz_max": 0.0,
+  "static_high_contrast_badge": true,
+  "non_color_silhouette": "rings_fluid",
+  "color_hex": "#3CD39E"
+}

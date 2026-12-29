@@ -1,0 +1,8 @@
+{
+  "bundle": "asset.mesh.machine.pump",
+  "vfx_hooks": [
+    "vfx.fluid",
+    "vfx.weather"
+  ],
+  "reduced_motion_supported": true
+}

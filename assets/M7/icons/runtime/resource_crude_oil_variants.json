@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.resource.crude_oil",
+  "shape": "hex",
+  "motif": 4,
+  "icon_64": "assets/M7/icons/runtime/resource_crude_oil_64.png",
+  "icon_64_sha256": "c2b101362ba4de193d2eca02384370ca59926f18d25322b62535c04a79b45562",
+  "icon_32": "assets/M7/icons/runtime/resource_crude_oil_32.png",
+  "icon_32_sha256": "8167148abc9b6744a20edb6c9c2b6f1e06708be7db55304a58d71e8460b0c0f7"
+}

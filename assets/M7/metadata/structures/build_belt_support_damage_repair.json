@@ -1,0 +1,10 @@
+{
+  "bundle": "asset.mesh.build.belt_support",
+  "states": [
+    "intact",
+    "stressed",
+    "damaged_50pct",
+    "critical_15pct",
+    "repaired"
+  ]
+}

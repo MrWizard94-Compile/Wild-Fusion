@@ -1,0 +1,10 @@
+{
+  "bundle": "asset.mesh.build.timber_roof",
+  "states": [
+    "intact",
+    "stressed",
+    "damaged_50pct",
+    "critical_15pct",
+    "repaired"
+  ]
+}

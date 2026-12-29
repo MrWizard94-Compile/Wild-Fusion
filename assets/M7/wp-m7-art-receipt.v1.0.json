@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-M7-ART",
+  "milestone": "M7",
+  "slice_id": "M7A-ART-ALL-117",
+  "work_id": "WP-M7-ART-A",
+  "review_id": "WP-M7-ART-B",
+  "integration_id": "WP-M7-ART-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m7_art_kit",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "47e5c685df6a198441d2da4124b8a34c8cc5a7a2",
+  "predecessor_acceptance": {
+    "work_package": "G-M6",
+    "path": "evidence/gates/M6/g-m6-completion-acceptance.v1.0.json",
+    "sha256": "debbe40385e19bea5e99130fce0a5db86a474bc27d5cc56941c9da0811acfc96"
+  },
+  "write_set": [
+    "assets/M7/"
+  ],
+  "review_write_set": [
+    "evidence/M7/WP-M7-ART/"
+  ],
+  "consumed_interfaces": [
+    "IF-08",
+    "IF-10"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "blender --background --python assets/M7/scripts/build_m7_art_kit.py",
+      "node assets/M7/verify-wp-m7-art.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "assets/M7/scripts/build_m7_art_kit.py": "6d0fa8f0b352e3dd82214fe73e5d4c856762720a9046495310b3dd235089c148",
+      "assets/M7/verify-wp-m7-art.mjs": "9c99b8f6888a149a3db0c8684fe2e598fd04abbe060afbe283fa65aa3b15418a",
+      "assets/M7/m7-art-manifest.v1.0.json": "a3df0a32d4adc7eb29841e0405ef5701ce6e00e202f2bea82b03192d95e1c94b",
+      "assets/M7/captures/m7_machines_kit_sheet.png": "ca4561d62405a390fe8f1a1f31c1126e81c3dadd6c6914b5c9433dede9f2ba34",
+      "assets/M7/captures/m7_structures_kit_sheet.png": "7c3f8d81669ef7d12ab8e1bc530f9815ccab32cdab35489d9d89f2e305e77fc6",
+      "assets/M7/captures/m7_vehicles_fauna_sheet.png": "83ab0429d2feeff8049f60789b1c7f6b3fce30dc648cda7e64d2c4229c8048a5",
+      "assets/M7/captures/m7_world_biomes_poi_sheet.png": "267d0d86b6abe66948ccdf81b639e4e870857c269494ecf10cb86ef82e9e3ff6",
+      "assets/M7/captures/m7_hazards_vfx_contact_sheet.png": "42a1d7b811c7aac3f31795960cb24202bcadf67d65af655000e7aef366781057"
+    },
+    "art_kit_digest_sha256": "00bf6152cd3b7f320d579fc419c97fa0b2108d1c958b605ca3aed5943ad425ab",
+    "capture_digests": {
+      "assets/M7/captures/m7_machines_kit_sheet.png": {
+        "container_sha256": "ca4561d62405a390fe8f1a1f31c1126e81c3dadd6c6914b5c9433dede9f2ba34",
+        "canonical_rgb_sha256": "2a5d48121755ed27e59048ad8f32b0cce3655eb2d0b934e0afff07a991661ed3",
+        "std_dev": 28.823,
+        "unique_quantized_colors": 254
+      },
+      "assets/M7/captures/m7_structures_kit_sheet.png": {
+        "container_sha256": "7c3f8d81669ef7d12ab8e1bc530f9815ccab32cdab35489d9d89f2e305e77fc6",
+        "canonical_rgb_sha256": "62a404c6bf8917a696bd2fbcf3b51c89398149aefdeaf9a4040fddd83716881c",
+        "std_dev": 26.667,
+        "unique_quantized_colors": 198
+      },
+      "assets/M7/captures/m7_vehicles_fauna_sheet.png": {
+        "container_sha256": "83ab0429d2feeff8049f60789b1c7f6b3fce30dc648cda7e64d2c4229c8048a5",
+        "canonical_rgb_sha256": "dd2de010d3613f73af4f487385fbb579885c1ebf061df2338610417511684618",
+        "std_dev": 25.421,
+        "unique_quantized_colors": 131
+      },
+      "assets/M7/captures/m7_world_biomes_poi_sheet.png": {
+        "container_sha256": "267d0d86b6abe66948ccdf81b639e4e870857c269494ecf10cb86ef82e9e3ff6",
+        "canonical_rgb_sha256": "04b5b42cb1e339e7852663f8eaede9ef8488ad9d82b4cb8ae700e5cba99945bc",
+        "std_dev": 28.193,
+        "unique_quantized_colors": 200
+      },
+      "assets/M7/captures/m7_hazards_vfx_contact_sheet.png": {
+        "container_sha256": "42a1d7b811c7aac3f31795960cb24202bcadf67d65af655000e7aef366781057",
+        "canonical_rgb_sha256": "e86e761a072677a4150e1b4c4f89a65bdf08f701a5815ab7c7f2f55835577240",
+        "std_dev": 56.61,
+        "unique_quantized_colors": 6
+      }
+    },
+    "total_verified_files": 626
+  },
+  "case_execution": {
+    "id": "M7A-ART-KIT",
+    "verdict": "PASS"
+  },
+  "required_local_cases": [
+    {
+      "id": "M7A-ART-KIT",
+      "verdict": "PASS",
+      "bundles": 117,
+      "deliverable_slots": 652
+    }
+  ],
+  "metrics": {
+    "bundles_verified": 117,
+    "deliverable_slots_verified": 652,
+    "glb_assets_verified": 76,
+    "item_icons_unique_256_64_32": 27,
+    "single_slot_64px_icons_verified": 46,
+    "pbr_sheets_256px_verified": 22,
+    "vfx_hazard_reduced_motion_verified": 14,
+    "max_lod0_tris_observed": 212,
+    "captures_verified_1280x720": 5,
+    "orphan_files_count": 0,
+    "negative_glb_fixtures_rejected": 2,
+    "external_spend_usd": 0,
+    "public_release_authorized": false
+  },
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "e2423e0d-5876-4558-bfa2-fb590929dac0",
+    "review_receipt": "evidence/M7/WP-M7-ART/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 8
+}

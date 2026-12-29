@@ -1,0 +1,13 @@
+{
+  "bundle": "asset.poi.relay",
+  "kind": "poi_bundle",
+  "lod0_tris": 72,
+  "lod1_tris": 24,
+  "lod2_tris": 12,
+  "col_tris": 12,
+  "collision_mesh": "poi_relay_COL",
+  "sockets": [
+    "LANDMARK_ANCHOR",
+    "SOCKET_SURVEY_0"
+  ]
+}

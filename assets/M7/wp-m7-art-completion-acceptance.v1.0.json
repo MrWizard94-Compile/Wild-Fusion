@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-M7-ART",
+  "milestone": "M7",
+  "role": "art",
+  "status": "accepted",
+  "receipt_path": "assets/M7/wp-m7-art-receipt.v1.0.json",
+  "receipt_sha256": "87a90ff42783db7a0818dedb7ff5e100f0932c4304a5116d2d13904409e8441a",
+  "review_receipt_path": "evidence/M7/WP-M7-ART/review-receipt.v1.0.json",
+  "review_receipt_sha256": "129d4484090dbbf1ac2fce116123844a92aa1a814509690f82e12bc8dd0b88e1",
+  "reviewer_conversation_id": "e2423e0d-5876-4558-bfa2-fb590929dac0",
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "timestamp_utc": "2026-12-29T05:05:56.543Z",
+  "glb_assets": 76,
+  "deliverable_slots": 652,
+  "captures": 5,
+  "bundles": 117
+}

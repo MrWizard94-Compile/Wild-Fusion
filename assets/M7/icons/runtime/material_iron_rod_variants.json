@@ -1,0 +1,9 @@
+{
+  "bundle_id": "asset.icon.material.iron_rod",
+  "shape": "diamond",
+  "motif": 2,
+  "icon_64": "assets/M7/icons/runtime/material_iron_rod_64.png",
+  "icon_64_sha256": "563799fb7aa4022e529d63f60e2d63da0d57f9b7a8850ae0d9f3462dee369b91",
+  "icon_32": "assets/M7/icons/runtime/material_iron_rod_32.png",
+  "icon_32_sha256": "2a4ac73d517446736ea8106597b62424885528c154b3c078e0452e855b5d5f98"
+}

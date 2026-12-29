@@ -1,0 +1,10 @@
+{
+  "bundle": "asset.mesh.build.metal_wall",
+  "states": [
+    "intact",
+    "stressed",
+    "damaged_50pct",
+    "critical_15pct",
+    "repaired"
+  ]
+}

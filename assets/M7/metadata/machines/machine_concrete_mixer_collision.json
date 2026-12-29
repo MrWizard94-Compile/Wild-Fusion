@@ -1,0 +1,8 @@
+{
+  "bundle": "asset.mesh.machine.concrete_mixer",
+  "collision_mesh": "machine_concrete_mixer_COL",
+  "lod0_tris": 132,
+  "lod1_tris": 24,
+  "lod2_tris": 12,
+  "col_tris": 12
+}
