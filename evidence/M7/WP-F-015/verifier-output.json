@@ -1,0 +1,18 @@
+{
+  "tool": "verify-wp-f-015.mjs",
+  "status": "PASS",
+  "mode": "verify_only",
+  "receipt_sha256": "eee00890afba5f673270944351b42e429ffb4fb3d0a9e8135e14d2c1a0defa89",
+  "negative_controls_passed": 8,
+  "adapter_summary": {
+    "work_package": "WP-F-015",
+    "slice_id": "M7P-F-015-ALL",
+    "status": "self_tested_candidate",
+    "verified_reviewer": null,
+    "input_hashes_checked": 5,
+    "mandatory_cases_verified": [
+      "M7-002",
+      "RC-R-159"
+    ]
+  }
+}

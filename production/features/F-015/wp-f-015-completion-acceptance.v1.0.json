@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-015",
+  "milestone": "M7",
+  "role": "M7 Industrial Research and Specialization (M7-002, RC-R-159, D-13)",
+  "status": "accepted",
+  "receipt_path": "production/features/F-015/wp-f-015-receipt.v1.0.json",
+  "receipt_sha256": "72f24907802bab36b514f166f23cf8ca5343c03b5a2318197fd3cac8aab44dba",
+  "review_receipt_path": "evidence/M7/WP-F-015/review-receipt.v1.0.json",
+  "review_receipt_sha256": "6397dd019d75fb8d288d0b2107d2415c799396e463d58dc6d3227b25af4bfc60",
+  "reviewer_conversation_id": "43ce716d-623b-40c8-8cbc-bb2e24972027",
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "timestamp_utc": "2026-12-29T10:24:57.904Z"
+}

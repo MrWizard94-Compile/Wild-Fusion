@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-015",
+  "milestone": "M7",
+  "slice_id": "M7P-F-015-ALL",
+  "work_id": "WP-F-015-A",
+  "review_id": "WP-F-015-B",
+  "integration_id": "WP-F-015-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m7_feature",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "83a63595fd04665660941b9d6978897d2031800e",
+  "write_set": [
+    "production/features/F-015/"
+  ],
+  "review_write_set": [
+    "evidence/M7/WP-F-015/"
+  ],
+  "consumed_interfaces": [
+    "IF-01",
+    "IF-02",
+    "IF-06",
+    "IF-08"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "node production/features/F-015/verify-wp-f-015.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "production/features/F-015/wf-research-core/Cargo.toml": "347e93f1458adf04b30dee5e687c48e3bf495d0a2b5a3c12264fdff4b939ec56",
+      "production/features/F-015/wf-research-core/Cargo.lock": "7450de159858fe7a3dfbfd02448a10f87249ef98df530cf11067c90ac106aa25",
+      "production/features/F-015/wf-research-core/src/lib.rs": "9865ce35765fdc8447d1e0e0ca9d4a8ca6513f3ac4e08e8a4f4d5abf46b11a69",
+      "production/features/F-015/wf-research-core/src/main.rs": "e5e309fd624e2f7473053bdc3d6c86ce0d94023b661f889f440a988b9f8514bd",
+      "production/features/F-015/verify-wp-f-015.mjs": "5686230ada452c745c35390efd7b6f7eeec440c9bfd6e893e974808235c18658"
+    },
+    "cli_report_sha256": "642b9c35ca96897771c7692e95e5620417c2ef2ad0bcc54a5ab7cb98ec010d97"
+  },
+  "case_execution": {
+    "id": "M7-002",
+    "verdict": "PASS"
+  },
+  "required_local_cases": [
+    {
+      "id": "M7-002",
+      "verdict": "PASS"
+    },
+    {
+      "id": "RC-R-159",
+      "verdict": "PASS"
+    }
+  ],
+  "report": {
+    "crate_name": "wf-research-core",
+    "m7_technologies_verified": 8,
+    "m7_002": {
+      "cancel_returned_reserved_inputs": true,
+      "corrupt_snapshot_rejected": true,
+      "cyclic_bootstrap_rejected": true,
+      "dag_acyclic": true,
+      "elapsed_ticks": 840,
+      "empty_req_id_rejected": true,
+      "extreme_coord_abs_diff_safe": true,
+      "fluids_duration_canonical_50": true,
+      "idempotency_conflict_rejected": true,
+      "lab_clearance_conflict_rejected": true,
+      "lab_cost_includes_4_scrap": true,
+      "manual_labor_ticks": 166,
+      "missing_survey_data_rejected": true,
+      "premature_unlock_rejected": true,
+      "replay_unlock_rejected": true,
+      "save_reload_hash_match": true,
+      "survey_duration_canonical_25": true,
+      "unauth_lab_access_rejected": true,
+      "unpowered_lab_stalled_under_2kw": true,
+      "zero_forced_pvp_or_rare_loot": true
+    },
+    "rc_r_159": {
+      "m9_technologies_rejected": true,
+      "paid_scope_specific_unlocks": true,
+      "research_lab_footprint_and_power_verified": true
+    },
+    "d13_comparator": [
+      {
+        "family": "PERSONAL",
+        "group_member_shared_access": false,
+        "retains_personal_unlock_on_group_leave": true,
+        "retains_personal_unlock_on_group_delete": true,
+        "private_intel_denied_after_leave": true,
+        "absent_member_lock_avoided": true,
+        "duplicate_debit_prevented": true,
+        "single_ledger_no_dual_grant": true,
+        "canonical_sha256": "047803d2f32feaaaabe171f1992d0154c397a8eb73335e51ceb160569eaf7a95"
+      },
+      {
+        "family": "GROUP",
+        "group_member_shared_access": true,
+        "retains_personal_unlock_on_group_leave": false,
+        "retains_personal_unlock_on_group_delete": false,
+        "private_intel_denied_after_leave": true,
+        "absent_member_lock_avoided": true,
+        "duplicate_debit_prevented": true,
+        "single_ledger_no_dual_grant": true,
+        "canonical_sha256": "e44529d0ed537d334dede5665d560dc5a28b3fe496670ea3d494e32058df2bb3"
+      },
+      {
+        "family": "SETTLEMENT",
+        "group_member_shared_access": true,
+        "retains_personal_unlock_on_group_leave": false,
+        "retains_personal_unlock_on_group_delete": false,
+        "private_intel_denied_after_leave": true,
+        "absent_member_lock_avoided": true,
+        "duplicate_debit_prevented": true,
+        "single_ledger_no_dual_grant": true,
+        "canonical_sha256": "f7177ee9ab3a46b14b1206ed92ef3fc0c6c1d169ea36be23d0651767cb897d49"
+      },
+      {
+        "family": "SERVER",
+        "group_member_shared_access": true,
+        "retains_personal_unlock_on_group_leave": true,
+        "retains_personal_unlock_on_group_delete": true,
+        "private_intel_denied_after_leave": true,
+        "absent_member_lock_avoided": true,
+        "duplicate_debit_prevented": true,
+        "single_ledger_no_dual_grant": true,
+        "canonical_sha256": "b44ef5686ce0e97957133163ab895485564606faec58b03bfc78804497227c82"
+      },
+      {
+        "family": "PERSONAL_SHARED",
+        "group_member_shared_access": true,
+        "retains_personal_unlock_on_group_leave": true,
+        "retains_personal_unlock_on_group_delete": true,
+        "private_intel_denied_after_leave": true,
+        "absent_member_lock_avoided": true,
+        "duplicate_debit_prevented": true,
+        "single_ledger_no_dual_grant": true,
+        "canonical_sha256": "b5377e6e6aebf30a3e837d7dd74d4a2fee468cf3caa2836b3d09b5cd55ad5b60"
+      }
+    ],
+    "final_canonical_sha256": "7553b2f4a41068abde04cb5dc93196ea6aafd5baba3ea6f53dcd8fd25049148d"
+  },
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "43ce716d-623b-40c8-8cbc-bb2e24972027",
+    "review_receipt": "evidence/M7/WP-F-015/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 8
+}
