@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-018",
+  "milestone": "M7",
+  "slice_id": "M7P-F-018-ALL",
+  "work_id": "WP-F-018-A",
+  "review_id": "WP-F-018-B",
+  "integration_id": "WP-F-018-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m7_feature",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "d00448dda02f2c6a02a4a83a22af92d570e749fc",
+  "write_set": [
+    "production/features/F-018/"
+  ],
+  "review_write_set": [
+    "evidence/M7/WP-F-018/"
+  ],
+  "consumed_interfaces": [
+    "IF-01",
+    "IF-02",
+    "IF-04",
+    "IF-06"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "node production/features/F-018/verify-wp-f-018.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "production/features/F-018/wf-adv-power-core/Cargo.toml": "a4d84e82525f19234248a9d783f10660f62d63596daa9509a71de8ebc256dd27",
+      "production/features/F-018/wf-adv-power-core/Cargo.lock": "b27b76bbb7f7262db1f65dd2e287c6746097cf794c8ba78a62c2aa068a908e64",
+      "production/features/F-018/wf-adv-power-core/src/lib.rs": "0e52a8cdb622d2aa149d77a274fc584bdf720b0d10a80082f69739c19e1b1a55",
+      "production/features/F-018/wf-adv-power-core/src/main.rs": "91f954f8402075c6387489fb1678a51cb9e6d1f79a8ac9039fb7e3dba6b9e068",
+      "production/features/F-018/verify-wp-f-018.mjs": "72ff48157a940d80de3d67e5be8a18bbd79b693c0fb013064b8a08675545c041"
+    },
+    "cli_report_sha256": "61d51df12a4200d7cf3dc31ecd18608aecb62dbfbf3dfc8d5dfdb84e2c5eb9ec"
+  },
+  "case_execution": {
+    "id": "M7-005",
+    "verdict": "PASS"
+  },
+  "required_local_cases": [
+    {
+      "id": "M7-005",
+      "verdict": "PASS"
+    },
+    {
+      "id": "RC-R-104",
+      "verdict": "PASS"
+    },
+    {
+      "id": "RC-R-125",
+      "verdict": "PASS"
+    },
+    {
+      "id": "RC-R-158",
+      "verdict": "PASS"
+    }
+  ],
+  "report": {
+    "crate_name": "wf-adv-power-core",
+    "catalog_costs": {
+      "build.light": {
+        "component.wire": 2,
+        "material.glass": 1
+      },
+      "build.switch": {
+        "component.wire": 2,
+        "material.steel_ingot": 1
+      },
+      "machine.battery": {
+        "component.basic_circuit": 2,
+        "component.wire": 4,
+        "material.copper_ingot": 4,
+        "material.steel_ingot": 4
+      },
+      "machine.substation": {
+        "component.basic_circuit": 2,
+        "component.wire": 8,
+        "material.steel_ingot": 4
+      },
+      "machine.wind_generator": {
+        "component.machine_frame": 2,
+        "component.motor": 2,
+        "component.wire": 6,
+        "material.steel_ingot": 10
+      }
+    },
+    "machine_power_ratings_kw": {
+      "machine.battery": [
+        0,
+        0
+      ],
+      "machine.substation": [
+        0,
+        0
+      ],
+      "machine.wind_generator": [
+        0,
+        12
+      ]
+    },
+    "m7_005": {
+      "battery_capacity_kwh": 10,
+      "charge_rate_clamped_4kw": true,
+      "energy_conserved_exact": true,
+      "mutually_exclusive_charge_discharge": true,
+      "network_split_and_rejoin_verified": true,
+      "observed_full_capacity_ws": 36000000,
+      "post_restart_priority_stable": true,
+      "priority_shedding_deterministic": true,
+      "restart_hash_stable": true,
+      "round_trip_loss_after_clamp_ws": 40000,
+      "round_trip_loss_at_full_ws": 4000000,
+      "wind_over_12kw_rejected": true,
+      "zero_free_power_after_depletion": true,
+      "zero_over_allocation": true,
+      "zero_overcharge_at_full": true
+    },
+    "rc_r_104": {
+      "conserved_energy": true,
+      "deterministic_priority_no_inversion": true,
+      "outage_and_recovery_verified": true
+    },
+    "rc_r_125": {
+      "atomic_idempotent_removal_conserved": true,
+      "cross_type_port_rejected": true,
+      "out_of_m7_scope_rejected": true,
+      "snapshot_tamper_rejected": true,
+      "unauthorized_ops_rejected": true,
+      "zero_free_power_after_depletion": true
+    },
+    "rc_r_158": {
+      "exact_storage_and_shedding_accounting": true
+    },
+    "final_canonical_sha256": "0ee760429b98bc6c3c0bc4dac8a92a1d2a0a061449537b90cc4092feafd26978"
+  },
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "492b5ac0-fb14-4393-be0f-a2e9ab0b37b7",
+    "review_receipt": "evidence/M7/WP-F-018/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 8
+}

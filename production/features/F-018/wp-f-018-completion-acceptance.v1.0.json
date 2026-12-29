@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-018",
+  "milestone": "M7",
+  "role": "M7 Advanced Power & Storage (M7-005, RC-R-104, RC-R-125, RC-R-158)",
+  "status": "accepted",
+  "receipt_path": "production/features/F-018/wp-f-018-receipt.v1.0.json",
+  "receipt_sha256": "48de89547c07e4a95396ede375eedd8a32ec9220261b6ded04c99364410bdda8",
+  "review_receipt_path": "evidence/M7/WP-F-018/review-receipt.v1.0.json",
+  "review_receipt_sha256": "81b8a941fe0189a47187c442269eccf60bc1fbe937c7c4c96e70bd4783dad1fd",
+  "reviewer_conversation_id": "492b5ac0-fb14-4393-be0f-a2e9ab0b37b7",
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "timestamp_utc": "2026-12-29T19:28:32.877Z"
+}
