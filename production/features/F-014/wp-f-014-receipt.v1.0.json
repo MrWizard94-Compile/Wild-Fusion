@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-014",
+  "milestone": "M7",
+  "slice_id": "M7P-F-014-ALL",
+  "work_id": "WP-F-014-A",
+  "review_id": "WP-F-014-B",
+  "integration_id": "WP-F-014-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m7_feature",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "130cd4567540ec12e0ab5b216623600668108a06",
+  "write_set": [
+    "production/features/F-014/"
+  ],
+  "review_write_set": [
+    "evidence/M7/WP-F-014/"
+  ],
+  "consumed_interfaces": [
+    "IF-01",
+    "IF-02",
+    "IF-05",
+    "IF-06",
+    "IF-08"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "node production/features/F-014/verify-wp-f-014.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "production/features/F-014/wf-adv-construction-core/Cargo.toml": "c90e8a0df8497e16877b4b5cb46d707f10897c0a28979e1b2b9321620e7e6d7e",
+      "production/features/F-014/wf-adv-construction-core/Cargo.lock": "fc086306164279e568de7f8eaf056b9676571d1ad69120f1bef9d9bc580738d6",
+      "production/features/F-014/wf-adv-construction-core/src/lib.rs": "286c91f027aecf50b9eb020e4c878b5731d636c240bcb9654759e0d93773642b",
+      "production/features/F-014/wf-adv-construction-core/src/main.rs": "d2df7eae5b28c859579d77ec4c6b206dc2ae337211542763e94b7f01f9ce8e17",
+      "production/features/F-014/verify-wp-f-014.mjs": "6171ec094ce99b7bf2883906d2609edf9ce868f377255611c83e1abb44676ff7"
+    },
+    "cli_report_sha256": "a8e698790a677bcdbc2acc220d7f5b689039d8bbde720d6899e75df0fb34e1e3"
+  },
+  "case_execution": {
+    "id": "M7-001",
+    "verdict": "PASS"
+  },
+  "required_local_cases": [
+    {
+      "id": "M7-001",
+      "verdict": "PASS"
+    },
+    {
+      "id": "M7-013",
+      "verdict": "PASS"
+    },
+    {
+      "id": "M7-016",
+      "verdict": "PASS"
+    },
+    {
+      "id": "M7-020",
+      "verdict": "PASS"
+    },
+    {
+      "id": "RC-R-118",
+      "verdict": "PASS"
+    }
+  ],
+  "report": {
+    "crate_name": "wf-adv-construction-core",
+    "structures_verified": 12,
+    "canonical_structure_ids": [
+      "build.beam",
+      "build.catwalk",
+      "build.column",
+      "build.gate",
+      "build.metal_floor",
+      "build.metal_wall",
+      "build.ramp",
+      "build.reinforced_foundation",
+      "build.stone_foundation",
+      "build.timber_roof",
+      "build.timber_stairs",
+      "build.window"
+    ],
+    "m7_001": {
+      "blueprint_batch_committed": 16,
+      "blueprint_cancel_released_stone": 32,
+      "blueprint_over_256_rejected": true,
+      "bounded_collapse_affected": 12,
+      "bounded_collapse_cells": 8,
+      "bounded_collapse_remaining_disabled": 4,
+      "collision_rejected": true,
+      "non_bearing_wall_child_rejected": true,
+      "stale_blueprint_rejected": true,
+      "unauthorized_blueprint_start_rejected": true,
+      "unsupported_rejected": true
+    },
+    "m7_013": {
+      "duplicate_refund_rejected": true,
+      "no_free_material_cycle": true,
+      "refund_at_0": 0,
+      "refund_at_100": 4,
+      "refund_at_50": 2
+    },
+    "m7_016": {
+      "cluster_257_rejected": true,
+      "cycle_rejected": true,
+      "default_disable_not_global_collapse": true,
+      "destroy_support_cascades_to_children": true,
+      "machine_load_overload_rejected": true,
+      "machine_load_stressed_at_80pct": true,
+      "multi_cell_load_split_lexical_exact": true,
+      "resurrection_via_attach_blocked": true,
+      "save_reload_hash_match": true
+    },
+    "m7_020": {
+      "destroyed_repair_rejected": true,
+      "emergency_repair_condition_cap": 25,
+      "emergency_repair_paid_scrap": 2,
+      "emergency_repair_time_s": 3,
+      "full_repair_paid_stone": 2,
+      "full_repair_time_s": 15,
+      "no_retroactive_refund_increase": true
+    },
+    "rc_r_118": {
+      "early_timber_stone_shelter_viable": true,
+      "no_strictly_dominant_unpriced_tier": true,
+      "tiers_distinct": 4
+    },
+    "d18_comparator": [
+      {
+        "family": "LOCAL",
+        "recompute_nodes_visited": 2,
+        "anchor_blocks_horizontal_beam_child": false,
+        "cycle_rejected": true,
+        "cluster_257_rejected": true,
+        "protected_untouched": true,
+        "save_reload_hash_match": true,
+        "canonical_sha256": "10232e24f9418b8a0c2e63aaaa72bf291c6bb7d75ced46d26bcd655b17368f94"
+      },
+      {
+        "family": "CLUSTER",
+        "recompute_nodes_visited": 52,
+        "anchor_blocks_horizontal_beam_child": false,
+        "cycle_rejected": true,
+        "cluster_257_rejected": true,
+        "protected_untouched": true,
+        "save_reload_hash_match": true,
+        "canonical_sha256": "5ad53244b664c197928bf108be2ad06882380d293ccd2fd5fa9d4512cc3d1711"
+      },
+      {
+        "family": "ANCHOR",
+        "recompute_nodes_visited": 2,
+        "anchor_blocks_horizontal_beam_child": true,
+        "cycle_rejected": true,
+        "cluster_257_rejected": true,
+        "protected_untouched": true,
+        "save_reload_hash_match": true,
+        "canonical_sha256": "86a08c37b1a71eca0ed2abdffdb5a92b7475edc465bb873bde8bb945e21b72d6"
+      }
+    ],
+    "final_canonical_sha256": "5b751e11afc4564f6bcb7b24f57ac5e3912a9b3402e07aa7615cbf85cacfd0c8"
+  },
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "bfa0a8d7-55bb-4415-9b58-7076f11e1c7d",
+    "review_receipt": "evidence/M7/WP-F-014/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 8
+}

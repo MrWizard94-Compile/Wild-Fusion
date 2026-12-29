@@ -1,0 +1,21 @@
+{
+  "tool": "verify-wp-f-014.mjs",
+  "status": "PASS",
+  "mode": "verify_only",
+  "receipt_sha256": "4d84c4185b1d6b9dc4eb31dbe50229703f612e5e4577f9ba3a91e471f9eb45e3",
+  "negative_controls_passed": 8,
+  "adapter_summary": {
+    "work_package": "WP-F-014",
+    "slice_id": "M7P-F-014-ALL",
+    "status": "self_tested_candidate",
+    "verified_reviewer": null,
+    "input_hashes_checked": 5,
+    "mandatory_cases_verified": [
+      "M7-001",
+      "M7-013",
+      "M7-016",
+      "M7-020",
+      "RC-R-118"
+    ]
+  }
+}

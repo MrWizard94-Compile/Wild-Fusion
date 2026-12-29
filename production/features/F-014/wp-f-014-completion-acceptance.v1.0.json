@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-014",
+  "milestone": "M7",
+  "role": "M7 Advanced Construction and Structural Integrity (M7-001, M7-013, M7-016, M7-020, RC-R-118, D-18)",
+  "status": "accepted",
+  "receipt_path": "production/features/F-014/wp-f-014-receipt.v1.0.json",
+  "receipt_sha256": "44c21aac51369abdcbd37db853e1c33a29ea02a3d735b6ce8c3aa9112a9b4342",
+  "review_receipt_path": "evidence/M7/WP-F-014/review-receipt.v1.0.json",
+  "review_receipt_sha256": "20e78afadc04ee97de0b1663b3cb9b7cae5f2b66dcce0001fd9cf20d4bca751e",
+  "reviewer_conversation_id": "bfa0a8d7-55bb-4415-9b58-7076f11e1c7d",
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "timestamp_utc": "2026-12-29T10:29:34.205Z"
+}
