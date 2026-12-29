@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-017",
+  "milestone": "M7",
+  "slice_id": "M7P-F-017-ALL",
+  "review_id": "WP-F-017-B",
+  "integration_id": "WP-F-017-C",
+  "reviewer_conversation_id": "079c513c-f1e6-4702-a56c-cec0ef812a1a",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-29T14:48:53.755Z",
+  "pre_bind_receipt_sha256": "4a8fb9ccaa5d95a7d014b278b2edac45f95b8418295c29e53ae7e9ddb1758f0a",
+  "raw_verifier_output_file": "evidence/M7/WP-F-017/verifier-output.json",
+  "raw_verifier_output_sha256": "93ba0a891b2765598fa6f055beb35df18c6114289403baff89a3a8afc99cbd00",
+  "summary": "Independent v4 re-audit PASSED with zero critical or major defects across all 6 F-017 structures live cross-checked against industrial-catalog.v0.1.json, exact conservation and overflow-free arithmetic, atomic deposit_item, strict 1-output BeltFilter enforcement, bounded cross-region boundary_escrows, canonical_sha256 completeness, M9 rail exclusion, and exact error-code snapshot tamper assertions.",
+  "verbatim_reviewer_report": "VERDICT: PASS — Independent read-only v4 re-audit of WP-F-017 found zero critical defects and zero major defects."
+}

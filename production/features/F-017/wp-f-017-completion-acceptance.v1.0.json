@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-017",
+  "milestone": "M7",
+  "role": "M7 Advanced Logistics & Storage (M7-004, RC-R-102, RC-R-125, RC-R-157)",
+  "status": "accepted",
+  "receipt_path": "production/features/F-017/wp-f-017-receipt.v1.0.json",
+  "receipt_sha256": "93130b3f8b63c900a5c320bfc4c5537282782cf135df39f803d595a3f361ee19",
+  "review_receipt_path": "evidence/M7/WP-F-017/review-receipt.v1.0.json",
+  "review_receipt_sha256": "dca4f9fca1a1378d76ab90e80bc59d9570a9e04d3abbcc82d2953655187ff28b",
+  "reviewer_conversation_id": "079c513c-f1e6-4702-a56c-cec0ef812a1a",
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "timestamp_utc": "2026-12-29T14:49:25.981Z"
+}

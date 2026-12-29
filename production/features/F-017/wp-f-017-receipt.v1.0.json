@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-017",
+  "milestone": "M7",
+  "slice_id": "M7P-F-017-ALL",
+  "work_id": "WP-F-017-A",
+  "review_id": "WP-F-017-B",
+  "integration_id": "WP-F-017-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m7_feature",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "72ba99f8094363b94a05378590b230a4d7466bfb",
+  "write_set": [
+    "production/features/F-017/"
+  ],
+  "review_write_set": [
+    "evidence/M7/WP-F-017/"
+  ],
+  "consumed_interfaces": [
+    "IF-01",
+    "IF-02",
+    "IF-03",
+    "IF-06",
+    "IF-07"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "node production/features/F-017/verify-wp-f-017.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "production/features/F-017/wf-adv-logistics-core/Cargo.toml": "15190812348eacf1eede17bdce069f07239d0dace07a72f0be3ee054912f2385",
+      "production/features/F-017/wf-adv-logistics-core/Cargo.lock": "2be9bb2a305dfbff619820deca6f79799686506e190831d66cdfa488884eb11c",
+      "production/features/F-017/wf-adv-logistics-core/src/lib.rs": "08974199c010119e24f86920651f2d6239234536e9a87a538a72f161ab4b2860",
+      "production/features/F-017/wf-adv-logistics-core/src/main.rs": "d928be8cdbaa3486d9cfa843e930ee2414533a406789eb31300ec5c823b76201",
+      "production/features/F-017/verify-wp-f-017.mjs": "aba6ce6294a57733dcad9334ed747422c8eed110480e5f7b44ac6a52133e11dd"
+    },
+    "cli_report_sha256": "e3c35a255007f25e7021549e58d62b6cdbb9a6cbd42fd06828f2af2462fa078e"
+  },
+  "case_execution": {
+    "id": "M7-004",
+    "verdict": "PASS"
+  },
+  "required_local_cases": [
+    {
+      "id": "M7-004",
+      "verdict": "PASS"
+    },
+    {
+      "id": "RC-R-102",
+      "verdict": "PASS"
+    },
+    {
+      "id": "RC-R-125",
+      "verdict": "PASS"
+    },
+    {
+      "id": "RC-R-157",
+      "verdict": "PASS"
+    }
+  ],
+  "report": {
+    "crate_name": "wf-adv-logistics-core",
+    "structures_verified": 6,
+    "structure_ids": [
+      "build.belt_filter",
+      "build.belt_lift",
+      "build.belt_merger",
+      "build.belt_splitter",
+      "build.belt_support",
+      "build.bulk_storage"
+    ],
+    "m7_004": {
+      "blocked_events_recorded": 1,
+      "conserved_after_restore": true,
+      "conserved_final": true,
+      "conserved_while_unloaded": true,
+      "escrows_in_flight_at_unload": 2,
+      "filter_1out_blocks_nonmatch": true,
+      "filter_2out_separates_items": true,
+      "idempotent_removal": true,
+      "post_removal_reconnect_ok": true,
+      "region_restored_nodes": 4,
+      "region_unloaded_nodes": 4,
+      "removed_segment_items_recovered": 2,
+      "repeat_unload_idempotent": true,
+      "save_reload_hash_match": true,
+      "seeded_operations_executed": 1226,
+      "structure_costs": {
+        "build.belt_filter": {
+          "component.basic_circuit": 1,
+          "component.mechanical_parts": 1,
+          "material.iron_plate": 2
+        },
+        "build.belt_lift": {
+          "component.mechanical_parts": 2,
+          "material.iron_plate": 4
+        },
+        "build.belt_merger": {
+          "component.mechanical_parts": 2,
+          "material.iron_plate": 2
+        },
+        "build.belt_splitter": {
+          "component.mechanical_parts": 2,
+          "material.iron_plate": 2
+        },
+        "build.belt_support": {
+          "material.iron_rod": 2
+        },
+        "build.bulk_storage": {
+          "component.machine_frame": 1,
+          "material.iron_plate": 6
+        }
+      }
+    },
+    "rc_r_102": {
+      "six_machine_route_faults_verified": true,
+      "unauthorized_inspection_rejected": true,
+      "visible_capacity_and_occupancy_matched": true
+    },
+    "rc_r_125": {
+      "atomic_paid_removal_conserved": true,
+      "cross_type_port_rejected": true,
+      "overflow_rejected": true,
+      "rejected_op_atomic_hash": true,
+      "support_route_rejected": true
+    },
+    "rc_r_157": {
+      "deterministic_backpressure_verified": true,
+      "early_or_m9_machine_rejected": true,
+      "empty_req_and_idem_conflict_rejected": true,
+      "unauthorized_route_rejected": true
+    },
+    "final_canonical_sha256": "8945603be902159bbd1d7b959c6d84bbb81197802cff6e2a2f1cdd4c7c88839a"
+  },
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "079c513c-f1e6-4702-a56c-cec0ef812a1a",
+    "review_receipt": "evidence/M7/WP-F-017/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 8
+}
