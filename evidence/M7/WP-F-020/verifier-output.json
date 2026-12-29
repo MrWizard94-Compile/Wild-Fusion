@@ -1,0 +1,20 @@
+{
+  "tool": "verify-wp-f-020.mjs",
+  "status": "PASS",
+  "mode": "verify_only",
+  "receipt_sha256": "77092750de95713950866855351cd476d523964ff15b12100581eac914bbb0b0",
+  "negative_controls_passed": 8,
+  "adapter_summary": {
+    "work_package": "WP-F-020",
+    "slice_id": "M7P-F-020-ALL",
+    "status": "self_tested_candidate",
+    "verified_reviewer": null,
+    "input_hashes_checked": 5,
+    "mandatory_cases_verified": [
+      "M7-007",
+      "M7-021",
+      "RC-R-097",
+      "RC-R-131"
+    ]
+  }
+}

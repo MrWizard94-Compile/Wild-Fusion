@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-020",
+  "milestone": "M7",
+  "role": "M7 Multi-Biome World (M7-007, M7-021, RC-R-097, RC-R-131, D-07)",
+  "status": "accepted",
+  "receipt_path": "production/features/F-020/wp-f-020-receipt.v1.0.json",
+  "receipt_sha256": "a720f8971c535d375d8fe704fa543763814707f419451fbbcb79033fc86c744a",
+  "review_receipt_path": "evidence/M7/WP-F-020/review-receipt.v1.0.json",
+  "review_receipt_sha256": "14fa64b366e15e9dbfbd2f4473affc98d224e838716c1b4a19b3d880c9997377",
+  "reviewer_conversation_id": "23591478-7a6b-41e9-b22a-f792a3e1ed42",
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "timestamp_utc": "2026-12-29T14:45:36.711Z"
+}

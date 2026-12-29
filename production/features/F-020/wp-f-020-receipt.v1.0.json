@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-020",
+  "milestone": "M7",
+  "slice_id": "M7P-F-020-ALL",
+  "work_id": "WP-F-020-A",
+  "review_id": "WP-F-020-B",
+  "integration_id": "WP-F-020-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m7_feature",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "3a2cabdd91c793678935972338b1666bc6c1a8d0",
+  "write_set": [
+    "production/features/F-020/"
+  ],
+  "review_write_set": [
+    "evidence/M7/WP-F-020/"
+  ],
+  "consumed_interfaces": [
+    "IF-01",
+    "IF-05",
+    "IF-06",
+    "IF-07"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "node production/features/F-020/verify-wp-f-020.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "production/features/F-020/wf-multibiome-world-core/Cargo.toml": "765b37c17bdb564aba024d5452141385753084071f7b2d151d5aa07fd587b155",
+      "production/features/F-020/wf-multibiome-world-core/Cargo.lock": "66a60de8777b779cf2a6a24d3957b2b70fd6435b351ebba45bbfe2f207711985",
+      "production/features/F-020/wf-multibiome-world-core/src/lib.rs": "259d6c61fc9610dabdc43d890c3d8176873e32eef84ba7f2c2d408f475e08aca",
+      "production/features/F-020/wf-multibiome-world-core/src/main.rs": "ce8cadd4a92a32a7fc719712bd444a82a6cccce50ff9abc1d9143c714787bf80",
+      "production/features/F-020/verify-wp-f-020.mjs": "e0409ee0e333aef6f971308915837cf428f661000ce860743a894fa969acc152"
+    },
+    "cli_report_sha256": "e6e4fed5d01ceebd9614bd43c235ecda6d3e27886f5a3114a8178237d2730a67"
+  },
+  "case_execution": {
+    "id": "M7-007",
+    "verdict": "PASS"
+  },
+  "required_local_cases": [
+    {
+      "id": "M7-007",
+      "verdict": "PASS"
+    },
+    {
+      "id": "M7-021",
+      "verdict": "PASS"
+    },
+    {
+      "id": "RC-R-097",
+      "verdict": "PASS"
+    },
+    {
+      "id": "RC-R-131",
+      "verdict": "PASS"
+    }
+  ],
+  "report": {
+    "crate_name": "wf-multibiome-world-core",
+    "biomes_verified": 5,
+    "m7_deposits_verified": 8,
+    "habitat_templates_v1": [
+      {
+        "template_version": 1,
+        "biome_id": "biome.temperate_forest",
+        "allowed_resources": [
+          "resource.wood",
+          "resource.stone",
+          "resource.iron_ore",
+          "resource.copper_ore",
+          "resource.coal",
+          "resource.scrap",
+          "resource.water",
+          "resource.biomass",
+          "resource.silica"
+        ],
+        "allowed_hazards": [
+          "hazard.wet_ground",
+          "hazard.storm"
+        ],
+        "schema_migration_notes": []
+      },
+      {
+        "template_version": 1,
+        "biome_id": "biome.rocky_uplands",
+        "allowed_resources": [
+          "resource.stone",
+          "resource.iron_ore",
+          "resource.copper_ore",
+          "resource.coal",
+          "resource.silica",
+          "resource.limestone",
+          "resource.bauxite",
+          "resource.rare_earth_ore",
+          "resource.scrap"
+        ],
+        "allowed_hazards": [
+          "hazard.exposure",
+          "hazard.storm"
+        ],
+        "schema_migration_notes": []
+      },
+      {
+        "template_version": 1,
+        "biome_id": "biome.coal_basin",
+        "allowed_resources": [
+          "resource.coal",
+          "resource.iron_ore",
+          "resource.stone",
+          "resource.limestone",
+          "resource.copper_ore",
+          "resource.crude_oil",
+          "resource.scrap"
+        ],
+        "allowed_hazards": [
+          "hazard.dust",
+          "hazard.unstable_ground"
+        ],
+        "schema_migration_notes": []
+      },
+      {
+        "template_version": 1,
+        "biome_id": "biome.wetlands",
+        "allowed_resources": [
+          "resource.water",
+          "resource.biomass",
+          "resource.wood",
+          "resource.silica",
+          "resource.crude_oil",
+          "resource.scrap"
+        ],
+        "allowed_hazards": [
+          "hazard.flood",
+          "hazard.wet_ground"
+        ],
+        "schema_migration_notes": []
+      },
+      {
+        "template_version": 1,
+        "biome_id": "biome.geothermal_basin",
+        "allowed_resources": [
+          "resource.sulfur",
+          "resource.stone",
+          "resource.silica",
+          "resource.rare_earth_ore",
+          "resource.bauxite",
+          "resource.limestone",
+          "resource.scrap"
+        ],
+        "allowed_hazards": [
+          "hazard.heat",
+          "hazard.toxic_pocket"
+        ],
+        "schema_migration_notes": []
+      }
+    ],
+    "m7_007": {
+      "all_16_disjoint_and_biome_matched_seeds": 100,
+      "all_8_alt_monopoly_blocked_seeds": 100,
+      "corrupt_snapshot_rejected": true,
+      "failed_config_explicitly_recorded_no_silent_reroll": true,
+      "monopoly_blocked": true,
+      "preregistered_seeds_evaluated": 100,
+      "region_load_order_invariant_seeds": 100,
+      "save_reload_hash_match": true,
+      "seeds_with_safe_spawn_and_dual_sites": 100
+    },
+    "m7_021": {
+      "obstructed_corridor_alternate_sulfur_seeds": 100,
+      "two_comparable_start_pads_seeds": 100,
+      "two_comparable_start_pads_verified": true,
+      "zero_unavoidable_gear_lock": true,
+      "zero_unavoidable_gear_lock_seeds": 100
+    },
+    "rc_r_097": {
+      "all_5_biomes_present_seeds": 100,
+      "biome_tradeoffs": [
+        {
+          "benefit": "balanced_starter_timber_iron_copper_coal_water_biomass_silica",
+          "biome_id": "biome.temperate_forest",
+          "challenge": "no_sulfur_bauxite_rare_earth_or_oil_wet_ground_and_storms"
+        },
+        {
+          "benefit": "abundant_iron_copper_coal_limestone_silica_bauxite_rare_earth",
+          "biome_id": "biome.rocky_uplands",
+          "challenge": "exposure_and_storm_hazards_no_water_biomass_oil_or_sulfur"
+        },
+        {
+          "benefit": "high_density_coal_crude_oil_iron_copper_limestone",
+          "biome_id": "biome.coal_basin",
+          "challenge": "dust_and_unstable_ground_hazards_no_water_biomass_or_sulfur"
+        },
+        {
+          "benefit": "abundant_water_biomass_wood_silica_crude_oil",
+          "biome_id": "biome.wetlands",
+          "challenge": "flood_and_wet_ground_hazards_no_iron_copper_coal_or_sulfur"
+        },
+        {
+          "benefit": "unique_sulfur_plus_bauxite_rare_earth_limestone_silica",
+          "biome_id": "biome.geothermal_basin",
+          "challenge": "heat_and_toxic_pocket_hazards_no_water_biomass_oil_or_iron"
+        }
+      ],
+      "dominated_biome_negative_control_rejected": true,
+      "missing_biome_negative_control_rejected": true,
+      "no_universally_superior_biome": true,
+      "seam_blended_le_400mm_seeds": 100,
+      "zero_seam_mismatch_across_100_seeds": true
+    },
+    "rc_r_131": {
+      "habitat_templates_v1_v2_valid": true,
+      "migration_v1_to_v2_diff_verified": true,
+      "missing_habitat_field_rejected": true,
+      "scope_leak_rejected": true,
+      "unapproved_migration_rejected": true,
+      "unknown_hazard_rejected": true,
+      "unstable_identity_rejected": true
+    },
+    "d07_comparator": [
+      {
+        "family": "FINITE",
+        "finite_sulfur_stays_depleted": true,
+        "water_accessible_after_30_days": false,
+        "biomass_accessible_after_30_days": false,
+        "monopoly_blocked": true,
+        "bounded_replenished_units": 0,
+        "depleted_never_auto_renewed": 69,
+        "canonical_sha256": "450160548b97c2fd7038ef8a1c617a58db4fb3e02f898023beaac382b1d668b2"
+      },
+      {
+        "family": "REGEN",
+        "finite_sulfur_stays_depleted": false,
+        "water_accessible_after_30_days": true,
+        "biomass_accessible_after_30_days": true,
+        "monopoly_blocked": true,
+        "bounded_replenished_units": 6630,
+        "depleted_never_auto_renewed": 0,
+        "canonical_sha256": "9ce24a879495b6c10c0e771550729cf11bab57508ba16512f1ff6aa01c332cb8"
+      },
+      {
+        "family": "MIXED",
+        "finite_sulfur_stays_depleted": true,
+        "water_accessible_after_30_days": true,
+        "biomass_accessible_after_30_days": true,
+        "monopoly_blocked": true,
+        "bounded_replenished_units": 6450,
+        "depleted_never_auto_renewed": 30,
+        "canonical_sha256": "a4ad17a77670d42037192649f81a63f1d8ba7b548657f74b75d6bad205f4535b"
+      }
+    ],
+    "final_canonical_sha256": "6531d958681d82085f310f0c342f19d5050d7ade96d078254d69a95f880b42fa"
+  },
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "23591478-7a6b-41e9-b22a-f792a3e1ed42",
+    "review_receipt": "evidence/M7/WP-F-020/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 8
+}
