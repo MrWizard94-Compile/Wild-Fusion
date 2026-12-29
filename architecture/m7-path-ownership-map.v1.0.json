@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "milestone": "M7",
+  "status": "reconciled_m7_path_ownership_map",
+  "unlock_precondition": "G-M6 acceptance (evidence/gates/M6/g-m6-completion-acceptance.v1.0.json, commit 91fffa2ca5f844e94f48b40e02abe76d19b959ff) + explicit Human Director authorization for M7 execution",
+  "lease_policy": "Each M7 work package owns an exclusive write_set prefix; frozen planning/ contracts and M0-M6 accepted receipts are strictly read-only; shared M5 interfaces (IF-01..IF-10) and accepted M6 feature crates are consumed read-only; no reverse parent edges permitted.",
+  "governance_boundaries": {
+    "external_spend_usd": 0,
+    "public_release_authorized": false,
+    "cap16_status": "blocked",
+    "m8_m9_scope_excluded": [
+      "M8 society/conflict/raid rules and contracts",
+      "M9 rail network, rail_station, signals, and rail consists"
+    ]
+  },
+  "earlier_owner_reruns_at_m7": [
+    {
+      "case_id": "M7-019",
+      "registered_owner": "WP-F-002",
+      "scope": "M7 equipment condition/charge/consumable boundary rerun covering all 8 M7 equipment definitions (equipment.survey_tool, workwear, weather_gear, heat_gear, filter_mask, recovery_wrap, beacon, signal_marker) plus M6 regression; M8 additions remain deferred to M8.",
+      "write_set": ["evidence/M7/M7-019/"],
+      "consumes_packages": ["WP-F-002", "WP-F-021", "WP-F-023"],
+      "required_gate": "G-M7"
+    }
+  ],
+  "m7_inspector_variant_reconciliation": {
+    "owner_wp": "WP-M7-UX",
+    "write_set": ["presentation/M7/inspector-variants/"],
+    "asset_parent": "asset.ui.machine_inspector",
+    "asset_transfer": false,
+    "note": "Reconciles the planning/m7-inspector-task-packets.v0.1.json ownership gap: WP-M7-UX extends the accepted M6 machine inspector under presentation/M7/inspector-variants/ with all 12 M7 inspector variant contracts (M7-INSPECTOR-01..12) bound to their authoritative domain providers (F-015, F-016, F-018, F-019, F-021, F-024) without fabricating a new asset slot or mutating accepted M6 receipts. machine.rail_station remains explicitly rejected at M7."
+  },
+  "m7_work_packages": [
+    {
+      "id": "WP-M7-ART",
+      "role": "art",
+      "name": "M7 scoped art and animation production",
+      "write_set": ["assets/M7/"],
+      "depends_on": ["G-M6"],
+      "consumes_interfaces": ["IF-08", "IF-10"],
+      "decisions": ["D-33", "D-35"],
+      "deliverable_slots": 652,
+      "bundles": 117
+    },
+    {
+      "id": "WP-M7-AUDIO",
+      "role": "audio",
+      "name": "M7 scoped audio production",
+      "write_set": ["audio/M7/"],
+      "depends_on": ["G-M6"],
+      "consumes_interfaces": ["IF-08", "IF-10"],
+      "decisions": ["D-33", "D-35"],
+      "deliverable_slots": 84,
+      "bundles": 36
+    },
+    {
+      "id": "WP-M7-UX",
+      "role": "ux",
+      "name": "M7 scoped UX, localization and 12 inspector variants",
+      "write_set": ["presentation/M7/"],
+      "depends_on": ["G-M6"],
+      "consumes_interfaces": ["IF-08", "IF-10"],
+      "decisions": ["D-32", "D-43"],
+      "deliverable_slots": 24,
+      "bundles": 6,
+      "inspector_variants": 12
+    },
+    {
+      "id": "WP-F-014",
+      "role": "engineer",
+      "name": "Advanced construction kit",
+      "write_set": ["production/features/F-014/"],
+      "depends_on": ["G-M6", "WP-F-005", "WP-F-011"],
+      "consumes_interfaces": ["IF-01", "IF-02", "IF-05", "IF-06", "IF-08"],
+      "decisions": ["D-17", "D-18", "D-19"],
+      "owned_cases": ["M7-001", "M7-013", "M7-016", "M7-020", "RC-R-118"]
+    },
+    {
+      "id": "WP-F-015",
+      "role": "engineer",
+      "name": "Industrial research and specialization",
+      "write_set": ["production/features/F-015/"],
+      "depends_on": ["G-M6", "WP-F-007", "WP-F-010"],
+      "consumes_interfaces": ["IF-01", "IF-02", "IF-06", "IF-08"],
+      "decisions": ["D-07", "D-13", "D-36"],
+      "owned_cases": ["M7-002", "RC-R-159"]
+    },
+    {
+      "id": "WP-F-017",
+      "role": "engineer",
+      "name": "Advanced item logistics",
+      "write_set": ["production/features/F-017/"],
+      "depends_on": ["G-M6", "WP-F-007", "WP-F-009"],
+      "consumes_interfaces": ["IF-01", "IF-02", "IF-03", "IF-06", "IF-07"],
+      "decisions": ["D-04"],
+      "owned_cases": ["M7-004", "RC-R-102", "RC-R-125", "RC-R-157"]
+    },
+    {
+      "id": "WP-F-020",
+      "role": "engineer",
+      "name": "Multi-biome world",
+      "write_set": ["production/features/F-020/"],
+      "depends_on": ["G-M6", "WP-F-010", "WP-F-011"],
+      "consumes_interfaces": ["IF-01", "IF-05", "IF-06", "IF-07"],
+      "decisions": ["D-07", "D-08", "D-09"],
+      "owned_cases": ["M7-007", "M7-021", "RC-R-097", "RC-R-131"]
+    },
+    {
+      "id": "WP-F-016",
+      "role": "engineer",
+      "name": "Materials and specialized manufacturing",
+      "write_set": ["production/features/F-016/"],
+      "depends_on": ["G-M6", "WP-F-007", "WP-F-015"],
+      "consumes_interfaces": ["IF-01", "IF-02", "IF-03", "IF-04", "IF-06"],
+      "decisions": ["D-06", "D-07", "D-13", "D-36", "D-40", "D-43"],
+      "owned_cases": ["M7-003", "RC-R-157"]
+    },
+    {
+      "id": "WP-F-021",
+      "role": "engineer",
+      "name": "Surveying and ruins",
+      "write_set": ["production/features/F-021/"],
+      "depends_on": ["G-M6", "WP-F-015", "WP-F-020"],
+      "consumes_interfaces": ["IF-01", "IF-02", "IF-05", "IF-06"],
+      "decisions": ["D-07", "D-08", "D-09"],
+      "owned_cases": ["M7-008", "RC-R-167"]
+    },
+    {
+      "id": "WP-F-022",
+      "role": "engineer",
+      "name": "Fauna and local ecology",
+      "write_set": ["production/features/F-022/"],
+      "depends_on": ["G-M6", "WP-F-020", "WP-F-011"],
+      "consumes_interfaces": ["IF-01", "IF-05", "IF-06", "IF-07"],
+      "decisions": ["D-27", "D-28"],
+      "owned_cases": ["M7-009", "M7-017", "RC-R-110"]
+    },
+    {
+      "id": "WP-F-018",
+      "role": "engineer",
+      "name": "Advanced power",
+      "write_set": ["production/features/F-018/"],
+      "depends_on": ["G-M6", "WP-F-008", "WP-F-016"],
+      "consumes_interfaces": ["IF-01", "IF-02", "IF-04", "IF-06"],
+      "decisions": ["D-11"],
+      "owned_cases": ["M7-005", "RC-R-104", "RC-R-125", "RC-R-158"]
+    },
+    {
+      "id": "WP-F-019",
+      "role": "engineer",
+      "name": "Fluid and chemical processing",
+      "write_set": ["production/features/F-019/"],
+      "depends_on": ["G-M6", "WP-F-016", "WP-F-018"],
+      "consumes_interfaces": ["IF-01", "IF-02", "IF-03", "IF-04", "IF-06"],
+      "decisions": ["D-07", "D-13", "D-36", "D-40"],
+      "owned_cases": ["M7-006", "RC-R-125", "RC-R-158"]
+    },
+    {
+      "id": "WP-F-023",
+      "role": "engineer",
+      "name": "Weather and industrial hazards",
+      "write_set": ["production/features/F-023/"],
+      "depends_on": ["G-M6", "WP-F-019", "WP-F-020", "WP-F-022"],
+      "consumes_interfaces": ["IF-01", "IF-04", "IF-05", "IF-06", "IF-08"],
+      "decisions": ["D-27", "D-28", "D-29"],
+      "owned_cases": ["M7-010", "M7-015", "RC-R-110", "RC-R-166"]
+    },
+    {
+      "id": "WP-F-024",
+      "role": "engineer",
+      "name": "Road freight and cargo",
+      "write_set": ["production/features/F-024/"],
+      "depends_on": ["G-M6", "WP-F-014", "WP-F-016", "WP-F-020"],
+      "consumes_interfaces": ["IF-01", "IF-02", "IF-05", "IF-06", "IF-07"],
+      "decisions": ["D-24", "D-25"],
+      "owned_cases": ["M7-011", "M7-014", "RC-R-124", "RC-R-128"]
+    },
+    {
+      "id": "G-M7",
+      "role": "producer",
+      "name": "M7 integrated milestone gate",
+      "write_set": ["evidence/gates/M7/"],
+      "depends_on": [
+        "WP-M7-ART", "WP-M7-AUDIO", "WP-M7-UX",
+        "WP-F-014", "WP-F-015", "WP-F-016", "WP-F-017", "WP-F-018",
+        "WP-F-019", "WP-F-020", "WP-F-021", "WP-F-022", "WP-F-023", "WP-F-024"
+      ],
+      "earlier_owner_reruns": ["M7-019"],
+      "consumes_interfaces": ["IF-01", "IF-02", "IF-03", "IF-04", "IF-05", "IF-06", "IF-07", "IF-08", "IF-09", "IF-10"],
+      "decisions_locked": ["D-07", "D-13", "D-18", "D-24", "D-25", "D-27", "D-28", "D-29"],
+      "regression_decisions": ["D-32"],
+      "owned_cases": ["M7-012", "M7-018", "M7-022"],
+      "integrated_suites": ["M7-SYS-01", "M7-SYS-02", "M7-SYS-03", "M7-SYS-04"]
+    }
+  ]
+}
