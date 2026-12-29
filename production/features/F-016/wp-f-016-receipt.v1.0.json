@@ -1,0 +1,845 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-016",
+  "milestone": "M7",
+  "slice_id": "M7P-F-016-ALL",
+  "work_id": "WP-F-016-A",
+  "review_id": "WP-F-016-B",
+  "integration_id": "WP-F-016-C",
+  "status": "independently_reviewed",
+  "evidence_level": "runtime_verified_m7_feature",
+  "runtime_promotion_allowed": true,
+  "execution_baseline": "e37871bc3f7e12cf3c038d3c8ba01ae1337e1e2e",
+  "write_set": [
+    "production/features/F-016/"
+  ],
+  "review_write_set": [
+    "evidence/M7/WP-F-016/"
+  ],
+  "consumed_interfaces": [
+    "IF-01",
+    "IF-02",
+    "IF-03",
+    "IF-04",
+    "IF-06"
+  ],
+  "command_binding_protocol": {
+    "commands": [
+      "node production/features/F-016/verify-wp-f-016.mjs --verify-only"
+    ],
+    "input_hashes": {
+      "production/features/F-016/wf-adv-manufacturing-core/Cargo.toml": "77c69358945fb25dd5af15ba3d66b677ee9b35ce6e2c899055f2820b22f8d561",
+      "production/features/F-016/wf-adv-manufacturing-core/Cargo.lock": "b2e8cb6ba5be6b13a2ec145a9e7857dba593696d301252f21d4809b4e4b83a4e",
+      "production/features/F-016/wf-adv-manufacturing-core/src/lib.rs": "b3a44e9fc0be46ef1f55fac606d8923410d815becee41ff49c7865246de3fbd9",
+      "production/features/F-016/wf-adv-manufacturing-core/src/main.rs": "86a92a0c84897bff10d1939b0aaa49fe4de5ad928ba4979264e5e3cf28c29a7f",
+      "production/features/F-016/verify-wp-f-016.mjs": "5d76d2a4741a7fbe3e823345aaa2f6d98507c5a7b883203ff1b7ea271d7aad56"
+    },
+    "cli_report_sha256": "cfbb1f2c773fd724210fdb5feaa581c79e0f3d70fa8d1169bc1a11bd1cbaaed5"
+  },
+  "case_execution": {
+    "id": "M7-003",
+    "verdict": "PASS"
+  },
+  "required_local_cases": [
+    {
+      "id": "M7-003",
+      "verdict": "PASS"
+    },
+    {
+      "id": "RC-R-157",
+      "verdict": "PASS"
+    }
+  ],
+  "report": {
+    "crate_name": "wf-adv-manufacturing-core",
+    "m7_items_verified": 27,
+    "m7_recipes_verified": 22,
+    "m7_machines_verified": 12,
+    "bundle": {
+      "bundle_version": 1,
+      "milestone": "M7",
+      "items": {
+        "component.advanced_circuit": {
+          "id": "component.advanced_circuit",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.component.advanced_circuit"
+        },
+        "component.basic_circuit": {
+          "id": "component.basic_circuit",
+          "unit": "Item",
+          "scope": "M6",
+          "asset_ref": "asset.icon.component.basic_circuit"
+        },
+        "component.cable": {
+          "id": "component.cable",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.component.cable"
+        },
+        "component.gear": {
+          "id": "component.gear",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.component.gear"
+        },
+        "component.machine_frame": {
+          "id": "component.machine_frame",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.component.machine_frame"
+        },
+        "component.mechanical_parts": {
+          "id": "component.mechanical_parts",
+          "unit": "Item",
+          "scope": "M6",
+          "asset_ref": "asset.icon.component.mechanical_parts"
+        },
+        "component.motor": {
+          "id": "component.motor",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.component.motor"
+        },
+        "component.pipe": {
+          "id": "component.pipe",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.component.pipe"
+        },
+        "component.servo": {
+          "id": "component.servo",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.component.servo"
+        },
+        "component.wire": {
+          "id": "component.wire",
+          "unit": "Item",
+          "scope": "M6",
+          "asset_ref": "asset.icon.component.wire"
+        },
+        "material.aluminum_ingot": {
+          "id": "material.aluminum_ingot",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.material.aluminum_ingot"
+        },
+        "material.cement": {
+          "id": "material.cement",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.material.cement"
+        },
+        "material.concrete": {
+          "id": "material.concrete",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.material.concrete"
+        },
+        "material.copper_ingot": {
+          "id": "material.copper_ingot",
+          "unit": "Item",
+          "scope": "M6",
+          "asset_ref": "asset.icon.material.copper_ingot"
+        },
+        "material.glass": {
+          "id": "material.glass",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.material.glass"
+        },
+        "material.iron_ingot": {
+          "id": "material.iron_ingot",
+          "unit": "Item",
+          "scope": "M6",
+          "asset_ref": "asset.icon.material.iron_ingot"
+        },
+        "material.iron_plate": {
+          "id": "material.iron_plate",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.material.iron_plate"
+        },
+        "material.iron_rod": {
+          "id": "material.iron_rod",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.material.iron_rod"
+        },
+        "material.plank": {
+          "id": "material.plank",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.material.plank"
+        },
+        "material.plastic": {
+          "id": "material.plastic",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.material.plastic"
+        },
+        "material.rare_earth_concentrate": {
+          "id": "material.rare_earth_concentrate",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.material.rare_earth_concentrate"
+        },
+        "material.refinery_residue": {
+          "id": "material.refinery_residue",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.material.refinery_residue"
+        },
+        "material.rubber": {
+          "id": "material.rubber",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.material.rubber"
+        },
+        "material.steel_ingot": {
+          "id": "material.steel_ingot",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.material.steel_ingot"
+        },
+        "resource.bauxite": {
+          "id": "resource.bauxite",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.resource.bauxite"
+        },
+        "resource.biomass": {
+          "id": "resource.biomass",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.resource.biomass"
+        },
+        "resource.coal": {
+          "id": "resource.coal",
+          "unit": "Item",
+          "scope": "M6",
+          "asset_ref": "asset.icon.resource.coal"
+        },
+        "resource.copper_ore": {
+          "id": "resource.copper_ore",
+          "unit": "Item",
+          "scope": "M6",
+          "asset_ref": "asset.icon.resource.copper_ore"
+        },
+        "resource.crude_oil": {
+          "id": "resource.crude_oil",
+          "unit": "Liter",
+          "scope": "M7",
+          "asset_ref": "asset.icon.resource.crude_oil"
+        },
+        "resource.iron_ore": {
+          "id": "resource.iron_ore",
+          "unit": "Item",
+          "scope": "M6",
+          "asset_ref": "asset.icon.resource.iron_ore"
+        },
+        "resource.limestone": {
+          "id": "resource.limestone",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.resource.limestone"
+        },
+        "resource.rare_earth_ore": {
+          "id": "resource.rare_earth_ore",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.resource.rare_earth_ore"
+        },
+        "resource.scrap": {
+          "id": "resource.scrap",
+          "unit": "Item",
+          "scope": "M6",
+          "asset_ref": "asset.icon.resource.scrap"
+        },
+        "resource.silica": {
+          "id": "resource.silica",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.resource.silica"
+        },
+        "resource.stone": {
+          "id": "resource.stone",
+          "unit": "Item",
+          "scope": "M6",
+          "asset_ref": "asset.icon.resource.stone"
+        },
+        "resource.sulfur": {
+          "id": "resource.sulfur",
+          "unit": "Item",
+          "scope": "M7",
+          "asset_ref": "asset.icon.resource.sulfur"
+        },
+        "resource.water": {
+          "id": "resource.water",
+          "unit": "Liter",
+          "scope": "M7",
+          "asset_ref": "asset.icon.resource.water"
+        },
+        "resource.wood": {
+          "id": "resource.wood",
+          "unit": "Item",
+          "scope": "M6",
+          "asset_ref": "asset.icon.resource.wood"
+        }
+      },
+      "machines": {
+        "machine.alloy_furnace": {
+          "id": "machine.alloy_furnace",
+          "scope": "M7",
+          "tech_required": "technology.metallurgy",
+          "demand_kw": 8,
+          "output_capacity": 20,
+          "asset_ref": "asset.mesh.machine.alloy_furnace",
+          "build_cost": {
+            "component.mechanical_parts": 4,
+            "component.wire": 4,
+            "material.iron_plate": 8,
+            "material.iron_rod": 4
+          }
+        },
+        "machine.assembler": {
+          "id": "machine.assembler",
+          "scope": "M6",
+          "tech_required": "technology.starter",
+          "demand_kw": 4,
+          "output_capacity": 20,
+          "asset_ref": "asset.mesh.machine.assembler",
+          "build_cost": {
+            "component.wire": 4,
+            "material.iron_ingot": 8,
+            "resource.scrap": 4
+          }
+        },
+        "machine.chemical_plant": {
+          "id": "machine.chemical_plant",
+          "scope": "M7",
+          "tech_required": "technology.chemistry",
+          "demand_kw": 8,
+          "output_capacity": 20,
+          "asset_ref": "asset.mesh.machine.chemical_plant",
+          "build_cost": {
+            "component.basic_circuit": 2,
+            "component.machine_frame": 2,
+            "component.pipe": 4,
+            "material.steel_ingot": 8
+          }
+        },
+        "machine.concrete_mixer": {
+          "id": "machine.concrete_mixer",
+          "scope": "M7",
+          "tech_required": "technology.metallurgy",
+          "demand_kw": 3,
+          "output_capacity": 20,
+          "asset_ref": "asset.mesh.machine.concrete_mixer",
+          "build_cost": {
+            "component.mechanical_parts": 3,
+            "component.wire": 2,
+            "material.iron_plate": 6
+          }
+        },
+        "machine.deep_drill": {
+          "id": "machine.deep_drill",
+          "scope": "M7",
+          "tech_required": "technology.metallurgy",
+          "demand_kw": 8,
+          "output_capacity": 20,
+          "asset_ref": "asset.mesh.machine.deep_drill",
+          "build_cost": {
+            "component.machine_frame": 2,
+            "component.motor": 2,
+            "component.wire": 4,
+            "material.steel_ingot": 8
+          }
+        },
+        "machine.electric_furnace": {
+          "id": "machine.electric_furnace",
+          "scope": "M7",
+          "tech_required": "technology.metallurgy",
+          "demand_kw": 6,
+          "output_capacity": 20,
+          "asset_ref": "asset.mesh.machine.electric_furnace",
+          "build_cost": {
+            "component.mechanical_parts": 3,
+            "component.wire": 4,
+            "material.iron_plate": 4,
+            "material.steel_ingot": 6
+          }
+        },
+        "machine.kiln": {
+          "id": "machine.kiln",
+          "scope": "M7",
+          "tech_required": "technology.metallurgy",
+          "demand_kw": 6,
+          "output_capacity": 20,
+          "asset_ref": "asset.mesh.machine.kiln",
+          "build_cost": {
+            "component.mechanical_parts": 3,
+            "component.wire": 2,
+            "material.iron_plate": 6,
+            "resource.stone": 12
+          }
+        },
+        "machine.lathe": {
+          "id": "machine.lathe",
+          "scope": "M7",
+          "tech_required": "technology.fabrication",
+          "demand_kw": 4,
+          "output_capacity": 20,
+          "asset_ref": "asset.mesh.machine.lathe",
+          "build_cost": {
+            "component.mechanical_parts": 3,
+            "component.wire": 2,
+            "material.iron_ingot": 8
+          }
+        },
+        "machine.precision_assembler": {
+          "id": "machine.precision_assembler",
+          "scope": "M7",
+          "tech_required": "technology.precision",
+          "demand_kw": 10,
+          "output_capacity": 20,
+          "asset_ref": "asset.mesh.machine.precision_assembler",
+          "build_cost": {
+            "component.basic_circuit": 4,
+            "component.machine_frame": 3,
+            "component.motor": 2,
+            "material.plastic": 4,
+            "material.steel_ingot": 8
+          }
+        },
+        "machine.press": {
+          "id": "machine.press",
+          "scope": "M7",
+          "tech_required": "technology.fabrication",
+          "demand_kw": 5,
+          "output_capacity": 20,
+          "asset_ref": "asset.mesh.machine.press",
+          "build_cost": {
+            "component.mechanical_parts": 3,
+            "component.wire": 2,
+            "material.iron_ingot": 8
+          }
+        },
+        "machine.quarry": {
+          "id": "machine.quarry",
+          "scope": "M7",
+          "tech_required": "technology.metallurgy",
+          "demand_kw": 8,
+          "output_capacity": 20,
+          "asset_ref": "asset.mesh.machine.quarry",
+          "build_cost": {
+            "component.machine_frame": 2,
+            "component.motor": 2,
+            "component.wire": 4,
+            "material.steel_ingot": 8
+          }
+        },
+        "machine.refinery": {
+          "id": "machine.refinery",
+          "scope": "M7",
+          "tech_required": "technology.chemistry",
+          "demand_kw": 10,
+          "output_capacity": 20,
+          "asset_ref": "asset.mesh.machine.refinery",
+          "build_cost": {
+            "component.basic_circuit": 2,
+            "component.machine_frame": 4,
+            "component.motor": 2,
+            "component.pipe": 6,
+            "material.steel_ingot": 12
+          }
+        },
+        "machine.sawmill": {
+          "id": "machine.sawmill",
+          "scope": "M7",
+          "tech_required": "technology.fabrication",
+          "demand_kw": 3,
+          "output_capacity": 20,
+          "asset_ref": "asset.mesh.machine.sawmill",
+          "build_cost": {
+            "component.mechanical_parts": 2,
+            "material.iron_ingot": 4,
+            "resource.wood": 8
+          }
+        }
+      },
+      "recipes": {
+        "recipe.advanced_circuit": {
+          "id": "recipe.advanced_circuit",
+          "scope": "M7",
+          "station": "machine.precision_assembler",
+          "tech_required": "technology.precision",
+          "duration_s": 20,
+          "inputs": {
+            "component.basic_circuit": 2,
+            "material.glass": 1,
+            "material.plastic": 2,
+            "material.rare_earth_concentrate": 1
+          },
+          "outputs": {
+            "component.advanced_circuit": 1
+          }
+        },
+        "recipe.aluminum_ingot": {
+          "id": "recipe.aluminum_ingot",
+          "scope": "M7",
+          "station": "machine.electric_furnace",
+          "tech_required": "technology.precision",
+          "duration_s": 30,
+          "inputs": {
+            "resource.bauxite": 4,
+            "resource.coal": 1
+          },
+          "outputs": {
+            "material.aluminum_ingot": 2
+          }
+        },
+        "recipe.cable": {
+          "id": "recipe.cable",
+          "scope": "M7",
+          "station": "machine.assembler",
+          "tech_required": "technology.chemistry",
+          "duration_s": 8,
+          "inputs": {
+            "component.wire": 4,
+            "material.rubber": 1
+          },
+          "outputs": {
+            "component.cable": 4
+          }
+        },
+        "recipe.cement": {
+          "id": "recipe.cement",
+          "scope": "M7",
+          "station": "machine.kiln",
+          "tech_required": "technology.metallurgy",
+          "duration_s": 24,
+          "inputs": {
+            "resource.limestone": 4
+          },
+          "outputs": {
+            "material.cement": 3
+          }
+        },
+        "recipe.concrete": {
+          "id": "recipe.concrete",
+          "scope": "M7",
+          "station": "machine.concrete_mixer",
+          "tech_required": "technology.metallurgy",
+          "duration_s": 15,
+          "inputs": {
+            "material.cement": 1,
+            "resource.stone": 3,
+            "resource.water": 2
+          },
+          "outputs": {
+            "material.concrete": 4
+          }
+        },
+        "recipe.copper_ingot_electric": {
+          "id": "recipe.copper_ingot_electric",
+          "scope": "M7",
+          "station": "machine.electric_furnace",
+          "tech_required": "technology.metallurgy",
+          "duration_s": 15,
+          "inputs": {
+            "resource.copper_ore": 4
+          },
+          "outputs": {
+            "material.copper_ingot": 4
+          }
+        },
+        "recipe.gear": {
+          "id": "recipe.gear",
+          "scope": "M7",
+          "station": "machine.lathe",
+          "tech_required": "technology.fabrication",
+          "duration_s": 8,
+          "inputs": {
+            "material.iron_plate": 1,
+            "material.iron_rod": 2
+          },
+          "outputs": {
+            "component.gear": 1
+          }
+        },
+        "recipe.glass": {
+          "id": "recipe.glass",
+          "scope": "M7",
+          "station": "machine.kiln",
+          "tech_required": "technology.metallurgy",
+          "duration_s": 24,
+          "inputs": {
+            "resource.silica": 4
+          },
+          "outputs": {
+            "material.glass": 4
+          }
+        },
+        "recipe.iron_ingot_electric": {
+          "id": "recipe.iron_ingot_electric",
+          "scope": "M7",
+          "station": "machine.electric_furnace",
+          "tech_required": "technology.metallurgy",
+          "duration_s": 15,
+          "inputs": {
+            "resource.iron_ore": 4
+          },
+          "outputs": {
+            "material.iron_ingot": 4
+          }
+        },
+        "recipe.iron_plate": {
+          "id": "recipe.iron_plate",
+          "scope": "M7",
+          "station": "machine.press",
+          "tech_required": "technology.fabrication",
+          "duration_s": 6,
+          "inputs": {
+            "material.iron_ingot": 2
+          },
+          "outputs": {
+            "material.iron_plate": 2
+          }
+        },
+        "recipe.iron_rod": {
+          "id": "recipe.iron_rod",
+          "scope": "M7",
+          "station": "machine.lathe",
+          "tech_required": "technology.fabrication",
+          "duration_s": 6,
+          "inputs": {
+            "material.iron_ingot": 1
+          },
+          "outputs": {
+            "material.iron_rod": 2
+          }
+        },
+        "recipe.machine_frame": {
+          "id": "recipe.machine_frame",
+          "scope": "M7",
+          "station": "machine.assembler",
+          "tech_required": "technology.fabrication",
+          "duration_s": 10,
+          "inputs": {
+            "component.mechanical_parts": 2,
+            "material.iron_plate": 4
+          },
+          "outputs": {
+            "component.machine_frame": 1
+          }
+        },
+        "recipe.mechanical_parts_advanced": {
+          "id": "recipe.mechanical_parts_advanced",
+          "scope": "M7",
+          "station": "machine.assembler",
+          "tech_required": "technology.fabrication",
+          "duration_s": 8,
+          "inputs": {
+            "material.iron_plate": 1,
+            "material.iron_rod": 1
+          },
+          "outputs": {
+            "component.mechanical_parts": 2
+          }
+        },
+        "recipe.motor": {
+          "id": "recipe.motor",
+          "scope": "M7",
+          "station": "machine.assembler",
+          "tech_required": "technology.metallurgy",
+          "duration_s": 12,
+          "inputs": {
+            "component.gear": 1,
+            "component.wire": 4,
+            "material.steel_ingot": 2
+          },
+          "outputs": {
+            "component.motor": 1
+          }
+        },
+        "recipe.pipe": {
+          "id": "recipe.pipe",
+          "scope": "M7",
+          "station": "machine.press",
+          "tech_required": "technology.metallurgy",
+          "duration_s": 8,
+          "inputs": {
+            "material.steel_ingot": 2
+          },
+          "outputs": {
+            "component.pipe": 3
+          }
+        },
+        "recipe.plank": {
+          "id": "recipe.plank",
+          "scope": "M7",
+          "station": "machine.sawmill",
+          "tech_required": "technology.fabrication",
+          "duration_s": 8,
+          "inputs": {
+            "resource.wood": 2
+          },
+          "outputs": {
+            "material.plank": 4
+          }
+        },
+        "recipe.plastic": {
+          "id": "recipe.plastic",
+          "scope": "M7",
+          "station": "machine.refinery",
+          "tech_required": "technology.chemistry",
+          "duration_s": 25,
+          "inputs": {
+            "resource.crude_oil": 6
+          },
+          "outputs": {
+            "material.plastic": 4,
+            "material.refinery_residue": 1
+          }
+        },
+        "recipe.rare_earth_concentrate": {
+          "id": "recipe.rare_earth_concentrate",
+          "scope": "M7",
+          "station": "machine.chemical_plant",
+          "tech_required": "technology.precision",
+          "duration_s": 30,
+          "inputs": {
+            "resource.rare_earth_ore": 4,
+            "resource.water": 2
+          },
+          "outputs": {
+            "material.rare_earth_concentrate": 2,
+            "material.refinery_residue": 1
+          }
+        },
+        "recipe.residue_reprocess": {
+          "id": "recipe.residue_reprocess",
+          "scope": "M7",
+          "station": "machine.chemical_plant",
+          "tech_required": "technology.chemistry",
+          "duration_s": 30,
+          "inputs": {
+            "material.refinery_residue": 4,
+            "resource.biomass": 2
+          },
+          "outputs": {
+            "material.plastic": 1
+          }
+        },
+        "recipe.rubber": {
+          "id": "recipe.rubber",
+          "scope": "M7",
+          "station": "machine.chemical_plant",
+          "tech_required": "technology.chemistry",
+          "duration_s": 25,
+          "inputs": {
+            "resource.biomass": 2,
+            "resource.crude_oil": 3,
+            "resource.sulfur": 1
+          },
+          "outputs": {
+            "material.refinery_residue": 1,
+            "material.rubber": 3
+          }
+        },
+        "recipe.servo": {
+          "id": "recipe.servo",
+          "scope": "M7",
+          "station": "machine.precision_assembler",
+          "tech_required": "technology.precision",
+          "duration_s": 20,
+          "inputs": {
+            "component.advanced_circuit": 1,
+            "component.motor": 1,
+            "material.aluminum_ingot": 2
+          },
+          "outputs": {
+            "component.servo": 1
+          }
+        },
+        "recipe.steel_ingot": {
+          "id": "recipe.steel_ingot",
+          "scope": "M7",
+          "station": "machine.alloy_furnace",
+          "tech_required": "technology.metallurgy",
+          "duration_s": 30,
+          "inputs": {
+            "material.iron_ingot": 4,
+            "resource.coal": 2
+          },
+          "outputs": {
+            "material.steel_ingot": 4
+          }
+        }
+      },
+      "tech_prereqs": {
+        "technology.chemistry": [
+          "technology.fluids"
+        ],
+        "technology.fabrication": [
+          "technology.starter"
+        ],
+        "technology.fluids": [
+          "technology.metallurgy",
+          "technology.grid"
+        ],
+        "technology.freight": [
+          "technology.metallurgy",
+          "technology.survey"
+        ],
+        "technology.grid": [
+          "technology.metallurgy"
+        ],
+        "technology.metallurgy": [
+          "technology.fabrication"
+        ],
+        "technology.precision": [
+          "technology.chemistry",
+          "technology.grid"
+        ],
+        "technology.starter": [],
+        "technology.survey": [
+          "technology.starter"
+        ]
+      }
+    },
+    "m7_003": {
+      "all_22_recipe_durations_exact": true,
+      "bundle_canonical_sha256": "596420827568e52bdaf8ea816151122a9c8d1b530abcfd45777f124a4c57bb02",
+      "corrupt_snapshot_rejected": true,
+      "double_build_hash_identical": true,
+      "malformed_mutations_rejected": 7,
+      "residue_held_live": 1,
+      "residue_produced": 5,
+      "residue_reprocessed": 4,
+      "save_reload_hash_match": true,
+      "v1_to_v2_migration_ok": true,
+      "zero_hidden_residue_deletion": true
+    },
+    "rc_r_157": {
+      "empty_req_and_idem_conflict_rejected": true,
+      "insufficient_inputs_atomic": true,
+      "interrupted_cancel_restored_inputs": true,
+      "m9_scope_rejected": true,
+      "missing_tech_rejected": true,
+      "no_power_rejected": true,
+      "output_buffer_backpressure_verified": true,
+      "unauthorized_cancel_rejected": true,
+      "wrong_station_rejected": true
+    },
+    "final_canonical_sha256": "099eae97b914bb82d725bd82b717c14efbd89e2a350613f83af5280d09c4e305"
+  },
+  "independent_review": {
+    "verdict": "independently_reviewed",
+    "reviewer_conversation_id": "8effd417-70a0-429f-9db4-cfdacc326597",
+    "review_receipt": "evidence/M7/WP-F-016/review-receipt.v1.0.json"
+  },
+  "negative_controls_verified": 8
+}

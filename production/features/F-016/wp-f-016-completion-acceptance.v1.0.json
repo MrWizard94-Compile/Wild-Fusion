@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-016",
+  "milestone": "M7",
+  "role": "M7 Materials and Specialized Manufacturing (M7-003, RC-R-157)",
+  "status": "accepted",
+  "receipt_path": "production/features/F-016/wp-f-016-receipt.v1.0.json",
+  "receipt_sha256": "dabebfa54a7e2a8eaa396db73997b0a1dc18205a6c1f398752382f2c0ec93393",
+  "review_receipt_path": "evidence/M7/WP-F-016/review-receipt.v1.0.json",
+  "review_receipt_sha256": "cc79de9ba0acc7f125359964d491b9bb8eddc6a1fcc343109f87ae7df1df7b52",
+  "reviewer_conversation_id": "8effd417-70a0-429f-9db4-cfdacc326597",
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "timestamp_utc": "2026-12-29T14:43:18.279Z"
+}

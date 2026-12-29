@@ -1,0 +1,18 @@
+{
+  "tool": "verify-wp-f-016.mjs",
+  "status": "PASS",
+  "mode": "verify_only",
+  "receipt_sha256": "199b9fbc4c4fa845aec4a9fc8dc26a18da8fb752a5e671098d4e9cd6e8f2dc0c",
+  "negative_controls_passed": 8,
+  "adapter_summary": {
+    "work_package": "WP-F-016",
+    "slice_id": "M7P-F-016-ALL",
+    "status": "self_tested_candidate",
+    "verified_reviewer": null,
+    "input_hashes_checked": 5,
+    "mandatory_cases_verified": [
+      "M7-003",
+      "RC-R-157"
+    ]
+  }
+}

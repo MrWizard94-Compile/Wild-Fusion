@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-F-016",
+  "milestone": "M7",
+  "slice_id": "M7P-F-016-ALL",
+  "review_id": "WP-F-016-B",
+  "integration_id": "WP-F-016-C",
+  "reviewer_conversation_id": "8effd417-70a0-429f-9db4-cfdacc326597",
+  "verdict": "independently_reviewed",
+  "timestamp_utc": "2026-12-29T14:42:45.233Z",
+  "pre_bind_receipt_sha256": "199b9fbc4c4fa845aec4a9fc8dc26a18da8fb752a5e671098d4e9cd6e8f2dc0c",
+  "raw_verifier_output_file": "evidence/M7/WP-F-016/verifier-output.json",
+  "raw_verifier_output_sha256": "212aba0f150620d9764eec3bfe5f77eafc882464e21ea8023d5a7f738f48e4f1",
+  "summary": "Independent v2 audit PASSED with zero critical or major defects across all 27 M7 items, 22 M7 recipes, 12 M7 machines + M6 assembler live cross-checked against industrial-catalog.v0.1.json, live station_outputs backpressure, checked arithmetic, residue conservation, strict load_snapshot validation, and unconditional predecessor checks.",
+  "verbatim_reviewer_report": "VERDICT: PASS — Independent read-only re-audit (v2) of WP-F-016 found zero critical or major defects."
+}
