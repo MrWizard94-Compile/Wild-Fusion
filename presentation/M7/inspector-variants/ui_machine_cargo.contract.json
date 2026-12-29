@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "variant_id": "ui.machine.cargo",
+  "work_packet": "M7-INSPECTOR-12-A",
+  "review_packet": "M7-INSPECTOR-12-B",
+  "integration_packet": "M7-INSPECTOR-12-C",
+  "asset_parent": "asset.ui.machine_inspector",
+  "asset_transfer": false,
+  "m7_machine_ids": [
+    "machine.freight_depot"
+  ],
+  "earlier_regression_instances": [],
+  "later_excluded_instances": [
+    "machine.rail_station"
+  ],
+  "rendered_fields": "Authorized cargo manifest and capacity, docked vehicle/station, load/unload, route",
+  "exercised_fault_states": "not_docked, full, insufficient_cargo, denied, pending_handoff",
+  "excluded_rejection_code": "403 M9_OUT_OF_SCOPE_REJECTED",
+  "excluded_scope_guard_results": [
+    {
+      "machine_id": "machine.rail_station",
+      "allowed": false,
+      "code": "403 M9_OUT_OF_SCOPE_REJECTED"
+    }
+  ],
+  "provider_integration_controls": [
+    "M7P-F-024-032-C",
+    "M7P-F-024-033-C"
+  ],
+  "m7_cases": [
+    "M7-011"
+  ],
+  "scoped_machine_count": 1,
+  "states_verified": [
+    "machines",
+    "fields",
+    "fault_or_blocked",
+    "authorized",
+    "denied",
+    "scope_guard"
+  ],
+  "html": "presentation/M7/inspector-variants/ui_machine_cargo.html",
+  "capture_png": "presentation/M7/inspector-variants/ui_machine_cargo.png",
+  "capture_sha256": "ca0e4418195cfcbe5b5251ad10ac38a3921eefd674f616bc0f280110be6b539e",
+  "audit": {
+    "overflowCount": 0,
+    "focusableCount": 4
+  }
+}

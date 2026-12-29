@@ -1,0 +1,1002 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-M7-UX",
+  "milestone": "M7",
+  "decisions": [
+    "D-32",
+    "D-43"
+  ],
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "human_accessibility_feedback_available": false,
+  "note_human_disclosure": "Automated WCAG-AAA, DOM overflow, keyboard focus, pseudo-locale 150%, and visual PNG checks verified; zero human accessibility test participants tested (honest D-32 disclosure preserved).",
+  "wcag_tokens": {
+    "bg_panel": "#0F1519",
+    "bg_card": "#161F25",
+    "fg_primary": "#F4F2EB",
+    "fg_muted": "#D5D0C3",
+    "ok_bg": "#0E4429",
+    "ok_fg": "#FFFFFF",
+    "warn_bg": "#593300",
+    "warn_fg": "#FFFFFF",
+    "fault_bg": "#7A0D0D",
+    "fault_fg": "#FFFFFF",
+    "info_bg": "#0E3559",
+    "info_fg": "#FFFFFF",
+    "accent_border": "#E0BE7D"
+  },
+  "total_screen_bundles": 6,
+  "total_deliverable_slots": 24,
+  "total_inspector_variants": 12,
+  "wcag_aaa_contrast_ratios": {
+    "primary_on_panel": 16.42,
+    "primary_on_card": 14.92,
+    "muted_on_panel": 11.95,
+    "ok_badge": 11.18,
+    "warn_badge": 11.06,
+    "fault_badge": 11.11,
+    "info_badge": 12.56,
+    "caption_bar": 20.08
+  },
+  "deliverable_slot_bindings": [
+    {
+      "slot_id": "asset.ui.blueprints.deliverable.01",
+      "bundle_id": "asset.ui.blueprints",
+      "description": "editable layout and icons",
+      "path": "presentation/M7/sources/ui_blueprints.source.html",
+      "sha256": "f263fc1b2a437cf540cd388325423718f50631cb2ff695171be4bd3c2d0942fb"
+    },
+    {
+      "slot_id": "asset.ui.blueprints.deliverable.02",
+      "bundle_id": "asset.ui.blueprints",
+      "description": "runtime layout",
+      "path": "presentation/M7/runtime/ui_blueprints.layout.json",
+      "sha256": "cf3920d0a88feddc2d3a95d7bbbd36ff86743d0ab5f20da33633e6430c73a567"
+    },
+    {
+      "slot_id": "asset.ui.blueprints.deliverable.03",
+      "bundle_id": "asset.ui.blueprints",
+      "description": "focus/localization map",
+      "path": "presentation/M7/localization/ui_blueprints.l10n.json",
+      "sha256": "2691e5a0efbf20d781f34b27d94a79ec3a6a159e74417bb1e828901b07d99a32"
+    },
+    {
+      "slot_id": "asset.ui.blueprints.deliverable.04",
+      "bundle_id": "asset.ui.blueprints",
+      "description": "all-state captures",
+      "path": "presentation/M7/captures/ui_blueprints_100_en.png",
+      "sha256": "40b6b7707dd1a57a3b66250d910ad6a65374ed041b1543f51fb963541148677a"
+    },
+    {
+      "slot_id": "asset.ui.logistics_overlay.deliverable.01",
+      "bundle_id": "asset.ui.logistics_overlay",
+      "description": "editable layout and icons",
+      "path": "presentation/M7/sources/ui_logistics_overlay.source.html",
+      "sha256": "48f390aeba465c028f39f4c743ed5497bbfbb05c4c7382121920e88d75543991"
+    },
+    {
+      "slot_id": "asset.ui.logistics_overlay.deliverable.02",
+      "bundle_id": "asset.ui.logistics_overlay",
+      "description": "runtime layout",
+      "path": "presentation/M7/runtime/ui_logistics_overlay.layout.json",
+      "sha256": "ab2bc31642d0f935fe88a420d6a026abe037e5fe7bc48b747b895d54f4192048"
+    },
+    {
+      "slot_id": "asset.ui.logistics_overlay.deliverable.03",
+      "bundle_id": "asset.ui.logistics_overlay",
+      "description": "focus/localization map",
+      "path": "presentation/M7/localization/ui_logistics_overlay.l10n.json",
+      "sha256": "456ed421f941e04901876235d240b04293be2085d270766340d6bc88fe85c41d"
+    },
+    {
+      "slot_id": "asset.ui.logistics_overlay.deliverable.04",
+      "bundle_id": "asset.ui.logistics_overlay",
+      "description": "all-state captures",
+      "path": "presentation/M7/captures/ui_logistics_overlay_100_en.png",
+      "sha256": "276f916ff9d174f8464ab0d878bf0bd962dbc40d9dbf62a5e97e3458d7d4c2d1"
+    },
+    {
+      "slot_id": "asset.ui.map.deliverable.01",
+      "bundle_id": "asset.ui.map",
+      "description": "editable layout and icons",
+      "path": "presentation/M7/sources/ui_map.source.html",
+      "sha256": "4b9e2f49f8641abb5033ec4b82cc1ca21d9d6cbf6320c1ff7facc8d914261463"
+    },
+    {
+      "slot_id": "asset.ui.map.deliverable.02",
+      "bundle_id": "asset.ui.map",
+      "description": "runtime layout",
+      "path": "presentation/M7/runtime/ui_map.layout.json",
+      "sha256": "e339d8aa0684885af835bd3f5a49f38eb0c975a8bb1d1de5009113773de65d57"
+    },
+    {
+      "slot_id": "asset.ui.map.deliverable.03",
+      "bundle_id": "asset.ui.map",
+      "description": "focus/localization map",
+      "path": "presentation/M7/localization/ui_map.l10n.json",
+      "sha256": "6393b830939b99c7a78dc3e7c1791e9e74de860ecdac5ae2b603ae1e3c2e2750"
+    },
+    {
+      "slot_id": "asset.ui.map.deliverable.04",
+      "bundle_id": "asset.ui.map",
+      "description": "all-state captures",
+      "path": "presentation/M7/captures/ui_map_100_en.png",
+      "sha256": "51811099c31aee8c91d5ee893fea38bfef613beef80c38e9245d460b5d55b68a"
+    },
+    {
+      "slot_id": "asset.ui.research.deliverable.01",
+      "bundle_id": "asset.ui.research",
+      "description": "editable layout and icons",
+      "path": "presentation/M7/sources/ui_research.source.html",
+      "sha256": "0c372f7db070996982133125bc545c70bfd1bf8e6238744069f6d36dd932799d"
+    },
+    {
+      "slot_id": "asset.ui.research.deliverable.02",
+      "bundle_id": "asset.ui.research",
+      "description": "runtime layout",
+      "path": "presentation/M7/runtime/ui_research.layout.json",
+      "sha256": "a2a44bc2c090d3e4fcc4e98258f519bae5b848c1f9ba69e2ea4960f313c660fd"
+    },
+    {
+      "slot_id": "asset.ui.research.deliverable.03",
+      "bundle_id": "asset.ui.research",
+      "description": "focus/localization map",
+      "path": "presentation/M7/localization/ui_research.l10n.json",
+      "sha256": "702236c013d19b3cc0b6922de3b06adc9ccb71dddebcac55240ced1afe579c54"
+    },
+    {
+      "slot_id": "asset.ui.research.deliverable.04",
+      "bundle_id": "asset.ui.research",
+      "description": "all-state captures",
+      "path": "presentation/M7/captures/ui_research_100_en.png",
+      "sha256": "59a333946ba75d8b18f04e20b914f95885a6856ed9b86784e72bbbca99d4ab2a"
+    },
+    {
+      "slot_id": "asset.ui.cargo.deliverable.01",
+      "bundle_id": "asset.ui.cargo",
+      "description": "editable layout and icons",
+      "path": "presentation/M7/sources/ui_cargo.source.html",
+      "sha256": "b8f7b880654025ef8eaaaad2f0f3470ed0e42add85c0ce5274f7a4fc82b5b13a"
+    },
+    {
+      "slot_id": "asset.ui.cargo.deliverable.02",
+      "bundle_id": "asset.ui.cargo",
+      "description": "runtime layout",
+      "path": "presentation/M7/runtime/ui_cargo.layout.json",
+      "sha256": "086f32680aee5daf4259c6dfb6ad72a113c57778502285ee6efb5f14966165bc"
+    },
+    {
+      "slot_id": "asset.ui.cargo.deliverable.03",
+      "bundle_id": "asset.ui.cargo",
+      "description": "focus/localization map",
+      "path": "presentation/M7/localization/ui_cargo.l10n.json",
+      "sha256": "83689b4cc79345dde338a04c7e0b5c74dd213b10dda5f199a18150f479a58319"
+    },
+    {
+      "slot_id": "asset.ui.cargo.deliverable.04",
+      "bundle_id": "asset.ui.cargo",
+      "description": "all-state captures",
+      "path": "presentation/M7/captures/ui_cargo_100_en.png",
+      "sha256": "9bbe8a9fdffb2818b5b8dc32d96d0bbe346b8b7857de80da520193c416cf56e3"
+    },
+    {
+      "slot_id": "asset.ui.return_summary.deliverable.01",
+      "bundle_id": "asset.ui.return_summary",
+      "description": "editable layout and icons",
+      "path": "presentation/M7/sources/ui_return_summary.source.html",
+      "sha256": "26b72e92d168a1e0b9fdcf729308e4b52952cb7eaa930f61bdd0d8b358d88a01"
+    },
+    {
+      "slot_id": "asset.ui.return_summary.deliverable.02",
+      "bundle_id": "asset.ui.return_summary",
+      "description": "runtime layout",
+      "path": "presentation/M7/runtime/ui_return_summary.layout.json",
+      "sha256": "b2b6066803bc6391262fb289cbb81457ec03cbbb535095ccf1c7cb51c81346bd"
+    },
+    {
+      "slot_id": "asset.ui.return_summary.deliverable.03",
+      "bundle_id": "asset.ui.return_summary",
+      "description": "focus/localization map",
+      "path": "presentation/M7/localization/ui_return_summary.l10n.json",
+      "sha256": "d40183550f6b7ee6831ecda8578093d02df8301dd57414b5c793708dd0a82a8a"
+    },
+    {
+      "slot_id": "asset.ui.return_summary.deliverable.04",
+      "bundle_id": "asset.ui.return_summary",
+      "description": "all-state captures",
+      "path": "presentation/M7/captures/ui_return_summary_100_en.png",
+      "sha256": "0d556561396a78ee0e0b66a29868a63aef5fd50800ece75bb876b725d33a638e"
+    }
+  ],
+  "screens": [
+    {
+      "screen_id": "ui.blueprints",
+      "bundle_id": "asset.ui.blueprints",
+      "feature": "F-014",
+      "states_covered": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "source_html": "presentation/M7/sources/ui_blueprints.source.html",
+      "source_html_sha256": "f263fc1b2a437cf540cd388325423718f50631cb2ff695171be4bd3c2d0942fb",
+      "source_150_qps_html": "presentation/M7/sources/ui_blueprints_150_qps.html",
+      "source_150_qps_sha256": "5450c58780b2be1cace1ab83f54721d879399f9f28152bf8ab03692f1206acd2",
+      "runtime_layout": "presentation/M7/runtime/ui_blueprints.layout.json",
+      "l10n_map": "presentation/M7/localization/ui_blueprints.l10n.json",
+      "capture_100_png": "presentation/M7/captures/ui_blueprints_100_en.png",
+      "capture_100_sha256": "40b6b7707dd1a57a3b66250d910ad6a65374ed041b1543f51fb963541148677a",
+      "audit_100": {
+        "overflowCount": 0,
+        "focusableCount": 5
+      },
+      "capture_150_qps_png": "presentation/M7/captures/ui_blueprints_150_qps.png",
+      "capture_150_qps_sha256": "e7979d7d2ad8b1cedd031cc9e9fb3530279d9b2a21e447cfe0105e77641f46e8",
+      "audit_150_qps": {
+        "overflowCount": 0,
+        "focusableCount": 5
+      },
+      "capture_100_rgb_sha256": "bc49b98126d25a43bc0ed574a64894fa2da2e16af8bad08894b099769595cde4",
+      "capture_150_qps_rgb_sha256": "40174b25932bfdcf353b7b23e404beac8fae37a265498bb2e36e16f4076e3fa4"
+    },
+    {
+      "screen_id": "ui.logistics_overlay",
+      "bundle_id": "asset.ui.logistics_overlay",
+      "feature": "F-017",
+      "states_covered": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "source_html": "presentation/M7/sources/ui_logistics_overlay.source.html",
+      "source_html_sha256": "48f390aeba465c028f39f4c743ed5497bbfbb05c4c7382121920e88d75543991",
+      "source_150_qps_html": "presentation/M7/sources/ui_logistics_overlay_150_qps.html",
+      "source_150_qps_sha256": "d7ecb5282566921185f56d5f3ba77dacdaeb579c3aa4ca61a10e294fcb8917a5",
+      "runtime_layout": "presentation/M7/runtime/ui_logistics_overlay.layout.json",
+      "l10n_map": "presentation/M7/localization/ui_logistics_overlay.l10n.json",
+      "capture_100_png": "presentation/M7/captures/ui_logistics_overlay_100_en.png",
+      "capture_100_sha256": "276f916ff9d174f8464ab0d878bf0bd962dbc40d9dbf62a5e97e3458d7d4c2d1",
+      "audit_100": {
+        "overflowCount": 0,
+        "focusableCount": 5
+      },
+      "capture_150_qps_png": "presentation/M7/captures/ui_logistics_overlay_150_qps.png",
+      "capture_150_qps_sha256": "4f72d37f0a6c26eba9d05bb9456ccd9aa78638cfcc2f4a555f2dd813c2b8e92b",
+      "audit_150_qps": {
+        "overflowCount": 0,
+        "focusableCount": 5
+      },
+      "capture_100_rgb_sha256": "c9ea2033fdb1ae9d7b87d47387d5692e7a2e8c51d0887fc7c48a2cca6c3ba52b",
+      "capture_150_qps_rgb_sha256": "53fa33df7d4a4932a765242ac17e0dd1f9782f7b59e57516da76024680c37cfb"
+    },
+    {
+      "screen_id": "ui.map",
+      "bundle_id": "asset.ui.map",
+      "feature": "F-021",
+      "states_covered": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "source_html": "presentation/M7/sources/ui_map.source.html",
+      "source_html_sha256": "4b9e2f49f8641abb5033ec4b82cc1ca21d9d6cbf6320c1ff7facc8d914261463",
+      "source_150_qps_html": "presentation/M7/sources/ui_map_150_qps.html",
+      "source_150_qps_sha256": "96f7c31f27528accfd0ab02bf5fe2d618d4ccdc1e3cb307a11d2b874950021fa",
+      "runtime_layout": "presentation/M7/runtime/ui_map.layout.json",
+      "l10n_map": "presentation/M7/localization/ui_map.l10n.json",
+      "capture_100_png": "presentation/M7/captures/ui_map_100_en.png",
+      "capture_100_sha256": "51811099c31aee8c91d5ee893fea38bfef613beef80c38e9245d460b5d55b68a",
+      "audit_100": {
+        "overflowCount": 0,
+        "focusableCount": 5
+      },
+      "capture_150_qps_png": "presentation/M7/captures/ui_map_150_qps.png",
+      "capture_150_qps_sha256": "b706b35ee60f687232115233a86263fa6b7d08d70241d63b1a638ad413b6a247",
+      "audit_150_qps": {
+        "overflowCount": 0,
+        "focusableCount": 5
+      },
+      "capture_100_rgb_sha256": "2d3dbe7212571e7b179fb208e8cc9d9ce18741d98157a66debe7b34e9b514c34",
+      "capture_150_qps_rgb_sha256": "e4c1c15de31fe5e9a3ed24d9ff256df2c7a0a4938914d1ac2679bad5318d5547"
+    },
+    {
+      "screen_id": "ui.research",
+      "bundle_id": "asset.ui.research",
+      "feature": "F-015",
+      "states_covered": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "source_html": "presentation/M7/sources/ui_research.source.html",
+      "source_html_sha256": "0c372f7db070996982133125bc545c70bfd1bf8e6238744069f6d36dd932799d",
+      "source_150_qps_html": "presentation/M7/sources/ui_research_150_qps.html",
+      "source_150_qps_sha256": "2c04bb16bf5ea4b49817fef881b0d2e38ff6831beb030bddf8ba5439529962b9",
+      "runtime_layout": "presentation/M7/runtime/ui_research.layout.json",
+      "l10n_map": "presentation/M7/localization/ui_research.l10n.json",
+      "capture_100_png": "presentation/M7/captures/ui_research_100_en.png",
+      "capture_100_sha256": "59a333946ba75d8b18f04e20b914f95885a6856ed9b86784e72bbbca99d4ab2a",
+      "audit_100": {
+        "overflowCount": 0,
+        "focusableCount": 5
+      },
+      "capture_150_qps_png": "presentation/M7/captures/ui_research_150_qps.png",
+      "capture_150_qps_sha256": "01aaaf70ca8680d4b925f7e2e08c804db16c52db891643647ea14b481eb192ff",
+      "audit_150_qps": {
+        "overflowCount": 0,
+        "focusableCount": 5
+      },
+      "capture_100_rgb_sha256": "da461e849ffa5f8cf20f72807ab39d6d680ab36cf6bbb9863082f91c4d2cf563",
+      "capture_150_qps_rgb_sha256": "b56045298b60a79411017867d6c32395a031269ddbc58629cf5fa6edc5e1834f"
+    },
+    {
+      "screen_id": "ui.cargo",
+      "bundle_id": "asset.ui.cargo",
+      "feature": "F-024",
+      "states_covered": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "source_html": "presentation/M7/sources/ui_cargo.source.html",
+      "source_html_sha256": "b8f7b880654025ef8eaaaad2f0f3470ed0e42add85c0ce5274f7a4fc82b5b13a",
+      "source_150_qps_html": "presentation/M7/sources/ui_cargo_150_qps.html",
+      "source_150_qps_sha256": "58a290e9526fae21b432c593386de8b8921d31d389b323ca38b9500e43aecae8",
+      "runtime_layout": "presentation/M7/runtime/ui_cargo.layout.json",
+      "l10n_map": "presentation/M7/localization/ui_cargo.l10n.json",
+      "capture_100_png": "presentation/M7/captures/ui_cargo_100_en.png",
+      "capture_100_sha256": "9bbe8a9fdffb2818b5b8dc32d96d0bbe346b8b7857de80da520193c416cf56e3",
+      "audit_100": {
+        "overflowCount": 0,
+        "focusableCount": 5
+      },
+      "capture_150_qps_png": "presentation/M7/captures/ui_cargo_150_qps.png",
+      "capture_150_qps_sha256": "58c16aa80d9762db6cfa1d00342b2ea3cae4f0442d5b4c1c7b1da10df60963c8",
+      "audit_150_qps": {
+        "overflowCount": 0,
+        "focusableCount": 5
+      },
+      "capture_100_rgb_sha256": "686f5bb8efd543438e2720d41c138aa5d98d87df2f5bdb682c09baf3159b9034",
+      "capture_150_qps_rgb_sha256": "c88f44ddb6b3f3c05c126a9b17f564c7179be4ff17988c47e37e8747a306f208"
+    },
+    {
+      "screen_id": "ui.return_summary",
+      "bundle_id": "asset.ui.return_summary",
+      "feature": "F-034",
+      "states_covered": [
+        "loading",
+        "empty",
+        "ready",
+        "pending",
+        "confirmed",
+        "rejected",
+        "disconnected"
+      ],
+      "source_html": "presentation/M7/sources/ui_return_summary.source.html",
+      "source_html_sha256": "26b72e92d168a1e0b9fdcf729308e4b52952cb7eaa930f61bdd0d8b358d88a01",
+      "source_150_qps_html": "presentation/M7/sources/ui_return_summary_150_qps.html",
+      "source_150_qps_sha256": "68110def22e3655bbb75d4471cb381d2dcb92f4e5da80cbfd6bb6c35455f23d6",
+      "runtime_layout": "presentation/M7/runtime/ui_return_summary.layout.json",
+      "l10n_map": "presentation/M7/localization/ui_return_summary.l10n.json",
+      "capture_100_png": "presentation/M7/captures/ui_return_summary_100_en.png",
+      "capture_100_sha256": "0d556561396a78ee0e0b66a29868a63aef5fd50800ece75bb876b725d33a638e",
+      "audit_100": {
+        "overflowCount": 0,
+        "focusableCount": 5
+      },
+      "capture_150_qps_png": "presentation/M7/captures/ui_return_summary_150_qps.png",
+      "capture_150_qps_sha256": "5536c89f35f47002da4188609a0c0675fb14a783b121e56e6dd9924caca59fee",
+      "audit_150_qps": {
+        "overflowCount": 0,
+        "focusableCount": 5
+      },
+      "capture_100_rgb_sha256": "1c2475f603ef8c92d093946f088e417c3717f0711fa12a00b9928ab7efc0ce1f",
+      "capture_150_qps_rgb_sha256": "2bb3125cb1668edcac4121029f588a2520577cb2c9b11a0d10c0dc062c47eddd"
+    }
+  ],
+  "inspector_variants": [
+    {
+      "schema_version": "1.0",
+      "variant_id": "ui.machine.batch",
+      "work_packet": "M7-INSPECTOR-01-A",
+      "review_packet": "M7-INSPECTOR-01-B",
+      "integration_packet": "M7-INSPECTOR-01-C",
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false,
+      "m7_machine_ids": [
+        "machine.press",
+        "machine.lathe",
+        "machine.sawmill",
+        "machine.alloy_furnace",
+        "machine.kiln",
+        "machine.concrete_mixer",
+        "machine.electric_furnace",
+        "machine.refinery",
+        "machine.chemical_plant",
+        "machine.precision_assembler"
+      ],
+      "earlier_regression_instances": [
+        "machine.smelter",
+        "machine.assembler"
+      ],
+      "later_excluded_instances": [],
+      "rendered_fields": "Recipe revision, reserved inputs/output capacity, job/progress, power and fuel, byproducts, cancel",
+      "exercised_fault_states": "input_starved, output_blocked, power_starved, paused, faulted, pending_removal",
+      "excluded_rejection_code": null,
+      "excluded_scope_guard_results": [],
+      "provider_integration_controls": [
+        "M7P-F-016-007-C",
+        "M7P-F-016-008-C",
+        "M7P-F-016-009-C",
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "m7_cases": [
+        "M7-003"
+      ],
+      "scoped_machine_count": 12,
+      "states_verified": [
+        "machines",
+        "fields",
+        "fault_or_blocked",
+        "authorized",
+        "denied",
+        "scope_guard"
+      ],
+      "html": "presentation/M7/inspector-variants/ui_machine_batch.html",
+      "capture_png": "presentation/M7/inspector-variants/ui_machine_batch.png",
+      "capture_sha256": "05f80db8922bcc8de9356c5479e71ef4645f5842a3747b3f7b7bed054a38d165",
+      "audit": {
+        "overflowCount": 0,
+        "focusableCount": 4
+      },
+      "contract_json": "presentation/M7/inspector-variants/ui_machine_batch.contract.json",
+      "contract_sha256": "1b45e15502279ff37a4aa826ae0487541f0ccb1626e39992b4055b25a1e25b28",
+      "capture_rgb_sha256": "0a86406d7f51be35f43d89e314573b4738684fb70a9339855b56a5cf625eadb1"
+    },
+    {
+      "schema_version": "1.0",
+      "variant_id": "ui.machine.generator",
+      "work_packet": "M7-INSPECTOR-02-A",
+      "review_packet": "M7-INSPECTOR-02-B",
+      "integration_packet": "M7-INSPECTOR-02-C",
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false,
+      "m7_machine_ids": [
+        "machine.wind_generator"
+      ],
+      "earlier_regression_instances": [
+        "machine.generator"
+      ],
+      "later_excluded_instances": [],
+      "rendered_fields": "Fuel type and count, remaining active seconds, rated and allocated generation, network",
+      "exercised_fault_states": "no_fuel, no_demand, disconnected, overload, disabled",
+      "excluded_rejection_code": null,
+      "excluded_scope_guard_results": [],
+      "provider_integration_controls": [
+        "M7P-F-018-013-C",
+        "M7P-F-018-014-C",
+        "M7P-F-018-015-C"
+      ],
+      "m7_cases": [
+        "M7-005"
+      ],
+      "scoped_machine_count": 2,
+      "states_verified": [
+        "machines",
+        "fields",
+        "fault_or_blocked",
+        "authorized",
+        "denied",
+        "scope_guard"
+      ],
+      "html": "presentation/M7/inspector-variants/ui_machine_generator.html",
+      "capture_png": "presentation/M7/inspector-variants/ui_machine_generator.png",
+      "capture_sha256": "33a5d121d88dab871b1666152e0dbaa4bd24a00a5f0fd62a058d8a8595c30e7c",
+      "audit": {
+        "overflowCount": 0,
+        "focusableCount": 4
+      },
+      "contract_json": "presentation/M7/inspector-variants/ui_machine_generator.contract.json",
+      "contract_sha256": "67217073ac8420e19085aa889b45fb883800046b72ffad7cf1aac7ce55596cde",
+      "capture_rgb_sha256": "1a92679b58cd4673fd017ab9f2731d5692865175fb757420876e3703a8a30b71"
+    },
+    {
+      "schema_version": "1.0",
+      "variant_id": "ui.machine.source",
+      "work_packet": "M7-INSPECTOR-03-A",
+      "review_packet": "M7-INSPECTOR-03-B",
+      "integration_packet": "M7-INSPECTOR-03-C",
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false,
+      "m7_machine_ids": [
+        "machine.quarry",
+        "machine.deep_drill"
+      ],
+      "earlier_regression_instances": [
+        "machine.extractor"
+      ],
+      "later_excluded_instances": [],
+      "rendered_fields": "Deposit ID/type/remaining, rate, source reservation, output and power",
+      "exercised_fault_states": "depleted, no_deposit, output_blocked, power_starved, denied",
+      "excluded_rejection_code": null,
+      "excluded_scope_guard_results": [],
+      "provider_integration_controls": [
+        "M7P-F-016-007-C",
+        "M7P-F-016-008-C",
+        "M7P-F-016-009-C"
+      ],
+      "m7_cases": [
+        "M7-012"
+      ],
+      "scoped_machine_count": 3,
+      "states_verified": [
+        "machines",
+        "fields",
+        "fault_or_blocked",
+        "authorized",
+        "denied",
+        "scope_guard"
+      ],
+      "html": "presentation/M7/inspector-variants/ui_machine_source.html",
+      "capture_png": "presentation/M7/inspector-variants/ui_machine_source.png",
+      "capture_sha256": "2a67d0a9988570b8e6b4ffce4bb4e4208e6a3c3946d0885a0cbfce1c78b9a992",
+      "audit": {
+        "overflowCount": 0,
+        "focusableCount": 4
+      },
+      "contract_json": "presentation/M7/inspector-variants/ui_machine_source.contract.json",
+      "contract_sha256": "8914b98494a7943f0f85695e822f115f1f7eb716d915acc865470447905089c9",
+      "capture_rgb_sha256": "1b882a2ae2d9f4f92cb268770b0dfe3f0958dafbe62f6a7c30e28412e5f51374"
+    },
+    {
+      "schema_version": "1.0",
+      "variant_id": "ui.machine.research",
+      "work_packet": "M7-INSPECTOR-04-A",
+      "review_packet": "M7-INSPECTOR-04-B",
+      "integration_packet": "M7-INSPECTOR-04-C",
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false,
+      "m7_machine_ids": [
+        "machine.research_lab"
+      ],
+      "earlier_regression_instances": [],
+      "later_excluded_instances": [],
+      "rendered_fields": "Owner/ledger scope, prerequisite, cost, reserved inputs, progress, unlock result",
+      "exercised_fault_states": "already_unlocked, unmet_prerequisite, denied, no_power, stale_owner",
+      "excluded_rejection_code": null,
+      "excluded_scope_guard_results": [],
+      "provider_integration_controls": [
+        "M7P-F-015-004-C",
+        "M7P-F-015-005-C",
+        "M7P-F-015-006-C"
+      ],
+      "m7_cases": [
+        "M7-002"
+      ],
+      "scoped_machine_count": 1,
+      "states_verified": [
+        "machines",
+        "fields",
+        "fault_or_blocked",
+        "authorized",
+        "denied",
+        "scope_guard"
+      ],
+      "html": "presentation/M7/inspector-variants/ui_machine_research.html",
+      "capture_png": "presentation/M7/inspector-variants/ui_machine_research.png",
+      "capture_sha256": "6a765b7a7aaad9e4f6aa39430745ac00c39b2c9768ea9d23f447a0014a11bfda",
+      "audit": {
+        "overflowCount": 0,
+        "focusableCount": 4
+      },
+      "contract_json": "presentation/M7/inspector-variants/ui_machine_research.contract.json",
+      "contract_sha256": "956f048332ee3f2682869f1404e843299961c837a50c15fa347044d91eae10f0",
+      "capture_rgb_sha256": "f50e895eba1083aa6575e66a090ea7bef43a3a0949f97f0bf0b10b3e50e6319a"
+    },
+    {
+      "schema_version": "1.0",
+      "variant_id": "ui.machine.survey",
+      "work_packet": "M7-INSPECTOR-05-A",
+      "review_packet": "M7-INSPECTOR-05-B",
+      "integration_packet": "M7-INSPECTOR-05-C",
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false,
+      "m7_machine_ids": [
+        "machine.survey_station"
+      ],
+      "earlier_regression_instances": [],
+      "later_excluded_instances": [],
+      "rendered_fields": "Authorized known records, location confidence, source and scan progress",
+      "exercised_fault_states": "unknown, out_of_range, no_power, private_record, stale",
+      "excluded_rejection_code": null,
+      "excluded_scope_guard_results": [],
+      "provider_integration_controls": [
+        "M7P-F-021-022-C",
+        "M7P-F-021-024-C"
+      ],
+      "m7_cases": [
+        "M7-008"
+      ],
+      "scoped_machine_count": 1,
+      "states_verified": [
+        "machines",
+        "fields",
+        "fault_or_blocked",
+        "authorized",
+        "denied",
+        "scope_guard"
+      ],
+      "html": "presentation/M7/inspector-variants/ui_machine_survey.html",
+      "capture_png": "presentation/M7/inspector-variants/ui_machine_survey.png",
+      "capture_sha256": "6b531fcbb12fa0d52e969865961275db25764f7311823b911d29e3bfb9adcde3",
+      "audit": {
+        "overflowCount": 0,
+        "focusableCount": 4
+      },
+      "contract_json": "presentation/M7/inspector-variants/ui_machine_survey.contract.json",
+      "contract_sha256": "d07ce88e4388cd7067e0ca692b054d2f72a9db8bdecf0c756dd983e99ded5aa0",
+      "capture_rgb_sha256": "ac6a1ebe755eb3059a060696b9ca9376f4e4b7e1002adb87edc89289411f276b"
+    },
+    {
+      "schema_version": "1.0",
+      "variant_id": "ui.machine.network",
+      "work_packet": "M7-INSPECTOR-06-A",
+      "review_packet": "M7-INSPECTOR-06-B",
+      "integration_packet": "M7-INSPECTOR-06-C",
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false,
+      "m7_machine_ids": [
+        "machine.substation"
+      ],
+      "earlier_regression_instances": [],
+      "later_excluded_instances": [],
+      "rendered_fields": "Topology revision, supply/demand, rated edge capacity, isolation/priority",
+      "exercised_fault_states": "isolated, overloaded, invalid_connection, stale",
+      "excluded_rejection_code": null,
+      "excluded_scope_guard_results": [],
+      "provider_integration_controls": [
+        "M7P-F-018-013-C",
+        "M7P-F-018-014-C",
+        "M7P-F-018-015-C"
+      ],
+      "m7_cases": [
+        "M7-005"
+      ],
+      "scoped_machine_count": 1,
+      "states_verified": [
+        "machines",
+        "fields",
+        "fault_or_blocked",
+        "authorized",
+        "denied",
+        "scope_guard"
+      ],
+      "html": "presentation/M7/inspector-variants/ui_machine_network.html",
+      "capture_png": "presentation/M7/inspector-variants/ui_machine_network.png",
+      "capture_sha256": "9a17efa1b5b12b405bbb1f635c90b9e852f34e9a7e83fe2fc8e293baff16b670",
+      "audit": {
+        "overflowCount": 0,
+        "focusableCount": 4
+      },
+      "contract_json": "presentation/M7/inspector-variants/ui_machine_network.contract.json",
+      "contract_sha256": "b098abf8e13f44568d969a60bb96f34497aa08204e1ae934decf6d48136b4e52",
+      "capture_rgb_sha256": "75e48f4ba92439ee32bb52334366ee941899fa237e0beb9e37a82db563d83ff9"
+    },
+    {
+      "schema_version": "1.0",
+      "variant_id": "ui.machine.energy_store",
+      "work_packet": "M7-INSPECTOR-07-A",
+      "review_packet": "M7-INSPECTOR-07-B",
+      "integration_packet": "M7-INSPECTOR-07-C",
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false,
+      "m7_machine_ids": [
+        "machine.battery"
+      ],
+      "earlier_regression_instances": [],
+      "later_excluded_instances": [],
+      "rendered_fields": "Stored energy/capacity, charge/discharge mode and rate, losses, network revision",
+      "exercised_fault_states": "empty, full, isolated, rate_limited, invalid_mode",
+      "excluded_rejection_code": null,
+      "excluded_scope_guard_results": [],
+      "provider_integration_controls": [
+        "M7P-F-018-013-C",
+        "M7P-F-018-014-C",
+        "M7P-F-018-015-C"
+      ],
+      "m7_cases": [
+        "M7-005"
+      ],
+      "scoped_machine_count": 1,
+      "states_verified": [
+        "machines",
+        "fields",
+        "fault_or_blocked",
+        "authorized",
+        "denied",
+        "scope_guard"
+      ],
+      "html": "presentation/M7/inspector-variants/ui_machine_energy_store.html",
+      "capture_png": "presentation/M7/inspector-variants/ui_machine_energy_store.png",
+      "capture_sha256": "01dc3918fedb5f4dce5d9beaf815ddacb6cf4c6f5c54fff8913b46ce3bb27c49",
+      "audit": {
+        "overflowCount": 0,
+        "focusableCount": 4
+      },
+      "contract_json": "presentation/M7/inspector-variants/ui_machine_energy_store.contract.json",
+      "contract_sha256": "0bfff49434c8f1ac9aced36fb2e4b3d74fb93ac3c081bd24d1cd0f0468198065",
+      "capture_rgb_sha256": "ce2964f3e5e753edc051dcbf58c6db9fac7794e779673b067d9a534539363409"
+    },
+    {
+      "schema_version": "1.0",
+      "variant_id": "ui.machine.fluid_source_or_transfer",
+      "work_packet": "M7-INSPECTOR-08-A",
+      "review_packet": "M7-INSPECTOR-08-B",
+      "integration_packet": "M7-INSPECTOR-08-C",
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false,
+      "m7_machine_ids": [
+        "machine.pump"
+      ],
+      "earlier_regression_instances": [],
+      "later_excluded_instances": [],
+      "rendered_fields": "Fluid type, volume/rate, intake/output, direction and power",
+      "exercised_fault_states": "wrong_type, dry_input, full_output, disconnected, power_starved",
+      "excluded_rejection_code": null,
+      "excluded_scope_guard_results": [],
+      "provider_integration_controls": [
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "m7_cases": [
+        "M7-006"
+      ],
+      "scoped_machine_count": 1,
+      "states_verified": [
+        "machines",
+        "fields",
+        "fault_or_blocked",
+        "authorized",
+        "denied",
+        "scope_guard"
+      ],
+      "html": "presentation/M7/inspector-variants/ui_machine_fluid_source_or_transfer.html",
+      "capture_png": "presentation/M7/inspector-variants/ui_machine_fluid_source_or_transfer.png",
+      "capture_sha256": "08133afc2e973f3917d2f6eaf23dd02ec082c3f27ed2049a681caccc28c5a94c",
+      "audit": {
+        "overflowCount": 0,
+        "focusableCount": 4
+      },
+      "contract_json": "presentation/M7/inspector-variants/ui_machine_fluid_source_or_transfer.contract.json",
+      "contract_sha256": "c595994fbee885ffa5ba0b4200d06471f0ab7113ef4cc33b944221d6c7bee03b",
+      "capture_rgb_sha256": "cb16542ec3df5f9dd0b0c601ff7114f2bb835ac18d10f89d88e4e0c91c0ea91a"
+    },
+    {
+      "schema_version": "1.0",
+      "variant_id": "ui.machine.fluid_source",
+      "work_packet": "M7-INSPECTOR-09-A",
+      "review_packet": "M7-INSPECTOR-09-B",
+      "integration_packet": "M7-INSPECTOR-09-C",
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false,
+      "m7_machine_ids": [
+        "machine.pumpjack"
+      ],
+      "earlier_regression_instances": [],
+      "later_excluded_instances": [],
+      "rendered_fields": "Deposit, remaining volume, fluid type, throughput and output",
+      "exercised_fault_states": "depleted, wrong_type, full_output, invalid_source, no_power",
+      "excluded_rejection_code": null,
+      "excluded_scope_guard_results": [],
+      "provider_integration_controls": [
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "m7_cases": [
+        "M7-006"
+      ],
+      "scoped_machine_count": 1,
+      "states_verified": [
+        "machines",
+        "fields",
+        "fault_or_blocked",
+        "authorized",
+        "denied",
+        "scope_guard"
+      ],
+      "html": "presentation/M7/inspector-variants/ui_machine_fluid_source.html",
+      "capture_png": "presentation/M7/inspector-variants/ui_machine_fluid_source.png",
+      "capture_sha256": "ffdb893ca8f6f8f2b40e2b47e807a8c5e6d0c0a9b6fb5ee58472e58deaf2706f",
+      "audit": {
+        "overflowCount": 0,
+        "focusableCount": 4
+      },
+      "contract_json": "presentation/M7/inspector-variants/ui_machine_fluid_source.contract.json",
+      "contract_sha256": "29f2b288d7c348cb5c0aa3839be7bf2fab44dd1687ce7544aec1311cf57ea631",
+      "capture_rgb_sha256": "800c3bd8fc9c0cb35d77393180a759c5dffd7ffc845af7d2544da709de7b6691"
+    },
+    {
+      "schema_version": "1.0",
+      "variant_id": "ui.machine.fluid_store",
+      "work_packet": "M7-INSPECTOR-10-A",
+      "review_packet": "M7-INSPECTOR-10-B",
+      "integration_packet": "M7-INSPECTOR-10-C",
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false,
+      "m7_machine_ids": [
+        "machine.tank"
+      ],
+      "earlier_regression_instances": [],
+      "later_excluded_instances": [],
+      "rendered_fields": "Fluid type, current/max volume, reserved capacity, fill/drain permissions",
+      "exercised_fault_states": "empty, full, wrong_type, reserved, denied",
+      "excluded_rejection_code": null,
+      "excluded_scope_guard_results": [],
+      "provider_integration_controls": [
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "m7_cases": [
+        "M7-006"
+      ],
+      "scoped_machine_count": 1,
+      "states_verified": [
+        "machines",
+        "fields",
+        "fault_or_blocked",
+        "authorized",
+        "denied",
+        "scope_guard"
+      ],
+      "html": "presentation/M7/inspector-variants/ui_machine_fluid_store.html",
+      "capture_png": "presentation/M7/inspector-variants/ui_machine_fluid_store.png",
+      "capture_sha256": "cb6f57bd7507531eb9429230ae5c65fd3a3354b941a0f6bc38f38694bd111c54",
+      "audit": {
+        "overflowCount": 0,
+        "focusableCount": 4
+      },
+      "contract_json": "presentation/M7/inspector-variants/ui_machine_fluid_store.contract.json",
+      "contract_sha256": "4bdd0495adee1a32b54ccc37d218c96910aa9641b3d2fe445456d7e1c781f63a",
+      "capture_rgb_sha256": "a6b452ebcef40d7310321f752ffbf521c58bd4c722a7e67c7c1000b68116c21b"
+    },
+    {
+      "schema_version": "1.0",
+      "variant_id": "ui.machine.fluid_network",
+      "work_packet": "M7-INSPECTOR-11-A",
+      "review_packet": "M7-INSPECTOR-11-B",
+      "integration_packet": "M7-INSPECTOR-11-C",
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false,
+      "m7_machine_ids": [
+        "machine.valve"
+      ],
+      "earlier_regression_instances": [],
+      "later_excluded_instances": [],
+      "rendered_fields": "Connections, direction/valve state, capacity/rate, type and isolation",
+      "exercised_fault_states": "incompatible_type, blocked, isolated, stale_topology, denied",
+      "excluded_rejection_code": null,
+      "excluded_scope_guard_results": [],
+      "provider_integration_controls": [
+        "M7P-F-019-016-C",
+        "M7P-F-019-017-C",
+        "M7P-F-019-018-C"
+      ],
+      "m7_cases": [
+        "M7-006"
+      ],
+      "scoped_machine_count": 1,
+      "states_verified": [
+        "machines",
+        "fields",
+        "fault_or_blocked",
+        "authorized",
+        "denied",
+        "scope_guard"
+      ],
+      "html": "presentation/M7/inspector-variants/ui_machine_fluid_network.html",
+      "capture_png": "presentation/M7/inspector-variants/ui_machine_fluid_network.png",
+      "capture_sha256": "e9ca593c114a22f34bbbe145838ad617c420fcee54fef1fbef3c65b6cf49abb0",
+      "audit": {
+        "overflowCount": 0,
+        "focusableCount": 4
+      },
+      "contract_json": "presentation/M7/inspector-variants/ui_machine_fluid_network.contract.json",
+      "contract_sha256": "52e64ef8f0fe864ca65a31c5b4c70da62e1041279c6ecb19317d38c2040e6bcb",
+      "capture_rgb_sha256": "063e531785373150ea537774571dfd2b177e7a360c32801fb9bb571a13794427"
+    },
+    {
+      "schema_version": "1.0",
+      "variant_id": "ui.machine.cargo",
+      "work_packet": "M7-INSPECTOR-12-A",
+      "review_packet": "M7-INSPECTOR-12-B",
+      "integration_packet": "M7-INSPECTOR-12-C",
+      "asset_parent": "asset.ui.machine_inspector",
+      "asset_transfer": false,
+      "m7_machine_ids": [
+        "machine.freight_depot"
+      ],
+      "earlier_regression_instances": [],
+      "later_excluded_instances": [
+        "machine.rail_station"
+      ],
+      "rendered_fields": "Authorized cargo manifest and capacity, docked vehicle/station, load/unload, route",
+      "exercised_fault_states": "not_docked, full, insufficient_cargo, denied, pending_handoff",
+      "excluded_rejection_code": "403 M9_OUT_OF_SCOPE_REJECTED",
+      "excluded_scope_guard_results": [
+        {
+          "machine_id": "machine.rail_station",
+          "allowed": false,
+          "code": "403 M9_OUT_OF_SCOPE_REJECTED"
+        }
+      ],
+      "provider_integration_controls": [
+        "M7P-F-024-032-C",
+        "M7P-F-024-033-C"
+      ],
+      "m7_cases": [
+        "M7-011"
+      ],
+      "scoped_machine_count": 1,
+      "states_verified": [
+        "machines",
+        "fields",
+        "fault_or_blocked",
+        "authorized",
+        "denied",
+        "scope_guard"
+      ],
+      "html": "presentation/M7/inspector-variants/ui_machine_cargo.html",
+      "capture_png": "presentation/M7/inspector-variants/ui_machine_cargo.png",
+      "capture_sha256": "ca0e4418195cfcbe5b5251ad10ac38a3921eefd674f616bc0f280110be6b539e",
+      "audit": {
+        "overflowCount": 0,
+        "focusableCount": 4
+      },
+      "contract_json": "presentation/M7/inspector-variants/ui_machine_cargo.contract.json",
+      "contract_sha256": "a8fba9f7c63e7ffc429ad9287b12bae59bbc89ef9b19d924d8d517e0ab3465c9",
+      "capture_rgb_sha256": "1fafdcba321439897f666f2e9d955ff0a0c3d26a4de410e8cf3ea816a9e0e0e8"
+    }
+  ],
+  "m9_scope_leak_negative_control": {
+    "rejected_machine_id": "machine.rail_station",
+    "variant_id": "ui.machine.cargo",
+    "rejection_code": "403 M9_OUT_OF_SCOPE_REJECTED",
+    "allowed": false
+  },
+  "negative_overflow_control": {
+    "uses_production_render_html_page": true,
+    "html": "presentation/M7/negative-fixtures/overflow_probe.html",
+    "png": "presentation/M7/negative-fixtures/overflow_probe.png",
+    "png_sha256": "533bb87e30231a2990298c3b05cb2e5dd6022a4367f9dbd476e3843fb8b4173d",
+    "png_rgb_sha256": "2d4ea751b7d35bc9043b27c321b7306cca53376ff4940fd4f8e68e8f5cf5d8f9",
+    "audit": {
+      "overflowCount": 1,
+      "focusableCount": 4
+    }
+  }
+}

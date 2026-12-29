@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.research",
+  "keyboard_focus_order": [
+    "select.tech_node",
+    "btn.submit_samples",
+    "btn.submit_survey_data",
+    "toggle.shared_facility_view",
+    "btn.start_lab_job"
+  ],
+  "locales": {
+    "en": {
+      "ui.research.name": "Industrial Research & Specialization Ledger",
+      "caption": "[Research lab analysis chime; progression graph navigable via keyboard Tab/Arrows]",
+      "select.tech_node": "select.tech_node",
+      "btn.submit_samples": "btn.submit_samples",
+      "btn.submit_survey_data": "btn.submit_survey_data",
+      "toggle.shared_facility_view": "toggle.shared_facility_view",
+      "btn.start_lab_job": "btn.start_lab_job",
+      "badge.loading": "● LOADING",
+      "state.loading": "Fetching personal baseline + shared facility entitlements (D-13).",
+      "badge.empty": "○ EMPTY",
+      "state.empty": "No active lab job. Select Fabrication, Survey, Metallurgy, Grid, Freight, Fluids, Chemistry, or Precision.",
+      "badge.ready": "◆ READY",
+      "state.ready": "Tech [technology.metallurgy]: prerequisites met • Solo paid path verified • 0 PvP gates.",
+      "badge.pending": "▲ PENDING",
+      "state.pending": "Reserving manufactured samples + survey records in Research Lab rev #7.",
+      "badge.confirmed": "◆ CONFIRMED",
+      "state.confirmed": "Unlock committed to personal ledger; retained if leaving group/settlement.",
+      "badge.rejected": "✕ REJECTED",
+      "state.rejected": "Denied: PREREQUISITE_MISSING / ALREADY_UNLOCKED / DUPLICATE_SAMPLE_DEBIT.",
+      "badge.disconnected": "■ DISCONNECTED",
+      "state.disconnected": "Lab controls locked offline; research progress safely persisted in WAL."
+    },
+    "qps-ploc": {
+      "ui.research.name": "[!! Ïndüstrïäl Rësëärch & Spëcïälïzätïön Lëdgër !!]",
+      "caption": "[!! [Rësëärch läb änälysïs chïmë; prögrëssïön gräph nävïgäblë vïä këyböärd Täb/Ärröws] !!]",
+      "select.tech_node": "[!! sëlëct.tëch_nödë !!]",
+      "btn.submit_samples": "[!! btn.sübmït_sämplës !!]",
+      "btn.submit_survey_data": "[!! btn.sübmït_sürvëy_dätä !!]",
+      "toggle.shared_facility_view": "[!! tögglë.shärëd_fäcïlïty_vïëw !!]",
+      "btn.start_lab_job": "[!! btn.stärt_läb_jöb !!]",
+      "badge.loading": "[!! ● LÖÄDÏNG !!]",
+      "state.loading": "[!! Fëtchïng përsönäl bäsëlïnë + shärëd fäcïlïty ëntïtlëmënts (D-13). !!]",
+      "badge.empty": "[!! ○ ËMPTY !!]",
+      "state.empty": "[!! Nö äctïvë läb jöb. Sëlëct Fäbrïcätïön, Sürvëy, Mëtällürgy, Grïd, Frëïght, Flüïds, Chëmïstry, ör Prëcïsïön. !!]",
+      "badge.ready": "[!! ◆ RËÄDY !!]",
+      "state.ready": "[!! Tëch [tëchnölögy.mëtällürgy]: prërëqüïsïtës mët • Sölö päïd päth vërïfïëd • 0 PvP gätës. !!]",
+      "badge.pending": "[!! ▲ PËNDÏNG !!]",
+      "state.pending": "[!! Rësërvïng mänüfäctürëd sämplës + sürvëy rëcörds ïn Rësëärch Läb rëv #7. !!]",
+      "badge.confirmed": "[!! ◆ CÖNFÏRMËD !!]",
+      "state.confirmed": "[!! Ünlöck cömmïttëd tö përsönäl lëdgër; rëtäïnëd ïf lëävïng gröüp/sëttlëmënt. !!]",
+      "badge.rejected": "[!! ✕ RËJËCTËD !!]",
+      "state.rejected": "[!! Dënïëd: PRËRËQÜÏSÏTË_MÏSSÏNG / ÄLRËÄDY_ÜNLÖCKËD / DÜPLÏCÄTË_SÄMPLË_DËBÏT. !!]",
+      "badge.disconnected": "[!! ■ DÏSCÖNNËCTËD !!]",
+      "state.disconnected": "[!! Läb cöntröls löckëd öfflïnë; rësëärch prögrëss säfëly përsïstëd ïn WÄL. !!]"
+    }
+  }
+}

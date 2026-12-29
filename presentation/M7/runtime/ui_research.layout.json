@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.research",
+  "bundle_id": "asset.ui.research",
+  "feature": "F-015",
+  "test_id": "T-UI-RESEARCH",
+  "localization_key": "ui.research.name",
+  "required_states": [
+    "loading",
+    "empty",
+    "ready",
+    "pending",
+    "confirmed",
+    "rejected",
+    "disconnected"
+  ],
+  "controls": [
+    "select.tech_node",
+    "btn.submit_samples",
+    "btn.submit_survey_data",
+    "toggle.shared_facility_view",
+    "btn.start_lab_job"
+  ],
+  "wcag_tokens": {
+    "bg_panel": "#0F1519",
+    "bg_card": "#161F25",
+    "fg_primary": "#F4F2EB",
+    "fg_muted": "#D5D0C3",
+    "ok_bg": "#0E4429",
+    "ok_fg": "#FFFFFF",
+    "warn_bg": "#593300",
+    "warn_fg": "#FFFFFF",
+    "fault_bg": "#7A0D0D",
+    "fault_fg": "#FFFFFF",
+    "info_bg": "#0E3559",
+    "info_fg": "#FFFFFF",
+    "accent_border": "#E0BE7D"
+  },
+  "reduced_motion_supported": true,
+  "non_color_cues": true,
+  "state_entries": [
+    {
+      "state": "loading",
+      "badge": "● LOADING",
+      "tone": "info",
+      "text": "Fetching personal baseline + shared facility entitlements (D-13)."
+    },
+    {
+      "state": "empty",
+      "badge": "○ EMPTY",
+      "tone": "info",
+      "text": "No active lab job. Select Fabrication, Survey, Metallurgy, Grid, Freight, Fluids, Chemistry, or Precision."
+    },
+    {
+      "state": "ready",
+      "badge": "◆ READY",
+      "tone": "ok",
+      "text": "Tech [technology.metallurgy]: prerequisites met • Solo paid path verified • 0 PvP gates."
+    },
+    {
+      "state": "pending",
+      "badge": "▲ PENDING",
+      "tone": "warn",
+      "text": "Reserving manufactured samples + survey records in Research Lab rev #7."
+    },
+    {
+      "state": "confirmed",
+      "badge": "◆ CONFIRMED",
+      "tone": "ok",
+      "text": "Unlock committed to personal ledger; retained if leaving group/settlement."
+    },
+    {
+      "state": "rejected",
+      "badge": "✕ REJECTED",
+      "tone": "fault",
+      "text": "Denied: PREREQUISITE_MISSING / ALREADY_UNLOCKED / DUPLICATE_SAMPLE_DEBIT."
+    },
+    {
+      "state": "disconnected",
+      "badge": "■ DISCONNECTED",
+      "tone": "fault",
+      "text": "Lab controls locked offline; research progress safely persisted in WAL."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.logistics_overlay",
+  "keyboard_focus_order": [
+    "toggle.overlay_flow",
+    "select.filter_item_id",
+    "btn.priority_route",
+    "btn.inspect_backpressure",
+    "btn.close_overlay"
+  ],
+  "locales": {
+    "en": {
+      "ui.logistics_overlay.name": "Logistics Flow, Filters & Congestion Overlay",
+      "caption": "[Logistics filter switch snap; directional chevron cues active for colorblind parity]",
+      "toggle.overlay_flow": "toggle.overlay_flow",
+      "select.filter_item_id": "select.filter_item_id",
+      "btn.priority_route": "btn.priority_route",
+      "btn.inspect_backpressure": "btn.inspect_backpressure",
+      "btn.close_overlay": "btn.close_overlay",
+      "badge.loading": "● LOADING",
+      "state.loading": "Syncing item/fluid/power topology snapshot rev #209.",
+      "badge.empty": "○ EMPTY",
+      "state.empty": "No splitters, mergers, lifts, or filtered routes in active sector.",
+      "badge.ready": "◆ READY",
+      "state.ready": "Splitter S-04 (2 items/s), Vertical Lift L-02, Filter [material.steel_ingot] • Balanced.",
+      "badge.pending": "▲ PENDING",
+      "state.pending": "Applying priority output policy on Merger M-08 (revision check in flight).",
+      "badge.confirmed": "◆ CONFIRMED",
+      "state.confirmed": "Route revision #210 committed; zero unowned items in transit.",
+      "badge.rejected": "✕ REJECTED",
+      "state.rejected": "Fault: DISCONNECTED / CONGESTION_BACKPRESSURE / STALE_TOPOLOGY_REV.",
+      "badge.disconnected": "■ DISCONNECTED",
+      "state.disconnected": "Server link lost: overlay frozen at last verified tick; edits disabled."
+    },
+    "qps-ploc": {
+      "ui.logistics_overlay.name": "[!! Lögïstïcs Flöw, Fïltërs & Cöngëstïön Övërläy !!]",
+      "caption": "[!! [Lögïstïcs fïltër swïtch snäp; dïrëctïönäl chëvrön cüës äctïvë för cölörblïnd pärïty] !!]",
+      "toggle.overlay_flow": "[!! tögglë.övërläy_flöw !!]",
+      "select.filter_item_id": "[!! sëlëct.fïltër_ïtëm_ïd !!]",
+      "btn.priority_route": "[!! btn.prïörïty_röütë !!]",
+      "btn.inspect_backpressure": "[!! btn.ïnspëct_bäckprëssürë !!]",
+      "btn.close_overlay": "[!! btn.clösë_övërläy !!]",
+      "badge.loading": "[!! ● LÖÄDÏNG !!]",
+      "state.loading": "[!! Syncïng ïtëm/flüïd/pöwër töpölögy snäpshöt rëv #209. !!]",
+      "badge.empty": "[!! ○ ËMPTY !!]",
+      "state.empty": "[!! Nö splïttërs, mërgërs, lïfts, ör fïltërëd röütës ïn äctïvë sëctör. !!]",
+      "badge.ready": "[!! ◆ RËÄDY !!]",
+      "state.ready": "[!! Splïttër S-04 (2 ïtëms/s), Vërtïcäl Lïft L-02, Fïltër [mätërïäl.stëël_ïngöt] • Bäläncëd. !!]",
+      "badge.pending": "[!! ▲ PËNDÏNG !!]",
+      "state.pending": "[!! Äpplyïng prïörïty öütpüt pölïcy ön Mërgër M-08 (rëvïsïön chëck ïn flïght). !!]",
+      "badge.confirmed": "[!! ◆ CÖNFÏRMËD !!]",
+      "state.confirmed": "[!! Röütë rëvïsïön #210 cömmïttëd; zërö ünöwnëd ïtëms ïn tränsït. !!]",
+      "badge.rejected": "[!! ✕ RËJËCTËD !!]",
+      "state.rejected": "[!! Fäült: DÏSCÖNNËCTËD / CÖNGËSTÏÖN_BÄCKPRËSSÜRË / STÄLË_TÖPÖLÖGY_RËV. !!]",
+      "badge.disconnected": "[!! ■ DÏSCÖNNËCTËD !!]",
+      "state.disconnected": "[!! Sërvër lïnk löst: övërläy frözën ät läst vërïfïëd tïck; ëdïts dïsäblëd. !!]"
+    }
+  }
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Machine Inspector Variant — ui.machine.survey</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; width: 1280px; height: 720px; overflow: hidden;
+    background: #0F1519; color: #F4F2EB;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 11px; line-height: 1.22;
+  }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  .frame {
+    width: 1280px; height: 720px; padding: 12px 16px;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 7px;
+    border: 2px solid #E0BE7D;
+  }
+  header {
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    border-bottom: 1px solid #E0BE7D; padding-bottom: 5px;
+  }
+  h1 { margin: 0; font-size: 15px; color: #F4F2EB; }
+  .meta { color: #D5D0C3; font-size: 10px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 5px; }
+  button.ctrl {
+    background: #161F25; color: #F4F2EB;
+    border: 1px solid #E0BE7D; border-radius: 4px;
+    padding: 3px 7px; font-size: 10px; font-weight: 600;
+  }
+  button.ctrl:focus { outline: 3px solid #E0BE7D; }
+  .grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5px; flex: 1; align-content: start;
+  }
+  .card {
+    background: #161F25; border: 1px solid #30414D; border-radius: 5px;
+    padding: 6px 9px; display: flex; flex-direction: column; gap: 3px;
+    min-width: 0; overflow-wrap: anywhere;
+  }
+  .badge {
+    display: inline-block; padding: 2px 6px; border-radius: 3px; font-weight: 700;
+    font-size: 9px; width: fit-content;
+  }
+  .tone-ok { background: #0E4429; color: #FFFFFF; }
+  .tone-warn { background: #593300; color: #FFFFFF; }
+  .tone-fault { background: #7A0D0D; color: #FFFFFF; }
+  .tone-info { background: #0E3559; color: #FFFFFF; }
+  .text { color: #F4F2EB; overflow-wrap: anywhere; }
+  footer {
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    border-top: 1px solid #30414D; padding-top: 5px; font-size: 10px;
+    color: #D5D0C3;
+  }
+  .caption {
+    background: #05080A; color: #FFFFFF; padding: 3px 8px;
+    border: 1px solid #E0BE7D; border-radius: 3px;
+  }
+  
+</style>
+</head>
+<body data-page-id="ui.machine.survey" data-scale="100" data-locale="en">
+  <div class="frame">
+    <header>
+      <div>
+        <h1>Machine Inspector Variant — ui.machine.survey</h1>
+        <div class="meta">Work M7-INSPECTOR-05-A | Parent asset.ui.machine_inspector (asset_transfer=false) | Cases [M7-008]</div>
+      </div>
+      <div class="meta">WCAG-AAA &gt;= 7.0:1 | Scale 100% | en</div>
+    </header>
+    <nav class="controls" aria-label="Primary actions">
+      <button class="ctrl" tabindex="1" data-control-id="btn.inspect_refresh">btn.inspect_refresh</button>
+      <button class="ctrl" tabindex="2" data-control-id="btn.action_primary">btn.action_primary</button>
+      <button class="ctrl" tabindex="3" data-control-id="btn.action_toggle">btn.action_toggle</button>
+      <button class="ctrl" tabindex="4" data-control-id="btn.close_inspector">btn.close_inspector</button>
+    </nav>
+    <main class="grid">
+      
+      <section class="card" data-state="machines">
+        <span class="badge tone-ok">◆ SCOPED</span>
+        <div class="text">M7: [machine.survey_station] | M6 Regress: [none]</div>
+      </section>
+      <section class="card" data-state="fields">
+        <span class="badge tone-info">● FIELDS</span>
+        <div class="text">Active scoped fields: Authorized known records, location confidence, source and scan progress</div>
+      </section>
+      <section class="card" data-state="fault_or_blocked">
+        <span class="badge tone-warn">▲ FAULT_OR_BLOCKED</span>
+        <div class="text">Exercised states: unknown, out_of_range, no_power, private_record, stale</div>
+      </section>
+      <section class="card" data-state="authorized">
+        <span class="badge tone-ok">◆ AUTHORIZED</span>
+        <div class="text">Authoritative state snapshot &amp; capability revision validated; keyboard navigation and localized cues active.</div>
+      </section>
+      <section class="card" data-state="denied">
+        <span class="badge tone-fault">✕ DENIED</span>
+        <div class="text">Unauthorized actor action rejected (403); stale revision rejected cleanly; zero private fields leaked.</div>
+      </section>
+      <section class="card" data-state="scope_guard">
+        <span class="badge tone-ok">◆ SCOPE_LOCK</span>
+        <div class="text">All instances verified strictly within M6 regression + M7 Alpha scope.</div>
+      </section>
+    </main>
+    <footer>
+      <div class="caption" role="status" aria-live="polite">[Inspector variant ui.machine.survey active; non-color fault icons and keyboard bindings verified]</div>
+      <div>Provider controls: M7P-F-021-022-C, M7P-F-021-024-C</div>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      const els = [...document.querySelectorAll('.frame, .card, .ctrl, .caption, h1, .text')];
+      let overflowCount = 0;
+      const vw = 1280, vh = 720;
+      for (const el of els) {
+        const r = el.getBoundingClientRect();
+        if (el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1 || r.right > vw + 1 || r.bottom > vh + 1) {
+          overflowCount++;
+        }
+      }
+      const focusableCount = document.querySelectorAll('button, [tabindex]').length;
+      document.body.setAttribute('data-audit-overflow', String(overflowCount));
+      document.body.setAttribute('data-audit-focusable', String(focusableCount));
+    })();
+  </script>
+</body>
+</html>

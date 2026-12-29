@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.cargo",
+  "keyboard_focus_order": [
+    "btn.dock_depot",
+    "btn.load_cargo_slot",
+    "btn.unload_cargo_slot",
+    "btn.refuel_coal",
+    "btn.emergency_repair"
+  ],
+  "locales": {
+    "en": {
+      "ui.cargo.name": "Road Freight Vehicle & Cargo Manifest",
+      "caption": "[Freight truck airbrake release; cargo ownership lock icon displayed]",
+      "btn.dock_depot": "btn.dock_depot",
+      "btn.load_cargo_slot": "btn.load_cargo_slot",
+      "btn.unload_cargo_slot": "btn.unload_cargo_slot",
+      "btn.refuel_coal": "btn.refuel_coal",
+      "btn.emergency_repair": "btn.emergency_repair",
+      "badge.loading": "● LOADING",
+      "state.loading": "Validating vehicle identity, cargo manifest SHA-256, fuel, and wear ledger.",
+      "badge.empty": "○ EMPTY",
+      "state.empty": "Freight Truck cargo bay empty (0/16 slots) • Utility Cart undocked.",
+      "badge.ready": "◆ READY",
+      "state.ready": "Freight Truck: 4 coal units / 2 km range • Condition 85/100 • Single cargo owner verified.",
+      "badge.pending": "▲ PENDING",
+      "state.pending": "Region-boundary cargo handoff escrow in progress (monotonic epoch lock).",
+      "badge.confirmed": "◆ CONFIRMED",
+      "state.confirmed": "Cargo transfer finalized with zero duplication; wear persisted accurately.",
+      "badge.rejected": "✕ REJECTED",
+      "state.rejected": "Error: CARGO_FULL / NO_FUEL_SAFE_STOP / HANDOFF_CONFLICT / FLUID_CARGO_DISALLOWED.",
+      "badge.disconnected": "■ DISCONNECTED",
+      "state.disconnected": "Operator disconnected: vehicle halted safely; cargo locked in authoritative escrow."
+    },
+    "qps-ploc": {
+      "ui.cargo.name": "[!! Röäd Frëïght Vëhïclë & Cärgö Mänïfëst !!]",
+      "caption": "[!! [Frëïght trück äïrbräkë rëlëäsë; cärgö öwnërshïp löck ïcön dïspläyëd] !!]",
+      "btn.dock_depot": "[!! btn.döck_dëpöt !!]",
+      "btn.load_cargo_slot": "[!! btn.löäd_cärgö_slöt !!]",
+      "btn.unload_cargo_slot": "[!! btn.ünlöäd_cärgö_slöt !!]",
+      "btn.refuel_coal": "[!! btn.rëfüël_cöäl !!]",
+      "btn.emergency_repair": "[!! btn.ëmërgëncy_rëpäïr !!]",
+      "badge.loading": "[!! ● LÖÄDÏNG !!]",
+      "state.loading": "[!! Välïdätïng vëhïclë ïdëntïty, cärgö mänïfëst SHÄ-256, füël, änd wëär lëdgër. !!]",
+      "badge.empty": "[!! ○ ËMPTY !!]",
+      "state.empty": "[!! Frëïght Trück cärgö bäy ëmpty (0/16 slöts) • Ütïlïty Cärt ündöckëd. !!]",
+      "badge.ready": "[!! ◆ RËÄDY !!]",
+      "state.ready": "[!! Frëïght Trück: 4 cöäl ünïts / 2 km rängë • Cöndïtïön 85/100 • Sïnglë cärgö öwnër vërïfïëd. !!]",
+      "badge.pending": "[!! ▲ PËNDÏNG !!]",
+      "state.pending": "[!! Rëgïön-böündäry cärgö händöff ëscröw ïn prögrëss (mönötönïc ëpöch löck). !!]",
+      "badge.confirmed": "[!! ◆ CÖNFÏRMËD !!]",
+      "state.confirmed": "[!! Cärgö tränsfër fïnälïzëd wïth zërö düplïcätïön; wëär përsïstëd äccürätëly. !!]",
+      "badge.rejected": "[!! ✕ RËJËCTËD !!]",
+      "state.rejected": "[!! Ërrör: CÄRGÖ_FÜLL / NÖ_FÜËL_SÄFË_STÖP / HÄNDÖFF_CÖNFLÏCT / FLÜÏD_CÄRGÖ_DÏSÄLLÖWËD. !!]",
+      "badge.disconnected": "[!! ■ DÏSCÖNNËCTËD !!]",
+      "state.disconnected": "[!! Öpërätör dïscönnëctëd: vëhïclë hältëd säfëly; cärgö löckëd ïn äüthörïtätïvë ëscröw. !!]"
+    }
+  }
+}

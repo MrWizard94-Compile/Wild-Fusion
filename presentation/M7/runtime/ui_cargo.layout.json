@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.cargo",
+  "bundle_id": "asset.ui.cargo",
+  "feature": "F-024",
+  "test_id": "T-UI-CARGO",
+  "localization_key": "ui.cargo.name",
+  "required_states": [
+    "loading",
+    "empty",
+    "ready",
+    "pending",
+    "confirmed",
+    "rejected",
+    "disconnected"
+  ],
+  "controls": [
+    "btn.dock_depot",
+    "btn.load_cargo_slot",
+    "btn.unload_cargo_slot",
+    "btn.refuel_coal",
+    "btn.emergency_repair"
+  ],
+  "wcag_tokens": {
+    "bg_panel": "#0F1519",
+    "bg_card": "#161F25",
+    "fg_primary": "#F4F2EB",
+    "fg_muted": "#D5D0C3",
+    "ok_bg": "#0E4429",
+    "ok_fg": "#FFFFFF",
+    "warn_bg": "#593300",
+    "warn_fg": "#FFFFFF",
+    "fault_bg": "#7A0D0D",
+    "fault_fg": "#FFFFFF",
+    "info_bg": "#0E3559",
+    "info_fg": "#FFFFFF",
+    "accent_border": "#E0BE7D"
+  },
+  "reduced_motion_supported": true,
+  "non_color_cues": true,
+  "state_entries": [
+    {
+      "state": "loading",
+      "badge": "● LOADING",
+      "tone": "info",
+      "text": "Validating vehicle identity, cargo manifest SHA-256, fuel, and wear ledger."
+    },
+    {
+      "state": "empty",
+      "badge": "○ EMPTY",
+      "tone": "info",
+      "text": "Freight Truck cargo bay empty (0/16 slots) • Utility Cart undocked."
+    },
+    {
+      "state": "ready",
+      "badge": "◆ READY",
+      "tone": "ok",
+      "text": "Freight Truck: 4 coal units / 2 km range • Condition 85/100 • Single cargo owner verified."
+    },
+    {
+      "state": "pending",
+      "badge": "▲ PENDING",
+      "tone": "warn",
+      "text": "Region-boundary cargo handoff escrow in progress (monotonic epoch lock)."
+    },
+    {
+      "state": "confirmed",
+      "badge": "◆ CONFIRMED",
+      "tone": "ok",
+      "text": "Cargo transfer finalized with zero duplication; wear persisted accurately."
+    },
+    {
+      "state": "rejected",
+      "badge": "✕ REJECTED",
+      "tone": "fault",
+      "text": "Error: CARGO_FULL / NO_FUEL_SAFE_STOP / HANDOFF_CONFLICT / FLUID_CARGO_DISALLOWED."
+    },
+    {
+      "state": "disconnected",
+      "badge": "■ DISCONNECTED",
+      "tone": "fault",
+      "text": "Operator disconnected: vehicle halted safely; cargo locked in authoritative escrow."
+    }
+  ]
+}

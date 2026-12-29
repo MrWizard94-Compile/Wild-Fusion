@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "variant_id": "ui.machine.network",
+  "work_packet": "M7-INSPECTOR-06-A",
+  "review_packet": "M7-INSPECTOR-06-B",
+  "integration_packet": "M7-INSPECTOR-06-C",
+  "asset_parent": "asset.ui.machine_inspector",
+  "asset_transfer": false,
+  "m7_machine_ids": [
+    "machine.substation"
+  ],
+  "earlier_regression_instances": [],
+  "later_excluded_instances": [],
+  "rendered_fields": "Topology revision, supply/demand, rated edge capacity, isolation/priority",
+  "exercised_fault_states": "isolated, overloaded, invalid_connection, stale",
+  "excluded_rejection_code": null,
+  "excluded_scope_guard_results": [],
+  "provider_integration_controls": [
+    "M7P-F-018-013-C",
+    "M7P-F-018-014-C",
+    "M7P-F-018-015-C"
+  ],
+  "m7_cases": [
+    "M7-005"
+  ],
+  "scoped_machine_count": 1,
+  "states_verified": [
+    "machines",
+    "fields",
+    "fault_or_blocked",
+    "authorized",
+    "denied",
+    "scope_guard"
+  ],
+  "html": "presentation/M7/inspector-variants/ui_machine_network.html",
+  "capture_png": "presentation/M7/inspector-variants/ui_machine_network.png",
+  "capture_sha256": "9a17efa1b5b12b405bbb1f635c90b9e852f34e9a7e83fe2fc8e293baff16b670",
+  "audit": {
+    "overflowCount": 0,
+    "focusableCount": 4
+  }
+}

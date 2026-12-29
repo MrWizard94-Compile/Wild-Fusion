@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "variant_id": "ui.machine.survey",
+  "work_packet": "M7-INSPECTOR-05-A",
+  "review_packet": "M7-INSPECTOR-05-B",
+  "integration_packet": "M7-INSPECTOR-05-C",
+  "asset_parent": "asset.ui.machine_inspector",
+  "asset_transfer": false,
+  "m7_machine_ids": [
+    "machine.survey_station"
+  ],
+  "earlier_regression_instances": [],
+  "later_excluded_instances": [],
+  "rendered_fields": "Authorized known records, location confidence, source and scan progress",
+  "exercised_fault_states": "unknown, out_of_range, no_power, private_record, stale",
+  "excluded_rejection_code": null,
+  "excluded_scope_guard_results": [],
+  "provider_integration_controls": [
+    "M7P-F-021-022-C",
+    "M7P-F-021-024-C"
+  ],
+  "m7_cases": [
+    "M7-008"
+  ],
+  "scoped_machine_count": 1,
+  "states_verified": [
+    "machines",
+    "fields",
+    "fault_or_blocked",
+    "authorized",
+    "denied",
+    "scope_guard"
+  ],
+  "html": "presentation/M7/inspector-variants/ui_machine_survey.html",
+  "capture_png": "presentation/M7/inspector-variants/ui_machine_survey.png",
+  "capture_sha256": "6b531fcbb12fa0d52e969865961275db25764f7311823b911d29e3bfb9adcde3",
+  "audit": {
+    "overflowCount": 0,
+    "focusableCount": 4
+  }
+}

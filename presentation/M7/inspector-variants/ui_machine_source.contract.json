@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "variant_id": "ui.machine.source",
+  "work_packet": "M7-INSPECTOR-03-A",
+  "review_packet": "M7-INSPECTOR-03-B",
+  "integration_packet": "M7-INSPECTOR-03-C",
+  "asset_parent": "asset.ui.machine_inspector",
+  "asset_transfer": false,
+  "m7_machine_ids": [
+    "machine.quarry",
+    "machine.deep_drill"
+  ],
+  "earlier_regression_instances": [
+    "machine.extractor"
+  ],
+  "later_excluded_instances": [],
+  "rendered_fields": "Deposit ID/type/remaining, rate, source reservation, output and power",
+  "exercised_fault_states": "depleted, no_deposit, output_blocked, power_starved, denied",
+  "excluded_rejection_code": null,
+  "excluded_scope_guard_results": [],
+  "provider_integration_controls": [
+    "M7P-F-016-007-C",
+    "M7P-F-016-008-C",
+    "M7P-F-016-009-C"
+  ],
+  "m7_cases": [
+    "M7-012"
+  ],
+  "scoped_machine_count": 3,
+  "states_verified": [
+    "machines",
+    "fields",
+    "fault_or_blocked",
+    "authorized",
+    "denied",
+    "scope_guard"
+  ],
+  "html": "presentation/M7/inspector-variants/ui_machine_source.html",
+  "capture_png": "presentation/M7/inspector-variants/ui_machine_source.png",
+  "capture_sha256": "2a67d0a9988570b8e6b4ffce4bb4e4208e6a3c3946d0885a0cbfce1c78b9a992",
+  "audit": {
+    "overflowCount": 0,
+    "focusableCount": 4
+  }
+}

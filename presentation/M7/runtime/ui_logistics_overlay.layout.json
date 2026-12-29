@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.logistics_overlay",
+  "bundle_id": "asset.ui.logistics_overlay",
+  "feature": "F-017",
+  "test_id": "T-UI-LOGISTICS_OVERLAY",
+  "localization_key": "ui.logistics_overlay.name",
+  "required_states": [
+    "loading",
+    "empty",
+    "ready",
+    "pending",
+    "confirmed",
+    "rejected",
+    "disconnected"
+  ],
+  "controls": [
+    "toggle.overlay_flow",
+    "select.filter_item_id",
+    "btn.priority_route",
+    "btn.inspect_backpressure",
+    "btn.close_overlay"
+  ],
+  "wcag_tokens": {
+    "bg_panel": "#0F1519",
+    "bg_card": "#161F25",
+    "fg_primary": "#F4F2EB",
+    "fg_muted": "#D5D0C3",
+    "ok_bg": "#0E4429",
+    "ok_fg": "#FFFFFF",
+    "warn_bg": "#593300",
+    "warn_fg": "#FFFFFF",
+    "fault_bg": "#7A0D0D",
+    "fault_fg": "#FFFFFF",
+    "info_bg": "#0E3559",
+    "info_fg": "#FFFFFF",
+    "accent_border": "#E0BE7D"
+  },
+  "reduced_motion_supported": true,
+  "non_color_cues": true,
+  "state_entries": [
+    {
+      "state": "loading",
+      "badge": "● LOADING",
+      "tone": "info",
+      "text": "Syncing item/fluid/power topology snapshot rev #209."
+    },
+    {
+      "state": "empty",
+      "badge": "○ EMPTY",
+      "tone": "info",
+      "text": "No splitters, mergers, lifts, or filtered routes in active sector."
+    },
+    {
+      "state": "ready",
+      "badge": "◆ READY",
+      "tone": "ok",
+      "text": "Splitter S-04 (2 items/s), Vertical Lift L-02, Filter [material.steel_ingot] • Balanced."
+    },
+    {
+      "state": "pending",
+      "badge": "▲ PENDING",
+      "tone": "warn",
+      "text": "Applying priority output policy on Merger M-08 (revision check in flight)."
+    },
+    {
+      "state": "confirmed",
+      "badge": "◆ CONFIRMED",
+      "tone": "ok",
+      "text": "Route revision #210 committed; zero unowned items in transit."
+    },
+    {
+      "state": "rejected",
+      "badge": "✕ REJECTED",
+      "tone": "fault",
+      "text": "Fault: DISCONNECTED / CONGESTION_BACKPRESSURE / STALE_TOPOLOGY_REV."
+    },
+    {
+      "state": "disconnected",
+      "badge": "■ DISCONNECTED",
+      "tone": "fault",
+      "text": "Server link lost: overlay frozen at last verified tick; edits disabled."
+    }
+  ]
+}

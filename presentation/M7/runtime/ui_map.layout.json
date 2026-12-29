@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.map",
+  "bundle_id": "asset.ui.map",
+  "feature": "F-021",
+  "test_id": "T-UI-MAP",
+  "localization_key": "ui.map.name",
+  "required_states": [
+    "loading",
+    "empty",
+    "ready",
+    "pending",
+    "confirmed",
+    "rejected",
+    "disconnected"
+  ],
+  "controls": [
+    "tab.map_biomes",
+    "tab.map_deposits",
+    "toggle.public_corridors",
+    "btn.pin_waypoint",
+    "btn.export_survey_log"
+  ],
+  "wcag_tokens": {
+    "bg_panel": "#0F1519",
+    "bg_card": "#161F25",
+    "fg_primary": "#F4F2EB",
+    "fg_muted": "#D5D0C3",
+    "ok_bg": "#0E4429",
+    "ok_fg": "#FFFFFF",
+    "warn_bg": "#593300",
+    "warn_fg": "#FFFFFF",
+    "fault_bg": "#7A0D0D",
+    "fault_fg": "#FFFFFF",
+    "info_bg": "#0E3559",
+    "info_fg": "#FFFFFF",
+    "accent_border": "#E0BE7D"
+  },
+  "reduced_motion_supported": true,
+  "non_color_cues": true,
+  "state_entries": [
+    {
+      "state": "loading",
+      "badge": "● LOADING",
+      "tone": "info",
+      "text": "Loading authorized region tiles (Forest, Uplands, Coal Basin, Wetlands, Geothermal)."
+    },
+    {
+      "state": "empty",
+      "badge": "○ EMPTY",
+      "tone": "info",
+      "text": "Unsurveyed sector: deploy Survey Tool or Survey Station to reveal deposits."
+    },
+    {
+      "state": "ready",
+      "badge": "◆ READY",
+      "tone": "ok",
+      "text": "2 independent essential deposit routes verified • Public corridors unblocked."
+    },
+    {
+      "state": "pending",
+      "badge": "▲ PENDING",
+      "tone": "warn",
+      "text": "Submitting signed survey observation packet to Research Lab."
+    },
+    {
+      "state": "confirmed",
+      "badge": "◆ CONFIRMED",
+      "tone": "ok",
+      "text": "Authorized POI & deposit coordinates recorded; private intel filtered by membership."
+    },
+    {
+      "state": "rejected",
+      "badge": "✕ REJECTED",
+      "tone": "fault",
+      "text": "Denied: UNAUTHORIZED_INTEL_QUERY / STALE_MAP_REVISION."
+    },
+    {
+      "state": "disconnected",
+      "badge": "■ DISCONNECTED",
+      "tone": "fault",
+      "text": "Offline cache view only; live claim masks require authoritative connection."
+    }
+  ]
+}

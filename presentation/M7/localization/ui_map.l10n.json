@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.map",
+  "keyboard_focus_order": [
+    "tab.map_biomes",
+    "tab.map_deposits",
+    "toggle.public_corridors",
+    "btn.pin_waypoint",
+    "btn.export_survey_log"
+  ],
+  "locales": {
+    "en": {
+      "ui.map.name": "Multi-Biome Survey Map & Private Intel",
+      "caption": "[Survey ping tone; distinct biome pattern hashes rendered without color-only reliance]",
+      "tab.map_biomes": "tab.map_biomes",
+      "tab.map_deposits": "tab.map_deposits",
+      "toggle.public_corridors": "toggle.public_corridors",
+      "btn.pin_waypoint": "btn.pin_waypoint",
+      "btn.export_survey_log": "btn.export_survey_log",
+      "badge.loading": "● LOADING",
+      "state.loading": "Loading authorized region tiles (Forest, Uplands, Coal Basin, Wetlands, Geothermal).",
+      "badge.empty": "○ EMPTY",
+      "state.empty": "Unsurveyed sector: deploy Survey Tool or Survey Station to reveal deposits.",
+      "badge.ready": "◆ READY",
+      "state.ready": "2 independent essential deposit routes verified • Public corridors unblocked.",
+      "badge.pending": "▲ PENDING",
+      "state.pending": "Submitting signed survey observation packet to Research Lab.",
+      "badge.confirmed": "◆ CONFIRMED",
+      "state.confirmed": "Authorized POI & deposit coordinates recorded; private intel filtered by membership.",
+      "badge.rejected": "✕ REJECTED",
+      "state.rejected": "Denied: UNAUTHORIZED_INTEL_QUERY / STALE_MAP_REVISION.",
+      "badge.disconnected": "■ DISCONNECTED",
+      "state.disconnected": "Offline cache view only; live claim masks require authoritative connection."
+    },
+    "qps-ploc": {
+      "ui.map.name": "[!! Mültï-Bïömë Sürvëy Mäp & Prïvätë Ïntël !!]",
+      "caption": "[!! [Sürvëy pïng tönë; dïstïnct bïömë pättërn häshës rëndërëd wïthöüt cölör-önly rëlïäncë] !!]",
+      "tab.map_biomes": "[!! täb.mäp_bïömës !!]",
+      "tab.map_deposits": "[!! täb.mäp_dëpösïts !!]",
+      "toggle.public_corridors": "[!! tögglë.püblïc_cörrïdörs !!]",
+      "btn.pin_waypoint": "[!! btn.pïn_wäypöïnt !!]",
+      "btn.export_survey_log": "[!! btn.ëxpört_sürvëy_lög !!]",
+      "badge.loading": "[!! ● LÖÄDÏNG !!]",
+      "state.loading": "[!! Löädïng äüthörïzëd rëgïön tïlës (Förëst, Üpländs, Cöäl Bäsïn, Wëtländs, Gëöthërmäl). !!]",
+      "badge.empty": "[!! ○ ËMPTY !!]",
+      "state.empty": "[!! Ünsürvëyëd sëctör: dëplöy Sürvëy Tööl ör Sürvëy Stätïön tö rëvëäl dëpösïts. !!]",
+      "badge.ready": "[!! ◆ RËÄDY !!]",
+      "state.ready": "[!! 2 ïndëpëndënt ëssëntïäl dëpösït röütës vërïfïëd • Püblïc cörrïdörs ünblöckëd. !!]",
+      "badge.pending": "[!! ▲ PËNDÏNG !!]",
+      "state.pending": "[!! Sübmïttïng sïgnëd sürvëy öbsërvätïön päckët tö Rësëärch Läb. !!]",
+      "badge.confirmed": "[!! ◆ CÖNFÏRMËD !!]",
+      "state.confirmed": "[!! Äüthörïzëd PÖÏ & dëpösït cöördïnätës rëcördëd; prïvätë ïntël fïltërëd by mëmbërshïp. !!]",
+      "badge.rejected": "[!! ✕ RËJËCTËD !!]",
+      "state.rejected": "[!! Dënïëd: ÜNÄÜTHÖRÏZËD_ÏNTËL_QÜËRY / STÄLË_MÄP_RËVÏSÏÖN. !!]",
+      "badge.disconnected": "[!! ■ DÏSCÖNNËCTËD !!]",
+      "state.disconnected": "[!! Öfflïnë cächë vïëw önly; lïvë cläïm mäsks rëqüïrë äüthörïtätïvë cönnëctïön. !!]"
+    }
+  }
+}

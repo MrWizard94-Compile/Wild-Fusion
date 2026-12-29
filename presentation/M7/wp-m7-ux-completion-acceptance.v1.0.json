@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "work_package": "WP-M7-UX",
+  "milestone": "M7",
+  "role": "ux",
+  "status": "accepted",
+  "receipt_path": "presentation/M7/wp-m7-ux-receipt.v1.0.json",
+  "receipt_sha256": "fec62286e026d40fdf645cb1a74b013314305b3d126515fc6fc35045ec461819",
+  "review_receipt_path": "evidence/M7/WP-M7-UX/review-receipt.v1.0.json",
+  "review_receipt_sha256": "877a20527900bb91d58aa8c42dfd7d13b556db309a63abaa556a3344f0dcff03",
+  "reviewer_conversation_id": "e684057e-1918-4e83-a787-52a0e06243fd",
+  "external_spend_usd": 0,
+  "public_release_authorized": false,
+  "timestamp_utc": "2026-12-29T04:52:13.551Z",
+  "screen_bundles_verified": 6,
+  "deliverable_slots_verified": 24,
+  "inspector_variants_verified": 12,
+  "human_accessibility_feedback_available": false
+}

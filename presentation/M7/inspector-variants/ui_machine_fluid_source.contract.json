@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "variant_id": "ui.machine.fluid_source",
+  "work_packet": "M7-INSPECTOR-09-A",
+  "review_packet": "M7-INSPECTOR-09-B",
+  "integration_packet": "M7-INSPECTOR-09-C",
+  "asset_parent": "asset.ui.machine_inspector",
+  "asset_transfer": false,
+  "m7_machine_ids": [
+    "machine.pumpjack"
+  ],
+  "earlier_regression_instances": [],
+  "later_excluded_instances": [],
+  "rendered_fields": "Deposit, remaining volume, fluid type, throughput and output",
+  "exercised_fault_states": "depleted, wrong_type, full_output, invalid_source, no_power",
+  "excluded_rejection_code": null,
+  "excluded_scope_guard_results": [],
+  "provider_integration_controls": [
+    "M7P-F-019-016-C",
+    "M7P-F-019-017-C",
+    "M7P-F-019-018-C"
+  ],
+  "m7_cases": [
+    "M7-006"
+  ],
+  "scoped_machine_count": 1,
+  "states_verified": [
+    "machines",
+    "fields",
+    "fault_or_blocked",
+    "authorized",
+    "denied",
+    "scope_guard"
+  ],
+  "html": "presentation/M7/inspector-variants/ui_machine_fluid_source.html",
+  "capture_png": "presentation/M7/inspector-variants/ui_machine_fluid_source.png",
+  "capture_sha256": "ffdb893ca8f6f8f2b40e2b47e807a8c5e6d0c0a9b6fb5ee58472e58deaf2706f",
+  "audit": {
+    "overflowCount": 0,
+    "focusableCount": 4
+  }
+}

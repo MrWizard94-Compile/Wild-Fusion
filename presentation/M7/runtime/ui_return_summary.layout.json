@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.return_summary",
+  "bundle_id": "asset.ui.return_summary",
+  "feature": "F-034",
+  "test_id": "T-UI-RETURN_SUMMARY",
+  "localization_key": "ui.return_summary.name",
+  "required_states": [
+    "loading",
+    "empty",
+    "ready",
+    "pending",
+    "confirmed",
+    "rejected",
+    "disconnected"
+  ],
+  "controls": [
+    "filter.priority_incidents",
+    "btn.jump_to_hazard",
+    "btn.jump_to_power",
+    "btn.ack_summary",
+    "btn.close_summary"
+  ],
+  "wcag_tokens": {
+    "bg_panel": "#0F1519",
+    "bg_card": "#161F25",
+    "fg_primary": "#F4F2EB",
+    "fg_muted": "#D5D0C3",
+    "ok_bg": "#0E4429",
+    "ok_fg": "#FFFFFF",
+    "warn_bg": "#593300",
+    "warn_fg": "#FFFFFF",
+    "fault_bg": "#7A0D0D",
+    "fault_fg": "#FFFFFF",
+    "info_bg": "#0E3559",
+    "info_fg": "#FFFFFF",
+    "accent_border": "#E0BE7D"
+  },
+  "reduced_motion_supported": true,
+  "non_color_cues": true,
+  "state_entries": [
+    {
+      "state": "loading",
+      "badge": "● LOADING",
+      "tone": "info",
+      "text": "Aggregating authoritative world events since last disconnect."
+    },
+    {
+      "state": "empty",
+      "badge": "○ EMPTY",
+      "tone": "info",
+      "text": "No unread incidents or outages recorded while away."
+    },
+    {
+      "state": "ready",
+      "badge": "◆ READY",
+      "tone": "ok",
+      "text": "3 prioritized items: Wind grid battery @ 62%, Depot D-02 full, Storm cleared (0 offline HP loss)."
+    },
+    {
+      "state": "pending",
+      "badge": "▲ PENDING",
+      "tone": "warn",
+      "text": "Marking incident acknowledgements against server ordinal #912."
+    },
+    {
+      "state": "confirmed",
+      "badge": "◆ CONFIRMED",
+      "tone": "ok",
+      "text": "Summary acknowledged; deep links bound to authorized owned facilities."
+    },
+    {
+      "state": "rejected",
+      "badge": "✕ REJECTED",
+      "tone": "fault",
+      "text": "Blocked: NO_EVENTS / STALE_ORDINAL / INACCESSIBLE_TARGET_RESTRICTED."
+    },
+    {
+      "state": "disconnected",
+      "badge": "■ DISCONNECTED",
+      "tone": "fault",
+      "text": "Cannot refresh return feed while disconnected from authoritative host."
+    }
+  ]
+}

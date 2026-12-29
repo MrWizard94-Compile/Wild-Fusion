@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.blueprints",
+  "bundle_id": "asset.ui.blueprints",
+  "feature": "F-014",
+  "test_id": "T-UI-BLUEPRINTS",
+  "localization_key": "ui.blueprints.name",
+  "required_states": [
+    "loading",
+    "empty",
+    "ready",
+    "pending",
+    "confirmed",
+    "rejected",
+    "disconnected"
+  ],
+  "controls": [
+    "btn.bp_save_rev",
+    "btn.bp_select_layout",
+    "btn.bp_preview_support",
+    "btn.bp_commit_batch_16",
+    "btn.bp_cancel_uncommitted"
+  ],
+  "wcag_tokens": {
+    "bg_panel": "#0F1519",
+    "bg_card": "#161F25",
+    "fg_primary": "#F4F2EB",
+    "fg_muted": "#D5D0C3",
+    "ok_bg": "#0E4429",
+    "ok_fg": "#FFFFFF",
+    "warn_bg": "#593300",
+    "warn_fg": "#FFFFFF",
+    "fault_bg": "#7A0D0D",
+    "fault_fg": "#FFFFFF",
+    "info_bg": "#0E3559",
+    "info_fg": "#FFFFFF",
+    "accent_border": "#E0BE7D"
+  },
+  "reduced_motion_supported": true,
+  "non_color_cues": true,
+  "state_entries": [
+    {
+      "state": "loading",
+      "badge": "● LOADING",
+      "tone": "info",
+      "text": "Hydrating blueprint revision #14 and rooted support graph (256-node cap)."
+    },
+    {
+      "state": "empty",
+      "badge": "○ EMPTY",
+      "tone": "info",
+      "text": "No saved blueprints in library. Capture a rooted structure to begin."
+    },
+    {
+      "state": "ready",
+      "badge": "◆ READY",
+      "tone": "ok",
+      "text": "Blueprint rev #14: 16-entry staged batch • Rooted foundations verified • Paid cost locked."
+    },
+    {
+      "state": "pending",
+      "badge": "▲ PENDING",
+      "tone": "warn",
+      "text": "Awaiting authoritative server commit for batch 1/2 (8/16 committed)."
+    },
+    {
+      "state": "confirmed",
+      "badge": "◆ CONFIRMED",
+      "tone": "ok",
+      "text": "Committed 16/16 structures; refund ledger bound to original paid revision."
+    },
+    {
+      "state": "rejected",
+      "badge": "✕ REJECTED",
+      "tone": "fault",
+      "text": "Error: MISSING_ID / INCOMPATIBLE_REV / PARTIAL_SUPPORT — uncommitted reservations released."
+    },
+    {
+      "state": "disconnected",
+      "badge": "■ DISCONNECTED",
+      "tone": "fault",
+      "text": "Authority offline: local blueprint preview read-only; no speculative commit."
+    }
+  ]
+}

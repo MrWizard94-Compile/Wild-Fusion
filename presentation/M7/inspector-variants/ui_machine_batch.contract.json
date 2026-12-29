@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "variant_id": "ui.machine.batch",
+  "work_packet": "M7-INSPECTOR-01-A",
+  "review_packet": "M7-INSPECTOR-01-B",
+  "integration_packet": "M7-INSPECTOR-01-C",
+  "asset_parent": "asset.ui.machine_inspector",
+  "asset_transfer": false,
+  "m7_machine_ids": [
+    "machine.press",
+    "machine.lathe",
+    "machine.sawmill",
+    "machine.alloy_furnace",
+    "machine.kiln",
+    "machine.concrete_mixer",
+    "machine.electric_furnace",
+    "machine.refinery",
+    "machine.chemical_plant",
+    "machine.precision_assembler"
+  ],
+  "earlier_regression_instances": [
+    "machine.smelter",
+    "machine.assembler"
+  ],
+  "later_excluded_instances": [],
+  "rendered_fields": "Recipe revision, reserved inputs/output capacity, job/progress, power and fuel, byproducts, cancel",
+  "exercised_fault_states": "input_starved, output_blocked, power_starved, paused, faulted, pending_removal",
+  "excluded_rejection_code": null,
+  "excluded_scope_guard_results": [],
+  "provider_integration_controls": [
+    "M7P-F-016-007-C",
+    "M7P-F-016-008-C",
+    "M7P-F-016-009-C",
+    "M7P-F-019-016-C",
+    "M7P-F-019-017-C",
+    "M7P-F-019-018-C"
+  ],
+  "m7_cases": [
+    "M7-003"
+  ],
+  "scoped_machine_count": 12,
+  "states_verified": [
+    "machines",
+    "fields",
+    "fault_or_blocked",
+    "authorized",
+    "denied",
+    "scope_guard"
+  ],
+  "html": "presentation/M7/inspector-variants/ui_machine_batch.html",
+  "capture_png": "presentation/M7/inspector-variants/ui_machine_batch.png",
+  "capture_sha256": "05f80db8922bcc8de9356c5479e71ef4645f5842a3747b3f7b7bed054a38d165",
+  "audit": {
+    "overflowCount": 0,
+    "focusableCount": 4
+  }
+}

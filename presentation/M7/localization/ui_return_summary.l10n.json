@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "screen_id": "ui.return_summary",
+  "keyboard_focus_order": [
+    "filter.priority_incidents",
+    "btn.jump_to_hazard",
+    "btn.jump_to_power",
+    "btn.ack_summary",
+    "btn.close_summary"
+  ],
+  "locales": {
+    "en": {
+      "ui.return_summary.name": "Return Summary & Prioritized Incident Feed",
+      "caption": "[Summary chime; offline damage explicitly zeroed per M7-015 contract]",
+      "filter.priority_incidents": "filter.priority_incidents",
+      "btn.jump_to_hazard": "btn.jump_to_hazard",
+      "btn.jump_to_power": "btn.jump_to_power",
+      "btn.ack_summary": "btn.ack_summary",
+      "btn.close_summary": "btn.close_summary",
+      "badge.loading": "● LOADING",
+      "state.loading": "Aggregating authoritative world events since last disconnect.",
+      "badge.empty": "○ EMPTY",
+      "state.empty": "No unread incidents or outages recorded while away.",
+      "badge.ready": "◆ READY",
+      "state.ready": "3 prioritized items: Wind grid battery @ 62%, Depot D-02 full, Storm cleared (0 offline HP loss).",
+      "badge.pending": "▲ PENDING",
+      "state.pending": "Marking incident acknowledgements against server ordinal #912.",
+      "badge.confirmed": "◆ CONFIRMED",
+      "state.confirmed": "Summary acknowledged; deep links bound to authorized owned facilities.",
+      "badge.rejected": "✕ REJECTED",
+      "state.rejected": "Blocked: NO_EVENTS / STALE_ORDINAL / INACCESSIBLE_TARGET_RESTRICTED.",
+      "badge.disconnected": "■ DISCONNECTED",
+      "state.disconnected": "Cannot refresh return feed while disconnected from authoritative host."
+    },
+    "qps-ploc": {
+      "ui.return_summary.name": "[!! Rëtürn Sümmäry & Prïörïtïzëd Ïncïdënt Fëëd !!]",
+      "caption": "[!! [Sümmäry chïmë; öfflïnë dämägë ëxplïcïtly zëröëd për M7-015 cönträct] !!]",
+      "filter.priority_incidents": "[!! fïltër.prïörïty_ïncïdënts !!]",
+      "btn.jump_to_hazard": "[!! btn.jümp_tö_häzärd !!]",
+      "btn.jump_to_power": "[!! btn.jümp_tö_pöwër !!]",
+      "btn.ack_summary": "[!! btn.äck_sümmäry !!]",
+      "btn.close_summary": "[!! btn.clösë_sümmäry !!]",
+      "badge.loading": "[!! ● LÖÄDÏNG !!]",
+      "state.loading": "[!! Äggrëgätïng äüthörïtätïvë wörld ëvënts sïncë läst dïscönnëct. !!]",
+      "badge.empty": "[!! ○ ËMPTY !!]",
+      "state.empty": "[!! Nö ünrëäd ïncïdënts ör öütägës rëcördëd whïlë äwäy. !!]",
+      "badge.ready": "[!! ◆ RËÄDY !!]",
+      "state.ready": "[!! 3 prïörïtïzëd ïtëms: Wïnd grïd bättëry @ 62%, Dëpöt D-02 füll, Störm clëärëd (0 öfflïnë HP löss). !!]",
+      "badge.pending": "[!! ▲ PËNDÏNG !!]",
+      "state.pending": "[!! Märkïng ïncïdënt äcknöwlëdgëmënts ägäïnst sërvër ördïnäl #912. !!]",
+      "badge.confirmed": "[!! ◆ CÖNFÏRMËD !!]",
+      "state.confirmed": "[!! Sümmäry äcknöwlëdgëd; dëëp lïnks böünd tö äüthörïzëd öwnëd fäcïlïtïës. !!]",
+      "badge.rejected": "[!! ✕ RËJËCTËD !!]",
+      "state.rejected": "[!! Blöckëd: NÖ_ËVËNTS / STÄLË_ÖRDÏNÄL / ÏNÄCCËSSÏBLË_TÄRGËT_RËSTRÏCTËD. !!]",
+      "badge.disconnected": "[!! ■ DÏSCÖNNËCTËD !!]",
+      "state.disconnected": "[!! Cännöt rëfrësh rëtürn fëëd whïlë dïscönnëctëd fröm äüthörïtätïvë höst. !!]"
+    }
+  }
+}

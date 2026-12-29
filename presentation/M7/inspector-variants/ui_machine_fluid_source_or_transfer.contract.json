@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "variant_id": "ui.machine.fluid_source_or_transfer",
+  "work_packet": "M7-INSPECTOR-08-A",
+  "review_packet": "M7-INSPECTOR-08-B",
+  "integration_packet": "M7-INSPECTOR-08-C",
+  "asset_parent": "asset.ui.machine_inspector",
+  "asset_transfer": false,
+  "m7_machine_ids": [
+    "machine.pump"
+  ],
+  "earlier_regression_instances": [],
+  "later_excluded_instances": [],
+  "rendered_fields": "Fluid type, volume/rate, intake/output, direction and power",
+  "exercised_fault_states": "wrong_type, dry_input, full_output, disconnected, power_starved",
+  "excluded_rejection_code": null,
+  "excluded_scope_guard_results": [],
+  "provider_integration_controls": [
+    "M7P-F-019-016-C",
+    "M7P-F-019-017-C",
+    "M7P-F-019-018-C"
+  ],
+  "m7_cases": [
+    "M7-006"
+  ],
+  "scoped_machine_count": 1,
+  "states_verified": [
+    "machines",
+    "fields",
+    "fault_or_blocked",
+    "authorized",
+    "denied",
+    "scope_guard"
+  ],
+  "html": "presentation/M7/inspector-variants/ui_machine_fluid_source_or_transfer.html",
+  "capture_png": "presentation/M7/inspector-variants/ui_machine_fluid_source_or_transfer.png",
+  "capture_sha256": "08133afc2e973f3917d2f6eaf23dd02ec082c3f27ed2049a681caccc28c5a94c",
+  "audit": {
+    "overflowCount": 0,
+    "focusableCount": 4
+  }
+}
